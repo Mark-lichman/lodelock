@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lodelock: your mission</title>
+<meta name="description" content="Name the work you want and the kind of company you want to do it at. Your answers stay in this browser.">
+<style>
+  /* Plain look for the standalone page. jointlc.org/lodelock/ overrides these variables. */
+  :root {
+    --bg: #f6f7f9; --surface: #ffffff; --ink: #16202e; --muted: #4f5b6b; --line: rgba(22, 32, 46, .14);
+    --accent: #2a4fb0; --on-accent: #ffffff; --pick: #e8eefc; --warn: #8a4b00;
+    --radius: 14px; --font: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 var(--font); }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 28px; }
+  .brand { font-weight: 700; letter-spacing: .02em; }
+  .step { color: var(--muted); font-size: 14px; }
+  h1 { font-size: 28px; line-height: 1.25; margin: 0 0 12px; }
+  h1:focus { outline: none; } /* focus moves to the heading on each screen for screen readers */
+  h2 { font-size: 20px; margin: 0 0 8px; }
+  p { margin: 0 0 14px; }
+  .muted, .help { color: var(--muted); }
+  .help { font-size: 15px; margin-top: -6px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; margin: 0 0 16px; }
+  .opts { list-style: none; padding: 0; margin: 18px 0; display: grid; gap: 10px; }
+  .opts button, .role {
+    width: 100%; text-align: left; font: inherit; color: inherit; cursor: pointer;
+    background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--radius); padding: 14px 16px;
+  }
+  .opts button[aria-pressed="true"], .role[aria-pressed="true"] { border-color: var(--accent); background: var(--pick); }
+  .opts button:focus-visible, .role:focus-visible, .btn:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .role b { display: block; margin-bottom: 4px; }
+  .role span { display: block; font-size: 15px; color: var(--muted); }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+  .btn { font: inherit; font-weight: 600; border-radius: 999px; padding: 11px 20px; cursor: pointer; border: 1.5px solid var(--accent); background: var(--accent); color: var(--on-accent); }
+  .btn.ghost { background: transparent; color: var(--accent); }
+  .btn[disabled] { opacity: .45; cursor: not-allowed; }
+  label { display: block; font-weight: 600; margin: 16px 0 6px; }
+  textarea { width: 100%; font: inherit; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); min-height: 72px; resize: vertical; }
+  dl { margin: 0; }
+  dt { font-weight: 600; margin-top: 12px; }
+  dd { margin: 2px 0 0; color: var(--muted); }
+  .note { font-size: 14px; color: var(--muted); margin-top: 28px; }
+  .err { color: var(--warn); }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <header><span class="brand">Lodelock</span><span class="step" id="step" aria-live="polite"></span></header>
+
+  <!-- intro -->
+  <section id="intro" hidden>
+    <h1>What do you want your next employer to protect?</h1>
+    <p>Answer ten short questions about how a company should be owned and run. Lodelock turns your answers into a mission file. The next step compares that file with the governance of real companies.</p>
+    <div class="card" id="foundMap" hidden>
+      <h2>We found your circles</h2>
+      <p class="muted" id="foundPersona"></p>
+      <p id="foundCount"></p>
+      <div class="actions"><button class="btn" type="button" id="useMap">Use my circles</button></div>
+    </div>
+    <div class="actions">
+      <button class="btn" type="button" id="startOwn">Start with my own words</button>
+      <button class="btn ghost" type="button" id="openFile">Open a mission file</button>
+      <input type="file" id="fileInput" accept="application/json,.json" hidden>
+    </div>
+    <p class="err" id="fileErr" hidden></p>
+    <p class="note" id="sitNote">No circles yet? Map the work you want first at <a href="https://jointlc.org/sit/">jointlc.org/sit</a>, then open Lodelock at jointlc.org/lodelock/.</p>
+    <p class="note">Your answers stay in this browser. Lodelock sends nothing anywhere.</p>
+  </section>
+
+  <!-- pick roles from the /sit/ map -->
+  <section id="roles" hidden>
+    <h1>Which of your roles do you want to find an employer for?</h1>
+    <p class="help">Pick up to three.</p>
+    <ul class="opts" id="roleList"></ul>
+    <div class="actions">
+      <button class="btn ghost" type="button" data-go="intro">Back</button>
+      <button class="btn" type="button" id="rolesNext" disabled>Next</button>
+    </div>
+  </section>
+
+  <!-- own words, for people without a /sit/ map -->
+  <section id="own" hidden>
+    <h1>In your own words</h1>
+    <p class="help">Each one is optional. A sentence is enough.</p>
+    <label for="ownWork">What work do you want to do?</label>
+    <textarea id="ownWork" maxlength="400" placeholder="Build data tools that clinic staff trust."></textarea>
+    <label for="ownPeople">Who do you want to serve?</label>
+    <textarea id="ownPeople" maxlength="400" placeholder="Small clinics and the people who run them."></textarea>
+    <label for="ownProblem">What problem do you want to solve?</label>
+    <textarea id="ownProblem" maxlength="400" placeholder="Reports that disagree, so nobody trusts the numbers."></textarea>
+    <div class="actions">
+      <button class="btn ghost" type="button" data-go="intro">Back</button>
+      <button class="btn" type="button" id="ownNext">Next</button>
+    </div>
+  </section>
+
+  <!-- one governance question per screen -->
+  <section id="ask" hidden>
+    <h1 id="askQ" tabindex="-1"></h1>
+    <p class="help" id="askHelp" hidden></p>
+    <ul class="opts" id="askOpts"></ul>
+    <div class="actions">
+      <button class="btn ghost" type="button" id="askBack">Back</button>
+      <button class="btn" type="button" id="askNext" disabled>Next</button>
+    </div>
+  </section>
+
+  <!-- review and export -->
+  <section id="review" hidden>
+    <h1>Your mission</h1>
+    <div class="card" id="reviewWork"></div>
+    <div class="card"><h2>What you want from an employer</h2><dl id="reviewAnswers"></dl></div>
+    <div class="actions">
+      <button class="btn" type="button" id="download">Download my mission file</button>
+      <button class="btn ghost" type="button" id="edit">Change an answer</button>
+      <button class="btn ghost" type="button" id="restart">Start over</button>
+    </div>
+    <p class="note">The file is plain JSON. Open it here later to pick up where you left off. The match step comes next.</p>
+  </section>
+</main>
+
+<script type="module">
+import { QUESTIONS, readSitMap, toggle, isAnswered, buildMission, describe, DEMO_SIT } from "./mission.js";
+
+const $ = (id) => document.getElementById(id);
+const DRAFT = "lodelock_draft";
+const SAVED = "lodelock_mission";
+const MAX_ROLES = 3;
+
+// The /sit/ map, when this page shares an origin with jointlc.org/sit/. ?demo=sit loads a sample.
+const demo = new URLSearchParams(location.search).get("demo") === "sit";
+const map = demo ? readSitMap(DEMO_SIT) : readSitMap(safeGet("tlc_sit"));
+
+// draft: { from: "sit" | "own", chosen: [role index], own: {work, people, problem}, answers: {qid: [ids]}, i: question index }
+let D = Object.assign({ from: null, chosen: [], own: {}, answers: {}, i: 0 }, parse(safeGet(DRAFT)) || {});
+if (D.from === "sit" && !map) D.from = null;
+
+function safeGet(k) { try { return localStorage.getItem(k); } catch { return null; } }
+function safeSet(k, v) { try { localStorage.setItem(k, v); } catch {} }
+function parse(s) { try { return JSON.parse(s); } catch { return null; } }
+function save() { safeSet(DRAFT, JSON.stringify(D)); }
+function esc(s) { return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]); }
+
+const SECTIONS = ["intro", "roles", "own", "ask", "review"];
+function show(id) {
+  for (const s of SECTIONS) $(s).hidden = s !== id;
+  $("step").textContent = id === "ask" ? `Question ${D.i + 1} of ${QUESTIONS.length}` : id === "review" ? "Done" : "";
+  window.scrollTo(0, 0);
+  const h = $(id).querySelector("h1"); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); }
+}
+
+// ---- intro ----
+function renderIntro() {
+  $("foundMap").hidden = !map;
+  $("sitNote").hidden = !!map;
+  if (map) {
+    $("foundPersona").textContent = map.persona || "";
+    $("foundCount").textContent = `${map.roles.length} roles from "Where would you sit?"`;
+  }
+  show("intro");
+}
+$("useMap").onclick = () => { D.from = "sit"; save(); renderRoles(); };
+$("startOwn").onclick = () => { D.from = "own"; save(); renderOwn(); };
+$("openFile").onclick = () => $("fileInput").click();
+$("fileInput").onchange = async (e) => {
+  const file = e.target.files[0]; e.target.value = "";
+  if (!file) return;
+  const m = parse(await file.text());
+  if (!m || m.format !== "lodelock-mission/1") { $("fileErr").textContent = "That file is not a Lodelock mission file."; $("fileErr").hidden = false; return; }
+  $("fileErr").hidden = true;
+  // A file keeps its own roles, so treat them as a fixed map.
+  fileRoles = m.roles || [];
+  D = { from: fileRoles.length ? "file" : "own", chosen: fileRoles.map((_, i) => i), own: m.own_words || {}, answers: m.answers || {}, i: 0, persona: m.persona ?? null, fileRoles };
+  save(); renderReview();
+};
+let fileRoles = D.fileRoles || [];
+
+// ---- roles ----
+function renderRoles() {
+  const ul = $("roleList"); ul.innerHTML = "";
+  map.roles.forEach((r, i) => {
+    const li = document.createElement("li"), b = document.createElement("button");
+    b.type = "button"; b.className = "role";
+    b.setAttribute("aria-pressed", D.chosen.includes(i) ? "true" : "false");
+    b.innerHTML = `<b>${esc(r.title)}</b><span>${esc(r.buyer)}</span>`;
+    b.onclick = () => {
+      if (D.chosen.includes(i)) D.chosen = D.chosen.filter((x) => x !== i);
+      else if (D.chosen.length < MAX_ROLES) D.chosen = [...D.chosen, i];
+      save(); renderRoles();
+    };
+    li.appendChild(b); ul.appendChild(li);
+  });
+  $("rolesNext").disabled = !D.chosen.length;
+  if ($("roles").hidden) show("roles");
+}
+$("rolesNext").onclick = () => { D.i = 0; save(); renderAsk(); };
+
+// ---- own words ----
+function renderOwn() {
+  $("ownWork").value = D.own.work || ""; $("ownPeople").value = D.own.people || ""; $("ownProblem").value = D.own.problem || "";
+  show("own");
+}
+for (const [id, k] of [["ownWork", "work"], ["ownPeople", "people"], ["ownProblem", "problem"]]) {
+  $(id).oninput = (e) => { D.own[k] = e.target.value; save(); };
+}
+$("ownNext").onclick = () => { D.i = 0; save(); renderAsk(); };
+
+// ---- questions ----
+function renderAsk() {
+  const q = QUESTIONS[D.i], picked = D.answers[q.id] || [];
+  $("askQ").textContent = q.prompt;
+  $("askHelp").hidden = !q.help; $("askHelp").textContent = q.help || "";
+  const ul = $("askOpts"); ul.innerHTML = "";
+  for (const o of q.options) {
+    const li = document.createElement("li"), b = document.createElement("button");
+    b.type = "button"; b.textContent = o.label;
+    b.setAttribute("aria-pressed", picked.includes(o.id) ? "true" : "false");
+    b.onclick = () => { D.answers[q.id] = toggle(q, D.answers[q.id] || [], o.id); save(); renderAsk(); };
+    li.appendChild(b); ul.appendChild(li);
+  }
+  $("askNext").disabled = !isAnswered(q, picked);
+  $("askNext").textContent = D.i === QUESTIONS.length - 1 ? "See my mission" : "Next";
+  if ($("ask").hidden || $("step").textContent !== `Question ${D.i + 1} of ${QUESTIONS.length}`) show("ask");
+}
+$("askBack").onclick = () => {
+  if (D.i > 0) { D.i--; save(); renderAsk(); }
+  else if (D.from === "sit") renderRoles();
+  else if (D.from === "own") renderOwn();
+  else renderIntro();
+};
+$("askNext").onclick = () => {
+  if (D.i < QUESTIONS.length - 1) { D.i++; save(); renderAsk(); } else renderReview();
+};
+
+// ---- review ----
+function currentMission() {
+  if (D.from === "file") {
+    return buildMission({ map: { persona: D.persona, roles: fileRoles }, chosen: fileRoles.map((_, i) => i), own: D.own, answers: D.answers });
+  }
+  return buildMission({ map: D.from === "sit" ? map : null, chosen: D.from === "sit" ? D.chosen : [], own: D.own, answers: D.answers });
+}
+function renderReview() {
+  const m = currentMission();
+  safeSet(SAVED, JSON.stringify(m));
+  const work = $("reviewWork");
+  if (m.roles.length) {
+    work.innerHTML = (m.persona ? `<p class="muted">${esc(m.persona)}</p>` : "") +
+      `<h2>The work</h2>` + m.roles.map((r) => `<p><b>${esc(r.title)}</b><br><span class="muted">${esc(r.buyer)}</span></p>`).join("");
+  } else {
+    const w = m.own_words;
+    work.innerHTML = `<h2>The work</h2>` + (Object.keys(w).length
+      ? [["work", "Work"], ["people", "Serve"], ["problem", "Problem"]].filter(([k]) => w[k]).map(([k, l]) => `<p><b>${l}:</b> ${esc(w[k])}</p>`).join("")
+      : `<p class="muted">You skipped this part. The match step still works from your answers below.</p>`);
+  }
+  const missing = QUESTIONS.filter((q) => !m.answers[q.id]).length;
+  $("reviewAnswers").innerHTML = describe(m).map((l) => `<dt>${esc(l.question)}</dt><dd>${esc(l.answer)}</dd>`).join("") +
+    (missing ? `<dt class="err">${missing} question${missing > 1 ? "s" : ""} unanswered</dt>` : "");
+  show("review");
+}
+$("download").onclick = () => {
+  const m = currentMission();
+  const url = URL.createObjectURL(new Blob([JSON.stringify(m, null, 2) + "\n"], { type: "application/json" }));
+  const a = document.createElement("a");
+  a.href = url; a.download = `lodelock-mission-${m.created}.json`;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+};
+$("edit").onclick = () => { D.i = 0; save(); renderAsk(); };
+$("restart").onclick = () => { D = { from: null, chosen: [], own: {}, answers: {}, i: 0 }; fileRoles = []; save(); renderIntro(); };
+document.addEventListener("click", (e) => { const go = e.target.closest("[data-go]"); if (go && go.dataset.go === "intro") renderIntro(); });
+
+// ---- resume where the person left off ----
+const done = QUESTIONS.every((q) => isAnswered(q, D.answers[q.id]));
+if (done && D.from) renderReview();
+else if (D.from && Object.keys(D.answers).length) renderAsk();
+else renderIntro();
+</script>
+</body>
+</html>

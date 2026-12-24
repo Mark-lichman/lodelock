@@ -32,7 +32,7 @@ The signal names follow *Incorruptible* where the book names a signal. The first
 ## Product shape
 
 - **Registry.** One YAML file per company under `registry/`. Each signal holds a source URL, the date it was checked and a status: `verified`, `claimed` or `stale`. Contributors add companies by pull request. CI rejects any signal without a source.
-- **Page.** A single-file HTML page with inline CSS and JS. It needs no build step and no account. Answers stay in the browser.
+- **Page.** `web/index.html` with inline CSS, plus `web/mission.js`, a plain ES module the tests also load. It needs no build step and no account. Answers stay in the browser.
 - **Worker.** A Cloudflare Worker serves `/api/lodelock/*` and calls the Claude API for matching help and strategy drafts. The page works without the Worker, but it then skips the AI steps.
 - **Fetchers.** Scripts pull filings from SEC EDGAR (the SEC's free public filing database), B Lab listings and state WARN data. They mark old entries `stale`.
 

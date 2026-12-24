@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Mark-lichman/lodelock/schema/mission.schema.json",
+  "title": "Lodelock mission file",
+  "description": "What a job seeker wants from an employer's governance. The mission step writes it, and the match step reads it. See docs/mission-file.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format", "created", "source", "persona", "roles", "own_words", "answers", "weights", "stances", "ownership", "dealbreakers"],
+  "properties": {
+    "format": { "const": "lodelock-mission/1" },
+    "created": { "type": "string", "format": "date" },
+    "source": { "enum": ["sit", "own"], "description": "sit: roles came from the jointlc.org/sit/ map. own: the person wrote their own words." },
+    "persona": { "type": ["string", "null"] },
+    "roles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "buyer", "problem", "offer", "circles"],
+        "properties": {
+          "title": { "type": "string", "minLength": 1 },
+          "buyer": { "type": "string" },
+          "problem": { "type": "string" },
+          "offer": { "type": "string" },
+          "circles": { "type": "array", "items": { "enum": ["love", "good", "needs", "paid"] } }
+        }
+      }
+    },
+    "own_words": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "work": { "type": "string", "description": "The work they want to do." },
+        "people": { "type": "string", "description": "Who they want to serve." },
+        "problem": { "type": "string", "description": "The problem they want to solve." }
+      }
+    },
+    "answers": {
+      "type": "object",
+      "description": "Question id to the option ids picked. See web/mission.js.",
+      "additionalProperties": { "type": "array", "items": { "type": "string" }, "minItems": 1 }
+    },
+    "weights": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "0 ignore, 1 note, 2 matters, 3 matters a lot. One entry per registry signal.",
+      "required": ["legal_purpose", "b_corp", "ownership", "mission_guardian", "founder_control", "governance_fortress", "mission_drive", "market_pressure", "layoffs", "capital_allocation", "customer_outcomes", "director_oath"],
+      "properties": {
+        "legal_purpose": { "$ref": "#/$defs/weight" },
+        "b_corp": { "$ref": "#/$defs/weight" },
+        "ownership": { "$ref": "#/$defs/weight" },
+        "mission_guardian": { "$ref": "#/$defs/weight" },
+        "founder_control": { "$ref": "#/$defs/weight" },
+        "governance_fortress": { "$ref": "#/$defs/weight" },
+        "mission_drive": { "$ref": "#/$defs/weight" },
+        "market_pressure": { "$ref": "#/$defs/weight" },
+        "layoffs": { "$ref": "#/$defs/weight" },
+        "capital_allocation": { "$ref": "#/$defs/weight" },
+        "customer_outcomes": { "$ref": "#/$defs/weight" },
+        "director_oath": { "$ref": "#/$defs/weight" }
+      }
+    },
+    "stances": {
+      "type": "object",
+      "description": "Which way a signal should point, for the signals where direction matters.",
+      "additionalProperties": { "type": "string" }
+    },
+    "ownership": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["prefer", "avoid"],
+      "properties": {
+        "prefer": { "type": "array", "items": { "enum": ["foundation", "employees", "cooperative", "founders", "family", "public", "venture"] } },
+        "avoid": { "type": "array", "items": { "enum": ["foundation", "employees", "cooperative", "founders", "family", "public", "venture"] } }
+      }
+    },
+    "dealbreakers": {
+      "type": "array",
+      "items": { "enum": ["big_layoff_3y", "regulator_penalty_3y", "activist_on_board", "too_little_public"] }
+    }
+  },
+  "$defs": {
+    "weight": { "type": "integer", "minimum": 0, "maximum": 3 }
+  }
+}
