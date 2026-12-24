@@ -42,5 +42,6 @@ These are the first companies for the registry. Phase 1 adds a company file for 
 | Etsy | Dropped its B Corp status in 2017, useful as a contrast |
 | OpenAI | Nonprofit control of a for-profit company, contested |
 | Ben & Jerry's | Independent board inside a parent company, contested |
+| Signal | Messaging app run by the nonprofit Signal Technology Foundation |
 
-That is 29 companies. Phase 1 targets 30, so one place stays open for a contributor's pick.
+That is 30 companies, the phase 1 target.

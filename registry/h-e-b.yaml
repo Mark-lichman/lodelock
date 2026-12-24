@@ -1,0 +1,191 @@
+id: h-e-b
+name: H-E-B
+country: US
+headquarters: San Antonio, TX
+founded: 1905
+founders: [Florence Butt]
+website: https://www.heb.com
+mission_statement:
+  text: >-
+    To hire the best people, offer the best service, provide the best products at budget sensitive
+    prices, and operate our business in a way that reflects our deeply ingrained value system.
+  sources:
+    - url: https://newsroom.heb.com/h%e2%80%91e%e2%80%91b-to-grant-stock-to-55000-employees/
+      title: H‑E‑B to Grant Stock to 55,000 Employees
+      publisher: H-E-B
+      published: 2015-11-02
+      accessed: 2026-12-24
+      kind: company
+      quote: We are anchored in our mission to hire the best people, offer the best service, provide the best products at budget sensitive prices, and operate our business in a way that reflects our deeply ingrained value system.
+in_incorruptible:
+  named: true
+  role: >-
+    The book's main example of the invisible leader and the culture bank. A summary retells a
+    winter storm when a store let customers leave with groceries unpaid, and says H-E-B held egg
+    prices during the egg price spike.
+  sources:
+    - url: https://arkaro.com/eric-ries-incorruptible-summary/
+      title: Eric Ries Incorruptible
+      publisher: Arkaro
+      accessed: 2026-12-24
+      kind: secondary
+      quote: During the eggflation episode — when egg prices spiked sharply across the US — H-E-B simply refused to raise its prices.
+last_reviewed: 2026-12-24
+signals:
+  legal_purpose:
+    value: not found
+    status: unknown
+    searched:
+      - H-E-B newsroom releases from 2015 and 2025
+      - Web search for H-E-B legal structure
+    open_questions:
+      - Find the Texas Secretary of State filings for the H-E-B entities (H-E-B, LP and H-E-B Grocery Company, LP appear in regulator records).
+  b_corp:
+    value: not found
+    status: unknown
+    searched:
+      - B Lab company pages for the slugs h-e-b, heb and h-e-b-grocery-company (all 404)
+  ownership:
+    value: family-owned, with an employee stock plan
+    status: verified
+    summary: >-
+      The Butt family founded and owns H-E-B. In 2015 the company started a Partner Stock Plan and
+      said employees would own about 15% of the company over time. No current ownership split is
+      public.
+    sources:
+      - url: https://newsroom.heb.com/h%e2%80%91e%e2%80%91b-to-grant-stock-to-55000-employees/
+        title: H‑E‑B to Grant Stock to 55,000 Employees
+        publisher: H-E-B
+        published: 2015-11-02
+        accessed: 2026-12-24
+        kind: company
+        quote: H‑E‑B anticipates that employees, known as Partners, will own approximately 15 percent of the company over time.
+    open_questions:
+      - What share do employees hold today through the Partner Stock Plan? Check Form 5500 filings for the plan.
+  mission_guardian:
+    value: not found
+    status: unknown
+    summary: >-
+      A 2025 release names a Board Oversight and Advisory Committee. Its powers are not described.
+    sources:
+      - url: https://newsroom.heb.com/h-e-b-announces-roxanne-orsak-as-new-president-building-on-craig-boyans-long-standing-leadership/
+        title: H-E-B announces Roxanne Orsak as new President, building on Craig Boyan’s long-standing leadership
+        publisher: H-E-B
+        published: 2025-09-30
+        accessed: 2026-12-24
+        kind: company
+    searched:
+      - H-E-B newsroom releases from 2015 and 2025
+      - Summaries of Incorruptible
+    open_questions:
+      - What does the Board Oversight and Advisory Committee do, and who sits on it?
+  founder_control:
+    value: founding family leads the company
+    status: verified
+    summary: >-
+      Charles Butt, grandson of the founder, is chairman. Howard Butt III is CEO. Roxanne Orsak
+      became president and COO in January 2026, reporting to him.
+    sources:
+      - url: https://newsroom.heb.com/h-e-b-announces-roxanne-orsak-as-new-president-building-on-craig-boyans-long-standing-leadership/
+        title: H-E-B announces Roxanne Orsak as new President, building on Craig Boyan’s long-standing leadership
+        publisher: H-E-B
+        published: 2025-09-30
+        accessed: 2026-12-24
+        kind: company
+        quote: In Orsak’s new role as President and COO, she will report to CEO Howard Butt III.
+      - url: https://newsroom.heb.com/h%e2%80%91e%e2%80%91b-to-grant-stock-to-55000-employees/
+        title: H‑E‑B to Grant Stock to 55,000 Employees
+        publisher: H-E-B
+        published: 2015-11-02
+        accessed: 2026-12-24
+        kind: company
+        quote: The family will remain the primary owners of the company.
+  governance_fortress:
+    value: not found
+    status: unknown
+    summary: >-
+      As a private family company H-E-B has no public shares to buy. No charter or partnership
+      terms are public.
+    searched:
+      - H-E-B newsroom releases from 2015 and 2025
+      - Web search for H-E-B governance
+  market_pressure:
+    value: private, family-owned
+    status: verified
+    summary: No public listing and no outside investors named. H-E-B calls itself an independent retailer.
+    sources:
+      - url: https://newsroom.heb.com/h-e-b-announces-roxanne-orsak-as-new-president-building-on-craig-boyans-long-standing-leadership/
+        title: H-E-B announces Roxanne Orsak as new President, building on Craig Boyan’s long-standing leadership
+        publisher: H-E-B
+        published: 2025-09-30
+        accessed: 2026-12-24
+        kind: company
+        quote: H-E-B, one of the nation’s leading independent retailers and the largest private employer in Texas
+  layoffs:
+    status: unknown
+    summary: >-
+      No H-E-B layoff since 2008 was found. The 2025 release says H-E-B employs over 175,000
+      Partners. No no-layoff policy was found either.
+    events: []
+    searched:
+      - Web search for H-E-B layoffs and job cuts, 2008 to 2026
+      - Texas Workforce Commission WARN listings 2020 to 2026 (no H-E-B, HEB, Butt Grocery, Central Market or Joe V's rows)
+      - Web search for Favor Delivery layoffs
+    open_questions:
+      - Ask the Texas Workforce Commission for WARN notices before 2020 (warn.list@twc.texas.gov).
+      - Check the Mexico division for job cuts.
+      - Search results mention a 2004 realignment of about 100 headquarters roles (Progressive Grocer, Supermarket News). Those pages were not read, and the event is before 2008.
+  capital_allocation:
+    value: private, gives over 5% of pretax earnings, executive pay not public
+    status: verified
+    summary: >-
+      In 2015 H-E-B said it gives over 5% of pretax earnings each year to nonprofits. Yearly
+      contributions to the employee stock plan depend on company performance. No dividend, buyback
+      or executive pay figures are public.
+    sources:
+      - url: https://newsroom.heb.com/h%e2%80%91e%e2%80%91b-to-grant-stock-to-55000-employees/
+        title: H‑E‑B to Grant Stock to 55,000 Employees
+        publisher: H-E-B
+        published: 2015-11-02
+        accessed: 2026-12-24
+        kind: company
+        quote: Going forward, yearly contributions to the stock plan will be made based on company performance.
+    open_questions:
+      - Is the 5% giving figure still current?
+  customer_outcomes:
+    value: ACSI 83, two 2014 pharmacy settlements
+    status: claimed
+    summary: >-
+      H-E-B scored 82 in 2025 and 83 in 2026 in the ACSI supermarket study. In March 2014 H-E-B
+      agreed to pay Texas $12 million to settle claims that it submitted inflated prices on Medicaid
+      prescription claims. In August 2014 it paid $262,500 to settle alleged Controlled Substances
+      Act violations, without admitting liability. Violation Tracker lists 39 penalty records since
+      2000 totaling $847,545, mostly OSHA workplace safety penalties.
+    sources:
+      - url: https://theacsi.com/industries/retail/supermarkets/
+        title: Supermarkets, satisfaction benchmarks by company
+        publisher: American Customer Satisfaction Index
+        accessed: 2026-12-24
+        kind: secondary
+      - url: https://natlawreview.com/article/texas-grocery-chain-pays-12-million-settlement-medicaid-fraud-case
+        title: Texas Grocery Chain Pays $12 Million In Settlement Of Medicaid Fraud Case
+        publisher: The National Law Review
+        published: 2014-03-21
+        accessed: 2026-12-24
+        kind: secondary
+        quote: submitting inflated prices on claims for thousands of drug prescriptions it filled through its in-house pharmacy.
+      - url: https://navasotanews.com/?p=85804
+        title: B/CS Stores Not Involved in Federal Lawsuit Settlement Against CVS and H-E-B
+        publisher: Navasota Examiner
+        published: 2014-09-05
+        accessed: 2026-12-24
+        kind: secondary
+        quote: The settlements were finalized without an admission of liability and without commencement of litigation.
+      - url: https://violationtracker.goodjobsfirst.org/parent/h-e-b-grocery
+        title: H-E-B Grocery, Violation Tracker parent company summary
+        publisher: Good Jobs First
+        accessed: 2026-12-24
+        kind: secondary
+    open_questions:
+      - Find the Texas Attorney General and U.S. Attorney releases for the 2014 settlements.
+      - Add FDA recalls of H-E-B brand products.

@@ -1,0 +1,226 @@
+id: cloudflare
+name: Cloudflare
+legal_name: Cloudflare, Inc.
+country: US
+headquarters: San Francisco, CA
+founders: [Matthew Prince, Michelle Zatlyn]
+website: https://www.cloudflare.com
+mission_statement:
+  text: Cloudflare's mission is to help build a better Internet.
+  sources:
+    - url: https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm
+      title: Cloudflare, Inc. Form 10-K for fiscal year 2025
+      publisher: U.S. Securities and Exchange Commission
+      published: 2026-02-26
+      accessed: 2026-12-24
+      kind: primary
+      quote: Cloudflare's mission is to help build a better Internet.
+in_incorruptible:
+  named: true
+  role: >-
+    A tech example. A summary of Ries's podcast says Cloudflare's mission to build a better
+    internet led it to give away SSL encryption for free.
+  sources:
+    - url: https://news.ycombinator.com/item?id=48477135
+      title: I'm Eric Ries, author of "The Lean Startup" and new book "Incorruptible" - AMA
+      publisher: Hacker News
+      accessed: 2026-12-24
+      kind: secondary
+      quote: You'll find a few tech stories in there, for example Anthropic, GitLab and Cloudflare.
+    - url: https://bulletpointpodcast.com/lennyspodcast/how-anthropic-costco-and-patagonia-all-build-incorruptible-companies-eric-ries/
+      title: How Anthropic, Costco, and Patagonia all build incorruptible companies, Eric Ries summary
+      publisher: BulletPoint Podcast
+      accessed: 2026-12-24
+      kind: secondary
+      quote: which led them to give away SSL encryption for free, ultimately growing their top of funnel by an order of magnitude
+last_reviewed: 2026-12-24
+signals:
+  founder_control:
+    value: founders hold about half the votes through 10-vote shares
+    status: verified
+    summary: >-
+      Class B shares carry 10 votes, Class A one. On 2026-04-30 Matthew Prince held 39.0% and
+      Michelle Zatlyn 13.4% of the total votes, and all directors and officers 52.4%. The 10-Q says
+      the two co-founders held about 48.9% on 2026-09-30. Prince is CEO and Zatlyn is President.
+      In June 2026 stockholders approved charter changes for a plan in which the founders would swap
+      Class B shares for a new Series FF preferred stock with nine votes per share and the company
+      would add a nonvoting Class C stock. On 2026-10-16 the Delaware Court of Chancery
+      preliminarily enjoined the plan. An interlocutory appeal was pending as of 2026-11-05.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1477333/000119312526263809/d160227ddef14a.htm
+        title: Cloudflare, Inc. definitive proxy statement, 2026 annual meeting
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-06-09
+        accessed: 2026-12-24
+        kind: primary
+        quote: At the time of the presentation, the Co-Founders held approximately 51% of our outstanding voting power
+      - url: https://www.sec.gov/Archives/edgar/data/1477333/000147733326000044/cloud-20260630.htm
+        title: Cloudflare, Inc. Form 8-K/A, results of the 2026 annual meeting
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-07-01
+        accessed: 2026-12-24
+        kind: primary
+      - url: https://www.sec.gov/Archives/edgar/data/1477333/000147733326000061/cloud-20260930.htm
+        title: Cloudflare, Inc. Form 10-Q for the quarter ended 2026-09-30
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-11-05
+        accessed: 2026-12-24
+        kind: primary
+        quote: with Matthew Prince and Michelle Zatlyn (our co-founders) together holding approximately 48.9% of the voting power of our capital stock
+    open_questions:
+      - Did the Delaware Supreme Court accept the appeal, and will the Series FF exchange take effect?
+      - The proxy says the current Class B shares convert when the founders hold less than 25% of their IPO Class B shares, which the special committee thought could happen as early as 2034. Confirm against the charter.
+  governance_fortress:
+    value: classified board, two-thirds vote to amend key charter terms
+    status: verified
+    summary: >-
+      The board has three classes with staggered three-year terms. Stockholders cannot act by
+      written consent. Amending the anti-takeover terms of the charter or bylaws needs two-thirds
+      of the voting power. The dual-class shares add founder control on top.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1477333/000119312526263809/d160227ddef14a.htm
+        title: Cloudflare, Inc. definitive proxy statement, 2026 annual meeting
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-06-09
+        accessed: 2026-12-24
+        kind: primary
+        quote: Our Board of Directors is divided into three classes with staggered three-year terms.
+      - url: https://www.sec.gov/Archives/edgar/data/1477333/000147733326000061/cloud-20260930.htm
+        title: Cloudflare, Inc. Form 10-Q for the quarter ended 2026-09-30
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-11-05
+        accessed: 2026-12-24
+        kind: primary
+        quote: our stockholders will only be able to take action at a meeting of stockholders and not by written consent
+  market_pressure:
+    value: public on NYSE, gives quarterly guidance
+    status: verified
+    summary: >-
+      Class A shares trade on the New York Stock Exchange as NET. Each quarter the earnings release
+      gives a financial outlook for the next quarter and the full year. Founder voting control
+      limits what outside investors can force.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm
+        title: Cloudflare, Inc. Form 10-K for fiscal year 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-02-26
+        accessed: 2026-12-24
+        kind: primary
+      - url: https://www.sec.gov/Archives/edgar/data/1477333/000147733326000060/q326exhibit991.htm
+        title: Cloudflare third quarter 2026 financial results, press release
+        publisher: Cloudflare
+        published: 2026-11-05
+        accessed: 2026-12-24
+        kind: company
+        quote: For the fourth quarter of fiscal 2026, we expect
+    open_questions:
+      - In December 2026 Cloudflare signed a CPU compute deal worth about $7.9 billion with one AI company. How much of future revenue will depend on that one customer?
+  layoffs:
+    status: verified
+    summary: >-
+      Two known events. About 40 sales staff were let go in January 2024, which the CEO called a
+      normal quarter. In May 2026 a plan cut about 20% of the workforce, about 1,100 people.
+    events:
+      - date: 2024-01-12
+        count: 40
+        summary: >-
+          The CEO posted that about 40 of more than 1,500 go-to-market staff were fired, framed as
+          performance management. Date is when the press reported it.
+        status: claimed
+        sources:
+          - url: https://thestack.technology/cloudflare-sales-layoffs
+            title: Cloudflare sales executives get sacked, take it badly; CEO weighs in
+            publisher: The Stack
+            published: 2024-01-12
+            accessed: 2026-12-24
+            kind: secondary
+            quote: We fired ~40 sales people out of over 1,500 in our go to market org. That's a normal quarter.
+      - date: 2026-05-07
+        count: 1100
+        share: 0.2
+        summary: >-
+          A plan to move to an "agentic AI-first operating model". The 10-Q estimates charges of up
+          to $165 million.
+        status: verified
+        sources:
+          - url: https://www.sec.gov/Archives/edgar/data/1477333/000147733326000035/cloud-20260507.htm
+            title: Cloudflare, Inc. Form 8-K/A, Item 2.05
+            publisher: U.S. Securities and Exchange Commission
+            published: 2026-05-07
+            accessed: 2026-12-24
+            kind: primary
+            quote: the Company expects to reduce its current workforce by approximately 20%
+          - url: https://www.sec.gov/Archives/edgar/data/1477333/000147733326000035/q126exhibit991.htm
+            title: Cloudflare first quarter 2026 financial results, press release
+            publisher: Cloudflare
+            published: 2026-05-07
+            accessed: 2026-12-24
+            kind: company
+            quote: we expect to reduce our current workforce by approximately 1,100 people
+          - url: https://blog.cloudflare.com/building-for-the-future/
+            title: Building For The Future
+            publisher: Cloudflare
+            published: 2026-05-07
+            accessed: 2026-12-24
+            kind: company
+    searched:
+      - SEC EDGAR 8-K filings with Item 2.05, 2020 to 2026
+      - Cloudflare 10-K and 10-Q restructuring notes
+      - Web search for Cloudflare layoffs
+    open_questions:
+      - Check California WARN notices for the 2026 cuts.
+  capital_allocation:
+    value: no buyback found, CEO pay mostly stock
+    status: verified
+    summary: >-
+      The 2025 10-K describes no share repurchase program. CEO Matthew Prince's 2025 pay totaled
+      $60,551,052, of which $58,251,101 was a stock award. His 2024 total was $2,081,094. In June
+      2026 holders of about 139.6 million votes voted against the advisory pay resolution and about
+      445.9 million voted for it.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1477333/000119312526263809/d160227ddef14a.htm
+        title: Cloudflare, Inc. definitive proxy statement, 2026 annual meeting
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-06-09
+        accessed: 2026-12-24
+        kind: primary
+      - url: https://www.sec.gov/Archives/edgar/data/1477333/000147733326000044/cloud-20260630.htm
+        title: Cloudflare, Inc. Form 8-K/A, results of the 2026 annual meeting
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-07-01
+        accessed: 2026-12-24
+        kind: primary
+    open_questions:
+      - What performance terms govern the 2025 CEO stock award?
+  customer_outcomes:
+    value: no SEC or FTC action found, one OFAC review closed without penalty
+    status: verified
+    summary: >-
+      Cloudflare made a voluntary self-disclosure to OFAC and the Bureau of Industry and Security
+      about possible sanctions and export violations. On 2026-04-09 OFAC closed its review without
+      penalties. The 10-Q describes copyright and patent lawsuits tied to customer content.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1477333/000147733326000061/cloud-20260930.htm
+        title: Cloudflare, Inc. Form 10-Q for the quarter ended 2026-09-30
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-11-05
+        accessed: 2026-12-24
+        kind: primary
+        quote: OFAC was closing its review without penalties or further action
+    searched:
+      - Web search for Cloudflare with FTC, SEC, enforcement and settlement
+      - Cloudflare 10-K and 10-Q legal proceedings sections
+    open_questions:
+      - Has BIS closed its review?
+      - A search result mentions a 14 million euro fine from Italian regulators over Piracy Shield, which Cloudflare is appealing. Read a primary source before adding it.
+  legal_purpose:
+    value: not found
+    status: unknown
+    searched:
+      - Cloudflare 2025 10-K and 2026 proxy statement, which describe a Delaware corporation and no public benefit purpose
+  b_corp:
+    value: not found
+    status: unknown
+    searched:
+      - Web search for Cloudflare with B Corp and B Lab
+      - The B Lab directory search page did not return results to an automated read

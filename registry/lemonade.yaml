@@ -1,0 +1,221 @@
+id: lemonade
+name: Lemonade
+legal_name: Lemonade, Inc.
+country: US
+headquarters: New York, NY
+founded: 2015
+founders: [Daniel Schreiber, Shai Wininger]
+website: https://www.lemonade.com
+last_reviewed: 2026-12-24
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    status: verified
+    summary: >-
+      A Delaware public benefit corporation since its founding in 2015. Its charter names one
+      public benefit, insurance products where charitable giving is a core feature. Delaware law
+      requires a two-thirds vote to merge with a company without the same public benefit terms.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1691421/000169142126000016/lmnd-20251231.htm
+        title: Lemonade, Inc. Form 10-K for 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-02-25
+        accessed: 2026-12-24
+        kind: primary
+        quote: Lemonade, Inc. is a public benefit corporation organized under Delaware law on June 17, 2015.
+      - url: https://www.sec.gov/Archives/edgar/data/1691421/000104746920003416/a2241721zs-1.htm
+        title: Lemonade, Inc. Form S-1
+        publisher: U.S. Securities and Exchange Commission
+        published: 2020-06-08
+        accessed: 2026-12-24
+        kind: primary
+        quote: >-
+          Our public benefit, as provided in our certificate of incorporation, is to harness novel
+          business models, technologies and private-nonprofit partnerships to deliver insurance
+          products where charitable giving is a core feature, for the benefit of communities and
+          their common causes.
+    open_questions:
+      - Confirm the public benefit clause is unchanged in the current certificate of incorporation.
+  b_corp:
+    value: certified B Corp
+    status: verified
+    summary: >-
+      Certified since August 2016. The current overall B Impact score is 84.2. Earlier scores were
+      84.2 (2016) and 83.2 (2020).
+    sources:
+      - url: https://www.bcorporation.net/en-us/find-a-b-corp/company/lemonade-inc/
+        title: Lemonade, Inc., Certified B Corporation
+        publisher: B Lab
+        accessed: 2026-12-24
+        kind: primary
+        quote: Based on the B Impact assessment, Lemonade, Inc. earned an overall score of 84.2.
+    open_questions:
+      - The directory page does not show the year of the current score. Check when it was last recertified.
+  ownership:
+    value: public company, one share class
+    status: verified
+    summary: >-
+      Common stock trades on the NYSE. As of 2026-04-09 the largest holders were JP Morgan Chase
+      (5.8%), co-founder Shai Wininger (5.4%) and BlackRock (5.3%). Directors and officers held
+      12.2% together.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1691421/000169142126000024/lmnd-20260422.htm
+        title: Lemonade, Inc. 2026 proxy statement
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-04-22
+        accessed: 2026-12-24
+        kind: primary
+        quote: We have based our calculation of the percentage of beneficial ownership on 76,818,039 shares of our common stock outstanding as of April 9, 2026.
+  founder_control:
+    value: founders lead, no voting control
+    status: verified
+    summary: >-
+      Co-founders Daniel Schreiber (CEO) and Shai Wininger (President) run the company. They held
+      3.0% and 5.4% of the common stock in April 2026. There is one class of common stock.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1691421/000169142126000016/lmnd-20251231.htm
+        title: Lemonade, Inc. Form 10-K for 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-02-25
+        accessed: 2026-12-24
+        kind: primary
+        quote: Our success depends upon the continued service of our co-founders, Daniel Schreiber and Shai Wininger
+      - url: https://www.sec.gov/Archives/edgar/data/1691421/000169142126000024/lmnd-20260422.htm
+        title: Lemonade, Inc. 2026 proxy statement
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-04-22
+        accessed: 2026-12-24
+        kind: primary
+  governance_fortress:
+    value: classified board, PBC merger vote, insurance law
+    status: verified
+    summary: >-
+      The board has three classes with staggered terms, and directors can be removed only for
+      cause. Stockholders need two thirds of the votes to amend the bylaws and cannot act by
+      written consent. A merger with a non-PBC needs a two-thirds vote, and state insurance
+      regulators must approve any change of control of the insurance subsidiaries.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1691421/000169142126000016/lmnd-20251231.htm
+        title: Lemonade, Inc. Form 10-K for 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-02-25
+        accessed: 2026-12-24
+        kind: primary
+        quote: >-
+          our board of directors is classified into three classes of directors with staggered
+          three-year terms and directors are only able to be removed from office for cause
+  market_pressure:
+    value: public, NYSE-listed
+    status: verified
+    summary: >-
+      Lemonade filed its S-1 in 2020, its common stock trades on the NYSE, and it reports
+      quarterly. Its 10-K says PBC status makes it a less
+      attractive target for activist investors.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1691421/000169142126000016/lmnd-20251231.htm
+        title: Lemonade, Inc. Form 10-K for 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-02-25
+        accessed: 2026-12-24
+        kind: primary
+        quote: Our PBC status makes us a less attractive target for acquisitions and activist investors.
+  layoffs:
+    status: claimed
+    summary: >-
+      Two known cuts since 2020, both reported by press. No 8-K with Item 2.05 was found. Lemonade
+      had 1,282 employees at the end of 2025.
+    events:
+      - date: 2022-07-29
+        count: 60
+        summary: >-
+          After closing the Metromile acquisition, Lemonade laid off about 60 Metromile employees,
+          about 20% of that team. A spokesperson said about 80% of the Metromile team was offered a
+          role at Lemonade.
+        status: claimed
+        sources:
+          - url: https://techcrunch.com/2022/07/29/lemonade-closes-on-acquisition-of-insurtech-metromile-promptly-lays-off-about-20-of-its-staff
+            title: Lemonade closes on acquisition of insurtech Metromile, promptly lays off about 20% of its staff
+            publisher: TechCrunch
+            published: 2022-07-29
+            accessed: 2026-12-24
+            kind: secondary
+      - date: 2023-05-16
+        count: 40
+        share: 0.03
+        summary: >-
+          Globes reported a 3% cut of the worldwide workforce, about 40 people. The company said it
+          would part with some redundant roles and some underperformers.
+        status: claimed
+        sources:
+          - url: https://en.globes.co.il/en/article-lemonade-to-lay-off-3-of-employees-1001446585
+            title: Lemonade to lay off 3% of employees
+            publisher: Globes
+            published: 2023-05-16
+            accessed: 2026-12-24
+            kind: secondary
+    searched:
+      - Web search for Lemonade layoffs
+      - Lemonade 8-K filings 2020 to 2026 (no Item 2.05 filing found)
+    open_questions:
+      - Coverager's "More layoffs at Lemonade" refused automated reads. Read it for any further cuts.
+      - Check the New York WARN notice list.
+  capital_allocation:
+    value: no buyback found, CEO pay ratio 57 to 1, yearly Giveback
+    status: verified
+    summary: >-
+      CEO Daniel Schreiber's 2025 total pay was $6,076,514 against median employee pay of
+      $107,528, a ratio of about 57 to 1. Each year Lemonade donates part of its money to causes its
+      customers pick (the Giveback); the board sets the amount. No share repurchase program was
+      found in the 2025 10-K.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1691421/000169142126000024/lmnd-20260422.htm
+        title: Lemonade, Inc. 2026 proxy statement
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-04-22
+        accessed: 2026-12-24
+        kind: primary
+        quote: >-
+          for 2025, the ratio of the annual total compensation of our Chief Executive Officer to the
+          median of the annual total compensation of our other employees was approximately 57 to 1
+      - url: https://www.sec.gov/Archives/edgar/data/1691421/000169142126000016/lmnd-20251231.htm
+        title: Lemonade, Inc. Form 10-K for 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-02-25
+        accessed: 2026-12-24
+        kind: primary
+        quote: Giveback is a distinctive Lemonade policy to which the Company continues to have a deep commitment.
+    open_questions:
+      - How large was the Giveback in each year since 2020?
+  customer_outcomes:
+    value: three state insurance penalties found
+    status: verified
+    summary: >-
+      Connecticut fined Lemonade Insurance Company $210,000 on 2022-03-08 over unlicensed claims
+      work and claim errors and delays. Texas set a $200,000 penalty on 2023-02-01 after a market
+      conduct exam. Pennsylvania ordered a $70,000 payment on 2025-05-22 after a market conduct
+      exam.
+    sources:
+      - url: https://portal.ct.gov/cid/-/media/cid/1_stipulation/lemonade-insurance-company-2022-03-08.pdf
+        title: Stipulation and Consent Order, Lemonade Insurance Company
+        publisher: Connecticut Insurance Department
+        published: 2022-03-08
+        accessed: 2026-12-24
+        kind: primary
+      - url: https://Www.Tdi.Texas.Gov/commissioner/disciplinary-orders/documents/20237771.pdf
+        title: Official Order No. 2023-7771, Lemonade Insurance Company
+        publisher: Texas Department of Insurance
+        published: 2023-02-01
+        accessed: 2026-12-24
+        kind: primary
+        quote: Lemonade has agreed to an administrative penalty of $200,000.
+      - url: https://www.pa.gov/content/dam/copapwp-pagov/en/insurance/documents/regulations/regulatory-actions/lemonade-insurance-market-conduct-05-2025.pdf
+        title: Consent Order, Docket No. MC25-05-001, Lemonade Insurance Company
+        publisher: Pennsylvania Insurance Department
+        published: 2025-05-22
+        accessed: 2026-12-24
+        kind: primary
+        quote: Respondent shall pay Seventy Thousand Dollars ($70,000.00) in settlement of all violations contained in the Report.
+    open_questions:
+      - The Connecticut order is a scanned image, so its text was read through rough OCR. A person should confirm the $210,000 figure.
+      - A 2024 Texas order on a rating error was found in search but not read.
+      - Add complaint ratios from the NAIC consumer information database.

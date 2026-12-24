@@ -1,0 +1,266 @@
+id: anthropic
+name: Anthropic
+legal_name: Anthropic, PBC
+country: US
+headquarters: San Francisco, CA
+founded: 2021
+founders: [Dario Amodei, Daniela Amodei, Tom Brown, Jack Clark, Jared Kaplan, Sam McCandlish, Christopher Olah]
+website: https://www.anthropic.com
+mission_statement:
+  text: Our mission is the responsible development and maintenance of advanced AI for the long-term benefit of humanity.
+  sources:
+    - url: https://www.anthropic.com/company
+      title: Company
+      publisher: Anthropic
+      accessed: 2026-12-24
+      kind: company
+      quote: Our mission is the responsible development and maintenance of advanced AI for the long-term benefit of humanity.
+in_incorruptible:
+  named: true
+  role: >-
+    Reviews and a podcast summary say the book uses Anthropic as an example of a public benefit
+    corporation whose board is shaped by outside trustees. Ries says on Hacker News that he advised
+    companies on governance, including Anthropic.
+  sources:
+    - url: https://www.hardproblems.com/articles/incorruptible-eric-ries
+      title: Incorruptible by Eric Ries, A Book Review
+      publisher: Hard Problems
+      accessed: 2026-12-24
+      kind: secondary
+      quote: Eric also tells the stories of companies like Grundfos, IKEA, Bosch, Zeiss, Rolex, Patagonia, and Anthropic.
+    - url: https://bulletpointpodcast.com/lennyspodcast/how-anthropic-costco-and-patagonia-all-build-incorruptible-companies-eric-ries/
+      title: How Anthropic, Costco and Patagonia all build incorruptible companies, Eric Ries
+      publisher: BulletPoint Podcast
+      accessed: 2026-12-24
+      kind: secondary
+      quote: Directors on Anthropic's for-profit board are appointed by and accountable to outside trustees
+    - url: https://news.ycombinator.com/item?id=48477135
+      title: Hacker News thread with Eric Ries
+      publisher: Hacker News
+      accessed: 2026-12-24
+      kind: secondary
+last_reviewed: 2026-12-24
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    status: verified
+    summary: >-
+      Anthropic, PBC is a Delaware public benefit corporation. Its charter names a specific public
+      benefit purpose, and the board must balance it with stockholder interests and the interests of
+      people affected by the company.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+        title: Anthropic, PBC prospectus (Form 424B4)
+        publisher: U.S. Securities and Exchange Commission (EDGAR)
+        published: 2026-11-19
+        accessed: 2026-12-24
+        kind: primary
+        quote: "the specific public benefit purpose identified in our amended and restated certificate of incorporation: the responsible development and maintenance of advanced AI for the long-term benefit of humanity"
+      - url: https://www.anthropic.com/news/the-long-term-benefit-trust
+        title: The Long-Term Benefit Trust
+        publisher: Anthropic
+        published: 2023-09-19
+        accessed: 2026-12-24
+        kind: company
+        quote: Anthropic is a Delaware Public Benefit Corporation, or PBC.
+  b_corp:
+    value: not found
+    status: unknown
+    summary: No B Lab directory listing for Anthropic was found. A public benefit corporation is a legal form and is not the same as B Corp certification.
+    searched:
+      - Web search of bcorporation.net for Anthropic
+  ownership:
+    value: public company since 2026, Amazon and Google hold large non-voting stakes
+    status: verified
+    summary: >-
+      Shares began trading on Nasdaq in November 2026 after an IPO at $83 per share. Per the
+      prospectus, Amazon and Google hold 14.6% and 13.4% of outstanding capital stock, as Class N
+      shares that have no votes. A company subsidiary, the Anthropic Public Benefit Fund, received
+      shares equal to about 5% of fully diluted shares at the IPO.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+        title: Anthropic, PBC prospectus (Form 424B4)
+        publisher: U.S. Securities and Exchange Commission (EDGAR)
+        published: 2026-11-19
+        accessed: 2026-12-24
+        kind: primary
+        quote: representing 34.4% and 31.5% of our outstanding Class N common stock, respectively, and 14.6% and 13.4% of our outstanding capital stock, respectively
+    open_questions:
+      - The prospectus was searched by keyword, not read end to end. Confirm the post-IPO holder table in full.
+  mission_guardian:
+    value: Long-Term Benefit Trust elects a board majority
+    status: verified
+    summary: >-
+      The Long-Term Benefit Trust, a Delaware noncharitable purpose trust, holds all Class T shares.
+      Those shares let it elect and remove the Class T directors, who are a majority of the board.
+      Class T shares have no economic rights. Anthropic said in April 2026 that Trust-appointed
+      directors became a board majority. In October 2026 the company listed four trustees, Neil
+      Buddy Shah (chair), Richard Fontaine, Ben Bernanke and Christopher Stubbs.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+        title: Anthropic, PBC prospectus (Form 424B4)
+        publisher: U.S. Securities and Exchange Commission (EDGAR)
+        published: 2026-11-19
+        accessed: 2026-12-24
+        kind: primary
+        quote: the LTBT generally has the authority to elect and remove the Class T directors, who together will constitute a majority of the authorized members of our board of directors
+      - url: https://www.anthropic.com/news/narasimhan-board
+        title: Vas Narasimhan appointed to Anthropic's Board of Directors
+        publisher: Anthropic
+        published: 2026-04-14
+        accessed: 2026-12-24
+        kind: company
+        quote: With Narasimhan's appointment, Trust-appointed directors now make up a majority of the Board.
+      - url: https://anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust
+        title: Christopher Stubbs joins the Long-Term Benefit Trust
+        publisher: Anthropic
+        published: 2026-10-21
+        accessed: 2026-12-24
+        kind: company
+        quote: Trustees are independent of the company's management and investors.
+      - url: https://www.anthropic.com/news/the-long-term-benefit-trust
+        title: The Long-Term Benefit Trust
+        publisher: Anthropic
+        published: 2023-09-19
+        accessed: 2026-12-24
+        kind: company
+    open_questions:
+      - The 2023 announcement describes five trustees, and the October 2026 page lists four. Is a seat vacant?
+      - The 2023 announcement says sufficiently large stockholder supermajorities can change the Trust without the trustees' consent. What are the thresholds now that the company is public?
+      - The Founder LLC also holds 50.1% of the general vote and elects the directors who are not Class T directors. How do the Trust and the Founder LLC split power in a conflict?
+  founder_control:
+    value: founders hold voting control and lead the company
+    status: verified
+    summary: >-
+      A single Class F share, held by an LLC of the seven co-founders, carries 50.1% of the votes on
+      matters put to stockholders, including the election of directors other than Class T directors.
+      With their own shares the co-founders hold about 61.1% of the general vote. Dario Amodei is CEO
+      and Daniela Amodei is President and board chair.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+        title: Anthropic, PBC prospectus (Form 424B4)
+        publisher: U.S. Securities and Exchange Commission (EDGAR)
+        published: 2026-11-19
+        accessed: 2026-12-24
+        kind: primary
+        quote: will be entitled to an aggregate number of votes that equals 50.1% of the total voting power of our outstanding shares of capital stock with respect to matters submitted to stockholders generally
+    open_questions:
+      - When does the Class F Sunset Time occur, and can the co-founders end it early?
+  governance_fortress:
+    value: multi-class stock and PBC duties deter a hostile sale
+    status: verified
+    summary: >-
+      The prospectus says the multi-class structure lets the Trust and the Founder LLC elect the whole
+      board, and the Founder LLC decides stockholder votes, including on a sale. The company is a
+      Nasdaq controlled company. The prospectus also says PBC status makes an unsolicited takeover
+      harder.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+        title: Anthropic, PBC prospectus (Form 424B4)
+        publisher: U.S. Securities and Exchange Commission (EDGAR)
+        published: 2026-11-19
+        accessed: 2026-12-24
+        kind: primary
+        quote: as a PBC, we are less vulnerable to an unsolicited takeover effort than a traditional company would be
+  market_pressure:
+    value: listed on Nasdaq, founders and Trust control the votes
+    status: verified
+    summary: >-
+      Class A shares trade on Nasdaq under ANT since 2026-11-19. Before the IPO the company raised
+      $30 billion in a February 2026 Series G at a $380 billion post-money valuation, led by GIC and
+      Coatue. Public holders of Class A shares vote, but the Founder LLC holds 50.1% of the general
+      vote and the Trust elects the board majority.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+        title: Anthropic, PBC prospectus (Form 424B4)
+        publisher: U.S. Securities and Exchange Commission (EDGAR)
+        published: 2026-11-19
+        accessed: 2026-12-24
+        kind: primary
+        quote: because the LTBT, as the sole holder of our Class T common stock, generally has the power to elect a majority of the authorized members of our board of directors
+      - url: https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation
+        title: Anthropic raises $30 billion Series G funding at $380 billion post-money valuation
+        publisher: Anthropic
+        published: 2026-02-12
+        accessed: 2026-12-24
+        kind: company
+      - url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002130357&type=&dateb=&owner=include&count=40
+        title: EDGAR filing index, Anthropic, PBC
+        publisher: U.S. Securities and Exchange Commission (EDGAR)
+        accessed: 2026-12-24
+        kind: primary
+    open_questions:
+      - Does the company give quarterly guidance? No earnings call has been checked yet.
+  layoffs:
+    status: unknown
+    summary: >-
+      No layoff found. The prospectus reports about 5,300 employees as of 2026-09-30 and has no
+      mention of a layoff.
+    searched:
+      - Web search for Anthropic layoffs and job cuts
+      - Keyword search of the 2026-11-19 prospectus for layoff and reduction in force
+    events: []
+    open_questions:
+      - Check California WARN notices for Anthropic, PBC.
+  capital_allocation:
+    value: no dividends, equity set aside for a public benefit fund
+    status: verified
+    summary: >-
+      The company has never paid a dividend and does not plan to. At the IPO it issued shares equal
+      to about 5% of fully diluted shares to the Anthropic Public Benefit Fund, a wholly owned
+      subsidiary, and the board may add up to 2% more each time the share price rises 50% above the
+      last milestone. The co-founders each pledged 80% of their personal equity to philanthropy.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+        title: Anthropic, PBC prospectus (Form 424B4)
+        publisher: U.S. Securities and Exchange Commission (EDGAR)
+        published: 2026-11-19
+        accessed: 2026-12-24
+        kind: primary
+        quote: our co-founders have each pledged to dedicate 80% of their personal equity in Anthropic to philanthropic causes
+    open_questions:
+      - Read the executive compensation section and record what CEO pay rewards.
+      - Is the 80% pledge binding, and who checks it?
+  customer_outcomes:
+    value: federal supply-chain risk designation in litigation, $1.5 billion copyright settlement
+    status: verified
+    summary: >-
+      In February and March 2026 the President directed federal agencies to stop using Anthropic's
+      technology and the Department of War designated it a supply-chain risk. The prospectus ties
+      this to Anthropic's stated position against use for mass domestic surveillance or fully
+      autonomous weapons. On 2026-08-27 the Northern District of California largely granted Anthropic
+      summary judgment. On 2026-09-25 the D.C. Circuit, 2 to 1, upheld the separate Section 4713
+      designation, and Anthropic sought rehearing en banc. Separately, the company booked a $1.5
+      billion settlement in 2025 of Bartz v. Anthropic, an authors' class action over books
+      downloaded from pirate libraries. A judge gave final approval on 2026-07-20.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+        title: Anthropic, PBC prospectus (Form 424B4)
+        publisher: U.S. Securities and Exchange Commission (EDGAR)
+        published: 2026-11-19
+        accessed: 2026-12-24
+        kind: primary
+        quote: On September 25, 2026, in a 2-1 split decision, the D.C. Circuit Court of Appeals denied our petition for review
+      - url: https://www.millerchevalier.com/publication/dc-circuit-upholds-anthropic-supply-chain-risk-designation-takeaways-government
+        title: D.C. Circuit Upholds Anthropic Supply Chain Risk Designation
+        publisher: Miller & Chevalier
+        published: 2026-10-05
+        accessed: 2026-12-24
+        kind: secondary
+      - url: https://thenextweb.com/news/anthropic-1-5-billion-copyright-settlement-approved
+        title: Judge signs off on Anthropic's $1.5bn book piracy settlement
+        publisher: The Next Web
+        published: 2026-07-21
+        accessed: 2026-12-24
+        kind: secondary
+    open_questions:
+      - Has the D.C. Circuit ruled on rehearing en banc, and did the government appeal the August 2026 judgment?
+      - Read the court records directly, Anthropic PBC v. U.S. Department of War, No. 26-cv-01996 (N.D. Cal.), and Bartz v. Anthropic (N.D. Cal.).
+      - Search for regulator privacy findings, such as EU data protection authorities and the FTC.
+      - "Two news pages refused to load: NPR's 2026-03-26 report on the preliminary injunction and Jurist's report on the settlement approval."
+  director_oath:
+    value: not found
+    status: unknown
+    searched:
+      - Anthropic company page, governance section
+      - Keyword search of the 2026-11-19 prospectus

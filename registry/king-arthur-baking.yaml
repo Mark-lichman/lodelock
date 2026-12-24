@@ -1,0 +1,213 @@
+id: king-arthur-baking
+name: King Arthur Baking
+legal_name: King Arthur Baking Company, Inc.
+country: US
+headquarters: Norwich, VT
+founded: 1790
+website: https://www.kingarthurbaking.com
+mission_statement:
+  text: From farms to kitchens, we're on a mission to use the power of baking to restore nature and build a more equitable world.
+  sources:
+    - url: https://www.kingarthurbaking.com/about
+      title: About King Arthur Baking
+      publisher: King Arthur Baking Company
+      accessed: 2026-12-24
+      kind: company
+      quote: From farms to kitchens, we're on a mission to use the power of baking to restore nature and build a more equitable world.
+last_reviewed: 2026-12-24
+signals:
+  legal_purpose:
+    value: Vermont benefit corporation
+    status: verified
+    summary: The company calls itself a Vermont Benefit Corporation. In 2007 it changed its bylaws to reflect a commitment to all stakeholders.
+    sources:
+      - url: https://www.kingarthurbaking.com/about
+        title: About King Arthur Baking
+        publisher: King Arthur Baking Company
+        accessed: 2026-12-24
+        kind: company
+        quote: As a founding B Corp and Vermont Benefit Corporation
+      - url: https://www.kingarthurbaking.com/history
+        title: Our History
+        publisher: King Arthur Baking Company
+        accessed: 2026-12-24
+        kind: company
+        quote: its bylaws to reflect its commitment to all stakeholders
+    open_questions:
+      - Confirm the benefit corporation election and its date in the Vermont Secretary of State business search.
+  b_corp:
+    value: certified B Corp
+    status: verified
+    summary: >-
+      Certified since May 2007, a founding B Corp. Overall B Impact Score 116.4, down from 123.7 in
+      2023. B Lab marks the company as Mission Locked.
+    sources:
+      - url: https://www.bcorporation.net/en-us/find-a-b-corp/company/king-arthur-baking-company/
+        title: King Arthur Baking Company, Certified B Corporation
+        publisher: B Lab
+        accessed: 2026-12-24
+        kind: primary
+        quote: Based on the B Impact assessment, King Arthur Baking Company earned an overall score of 116.4.
+  ownership:
+    value: employee-owned through an ESOP
+    status: verified
+    summary: >-
+      The company says it is 100% employee-owned. Owners Frank and Brinna Sands began selling it
+      to employees in 1996 and the sale was completed in 2004. The King Arthur Employee Stock
+      Ownership Plan was established on 1996-07-01 and covers all employees. The plan held net
+      assets of $288,294,045 at 2025-06-30.
+    sources:
+      - url: https://efast2-filings-public.s3.amazonaws.com/prd/2026/02/12/20260212101911NAL0000073491001.pdf
+        title: Form 5500 for plan year 2024, King Arthur Employee Stock Ownership Plan
+        publisher: U.S. Department of Labor EFAST2
+        published: 2026-02-12
+        accessed: 2026-12-24
+        kind: primary
+        quote: The Plan was established on July 1, 1996, covering all employees of King Arthur Baking Company, Inc.
+      - url: https://www.kingarthurbaking.com/history
+        title: Our History
+        publisher: King Arthur Baking Company
+        accessed: 2026-12-24
+        kind: company
+        quote: The sale was completed in 2004
+      - url: https://www.kingarthurbaking.com/about
+        title: About King Arthur Baking
+        publisher: King Arthur Baking Company
+        accessed: 2026-12-24
+        kind: company
+        quote: 100% Employee-owned
+    open_questions:
+      - The Form 5500 does not state what share of company stock the plan holds. Do any other holders exist?
+  mission_guardian:
+    value: not found
+    status: unknown
+    summary: >-
+      A Board of Trustees oversees the ESOP and votes its shares. Participants direct the vote on
+      their allocated shares for a merger, a sale of substantially all assets or a liquidation.
+      No body with a stated duty to the mission was found.
+    sources:
+      - url: https://efast2-filings-public.s3.amazonaws.com/prd/2026/02/12/20260212101911NAL0000073491001.pdf
+        title: Form 5500 for plan year 2024, King Arthur Employee Stock Ownership Plan
+        publisher: U.S. Department of Labor EFAST2
+        published: 2026-02-12
+        accessed: 2026-12-24
+        kind: primary
+        quote: The Board of Trustees is authorized to vote on all shares of common stock held by the Plan
+    searched:
+      - King Arthur about, history and employee ownership pages
+      - Form 5500 for the King Arthur Employee Stock Ownership Plan
+    open_questions:
+      - Who sits on the ESOP Board of Trustees, and how are they chosen?
+  founder_control:
+    value: no founder control
+    status: verified
+    summary: >-
+      The Sands family sold the company to its employees. Karen Colberg became sole CEO in May 2023.
+    sources:
+      - url: https://www.kingarthurbaking.com/employee-ownership
+        title: Employee Ownership
+        publisher: King Arthur Baking Company
+        accessed: 2026-12-24
+        kind: company
+        quote: Frank and Brinna Sands sold King Arthur to the employees, believing those who work in a company should be its natural stewards.
+      - url: https://www.kingarthurbaking.com/newsroom/2023/05/06/king-arthur-baking-company-announces-ceo-transition
+        title: King Arthur Baking Company Announces CEO Transition
+        publisher: King Arthur Baking Company
+        published: 2023-05-05
+        accessed: 2026-12-24
+        kind: company
+  governance_fortress:
+    value: sale needs employee direction of ESOP shares
+    status: verified
+    summary: >-
+      The stock is not traded. For a merger or a sale of substantially all assets, each participant
+      directs the vote on the shares in their account.
+    sources:
+      - url: https://efast2-filings-public.s3.amazonaws.com/prd/2026/02/12/20260212101911NAL0000073491001.pdf
+        title: Form 5500 for plan year 2024, King Arthur Employee Stock Ownership Plan
+        publisher: U.S. Department of Labor EFAST2
+        published: 2026-02-12
+        accessed: 2026-12-24
+        kind: primary
+        quote: each participant is entitled to direct the Plan in relation to the shares of common stock allocated in their account with respect to any corporate matter such as a merger or consolidation
+    open_questions:
+      - The charter and bylaws are not public. Do they add any sale restriction?
+  market_pressure:
+    value: private, employee-owned
+    status: verified
+    summary: >-
+      Not listed. The company must buy back shares that departing employees receive, because the
+      shares are not publicly traded.
+    sources:
+      - url: https://efast2-filings-public.s3.amazonaws.com/prd/2026/02/12/20260212101911NAL0000073491001.pdf
+        title: Form 5500 for plan year 2024, King Arthur Employee Stock Ownership Plan
+        publisher: U.S. Department of Labor EFAST2
+        published: 2026-02-12
+        accessed: 2026-12-24
+        kind: primary
+        quote: the Company is obligated to repurchase participant shares which have been distributed so long as the shares are not publicly traded
+  layoffs:
+    status: claimed
+    summary: One event found since 2015. In 2023 the company announced it would end online order fulfillment in Norwich, affecting 19 employees.
+    events:
+      - date: 2023-04-28
+        count: 19
+        summary: >-
+          Online order fulfillment from Norwich, Vermont, to end starting June 2024. Affected staff
+          had 14 months to move to another role, train or study. The article gives 370
+          employee-owners. Date is the report date.
+        status: claimed
+        sources:
+          - url: https://vtdigger.org/2023/04/28/king-arthur-baking-to-suspend-direct-to-consumer-sales-from-vermont-19-employees-affected/
+            title: King Arthur Baking to suspend online sales from Vermont; 19 employees affected
+            publisher: VTDigger
+            published: 2023-04-28
+            accessed: 2026-12-24
+            kind: secondary
+            quote: 19 employees are being directly affected by the change.
+    searched:
+      - Web search for King Arthur Baking Company layoffs
+    open_questions:
+      - How many of the 19 moved to other roles, and how many left?
+      - Check the Vermont WARN notice list.
+  capital_allocation:
+    value: ESOP share purchases and repurchase funding
+    status: verified
+    summary: >-
+      The ESOP bought company stock with loans from the company, repaid over 20 to 30 years by
+      company contributions. The purchases fund repurchase obligations and add shares for future
+      employees. Executive pay is not public.
+    sources:
+      - url: https://efast2-filings-public.s3.amazonaws.com/prd/2026/02/12/20260212101911NAL0000073491001.pdf
+        title: Form 5500 for plan year 2024, King Arthur Employee Stock Ownership Plan
+        publisher: U.S. Department of Labor EFAST2
+        published: 2026-02-12
+        accessed: 2026-12-24
+        kind: primary
+        quote: The Plan completed the transactions in order to fund portions of its repurchase obligations and to increase the pool of shares in the Plan available for future employees.
+  customer_outcomes:
+    value: one FDA-posted recall, one data breach notice
+    status: verified
+    summary: >-
+      In June 2019 the company recalled 14,218 cases of 5 lb unbleached all-purpose flour for
+      possible E. coli, with no illnesses reported. In August 2024 it notified people that malware
+      on its network in June 2023 may have exposed personal information. The notice does not say
+      whether those people were customers or staff.
+    sources:
+      - url: https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/association-adm-milling-co-king-arthur-flour-inc-voluntarily-recalls-limited-quantity-unbleached-all
+        title: In Association with ADM Milling Co., King Arthur Flour, Inc. Voluntarily Recalls Limited Quantity of Unbleached All-Purpose Flour
+        publisher: U.S. Food and Drug Administration
+        published: 2019-06-13
+        accessed: 2026-12-24
+        kind: primary
+        quote: No illnesses have been reported to date in connection with King Arthur flour.
+      - url: https://ago.vermont.gov/sites/ago/files/documents/2024-08-09%20King%20Arthur%20Baking%20Company%20Data%20Breach%20Notice%20to%20Consumers.pdf
+        title: King Arthur Baking Company Data Breach Notice to Consumers
+        publisher: Vermont Attorney General
+        published: 2024-08-09
+        accessed: 2026-12-24
+        kind: primary
+        quote: between June 23, 2023 and June 29, 2023, an unauthorized actor may have potentially gained access to certain systems that stored personal information
+    open_questions:
+      - Search results say the 2019 recall was expanded later that year. Find and read the FDA notice for the expansion.
+      - How many people did the 2023 incident affect? State attorney general lists may give a count.

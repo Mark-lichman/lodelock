@@ -1,0 +1,196 @@
+# This file describes Ingka Group (parent Ingka Holding B.V., owned by Stichting INGKA Foundation),
+# the largest IKEA franchisee and the employer of most IKEA store staff. Inter IKEA Group, the
+# franchisor, is a separate group with a different owner and is not described here.
+id: ikea
+name: IKEA (Ingka Group)
+legal_name: Ingka Holding B.V.
+country: NL
+website: https://www.ingka.com
+founders: [Ingvar Kamprad]
+mission_statement:
+  text: The IKEA vision is to create a better everyday life for the many people.
+  sources:
+    - url: https://www.ingka.com/newsroom/faq/
+      title: FAQ
+      publisher: Ingka Group
+      accessed: 2026-12-24
+      kind: company
+      quote: The IKEA vision is to create a better everyday life for the many people
+in_incorruptible:
+  named: true
+  role: >-
+    Named by reviewers as an example of a company owned by an industrial foundation. The reviews
+    do not say whether the book means Ingka Group, Inter IKEA or both.
+  sources:
+    - url: https://www.hardproblems.com/articles/incorruptible-eric-ries
+      title: Incorruptible by Eric Ries, A Book Review
+      publisher: Hard Problems
+      accessed: 2026-12-24
+      kind: secondary
+      quote: Eric also tells the stories of companies like Grundfos, IKEA, Bosch, Zeiss, Rolex, Patagonia, and Anthropic.
+    - url: https://www.leanblog.org/2026/05/eric-ries-incorruptible-lean-practitioners/
+      title: "Eric Ries on Incorruptible: Lessons for Lean Leaders"
+      publisher: Lean Blog
+      published: 2026-05-26
+      accessed: 2026-12-24
+      kind: secondary
+      quote: Hershey, Ikea, and Patagonia are organized this way.
+last_reviewed: 2026-12-24
+signals:
+  b_corp:
+    value: not found
+    status: unknown
+    searched:
+      - B Lab Find a B Corp directory, query "ikea" (459 fuzzy results; the first page held no IKEA or Ingka entity)
+      - Web search of bcorporation.net for IKEA
+    open_questions:
+      - Page through the full directory results or search "Ingka" by exact name.
+  ownership:
+    value: foundation-owned
+    status: verified
+    summary: >-
+      Ingka Group is owned by Stichting INGKA Foundation, a Dutch foundation with no owners. Ingka
+      runs IKEA stores as one of 12 franchisees of Inter IKEA Systems B.V. and pays it 3% of net
+      sales. Inter IKEA Group has different owners and management.
+    sources:
+      - url: https://www.ingka.com/this-is-ingka-group/how-we-are-organised/
+        title: How we are organised
+        publisher: Ingka Group
+        accessed: 2026-12-24
+        kind: company
+        quote: INGKA Foundation does not have any owners.
+      - url: https://www.ingka.com/newsroom/faq/
+        title: FAQ
+        publisher: Ingka Group
+        accessed: 2026-12-24
+        kind: company
+        quote: are two separate groups of companies with different management and different owners
+    open_questions:
+      - Inter IKEA Group's ultimate owner (Interogo Foundation or the Inter IKEA Foundation demerged in 2023) needs a primary source.
+  mission_guardian:
+    value: foundation board, family in minority
+    status: claimed
+    summary: >-
+      A 2018 Copenhagen Business School case study says the Kamprad family is entitled to seats on
+      the boards of both foundations, always in minority, and sees its role as guarding the IKEA
+      values. No company source on the INGKA Foundation board's powers was read.
+    sources:
+      - url: https://ccg.cbs.dk/wp-content/uploads/sites/32/2023/06/Foundation-Ownership-at-IKEA.pdf
+        title: Foundation Ownership at IKEA
+        publisher: Copenhagen Business School, Center for Corporate Governance
+        published: 2018-08-27
+        accessed: 2026-12-24
+        kind: secondary
+        quote: The family's most important (self-defined) governance role is guarding the IKEA values.
+    open_questions:
+      - Read the statutes of Stichting INGKA Foundation and list its board members and powers.
+  founder_control:
+    value: founder's family holds minority board seats
+    status: verified
+    summary: >-
+      Founder Ingvar Kamprad has died. Jonas Kamprad and Peter Kamprad sit on the eight-member
+      Supervisory Board of Ingka Holding B.V., chaired by Lars-Johan Jarnheimer. The family holds no
+      shares in Ingka Group.
+    sources:
+      - url: https://www.ingka.com/this-is-ingka-group/board-members/
+        title: Boards and management
+        publisher: Ingka Group
+        accessed: 2026-12-24
+        kind: company
+      - url: https://www.ingka.com/newsroom/faq/
+        title: FAQ
+        publisher: Ingka Group
+        accessed: 2026-12-24
+        kind: company
+        quote: founded by the late Ingvar Kamprad
+  governance_fortress:
+    value: foundation sole owner, no listing
+    status: verified
+    summary: >-
+      Ingka has one owner, the INGKA Foundation, and no listed shares, so no outside buyer can take
+      it over through a market. Whether the foundation's statutes bar a sale was not checked.
+    sources:
+      - url: https://assets.site.ingka.com/ingka-com/reports/IngkaGroup_AnnualSummaryFY26.pdf
+        title: Ingka Group Annual Summary FY26
+        publisher: Ingka Holding B.V.
+        accessed: 2026-12-24
+        kind: company
+        quote: Being owned by a foundation, we are not listed on the stock market and don't depend on investors.
+    open_questions:
+      - Do the INGKA Foundation statutes forbid selling Ingka Group?
+  market_pressure:
+    value: private, no listed shares
+    status: verified
+    summary: Not listed, and no dividends go to private shareholders.
+    sources:
+      - url: https://assets.site.ingka.com/ingka-com/reports/IngkaGroup_AnnualSummaryFY26.pdf
+        title: Ingka Group Annual Summary FY26
+        publisher: Ingka Holding B.V.
+        accessed: 2026-12-24
+        kind: company
+        quote: Being owned by a foundation, we are not listed on the stock market and don't depend on investors.
+  layoffs:
+    status: verified
+    summary: >-
+      One Ingka announcement found from 2020 on. Ingka had 163,467 co-workers at the end of FY26,
+      down from 166,458 in FY25.
+    events:
+      - date: 2026-03-19
+        count: 800
+        share: 0.005
+        summary: >-
+          Ingka said 800 roles may become redundant within Group Functions, to simplify the
+          organisation, and that up to 20 new small stores would add 500 roles. Share is computed
+          against the FY25 headcount of 166,458.
+        status: verified
+        sources:
+          - url: https://www.ingka.com/newsroom/creating-a-simpler-more-resilient-ikea-for-the-future/
+            title: Creating a simpler, more resilient IKEA for the future
+            publisher: Ingka Group
+            published: 2026-03-19
+            accessed: 2026-12-24
+            kind: company
+            quote: 800 roles may become redundant within Group Functions
+    searched:
+      - Ingka Group newsroom
+      - Web search for Ingka Group job cuts 2024, 2025 and 2026
+    open_questions:
+      - Press reports say Inter IKEA Group, a separate company, announced 850 job cuts in May 2026; that is not an Ingka event and was not read from a company source.
+      - Eurofound lists 800 to 995 Ingka job losses, mainly in Sweden; the Eurofound page was not read.
+  capital_allocation:
+    value: most profit reinvested
+    status: verified
+    summary: >-
+      Ingka says its profit can only be reinvested or paid as a dividend to the INGKA Foundation. In
+      FY26, 85% was reinvested and 15% paid as a dividend. The foundation funds the IKEA Foundation.
+    sources:
+      - url: https://assets.site.ingka.com/ingka-com/reports/IngkaGroup_AnnualSummaryFY26.pdf
+        title: Ingka Group Annual Summary FY26
+        publisher: Ingka Holding B.V.
+        accessed: 2026-12-24
+        kind: company
+        quote: In FY26, 85% of our profit is re-invested in our business whilst 15% is paid as a dividend to INGKA Foundation.
+    open_questions:
+      - What does management pay reward?
+  customer_outcomes:
+    value: product recalls
+    status: verified
+    summary: >-
+      The US CPSC lists several IKEA recalls from 2023 to 2025, including 365+ VÄRDEFULL garlic
+      presses (2025-07-31, about 43,830 units in the US, 10 incident reports worldwide), ÅSKSTORM USB
+      chargers and VARMFRONT power banks (2024), and ODGER chairs and LETTAN mirrors (2023). The
+      2025 notice names IKEA Supply AG of Switzerland as importer and IKEA US Retail LLC as retailer.
+    sources:
+      - url: https://www.cpsc.gov/Recalls/2025/IKEA-Recalls-Garlic-Presses-Due-to-Laceration-and-Ingestion-Hazards
+        title: IKEA Recalls Garlic Presses Due to Laceration and Ingestion Hazards
+        publisher: US Consumer Product Safety Commission
+        published: 2025-07-31
+        accessed: 2026-12-24
+        kind: primary
+        quote: Small metal pieces can detach from the garlic press, posing a laceration or ingestion hazard to consumers.
+    searched:
+      - CPSC recall pages for IKEA (via web search)
+    open_questions:
+      - Only the 2025 CPSC notice was opened; the 2023 and 2024 notices come from search results.
+      - Search EU and national regulator fines for IKEA retail companies.
+      - Check which group owns IKEA Supply AG and IKEA US Retail LLC, Ingka or Inter IKEA.

@@ -1,0 +1,213 @@
+id: asana
+name: Asana
+legal_name: Asana, Inc.
+country: US
+headquarters: San Francisco, CA
+founders: [Dustin Moskovitz, Justin Rosenstein]
+website: https://asana.com
+mission_statement:
+  text: Asana's mission is to help humanity thrive by enabling the world's teams to work together effortlessly.
+  sources:
+    - url: https://www.sec.gov/Archives/edgar/data/1477720/000147772026000021/asan-20260131.htm
+      title: Asana, Inc. Form 10-K for fiscal year ended 2026-01-31
+      publisher: U.S. Securities and Exchange Commission
+      published: 2026-03-13
+      accessed: 2026-12-24
+      kind: primary
+      quote: Asana's mission is to help humanity thrive by enabling the world's teams to work together effortlessly.
+last_reviewed: 2026-12-24
+signals:
+  founder_control:
+    value: co-founder holds 74% of the votes but no longer runs the company
+    status: verified
+    summary: >-
+      Class B shares carry 10 votes, Class A one. On 2026-03-23 co-founder Dustin Moskovitz held
+      74.2% of the total votes and co-founder Justin Rosenstein 10.0%. All directors and officers
+      held 84.6%. Moskovitz was CEO until July 2025, when Dan Rogers became CEO. On 2026-09-25 Rogers
+      also succeeded Moskovitz as board chair, and Moskovitz stayed on as a director.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1477720/000162828026025998/asan-20260420.htm
+        title: Asana, Inc. definitive proxy statement, 2026 annual meeting
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-04-20
+        accessed: 2026-12-24
+        kind: primary
+        quote: Mr. Moskovitz previously served as our CEO from October 2010 to July 2025
+      - url: https://www.sec.gov/Archives/edgar/data/1477720/000162828026063720/asan-20260925.htm
+        title: Asana, Inc. Form 8-K, board chair transition
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-09-28
+        accessed: 2026-12-24
+        kind: primary
+        quote: appointed Dan Rogers, the Company's Chief Executive Officer and a Class III director, as Chair of the Board to succeed Dustin Moskovitz in that role
+      - url: https://www.sec.gov/Archives/edgar/data/1477720/000147772026000021/asan-20260131.htm
+        title: Asana, Inc. Form 10-K for fiscal year ended 2026-01-31
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-03-13
+        accessed: 2026-12-24
+        kind: primary
+    open_questions:
+      - >-
+        Class B converts to Class A at the earliest of a two-thirds Class B vote, one year after
+        Moskovitz's death or disability, or the later of 2030-09-21 and the date he leaves both the
+        CEO role and the board. He left the CEO role, so the sunset now turns on his board seat. Check
+        the next proxy for his holdings and board status.
+  governance_fortress:
+    value: classified board, supermajority to amend some charter terms
+    status: verified
+    summary: >-
+      The 10-K lists a classified board, removal of directors only for cause, a supermajority to
+      amend some charter and bylaw terms, blank check preferred stock, no special meetings called by
+      stockholders and no action by written consent. The dual-class shares add founder control.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1477720/000147772026000021/asan-20260131.htm
+        title: Asana, Inc. Form 10-K for fiscal year ended 2026-01-31
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-03-13
+        accessed: 2026-12-24
+        kind: primary
+        quote: a classified board of directors so that not all members of our board of directors are elected at one time
+    open_questions:
+      - Which charter terms need a supermajority, and what is the threshold? Read the restated certificate of incorporation.
+  market_pressure:
+    value: public on NYSE and LTSE, gives quarterly guidance
+    status: verified
+    summary: >-
+      Class A shares trade on the New York Stock Exchange and, since August 2021, the Long-Term
+      Stock Exchange. The 10-Q filed 2026-12-01 still lists both exchanges. LTSE requires published
+      long-term policies. The company still gives quarterly and full-year guidance.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1477720/000162828026025998/asan-20260420.htm
+        title: Asana, Inc. definitive proxy statement, 2026 annual meeting
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-04-20
+        accessed: 2026-12-24
+        kind: primary
+        quote: in August 2021 we became one of the first companies to list our shares on the Long-Term Stock Exchange, or the LTSE
+      - url: https://www.sec.gov/Archives/edgar/data/1477720/000162828026076478/asan-20261031.htm
+        title: Asana, Inc. Form 10-Q for the quarter ended 2026-10-31
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-12-01
+        accessed: 2026-12-24
+        kind: primary
+      - url: https://www.sec.gov/Archives/edgar/data/1477720/000162828026076465/asana8-kex991q3fy27.htm
+        title: Asana third quarter fiscal 2027 results, press release
+        publisher: Asana
+        published: 2026-12-01
+        accessed: 2026-12-24
+        kind: company
+        quote: For the fourth quarter of fiscal 2027, Asana expects
+    open_questions:
+      - Read Asana's published LTSE policies and compare them with its practice.
+  layoffs:
+    status: verified
+    summary: >-
+      Two plans with a stated share. About 9% in November 2022 and about 5% in the quarter ending
+      2025-01-31. The 10-Q for the quarter ending 2026-10-31 reports further "restructuring
+      initiatives" in fiscal 2027 with $5.3 million in costs, but no headcount.
+    events:
+      - date: 2022-11-15
+        share: 0.09
+        summary: Plan to cut global headcount by about 9%, with estimated charges of $9 to $11 million.
+        status: verified
+        sources:
+          - url: https://www.sec.gov/Archives/edgar/data/1477720/000147772022000054/asan-20221115.htm
+            title: Asana, Inc. Form 8-K, Item 2.05
+            publisher: U.S. Securities and Exchange Commission
+            published: 2022-11-15
+            accessed: 2026-12-24
+            kind: primary
+            quote: authorized a plan to reduce its global headcount by approximately 9%
+      - date: 2025-02-04
+        share: 0.05
+        summary: >-
+          The 10-K says a plan approved in the fourth fiscal quarter of 2025 (November 2024 to
+          January 2025) cut about 5% of the workforce globally. A WARN data site lists 77 employees in
+          San Francisco on 2025-02-04, which is the date used here.
+        status: verified
+        sources:
+          - url: https://www.sec.gov/Archives/edgar/data/1477720/000147772025000045/asan-20250131.htm
+            title: Asana, Inc. Form 10-K for fiscal year ended 2025-01-31
+            publisher: U.S. Securities and Exchange Commission
+            published: 2025-03-18
+            accessed: 2026-12-24
+            kind: primary
+            quote: The 2025 Restructuring Plan involved a reduction of the Company's workforce
+          - url: https://www.warntracker.com/layoff/asana-2025-02-04
+            title: Asana Layoff, San Francisco, CA (February 2025)
+            publisher: WARNTracker
+            accessed: 2026-12-24
+            kind: secondary
+    searched:
+      - SEC EDGAR 8-K filings with Item 2.05, 2020 to 2026
+      - Asana 10-K and 10-Q restructuring notes, fiscal 2024 to fiscal 2027
+      - Web search for Asana layoffs
+    open_questions:
+      - Confirm the 2025 announcement date and headcount from the California EDD WARN list.
+      - How many people did the fiscal 2027 restructuring initiatives affect?
+  capital_allocation:
+    value: buybacks, CEO pay mostly stock
+    status: verified
+    summary: >-
+      A buyback program began in June 2024. In the year ended 2026-01-31 Asana bought back about
+      9.7 million shares for $132.2 million. The board added $160 million in February 2026 and $100
+      million in December 2026. CEO Dan Rogers's fiscal 2026 pay totaled $39,480,980, mostly a
+      $38,737,939 stock award. Moskovitz took $1 a year as CEO.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1477720/000147772026000021/asan-20260131.htm
+        title: Asana, Inc. Form 10-K for fiscal year ended 2026-01-31
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-03-13
+        accessed: 2026-12-24
+        kind: primary
+      - url: https://www.sec.gov/Archives/edgar/data/1477720/000162828026079881/asan-20261215.htm
+        title: Asana, Inc. Form 8-K, increase to stock repurchase program
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-12-17
+        accessed: 2026-12-24
+        kind: primary
+        quote: authorizing the repurchase of up to an additional $100.0 million of the Company's Class A common stock
+      - url: https://www.sec.gov/Archives/edgar/data/1477720/000162828026025998/asan-20260420.htm
+        title: Asana, Inc. definitive proxy statement, 2026 annual meeting
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-04-20
+        accessed: 2026-12-24
+        kind: primary
+    open_questions:
+      - How much of the CEO's stock award depends on performance goals, and which ones?
+  customer_outcomes:
+    value: no regulator action found, one 2025 data exposure bug
+    status: claimed
+    summary: >-
+      On 2025-06-04 Asana found a bug in its MCP server that could have shown some data from one
+      customer's domain to other MCP users. Asana took the server offline and notified affected
+      customers on 2025-06-16. The 10-K reports no material litigation.
+    sources:
+      - url: https://www.upguard.com/blog/asana-discloses-data-exposure-bug-in-mcp-server
+        title: Asana Discloses Data Exposure Bug in MCP Server
+        publisher: UpGuard
+        accessed: 2026-12-24
+        kind: secondary
+        quote: On June 4, Asana identified a bug in its Model Context Protocol (MCP) server and took the server offline to investigate.
+      - url: https://www.sec.gov/Archives/edgar/data/1477720/000147772026000021/asan-20260131.htm
+        title: Asana, Inc. Form 10-K for fiscal year ended 2026-01-31
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-03-13
+        accessed: 2026-12-24
+        kind: primary
+    searched:
+      - Web search for Asana with FTC, SEC and data exposure
+      - Asana 10-K legal proceedings section
+    open_questions:
+      - Read Asana's own notice about the MCP bug, and find how many customers were affected.
+  legal_purpose:
+    value: not found
+    status: unknown
+    searched:
+      - Asana 10-K and 2026 proxy statement, which describe a Delaware corporation and no public benefit purpose
+  b_corp:
+    value: not found
+    status: unknown
+    searched:
+      - Web search for Asana with B Corp and B Lab
+      - The B Lab directory search page did not return results to an automated read

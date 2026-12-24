@@ -1,0 +1,193 @@
+id: warby-parker
+name: Warby Parker
+legal_name: Warby Parker Inc.
+country: US
+headquarters: New York, NY
+founded: 2010
+founders: [Neil Blumenthal, Dave Gilboa, Andrew Hunt, Jeffrey Raider]
+website: https://www.warbyparker.com
+mission_statement:
+  text: To inspire and impact the world with vision, purpose, and style (without charging a premium for it).
+  sources:
+    - url: https://www.sec.gov/Archives/edgar/data/1504776/000150477626000006/wrby-20251231.htm
+      title: Warby Parker Inc. Form 10-K for 2025
+      publisher: U.S. Securities and Exchange Commission
+      published: 2026-02-26
+      accessed: 2026-12-24
+      kind: primary
+      quote: our mission to inspire and impact the world with vision, purpose, and style (without charging a premium for it)
+last_reviewed: 2026-12-24
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    status: verified
+    summary: >-
+      A Delaware public benefit corporation. Its charter names two public benefits, access to
+      products and services for vision and eye health, and a positive impact on the communities
+      where it operates. It has published an impact report each year since 2018.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1504776/000150477626000006/wrby-20251231.htm
+        title: Warby Parker Inc. Form 10-K for 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-02-26
+        accessed: 2026-12-24
+        kind: primary
+        quote: >-
+          the public benefits that we promote, and pursuant to which we manage our company, are to
+          provide access to products and services that promote vision and eye health and to work
+          towards positively impacting the communities in which we operate
+  b_corp:
+    value: certified B Corp
+    status: verified
+    summary: >-
+      Certified since May 2011. The current overall B Impact score is 98.0. Earlier scores were
+      107.8 (2011), 109.4 (2013), 111.9 (2015) and 85 (2021).
+    sources:
+      - url: https://www.bcorporation.net/en-us/find-a-b-corp/company/warby-parker/
+        title: Warby Parker, Certified B Corporation
+        publisher: B Lab
+        accessed: 2026-12-24
+        kind: primary
+        quote: Based on the B Impact assessment, Warby Parker earned an overall score of 98.0.
+    open_questions:
+      - The directory page does not show the year of the 98.0 score. Check the 2023 disclosure report it links.
+  ownership:
+    value: public company, multi-class shares
+    status: verified
+    summary: >-
+      Class A shares are listed on the NYSE; SEC filings start with a 2021 S-1. Class A shares carry one vote, Class B
+      shares ten votes, Class C shares none. FMR (Fidelity) held 14.8% of Class A shares in April
+      2026, the largest holder of that class.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1504776/000110465926050432/tm261524-1_def14a.htm
+        title: Warby Parker Inc. 2026 proxy statement
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-04-28
+        accessed: 2026-12-24
+        kind: primary
+        quote: The holders of our Class B common stock are entitled to 10 votes per share, and holders of our Class A common stock are entitled to one vote per share.
+  founder_control:
+    value: founders hold voting control
+    status: verified
+    summary: >-
+      Co-founders Neil Blumenthal and Dave Gilboa are co-CEOs and co-chairs of the board. Through
+      Class B shares they held 29.6% and 26.0% of total voting power as of 2026-04-16, about 55.6%
+      together.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1504776/000110465926050432/tm261524-1_def14a.htm
+        title: Warby Parker Inc. 2026 proxy statement
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-04-28
+        accessed: 2026-12-24
+        kind: primary
+      - url: https://www.sec.gov/Archives/edgar/data/1504776/000150477626000006/wrby-20251231.htm
+        title: Warby Parker Inc. Form 10-K for 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-02-26
+        accessed: 2026-12-24
+        kind: primary
+        quote: >-
+          Our Class A common stock, which is listed on the NYSE, has one vote per share, our Class B
+          common stock has ten votes per share, and our Class C common stock has no voting rights
+          (except as required by law).
+    open_questions:
+      - When do the Class B shares convert to Class A (sunset terms)?
+  governance_fortress:
+    value: multi-class shares, staggered board
+    status: verified
+    summary: >-
+      The 10-K lists anti-takeover terms, including multi-class stock, a staggered board, removal of
+      directors only for cause, no special meetings called by stockholders and no action by written
+      consent.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1504776/000150477626000006/wrby-20251231.htm
+        title: Warby Parker Inc. Form 10-K for 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-02-26
+        accessed: 2026-12-24
+        kind: primary
+        quote: a staggered Board of Directors so that not all members of our Board of Directors are elected at one time
+  market_pressure:
+    value: public, NYSE-listed, founder-controlled votes
+    status: verified
+    summary: >-
+      Class A shares trade on the NYSE and the company reports quarterly. The founders' Class B
+      votes limit what outside holders can force.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1504776/000150477626000006/wrby-20251231.htm
+        title: Warby Parker Inc. Form 10-K for 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-02-26
+        accessed: 2026-12-24
+        kind: primary
+  layoffs:
+    status: claimed
+    summary: >-
+      One known layoff since 2020, 63 corporate roles in August 2022. Warby Parker had 4,036
+      employees at the end of 2025, including 1,761 part-time.
+    events:
+      - date: 2022-08-09
+        count: 63
+        share: 0.02
+        summary: >-
+          63 corporate roles, about 15% of the corporate staff and 2% of all staff, per an internal
+          memo from the co-CEOs reported by Retail Dive. Retail, customer experience and optical
+          lab jobs were excluded.
+        status: claimed
+        sources:
+          - url: https://www.retaildive.com/news/warby-parker-layoffs-15-percent-corporate-workforce/629177
+            title: Warby Parker lays off 15% of its corporate workforce, citing changing consumer behavior
+            publisher: Retail Dive
+            published: 2022-08-09
+            accessed: 2026-12-24
+            kind: secondary
+    searched:
+      - Web search for Warby Parker layoffs
+      - Warby Parker 8-K filings 2021 to 2026 (no Item 2.05 filing found)
+    open_questions:
+      - Check the New York WARN notice list for August 2022.
+  capital_allocation:
+    value: first buyback in 2026, co-CEO pay ratio 186 to 1
+    status: verified
+    summary: >-
+      In February 2026 the board authorized up to $100 million of Class A share repurchases. Each
+      co-CEO's 2025 total pay was about $9.0 million, mostly stock awards, against median employee
+      pay of $48,502, a ratio of 186 to 1. Their 2024 total pay was $1,476,151 each.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1504776/000150477626000006/wrby-20251231.htm
+        title: Warby Parker Inc. Form 10-K for 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-02-26
+        accessed: 2026-12-24
+        kind: primary
+        quote: In February 2026, our Board of Directors authorized a share repurchase program to purchase up to $100.0 million of our Class A common stock
+      - url: https://www.sec.gov/Archives/edgar/data/1504776/000110465926050432/tm261524-1_def14a.htm
+        title: Warby Parker Inc. 2026 proxy statement
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-04-28
+        accessed: 2026-12-24
+        kind: primary
+        quote: >-
+          the 2025 annual total compensation of the employee identified as our median paid
+          employee, other than our 2025 Co-Chief Executive Officers, Messrs. Blumenthal and Gilboa,
+          was $48,502
+    open_questions:
+      - Is this the first repurchase program? Check earlier 10-K filings.
+      - What performance targets do the 2025 co-CEO stock awards use?
+  customer_outcomes:
+    value: one HHS privacy penalty
+    status: verified
+    summary: >-
+      HHS fined Warby Parker $1.5 million under the HIPAA Security Rule, announced 2025-02-20. In
+      a 2018 credential-stuffing attack, outsiders reached the accounts of 197,986 people. OCR found
+      three Security Rule violations.
+    sources:
+      - url: https://www.hhs.gov/press-room/penalty-against-warby-parker.html
+        title: HHS Office for Civil Rights Imposes a $1,500,000 Civil Money Penalty Against Warby Parker
+        publisher: U.S. Department of Health and Human Services
+        published: 2025-02-20
+        accessed: 2026-12-24
+        kind: primary
+        quote: announced a $1,500,000 civil money penalty against Warby Parker, Inc.
+    open_questions:
+      - A search snippet mentioned a 2024 settlement with the Kentucky Attorney General under the state eye care law. Find the record.

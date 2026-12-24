@@ -1,0 +1,223 @@
+id: openai
+name: OpenAI
+legal_name: OpenAI Group PBC
+country: US
+headquarters: San Francisco, CA
+founded: 2015
+website: https://openai.com
+mission_statement:
+  text: Its mission is to ensure that artificial general intelligence benefits all of humanity.
+  sources:
+    - url: https://openai.com/our-structure
+      title: Our structure
+      publisher: OpenAI
+      accessed: 2026-12-24
+      kind: company
+      quote: Its mission is to ensure that artificial general intelligence benefits all of humanity.
+in_incorruptible:
+  named: true
+  role: >-
+    A podcast summary lists OpenAI's original structure among AI labs that took governance
+    seriously. No review was found that describes how the book itself treats OpenAI.
+  sources:
+    - url: https://bulletpointpodcast.com/lennyspodcast/how-anthropic-costco-and-patagonia-all-build-incorruptible-companies-eric-ries/
+      title: How Anthropic, Costco and Patagonia all build incorruptible companies, Eric Ries
+      publisher: BulletPoint Podcast
+      accessed: 2026-12-24
+      kind: secondary
+      quote: OpenAI's original structure
+last_reviewed: 2026-12-24
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    status: verified
+    summary: >-
+      Since the 2025-10-28 recapitalization, the operating company is OpenAI Group PBC. The Delaware
+      Attorney General's conditions require its mission to match the nonprofit's mission, and on
+      safety and security issues its directors must consider only the mission.
+    sources:
+      - url: https://news.delaware.gov/2025/10/28/ag-jennings-completes-review-of-openai-recapitalization/
+        title: AG Jennings completes review of OpenAI recapitalization
+        publisher: Delaware Department of Justice
+        published: 2025-10-28
+        accessed: 2026-12-24
+        kind: primary
+        quote: PBC directors will be required to consider only the mission
+      - url: https://openai.com/index/built-to-benefit-everyone/
+        title: Built to benefit everyone
+        publisher: OpenAI
+        published: 2025-10-28
+        accessed: 2026-12-24
+        kind: company
+    open_questions:
+      - Read the OpenAI Group PBC certificate of incorporation for the exact public benefit wording.
+  b_corp:
+    value: not found
+    status: unknown
+    searched:
+      - Web search of bcorporation.net for OpenAI
+  ownership:
+    value: nonprofit foundation, Microsoft, employees and investors
+    status: verified
+    summary: >-
+      Per OpenAI, the OpenAI Foundation holds 26% of OpenAI Group, Microsoft holds about 27%, and
+      current and former employees and investors hold the remaining 47%. The Foundation also holds a
+      warrant for more shares if a valuation milestone is reached.
+    sources:
+      - url: https://openai.com/our-structure
+        title: Our structure
+        publisher: OpenAI
+        accessed: 2026-12-24
+        kind: company
+        quote: the OpenAI Foundation holds a 26% equity stake in OpenAI Group
+    open_questions:
+      - These shares predate the March 2026 funding round. What are the stakes now?
+  mission_guardian:
+    value: nonprofit foundation appoints the whole board
+    status: verified
+    summary: >-
+      The OpenAI Foundation, a Delaware nonprofit, appoints and can remove all directors of OpenAI
+      Group PBC. Its Safety and Security Committee stays at the nonprofit and can require mitigations,
+      up to halting a model release. These terms are conditions of the Delaware Attorney General's
+      no-objection statement. The restructuring is contested. Elon Musk sued, alleging breach of charitable
+      trust. On 2026-05-18 an advisory jury found his claims were filed too late, the judge dismissed
+      them, and Musk said he would appeal.
+    sources:
+      - url: https://news.delaware.gov/2025/10/28/ag-jennings-completes-review-of-openai-recapitalization/
+        title: AG Jennings completes review of OpenAI recapitalization
+        publisher: Delaware Department of Justice
+        published: 2025-10-28
+        accessed: 2026-12-24
+        kind: primary
+        quote: The NFP will retain control and oversight over the newly formed PBC
+      - url: https://openai.com/our-structure
+        title: Our structure
+        publisher: OpenAI
+        accessed: 2026-12-24
+        kind: company
+        quote: the OpenAI Foundation appoints all members of the board of directors of OpenAI Group
+      - url: https://www.pbs.org/newshour/nation/jury-sides-with-openai-saying-elon-musks-lawsuit-was-not-filed-on-time
+        title: Jury sides with OpenAI, saying Elon Musk's lawsuit was not filed on time
+        publisher: PBS NewsHour
+        published: 2026-05-18
+        accessed: 2026-12-24
+        kind: secondary
+    open_questions:
+      - The Delaware conditions require at least two nonprofit directors who do not sit on the PBC board within one year. Has that happened, and how many directors serve on both boards?
+      - Find and read the California Attorney General's terms for the recapitalization.
+      - The structure page and the Musk filings give opposing accounts of the restructuring. Read the complaint and OpenAI's answer in Musk's suit in the Northern District of California.
+      - Has Musk's appeal been filed, and what does it argue?
+  founder_control:
+    value: CEO sits on the controlling nonprofit board
+    status: verified
+    summary: >-
+      Sam Altman is CEO and is listed on the OpenAI Foundation board. No public source shows founders
+      holding voting control. In November 2023 the board of the time removed Altman, saying he was not
+      consistently candid with it, and he later returned.
+    sources:
+      - url: https://openai.com/our-structure
+        title: Our structure
+        publisher: OpenAI
+        accessed: 2026-12-24
+        kind: company
+      - url: https://openai.com/index/openai-announces-leadership-transition/
+        title: OpenAI announces leadership transition
+        publisher: OpenAI
+        published: 2023-11-17
+        accessed: 2026-12-24
+        kind: company
+        quote: he was not consistently candid in his communications with the board, hindering its ability to exercise its responsibilities
+    open_questions:
+      - Does Altman hold equity in OpenAI Group PBC, and how much?
+  governance_fortress:
+    value: nonprofit holds special voting rights
+    status: verified
+    summary: >-
+      The Foundation controls the PBC through special voting and governance rights, not through a
+      share majority. It can replace directors at any time, so an outside buyer of shares cannot take
+      the board.
+    sources:
+      - url: https://openai.com/our-structure
+        title: Our structure
+        publisher: OpenAI
+        accessed: 2026-12-24
+        kind: company
+    open_questions:
+      - Do the special voting rights end on any date or event, for example an IPO?
+  market_pressure:
+    value: private, very large venture and strategic investors, IPO filed confidentially
+    status: verified
+    summary: >-
+      On 2026-03-31 OpenAI said it closed $122 billion in committed capital at an $852 billion
+      post-money valuation. Amazon, NVIDIA and SoftBank anchored the round, Microsoft took part, and
+      more than $3 billion came from individual investors through bank channels. On 2026-06-08 OpenAI
+      Group PBC said it had submitted a confidential draft S-1 for an IPO. No public listing was
+      found as of 2026-12-24.
+    sources:
+      - url: https://openai.com/index/accelerating-the-next-phase-ai/
+        title: OpenAI raises $122 billion to accelerate the next phase of AI
+        publisher: OpenAI
+        published: 2026-03-31
+        accessed: 2026-12-24
+        kind: company
+        quote: a post money valuation of $852 billion
+      - url: https://siliconangle.com/2026/06/08/openai-confidentially-files-ipo/
+        title: OpenAI confidentially files for IPO
+        publisher: SiliconANGLE
+        published: 2026-06-08
+        accessed: 2026-12-24
+        kind: secondary
+  layoffs:
+    status: unknown
+    summary: >-
+      No broad layoff found. In October 2026 OpenAI fired three researchers. They say the firings
+      punished them for speaking about safety, and OpenAI says they broke policies on handling
+      sensitive information. This is recorded here for context and is not a layoff.
+    searched:
+      - Web search for OpenAI layoffs and laid off employees
+    events: []
+    open_questions:
+      - "The firing report is from WUNC (NPR), 2026-10-09: https://www.wunc.org/2026-10-09/fired-openai-employees-question-the-companys-commitment-to-safety"
+      - Check California WARN notices for OpenAI entities.
+  capital_allocation:
+    value: not found
+    status: unknown
+    summary: OpenAI is private and publishes no proxy statement, so buyback, dividend and executive pay data are not public.
+    searched:
+      - OpenAI structure and funding pages
+      - Delaware Attorney General statement on the recapitalization
+    open_questions:
+      - Read the S-1 when it becomes public.
+  customer_outcomes:
+    value: Italian privacy fine later overturned, FTC study of chatbots and minors
+    status: verified
+    summary: >-
+      On 2024-12-20 Italy's data protection authority fined OpenAI 15 million euros over ChatGPT. It
+      found an unreported March 2023 data breach, training on personal data without an adequate legal
+      basis, transparency failures and no age verification. The authority's page says a Rome court
+      upheld OpenAI's appeal in a ruling published 2026-03-18. On 2025-09-11 the FTC sent 6(b) orders
+      to OpenAI OpCo, LLC and six other firms to study how AI companion chatbots affect children and
+      teens. A 6(b) study is not an enforcement action.
+    sources:
+      - url: https://www.garanteprivacy.it/home/docweb/-/docweb-display/print/10085432
+        title: Press release on the close of the ChatGPT investigation of OpenAI
+        publisher: Garante per la protezione dei dati personali
+        published: 2024-12-20
+        accessed: 2026-12-24
+        kind: primary
+      - url: https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions
+        title: FTC Launches Inquiry into AI Chatbots Acting as Companions
+        publisher: Federal Trade Commission
+        published: 2025-09-11
+        accessed: 2026-12-24
+        kind: primary
+    open_questions:
+      - The Italian case moved to the Irish Data Protection Commission. Has it found anything?
+      - Record the wrongful death and other suits filed against OpenAI over ChatGPT, from court records.
+      - Has the FTC published results of the 6(b) study?
+  director_oath:
+    value: not found
+    status: unknown
+    searched:
+      - OpenAI structure page
+      - Delaware Attorney General statement on the recapitalization

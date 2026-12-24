@@ -1,0 +1,172 @@
+id: w-l-gore
+name: W. L. Gore & Associates
+legal_name: W. L. Gore & Associates, Inc.
+country: US
+headquarters: Newark, DE
+founded: 1958
+founders: [Bill Gore, Vieve Gore]
+website: https://www.gore.com
+mission_statement:
+  text: Together, improving life.
+  sources:
+    - url: https://www.gore.com/about/culture
+      title: Our Culture
+      publisher: W. L. Gore & Associates
+      accessed: 2026-12-24
+      kind: company
+      quote: Together, improving life
+last_reviewed: 2026-12-24
+signals:
+  legal_purpose:
+    value: not found
+    status: unknown
+    summary: No source found calls the company a benefit corporation.
+    searched:
+      - Gore about, culture and our story pages
+      - Gore backgrounder, August 2025
+      - Form 5500 for the Gore Restated Associate Stock Ownership Plan
+    open_questions:
+      - Order the certificate of incorporation from the Delaware Division of Corporations.
+  b_corp:
+    value: not found
+    status: unknown
+    summary: A search of the B Lab directory for Gore returned no W. L. Gore listing.
+    searched:
+      - B Lab Find a B Corp directory, search for Gore
+  ownership:
+    value: private, large employee stake
+    status: verified
+    summary: >-
+      Privately held. The Restated Associate Stock Ownership Plan, an ESOP set up on 1974-04-01,
+      covers US and Hong Kong associates after one year of service. At 2024-12-31 it held company
+      common stock valued at $2,388,408,000. The company calls associates shared owners. The rest
+      of the stock is not described in sources read.
+    sources:
+      - url: https://efast2-filings-public.s3.amazonaws.com/prd/2025/09/10/20250910112721NAL0021114993001.pdf
+        title: Form 5500 for plan year 2024, W.L. Gore & Associates, Inc. Restated Associate Stock Ownership Plan
+        publisher: U.S. Department of Labor EFAST2
+        published: 2025-09-10
+        accessed: 2026-12-24
+        kind: primary
+        quote: The primary purpose of the Plan is to enable associates of the Company to acquire a proprietary interest in the Company.
+      - url: https://www.gore.com/sites/default/files/2025-08/Gore-Backgrounder-English-August2025.pdf
+        title: Gore Backgrounder, August 2025
+        publisher: W. L. Gore & Associates
+        accessed: 2026-12-24
+        kind: company
+        quote: A privately held company with $5 billion in annual revenues, Gore has approximately 13,000 Associates
+      - url: https://www.gore.com/about/culture
+        title: Our Culture
+        publisher: W. L. Gore & Associates
+        accessed: 2026-12-24
+        kind: company
+        quote: As Associates and shared owners in our enterprise
+    open_questions:
+      - What share of all Gore stock does the ESOP hold, and how much does the Gore family hold?
+  mission_guardian:
+    value: not found
+    status: unknown
+    searched:
+      - Gore about, culture and our story pages
+      - Form 5500 for the Gore Restated Associate Stock Ownership Plan
+  founder_control:
+    value: founder family leads the company
+    status: verified
+    summary: >-
+      Bret Snyder, a grandson of the founders, has chaired the board since 2016 and has been
+      president and CEO since 2020-10-09. He still held both roles in February 2026.
+    sources:
+      - url: https://www.gore.com/news-events/press-release/bret-snyder-named-president-and-ceo
+        title: Bret Snyder Named President & Chief Executive Officer of W. L. Gore & Associates
+        publisher: W. L. Gore & Associates
+        published: 2020-10-06
+        accessed: 2026-12-24
+        kind: company
+        quote: Bret is the third generation of Gore family members to serve in the dual role of president and board chair.
+      - url: https://www.gore.com/news-events/gore-completes-acquisition-conformal-medical
+        title: Gore completes acquisition of Conformal Medical
+        publisher: W. L. Gore & Associates
+        published: 2026-02-19
+        accessed: 2026-12-24
+        kind: company
+        quote: said Bret Snyder, board chair and CEO of W. L. Gore & Associates.
+    open_questions:
+      - Does the Gore family hold voting control, or only the leadership roles?
+  governance_fortress:
+    value: not found
+    status: unknown
+    summary: >-
+      The stock is not traded. Shares paid out of the ESOP carry a put option, so the company or
+      the trust buys them back at fair market value. No charter terms were found.
+    sources:
+      - url: https://efast2-filings-public.s3.amazonaws.com/prd/2025/09/10/20250910112721NAL0021114993001.pdf
+        title: Form 5500 for plan year 2024, W.L. Gore & Associates, Inc. Restated Associate Stock Ownership Plan
+        publisher: U.S. Department of Labor EFAST2
+        published: 2025-09-10
+        accessed: 2026-12-24
+        kind: primary
+        quote: The put option is the right to demand that the Company or the ASOP Trust buy any shares of its stock distributed to Participants for which there is no market.
+    searched:
+      - Gore about, culture and our story pages
+      - Form 5500 for the Gore Restated Associate Stock Ownership Plan
+  market_pressure:
+    value: private
+    status: verified
+    summary: Privately held, so no quarterly earnings calls or public shareholders.
+    sources:
+      - url: https://www.gore.com/sites/default/files/2025-08/Gore-Backgrounder-English-August2025.pdf
+        title: Gore Backgrounder, August 2025
+        publisher: W. L. Gore & Associates
+        accessed: 2026-12-24
+        kind: company
+        quote: A privately held company with $5 billion in annual revenues
+  layoffs:
+    status: unknown
+    summary: >-
+      No layoff since 2015 found. The only WARN notice found is from 2008, 67 workers in Oak Ridge,
+      New Jersey, before this registry's window.
+    events: []
+    searched:
+      - Web search for W. L. Gore layoffs and WARN notices
+      - Web search for Gore job cuts 2023 to 2025 in Newark, Delaware
+      - WARN Tracker company page for W.L. Gore & Associates
+    open_questions:
+      - Check the Delaware, Maryland and Arizona WARN lists directly.
+  capital_allocation:
+    value: ESOP contributions and acquisitions
+    status: verified
+    summary: >-
+      For 2024 the board set the ESOP contribution at 12% of covered pay. The company contributed
+      $31,042,000 in stock and $87,248,130 in cash. In February 2026 Gore completed the purchase of
+      Conformal Medical. Executive pay is not public.
+    sources:
+      - url: https://efast2-filings-public.s3.amazonaws.com/prd/2025/09/10/20250910112721NAL0021114993001.pdf
+        title: Form 5500 for plan year 2024, W.L. Gore & Associates, Inc. Restated Associate Stock Ownership Plan
+        publisher: U.S. Department of Labor EFAST2
+        published: 2025-09-10
+        accessed: 2026-12-24
+        kind: primary
+        quote: the contribution level set by the Company’s Board of Directors was 12% of the covered compensation
+      - url: https://www.gore.com/news-events/gore-completes-acquisition-conformal-medical
+        title: Gore completes acquisition of Conformal Medical
+        publisher: W. L. Gore & Associates
+        published: 2026-02-19
+        accessed: 2026-12-24
+        kind: company
+  customer_outcomes:
+    value: Class 2 medical device recalls
+    status: verified
+    summary: >-
+      FDA lists Class 2 recalls of Gore medical devices. One example, initiated 2024-07-01,
+      covered 100 units of the Viabahn VBX endoprosthesis because packaging defects could
+      compromise sterility. No Class 1 recall was found.
+    sources:
+      - url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=209124
+        title: Class 2 Device Recall, Gore Viabahn VBX Balloon Expandable Endoprosthesis
+        publisher: U.S. Food and Drug Administration
+        accessed: 2026-12-24
+        kind: primary
+        quote: Due to packaging defects, sterility assurance and heparin activity may be compromised.
+    open_questions:
+      - Search results list further Class 2 recalls in 2021, 2022, 2025 and 2026. Read each FDA record and list them.
+      - Check public records on PFAS releases near Gore plants.

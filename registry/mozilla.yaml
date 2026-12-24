@@ -1,0 +1,227 @@
+id: mozilla
+name: Mozilla Corporation
+legal_name: Mozilla Corporation
+country: US
+headquarters: San Francisco, CA
+founded: 2005
+website: https://www.mozilla.org
+mission_statement:
+  text: Our mission is to ensure the Internet is a global public resource, open and accessible to all.
+  sources:
+    - url: https://www.mozilla.org/en-US/mission/
+      title: Mozilla's Mission
+      publisher: Mozilla
+      accessed: 2026-12-24
+      kind: company
+      quote: Our mission is to ensure the Internet is a global public resource, open and accessible to all.
+last_reviewed: 2026-12-24
+signals:
+  legal_purpose:
+    value: taxable subsidiary of a nonprofit, no benefit corporation status found
+    status: verified
+    summary: >-
+      Mozilla Corporation is a taxable, wholly owned subsidiary of the Mozilla Foundation, a
+      California nonprofit. Mozilla says the Corporation serves the nonprofit's public benefit goals.
+      No source calls the Corporation a public benefit corporation.
+    sources:
+      - url: https://www.mozilla.org/en-US/foundation/moco/
+        title: About the Mozilla Corporation
+        publisher: Mozilla
+        accessed: 2026-12-24
+        kind: company
+        quote: wholly owned taxable subsidiary
+      - url: https://stateof.mozilla.org/pdf/Mozilla%20Fdn%202024%20-%20AuditedFinancials.pdf
+        title: Mozilla Foundation and Subsidiaries, consolidated financial statements, 2024 and 2023
+        publisher: Mozilla Foundation
+        accessed: 2026-12-24
+        kind: company
+        quote: Mozilla Foundation (the Foundation) is a California not-for-profit corporation
+    open_questions:
+      - Do the Corporation's articles of incorporation bind it to the Foundation's purpose?
+  b_corp:
+    value: not found
+    status: unknown
+    searched:
+      - Web search of bcorporation.net for Mozilla
+  ownership:
+    value: foundation-owned
+    status: verified
+    summary: >-
+      The Mozilla Foundation owns Mozilla Corporation and its other for-profit subsidiaries, MZLA
+      Technologies (Thunderbird), Mozilla Ventures and Mozilla.ai. There is no outside or employee
+      equity.
+    sources:
+      - url: https://stateof.mozilla.org/pdf/Mozilla%20Fdn%202024%20-%20AuditedFinancials.pdf
+        title: Mozilla Foundation and Subsidiaries, consolidated financial statements, 2024 and 2023
+        publisher: Mozilla Foundation
+        accessed: 2026-12-24
+        kind: company
+        quote: The Foundation has several wholly-owned for-profit subsidiaries that operate independently
+      - url: https://blog.mozilla.org/community/2013/06/17/milestone-the-mozilla-corporation-is-created/
+        title: "Milestone: The Mozilla Corporation is created"
+        publisher: Mozilla
+        published: 2013-06-17
+        accessed: 2026-12-24
+        kind: company
+        quote: a wholly owned entity of the Mozilla Foundation, there is no stock or employee stake in the corporation
+  mission_guardian:
+    value: Mozilla Foundation, the sole owner
+    status: claimed
+    summary: >-
+      As sole owner, the Foundation holds the shares that elect the Corporation's board. A 2005
+      Mozilla email, reprinted on a 2013 Mozilla blog page, says the Foundation board appoints the
+      Corporation board and holds it accountable. Mozilla's leadership page says its organizations
+      operate with a significant degree of independence.
+    sources:
+      - url: https://blog.mozilla.org/community/2013/06/17/milestone-the-mozilla-corporation-is-created/
+        title: "Milestone: The Mozilla Corporation is created"
+        publisher: Mozilla
+        published: 2013-06-17
+        accessed: 2026-12-24
+        kind: company
+        quote: with a board of directors appointed by and held accountable to the Mozilla Foundation board
+      - url: https://www.mozilla.org/en-US/about/leadership/
+        title: Mozilla Leadership
+        publisher: Mozilla
+        accessed: 2026-12-24
+        kind: company
+        quote: Mozilla organizations operate with a significant degree of independence
+    open_questions:
+      - The appointment wording comes from a 2005 email quoted in a blog comment. Confirm the current rule in the Corporation's bylaws or the Foundation's Form 990 Schedule R.
+  founder_control:
+    value: no founder leads the company
+    status: verified
+    summary: >-
+      Mitchell Baker stepped down as CEO in February 2024 and left the Foundation and Corporation
+      boards in February 2025. Anthony Enzor-DeMeo is CEO of Mozilla Corporation, and Kerry Cooper
+      chairs its board.
+    sources:
+      - url: https://blog.mozilla.org/en/mozilla/mozilla-leadership-growth-planning-updates/
+        title: Growing Mozilla, and evolving our leadership
+        publisher: Mozilla
+        published: 2025-02-19
+        accessed: 2026-12-24
+        kind: company
+        quote: Mitchell Baker ends her tenure as Chair and a member of Mozilla Foundation and Mozilla Corporation boards.
+      - url: https://www.mozilla.org/en-US/about/leadership/
+        title: Mozilla Leadership
+        publisher: Mozilla
+        accessed: 2026-12-24
+        kind: company
+  governance_fortress:
+    value: nonprofit sole owner
+    status: verified
+    summary: Because the Foundation owns all of the Corporation, no outside buyer or activist can acquire it without the Foundation's consent.
+    sources:
+      - url: https://stateof.mozilla.org/pdf/Mozilla%20Fdn%202024%20-%20AuditedFinancials.pdf
+        title: Mozilla Foundation and Subsidiaries, consolidated financial statements, 2024 and 2023
+        publisher: Mozilla Foundation
+        accessed: 2026-12-24
+        kind: company
+  market_pressure:
+    value: no outside investors, revenue depends on one search partner
+    status: verified
+    summary: >-
+      No shares trade and there are no venture investors. In 2024 about 86% of revenue from customer
+      contracts came from one customer, and search royalties were $498 million of $680 million in
+      total revenue and support. The statements do not name the customer.
+    sources:
+      - url: https://stateof.mozilla.org/pdf/Mozilla%20Fdn%202024%20-%20AuditedFinancials.pdf
+        title: Mozilla Foundation and Subsidiaries, consolidated financial statements, 2024 and 2023
+        publisher: Mozilla Foundation
+        accessed: 2026-12-24
+        kind: company
+        quote: Approximately 86% and 85% of Mozilla’s revenues from customers with contracts were derived from one customer
+    open_questions:
+      - Confirm from a primary source which company is the one customer, and when its contract ends.
+  layoffs:
+    status: verified
+    summary: >-
+      Three Corporation layoffs since 2020, plus one at the Foundation in 2024. The Corporation had
+      about 1,000 employees in 2018.
+    events:
+      - date: 2020-01-15
+        count: 70
+        summary: About 70 roles cut across Mozilla Corporation. The memo said revenue from new subscription products had not arrived.
+        status: claimed
+        sources:
+          - url: https://techcrunch.com/2020/01/15/mozilla-lays-off-70-as-it-waits-for-subscription-products-to-generate-revenue/
+            title: Mozilla lays off 70 as it waits for new products to generate revenue
+            publisher: TechCrunch
+            published: 2020-01-15
+            accessed: 2026-12-24
+            kind: secondary
+            quote: we plan to eliminate about 70 roles from across MoCo
+      - date: 2020-08-11
+        count: 250
+        summary: About 250 roles cut. The CEO cited the pandemic's effect on revenue.
+        status: verified
+        sources:
+          - url: https://blog.mozilla.org/en/mozilla/changing-world-changing-mozilla/
+            title: Changing World, Changing Mozilla
+            publisher: Mozilla
+            published: 2020-08-11
+            accessed: 2026-12-24
+            kind: company
+            quote: a significant reduction in our workforce by approximately 250 people
+      - date: 2024-02-13
+        count: 60
+        share: 0.05
+        summary: About 60 roles cut at Mozilla Corporation, mostly in product development. The 5% share comes from press reports.
+        status: claimed
+        sources:
+          - url: https://techcrunch.com/2024/02/13/mozilla-downsizes-as-it-refocuses-on-firefox-and-ai-read-the-memo/
+            title: Mozilla downsizes as it refocuses on Firefox and AI, read the memo
+            publisher: TechCrunch
+            published: 2024-02-13
+            accessed: 2026-12-24
+            kind: secondary
+            quote: The layoffs will affect roughly 60 employees.
+          - url: https://www.communicationstoday.co.in/mozilla-corp-announces-job-cuts-under-new-ceo-leadership/
+            title: Mozilla Corp announces job cuts under new CEO leadership
+            publisher: Communications Today
+            published: 2024-02-14
+            accessed: 2026-12-24
+            kind: secondary
+      - date: 2024-10-30
+        share: 0.3
+        summary: >-
+          The Mozilla Foundation, the nonprofit parent and not the Corporation, cut 30% of its staff
+          and closed its advocacy and global programs divisions. A source told TechCrunch it had about
+          120 employees.
+        status: claimed
+        sources:
+          - url: https://techcrunch.com/2024/11/05/mozilla-foundation-lays-off-30-staff-drops-advocacy-division/
+            title: Mozilla Foundation lays off 30% staff, drops advocacy division
+            publisher: TechCrunch
+            published: 2024-11-05
+            accessed: 2026-12-24
+            kind: secondary
+    searched:
+      - Web search for Mozilla layoffs from 2020 to 2026
+    open_questions:
+      - Check California WARN notices for Mozilla Corporation.
+      - No 2025 or 2026 layoff was found. Confirm.
+  customer_outcomes:
+    value: one privacy complaint pending, no regulator finding found
+    status: claimed
+    summary: >-
+      On 2024-09-25 the privacy group noyb filed a GDPR complaint with the Austrian data protection
+      authority over Firefox's Privacy Preserving Attribution feature. Mozilla said it ran only a
+      limited test and recorded no user data. No decision was found.
+    sources:
+      - url: https://techcrunch.com/2024/09/25/mozilla-hit-with-privacy-complaint-in-eu-over-firefox-tracking-tech
+        title: Mozilla hit with privacy complaint in EU over Firefox tracking tech
+        publisher: TechCrunch
+        published: 2024-09-25
+        accessed: 2026-12-24
+        kind: secondary
+    open_questions:
+      - Has the Austrian authority decided the noyb complaint?
+      - Search FTC and EU regulator records for Mozilla.
+  director_oath:
+    value: not found
+    status: unknown
+    searched:
+      - Mozilla leadership page
+      - About the Mozilla Corporation page

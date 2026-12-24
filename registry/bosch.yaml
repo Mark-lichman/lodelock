@@ -1,0 +1,236 @@
+id: bosch
+name: Bosch
+legal_name: Robert Bosch GmbH
+country: DE
+headquarters: Stuttgart, Germany
+founded: 1886
+founders: [Robert Bosch]
+website: https://www.bosch.com
+mission_statement:
+  text: With technology that is "Invented for life," Bosch wants to help improve quality of life.
+  sources:
+    - url: https://www.bosch.us/our-company/bosch-group-worldwide/
+      title: Bosch Group worldwide
+      publisher: Bosch
+      accessed: 2026-12-24
+      kind: company
+      quote: With technology that is "Invented for life," Bosch wants to help improve quality of life.
+in_incorruptible:
+  named: true
+  role: >-
+    Named by reviewers as an example of a company owned by an industrial foundation. The reviews
+    give no detail on how the book treats Bosch.
+  sources:
+    - url: https://arkaro.com/eric-ries-incorruptible-summary/
+      title: "Incorruptible: Eric Ries on Mission, Purpose and the Fight Against Financial Gravity"
+      publisher: Arkaro
+      accessed: 2026-12-24
+      kind: secondary
+      quote: "Grundfos, Bosch, Novo Nordisk, Carl Zeiss: these are not charities."
+    - url: https://www.hardproblems.com/articles/incorruptible-eric-ries
+      title: Incorruptible by Eric Ries, A Book Review
+      publisher: Hard Problems
+      accessed: 2026-12-24
+      kind: secondary
+      quote: Eric also tells the stories of companies like Grundfos, IKEA, Bosch, Zeiss, Rolex, Patagonia, and Anthropic.
+last_reviewed: 2026-12-24
+signals:
+  b_corp:
+    value: not found
+    status: unknown
+    searched:
+      - B Lab Find a B Corp directory, query "bosch" (29 fuzzy results, none a Bosch Group company)
+      - Web search of bcorporation.net for Bosch
+  ownership:
+    value: foundation-owned
+    status: verified
+    summary: >-
+      Robert Bosch Stiftung GmbH, a charitable company, holds about 94% of the share capital of
+      Robert Bosch GmbH. A company owned by the Bosch family holds about 5% and Robert Bosch GmbH
+      holds the rest. The Stiftung funds its work from the dividend it receives.
+    sources:
+      - url: https://assets.bosch.com/media/global/bosch_group/our_figures/pdf/bosch-annual-report-2025.pdf
+        title: Bosch annual report 2025
+        publisher: Robert Bosch GmbH
+        accessed: 2026-12-24
+        kind: company
+        quote: Ninety-four percent of the share capital of Robert Bosch GmbH is held by Robert Bosch Stiftung GmbH, a company with limited liability and a charitable purpose.
+      - url: https://www.bosch.us/our-company/bosch-group-worldwide/
+        title: Bosch Group worldwide
+        publisher: Bosch
+        accessed: 2026-12-24
+        kind: company
+        quote: The Stiftung finances its work from the dividend it receives as a shareholder in Robert Bosch GmbH.
+  mission_guardian:
+    value: present
+    status: verified
+    summary: >-
+      Robert Bosch Industrietreuhand KG holds about 93% of the voting rights but only 0.01% of the
+      capital. Bosch says it is charged with safeguarding the company's long-term existence and
+      financial independence, in line with the founder's will. Its general partners are Stefan
+      Asenkerschbaumer and Eberhard Veit; its limited partners include Christof Bosch.
+    sources:
+      - url: https://assets.bosch.com/media/global/bosch_group/our_figures/pdf/bosch-annual-report-2025.pdf
+        title: Bosch annual report 2025
+        publisher: Robert Bosch GmbH
+        accessed: 2026-12-24
+        kind: company
+        quote: It is entrusted with the task of safeguarding the company's long-term existence and in particular its financial independence
+      - url: https://www.bosch-presse.de/pressportal/de/en/company-page.html
+        title: Company page
+        publisher: Bosch Media Service
+        accessed: 2026-12-24
+        kind: company
+    open_questions:
+      - Read the partnership agreement of Robert Bosch Industrietreuhand KG, if public, to see how partners are chosen and what they may not do.
+  founder_control:
+    value: founder's descendants hold a minority of votes
+    status: verified
+    summary: >-
+      Robert Bosch died in 1942. His descendants hold about 7% of the voting rights, and Christof
+      Bosch is a limited partner of Robert Bosch Industrietreuhand KG. The family does not control
+      the votes.
+    sources:
+      - url: https://www.bosch.us/our-company/bosch-group-worldwide/
+        title: Bosch Group worldwide
+        publisher: Bosch
+        accessed: 2026-12-24
+        kind: company
+        quote: The approximately 7 percent of voting rights remaining are held by the founder's descendants.
+  governance_fortress:
+    value: present
+    status: verified
+    summary: >-
+      Robert Bosch GmbH is a private limited company with no listed shares. A trust holds about 93%
+      of the votes, and the charitable owner of 94% of the capital has no say over strategy. A
+      hostile purchase of the company is not possible through a market.
+    sources:
+      - url: https://www.bosch.us/our-company/bosch-group-worldwide/
+        title: Bosch Group worldwide
+        publisher: Bosch
+        accessed: 2026-12-24
+        kind: company
+        quote: Of the voting rights, some 93 percent are held by Robert Bosch Industrietreuhand KG.
+    open_questions:
+      - Check the articles of Robert Bosch GmbH for limits on transfer of shares.
+  market_pressure:
+    value: private, no listed shares
+    status: verified
+    summary: >-
+      No stock listing for the parent. Bosch says the ownership structure lets it plan long term
+      and make large upfront investments.
+    sources:
+      - url: https://www.bosch.us/our-company/bosch-group-worldwide/
+        title: Bosch Group worldwide
+        publisher: Bosch
+        accessed: 2026-12-24
+        kind: company
+        quote: It enables the company to plan over the long term and to undertake significant upfront investments
+  layoffs:
+    status: verified
+    summary: >-
+      Bosch announced large job cuts in 2024 and 2025, mainly in the Mobility business in Germany.
+      Group headcount fell from 429,416 at the end of 2023 to 417,859 at the end of 2024 and to
+      412,774 at the end of 2025. Bosch says that, net of portfolio and counting changes, there were
+      14,789 fewer associates in 2025.
+    events:
+      - date: 2024-11-22
+        count: 5500
+        share: 0.013
+        summary: >-
+          Up to about 5,500 jobs in the automotive business over several years, about 3,500 of them
+          by the end of 2027, with cuts at Hildesheim and Schwäbisch Gmünd. Share is computed against
+          the end-2023 headcount of 429,416.
+        status: claimed
+        sources:
+          - url: https://www.euronews.com/2024/11/22/german-auto-technology-supplier-bosch-to-cut-thousands-of-jobs
+            title: German auto technology supplier Bosch to cut thousands of jobs
+            publisher: Euronews (APTN)
+            published: 2024-11-22
+            accessed: 2026-12-24
+            kind: secondary
+            quote: reduce its automotive division workforce by as many as 5,500 jobs in the next several years
+      - date: 2025-09-25
+        count: 13000
+        share: 0.031
+        summary: >-
+          Bosch said it expects to cut about 13,000 more jobs, mainly at German Mobility sites, by the
+          end of 2030, to close a yearly cost gap of about 2.5 billion euros. Named sites include
+          Feuerbach (about 3,500), Schwieberdingen (about 1,750), Bühl/Bühlertal (about 1,550) and
+          Homburg (about 1,250). The press release is in German; its title translates as "Measures
+          to close the cost gap at Bosch Mobility, further job cuts unavoidable". Share is computed
+          against the end-2024 headcount of 417,859.
+        status: verified
+        sources:
+          - url: https://www.bosch-presse.de/pressportal/de/de/aktuelles-presse-statement-zu-entwicklungen-bei-bosch-mobility-279232.html
+            title: Maßnahmen zur Schließung der Kostenlücke bei Bosch Mobility, weiterer Stellenabbau unvermeidbar
+            publisher: Bosch Media Service
+            published: 2025-09-25
+            accessed: 2026-12-24
+            kind: company
+          - url: https://assets.bosch.com/media/global/bosch_group/our_figures/pdf/bosch-annual-report-2025.pdf
+            title: Bosch annual report 2025
+            publisher: Robert Bosch GmbH
+            accessed: 2026-12-24
+            kind: company
+    searched:
+      - Bosch Media Service press releases
+      - Bosch annual reports 2024 and 2025
+      - Web search for Bosch job cuts 2024 and 2025
+    open_questions:
+      - Find Bosch's own statement for the November 2024 cuts; only press reports were read.
+      - Earlier 2024 announcements (for example in Cross-Domain Computing Solutions, Power Tools and BSH) are not yet listed.
+      - Bosch later said talks with employee representatives on the Mobility cuts had concluded; that release was not read.
+  capital_allocation:
+    value: profits mostly retained, dividend funds the Stiftung
+    status: verified
+    summary: >-
+      Bosch reports research and development cost of about 7.9 billion euros in 2025, about 8.7% of
+      sales of 91 billion euros. The Stiftung lives on the dividend. Restructuring expenses of 1,940
+      million euros cut the 2025 EBIT margin from operations to 1.8%.
+    sources:
+      - url: https://assets.bosch.com/media/global/bosch_group/our_figures/pdf/bosch-annual-report-2025.pdf
+        title: Bosch annual report 2025
+        publisher: Robert Bosch GmbH
+        accessed: 2026-12-24
+        kind: company
+    open_questions:
+      - Find the dividend paid to Robert Bosch Stiftung each year and the share of profit it represents.
+      - What does board pay reward? The annual report was not read for this.
+  customer_outcomes:
+    value: diesel emissions fines and settlements, antitrust fine
+    status: verified
+    summary: >-
+      In May 2019 Stuttgart prosecutors fined Bosch 90 million euros for negligent breach of
+      supervisory duties over diesel engine software; Bosch accepted the fine. In November 2022
+      California settled with Bosch for 25 million dollars over its role in the Volkswagen and Fiat
+      Chrysler emissions cases. In December 2024 the French competition authority fined the French
+      subsidiary of BSH Hausgeräte 54 million euros. Bosch says only individual civil diesel cases
+      remain open and that it admits no liability in concluded cases.
+    sources:
+      - url: https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-california-air-resources-board-announce-25-million
+        title: Attorney General Bonta, California Air Resources Board Announce $25 Million Settlement with Bosch Over Emission Cheating Scandal
+        publisher: California Department of Justice
+        published: 2022-11-07
+        accessed: 2026-12-24
+        kind: primary
+        quote: Bosch will be required to pay $25 million
+      - url: https://uk.finance.yahoo.com/news/prosecutors-fine-bosch-90-million-111230553.html
+        title: Prosecutors fine Bosch 90 million euros for emissions cheating role
+        publisher: Reuters via Yahoo Finance
+        published: 2019-05-23
+        accessed: 2026-12-24
+        kind: secondary
+      - url: https://assets.bosch.com/media/en/global/bosch_group/our_figures/publication_archive/pdf_1/gb2024.pdf
+        title: Bosch annual report 2024
+        publisher: Robert Bosch GmbH
+        accessed: 2026-12-24
+        kind: company
+        quote: the French antitrust authority fined the French subsidiary of BSH Hausgeräte EUR 54 million on December 19, 2024. This decision is final.
+    searched:
+      - Web search for Bosch diesel fines and settlements
+      - Bosch annual reports 2024 and 2025, legal risks section
+    open_questions:
+      - The January 2019 US multistate and consumer settlements with Bosch (about 98.7 million dollars to states and about 27.5 million dollars to consumers, per state press releases) were not read; the state pages refused automated reads.
+      - Read the Stuttgart prosecutor's own 2019 notice.
+      - Add product recalls (CPSC, KBA) for Bosch and BSH appliances.

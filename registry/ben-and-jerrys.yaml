@@ -1,0 +1,202 @@
+id: ben-and-jerrys
+name: Ben & Jerry's
+legal_name: Ben & Jerry's Homemade, Inc.
+country: NL
+headquarters: Burlington, VT
+founded: 1978
+founders: [Ben Cohen, Jerry Greenfield]
+website: https://www.benjerry.com
+mission_statement:
+  text: >-
+    We have a progressive, nonpartisan social mission that seeks to meet human needs and eliminate
+    injustices in our local, national, and international communities by integrating these concerns
+    in our day-to-day business activities.
+  sources:
+    - url: https://www.benjerry.com/values
+      title: Our Values, Activism and Mission
+      publisher: Ben & Jerry's
+      accessed: 2026-12-24
+      kind: company
+      quote: >-
+        We have a progressive, nonpartisan social mission that seeks to meet human needs and
+        eliminate injustices in our local, national, and international communities by integrating
+        these concerns in our day-to-day business activities.
+last_reviewed: 2026-12-24
+signals:
+  legal_purpose:
+    value: no public benefit charter, social mission set by the 2000 merger agreement
+    status: verified
+    summary: >-
+      Ben & Jerry's Homemade is a Vermont close corporation, not a benefit corporation. Its social
+      mission is protected by contract, not by its charter. Agreements signed when Unilever bought
+      it in 2000 give an independent board primary responsibility for the social mission and brand
+      integrity. Magnum, the parent since 2025, told investors these terms would not change with the
+      spin-off. The independent directors say in court that Magnum has since broken them (see
+      mission_guardian).
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/2071668/000110465925106340/tm2515841-10_20fr12b.htm
+        title: The Magnum Ice Cream Company N.V. registration statement on Form 20-F
+        publisher: U.S. Securities and Exchange Commission
+        published: 2025-11-04
+        accessed: 2026-12-24
+        kind: primary
+        quote: corporation under the Vermont Business Corporation Act and is a certified B corporation
+  b_corp:
+    value: certified B Corp
+    status: verified
+    summary: >-
+      Certified since September 2012. The current overall B Impact score is 96.0. Earlier scores
+      were 88.7 (2012), 86.7 (2013), 101.2 (2014) and 110 (2017).
+    sources:
+      - url: https://www.bcorporation.net/en-us/find-a-b-corp/company/ben-and-jerrys/
+        title: Ben & Jerry's Homemade, Inc., Certified B Corporation
+        publisher: B Lab
+        accessed: 2026-12-24
+        kind: primary
+        quote: earned an overall score of 96.0
+    open_questions:
+      - The directory page does not show the year of the 96.0 score or the next recertification date.
+  ownership:
+    value: subsidiary of a listed company
+    status: verified
+    summary: >-
+      Wholly owned by The Magnum Ice Cream Company N.V. (Amsterdam) through Ben & Jerry's Holdco,
+      LLC. Unilever bought Ben & Jerry's in 2000 and spun its ice cream business off as Magnum in
+      December 2025, keeping a stake of about 19.9% in Magnum.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/2071668/000110465925106340/tm2515841-10_20fr12b.htm
+        title: The Magnum Ice Cream Company N.V. registration statement on Form 20-F
+        publisher: U.S. Securities and Exchange Commission
+        published: 2025-11-04
+        accessed: 2026-12-24
+        kind: primary
+        quote: it is anticipated that Unilever will hold (directly or indirectly) an interest of approximately 19.9 per cent. in the Company
+      - url: https://www.sec.gov/Archives/edgar/data/2071668/000110465926029805/micc-20251231x20f.htm
+        title: The Magnum Ice Cream Company N.V. Annual Report on Form 20-F 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-03-18
+        accessed: 2026-12-24
+        kind: primary
+      - url: https://benandjerrysfoundation.org/wp-content/uploads/2026/07/2026-06-30_Opposition-to-TMICC-Motion-to-Dismiss.pdf
+        title: Plaintiffs' memorandum in opposition to motion to dismiss fourth amended complaint, No. 1:24-cv-08641
+        publisher: U.S. District Court for the Southern District of New York (copy hosted by the Ben & Jerry's Foundation)
+        published: 2026-06-30
+        accessed: 2026-12-24
+        kind: primary
+        quote: Magnum demerged from Unilever on December 6, 2025.
+    open_questions:
+      - Read Unilever's current stake in Magnum from its latest filings.
+  mission_guardian:
+    value: independent board, authority in dispute
+    status: verified
+    summary: >-
+      Under the 2000 agreements the Ben & Jerry's board has 11 seats, nine filled by the existing
+      independent directors, and primary responsibility for the social mission and brand
+      integrity. The parent keeps control of finance and operations. In November 2024 the
+      independent directors sued Unilever in federal court in New York. They say Unilever blocked
+      statements on Gaza and on the Trump administration, blocked donations, and in March 2025 moved to
+      replace CEO Dave Stever without the required consultation. They also say that after the December 2025 spin-off Magnum adopted a
+      retroactive nine-year term limit to remove board chair Anuradha Mittal and other independent
+      directors. Magnum says its investigations found the chair no longer met the criteria to
+      serve, that the directors had no standing to sue, and that its governance changes followed
+      the merger agreement. On 2026-08-21 the judge dismissed most claims about the company's
+      activism, named Magnum as the main defendant, and let claims about payments and board
+      eligibility go on. The Ben & Jerry's Foundation joined the suit in 2026.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/2071668/000110465925106340/tm2515841-10_20fr12b.htm
+        title: The Magnum Ice Cream Company N.V. registration statement on Form 20-F
+        publisher: U.S. Securities and Exchange Commission
+        published: 2025-11-04
+        accessed: 2026-12-24
+        kind: primary
+        quote: These corporate governance arrangements will not change as a result of the Demerger.
+      - url: https://www.courthousenews.com/wp-content/uploads/2026/10/ben-and-jerrys-v-unilever-sdny-complaint.pdf
+        title: Complaint, Ben & Jerry's Homemade, Inc. v. Unilever PLC and Conopco, Inc., No. 1:24-cv-08641 (S.D.N.Y.)
+        publisher: U.S. District Court for the Southern District of New York (copy hosted by Courthouse News)
+        published: 2024-11-14
+        accessed: 2026-12-24
+        kind: primary
+        quote: Unilever has repeatedly failed to recognize and respect the Independent Board
+      - url: https://benandjerrysfoundation.org/wp-content/uploads/2026/07/2026-06-30_Opposition-to-TMICC-Motion-to-Dismiss.pdf
+        title: Plaintiffs' memorandum in opposition to motion to dismiss fourth amended complaint, No. 1:24-cv-08641
+        publisher: U.S. District Court for the Southern District of New York (copy hosted by the Ben & Jerry's Foundation)
+        published: 2026-06-30
+        accessed: 2026-12-24
+        kind: primary
+        quote: Those rules were designed to disqualify every independent director
+      - url: https://www.foodnavigator.com/Article/2026/08/27/ben-jerrys-board-lawsuit-narrowed-magnum-replaces-unilever/
+        title: Judge dismisses most of Ben & Jerry's claims against Unilever
+        publisher: FoodNavigator
+        published: 2026-08-27
+        accessed: 2026-12-24
+        kind: secondary
+      - url: https://www.bnnbloomberg.ca/business/2025/12/15/ben-jerrys-ousts-board-chair-mittal-as-it-sets-new-term-limits/
+        title: Ben & Jerry's ousts board chair Mittal as it sets new term limits
+        publisher: BNN Bloomberg
+        published: 2025-12-15
+        accessed: 2026-12-24
+        kind: secondary
+      - url: https://www.grocerygazette.co.uk/2026/03/24/ben-jerrys-foundation-joins-legal-fight-over-independence-from-magnum/
+        title: Ben & Jerry's Foundation joins legal fight over independence from Magnum
+        publisher: Grocery Gazette
+        published: 2026-03-24
+        accessed: 2026-12-24
+        kind: secondary
+    open_questions:
+      - Read the 2026-08-21 court order itself on CourtListener (docket 1:24-cv-08641) rather than press summaries.
+      - Who sits on the independent board now, and how many seats are filled?
+      - Read the 2000 merger agreement, section 6.14, for the board's exact powers.
+  founder_control:
+    value: founders hold no control
+    status: claimed
+    summary: >-
+      The company is wholly owned by Magnum, so the founders hold no ownership control. Jerry
+      Greenfield resigned from the company in September 2025, saying Unilever had kept the brand
+      silenced. Ben Cohen has publicly criticized Magnum's governance changes.
+    sources:
+      - url: https://www.fooddive.com/news/magnum-ice-cream-says-ben-jerrys-chair-doesnt-meet-criteria-to-serve/804732/
+        title: Magnum Ice Cream says Ben & Jerry's chair no longer meets criteria to serve
+        publisher: Food Dive
+        published: 2025-11-05
+        accessed: 2026-12-24
+        kind: secondary
+      - url: https://www.bnnbloomberg.ca/business/2025/12/15/ben-jerrys-ousts-board-chair-mittal-as-it-sets-new-term-limits/
+        title: Ben & Jerry's ousts board chair Mittal as it sets new term limits
+        publisher: BNN Bloomberg
+        published: 2025-12-15
+        accessed: 2026-12-24
+        kind: secondary
+  market_pressure:
+    value: parent listed on three exchanges
+    status: verified
+    summary: >-
+      Magnum is listed in Amsterdam, London and New York and reports to public investors. Its
+      filings name the Ben & Jerry's governance structure as a risk to the group's reputation and
+      operations.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/2071668/000110465926029805/micc-20251231x20f.htm
+        title: The Magnum Ice Cream Company N.V. Annual Report on Form 20-F 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-03-18
+        accessed: 2026-12-24
+        kind: primary
+        quote: listed on Euronext Amsterdam, the London Stock Exchange and the New York Stock Exchange
+      - url: https://www.sec.gov/Archives/edgar/data/2071668/000110465925106340/tm2515841-10_20fr12b.htm
+        title: The Magnum Ice Cream Company N.V. registration statement on Form 20-F
+        publisher: U.S. Securities and Exchange Commission
+        published: 2025-11-04
+        accessed: 2026-12-24
+        kind: primary
+  layoffs:
+    status: unknown
+    summary: >-
+      No layoff at Ben & Jerry's since 2020 was confirmed. In 2024 Unilever announced about 7,500
+      job cuts across the group alongside the ice cream spin-off, but no source read says how many
+      fell at Ben & Jerry's.
+    events: []
+    searched:
+      - Web search for Ben & Jerry's layoffs and job cuts, 2020 to 2026
+      - Magnum Form 20-F registration statement and 2025 annual report
+    open_questions:
+      - Check the Vermont WARN notice list for Ben & Jerry's.
+      - Did Magnum's restructuring after the spin-off cut Ben & Jerry's jobs?
