@@ -62,6 +62,7 @@ signals:
       - B Lab Find a B Corp directory, search for Hershey
   ownership:
     value: public company controlled by a school trust
+    tags: [foundation, public]
     status: verified
     summary: >-
       Listed on the New York Stock Exchange as HSY. Hershey Trust Company, as trustee for the
@@ -77,6 +78,7 @@ signals:
         quote: or 28.0% of the 202,689,450 shares of Common Stock outstanding following the conversion
   mission_guardian:
     value: Hershey Trust Company and the Pennsylvania Attorney General
+    tags: [present]
     status: verified
     summary: >-
       Hershey Trust Company, trustee for a trust whose sole beneficiary is Milton Hershey School,
@@ -95,6 +97,7 @@ signals:
       - The trust's duty runs to the school, not to the company's mission. Read the trust deed and the Pennsylvania statute.
   founder_control:
     value: no founder control
+    tags: [none]
     status: verified
     summary: >-
       The founder's trust, not a living founder, holds control. The board, not the trust board, is
@@ -109,6 +112,7 @@ signals:
         quote: The Company’s Board, and not the Hershey Trust Company board, is solely responsible and accountable for the Company’s management and performance.
   governance_fortress:
     value: dual class, trust holds 79% of votes
+    tags: [strong]
     status: verified
     summary: >-
       Class B shares carry 10 votes each. The trust can cast 79.0% of votes when both classes vote
@@ -134,6 +138,7 @@ signals:
       - The CBS page date reads 2002-08-26, but the article describes the September 2002 end of the sale. Confirm the date and read the Dauphin County Orphans' Court record.
   market_pressure:
     value: public company, NYSE
+    tags: [medium]
     status: verified
     summary: >-
       Common stock trades on the NYSE. Class B stock is not listed. Common holders alone elect
@@ -249,6 +254,7 @@ signals:
       - Check the Pennsylvania WARN list for 2024 and 2025 notices.
   capital_allocation:
     value: dividends and buybacks
+    tags: [returns]
     status: verified
     summary: >-
       Cash dividends in 2025 totaled about $1,085 million. Buybacks were $264.9 million in 2023,
@@ -273,6 +279,7 @@ signals:
       - The CEO pay figure annualizes pay for a CEO who started in August 2025. Read the proxy's pay versus performance section for what incentives reward.
   customer_outcomes:
     value: allergen recalls
+    tags: [recall]
     status: verified
     summary: >-
       In May 2021 Hershey recalled one lot of chocolate shell topping, about 1,700 bottles filled

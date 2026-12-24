@@ -19,6 +19,7 @@ last_reviewed: 2026-12-24
 signals:
   legal_purpose:
     value: public benefit corporation
+    tags: [benefit_corp]
     status: verified
     summary: >-
       Kickstarter reincorporated as a Delaware public benefit corporation in 2015. Its charter states
@@ -54,6 +55,7 @@ signals:
       - When did the B Corp certification end, and did Kickstarter say why?
   ownership:
     value: venture-backed private company
+    tags: [venture]
     status: claimed
     summary: >-
       Privately held. Fortune reported in 2024 that a16z crypto led a $100 million tender offer in
@@ -76,6 +78,7 @@ signals:
       - Who are the largest shareholders, and which share classes exist?
   founder_control:
     value: co-founder chaired the board in 2022
+    tags: [leads]
     status: verified
     summary: >-
       In 2022 Kickstarter named co-founder Perry Chen as board chair. Everette Taylor, not a
@@ -98,6 +101,7 @@ signals:
       - Kickstarter 2020 and 2025 benefit statements
   market_pressure:
     value: private, venture investors
+    tags: [medium]
     status: claimed
     summary: >-
       No public listing, so no quarterly earnings calls. A 2021 tender offer brought in new
@@ -171,6 +175,7 @@ signals:
       - Was the 2024 executive change a layoff, and were other staff affected?
   capital_allocation:
     value: low CEO pay ratio, 5% profit pledge
+    tags: [reinvest]
     status: verified
     summary: >-
       Kickstarter reports its pay ratios each year under its charter. In 2025 the CEO's total pay

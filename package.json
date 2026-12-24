@@ -10,8 +10,9 @@
   },
   "scripts": {
     "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build-registry.mjs",
     "test": "node --test test/*.test.mjs",
-    "serve": "node scripts/serve.mjs"
+    "serve": "node scripts/build-registry.mjs && node scripts/serve.mjs"
   },
   "dependencies": {
     "ajv": "8.20.0",

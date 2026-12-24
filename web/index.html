@@ -35,7 +35,7 @@
   .role b { display: block; margin-bottom: 4px; }
   .role span { display: block; font-size: 15px; color: var(--muted); }
   .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
-  .btn { font: inherit; font-weight: 600; border-radius: 999px; padding: 11px 20px; cursor: pointer; border: 1.5px solid var(--accent); background: var(--accent); color: var(--on-accent); }
+  .btn { font: inherit; font-weight: 600; border-radius: 999px; padding: 11px 20px; cursor: pointer; border: 1.5px solid var(--accent); background: var(--accent); color: var(--on-accent); text-decoration: none; display: inline-block; }
   .btn.ghost { background: transparent; color: var(--accent); }
   .btn[disabled] { opacity: .45; cursor: not-allowed; }
   label { display: block; font-weight: 600; margin: 16px 0 6px; }
@@ -116,11 +116,12 @@
     <div class="card" id="reviewWork"></div>
     <div class="card"><h2>What you want from an employer</h2><dl id="reviewAnswers"></dl></div>
     <div class="actions">
-      <button class="btn" type="button" id="download">Download my mission file</button>
+      <a class="btn" href="match.html">See companies that fit</a>
+      <button class="btn ghost" type="button" id="download">Download my mission file</button>
       <button class="btn ghost" type="button" id="edit">Change an answer</button>
       <button class="btn ghost" type="button" id="restart">Start over</button>
     </div>
-    <p class="note">The file is plain JSON. Open it here later to pick up where you left off. The match step comes next.</p>
+    <p class="note">The mission file is plain JSON. Open it here later to pick up where you left off.</p>
   </section>
 </main>
 

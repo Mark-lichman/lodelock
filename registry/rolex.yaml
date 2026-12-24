@@ -25,6 +25,7 @@ signals:
       - Web search of bcorporation.net for Rolex
   ownership:
     value: foundation-owned
+    tags: [foundation]
     status: claimed
     summary: >-
       Press and reference sources say the Fondation Hans Wilsdorf, a Geneva foundation entered in the
@@ -61,6 +62,7 @@ signals:
       - The Bilanz article is in German. It says Rolex belongs to the Fondation Hans Wilsdorf (translated from "Rolex gehört der Fondation Hans Wilsdorf").
   mission_guardian:
     value: foundation board, powers over Rolex not public
+    tags: [present]
     status: claimed
     summary: >-
       The foundation has an eight-member board. Bilanz says the board, chaired by Geneva lawyer
@@ -84,6 +86,7 @@ signals:
       - Order the commercial register extract for Fondation Hans Wilsdorf (UID CHE-101.796.922) and for Rolex SA from the Geneva register.
   founder_control:
     value: no founder control
+    tags: [none]
     status: claimed
     summary: >-
       Wikipedia says Hans Wilsdorf left all his shares to the foundation, as his will confirmed in
@@ -97,6 +100,7 @@ signals:
         quote: As confirmed by his will in 1960, he bequeathed all his shares to the foundation.
   governance_fortress:
     value: foundation sole owner, no listing
+    tags: [strong]
     status: claimed
     summary: >-
       Reference sources describe a single foundation owner, so no outside buyer can take Rolex over
@@ -111,6 +115,7 @@ signals:
       - Does the foundation deed forbid selling Rolex?
   market_pressure:
     value: private, no listed shares
+    tags: [low]
     status: claimed
     summary: >-
       No source read shows a stock listing; Wikipedia calls the foundation the sole owner. The
@@ -149,6 +154,7 @@ signals:
       - Find a Bucherer or Rolex statement on the Carl F. Bucherer closure.
   capital_allocation:
     value: acquisition of retailer Bucherer
+    tags: [reinvest]
     status: verified
     summary: >-
       Rolex decided to acquire Bucherer, a watch retailer, which keeps its name and operates on its
@@ -171,6 +177,7 @@ signals:
       - Confirm the Bucherer announcement date from the Rolex release; the newsroom page does not show it.
   customer_outcomes:
     value: one French competition fine
+    tags: [penalty]
     status: verified
     summary: >-
       On 2023-12-19 the French competition authority fined Rolex France 91.6 million euros for

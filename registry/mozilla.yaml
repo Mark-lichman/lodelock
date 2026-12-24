@@ -18,6 +18,7 @@ last_reviewed: 2026-12-24
 signals:
   legal_purpose:
     value: taxable subsidiary of a nonprofit, no benefit corporation status found
+    tags: [nonprofit]
     status: verified
     summary: >-
       Mozilla Corporation is a taxable, wholly owned subsidiary of the Mozilla Foundation, a
@@ -45,6 +46,7 @@ signals:
       - Web search of bcorporation.net for Mozilla
   ownership:
     value: foundation-owned
+    tags: [foundation]
     status: verified
     summary: >-
       The Mozilla Foundation owns Mozilla Corporation and its other for-profit subsidiaries, MZLA
@@ -66,6 +68,7 @@ signals:
         quote: a wholly owned entity of the Mozilla Foundation, there is no stock or employee stake in the corporation
   mission_guardian:
     value: Mozilla Foundation, the sole owner
+    tags: [present]
     status: claimed
     summary: >-
       As sole owner, the Foundation holds the shares that elect the Corporation's board. A 2005
@@ -90,6 +93,7 @@ signals:
       - The appointment wording comes from a 2005 email quoted in a blog comment. Confirm the current rule in the Corporation's bylaws or the Foundation's Form 990 Schedule R.
   founder_control:
     value: no founder leads the company
+    tags: [none]
     status: verified
     summary: >-
       Mitchell Baker stepped down as CEO in February 2024 and left the Foundation and Corporation
@@ -110,6 +114,7 @@ signals:
         kind: company
   governance_fortress:
     value: nonprofit sole owner
+    tags: [strong]
     status: verified
     summary: Because the Foundation owns all of the Corporation, no outside buyer or activist can acquire it without the Foundation's consent.
     sources:
@@ -120,6 +125,7 @@ signals:
         kind: company
   market_pressure:
     value: no outside investors, revenue depends on one search partner
+    tags: [low]
     status: verified
     summary: >-
       No shares trade and there are no venture investors. In 2024 about 86% of revenue from customer
@@ -184,6 +190,7 @@ signals:
             accessed: 2026-12-24
             kind: secondary
       - date: 2024-10-30
+        entity: Mozilla Foundation
         share: 0.3
         summary: >-
           The Mozilla Foundation, the nonprofit parent and not the Corporation, cut 30% of its staff
@@ -204,6 +211,7 @@ signals:
       - No 2025 or 2026 layoff was found. Confirm.
   customer_outcomes:
     value: one privacy complaint pending, no regulator finding found
+    tags: [none_found]
     status: claimed
     summary: >-
       On 2024-09-25 the privacy group noyb filed a GDPR complaint with the Austrian data protection

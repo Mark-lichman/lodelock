@@ -25,6 +25,7 @@ last_reviewed: 2026-12-24
 signals:
   legal_purpose:
     value: no public benefit charter, social mission set by the 2000 merger agreement
+    tags: [none]
     status: verified
     summary: >-
       Ben & Jerry's Homemade is a Vermont close corporation, not a benefit corporation. Its social
@@ -43,6 +44,7 @@ signals:
         quote: corporation under the Vermont Business Corporation Act and is a certified B corporation
   b_corp:
     value: certified B Corp
+    tags: [certified]
     status: verified
     summary: >-
       Certified since September 2012. The current overall B Impact score is 96.0. Earlier scores
@@ -58,6 +60,7 @@ signals:
       - The directory page does not show the year of the 96.0 score or the next recertification date.
   ownership:
     value: subsidiary of a listed company
+    tags: [parent]
     status: verified
     summary: >-
       Wholly owned by The Magnum Ice Cream Company N.V. (Amsterdam) through Ben & Jerry's Holdco,
@@ -88,6 +91,7 @@ signals:
       - Read Unilever's current stake in Magnum from its latest filings.
   mission_guardian:
     value: independent board, authority in dispute
+    tags: [disputed]
     status: verified
     summary: >-
       Under the 2000 agreements the Ben & Jerry's board has 11 seats, nine filled by the existing
@@ -148,6 +152,7 @@ signals:
       - Read the 2000 merger agreement, section 6.14, for the board's exact powers.
   founder_control:
     value: founders hold no control
+    tags: [none]
     status: claimed
     summary: >-
       The company is wholly owned by Magnum, so the founders hold no ownership control. Jerry
@@ -168,6 +173,7 @@ signals:
         kind: secondary
   market_pressure:
     value: parent listed on three exchanges
+    tags: [high]
     status: verified
     summary: >-
       Magnum is listed in Amsterdam, London and New York and reports to public investors. Its

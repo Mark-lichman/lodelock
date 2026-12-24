@@ -37,6 +37,7 @@ last_reviewed: 2026-12-24
 signals:
   founder_control:
     value: founders hold about half the votes through 10-vote shares
+    tags: [control]
     status: verified
     summary: >-
       Class B shares carry 10 votes, Class A one. On 2026-04-30 Matthew Prince held 39.0% and
@@ -72,6 +73,7 @@ signals:
       - The proxy says the current Class B shares convert when the founders hold less than 25% of their IPO Class B shares, which the special committee thought could happen as early as 2034. Confirm against the charter.
   governance_fortress:
     value: classified board, two-thirds vote to amend key charter terms
+    tags: [some]
     status: verified
     summary: >-
       The board has three classes with staggered three-year terms. Stockholders cannot act by
@@ -94,6 +96,7 @@ signals:
         quote: our stockholders will only be able to take action at a meeting of stockholders and not by written consent
   market_pressure:
     value: public on NYSE, gives quarterly guidance
+    tags: [medium]
     status: verified
     summary: >-
       Class A shares trade on the New York Stock Exchange as NET. Each quarter the earnings release
@@ -171,6 +174,7 @@ signals:
       - Check California WARN notices for the 2026 cuts.
   capital_allocation:
     value: no buyback found, CEO pay mostly stock
+    tags: [reinvest]
     status: verified
     summary: >-
       The 2025 10-K describes no share repurchase program. CEO Matthew Prince's 2025 pay totaled
@@ -194,6 +198,7 @@ signals:
       - What performance terms govern the 2025 CEO stock award?
   customer_outcomes:
     value: no SEC or FTC action found, one OFAC review closed without penalty
+    tags: [none_found]
     status: verified
     summary: >-
       Cloudflare made a voluntary self-disclosure to OFAC and the Bureau of Industry and Security

@@ -34,6 +34,7 @@ signals:
       - Novonesis corporate governance pages
   ownership:
     value: foundation-controlled, listed
+    tags: [foundation, public]
     status: verified
     summary: >-
       Novonesis was formed when Novozymes and Chr. Hansen merged in January 2024. The legal name is
@@ -56,6 +57,7 @@ signals:
       - Read the Novonesis 2025 annual report for the year-end shareholder table.
   mission_guardian:
     value: Novo Nordisk Foundation
+    tags: [present]
     status: verified
     summary: >-
       The Novo Nordisk Foundation must keep a majority of the votes through A shares in Novonesis,
@@ -78,6 +80,7 @@ signals:
       - Has the Foundation ever used its votes against the Novonesis board?
   founder_control:
     value: no founder control, foundation control
+    tags: [none]
     status: verified
     summary: >-
       No founder leads the company or holds the votes. Control sits with the Novo Nordisk
@@ -90,6 +93,7 @@ signals:
         kind: company
   governance_fortress:
     value: dual-class shares held by a foundation
+    tags: [strong]
     status: verified
     summary: >-
       Each DKK 1 of A shares carries ten votes and each DKK 1 of B shares one vote. A shares are
@@ -112,6 +116,7 @@ signals:
         kind: company
   market_pressure:
     value: listed, foundation holds most votes
+    tags: [medium]
     status: verified
     summary: >-
       The B shares are quoted on Nasdaq Copenhagen and carry no transfer limits. The Foundation's
@@ -138,6 +143,7 @@ signals:
       - A former employee's LinkedIn post mentions a restructuring with no date or count. Confirm it.
   capital_allocation:
     value: dividend paid, buybacks not yet checked
+    tags: [balanced]
     status: claimed
     summary: >-
       A release on the 2025 annual report, dated 2026-02-25, proposes a dividend of DKK 4.25 per

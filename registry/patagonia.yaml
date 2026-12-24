@@ -55,6 +55,7 @@ last_reviewed: 2026-12-24
 signals:
   legal_purpose:
     value: California benefit corporation
+    tags: [benefit_corp]
     status: verified
     summary: >-
       Patagonia says it is a California benefit corporation and wrote its values into its corporate
@@ -71,6 +72,7 @@ signals:
       - Read the articles of incorporation in the California Secretary of State business search to confirm the benefit corporation election and its date.
   b_corp:
     value: certified B Corp
+    tags: [certified]
     status: verified
     summary: Certified since December 2011. Overall B Impact Score 166.0. Earlier scores were 151.4 (2020), 151.5 (2016), 113.9 (2014) and 107.3 (2011).
     sources:
@@ -82,6 +84,7 @@ signals:
         quote: Based on the B Impact assessment, Patagonia earned an overall score of 166.0.
   ownership:
     value: purpose trust and nonprofit
+    tags: [foundation]
     status: verified
     summary: >-
       Since September 2022 the Patagonia Purpose Trust holds all voting stock, about 2% of the
@@ -98,6 +101,7 @@ signals:
       - Read the Holdfast Collective's IRS Form 990 filings for its holdings and grants.
   mission_guardian:
     value: Patagonia Purpose Trust
+    tags: [present]
     status: verified
     summary: >-
       The trust holds all voting stock. It approves who sits on the board and any change to the
@@ -121,6 +125,7 @@ signals:
       - The trust deed is not public. Who are the trustees, and is there a named purpose protector who can enforce the trust?
   founder_control:
     value: founder family guides the trust and sits on the board
+    tags: [leads]
     status: verified
     summary: >-
       The Chouinard family elects and oversees the leadership of the Patagonia Purpose Trust, sits
@@ -138,6 +143,7 @@ signals:
       - Confirm the current CEO and board, since the list dates from 2022.
   governance_fortress:
     value: no tradable voting stock
+    tags: [strong]
     status: verified
     summary: >-
       All voting stock sits in the purpose trust, and charter changes need the trust's approval.
@@ -154,6 +160,7 @@ signals:
       - Can the trust itself sell the voting stock? The trust deed is not public.
   market_pressure:
     value: private, no outside investors
+    tags: [low]
     status: verified
     summary: >-
       Not listed. The founder wrote that going public was rejected because of short-term pressure.
@@ -238,6 +245,7 @@ signals:
       - Read CEO Ryan Gellert's LinkedIn post for the 2024 announcement date.
   capital_allocation:
     value: profits after reinvestment paid as a dividend to the nonprofit
+    tags: [reinvest]
     status: verified
     summary: >-
       Each year, money left after reinvestment goes as a dividend to the Holdfast Collective.
@@ -262,6 +270,7 @@ signals:
       - The yearly dividend amounts are not public. The Holdfast Collective's Form 990 may show them.
   customer_outcomes:
     value: two product recalls found
+    tags: [recall]
     status: verified
     summary: >-
       In March 2023 Patagonia and CPSC recalled about 8,000 infant base layer sets in the US

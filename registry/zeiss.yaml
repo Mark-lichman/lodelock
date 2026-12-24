@@ -32,6 +32,7 @@ signals:
       - Web search of bcorporation.net for Zeiss
   ownership:
     value: foundation-owned
+    tags: [foundation]
     status: verified
     summary: >-
       The Carl-Zeiss-Stiftung, founded by Ernst Abbe in 1889, is the sole shareholder of Carl Zeiss
@@ -58,6 +59,7 @@ signals:
         kind: company
   mission_guardian:
     value: present
+    tags: [present]
     status: verified
     summary: >-
       The statute sets two foundation bodies. The Foundation Administration is the science ministers
@@ -76,6 +78,7 @@ signals:
       - Who sits on the Shareholder Council today?
   founder_control:
     value: no founder or family control
+    tags: [none]
     status: verified
     summary: >-
       Ernst Abbe set up the foundation in 1889, and it has been sole owner of Carl Zeiss since 1891.
@@ -88,6 +91,7 @@ signals:
         kind: primary
   governance_fortress:
     value: present
+    tags: [strong]
     status: verified
     summary: >-
       The statute bars the foundation from selling its shares or letting third parties hold shares
@@ -102,6 +106,7 @@ signals:
         quote: The shares of the Foundation in the operating enterprises may not be sold.
   market_pressure:
     value: private parent, one listed subsidiary
+    tags: [low]
     status: verified
     summary: >-
       Carl Zeiss AG has no outside shareholders. Its medical technology subsidiary, Carl Zeiss Meditec
@@ -160,6 +165,7 @@ signals:
       - Events from 2020 to 2025 were not searched in depth.
   capital_allocation:
     value: statute caps profit distribution
+    tags: [reinvest]
     status: verified
     summary: >-
       The statute caps the share of each company's consolidated net income paid to the foundation,
@@ -184,6 +190,7 @@ signals:
       - What does board pay reward? The statute asks that pay be proportionate; the pay terms were not read.
   customer_outcomes:
     value: product recalls, no fines found
+    tags: [recall]
     status: verified
     summary: >-
       The US FDA lists device recalls by Carl Zeiss Meditec, including a Class 2 recall of Intrabeam

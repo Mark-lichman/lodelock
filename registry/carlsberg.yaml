@@ -31,6 +31,7 @@ signals:
       - Read the objects clause of the Carlsberg A/S articles of association.
   ownership:
     value: foundation-controlled, listed
+    tags: [foundation, public]
     status: verified
     summary: >-
       The Carlsberg Foundation is the largest shareholder. Its shares give it 77.53% of the votes
@@ -51,6 +52,7 @@ signals:
         quote: The Company's largest shareholder is the Carlsberg Foundation.
   mission_guardian:
     value: Carlsberg Foundation
+    tags: [present]
     status: verified
     summary: >-
       A main purpose of the Foundation is to ensure its long-term ownership of Carlsberg A/S by
@@ -79,6 +81,7 @@ signals:
       - Read the Foundation charter PDF for how its board members are chosen.
   founder_control:
     value: no founder control, foundation control
+    tags: [none]
     status: verified
     summary: >-
       The Carlsberg Foundation holds the voting majority. No source read shows a founder family
@@ -91,6 +94,7 @@ signals:
         kind: company
   governance_fortress:
     value: foundation must keep 51% of the votes
+    tags: [strong]
     status: verified
     summary: >-
       The Foundation charter requires it to keep at least 51% of the votes in Carlsberg A/S. A 2013
@@ -113,6 +117,7 @@ signals:
       - Confirm the votes per A and B share in the Carlsberg A/S articles of association.
   market_pressure:
     value: listed, foundation holds most votes
+    tags: [medium]
     status: verified
     summary: >-
       Carlsberg A/S has public shareholders, and MFS reported a holding above 5%. The Foundation's
@@ -204,6 +209,7 @@ signals:
       - Check for cuts linked to the Britvic integration, where Carlsberg raised its cost synergy target in 2025 because of people-related synergies.
   capital_allocation:
     value: dividends paid, debt raised for Britvic
+    tags: [balanced]
     status: verified
     summary: >-
       For 2025 the board proposed a dividend of DKK 29.0 per share, DKK 3,847m in all, a 48% payout
@@ -221,6 +227,7 @@ signals:
       - Read the 2025 annual report for share buyback status and the remuneration report for incentive measures.
   customer_outcomes:
     value: one competition fine found
+    tags: [penalty]
     status: claimed
     summary: >-
       In September 2021 the Competition Commission of India fined Carlsberg India about 1.2 billion

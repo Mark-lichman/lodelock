@@ -44,6 +44,7 @@ signals:
       - B Lab company pages for the slugs rei, rei-co-op and recreational-equipment-inc (all 404)
   ownership:
     value: consumer co-operative
+    tags: [cooperative]
     status: verified
     summary: >-
       Members own the co-op. REI reports more than 26 million members. Members receive a yearly
@@ -71,6 +72,7 @@ signals:
         quote: a store credit equal to 10% of what they spent on full price items the year before
   mission_guardian:
     value: members elect the board, the board controls the ballot
+    tags: [weak]
     status: claimed
     summary: >-
       Members elect directors to three-year terms. Since bylaw changes in the early 2000s, only
@@ -89,6 +91,7 @@ signals:
       - REI's governance, board and newsroom pages refused automated reads (403). Read the bylaws and the 2026 election release to verify.
   founder_control:
     value: no founder role
+    tags: [none]
     status: claimed
     summary: >-
       REI was formed in 1938 by 23 friends. CEO Mary Beth Laughton took over in spring 2025 from
@@ -118,6 +121,7 @@ signals:
       - Do the articles or bylaws limit a sale, merger or conversion of the co-op, and what member vote would one need?
   market_pressure:
     value: co-op, not listed
+    tags: [low]
     status: verified
     summary: >-
       No public listing. REI lost $156.4 million in 2024 and $54.3 million in
@@ -246,6 +250,7 @@ signals:
       - Search results report three store closings in 2026 (Paramus, Boston, SoHo). Read those reports and check whether the 2026 New York notice is the SoHo store.
   capital_allocation:
     value: member rewards and employee profit sharing, no outside shareholders
+    tags: [reinvest]
     status: verified
     summary: >-
       In 2025 REI paid $203 million to members through Co-op Member Rewards and $121.9 million in
@@ -271,6 +276,7 @@ signals:
       - Read REI's audited 2025 financial statements (the PDF refused automated reads).
   customer_outcomes:
     value: one 2024 CPSC recall
+    tags: [recall]
     status: verified
     summary: >-
       On 2024-06-27 REI recalled about 75,860 Co-op Cycles REV children's bikes because the

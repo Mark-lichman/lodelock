@@ -45,6 +45,28 @@ Quote the exact words that support the claim in `quote` when you can.
 
 `value` is a short answer in plain words, such as `public benefit corporation`, `foundation-owned` or `not found`. Put the detail in `summary`. Put the next research step in `open_questions`.
 
+## Tags
+
+`tags` holds the controlled words the match step reads. The schema allows only the words below. Leave tags out when the status is `unknown`.
+
+| Signal | Allowed tags |
+|---|---|
+| `legal_purpose` | `benefit_corp`, `nonprofit`, `none` |
+| `b_corp` | `certified`, `former`, `none` |
+| `ownership` | `foundation`, `employees`, `cooperative`, `founders`, `family`, `public`, `venture`, `parent` (the owner type with control comes first) |
+| `mission_guardian` | `present`, `weak`, `disputed`, `none` |
+| `founder_control` | `control`, `leads`, `none` |
+| `governance_fortress` | `strong`, `some`, `none` |
+| `mission_drive` | `present`, `none` |
+| `market_pressure` | `low`, `medium`, `high`, plus `activist_on_board` |
+| `capital_allocation` | `reinvest`, `balanced`, `returns` |
+| `customer_outcomes` | `none_found`, `recall`, `warning`, `penalty` |
+| `director_oath` | `present`, `none` |
+
+`layoffs` has no tags. The match reads its events. If a layoff happened at a related entity that the file does not describe, such as a parent foundation, set `entity` on the event. The match then shows the event but does not score it.
+
+A `layoffs` signal with no events and a status of `verified` or `claimed` needs `sources`, such as the company's own no-layoff statement.
+
 ## Neutral words
 
 Lodelock reports facts. It never calls a company good or bad. Write "CMS fined the company $18,668 for overcharges in 2022", not "the company cheats members".

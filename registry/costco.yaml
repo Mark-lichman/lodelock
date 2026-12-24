@@ -74,6 +74,7 @@ signals:
       - B Lab company pages for the slugs costco, costco-wholesale and costco-wholesale-corporation (all 404)
   ownership:
     value: public shareholders
+    tags: [public]
     status: verified
     summary: >-
       Listed on Nasdaq as COST. The 2026 proxy names two holders above 5%, Vanguard at 7.49% and
@@ -101,6 +102,7 @@ signals:
       - Summaries and reviews of Incorruptible
   founder_control:
     value: no founder on the board
+    tags: [none]
     status: verified
     summary: >-
       Co-founder Jeff Brotman died in July 2017. Co-founder Jim Sinegal did not stand for
@@ -122,6 +124,7 @@ signals:
         quote: didn't stand for re-election to the company’s board
   governance_fortress:
     value: some takeover terms, classified board removed
+    tags: [some]
     status: verified
     summary: >-
       Article IX requires a majority of all votes entitled to be cast, not of votes cast, to amend
@@ -164,6 +167,7 @@ signals:
       - Ries's comment describes a supermajority of all shares. The current articles show a majority of all shares for mergers. Confirm which terms Ries means.
   market_pressure:
     value: public company, index funds are the largest holders
+    tags: [high]
     status: verified
     summary: >-
       Listed on Nasdaq with 10,703 holders of record on 2026-09-29. Vanguard and BlackRock are the
@@ -226,6 +230,7 @@ signals:
       - Check the Washington and California WARN databases for Costco notices.
   capital_allocation:
     value: buybacks, regular and special dividends, pay tied to sales and pre-tax income
+    tags: [returns]
     status: verified
     summary: >-
       Costco bought back $847 million of stock in fiscal 2026, $903 million in 2025 and $698 million
@@ -250,6 +255,7 @@ signals:
       - List earlier special dividends from past 10-K filings.
   customer_outcomes:
     value: ACSI 81, one 2017 pharmacy settlement
+    tags: [penalty]
     status: claimed
     summary: >-
       Costco scored 81 in the ACSI supermarket study in both 2025 and 2026. In January 2017 Costco

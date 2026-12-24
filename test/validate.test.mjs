@@ -81,3 +81,21 @@ test("the bad fixture folder fails", () => {
   const results = validateDir(join(here, "fixtures", "bad"), today);
   assert.ok(results.every((r) => r.errors.length > 0));
 });
+
+test("a claimed layoffs signal with no events needs sources", () => {
+  const validate = loadValidator();
+  const c = base();
+  c.signals.layoffs = { status: "claimed", events: [] };
+  assert.equal(validate(c), false);
+  c.signals.layoffs.sources = [source("company")];
+  assert.equal(validate(c), true);
+});
+
+test("a tag outside the signal's list fails the schema", () => {
+  const validate = loadValidator();
+  const c = base();
+  c.signals.ownership = { value: "family", tags: ["family"], status: "claimed", sources: [source("secondary")] };
+  assert.equal(validate(c), true);
+  c.signals.ownership.tags = ["benefit_corp"];
+  assert.equal(validate(c), false);
+});

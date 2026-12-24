@@ -19,6 +19,7 @@ last_reviewed: 2026-12-24
 signals:
   founder_control:
     value: co-founder holds 74% of the votes but no longer runs the company
+    tags: [control]
     status: verified
     summary: >-
       Class B shares carry 10 votes, Class A one. On 2026-03-23 co-founder Dustin Moskovitz held
@@ -54,6 +55,7 @@ signals:
         the next proxy for his holdings and board status.
   governance_fortress:
     value: classified board, supermajority to amend some charter terms
+    tags: [some]
     status: verified
     summary: >-
       The 10-K lists a classified board, removal of directors only for cause, a supermajority to
@@ -71,6 +73,7 @@ signals:
       - Which charter terms need a supermajority, and what is the threshold? Read the restated certificate of incorporation.
   market_pressure:
     value: public on NYSE and LTSE, gives quarterly guidance
+    tags: [medium]
     status: verified
     summary: >-
       Class A shares trade on the New York Stock Exchange and, since August 2021, the Long-Term
@@ -147,6 +150,7 @@ signals:
       - How many people did the fiscal 2027 restructuring initiatives affect?
   capital_allocation:
     value: buybacks, CEO pay mostly stock
+    tags: [returns]
     status: verified
     summary: >-
       A buyback program began in June 2024. In the year ended 2026-01-31 Asana bought back about
@@ -177,6 +181,7 @@ signals:
       - How much of the CEO's stock award depends on performance goals, and which ones?
   customer_outcomes:
     value: no regulator action found, one 2025 data exposure bug
+    tags: [none_found]
     status: claimed
     summary: >-
       On 2025-06-04 Asana found a bug in its MCP server that could have shown some data from one

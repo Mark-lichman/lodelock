@@ -19,6 +19,7 @@ last_reviewed: 2026-12-24
 signals:
   legal_purpose:
     value: nonprofit 501(c)(3) foundation, operated through an LLC
+    tags: [nonprofit]
     status: verified
     summary: >-
       Signal Technology Foundation is a 501(c)(3) nonprofit formed in 2018 to support Signal. The app
@@ -48,6 +49,7 @@ signals:
       - Web search of bcorporation.net for Signal
   ownership:
     value: nonprofit foundation
+    tags: [foundation]
     status: claimed
     summary: >-
       Signal Messenger, LLC operates the app. Wikipedia calls it a subsidiary of Signal Technology
@@ -63,6 +65,7 @@ signals:
       - Read Schedule R of the Foundation's Form 990 to confirm that it owns Signal Messenger, LLC. The ProPublica XML download was blocked for automated reads.
   mission_guardian:
     value: nonprofit foundation board
+    tags: [present]
     status: claimed
     summary: >-
       The Foundation's board lists Amba Kak, Brian Acton, Jay Sullivan, Katherine Maher and Meredith
@@ -78,6 +81,7 @@ signals:
       - Two of five directors, Acton and Whittaker, also run Signal Messenger. Are any directors independent of management?
   founder_control:
     value: a co-founder leads the company
+    tags: [leads]
     status: verified
     summary: >-
       Moxie Marlinspike stepped down as CEO in January 2022, and co-founder Brian Acton became interim
@@ -98,6 +102,7 @@ signals:
         quote: Its executive chair, WhatsApp co-founder Brian Acton, will serve as Signal's interim CEO in the meantime.
   market_pressure:
     value: no investors, donation-funded
+    tags: [low]
     status: verified
     summary: >-
       Signal says it is a nonprofit with no investors pushing for growth, funded by donations and an initial loan from
@@ -138,6 +143,7 @@ signals:
       - Check California WARN notices for Signal Messenger, LLC.
   capital_allocation:
     value: no dividends or buybacks, pay reported on Form 990
+    tags: [reinvest]
     status: verified
     summary: >-
       As a nonprofit it pays no dividends. Its 2025 Form 990 reports pay for officers and key staff,
@@ -158,6 +164,7 @@ signals:
         kind: company
   customer_outcomes:
     value: few regulator actions, data handed to courts limited by design
+    tags: [penalty]
     status: claimed
     summary: >-
       Signal publishes the subpoenas and warrants it receives, the latest dated 2026-11-03, and says it

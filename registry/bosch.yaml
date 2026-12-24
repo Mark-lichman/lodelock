@@ -43,6 +43,7 @@ signals:
       - Web search of bcorporation.net for Bosch
   ownership:
     value: foundation-owned
+    tags: [foundation]
     status: verified
     summary: >-
       Robert Bosch Stiftung GmbH, a charitable company, holds about 94% of the share capital of
@@ -63,6 +64,7 @@ signals:
         quote: The Stiftung finances its work from the dividend it receives as a shareholder in Robert Bosch GmbH.
   mission_guardian:
     value: present
+    tags: [present]
     status: verified
     summary: >-
       Robert Bosch Industrietreuhand KG holds about 93% of the voting rights but only 0.01% of the
@@ -85,6 +87,7 @@ signals:
       - Read the partnership agreement of Robert Bosch Industrietreuhand KG, if public, to see how partners are chosen and what they may not do.
   founder_control:
     value: founder's descendants hold a minority of votes
+    tags: [none]
     status: verified
     summary: >-
       Robert Bosch died in 1942. His descendants hold about 7% of the voting rights, and Christof
@@ -99,6 +102,7 @@ signals:
         quote: The approximately 7 percent of voting rights remaining are held by the founder's descendants.
   governance_fortress:
     value: present
+    tags: [strong]
     status: verified
     summary: >-
       Robert Bosch GmbH is a private limited company with no listed shares. A trust holds about 93%
@@ -115,6 +119,7 @@ signals:
       - Check the articles of Robert Bosch GmbH for limits on transfer of shares.
   market_pressure:
     value: private, no listed shares
+    tags: [low]
     status: verified
     summary: >-
       No stock listing for the parent. Bosch says the ownership structure lets it plan long term
@@ -183,6 +188,7 @@ signals:
       - Bosch later said talks with employee representatives on the Mobility cuts had concluded; that release was not read.
   capital_allocation:
     value: profits mostly retained, dividend funds the Stiftung
+    tags: [reinvest]
     status: verified
     summary: >-
       Bosch reports research and development cost of about 7.9 billion euros in 2025, about 8.7% of
@@ -199,6 +205,7 @@ signals:
       - What does board pay reward? The annual report was not read for this.
   customer_outcomes:
     value: diesel emissions fines and settlements, antitrust fine
+    tags: [penalty]
     status: verified
     summary: >-
       In May 2019 Stuttgart prosecutors fined Bosch 90 million euros for negligent breach of

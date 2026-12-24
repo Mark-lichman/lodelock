@@ -47,6 +47,7 @@ signals:
       - Page through the full directory results or search "Ingka" by exact name.
   ownership:
     value: foundation-owned
+    tags: [foundation]
     status: verified
     summary: >-
       Ingka Group is owned by Stichting INGKA Foundation, a Dutch foundation with no owners. Ingka
@@ -69,6 +70,7 @@ signals:
       - Inter IKEA Group's ultimate owner (Interogo Foundation or the Inter IKEA Foundation demerged in 2023) needs a primary source.
   mission_guardian:
     value: foundation board, family in minority
+    tags: [present]
     status: claimed
     summary: >-
       A 2018 Copenhagen Business School case study says the Kamprad family is entitled to seats on
@@ -86,6 +88,7 @@ signals:
       - Read the statutes of Stichting INGKA Foundation and list its board members and powers.
   founder_control:
     value: founder's family holds minority board seats
+    tags: [none]
     status: verified
     summary: >-
       Founder Ingvar Kamprad has died. Jonas Kamprad and Peter Kamprad sit on the eight-member
@@ -105,6 +108,7 @@ signals:
         quote: founded by the late Ingvar Kamprad
   governance_fortress:
     value: foundation sole owner, no listing
+    tags: [strong]
     status: verified
     summary: >-
       Ingka has one owner, the INGKA Foundation, and no listed shares, so no outside buyer can take
@@ -120,6 +124,7 @@ signals:
       - Do the INGKA Foundation statutes forbid selling Ingka Group?
   market_pressure:
     value: private, no listed shares
+    tags: [low]
     status: verified
     summary: Not listed, and no dividends go to private shareholders.
     sources:
@@ -159,6 +164,7 @@ signals:
       - Eurofound lists 800 to 995 Ingka job losses, mainly in Sweden; the Eurofound page was not read.
   capital_allocation:
     value: most profit reinvested
+    tags: [reinvest]
     status: verified
     summary: >-
       Ingka says its profit can only be reinvested or paid as a dividend to the INGKA Foundation. In
@@ -174,6 +180,7 @@ signals:
       - What does management pay reward?
   customer_outcomes:
     value: product recalls
+    tags: [recall]
     status: verified
     summary: >-
       The US CPSC lists several IKEA recalls from 2023 to 2025, including 365+ VÄRDEFULL garlic

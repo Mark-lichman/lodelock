@@ -10,6 +10,7 @@ last_reviewed: 2026-12-24
 signals:
   legal_purpose:
     value: public benefit corporation
+    tags: [benefit_corp]
     status: verified
     summary: >-
       A Delaware public benefit corporation since its founding in 2015. Its charter names one
@@ -38,6 +39,7 @@ signals:
       - Confirm the public benefit clause is unchanged in the current certificate of incorporation.
   b_corp:
     value: certified B Corp
+    tags: [certified]
     status: verified
     summary: >-
       Certified since August 2016. The current overall B Impact score is 84.2. Earlier scores were
@@ -53,6 +55,7 @@ signals:
       - The directory page does not show the year of the current score. Check when it was last recertified.
   ownership:
     value: public company, one share class
+    tags: [public]
     status: verified
     summary: >-
       Common stock trades on the NYSE. As of 2026-04-09 the largest holders were JP Morgan Chase
@@ -68,6 +71,7 @@ signals:
         quote: We have based our calculation of the percentage of beneficial ownership on 76,818,039 shares of our common stock outstanding as of April 9, 2026.
   founder_control:
     value: founders lead, no voting control
+    tags: [leads]
     status: verified
     summary: >-
       Co-founders Daniel Schreiber (CEO) and Shai Wininger (President) run the company. They held
@@ -88,6 +92,7 @@ signals:
         kind: primary
   governance_fortress:
     value: classified board, PBC merger vote, insurance law
+    tags: [some]
     status: verified
     summary: >-
       The board has three classes with staggered terms, and directors can be removed only for
@@ -106,6 +111,7 @@ signals:
           three-year terms and directors are only able to be removed from office for cause
   market_pressure:
     value: public, NYSE-listed
+    tags: [high]
     status: verified
     summary: >-
       Lemonade filed its S-1 in 2020, its common stock trades on the NYSE, and it reports
@@ -161,6 +167,7 @@ signals:
       - Check the New York WARN notice list.
   capital_allocation:
     value: no buyback found, CEO pay ratio 57 to 1, yearly Giveback
+    tags: [reinvest]
     status: verified
     summary: >-
       CEO Daniel Schreiber's 2025 total pay was $6,076,514 against median employee pay of
@@ -188,6 +195,7 @@ signals:
       - How large was the Giveback in each year since 2020?
   customer_outcomes:
     value: three state insurance penalties found
+    tags: [penalty]
     status: verified
     summary: >-
       Connecticut fined Lemonade Insurance Company $210,000 on 2022-03-08 over unlicensed claims

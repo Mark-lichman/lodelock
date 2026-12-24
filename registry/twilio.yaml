@@ -9,6 +9,7 @@ last_reviewed: 2026-12-24
 signals:
   founder_control:
     value: no founder control, single share class since 2023
+    tags: [none]
     status: verified
     summary: >-
       Class B shares with 10 votes each converted to one-vote Class A shares on 2023-06-28, seven
@@ -38,6 +39,7 @@ signals:
         kind: primary
   governance_fortress:
     value: classified board being phased out, supermajority votes removed
+    tags: [some]
     status: verified
     summary: >-
       At the 2025 annual meeting stockholders approved charter changes to declassify the board and
@@ -59,6 +61,7 @@ signals:
         kind: primary
   market_pressure:
     value: public on NYSE only, activist investors since 2023, quarterly guidance
+    tags: [high, activist_on_board]
     status: verified
     summary: >-
       Twilio listed on the Long-Term Stock Exchange in August 2021 and left it on 2022-12-29 to cut
@@ -174,6 +177,7 @@ signals:
       - Add headcounts for each plan from WARN notices or company letters.
   capital_allocation:
     value: large buybacks, CEO pay tied to free cash flow and stock return
+    tags: [returns]
     status: verified
     summary: >-
       Twilio bought back 36.8 million shares for $2.3 billion in 2024 and 8.0 million shares for
@@ -197,6 +201,7 @@ signals:
         kind: primary
   customer_outcomes:
     value: no SEC or FTC action against the company found, 2022 data breach
+    tags: [none_found]
     status: verified
     summary: >-
       The 10-K says a 2022 incident let attackers use employee credentials to reach customer data,

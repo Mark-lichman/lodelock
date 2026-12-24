@@ -31,6 +31,7 @@ signals:
       - B Lab company pages for the slugs publix and publix-super-markets (both 404)
   ownership:
     value: employee-owned
+    tags: [employees]
     status: verified
     summary: >-
       Publix calls itself the largest employee-owned company in the U.S. Stock is sold only to
@@ -75,6 +76,7 @@ signals:
       - The 401(k) trustee, Tina P. Johnson, is also on the ESOP committee with the executive chairman and an officer. Together the plans hold 29.6% of shares. Check whether 401(k) participants can direct votes.
   founder_control:
     value: not founder-led
+    tags: [none]
     status: verified
     summary: >-
       CEO Kevin S. Murphy and Executive Chairman Randall T. Jones, Sr. lead the company. The proxy
@@ -91,6 +93,7 @@ signals:
       - The proxy gives no family relationship for Jennifer A. Jenkins. Confirm whether she is related to the founder, George Jenkins.
   governance_fortress:
     value: stock sold only to employees and directors, company has first right to buy
+    tags: [strong]
     status: verified
     summary: >-
       Publix stock is offered only to current employees and directors. The ESOP, 401(k), employee
@@ -109,6 +112,7 @@ signals:
       - Read the articles of incorporation and bylaws for charter terms on mergers and director removal.
   market_pressure:
     value: not listed, employee shareholders
+    tags: [low]
     status: verified
     summary: >-
       No exchange listing and no outside investors on a market. The board sets the share price.
@@ -124,15 +128,30 @@ signals:
     status: claimed
     summary: >-
       No Publix layoff since 2008 was found. Publix says it has never had a layoff since its founding
-      in 1930 (company careers page, https://jobs.publix.com/2025/04/04/five-ways-working-for-publix-can-change-your-life/,
-      quote "Publix takes pride in its remarkable history of never having experienced a layoff since its founding in 1930.").
-      A Publix communications director repeated this in October 2025 (The Shelby Report,
-      https://theshelbyreport.com/2025/10/10/a-place-for-everyone-publix-offers-sense-of-family-belonging-career-paths/).
-      WARNTracker lists one Publix WARN notice, 56 workers in Alpharetta, GA in 2003, before the
-      period searched. In July 2026 a contractor, Freight Handlers, laid off 168 of its own workers
-      at Publix distribution centers after Publix ended its contract
-      (Business Observer, https://www.businessobserverfl.com/news/2026/jul/21/layoffs-publix-facilities-lakeland-sarasota/).
-      Those workers were not Publix employees.
+      in 1930, and a Publix communications director repeated this in October 2025. WARNTracker lists
+      one Publix WARN notice, 56 workers in Alpharetta, GA in 2003, before the period searched. In
+      July 2026 a contractor, Freight Handlers, laid off 168 of its own workers at Publix
+      distribution centers after Publix ended its contract. Those workers were not Publix employees.
+    sources:
+      - url: https://jobs.publix.com/2025/04/04/five-ways-working-for-publix-can-change-your-life/
+        title: Five ways working for Publix can change your life
+        publisher: Publix
+        published: 2025-04-04
+        accessed: 2026-12-24
+        kind: company
+        quote: Publix takes pride in its remarkable history of never having experienced a layoff since its founding in 1930.
+      - url: https://theshelbyreport.com/2025/10/10/a-place-for-everyone-publix-offers-sense-of-family-belonging-career-paths/
+        title: A place for everyone, Publix offers sense of family, belonging, career paths
+        publisher: The Shelby Report
+        published: 2025-10-10
+        accessed: 2026-12-24
+        kind: secondary
+      - url: https://www.businessobserverfl.com/news/2026/jul/21/layoffs-publix-facilities-lakeland-sarasota/
+        title: Layoffs at Publix facilities in Lakeland and Sarasota
+        publisher: Business Observer
+        published: 2026-07-21
+        accessed: 2026-12-24
+        kind: secondary
     events: []
     searched:
       - Web search for Publix layoffs, 2008 to 2026
@@ -144,6 +163,7 @@ signals:
       - Check the Florida WARN list.
   capital_allocation:
     value: buys back employee shares, small dividend, pay tied to sales and profit
+    tags: [balanced]
     status: verified
     summary: >-
       Publix bought back $1.698 billion of its stock in 2025 and $1.393 billion in 2024, about 85
@@ -166,6 +186,7 @@ signals:
         kind: primary
   customer_outcomes:
     value: ACSI 84, opioid suit settled with terms not public
+    tags: [penalty]
     status: claimed
     summary: >-
       Publix scored 84 in the ACSI supermarket study in 2025 and 2026. In July 2025 a federal court

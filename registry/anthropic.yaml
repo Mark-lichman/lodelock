@@ -43,6 +43,7 @@ last_reviewed: 2026-12-24
 signals:
   legal_purpose:
     value: public benefit corporation
+    tags: [benefit_corp]
     status: verified
     summary: >-
       Anthropic, PBC is a Delaware public benefit corporation. Its charter names a specific public
@@ -71,6 +72,7 @@ signals:
       - Web search of bcorporation.net for Anthropic
   ownership:
     value: public company since 2026, Amazon and Google hold large non-voting stakes
+    tags: [founders, public]
     status: verified
     summary: >-
       Shares began trading on Nasdaq in November 2026 after an IPO at $83 per share. Per the
@@ -89,6 +91,7 @@ signals:
       - The prospectus was searched by keyword, not read end to end. Confirm the post-IPO holder table in full.
   mission_guardian:
     value: Long-Term Benefit Trust elects a board majority
+    tags: [present]
     status: verified
     summary: >-
       The Long-Term Benefit Trust, a Delaware noncharitable purpose trust, holds all Class T shares.
@@ -130,6 +133,7 @@ signals:
       - The Founder LLC also holds 50.1% of the general vote and elects the directors who are not Class T directors. How do the Trust and the Founder LLC split power in a conflict?
   founder_control:
     value: founders hold voting control and lead the company
+    tags: [control]
     status: verified
     summary: >-
       A single Class F share, held by an LLC of the seven co-founders, carries 50.1% of the votes on
@@ -148,6 +152,7 @@ signals:
       - When does the Class F Sunset Time occur, and can the co-founders end it early?
   governance_fortress:
     value: multi-class stock and PBC duties deter a hostile sale
+    tags: [strong]
     status: verified
     summary: >-
       The prospectus says the multi-class structure lets the Trust and the Founder LLC elect the whole
@@ -164,6 +169,7 @@ signals:
         quote: as a PBC, we are less vulnerable to an unsolicited takeover effort than a traditional company would be
   market_pressure:
     value: listed on Nasdaq, founders and Trust control the votes
+    tags: [medium]
     status: verified
     summary: >-
       Class A shares trade on Nasdaq under ANT since 2026-11-19. Before the IPO the company raised
@@ -204,6 +210,7 @@ signals:
       - Check California WARN notices for Anthropic, PBC.
   capital_allocation:
     value: no dividends, equity set aside for a public benefit fund
+    tags: [reinvest]
     status: verified
     summary: >-
       The company has never paid a dividend and does not plan to. At the IPO it issued shares equal
@@ -223,6 +230,7 @@ signals:
       - Is the 80% pledge binding, and who checks it?
   customer_outcomes:
     value: federal supply-chain risk designation in litigation, $1.5 billion copyright settlement
+    tags: [penalty]
     status: verified
     summary: >-
       In February and March 2026 the President directed federal agencies to stop using Anthropic's

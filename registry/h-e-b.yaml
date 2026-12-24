@@ -47,6 +47,7 @@ signals:
       - B Lab company pages for the slugs h-e-b, heb and h-e-b-grocery-company (all 404)
   ownership:
     value: family-owned, with an employee stock plan
+    tags: [family, employees]
     status: verified
     summary: >-
       The Butt family founded and owns H-E-B. In 2015 the company started a Partner Stock Plan and
@@ -81,6 +82,7 @@ signals:
       - What does the Board Oversight and Advisory Committee do, and who sits on it?
   founder_control:
     value: founding family leads the company
+    tags: [leads]
     status: verified
     summary: >-
       Charles Butt, grandson of the founder, is chairman. Howard Butt III is CEO. Roxanne Orsak
@@ -111,6 +113,7 @@ signals:
       - Web search for H-E-B governance
   market_pressure:
     value: private, family-owned
+    tags: [low]
     status: verified
     summary: No public listing and no outside investors named. H-E-B calls itself an independent retailer.
     sources:
@@ -137,6 +140,7 @@ signals:
       - Search results mention a 2004 realignment of about 100 headquarters roles (Progressive Grocer, Supermarket News). Those pages were not read, and the event is before 2008.
   capital_allocation:
     value: private, gives over 5% of pretax earnings, executive pay not public
+    tags: [reinvest]
     status: verified
     summary: >-
       In 2015 H-E-B said it gives over 5% of pretax earnings each year to nonprofits. Yearly
@@ -154,6 +158,7 @@ signals:
       - Is the 5% giving figure still current?
   customer_outcomes:
     value: ACSI 83, two 2014 pharmacy settlements
+    tags: [penalty]
     status: claimed
     summary: >-
       H-E-B scored 82 in 2025 and 83 in 2026 in the ACSI supermarket study. In March 2014 H-E-B

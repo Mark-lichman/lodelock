@@ -20,6 +20,7 @@ last_reviewed: 2026-12-24
 signals:
   legal_purpose:
     value: not a benefit corporation
+    tags: [none]
     status: verified
     summary: >-
       Etsy is a Delaware C corporation. In 2017 it chose not to convert to a public benefit
@@ -37,6 +38,7 @@ signals:
           from a C Corporation to a public benefit corporation under Delaware law
   b_corp:
     value: certification relinquished in 2017
+    tags: [former]
     status: verified
     summary: >-
       Etsy was a certified B Corp from 2012 until 2017. Its November 2017 10-Q warned that its B
@@ -74,6 +76,7 @@ signals:
       - The 2012 certification year comes from press; confirm it in an Etsy filing.
   ownership:
     value: public company, one share class
+    tags: [public]
     status: verified
     summary: >-
       Etsy has one class of common stock, listed on the NYSE as of 2026 (it was on Nasdaq in 2023).
@@ -102,6 +105,7 @@ signals:
       - Read the 2026 proxy beneficial ownership table for Elliott's current stake.
   founder_control:
     value: no founder control
+    tags: [none]
     status: verified
     summary: >-
       One class of common stock, so no founder voting shares. Kruti Patel Goyal became CEO on
@@ -116,6 +120,7 @@ signals:
         quote: Mr. Silverman is expected to serve as Executive Chair through December 31, 2026.
   governance_fortress:
     value: classified board, supermajority votes removed in 2025
+    tags: [some]
     status: verified
     summary: >-
       The board is classified, directors can be removed only for cause, and stockholders cannot
@@ -140,6 +145,7 @@ signals:
           requirements and replaced them with majority vote provisions
   market_pressure:
     value: public, activist investor on the board
+    tags: [high, activist_on_board]
     status: verified
     summary: >-
       Etsy reports quarterly and holds a yearly say-on-pay vote. An Elliott partner joined the
@@ -218,6 +224,7 @@ signals:
       - The Reverb event date is the quarter end; find the exact date.
   capital_allocation:
     value: large buybacks, CEO pay ratio 83 to 1
+    tags: [returns]
     status: verified
     summary: >-
       Since 2023 Etsy has bought back more stock than needed to offset employee equity. In 2025 it

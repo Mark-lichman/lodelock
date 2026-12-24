@@ -65,6 +65,7 @@ signals:
       - Read the objects clause of the Novo Nordisk A/S articles of association.
   ownership:
     value: foundation-controlled, listed
+    tags: [foundation, public]
     status: verified
     summary: >-
       Novo Holdings A/S, wholly owned by the Novo Nordisk Foundation, holds all A shares. At the end
@@ -90,6 +91,7 @@ signals:
         kind: company
   mission_guardian:
     value: Novo Nordisk Foundation
+    tags: [present]
     status: verified
     summary: >-
       The Foundation's articles require it to keep a majority of the votes through A shares, and its
@@ -128,6 +130,7 @@ signals:
       - Read the Novo Nordisk Foundation articles of association in full for the exact sale and control rules.
   founder_control:
     value: no founder control, foundation control
+    tags: [none]
     status: verified
     summary: >-
       No founder or founding family holds the votes. Control sits with the Novo Nordisk Foundation
@@ -140,6 +143,7 @@ signals:
         kind: company
   governance_fortress:
     value: dual-class shares held by a foundation
+    tags: [strong]
     status: verified
     summary: >-
       An A share carries ten times the votes of a B share. The company says this voting difference
@@ -166,6 +170,7 @@ signals:
         kind: company
   market_pressure:
     value: listed, foundation holds most votes
+    tags: [medium]
     status: verified
     summary: >-
       The B shares are listed on Nasdaq Copenhagen and trade as ADRs on the New York Stock
@@ -267,6 +272,7 @@ signals:
       - The Irish Times reported the 13,000 workforce drop on 2026-09-21. Find the company's own investor-day figure.
   capital_allocation:
     value: dividends rising, buybacks cut in 2025
+    tags: [balanced]
     status: verified
     summary: >-
       Dividends rose from DKK 23.7 billion for 2021 to DKK 52.0 billion for 2025. Share buybacks
@@ -291,6 +297,7 @@ signals:
       - Confirm the size of the share buyback programme announced in February 2026.
   customer_outcomes:
     value: two FDA warning letters, one UK industry suspension
+    tags: [warning]
     status: verified
     summary: >-
       On 2026-03-05 the FDA sent a warning letter to Novo Nordisk Inc. citing serious violations of

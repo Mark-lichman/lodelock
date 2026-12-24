@@ -20,6 +20,7 @@ last_reviewed: 2026-12-24
 signals:
   legal_purpose:
     value: public benefit corporation
+    tags: [benefit_corp]
     status: verified
     summary: >-
       A Delaware public benefit corporation. Its charter names two public benefits, access to
@@ -38,6 +39,7 @@ signals:
           towards positively impacting the communities in which we operate
   b_corp:
     value: certified B Corp
+    tags: [certified]
     status: verified
     summary: >-
       Certified since May 2011. The current overall B Impact score is 98.0. Earlier scores were
@@ -53,6 +55,7 @@ signals:
       - The directory page does not show the year of the 98.0 score. Check the 2023 disclosure report it links.
   ownership:
     value: public company, multi-class shares
+    tags: [founders, public]
     status: verified
     summary: >-
       Class A shares are listed on the NYSE; SEC filings start with a 2021 S-1. Class A shares carry one vote, Class B
@@ -68,6 +71,7 @@ signals:
         quote: The holders of our Class B common stock are entitled to 10 votes per share, and holders of our Class A common stock are entitled to one vote per share.
   founder_control:
     value: founders hold voting control
+    tags: [control]
     status: verified
     summary: >-
       Co-founders Neil Blumenthal and Dave Gilboa are co-CEOs and co-chairs of the board. Through
@@ -94,6 +98,7 @@ signals:
       - When do the Class B shares convert to Class A (sunset terms)?
   governance_fortress:
     value: multi-class shares, staggered board
+    tags: [strong]
     status: verified
     summary: >-
       The 10-K lists anti-takeover terms, including multi-class stock, a staggered board, removal of
@@ -109,6 +114,7 @@ signals:
         quote: a staggered Board of Directors so that not all members of our Board of Directors are elected at one time
   market_pressure:
     value: public, NYSE-listed, founder-controlled votes
+    tags: [medium]
     status: verified
     summary: >-
       Class A shares trade on the NYSE and the company reports quarterly. The founders' Class B
@@ -148,6 +154,7 @@ signals:
       - Check the New York WARN notice list for August 2022.
   capital_allocation:
     value: first buyback in 2026, co-CEO pay ratio 186 to 1
+    tags: [balanced]
     status: verified
     summary: >-
       In February 2026 the board authorized up to $100 million of Class A share repurchases. Each
@@ -176,6 +183,7 @@ signals:
       - What performance targets do the 2025 co-CEO stock awards use?
   customer_outcomes:
     value: one HHS privacy penalty
+    tags: [penalty]
     status: verified
     summary: >-
       HHS fined Warby Parker $1.5 million under the HIPAA Security Rule, announced 2025-02-20. In

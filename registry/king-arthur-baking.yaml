@@ -18,6 +18,7 @@ last_reviewed: 2026-12-24
 signals:
   legal_purpose:
     value: Vermont benefit corporation
+    tags: [benefit_corp]
     status: verified
     summary: The company calls itself a Vermont Benefit Corporation. In 2007 it changed its bylaws to reflect a commitment to all stakeholders.
     sources:
@@ -37,6 +38,7 @@ signals:
       - Confirm the benefit corporation election and its date in the Vermont Secretary of State business search.
   b_corp:
     value: certified B Corp
+    tags: [certified]
     status: verified
     summary: >-
       Certified since May 2007, a founding B Corp. Overall B Impact Score 116.4, down from 123.7 in
@@ -50,6 +52,7 @@ signals:
         quote: Based on the B Impact assessment, King Arthur Baking Company earned an overall score of 116.4.
   ownership:
     value: employee-owned through an ESOP
+    tags: [employees]
     status: verified
     summary: >-
       The company says it is 100% employee-owned. Owners Frank and Brinna Sands began selling it
@@ -100,6 +103,7 @@ signals:
       - Who sits on the ESOP Board of Trustees, and how are they chosen?
   founder_control:
     value: no founder control
+    tags: [none]
     status: verified
     summary: >-
       The Sands family sold the company to its employees. Karen Colberg became sole CEO in May 2023.
@@ -118,6 +122,7 @@ signals:
         kind: company
   governance_fortress:
     value: sale needs employee direction of ESOP shares
+    tags: [some]
     status: verified
     summary: >-
       The stock is not traded. For a merger or a sale of substantially all assets, each participant
@@ -134,6 +139,7 @@ signals:
       - The charter and bylaws are not public. Do they add any sale restriction?
   market_pressure:
     value: private, employee-owned
+    tags: [low]
     status: verified
     summary: >-
       Not listed. The company must buy back shares that departing employees receive, because the
@@ -172,6 +178,7 @@ signals:
       - Check the Vermont WARN notice list.
   capital_allocation:
     value: ESOP share purchases and repurchase funding
+    tags: [reinvest]
     status: verified
     summary: >-
       The ESOP bought company stock with loans from the company, repaid over 20 to 30 years by
@@ -187,6 +194,7 @@ signals:
         quote: The Plan completed the transactions in order to fund portions of its repurchase obligations and to increase the pool of shares in the Plan available for future employees.
   customer_outcomes:
     value: one FDA-posted recall, one data breach notice
+    tags: [recall]
     status: verified
     summary: >-
       In June 2019 the company recalled 14,218 cases of 5 lb unbleached all-purpose flour for

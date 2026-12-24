@@ -30,6 +30,7 @@ last_reviewed: 2026-12-24
 signals:
   legal_purpose:
     value: public benefit corporation
+    tags: [benefit_corp]
     status: verified
     summary: >-
       Since the 2025-10-28 recapitalization, the operating company is OpenAI Group PBC. The Delaware
@@ -58,6 +59,7 @@ signals:
       - Web search of bcorporation.net for OpenAI
   ownership:
     value: nonprofit foundation, Microsoft, employees and investors
+    tags: [foundation, venture]
     status: verified
     summary: >-
       Per OpenAI, the OpenAI Foundation holds 26% of OpenAI Group, Microsoft holds about 27%, and
@@ -74,6 +76,7 @@ signals:
       - These shares predate the March 2026 funding round. What are the stakes now?
   mission_guardian:
     value: nonprofit foundation appoints the whole board
+    tags: [present]
     status: verified
     summary: >-
       The OpenAI Foundation, a Delaware nonprofit, appoints and can remove all directors of OpenAI
@@ -109,6 +112,7 @@ signals:
       - Has Musk's appeal been filed, and what does it argue?
   founder_control:
     value: CEO sits on the controlling nonprofit board
+    tags: [leads]
     status: verified
     summary: >-
       Sam Altman is CEO and is listed on the OpenAI Foundation board. No public source shows founders
@@ -131,6 +135,7 @@ signals:
       - Does Altman hold equity in OpenAI Group PBC, and how much?
   governance_fortress:
     value: nonprofit holds special voting rights
+    tags: [strong]
     status: verified
     summary: >-
       The Foundation controls the PBC through special voting and governance rights, not through a
@@ -146,6 +151,7 @@ signals:
       - Do the special voting rights end on any date or event, for example an IPO?
   market_pressure:
     value: private, very large venture and strategic investors, IPO filed confidentially
+    tags: [high]
     status: verified
     summary: >-
       On 2026-03-31 OpenAI said it closed $122 billion in committed capital at an $852 billion
@@ -190,6 +196,7 @@ signals:
       - Read the S-1 when it becomes public.
   customer_outcomes:
     value: Italian privacy fine later overturned, FTC study of chatbots and minors
+    tags: [warning]
     status: verified
     summary: >-
       On 2024-12-20 Italy's data protection authority fined OpenAI 15 million euros over ChatGPT. It

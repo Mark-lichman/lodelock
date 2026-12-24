@@ -48,6 +48,7 @@ signals:
       - Read the Grundfos Holding A/S articles of association.
   ownership:
     value: foundation-owned, private
+    tags: [foundation]
     status: verified
     summary: >-
       The Poul Due Jensen Foundation (Grundfos Foundation) owns 88% of the shares as of 2025-12-31.
@@ -74,6 +75,7 @@ signals:
         quote: Employees own 3.3%, with the remaining 8.8% belonging to the founder's family.
   mission_guardian:
     value: Poul Due Jensen Foundation
+    tags: [present]
     status: verified
     summary: >-
       The Foundation elects the Grundfos Holding board, including its chair and vice chair. Its own
@@ -93,6 +95,7 @@ signals:
         kind: company
   founder_control:
     value: founder's family leads and holds board seats
+    tags: [leads]
     status: verified
     summary: >-
       The CEO is Poul Due Jensen, who carries the founder's name. The founder's family owns 8.8% of
@@ -114,6 +117,7 @@ signals:
       - Confirm from a company source that the CEO is a descendant of the founder.
   governance_fortress:
     value: foundation must keep a qualified majority
+    tags: [strong]
     status: verified
     summary: >-
       The charter requires the Foundation board to keep the Foundation as owner of a qualified
@@ -130,6 +134,7 @@ signals:
       - Read the charter PDF for the exact text of clauses 13.1 and 14.10.
   market_pressure:
     value: private, foundation-owned
+    tags: [low]
     status: verified
     summary: >-
       No public listing. The shares are held by the Foundation, the founder's family and employees,
@@ -182,6 +187,7 @@ signals:
       - No 2025 or 2026 layoff was found.
   capital_allocation:
     value: half of profit paid out, mostly to the foundation
+    tags: [balanced]
     status: verified
     summary: >-
       Grundfos expected to pay 50% of its 2024 profit of DKK 3,433m to its shareholders, the
@@ -198,6 +204,7 @@ signals:
       - Read the Grundfos Holding annual report for the dividend actually paid and executive pay.
   customer_outcomes:
     value: one 2026 product recall found
+    tags: [recall]
     status: verified
     summary: >-
       Grundfos recalled some 3-inch SQFlex solar submersible pumps made between 2025-09-29 and
