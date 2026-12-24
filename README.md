@@ -14,7 +14,7 @@ The idea draws on Eric Ries's book *Incorruptible*. Lodelock also runs at jointl
 
 ## Status
 
-Planning. See [docs/plan.md](docs/plan.md).
+Phase 0: the registry schema, the [signal guide](docs/signals.md), the [seed list](docs/seed-list.md) and a [trial run on Devoted Health](docs/trials/devoted-health.md). See [docs/plan.md](docs/plan.md) for the full plan.
 
 ## Licenses
 

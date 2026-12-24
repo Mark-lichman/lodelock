@@ -1,0 +1,9 @@
+# Fails: the id does not match the file name, and a claimed signal has no sources.
+id: acme
+name: Acme
+country: US
+last_reviewed: 2026-12-01
+signals:
+  ownership:
+    value: family
+    status: claimed

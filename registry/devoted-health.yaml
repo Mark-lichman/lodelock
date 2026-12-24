@@ -1,0 +1,173 @@
+# Trial run, 2026-12-24. See docs/trials/devoted-health.md for what this file taught us.
+id: devoted-health
+name: Devoted Health
+legal_name: Devoted Health, Inc.
+country: US
+headquarters: Waltham, MA
+founded: 2017
+founders: [Todd Park, Ed Park]
+website: https://www.devoted.com
+mission_statement:
+  text: To dramatically improve the health and well-being of our members by caring for every person like family.
+  sources:
+    - url: https://www.devoted.com/about-us/
+      title: Redefining Healthcare
+      publisher: Devoted Health
+      accessed: 2026-12-24
+      kind: company
+      quote: To dramatically improve the health and well-being of our members by caring for every person like family.
+in_incorruptible:
+  named: true
+  role: >-
+    An example of mission drive. Devoted owns the technology, delivers the care and carries the
+    insurance risk, so it profits only when members stay healthy.
+  sources:
+    - url: https://arkaro.com/eric-ries-incorruptible-summary/
+      title: Eric Ries Incorruptible
+      publisher: Arkaro
+      accessed: 2026-12-24
+      kind: secondary
+      quote: profits only to the extent that it achieves its mission
+    - url: https://www.hardproblems.com/articles/incorruptible-eric-ries
+      title: Incorruptible by Eric Ries, A Book Review
+      publisher: Hard Problems
+      accessed: 2026-12-24
+      kind: secondary
+last_reviewed: 2026-12-24
+signals:
+  legal_purpose:
+    value: not found
+    status: unknown
+    summary: >-
+      No source calls Devoted Health, Inc. a public benefit corporation. A Delaware insurance exam
+      calls the parent "a Delaware Corporation", which does not settle the question.
+    sources:
+      - url: https://insurance.delaware.gov/wp-content/uploads/sites/15/2025/03/DevotedHealthInsuranceCompanyofDelaware2025web.pdf
+        title: Examination report, Devoted Health Insurance Company of Delaware
+        publisher: Delaware Department of Insurance
+        accessed: 2026-12-24
+        kind: primary
+        quote: Devoted Health, Inc. (DHI), a Delaware Corporation
+    searched:
+      - Web search for Devoted Health with public benefit corporation and benefit corporation
+      - Delaware Department of Insurance examination report
+      - California articles of incorporation for Devoted Health Plan of California, Inc.
+    open_questions:
+      - Order the certificate of incorporation of Devoted Health, Inc. from the Delaware Division of Corporations.
+  ownership:
+    value: venture-backed private company
+    status: verified
+    summary: >-
+      Privately held. Investors in the 2023 Series E include The Space Between, GIC, Andreessen
+      Horowitz, General Catalyst and Emerson Collective. The 2021 Series D was led by SoftBank
+      Vision Fund 2.
+    sources:
+      - url: https://www.devoted.com/resources/new-funding-series-e
+        title: Devoted Health raises $175 million Series E
+        publisher: Devoted Health
+        published: 2023-12-29
+        accessed: 2026-12-24
+        kind: company
+      - url: https://www.statnews.com/2021/10/08/devoted-health-medicare-advantage-funding/
+        title: Devoted Health raises $1.15 billion
+        publisher: STAT
+        published: 2021-10-08
+        accessed: 2026-12-24
+        kind: secondary
+    open_questions:
+      - Which share classes exist, and who holds the votes?
+  founder_control:
+    value: founders lead the company
+    status: claimed
+    summary: >-
+      Todd Park is co-founder and executive chairman. Ed Park is co-founder and CEO. Their share
+      of the votes is not public.
+    sources:
+      - url: https://en.wikipedia.org/wiki/Todd_Park
+        title: Todd Park
+        publisher: Wikipedia
+        accessed: 2026-12-24
+        kind: secondary
+    open_questions:
+      - Do the founders hold voting control, or only their roles?
+  mission_guardian:
+    value: not found
+    status: unknown
+    searched:
+      - Web search for Devoted Health governance, board and mission protection
+      - Summaries and reviews of Incorruptible
+  governance_fortress:
+    value: not found
+    status: unknown
+    searched:
+      - Web search for Devoted Health governance, board and mission protection
+  mission_drive:
+    value: present
+    status: claimed
+    summary: >-
+      Devoted runs Medicare Advantage plans and its own medical group. It earns more when members
+      stay healthy and cost less. This is Ries's reading, per a summary of the book.
+    sources:
+      - url: https://arkaro.com/eric-ries-incorruptible-summary/
+        title: Eric Ries Incorruptible
+        publisher: Arkaro
+        accessed: 2026-12-24
+        kind: secondary
+        quote: an organisation that owns the technology, delivers the care, and bears the insurance risk simultaneously
+    open_questions:
+      - Confirm the wording in the book itself.
+  market_pressure:
+    value: private, venture investors
+    status: verified
+    summary: >-
+      No public listing, so no quarterly earnings calls. Venture investors usually expect a sale or
+      a listing in time.
+    sources:
+      - url: https://www.devoted.com/resources/new-funding-series-e
+        title: Devoted Health raises $175 million Series E
+        publisher: Devoted Health
+        published: 2023-12-29
+        accessed: 2026-12-24
+        kind: company
+  layoffs:
+    status: claimed
+    summary: One known layoff, about 5% of staff, in May 2025.
+    events:
+      - date: 2025-05-19
+        count: 120
+        share: 0.05
+        summary: About 120 roles across several departments. A company spokesperson confirmed the cuts.
+        status: claimed
+        sources:
+          - url: https://endpts.com/?p=519756
+            title: Insurance startup Devoted Health cuts 5% of workers in small layoff
+            publisher: Endpoints News
+            published: 2025-05-28
+            accessed: 2026-12-24
+            kind: secondary
+          - url: https://www.beckerspayer.com/workforce/devoted-health-lays-off-120/
+            title: Devoted Health lays off 120
+            publisher: Becker's Payer Issues
+            accessed: 2026-12-24
+            kind: secondary
+    searched:
+      - Web search for Devoted Health layoffs
+    open_questions:
+      - Both articles refused automated reads. A person needs to read them before this event is verified.
+      - Check the Massachusetts and Florida WARN notice lists.
+  customer_outcomes:
+    value: one CMS penalty, star ratings not yet checked
+    status: verified
+    summary: >-
+      On 2026-05-01 CMS fined Devoted $18,668 because in 2022 it charged some members more than
+      the yearly out-of-pocket limit. A weekly data sync to partner providers caused the overcharges.
+    sources:
+      - url: https://www.cms.gov/files/document/devotedhealthcmp05012026.pdf
+        title: Notice of Imposition of Civil Money Penalty, Devoted Health, Inc.
+        publisher: Centers for Medicare & Medicaid Services
+        published: 2026-05-01
+        accessed: 2026-12-24
+        kind: primary
+        quote: Devoted Health charged enrollees more than annual Part C MOOP limits.
+    open_questions:
+      - Add the 2026 and 2027 CMS star ratings for each contract from Medicare Plan Finder.
