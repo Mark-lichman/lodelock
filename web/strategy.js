@@ -94,7 +94,6 @@ const WEAK = new Set(["none", "concern", "against"]);
 export function templatePlan({ mission, company, skills = "", today = new Date() }) {
   const match = matchCompany(company, mission, today);
   const work = mission.roles?.[0]?.title || mission.own_words?.work || "the work you want";
-  const problem = mission.roles?.[0]?.problem || mission.own_words?.problem || "a problem you care about";
   const important = match.rows.filter((r) => r.weight >= 2);
   const toCheck = important.filter((r) => WEAK.has(r.fit) || r.signal?.status !== "verified" || r.signal?.stale_since).slice(0, 4);
   const careers = company.website ? `${company.website.replace(/\/$/, "")}` : `${company.name}'s website`;
@@ -109,7 +108,7 @@ export function templatePlan({ mission, company, skills = "", today = new Date()
       { skill: "Knowledge of the company's customers", why: "Interviews reward people who already understand the customer's problem.", how: "Read the company's last annual report or impact report, and write one page on its customers' biggest problem." },
     ],
     project: {
-      title: `A small tool for ${problem}`.slice(0, 80),
+      title: `Proof of work: ${work}`.slice(0, 80),
       what: `Build something small and public that applies ${work} to a problem ${company.name}'s customers have. Keep it to one weekend a week for six weeks.`,
       serves_you: `It is practice at ${work}, the work your mission names.`,
       serves_them: `It shows ${company.name} you understand its customers before you ask for anything.`,
