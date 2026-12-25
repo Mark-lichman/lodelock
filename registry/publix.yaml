@@ -1,0 +1,212 @@
+id: publix
+name: Publix
+legal_name: Publix Super Markets, Inc.
+country: US
+founded: 1930
+website: https://www.publix.com
+mission_statement:
+  text: Our mission at Publix is to be the premier quality food retailer in the world.
+  sources:
+    - url: https://corporate.publix.com/about-publix/company-overview/mission-statement-guarantee
+      title: Our mission
+      publisher: Publix Super Markets
+      accessed: 2026-12-24
+      kind: company
+      quote: Our mission at Publix is to be the premier quality food retailer in the world.
+identifiers:
+  sec_cik: "81061"
+last_reviewed: 2026-12-24
+signals:
+  legal_purpose:
+    value: not found
+    status: unknown
+    searched:
+      - Publix 10-K for fiscal 2025
+      - Publix 2026 proxy statement
+    open_questions:
+      - Read the Publix articles of incorporation, filed as an exhibit to an earlier SEC filing, for a purpose clause.
+  b_corp:
+    value: not found
+    status: unknown
+    searched:
+      - B Lab Find a B Corp directory, search for publix (results were fuzzy matches only)
+      - B Lab company pages for the slugs publix and publix-super-markets (both 404)
+  ownership:
+    value: employee-owned
+    tags: [employees]
+    status: verified
+    summary: >-
+      Publix calls itself the largest employee-owned company in the U.S. Stock is sold only to
+      current employees and directors and is not listed on any exchange. The ESOP holds 20.93% and
+      the 401(k) plan holds 8.66% of the 3,209,760,000 shares outstanding. There were about 259,000
+      holders of record in February 2026.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/81061/000008106126000038/ck0000081061-20251227.htm
+        title: Publix Super Markets, Inc. annual report (10-K), fiscal 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-03-02
+        accessed: 2026-12-24
+        kind: primary
+        quote: The Company is the largest employee-owned company in the U.S. with more than 260,000 employees at the end of 2025.
+      - url: https://www.sec.gov/Archives/edgar/data/81061/000008106126000041/ck0000081061-20260304.htm
+        title: Publix Super Markets, Inc. proxy statement (DEF 14A), 2026
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-03-05
+        accessed: 2026-12-24
+        kind: primary
+    open_questions:
+      - What share of stock do current employees hold directly, outside the ESOP and 401(k) plan?
+  mission_guardian:
+    value: not found
+    status: unknown
+    summary: >-
+      ESOP participants direct the vote on their allocated shares. The ESOP committee votes only
+      shares with no instructions. The 401(k) trustee holds sole voting power over that plan's
+      shares. No body charged with protecting the mission was found.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/81061/000008106126000041/ck0000081061-20260304.htm
+        title: Publix Super Markets, Inc. proxy statement (DEF 14A), 2026
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-03-05
+        accessed: 2026-12-24
+        kind: primary
+        quote: The ESOP Committee will vote the ESOP shares at its discretion only if no instructions are received from ESOP participants.
+    searched:
+      - Publix 2026 proxy statement
+      - Publix 10-K for fiscal 2025
+    open_questions:
+      - The 401(k) trustee, Tina P. Johnson, is also on the ESOP committee with the executive chairman and an officer. Together the plans hold 29.6% of shares. Check whether 401(k) participants can direct votes.
+  founder_control:
+    value: not founder-led
+    tags: [none]
+    status: verified
+    summary: >-
+      CEO Kevin S. Murphy and Executive Chairman Randall T. Jones, Sr. lead the company. The proxy
+      lists no family holder above 5%, and directors and officers as a group hold under 1%.
+      Director Jennifer A. Jenkins holds under 1%.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/81061/000008106126000041/ck0000081061-20260304.htm
+        title: Publix Super Markets, Inc. proxy statement (DEF 14A), 2026
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-03-05
+        accessed: 2026-12-24
+        kind: primary
+    open_questions:
+      - The proxy gives no family relationship for Jennifer A. Jenkins. Confirm whether she is related to the founder, George Jenkins.
+  governance_fortress:
+    value: stock sold only to employees and directors, company has first right to buy
+    tags: [strong]
+    status: verified
+    summary: >-
+      Publix stock is offered only to current employees and directors. The ESOP, 401(k), employee
+      stock purchase and director plans bar selling shares for value without first offering them to
+      the company. The board sets the share price, with an independent valuation. An outside buyer
+      cannot buy shares on a market.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/81061/000008106126000038/ck0000081061-20251227.htm
+        title: Publix Super Markets, Inc. annual report (10-K), fiscal 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-03-02
+        accessed: 2026-12-24
+        kind: primary
+        quote: The Company's common stock is not traded on an established securities market.
+    open_questions:
+      - Read the articles of incorporation and bylaws for charter terms on mergers and director removal.
+  market_pressure:
+    value: not listed, employee shareholders
+    tags: [low]
+    status: verified
+    summary: >-
+      No exchange listing and no outside investors on a market. The board sets the share price.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/81061/000008106126000038/ck0000081061-20251227.htm
+        title: Publix Super Markets, Inc. annual report (10-K), fiscal 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-03-02
+        accessed: 2026-12-24
+        kind: primary
+        quote: the market price of the Company's common stock is determined by its Board of Directors
+  layoffs:
+    status: claimed
+    summary: >-
+      No Publix layoff since 2008 was found. Publix says it has never had a layoff since its founding
+      in 1930, and a Publix communications director repeated this in October 2025. WARNTracker lists
+      one Publix WARN notice, 56 workers in Alpharetta, GA in 2003, before the period searched. In
+      July 2026 a contractor, Freight Handlers, laid off 168 of its own workers at Publix
+      distribution centers after Publix ended its contract. Those workers were not Publix employees.
+    sources:
+      - url: https://jobs.publix.com/2025/04/04/five-ways-working-for-publix-can-change-your-life/
+        title: Five ways working for Publix can change your life
+        publisher: Publix
+        published: 2025-04-04
+        accessed: 2026-12-24
+        kind: company
+        quote: Publix takes pride in its remarkable history of never having experienced a layoff since its founding in 1930.
+      - url: https://theshelbyreport.com/2025/10/10/a-place-for-everyone-publix-offers-sense-of-family-belonging-career-paths/
+        title: A place for everyone, Publix offers sense of family, belonging, career paths
+        publisher: The Shelby Report
+        published: 2025-10-10
+        accessed: 2026-12-24
+        kind: secondary
+      - url: https://www.businessobserverfl.com/news/2026/jul/21/layoffs-publix-facilities-lakeland-sarasota/
+        title: Layoffs at Publix facilities in Lakeland and Sarasota
+        publisher: Business Observer
+        published: 2026-07-21
+        accessed: 2026-12-24
+        kind: secondary
+    events: []
+    searched:
+      - Web search for Publix layoffs, 2008 to 2026
+      - WARNTracker company page for Publix Super Markets
+      - Texas Workforce Commission WARN listings 2020 to 2026 (no Publix rows)
+      - Publix 10-K for fiscal 2025 (no workforce reduction mentioned)
+    open_questions:
+      - The 2003 Alpharetta notice conflicts with the company's never-a-layoff claim. Read the Georgia notice to see what it covered.
+      - Check the Florida WARN list.
+  capital_allocation:
+    value: buys back employee shares, small dividend, pay tied to sales and profit
+    tags: [balanced]
+    status: verified
+    summary: >-
+      Publix bought back $1.698 billion of its stock in 2025 and $1.393 billion in 2024, about 85
+      million shares each year, mostly from employees and plans who sell. It paid $0.439 a share in
+      dividends in 2025. CEO Kevin S. Murphy's 2025 pay was $4,241,975. The incentive bonus rewards
+      sales and profit goals.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/81061/000008106126000038/ck0000081061-20251227.htm
+        title: Publix Super Markets, Inc. annual report (10-K), fiscal 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-03-02
+        accessed: 2026-12-24
+        kind: primary
+        quote: such purchases are not required and the Company retains the right to discontinue them at any time
+      - url: https://www.sec.gov/Archives/edgar/data/81061/000008106126000041/ck0000081061-20260304.htm
+        title: Publix Super Markets, Inc. proxy statement (DEF 14A), 2026
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-03-05
+        accessed: 2026-12-24
+        kind: primary
+  customer_outcomes:
+    value: ACSI 84, opioid suit settled with terms not public
+    tags: [penalty]
+    status: claimed
+    summary: >-
+      Publix scored 84 in the ACSI supermarket study in 2025 and 2026. In July 2025 a federal court
+      in Atlanta closed an opioid lawsuit against Publix after the parties settled. The order did
+      not list the terms. The 10-K reports only routine lawsuits.
+    sources:
+      - url: https://theacsi.com/industries/retail/supermarkets/
+        title: Supermarkets, satisfaction benchmarks by company
+        publisher: American Customer Satisfaction Index
+        accessed: 2026-12-24
+        kind: secondary
+      - url: https://www.yahoo.com/news/articles/publix-settles-opioid-litigation-alleged-152915527.html
+        title: Publix settles opioid litigation that alleged its pharmacies over-dispensed pain pills
+        publisher: The Ledger (via Yahoo News)
+        published: 2025-07-31
+        accessed: 2026-12-24
+        kind: secondary
+        quote: The terms of the settlement were not listed in the order.
+    open_questions:
+      - Read the court order in the Northern District of Georgia case.
+      - Add FDA recalls of Publix-brand products.

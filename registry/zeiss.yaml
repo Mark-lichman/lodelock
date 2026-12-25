@@ -1,0 +1,226 @@
+id: zeiss
+name: ZEISS Group
+legal_name: Carl Zeiss AG
+country: DE
+headquarters: Oberkochen, Germany
+website: https://www.zeiss.com
+in_incorruptible:
+  named: true
+  role: >-
+    Named by reviewers as an example of a company owned by an industrial foundation; one summary
+    notes Zeiss adopted its foundation structure in 1885 (the foundation statute itself gives 1889).
+  sources:
+    - url: https://arkaro.com/eric-ries-incorruptible-summary/
+      title: "Incorruptible: Eric Ries on Mission, Purpose and the Fight Against Financial Gravity"
+      publisher: Arkaro
+      accessed: 2026-12-24
+      kind: secondary
+      quote: The German optics company Zeiss adopted its foundation structure in 1885.
+    - url: https://www.hardproblems.com/articles/incorruptible-eric-ries
+      title: Incorruptible by Eric Ries, A Book Review
+      publisher: Hard Problems
+      accessed: 2026-12-24
+      kind: secondary
+      quote: Eric also tells the stories of companies like Grundfos, IKEA, Bosch, Zeiss, Rolex, Patagonia, and Anthropic.
+identifiers:
+  warn_names: ["Carl Zeiss", "ZEISS"]
+last_reviewed: 2026-12-24
+signals:
+  b_corp:
+    value: not found
+    status: unknown
+    searched:
+      - B Lab Find a B Corp directory, query "zeiss" (6 fuzzy results, none a ZEISS company)
+      - Web search of bcorporation.net for Zeiss
+  ownership:
+    value: foundation-owned
+    tags: [foundation]
+    status: verified
+    summary: >-
+      The Carl-Zeiss-Stiftung, founded by Ernst Abbe in 1889, is the sole shareholder of Carl Zeiss
+      AG, the holding company of the ZEISS Group, and of SCHOTT AG. Carl Zeiss AG in turn holds about
+      59% of the listed Carl Zeiss Meditec AG.
+    sources:
+      - url: https://www.carl-zeiss-stiftung.de/fileadmin/mediamanager/downloads/CZS_Statut.pdf
+        title: Statutes of the Carl-Zeiss-Stiftung, version of August 28, 2024
+        publisher: Carl-Zeiss-Stiftung
+        accessed: 2026-12-24
+        kind: primary
+        quote: The Carl-Zeiss-Stiftung is sole shareholder of Carl Zeiss AG and SCHOTT AG.
+      - url: https://www.zeiss.com/corporate/en/about-zeiss/present/facts-figures/carl-zeiss-foundation.html
+        title: "Carl Zeiss Foundation: Promotion of science and research"
+        publisher: ZEISS
+        accessed: 2026-12-24
+        kind: company
+        quote: The Carl Zeiss Foundation is the sole shareholder of Carl Zeiss AG and SCHOTT AG.
+      - url: https://www.zeiss.com/meditec-ag/en/media-news/press-releases/2026/half-year-financial-communication-2025-26.html
+        title: Carl Zeiss Meditec reports lower earnings in the first half of 2025/26
+        publisher: Carl Zeiss Meditec AG
+        published: 2026-05-12
+        accessed: 2026-12-24
+        kind: company
+  mission_guardian:
+    value: present
+    tags: [present]
+    status: verified
+    summary: >-
+      The statute sets two foundation bodies. The Foundation Administration is the science ministers
+      of Baden-Württemberg and Thuringia. It appoints and can dismiss the three-member Shareholder
+      Council, which votes the foundation's shares in Carl Zeiss AG and SCHOTT AG. The statute also
+      sets binding rules for employees of the two companies, such as non-discrimination, pay for
+      overtime, pensions and a review of profit sharing.
+    sources:
+      - url: https://www.carl-zeiss-stiftung.de/fileadmin/mediamanager/downloads/CZS_Statut.pdf
+        title: Statutes of the Carl-Zeiss-Stiftung, version of August 28, 2024
+        publisher: Carl-Zeiss-Stiftung
+        accessed: 2026-12-24
+        kind: primary
+        quote: The Shareholder Council will decide on the exercise of the voting rights arising from the Foundation's shares in the operating enterprises.
+    open_questions:
+      - Who sits on the Shareholder Council today?
+  founder_control:
+    value: no founder or family control
+    tags: [none]
+    status: verified
+    summary: >-
+      Ernst Abbe set up the foundation in 1889, and it has been sole owner of Carl Zeiss since 1891.
+      No founder or family holds shares or votes.
+    sources:
+      - url: https://www.carl-zeiss-stiftung.de/fileadmin/mediamanager/downloads/CZS_Statut.pdf
+        title: Statutes of the Carl-Zeiss-Stiftung, version of August 28, 2024
+        publisher: Carl-Zeiss-Stiftung
+        accessed: 2026-12-24
+        kind: primary
+  governance_fortress:
+    value: present
+    tags: [strong]
+    status: verified
+    summary: >-
+      The statute bars the foundation from selling its shares or letting third parties hold shares
+      in Carl Zeiss AG. The one exception is a threat to the company's survival, and then all members
+      of both foundation bodies must agree.
+    sources:
+      - url: https://www.carl-zeiss-stiftung.de/fileadmin/mediamanager/downloads/CZS_Statut.pdf
+        title: Statutes of the Carl-Zeiss-Stiftung, version of August 28, 2024
+        publisher: Carl-Zeiss-Stiftung
+        accessed: 2026-12-24
+        kind: primary
+        quote: The shares of the Foundation in the operating enterprises may not be sold.
+  market_pressure:
+    value: private parent, one listed subsidiary
+    tags: [low]
+    status: verified
+    summary: >-
+      Carl Zeiss AG has no outside shareholders. Its medical technology subsidiary, Carl Zeiss Meditec
+      AG, is listed on the TecDAX and SDAX. About 39% of its shares are free float, 2% are treasury
+      shares and about 59% are held by Carl Zeiss AG.
+    sources:
+      - url: https://www.zeiss.com/meditec-ag/en/media-news/press-releases/2026/half-year-financial-communication-2025-26.html
+        title: Carl Zeiss Meditec reports lower earnings in the first half of 2025/26
+        publisher: Carl Zeiss Meditec AG
+        published: 2026-05-12
+        accessed: 2026-12-24
+        kind: company
+        quote: Around 39 percent of Carl Zeiss Meditec AG's shares are in free float
+  layoffs:
+    status: verified
+    summary: >-
+      Two 2026 announcements. Carl Zeiss Meditec said up to 1,000 positions may be affected over
+      three years. The ZEISS Group then said job reductions are expected under a group-wide cost
+      program, without a number. Group headcount was about 47,400 in June 2026 and 47,757 at the
+      end of fiscal 2025/26.
+    events:
+      - date: 2026-05-12
+        count: 1000
+        summary: >-
+          Carl Zeiss Meditec AG, the listed subsidiary, said up to 1,000 positions worldwide may be
+          affected over the next three years, as part of a package to restore earnings. The count is
+          an upper bound.
+        status: verified
+        sources:
+          - url: https://www.zeiss.com/meditec-ag/en/media-news/press-releases/2026/half-year-financial-communication-2025-26.html
+            title: Carl Zeiss Meditec reports lower earnings in the first half of 2025/26
+            publisher: Carl Zeiss Meditec AG
+            published: 2026-05-12
+            accessed: 2026-12-24
+            kind: company
+            quote: up to 1,000 positions across the global organization may be affected over the next three years
+      - date: 2026-06-09
+        summary: >-
+          The ZEISS Group started a program to cut costs by several hundred million euros a year over
+          three years, in segments, corporate administration and country organizations. No count given.
+        status: verified
+        sources:
+          - url: https://www.zeiss.com/corporate/en/about-zeiss/present/newsroom/press-releases/2026/half-year-figures.html
+            title: "ZEISS to strengthen competitiveness: Solid half-year figures and a clear path forward"
+            publisher: ZEISS
+            published: 2026-06-09
+            accessed: 2026-12-24
+            kind: company
+            quote: Job reductions are also expected.
+    searched:
+      - ZEISS corporate and Carl Zeiss Meditec press releases, 2026
+      - Web search for ZEISS Stellenabbau 2025 and 2026
+    open_questions:
+      - A German press report says Carl Zeiss Meditec later lowered its estimate to 600 to 700 positions; no company source was read.
+      - How many ZEISS Group jobs will the June 2026 program cut, and where?
+      - Events from 2020 to 2025 were not searched in depth.
+  capital_allocation:
+    value: statute caps profit distribution
+    tags: [reinvest]
+    status: verified
+    summary: >-
+      The statute caps the share of each company's consolidated net income paid to the foundation,
+      from 0% when the equity ratio is 20% or less up to a maximum of 14% when it is over 40%. ZEISS
+      reports research and development spending of 1.718 billion euros in fiscal 2025/26, 13% of
+      revenue of 13.067 billion euros.
+    sources:
+      - url: https://www.carl-zeiss-stiftung.de/fileadmin/mediamanager/downloads/CZS_Statut.pdf
+        title: Statutes of the Carl-Zeiss-Stiftung, version of August 28, 2024
+        publisher: Carl-Zeiss-Stiftung
+        accessed: 2026-12-24
+        kind: primary
+        quote: If the equity ratio is up to 20%, no profit will be distributed.
+      - url: https://www.zeiss.com/corporate/en/about-zeiss/present/newsroom/press-releases/2026/end-of-year.html
+        title: Solid overall business performance and a clear focus on long-term competitiveness
+        publisher: ZEISS
+        published: 2026-12-17
+        accessed: 2026-12-24
+        kind: company
+        quote: Net expenditures for research and development amount to 1.718 billion euros
+    open_questions:
+      - What does board pay reward? The statute asks that pay be proportionate; the pay terms were not read.
+  customer_outcomes:
+    value: product recalls, no fines found
+    tags: [recall]
+    status: verified
+    summary: >-
+      The US FDA lists device recalls by Carl Zeiss Meditec, including a Class 2 recall of Intrabeam
+      spherical applicators started on 2026-06-01 (open) and a Class 2 recall of VISULENS 550 started
+      on 2020-08-06 (closed 2024-12-13). Carl Zeiss Meditec also recalled bifocal intraocular lenses
+      from the distribution channel in fiscal 2025/26.
+    sources:
+      - url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=221124
+        title: Medical device recall, Zeiss Intrabeam Spherical Applicator 1.5 cm
+        publisher: US Food and Drug Administration
+        accessed: 2026-12-24
+        kind: primary
+        quote: Spherical applicators (radiation therapy accessory) failed to meet manufacturing specifications.
+      - url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?ID=183622
+        title: Medical device recall, VISULENS 550
+        publisher: US Food and Drug Administration
+        accessed: 2026-12-24
+        kind: primary
+      - url: https://www.zeiss.com/meditec-ag/en/media-news/press-releases/2026/half-year-financial-communication-2025-26.html
+        title: Carl Zeiss Meditec reports lower earnings in the first half of 2025/26
+        publisher: Carl Zeiss Meditec AG
+        published: 2026-05-12
+        accessed: 2026-12-24
+        kind: company
+        quote: the recall of bifocal intraocular lenses from the distribution channel
+    searched:
+      - FDA medical device recall database (via web search)
+      - Web search for ZEISS fines and FDA warning letters
+    open_questions:
+      - Search FDA warning letters and European regulators for ZEISS entities.
+      - Which market excluded the bifocal lenses from government tenders?

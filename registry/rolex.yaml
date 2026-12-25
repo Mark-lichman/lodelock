@@ -1,0 +1,197 @@
+id: rolex
+name: Rolex
+legal_name: Rolex SA
+country: CH
+headquarters: Geneva, Switzerland
+founders: [Hans Wilsdorf]
+website: https://www.rolex.com
+in_incorruptible:
+  named: true
+  role: Named by a reviewer among the companies whose stories the book tells. The review gives no detail.
+  sources:
+    - url: https://www.hardproblems.com/articles/incorruptible-eric-ries
+      title: Incorruptible by Eric Ries, A Book Review
+      publisher: Hard Problems
+      accessed: 2026-12-24
+      kind: secondary
+      quote: Eric also tells the stories of companies like Grundfos, IKEA, Bosch, Zeiss, Rolex, Patagonia, and Anthropic.
+last_reviewed: 2026-12-24
+signals:
+  b_corp:
+    value: not found
+    status: unknown
+    searched:
+      - B Lab Find a B Corp directory, query "rolex" (202 fuzzy results; the first page held no Rolex entity)
+      - Web search of bcorporation.net for Rolex
+  ownership:
+    value: foundation-owned
+    tags: [foundation]
+    status: claimed
+    summary: >-
+      Press and reference sources say the Fondation Hans Wilsdorf, a Geneva foundation entered in the
+      commercial register on 1945-09-13, owns Rolex. A French competition decision names the
+      foundation, Rolex Holding SA and Rolex SA together and cites capital links between them, but
+      does not give the share held.
+    sources:
+      - url: https://www.autoritedelaconcurrence.fr/en/communiques-de-presse/lautorite-de-la-concurrence-sanctionne-rolex-dune-amende-de-91-600-000-euros
+        title: The Autorité de la concurrence fines Rolex €91,600,000 for prohibiting its authorised retailers from selling its watches online
+        publisher: Autorité de la concurrence
+        published: 2023-12-19
+        accessed: 2026-12-24
+        kind: primary
+        quote: Because of the capital, organisational and legal links between Rolex France and Rolex Holding SA, Rolex SA and the Hans Wilsdorf Foundation
+      - url: https://www.bilanz.ch/watches/so-sieht-die-stiftung-hinter-rolex-aus/x6bvbmc
+        title: So sieht die Stiftung hinter Rolex aus
+        publisher: Bilanz
+        published: 2023-10-11
+        accessed: 2026-12-24
+        kind: secondary
+      - url: https://en.wikipedia.org/wiki/Hans_Wilsdorf_Foundation
+        title: Hans Wilsdorf Foundation
+        publisher: Wikipedia
+        accessed: 2026-12-24
+        kind: secondary
+        quote: is the sole owner of the watchmaking group Rolex
+      - url: https://www.rolex.com/en-us/about-rolex/sustainable-development/sustainability-report/company-presentation
+        title: Company presentation, Rolex sustainability report
+        publisher: Rolex
+        accessed: 2026-12-24
+        kind: company
+    open_questions:
+      - The Rolex sustainability report pages refused automated reads or redirected; a person needs to read Rolex's own statement on its shareholder.
+      - The Bilanz article is in German. It says Rolex belongs to the Fondation Hans Wilsdorf (translated from "Rolex gehört der Fondation Hans Wilsdorf").
+  mission_guardian:
+    value: foundation board, powers over Rolex not public
+    tags: [present]
+    status: claimed
+    summary: >-
+      The foundation has an eight-member board. Bilanz says the board, chaired by Geneva lawyer
+      Costin van Berchem, decides how the foundation's money is used (German source, translated).
+      The register purpose, in French, makes the first aim the safeguarding, upkeep and
+      profitability of the assets entrusted to it, per the founder's wishes, then charitable support
+      mainly in Geneva (translated). How the board directs Rolex SA is not public.
+    sources:
+      - url: https://www.moneyhouse.ch/en/company/fondation-hans-wilsdorf-4041098471
+        title: Fondation Hans Wilsdorf in Carouge GE
+        publisher: Moneyhouse (from the Swiss Official Gazette of Commerce)
+        accessed: 2026-12-24
+        kind: secondary
+      - url: https://www.bilanz.ch/watches/so-sieht-die-stiftung-hinter-rolex-aus/x6bvbmc
+        title: So sieht die Stiftung hinter Rolex aus
+        publisher: Bilanz
+        published: 2023-10-11
+        accessed: 2026-12-24
+        kind: secondary
+    open_questions:
+      - Order the commercial register extract for Fondation Hans Wilsdorf (UID CHE-101.796.922) and for Rolex SA from the Geneva register.
+  founder_control:
+    value: no founder control
+    tags: [none]
+    status: claimed
+    summary: >-
+      Wikipedia says Hans Wilsdorf left all his shares to the foundation, as his will confirmed in
+      1960. No founder or family member is known to hold votes.
+    sources:
+      - url: https://en.wikipedia.org/wiki/Hans_Wilsdorf_Foundation
+        title: Hans Wilsdorf Foundation
+        publisher: Wikipedia
+        accessed: 2026-12-24
+        kind: secondary
+        quote: As confirmed by his will in 1960, he bequeathed all his shares to the foundation.
+  governance_fortress:
+    value: foundation sole owner, no listing
+    tags: [strong]
+    status: claimed
+    summary: >-
+      Reference sources describe a single foundation owner, so no outside buyer can take Rolex over
+      through a market. Whether the foundation deed bars a sale is not public.
+    sources:
+      - url: https://en.wikipedia.org/wiki/Hans_Wilsdorf_Foundation
+        title: Hans Wilsdorf Foundation
+        publisher: Wikipedia
+        accessed: 2026-12-24
+        kind: secondary
+    open_questions:
+      - Does the foundation deed forbid selling Rolex?
+  market_pressure:
+    value: private, no listed shares
+    tags: [low]
+    status: claimed
+    summary: >-
+      No source read shows a stock listing; Wikipedia calls the foundation the sole owner. The
+      foundation does not publish its wealth, donations or beneficiaries, per Wikipedia.
+    sources:
+      - url: https://en.wikipedia.org/wiki/Hans_Wilsdorf_Foundation
+        title: Hans Wilsdorf Foundation
+        publisher: Wikipedia
+        accessed: 2026-12-24
+        kind: secondary
+        quote: does not disclose its wealth, donation amounts, or beneficiaries
+  layoffs:
+    status: claimed
+    summary: >-
+      No broad Rolex SA layoff found from 2020 on. One press report concerns a subsidiary brand.
+    events:
+      - date: 2025-02-10
+        count: 100
+        summary: >-
+          JCK, citing Swiss magazine Bilanz, reported that Rolex is closing the Carl F. Bucherer watch
+          brand, part of Bucherer, which Rolex bought in 2023, and that around 100 employees
+          are likely affected. The date is the report date. Neither company confirmed it to JCK.
+        status: claimed
+        sources:
+          - url: https://www.jckonline.com/editorial-article/rolex-carl-f-bucherer-watch/
+            title: Rolex Calling Time on Carl F. Bucherer Watch Brand, Report Says
+            publisher: JCK
+            published: 2025-02-10
+            accessed: 2026-12-24
+            kind: secondary
+            quote: Around 100 employees are likely to be affected.
+    searched:
+      - Web search for Rolex layoffs and job cuts 2020 to 2026, in English
+    open_questions:
+      - Search French and German press for Rolex job cuts.
+      - Find a Bucherer or Rolex statement on the Carl F. Bucherer closure.
+  capital_allocation:
+    value: acquisition of retailer Bucherer
+    tags: [reinvest]
+    status: verified
+    summary: >-
+      Rolex decided to acquire Bucherer, a watch retailer, which keeps its name and operates on its
+      own. Bilanz estimates the profit that flows to the foundation at 1.5 billion francs for 2022
+      (German source, translated); Rolex does not publish figures.
+    sources:
+      - url: https://newsroom.rolex.com/about-rolex/rolex-acquires-bucherer
+        title: Rolex acquires Bucherer
+        publisher: Rolex Newsroom
+        accessed: 2026-12-24
+        kind: company
+        quote: The watch retailer will keep its name and continue to operate independently.
+      - url: https://www.bilanz.ch/watches/so-sieht-die-stiftung-hinter-rolex-aus/x6bvbmc
+        title: So sieht die Stiftung hinter Rolex aus
+        publisher: Bilanz
+        published: 2023-10-11
+        accessed: 2026-12-24
+        kind: secondary
+    open_questions:
+      - Confirm the Bucherer announcement date from the Rolex release; the newsroom page does not show it.
+  customer_outcomes:
+    value: one French competition fine
+    tags: [penalty]
+    status: verified
+    summary: >-
+      On 2023-12-19 the French competition authority fined Rolex France 91.6 million euros for
+      barring its authorised retailers from selling Rolex watches online for more than ten years.
+      Rolex Holding SA, Rolex SA and the Hans Wilsdorf Foundation are jointly liable.
+    sources:
+      - url: https://www.autoritedelaconcurrence.fr/en/communiques-de-presse/lautorite-de-la-concurrence-sanctionne-rolex-dune-amende-de-91-600-000-euros
+        title: The Autorité de la concurrence fines Rolex €91,600,000 for prohibiting its authorised retailers from selling its watches online
+        publisher: Autorité de la concurrence
+        published: 2023-12-19
+        accessed: 2026-12-24
+        kind: primary
+        quote: prohibiting its retailers from selling Rolex watches online for more than ten years
+    searched:
+      - Web search for Rolex fines, regulator actions and appeal
+    open_questions:
+      - Did Rolex appeal to the Paris Court of Appeal, and with what result?

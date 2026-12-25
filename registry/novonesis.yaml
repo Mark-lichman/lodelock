@@ -1,0 +1,169 @@
+id: novonesis
+name: Novonesis
+legal_name: Novozymes A/S
+country: DK
+website: https://www.novonesis.com
+mission_statement:
+  text: We're here to better our world with biology.
+  sources:
+    - url: https://novonesis.com/en/about-us/leadership
+      title: Leadership
+      publisher: Novonesis
+      accessed: 2026-12-24
+      kind: company
+      quote: We're here to better our world with biology
+last_reviewed: 2026-12-24
+signals:
+  legal_purpose:
+    value: not found
+    status: unknown
+    summary: >-
+      The articles of association set business objects and say the company strives to operate in a
+      sustainable and responsible manner. They do not bind the board to a public purpose above
+      profit, and no source calls it a benefit company.
+    sources:
+      - url: https://media.novonesis.com/Articles_of_Association.pdf
+        title: Articles of Association, Novozymes A/S
+        publisher: Novonesis
+        published: 2026-03-23
+        accessed: 2026-12-24
+        kind: primary
+        quote: The company strives to operate in a sustainable and responsible manner
+    searched:
+      - Novonesis articles of association, revised 2026-03-23
+      - Novonesis corporate governance pages
+  ownership:
+    value: foundation-controlled, listed
+    tags: [foundation, public]
+    status: verified
+    summary: >-
+      Novonesis was formed when Novozymes and Chr. Hansen merged in January 2024. The legal name is
+      still Novozymes A/S. Novo Holdings A/S, owned by the Novo Nordisk Foundation, held about 25.5%
+      of the share capital and 63.4% of the votes at the end of 2025. The B shares trade on Nasdaq
+      Copenhagen.
+    sources:
+      - url: https://novonordiskfonden.dk/en/who-we-are/ownership/
+        title: Ownership
+        publisher: Novo Nordisk Foundation
+        accessed: 2026-12-24
+        kind: company
+      - url: https://novoholdings.com/novo-group/
+        title: The Novo Group
+        publisher: Novo Holdings
+        accessed: 2026-12-24
+        kind: company
+        quote: the Foundation is obligated to maintain its controlling ownership in both companies
+    open_questions:
+      - Read the Novonesis 2025 annual report for the year-end shareholder table.
+  mission_guardian:
+    value: Novo Nordisk Foundation
+    tags: [present]
+    status: verified
+    summary: >-
+      The Novo Nordisk Foundation must keep a majority of the votes through A shares in Novonesis,
+      and its board must block any sale of those A shares. Novo Holdings nominates two members to
+      the Novonesis board on the Foundation's behalf.
+    sources:
+      - url: https://novonordiskfonden.dk/en/who-we-are/ownership/
+        title: Ownership
+        publisher: Novo Nordisk Foundation
+        accessed: 2026-12-24
+        kind: company
+        quote: maintain a majority of the votes in the form of A shares in both companies
+      - url: https://novoholdings.com/novo-group/
+        title: The Novo Group
+        publisher: Novo Holdings
+        accessed: 2026-12-24
+        kind: company
+        quote: nominating two members for election to the Boards of the companies on behalf of the Foundation
+    open_questions:
+      - Has the Foundation ever used its votes against the Novonesis board?
+  founder_control:
+    value: no founder control, foundation control
+    tags: [none]
+    status: verified
+    summary: >-
+      No founder leads the company or holds the votes. Control sits with the Novo Nordisk
+      Foundation through Novo Holdings.
+    sources:
+      - url: https://novonordiskfonden.dk/en/who-we-are/ownership/
+        title: Ownership
+        publisher: Novo Nordisk Foundation
+        accessed: 2026-12-24
+        kind: company
+  governance_fortress:
+    value: dual-class shares held by a foundation
+    tags: [strong]
+    status: verified
+    summary: >-
+      Each DKK 1 of A shares carries ten votes and each DKK 1 of B shares one vote. A shares are
+      non-negotiable, and an A shareholder who wants to sell must first offer them to the other A
+      holders. Changing the articles needs two thirds of the votes cast. The Foundation may give up
+      control in a capital increase or merger only if its board finds this necessary for
+      competitiveness.
+    sources:
+      - url: https://media.novonesis.com/Articles_of_Association.pdf
+        title: Articles of Association, Novozymes A/S
+        publisher: Novonesis
+        published: 2026-03-23
+        accessed: 2026-12-24
+        kind: primary
+        quote: Any share amount of DKK 1 of the A share capital shall carry ten votes.
+      - url: https://novonordiskfonden.dk/en/who-we-are/ownership/
+        title: Ownership
+        publisher: Novo Nordisk Foundation
+        accessed: 2026-12-24
+        kind: company
+  market_pressure:
+    value: listed, foundation holds most votes
+    tags: [medium]
+    status: verified
+    summary: >-
+      The B shares are quoted on Nasdaq Copenhagen and carry no transfer limits. The Foundation's
+      63.4% of the votes means outside shareholders cannot outvote it.
+    sources:
+      - url: https://media.novonesis.com/Articles_of_Association.pdf
+        title: Articles of Association, Novozymes A/S
+        publisher: Novonesis
+        published: 2026-03-23
+        accessed: 2026-12-24
+        kind: primary
+        quote: No restrictions shall apply to the transferability of B shares.
+  layoffs:
+    status: unknown
+    summary: >-
+      No layoff round by Novonesis since the January 2024 merger was found. Predecessor Novozymes
+      cut jobs in 2017 and 2019, before the window.
+    events: []
+    searched:
+      - Web search in English for Novonesis layoffs, job cuts and WARN notices, 2024 to 2026
+      - Web search in Danish for Novonesis afskedigelser
+    open_questions:
+      - Check Novonesis company announcements and Danish business press for post-merger cuts.
+      - A former employee's LinkedIn post mentions a restructuring with no date or count. Confirm it.
+  capital_allocation:
+    value: dividend paid, buybacks not yet checked
+    tags: [balanced]
+    status: claimed
+    summary: >-
+      A release on the 2025 annual report, dated 2026-02-25, proposes a dividend of DKK 4.25 per
+      share. The company's financial summary shows treasury share purchases in 2024 and 2025, but
+      its table did not convert to readable text.
+    sources:
+      - url: https://www.inderes.dk/releases/novonesis-annual-report-2025
+        title: Novonesis Annual Report 2025
+        publisher: Inderes (company release relay)
+        published: 2026-02-25
+        accessed: 2026-12-24
+        kind: secondary
+        quote: Proposed dividend of DKK 4.25/share.
+    open_questions:
+      - Read the Novonesis 2025 annual report for buyback amounts and the remuneration report for incentive measures.
+  b_corp:
+    value: not found
+    status: unknown
+    searched:
+      - Web search of bcorporation.net for Novonesis
+      - B Lab Find a B Corp directory (search did not filter by name in an automated browser)
+    open_questions:
+      - Search the B Lab directory by hand for Novonesis.

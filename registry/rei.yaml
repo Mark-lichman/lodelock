@@ -1,0 +1,296 @@
+id: rei
+name: REI
+legal_name: Recreational Equipment, Inc.
+country: US
+founded: 1938
+website: https://www.rei.com
+mission_statement:
+  text: We are Recreational Equipment Inc., a consumer co-operative that exists to inspire and equip everyone to get outside.
+  sources:
+    - url: https://www.rei.com/about-rei
+      title: About Us
+      publisher: REI
+      accessed: 2026-12-24
+      kind: company
+      quote: We are Recreational Equipment Inc., a consumer co-operative that exists to inspire and equip everyone to get outside.
+in_incorruptible:
+  named: true
+  role: >-
+    Listed among companies, with Costco, Patagonia, Hershey, Vanguard and H-E-B, that resisted
+    financial gravity. The summary does not describe REI's structure.
+  sources:
+    - url: https://arkaro.com/eric-ries-incorruptible-summary/
+      title: Eric Ries Incorruptible
+      publisher: Arkaro
+      accessed: 2026-12-24
+      kind: secondary
+      quote: REI.
+identifiers:
+  warn_names: ["Recreational Equipment"]
+last_reviewed: 2026-12-24
+signals:
+  legal_purpose:
+    value: not found
+    status: unknown
+    summary: >-
+      REI is a consumer co-operative. No charter purpose clause was read.
+    searched:
+      - REI About Us page
+      - REI 2025 financial results release
+    open_questions:
+      - Read REI's articles of incorporation and bylaws, filed with the Washington Secretary of State.
+  b_corp:
+    value: not found
+    status: unknown
+    searched:
+      - B Lab company pages for the slugs rei, rei-co-op and recreational-equipment-inc (all 404)
+  ownership:
+    value: consumer co-operative
+    tags: [cooperative]
+    status: verified
+    summary: >-
+      Members own the co-op. REI reports more than 26 million members. Members receive a yearly
+      reward of about 10% of what they spent on full-price items.
+    sources:
+      - url: https://www.rei.com/about-rei
+        title: About Us
+        publisher: REI
+        accessed: 2026-12-24
+        kind: company
+        quote: And members still are at the center of our organization, meaning each and every one of us has a voice in shaping the outdoors for today, tomorrow and the next generation.
+      - url: https://www.prnewswire.com/news-releases/rei-co-op-releases-2025-financial-results-and-impact-report-302760572.html
+        title: REI Co-op Releases 2025 Financial Results and Impact Report
+        publisher: REI (via PR Newswire)
+        published: 2026-05-04
+        accessed: 2026-12-24
+        kind: company
+        quote: The nation's largest consumer co-op
+      - url: https://fortune.com/2025/05/08/rei-new-ceo-mary-beth-laughton-culture-stock-price-turnaround-outlook
+        title: REI's new CEO has a plan to turn around the beloved retailer—by going back to its roots
+        publisher: Fortune
+        published: 2025-05-08
+        accessed: 2026-12-24
+        kind: secondary
+        quote: a store credit equal to 10% of what they spent on full price items the year before
+  mission_guardian:
+    value: members elect the board, the board controls the ballot
+    tags: [weak]
+    status: claimed
+    summary: >-
+      Members elect directors to three-year terms. Since bylaw changes in the early 2000s, only
+      board-approved candidates appear on the ballot. In May 2025 members withheld votes from all
+      three board nominees, so the seats became vacant. Under the bylaws the remaining directors
+      fill a vacant seat by appointment.
+    sources:
+      - url: https://www.cascadepbs.org/news/2025/05/rei-co-op-members-reject-company-board-picks-after-union-campaign/
+        title: REI Co-op members reject company board picks after union campaign
+        publisher: Cascade PBS
+        published: 2025-05-08
+        accessed: 2026-12-24
+        kind: secondary
+        quote: only candidates approved by the current board can appear on the ballot
+    open_questions:
+      - REI's governance, board and newsroom pages refused automated reads (403). Read the bylaws and the 2026 election release to verify.
+  founder_control:
+    value: no founder role
+    tags: [none]
+    status: claimed
+    summary: >-
+      REI was formed in 1938 by 23 friends. CEO Mary Beth Laughton took over in spring 2025 from
+      Eric Artz.
+    sources:
+      - url: https://www.rei.com/about-rei
+        title: About Us
+        publisher: REI
+        accessed: 2026-12-24
+        kind: company
+      - url: https://fortune.com/2025/05/08/rei-new-ceo-mary-beth-laughton-culture-stock-price-turnaround-outlook
+        title: REI's new CEO has a plan to turn around the beloved retailer—by going back to its roots
+        publisher: Fortune
+        published: 2025-05-08
+        accessed: 2026-12-24
+        kind: secondary
+  governance_fortress:
+    value: not found
+    status: unknown
+    summary: >-
+      As a co-op REI has no tradable shares. Its charter and bylaw terms on a sale or conversion
+      were not read.
+    searched:
+      - REI About Us page
+      - Cascade PBS report on the 2025 board election
+    open_questions:
+      - Do the articles or bylaws limit a sale, merger or conversion of the co-op, and what member vote would one need?
+  market_pressure:
+    value: co-op, not listed
+    tags: [low]
+    status: verified
+    summary: >-
+      No public listing. REI lost $156.4 million in 2024 and $54.3 million in
+      2025 on $3.54 billion of 2025 sales.
+    sources:
+      - url: https://www.rei.com/about-rei
+        title: About Us
+        publisher: REI
+        accessed: 2026-12-24
+        kind: company
+        quote: We are Recreational Equipment Inc., a consumer co-operative that exists to inspire and equip everyone to get outside.
+      - url: https://www.retailtouchpoints.com/news/rei-narrows-2025-losses-by-102-million-as-union-targets-anniversary-sale-for-national-boycott/619264/
+        title: REI Narrows 2025 Losses by $102 Million as Union Targets Anniversary Sale for National Boycott
+        publisher: Retail TouchPoints
+        published: 2026-05-04
+        accessed: 2026-12-24
+        kind: secondary
+        quote: $54.3 million
+    open_questions:
+      - Search results report a 2023 net loss of $311 million. Confirm it in REI's 2023 financial statements.
+  layoffs:
+    status: claimed
+    summary: >-
+      Four announced layoffs from 2023 to 2025, plus WARN notices in 2020 and 2026.
+    events:
+      - date: 2020-04-15
+        count: 83
+        summary: WARN notice, Santa Rosa, CA.
+        status: claimed
+        sources:
+          - url: https://www.warntracker.com/company/recreational-equipment
+            title: Recreational Equipment Inc. WARN notices
+            publisher: WARNTracker
+            accessed: 2026-12-24
+            kind: secondary
+      - date: 2020-11-17
+        count: 58
+        summary: WARN notice, Yonkers, NY, layoff date 2021-02-13.
+        status: claimed
+        sources:
+          - url: https://www.warntracker.com/company/recreational-equipment
+            title: Recreational Equipment Inc. WARN notices
+            publisher: WARNTracker
+            accessed: 2026-12-24
+            kind: secondary
+      - date: 2023-01-31
+        count: 167
+        summary: About 8% of headquarters staff and under 1% of all staff.
+        status: claimed
+        sources:
+          - url: https://www.retaildive.com/news/rei-layoffs-more-than-150-employees/641849
+            title: REI lays off more than 150 employees
+            publisher: Retail Dive
+            published: 2023-02-02
+            accessed: 2026-12-24
+            kind: secondary
+            quote: laid off 167 people
+      - date: 2023-10-12
+        count: 275
+        summary: About 275 of 12,300 store employees, as REI removed the lead role in stores.
+        status: claimed
+        sources:
+          - url: https://www.yahoo.com/lifestyle/rei-lays-off-nearly-275-182740586.html
+            title: REI Lays Off Nearly 275 Retail Employees as It Revamps Store Operations
+            publisher: Footwear News (via Yahoo)
+            published: 2023-10-13
+            accessed: 2026-12-24
+            kind: secondary
+            quote: letting go about 275 of its 12,300 store employees
+      - date: 2024-01-25
+        count: 357
+        share: 0.022
+        summary: >-
+          200 headquarters roles, 121 in distribution centers, 30 in classes and trips and 6 in
+          sales and support. The CEO cited financial necessity.
+        status: claimed
+        sources:
+          - url: https://www.columbian.com/news/2024/jan/26/rei-lays-off-hundreds-says-it-expects-tough-year-ahead/
+            title: REI lays off hundreds, says it expects tough year ahead
+            publisher: The Columbian (Seattle Times)
+            published: 2024-01-26
+            accessed: 2026-12-24
+            kind: secondary
+          - url: https://gazette.com/?p=203227
+            title: REI announces more layoffs coming for hundreds
+            publisher: The Gazette
+            published: 2024-01-26
+            accessed: 2026-12-24
+            kind: secondary
+      - date: 2025-01-08
+        count: 428
+        summary: >-
+          REI closed its Experiences division. 67 of the cuts were in Washington, 32 of them at
+          headquarters in Issaquah. WARNTracker lists Washington notices of 31 workers (filed
+          2025-01-13), 45 in Sumner (2025-01-24) and 4 in Issaquah (2025-03-31).
+        status: claimed
+        sources:
+          - url: https://www.opb.org/article/2025/01/09/northwest-based-rei-cuts-jobs-and-adventure-activity-program-citing-financial-straits/
+            title: Northwest-based REI cuts jobs and adventure activity program, citing financial straits
+            publisher: OPB (KUOW)
+            published: 2025-01-09
+            accessed: 2026-12-24
+            kind: secondary
+            quote: Experiences is an unprofitable business for the co-op, and we must adjust course.
+          - url: https://www.warntracker.com/company/recreational-equipment
+            title: Recreational Equipment Inc. WARN notices
+            publisher: WARNTracker
+            accessed: 2026-12-24
+            kind: secondary
+      - date: 2026-04-24
+        count: 72
+        summary: WARN notice, New York, NY, layoff date 2026-07-23. The site is not named on the tracker.
+        status: claimed
+        sources:
+          - url: https://www.warntracker.com/company/recreational-equipment
+            title: Recreational Equipment Inc. WARN notices
+            publisher: WARNTracker
+            accessed: 2026-12-24
+            kind: secondary
+    searched:
+      - Web search for REI layoffs, 2008 to 2026
+      - WARNTracker company page for REI
+      - Texas Workforce Commission WARN listings 2020 to 2026 (no REI rows)
+    open_questions:
+      - Read the original state WARN notices (California, New York, Washington) to verify each.
+      - Search results report three store closings in 2026 (Paramus, Boston, SoHo). Read those reports and check whether the 2026 New York notice is the SoHo store.
+  capital_allocation:
+    value: member rewards and employee profit sharing, no outside shareholders
+    tags: [reinvest]
+    status: verified
+    summary: >-
+      In 2025 REI paid $203 million to members through Co-op Member Rewards and $121.9 million in
+      employee incentives and profit sharing. Fortune reports REI has historically returned about
+      70% of profits each year. Executive pay is not public.
+    sources:
+      - url: https://www.prnewswire.com/news-releases/rei-co-op-releases-2025-financial-results-and-impact-report-302760572.html
+        title: REI Co-op Releases 2025 Financial Results and Impact Report
+        publisher: REI (via PR Newswire)
+        published: 2026-05-04
+        accessed: 2026-12-24
+        kind: company
+        quote: $203 million distributed to members through Co‑op Member Rewards
+      - url: https://fortune.com/2025/05/08/rei-new-ceo-mary-beth-laughton-culture-stock-price-turnaround-outlook
+        title: REI's new CEO has a plan to turn around the beloved retailer—by going back to its roots
+        publisher: Fortune
+        published: 2025-05-08
+        accessed: 2026-12-24
+        kind: secondary
+        quote: REI has historically given back amounts equivalent to about 70% of profits each year
+    open_questions:
+      - Search results point to a March 2026 Bloomberg report that REI would lower starting pay for new hires and cut benefits. Read it before adding it.
+      - Read REI's audited 2025 financial statements (the PDF refused automated reads).
+  customer_outcomes:
+    value: one 2024 CPSC recall
+    tags: [recall]
+    status: verified
+    summary: >-
+      On 2024-06-27 REI recalled about 75,860 Co-op Cycles REV children's bikes because the
+      training wheel knob can loosen. REI had four reports, with injuries including broken arms.
+    sources:
+      - url: https://www.cpsc.gov/Recalls/2024/REI-Recalls-Co-op-Cycles-REV-Childrens-Bicycles-with-Training-Wheels-Due-to-Fall-and-Injury-Hazards
+        title: REI Recalls Co-op Cycles REV Children's Bicycles with Training Wheels Due to Fall and Injury Hazards
+        publisher: U.S. Consumer Product Safety Commission
+        published: 2024-06-27
+        accessed: 2026-12-24
+        kind: primary
+        quote: The training wheel assembly knob can loosen and detach from the bicycle, posing fall and injury hazards to the riders.
+    open_questions:
+      - Add a customer satisfaction rating. REI is not in the ACSI supermarket list.
+      - List older CPSC recalls (2016 rocker chairs, 2011 bicycles).

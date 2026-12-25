@@ -1,0 +1,198 @@
+id: signal
+name: Signal
+legal_name: Signal Messenger, LLC
+country: US
+headquarters: Mountain View, CA
+founded: 2018
+founders: [Moxie Marlinspike, Brian Acton]
+website: https://signal.org
+mission_statement:
+  text: Protect free expression and enable secure global communication through open source privacy technology.
+  sources:
+    - url: https://signalfoundation.org/
+      title: Signal Technology Foundation
+      publisher: Signal Technology Foundation
+      accessed: 2026-12-24
+      kind: company
+      quote: Protect free expression and enable secure global communication through open source privacy technology.
+identifiers:
+  warn_names: ["Signal Messenger"]
+last_reviewed: 2026-12-24
+signals:
+  legal_purpose:
+    value: nonprofit 501(c)(3) foundation, operated through an LLC
+    tags: [nonprofit]
+    status: verified
+    summary: >-
+      Signal Technology Foundation is a 501(c)(3) nonprofit formed in 2018 to support Signal. The app
+      is provided by Signal Messenger, LLC, and the Foundation owns the Signal trademarks. IRS data
+      lists the Foundation as a 501(c)(3) with a ruling date of 2019-02-01.
+    sources:
+      - url: https://signalfoundation.org/
+        title: Signal Technology Foundation
+        publisher: Signal Technology Foundation
+        accessed: 2026-12-24
+        kind: company
+        quote: formed in 2018 to support Signal Messenger
+      - url: https://signal.org/legal/
+        title: Terms of Service and Privacy Policy
+        publisher: Signal Messenger
+        accessed: 2026-12-24
+        kind: company
+      - url: https://projects.propublica.org/nonprofits/organizations/824506840
+        title: Signal Technology Foundation, Form 990 filings
+        publisher: ProPublica Nonprofit Explorer (IRS data)
+        accessed: 2026-12-24
+        kind: primary
+  b_corp:
+    value: not found
+    status: unknown
+    searched:
+      - Web search of bcorporation.net for Signal
+  ownership:
+    value: nonprofit foundation
+    tags: [foundation]
+    status: claimed
+    summary: >-
+      Signal Messenger, LLC operates the app. Wikipedia calls it a subsidiary of Signal Technology
+      Foundation. No source read for this file states who holds the LLC's membership interests.
+    sources:
+      - url: https://en.wikipedia.org/wiki/Signal_Foundation
+        title: Signal Foundation
+        publisher: Wikipedia
+        accessed: 2026-12-24
+        kind: secondary
+        quote: operates as its subsidiary
+    open_questions:
+      - Read Schedule R of the Foundation's Form 990 to confirm that it owns Signal Messenger, LLC. The ProPublica XML download was blocked for automated reads.
+  mission_guardian:
+    value: nonprofit foundation board
+    tags: [present]
+    status: claimed
+    summary: >-
+      The Foundation's board lists Amba Kak, Brian Acton, Jay Sullivan, Katherine Maher and Meredith
+      Whittaker, with founder Moxie Marlinspike as emeritus. Whittaker is Signal's President. Whether
+      the board's power over the LLC comes from ownership is not confirmed.
+    sources:
+      - url: https://signalfoundation.org/
+        title: Signal Technology Foundation
+        publisher: Signal Technology Foundation
+        accessed: 2026-12-24
+        kind: company
+    open_questions:
+      - Two of five directors, Acton and Whittaker, also run Signal Messenger. Are any directors independent of management?
+  founder_control:
+    value: a co-founder leads the company
+    tags: [leads]
+    status: verified
+    summary: >-
+      Moxie Marlinspike stepped down as CEO in January 2022, and co-founder Brian Acton became interim
+      CEO. The Foundation's 2025 Form 990 lists Acton as president, secretary, treasurer and CEO of
+      Signal, with no pay. Acton is also on the Foundation board.
+    sources:
+      - url: https://projects.propublica.org/nonprofits/organizations/824506840
+        title: Signal Technology Foundation, Form 990 filings
+        publisher: ProPublica Nonprofit Explorer (IRS data)
+        accessed: 2026-12-24
+        kind: primary
+      - url: https://techcrunch.com/2022/01/10/moxie-marlinspike-is-leaving-signal-heres-where-we-suspect-hes-headed-and-why
+        title: Moxie Marlinspike is leaving Signal
+        publisher: TechCrunch
+        published: 2022-01-10
+        accessed: 2026-12-24
+        kind: secondary
+        quote: Its executive chair, WhatsApp co-founder Brian Acton, will serve as Signal's interim CEO in the meantime.
+  market_pressure:
+    value: no investors, donation-funded
+    tags: [low]
+    status: verified
+    summary: >-
+      Signal says it is a nonprofit with no investors pushing for growth, funded by donations and an initial loan from
+      Brian Acton. Contributions were 92.4% of the Foundation's $37.0 million revenue in 2025.
+      Expenses were $41.3 million, and liabilities exceeded assets, leaving net assets of minus $8.5
+      million. Wikipedia, citing the 2018 Form 990, says Acton's loan reached $105,000,400, unsecured,
+      interest-free and due in 2068.
+    sources:
+      - url: https://signal.org/blog/signal-is-expensive/
+        title: Privacy is Priceless, but Signal is Expensive
+        publisher: Signal
+        published: 2023-11-16
+        accessed: 2026-12-24
+        kind: company
+        quote: Instead of monetizing surveillance, we're supported by donations, including a generous initial loan from Brian Acton.
+      - url: https://projects.propublica.org/nonprofits/organizations/824506840
+        title: Signal Technology Foundation, Form 990 filings
+        publisher: ProPublica Nonprofit Explorer (IRS data)
+        accessed: 2026-12-24
+        kind: primary
+      - url: https://en.wikipedia.org/wiki/Brian_Acton
+        title: Brian Acton
+        publisher: Wikipedia
+        accessed: 2026-12-24
+        kind: secondary
+        quote: The loan is unsecured and carries nil interest.
+    open_questions:
+      - Read the 2018 and 2025 Form 990 Schedule L to confirm the loan's current balance and terms.
+      - With negative net assets, what are the terms if the lender calls or forgives the loan?
+  layoffs:
+    status: unknown
+    summary: No layoff found. Signal said in November 2023 that about 50 full-time employees work on Signal.
+    searched:
+      - Web search for Signal Foundation layoffs and staff cuts
+      - Signal blog
+    events: []
+    open_questions:
+      - Check California WARN notices for Signal Messenger, LLC.
+  capital_allocation:
+    value: no dividends or buybacks, pay reported on Form 990
+    tags: [reinvest]
+    status: verified
+    summary: >-
+      As a nonprofit it pays no dividends. Its 2025 Form 990 reports pay for officers and key staff,
+      including $568,908 for Meredith Whittaker and $747,118 for the VP of Engineering. Salaries are
+      about 41% of expenses. Signal said in 2023 that it expected to need about $50 million a year to
+      operate by 2025.
+    sources:
+      - url: https://projects.propublica.org/nonprofits/organizations/824506840
+        title: Signal Technology Foundation, Form 990 filings
+        publisher: ProPublica Nonprofit Explorer (IRS data)
+        accessed: 2026-12-24
+        kind: primary
+      - url: https://signal.org/blog/signal-is-expensive/
+        title: Privacy is Priceless, but Signal is Expensive
+        publisher: Signal
+        published: 2023-11-16
+        accessed: 2026-12-24
+        kind: company
+  customer_outcomes:
+    value: few regulator actions, data handed to courts limited by design
+    tags: [penalty]
+    status: claimed
+    summary: >-
+      Signal publishes the subpoenas and warrants it receives, the latest dated 2026-11-03, and says it
+      cannot give data it never had. A Moscow court fined Signal Messenger, LLC 600,000 rubles on
+      2025-06-09 for repeated failure to meet Russian duties for message service providers. No EU or
+      US regulator finding was found.
+    sources:
+      - url: https://signal.org/bigbrother/
+        title: Government communication
+        publisher: Signal
+        accessed: 2026-12-24
+        kind: company
+        quote: We cannot turn over information that we never had access to in the first place.
+      - url: https://digitalpolicyalert.org/event/30939-tagansky-district-court-fined-signal-messenger-rub-600000-over-failure-to-meet-obligations-as-an-instant-messaging-service-provider
+        title: Tagansky District Court fined Signal Messenger RUB 600,000
+        publisher: Digital Policy Alert
+        accessed: 2026-12-24
+        kind: secondary
+    searched:
+      - Web search for Signal regulator fines and data protection investigations
+    open_questions:
+      - Confirm the Russian fine from a Russian court record.
+      - Search FTC and EU data protection authority records for Signal.
+  director_oath:
+    value: not found
+    status: unknown
+    searched:
+      - Signal Technology Foundation website
+      - Signal blog

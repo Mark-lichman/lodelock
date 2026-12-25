@@ -1,0 +1,138 @@
+id: vanguard
+name: Vanguard
+legal_name: The Vanguard Group, Inc.
+country: US
+headquarters: Valley Forge, PA
+founded: 1975
+website: https://corporate.vanguard.com
+mission_statement:
+  text: To take a stand for all investors, to treat them fairly, and to give them the best chance for investment success.
+  sources:
+    - url: https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/press-release-vanguard-expands-investor-choice-to-all-us-equity-index-products-110926.html
+      title: Vanguard Expands Investor Choice to All U.S. Equity Index Products
+      publisher: Vanguard
+      published: 2026-11-09
+      accessed: 2026-12-24
+      kind: company
+      quote: To take a stand for all investors, to treat them fairly, and to give them the best chance for investment success.
+in_incorruptible:
+  named: true
+  role: Listed with Costco, Patagonia, Hershey, REI and H-E-B as a company built to resist financial gravity.
+  sources:
+    - url: https://arkaro.com/eric-ries-incorruptible-summary/
+      title: Incorruptible, Eric Ries on Mission, Purpose and the Fight Against Financial Gravity
+      publisher: Arkaro
+      accessed: 2026-12-24
+      kind: secondary
+      quote: Costco. Patagonia. Hershey. Vanguard. REI. H-E-B.
+    - url: https://news.ycombinator.com/item?id=48477135
+      title: I'm Eric Ries, author of "The Lean Startup" and new book "Incorruptible" - AMA
+      publisher: Hacker News
+      accessed: 2026-12-24
+      kind: secondary
+      quote: and Vanguard and credit unions here in the US.
+last_reviewed: 2026-12-24
+signals:
+  ownership:
+    value: owned by its funds, so by fund investors
+    tags: [cooperative]
+    status: verified
+    summary: >-
+      The Vanguard Group is owned by its U.S. member funds, and the funds are owned by their
+      shareholders. There are no outside stockholders. Vanguard says it passes profits back as lower
+      fees, and also says it "does not operate at cost".
+    sources:
+      - url: https://corporate.vanguard.com/content/corporatesite/us/en/corp/why-vanguard/sets-us-apart/ownership.html
+        title: Ownership, why our ownership structure matters
+        publisher: Vanguard
+        accessed: 2026-12-24
+        kind: company
+        quote: Vanguard is owned by its member funds, which in turn are owned by fund shareholders.
+    open_questions:
+      - How do the fund boards and the Vanguard Group board relate, and who elects whom? Check fund statements of additional information filed with the SEC.
+  market_pressure:
+    value: no public shareholders
+    tags: [low]
+    status: verified
+    summary: >-
+      Vanguard is not listed and has no outside shareholders, so it gives no quarterly earnings
+      guidance to the market.
+    sources:
+      - url: https://corporate.vanguard.com/content/corporatesite/us/en/corp/why-vanguard/sets-us-apart/ownership.html
+        title: Ownership, why our ownership structure matters
+        publisher: Vanguard
+        accessed: 2026-12-24
+        kind: company
+        quote: long-term success rather than quarterly results
+  layoffs:
+    status: claimed
+    summary: >-
+      No broad layoff found from 2020 on. In 2020 Vanguard moved about 1,300 recordkeeping roles to
+      Infosys, with jobs offered at Infosys, and a news report says it closed its Hong Kong and Japan
+      operations. A 2026 report says Vanguard is bringing some outsourced work back in-house.
+    events:
+      - date: 2020-07-14
+        count: 1300
+        summary: >-
+          About 1,300 defined contribution recordkeeping roles moved to Infosys. Vanguard said every
+          affected employee would be offered a comparable position at Infosys near its offices, with
+          the same salary and comparable benefits for 12 months.
+        status: verified
+        sources:
+          - url: https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/Press-Release-Vanguard-Infosys-Announce-Strategic-Partnership.html
+            title: Vanguard and Infosys Announce Strategic Partnership
+            publisher: Vanguard
+            published: 2020-07-14
+            accessed: 2026-12-24
+            kind: company
+            quote: All Vanguard employees currently performing these roles will be offered comparable positions at Infosys
+      - date: 2020-08-27
+        summary: A Reuters story says Vanguard would close its Hong Kong and Japan operations with job losses. No count given.
+        status: claimed
+        sources:
+          - url: https://www.business-standard.com/article/international/job-losses-loom-as-vanguard-group-closes-hong-kong-japan-operations-120082700090_1.html
+            title: Job losses loom as Vanguard Group closes Hong Kong, Japan operations
+            publisher: Business Standard (Reuters)
+            accessed: 2026-12-24
+            kind: secondary
+    searched:
+      - Web search for Vanguard layoffs, job cuts and voluntary separation, 2020 to 2026
+      - WARN data sites listing Vanguard notices
+    open_questions:
+      - The Business Standard article is behind a paywall and was not read in full. Its date comes from the article URL. Confirm the date and the number of jobs.
+      - Check Pennsylvania, North Carolina and Arizona WARN lists for Vanguard notices from 2020 on.
+      - Did the transferred Infosys staff keep their jobs after the 12-month period?
+  customer_outcomes:
+    value: two SEC settlements, 2025
+    tags: [penalty]
+    status: verified
+    summary: >-
+      On 2025-01-17 the SEC announced that Vanguard would pay $106.41 million over misleading
+      statements about capital gains and tax effects for investors in its Investor Target
+      Retirement Funds, to be paid to affected investors. On 2025-08-29 the SEC ordered Vanguard
+      Advisers to pay a $19.5 million penalty for not disclosing that advisors in its Personal
+      Advisor Services program got incentive pay to enroll clients. Vanguard neither admitted nor
+      denied the findings.
+    sources:
+      - url: https://www.sec.gov/newsroom/press-releases/2025-21
+        title: Vanguard to Pay More Than $100 Million to Resolve Violations Related to Target Date Retirement Funds
+        publisher: U.S. Securities and Exchange Commission
+        published: 2025-01-17
+        accessed: 2026-12-24
+        kind: primary
+        quote: for a total amount of $106.41 million to be distributed to affected investors through a Fair Fund.
+      - url: https://www.sec.gov/enforcement-litigation/administrative-proceedings/ia-6912-s
+        title: SEC Charges Vanguard Advisers for Failing to Adequately Disclose Conflicts of Interest to Clients
+        publisher: U.S. Securities and Exchange Commission
+        published: 2025-08-29
+        accessed: 2026-12-24
+        kind: primary
+        quote: required to pay a civil penalty of $19.5 million
+    open_questions:
+      - Check FINRA BrokerCheck for Vanguard Marketing Corporation disciplinary events.
+  b_corp:
+    value: not found
+    status: unknown
+    searched:
+      - Web search for Vanguard with B Corp and B Lab
+      - The B Lab directory search page did not return results to an automated read

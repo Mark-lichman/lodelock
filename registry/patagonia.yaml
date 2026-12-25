@@ -1,0 +1,296 @@
+id: patagonia
+name: Patagonia
+legal_name: Patagonia, Inc.
+country: US
+headquarters: California
+founders: [Yvon Chouinard]
+website: https://www.patagonia.com
+mission_statement:
+  text: We're in business to save our home planet.
+  sources:
+    - url: https://www.patagonia.com/ownership/
+      title: Earth is now our only shareholder
+      publisher: Patagonia
+      published: 2022-09-14
+      accessed: 2026-12-24
+      kind: company
+      quote: "Put another way, Patagonia’s purpose is: We’re in business to save our home planet."
+in_incorruptible:
+  named: true
+  role: >-
+    An example of a company owned by a purpose trust and a nonprofit, with a purpose protector who
+    can sue the trustees. Summaries also cite its quality standard for each product.
+  sources:
+    - url: https://bulletpointpodcast.com/lennyspodcast/how-anthropic-costco-and-patagonia-all-build-incorruptible-companies-eric-ries/
+      title: How Anthropic, Costco, and Patagonia all build incorruptible companies, Eric Ries Summary
+      publisher: BulletPoint Podcast
+      accessed: 2026-12-24
+      kind: secondary
+      quote: This is the structure Patagonia uses.
+    - url: https://www.hardproblems.com/articles/incorruptible-eric-ries
+      title: Incorruptible by Eric Ries, A Book Review
+      publisher: Hard Problems
+      accessed: 2026-12-24
+      kind: secondary
+      quote: For instance, Patagonia has resisted pressures to operate as a typical retailer that maximizes sales.
+    - url: https://news.ycombinator.com/item?id=48477135
+      title: I'm Eric Ries, author of The Lean Startup and new book Incorruptible, AMA
+      publisher: Hacker News
+      accessed: 2026-12-24
+      kind: secondary
+      quote: how a handful of companies (like Costco, Patagonia, and Novo Nordisk) have successfully been structured
+    - url: https://www.leanblog.org/2026/05/eric-ries-incorruptible-lean-practitioners/
+      title: Eric Ries on Incorruptible, Lessons for Lean Leaders
+      publisher: Lean Blog
+      accessed: 2026-12-24
+      kind: secondary
+      quote: Hershey, Ikea, and Patagonia are organized this way.
+    - url: https://arkaro.com/eric-ries-incorruptible-summary/
+      title: Eric Ries Incorruptible
+      publisher: Arkaro
+      accessed: 2026-12-24
+      kind: secondary
+      quote: Costco. Patagonia. Hershey. Vanguard. REI. H-E-B.
+identifiers:
+  b_lab_slug: "patagonia-inc"
+last_reviewed: 2026-12-24
+signals:
+  legal_purpose:
+    value: California benefit corporation
+    tags: [benefit_corp]
+    status: verified
+    summary: >-
+      Patagonia says it is a California benefit corporation and wrote its values into its corporate
+      charter. Its 1% of sales giving is part of the charter.
+    sources:
+      - url: https://www.patagonia.com/ownership/
+        title: Earth is now our only shareholder
+        publisher: Patagonia
+        published: 2022-09-14
+        accessed: 2026-12-24
+        kind: company
+        quote: We became a certified B Corp and a California benefit corporation, writing our values into our corporate charter so they would be preserved.
+    open_questions:
+      - Read the articles of incorporation in the California Secretary of State business search to confirm the benefit corporation election and its date.
+  b_corp:
+    value: certified B Corp
+    tags: [certified]
+    status: verified
+    summary: Certified since December 2011. Overall B Impact Score 166.0. Earlier scores were 151.4 (2020), 151.5 (2016), 113.9 (2014) and 107.3 (2011).
+    sources:
+      - url: https://www.bcorporation.net/en-us/find-a-b-corp/company/patagonia-inc/
+        title: Patagonia, Certified B Corporation
+        publisher: B Lab
+        accessed: 2026-12-24
+        kind: primary
+        quote: Based on the B Impact assessment, Patagonia earned an overall score of 166.0.
+  ownership:
+    value: purpose trust and nonprofit
+    tags: [foundation]
+    status: verified
+    summary: >-
+      Since September 2022 the Patagonia Purpose Trust holds all voting stock, about 2% of the
+      company. The Holdfast Collective, a 501(c)(4) nonprofit, holds all nonvoting stock, about 98%.
+    sources:
+      - url: https://www.patagonia.com/ownership/
+        title: Earth is now our only shareholder
+        publisher: Patagonia
+        published: 2022-09-14
+        accessed: 2026-12-24
+        kind: company
+        quote: The Holdfast Collective owns 98% of the company and all of the nonvoting stock. The Patagonia Purpose Trust owns 2% of the company and all of the voting stock.
+    open_questions:
+      - Read the Holdfast Collective's IRS Form 990 filings for its holdings and grants.
+  mission_guardian:
+    value: Patagonia Purpose Trust
+    tags: [present]
+    status: verified
+    summary: >-
+      The trust holds all voting stock. It approves who sits on the board and any change to the
+      charter, including the purpose and the B Corp commitments. The Chouinard family elects and
+      oversees the trust's leadership.
+    sources:
+      - url: https://www.patagonia.com/ownership/
+        title: Earth is now our only shareholder
+        publisher: Patagonia
+        published: 2022-09-14
+        accessed: 2026-12-24
+        kind: company
+        quote: It owns all of the voting stock of the company, which gives it the right to approve key company decisions, like who sits on the board of directors and what changes can be made to the company’s legal charter
+      - url: https://bulletpointpodcast.com/lennyspodcast/how-anthropic-costco-and-patagonia-all-build-incorruptible-companies-eric-ries/
+        title: How Anthropic, Costco, and Patagonia all build incorruptible companies, Eric Ries Summary
+        publisher: BulletPoint Podcast
+        accessed: 2026-12-24
+        kind: secondary
+        quote: This is the structure Patagonia uses.
+    open_questions:
+      - The trust deed is not public. Who are the trustees, and is there a named purpose protector who can enforce the trust?
+  founder_control:
+    value: founder family guides the trust and sits on the board
+    tags: [leads]
+    status: verified
+    summary: >-
+      The Chouinard family elects and oversees the leadership of the Patagonia Purpose Trust, sits
+      on the board and guides the Holdfast Collective. Ryan Gellert is CEO and Charles Conn chairs
+      the board, per the 2022 page.
+    sources:
+      - url: https://www.patagonia.com/ownership/
+        title: Earth is now our only shareholder
+        publisher: Patagonia
+        published: 2022-09-14
+        accessed: 2026-12-24
+        kind: company
+        quote: The Chouinard family will guide the Patagonia Purpose Trust, electing and overseeing its leadership.
+    open_questions:
+      - Confirm the current CEO and board, since the list dates from 2022.
+  governance_fortress:
+    value: no tradable voting stock
+    tags: [strong]
+    status: verified
+    summary: >-
+      All voting stock sits in the purpose trust, and charter changes need the trust's approval.
+      No outside shareholder can buy votes. The company says the structure is irrevocable.
+    sources:
+      - url: https://www.patagonia.com/ownership/
+        title: Earth is now our only shareholder
+        publisher: Patagonia
+        published: 2022-09-14
+        accessed: 2026-12-24
+        kind: company
+        quote: This commitment is part of our business charter, which means it now can’t be changed without the approval of the Patagonia Purpose Trust.
+    open_questions:
+      - Can the trust itself sell the voting stock? The trust deed is not public.
+  market_pressure:
+    value: private, no outside investors
+    tags: [low]
+    status: verified
+    summary: >-
+      Not listed. The founder wrote that going public was rejected because of short-term pressure.
+    sources:
+      - url: https://www.patagonia.com/ownership/
+        title: Earth is now our only shareholder
+        publisher: Patagonia
+        published: 2022-09-14
+        accessed: 2026-12-24
+        kind: company
+        quote: Another path was to take the company public.
+  layoffs:
+    status: claimed
+    summary: >-
+      Four events found since 2015. Two 2020 WARN notices at Patagonia Works in Ventura, a 2024
+      customer service relocation that most staff declined, 41 roles cut in 2024 and nine roles at
+      Patagonia Provisions in 2025.
+    events:
+      - date: 2020-04-25
+        count: 25
+        summary: WARN notice for Patagonia Works, Ventura, California, filed 2020-04-21.
+        status: claimed
+        sources:
+          - url: https://www.warntracker.com/company/patagonia-works
+            title: Patagonia Works WARN notices
+            publisher: WARN Tracker
+            accessed: 2026-12-24
+            kind: secondary
+      - date: 2020-05-09
+        count: 162
+        summary: WARN notice for Patagonia Works, Ventura, California, filed 2020-05-08.
+        status: claimed
+        sources:
+          - url: https://www.warntracker.com/company/patagonia-works
+            title: Patagonia Works WARN notices
+            publisher: WARN Tracker
+            accessed: 2026-12-24
+            kind: secondary
+      - date: 2024-06-28
+        count: 90
+        summary: >-
+          90 remote customer service staff were told to move near a hub city or leave with severance.
+          The company said the team had been overstaffed. Most declined to move, per Retail Dive.
+          The count is the number given the choice, not the number who left.
+        status: claimed
+        sources:
+          - url: https://fortune.com/2024/06/28/patagonia-yvon-chouinard-tells-employees-relocate-or-leave-overstaffed-corley-kenna/
+            title: Patagonia is asking dozens of employees to relocate or leave
+            publisher: Fortune
+            published: 2024-06-28
+            accessed: 2026-12-24
+            kind: secondary
+      - date: 2024-10-02
+        count: 41
+        share: 0.01
+        summary: CEO Ryan Gellert announced 41 roles cut in a restructuring, about 1% of staff. Date is the report date.
+        status: claimed
+        sources:
+          - url: https://www.retaildive.com/news/patagonia-lays-off-41-following-corporate-restructuring/728661
+            title: Patagonia lays off 41 following corporate restructuring
+            publisher: Retail Dive
+            published: 2024-10-02
+            accessed: 2026-12-24
+            kind: secondary
+            quote: Those leaving represent about 1% of the company’s workforce
+      - date: 2025-05-19
+        count: 9
+        summary: Nine employees of Patagonia Provisions, the food division, let go in a restructuring. Date is the report date.
+        status: claimed
+        sources:
+          - url: https://organicinsider.com/newsletter/patagonia-provisions-restructuring
+            title: Patagonia Provisions Announces Layoffs
+            publisher: Organic Insider
+            published: 2025-05-19
+            accessed: 2026-12-24
+            kind: secondary
+    searched:
+      - Web search for Patagonia layoffs
+      - WARN Tracker company page for Patagonia Works
+    open_questions:
+      - Confirm the 2020 notices on the California EDD WARN list, and whether Patagonia Works is the parent of Patagonia, Inc.
+      - Read CEO Ryan Gellert's LinkedIn post for the 2024 announcement date.
+  capital_allocation:
+    value: profits after reinvestment paid as a dividend to the nonprofit
+    tags: [reinvest]
+    status: verified
+    summary: >-
+      Each year, money left after reinvestment goes as a dividend to the Holdfast Collective.
+      Fast Company reports $180 million paid to Holdfast since late 2022. The company also gives
+      1% of sales to grassroots groups.
+    sources:
+      - url: https://www.patagonia.com/ownership/
+        title: Earth is now our only shareholder
+        publisher: Patagonia
+        published: 2022-09-14
+        accessed: 2026-12-24
+        kind: company
+        quote: Each year, the money we make after reinvesting in the business will be distributed as a dividend to help fight the crisis.
+      - url: https://www.fastcompany.com/91441278/three-years-in-patagonia-says-its-radical-ownership-model-is-paying-off-for-the-planet
+        title: Three years in, Patagonia says its radical ownership model is paying off for the planet
+        publisher: Fast Company
+        accessed: 2026-12-24
+        kind: secondary
+        quote: Since the company restructured in late 2022, Patagonia has given $180 million to the Holdfast Collective
+    open_questions:
+      - Executive pay is not public.
+      - The yearly dividend amounts are not public. The Holdfast Collective's Form 990 may show them.
+  customer_outcomes:
+    value: two product recalls found
+    tags: [recall]
+    status: verified
+    summary: >-
+      In March 2023 Patagonia and CPSC recalled about 8,000 infant base layer sets in the US
+      because a bodysuit snap could detach. One snap was mouthed, with no injury. In 2021 the
+      company recalled sun shirts that tested at 17 to 45 UPF, not the 50+ on the label.
+    sources:
+      - url: https://www.cpsc.gov/Recalls/2023/Patagonia-Recalls-Patagonia-Infant-Capilene-Midweight-Base-Layer-Sets-Due-to-Choking-Hazard
+        title: Patagonia Recalls Patagonia Infant Capilene Midweight Base Layer Sets Due to Choking Hazard
+        publisher: U.S. Consumer Product Safety Commission
+        published: 2023-03-02
+        accessed: 2026-12-24
+        kind: primary
+        quote: The snaps in the bodysuit of the recalled base layer sets can detach, posing a choking hazard if mouthed by infants.
+      - url: https://www.patagonia.com/voluntary-recall-of-capilene-cool-daily-and-tropic-comfort-upf-products/
+        title: Voluntary Recall, Capilene Cool Daily and Tropic Comfort UPF Products
+        publisher: Patagonia
+        accessed: 2026-12-24
+        kind: company
+        quote: Our tests confirm a range of 17–45 UPF instead of 50+, averaging 34 UPF.
+    open_questions:
+      - The UPF recall page shows no date. Search reports and an Australian regulator notice point to mid-2021.

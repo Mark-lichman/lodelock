@@ -1,0 +1,288 @@
+id: costco
+name: Costco
+legal_name: Costco Wholesale Corporation
+country: US
+founded: 1983
+founders: [Jim Sinegal, Jeffrey Brotman]
+website: https://www.costco.com
+mission_statement:
+  text: At Costco, our mission is to continually provide our members with quality goods and services at the lowest possible prices.
+  sources:
+    - url: https://www.costco.com/f/-/mission-ethics
+      title: Our Mission
+      publisher: Costco Wholesale
+      accessed: 2026-12-24
+      kind: company
+      quote: At Costco, our mission is to continually provide our members with quality goods and services at the lowest possible prices.
+in_incorruptible:
+  named: true
+  role: >-
+    An example of a governance fortress. Ries says charter terms, and not only its leaders, let
+    Costco keep its independence for about forty years.
+  sources:
+    - url: https://news.ycombinator.com/item?id=48477135
+      title: "I'm Eric Ries, author of The Lean Startup and new book Incorruptible, AMA"
+      publisher: Hacker News
+      accessed: 2026-12-24
+      kind: secondary
+      quote: Costco is protected by a very distinctive thing I call a "governance fortress."
+    - url: https://www.leanblog.org/2026/05/eric-ries-incorruptible-lean-practitioners/
+      title: "Eric Ries on Incorruptible: Lessons for Lean Leaders"
+      publisher: Lean Blog
+      accessed: 2026-12-24
+      kind: secondary
+      quote: Costco has fended off raiders every few years for four decades.
+    - url: https://www.hardproblems.com/articles/incorruptible-eric-ries
+      title: Incorruptible by Eric Ries, A Book Review
+      publisher: Hard Problems
+      accessed: 2026-12-24
+      kind: secondary
+    - url: https://bulletpointpodcast.com/lennyspodcast/how-anthropic-costco-and-patagonia-all-build-incorruptible-companies-eric-ries/
+      title: How Anthropic, Costco, and Patagonia all build incorruptible companies
+      publisher: BulletPoint
+      accessed: 2026-12-24
+      kind: secondary
+    - url: https://arkaro.com/eric-ries-incorruptible-summary/
+      title: Eric Ries Incorruptible
+      publisher: Arkaro
+      accessed: 2026-12-24
+      kind: secondary
+identifiers:
+  sec_cik: "909832"
+last_reviewed: 2026-12-24
+signals:
+  legal_purpose:
+    value: not found
+    status: unknown
+    summary: >-
+      Costco is a Washington corporation. The articles of incorporation read for this file set out
+      shares, board terms and vote thresholds. No public benefit or social purpose terms were seen.
+    sources:
+      - url: https://sec.gov/Archives/edgar/data/909832/000090983220000004/costex3110q21620.htm
+        title: Articles of Incorporation of Costco Wholesale Corporation, as amended (Exhibit 3.1)
+        publisher: U.S. Securities and Exchange Commission
+        accessed: 2026-12-24
+        kind: primary
+    searched:
+      - Costco articles of incorporation as amended through 2020-01-24 (SEC Exhibit 3.1)
+      - Costco 2026 proxy statement
+    open_questions:
+      - Read Article I (purpose) of the articles in full to confirm no purpose clause.
+  b_corp:
+    value: not found
+    status: unknown
+    searched:
+      - B Lab Find a B Corp directory, search for costco
+      - B Lab company pages for the slugs costco, costco-wholesale and costco-wholesale-corporation (all 404)
+  ownership:
+    value: public shareholders
+    tags: [public]
+    status: verified
+    summary: >-
+      Listed on Nasdaq as COST. The 2026 proxy names two holders above 5%, Vanguard at 7.49% and
+      BlackRock at 6.93% (from a January 2024 filing). Directors and officers as a group hold under 1%.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/909832/000090983226000176/cost-20261209.htm
+        title: Costco Wholesale Corporation proxy statement (DEF 14A), 2027 annual meeting
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-12-09
+        accessed: 2026-12-24
+        kind: primary
+      - url: https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm
+        title: Costco Wholesale Corporation annual report (10-K), fiscal 2026
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-10-07
+        accessed: 2026-12-24
+        kind: primary
+        quote: The NASDAQ Global Select Market
+  mission_guardian:
+    value: not found
+    status: unknown
+    searched:
+      - Costco 2026 proxy statement
+      - Costco articles of incorporation
+      - Summaries and reviews of Incorruptible
+  founder_control:
+    value: no founder on the board
+    tags: [none]
+    status: verified
+    summary: >-
+      Co-founder Jeff Brotman died in July 2017. Co-founder Jim Sinegal did not stand for
+      re-election to the board in early 2018. The 2026 proxy names neither, and directors and
+      officers as a group hold under 1% of shares.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/909832/000090983226000176/cost-20261209.htm
+        title: Costco Wholesale Corporation proxy statement (DEF 14A), 2027 annual meeting
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-12-09
+        accessed: 2026-12-24
+        kind: primary
+      - url: https://www.retaildive.com/news/costco-co-founder-bids-farewell/516107/
+        title: Costco co-founder bids farewell
+        publisher: Retail Dive
+        published: 2018-02-01
+        accessed: 2026-12-24
+        kind: secondary
+        quote: didn't stand for re-election to the company’s board
+  governance_fortress:
+    value: some takeover terms, classified board removed
+    tags: [some]
+    status: verified
+    summary: >-
+      Article IX requires a majority of all votes entitled to be cast, not of votes cast, to amend
+      the articles, approve a merger, sell substantially all assets or dissolve. The board may
+      issue undesignated preferred stock. There is no cumulative voting. The classified board,
+      which once needed two-thirds of outstanding shares to change, was ended by a 2019 amendment
+      (last classes expired in 2022). Other supermajority terms were removed in 2015, and a 2020
+      amendment lets shareholders remove directors with or without cause. The 2026 proxy says
+      the bylaws allow proxy access.
+    sources:
+      - url: https://sec.gov/Archives/edgar/data/909832/000090983220000004/costex3110q21620.htm
+        title: Articles of Incorporation of Costco Wholesale Corporation, as amended (Exhibit 3.1)
+        publisher: U.S. Securities and Exchange Commission
+        accessed: 2026-12-24
+        kind: primary
+        quote: a simple majority of all the votes entitled to be cast
+      - url: https://www.sec.gov/Archives/edgar/data/0000909832/000090983217000016/costproxy2017.htm
+        title: Costco Wholesale Corporation proxy statement (DEF 14A), 2018 annual meeting
+        publisher: U.S. Securities and Exchange Commission
+        published: 2017-12-15
+        accessed: 2026-12-24
+        kind: primary
+        quote: approval by two-thirds of the shares outstanding is required to amend our Articles of Incorporation
+      - url: https://www.sec.gov/Archives/edgar/data/909832/000090983226000176/cost-20261209.htm
+        title: Costco Wholesale Corporation proxy statement (DEF 14A), 2027 annual meeting
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-12-09
+        accessed: 2026-12-24
+        kind: primary
+        quote: Our bylaws provide for proxy access shareholder nominations for director candidates by eligible shareholders.
+      - url: https://news.ycombinator.com/item?id=48477135
+        title: "I'm Eric Ries, author of The Lean Startup and new book Incorruptible, AMA"
+        publisher: Hacker News
+        accessed: 2026-12-24
+        kind: secondary
+        quote: I don't think it's a coincidence that Costco has a variety of "bad governance" provisions,
+    open_questions:
+      - Section 3.3 of the articles, as read, both denies shareholders a right to call special meetings and mentions holders of 10% of votes. Read the full section and the current bylaws to settle who can call one.
+      - Read the current bylaws and check whether the Washington anti-takeover statute (RCW 23B.19) applies.
+      - Ries's comment describes a supermajority of all shares. The current articles show a majority of all shares for mergers. Confirm which terms Ries means.
+  market_pressure:
+    value: public company, index funds are the largest holders
+    tags: [high]
+    status: verified
+    summary: >-
+      Listed on Nasdaq with 10,703 holders of record on 2026-09-29. Vanguard and BlackRock are the
+      only holders above 5%. Ries and the Lean Blog say Costco has faced raiders for decades and
+      has low ratings from governance graders.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm
+        title: Costco Wholesale Corporation annual report (10-K), fiscal 2026
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-10-07
+        accessed: 2026-12-24
+        kind: primary
+        quote: On September 29, 2026, we had 10,703 stockholders of record.
+      - url: https://www.leanblog.org/2026/05/eric-ries-incorruptible-lean-practitioners/
+        title: "Eric Ries on Incorruptible: Lessons for Lean Leaders"
+        publisher: Lean Blog
+        accessed: 2026-12-24
+        kind: secondary
+        quote: It has the worst possible governance ratings from the agencies that grade these things.
+    open_questions:
+      - Does Costco give quarterly earnings guidance?
+  layoffs:
+    status: claimed
+    summary: >-
+      No layoff event since 2008 was found. In April 2009 the AP reported that Costco had laid off
+      no one except holiday seasonal hires, and that its investor relations head could not recall a
+      layoff since some store closings in the 1980s. When Costco closed its two Costco Home stores
+      in 2009 it said it expected no layoffs. In May 2026 the CEO said AI had not displaced staff
+      (Fortune, https://fortune.com/2026/05/28/costco-ceo-ron-vachris-artifical-intelligence-not-stealing-jobs-tech-improving-work-retail-giant-success/).
+      The fiscal 2026 10-K reports 355,000 employees.
+    events:
+      - date: 2009-04-02
+        count: 0
+        summary: >-
+          Costco announced it would close its two Costco Home furniture stores and said staff could
+          transfer to local warehouses.
+        status: verified
+        sources:
+          - url: https://investor.costco.com/news/news-details/2009/Costco-Wholesale-Corporation-Announces-Plans-to-Close-Costco-Home-Stores-04-02-2009/default.aspx
+            title: Costco Wholesale Corporation Announces Plans to Close Costco Home Stores
+            publisher: Costco Wholesale
+            published: 2009-04-02
+            accessed: 2026-12-24
+            kind: company
+            quote: We expect no layoffs as a result of these closings.
+          - url: https://www.nbcnews.com/id/wbna30075656
+            title: Some businesses see layoffs as too expensive
+            publisher: NBC News (Associated Press)
+            published: 2009-04-06
+            accessed: 2026-12-24
+            kind: secondary
+            quote: The only workers let go have been holiday seasonal hires.
+    searched:
+      - Web search for Costco layoffs, WARN notices and corporate job cuts, 2008 to 2026
+      - Texas Workforce Commission WARN listings 2020 to 2026 (no Costco rows)
+      - WARNTracker (no Costco notices shown)
+      - Stratrix layoff tracker for Costco (no SEC restructuring notice since 2016)
+      - Costco fiscal 2026 10-K
+    open_questions:
+      - Check the Washington and California WARN databases for Costco notices.
+  capital_allocation:
+    value: buybacks, regular and special dividends, pay tied to sales and pre-tax income
+    tags: [returns]
+    status: verified
+    summary: >-
+      Costco bought back $847 million of stock in fiscal 2026, $903 million in 2025 and $698 million
+      in 2024. It declared $5.54 a share in regular dividends in 2026 and paid a $15 a share special
+      dividend ($6.655 billion) in fiscal 2024. CEO Ron Vachris's fiscal 2026 pay was $14,915,361.
+      Performance stock units vest on one-year growth in net sales or pre-tax income.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm
+        title: Costco Wholesale Corporation annual report (10-K), fiscal 2026
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-10-07
+        accessed: 2026-12-24
+        kind: primary
+      - url: https://www.sec.gov/Archives/edgar/data/909832/000090983226000176/cost-20261209.htm
+        title: Costco Wholesale Corporation proxy statement (DEF 14A), 2027 annual meeting
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-12-09
+        accessed: 2026-12-24
+        kind: primary
+        quote: The criteria for the fiscal 2026 performance-based RSU grants were (versus fiscal 2025) a 3% increase in net sales or a 2% increase in pre-tax income.
+    open_questions:
+      - List earlier special dividends from past 10-K filings.
+  customer_outcomes:
+    value: ACSI 81, one 2017 pharmacy settlement
+    tags: [penalty]
+    status: claimed
+    summary: >-
+      Costco scored 81 in the ACSI supermarket study in both 2025 and 2026. In January 2017 Costco
+      agreed to pay $11.75 million to settle U.S. claims that its pharmacies filled controlled
+      substance prescriptions improperly. The member renewal rate was 92.3% in the U.S. and Canada
+      at the end of fiscal 2026.
+    sources:
+      - url: https://theacsi.com/industries/retail/supermarkets/
+        title: Supermarkets, satisfaction benchmarks by company
+        publisher: American Customer Satisfaction Index
+        accessed: 2026-12-24
+        kind: secondary
+      - url: https://www.justice.gov/opa/pr/costco-wholesale-pay-1175-million-settle-allegations-lax-pharmacy-controls
+        title: Costco Wholesale to pay $11.75 million to settle allegations of lax pharmacy controls
+        publisher: U.S. Department of Justice
+        accessed: 2026-12-24
+        kind: primary
+      - url: https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm
+        title: Costco Wholesale Corporation annual report (10-K), fiscal 2026
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-10-07
+        accessed: 2026-12-24
+        kind: primary
+        quote: Our member renewal rate was 92.3% in the U.S. and Canada and 89.8% worldwide at the end of 2026.
+    open_questions:
+      - The Justice Department and DEA pages for the 2017 settlement returned blank pages or 403 errors to automated reads. A person must read one before this is verified.
+      - Read Note 10 (legal proceedings) of the fiscal 2026 10-K, which the automated read did not reach.
+      - Add FDA and CPSC recalls of Kirkland Signature products.

@@ -1,0 +1,235 @@
+id: twilio
+name: Twilio
+legal_name: Twilio Inc.
+country: US
+headquarters: San Francisco, CA
+founders: [Jeff Lawson]
+website: https://www.twilio.com
+identifiers:
+  sec_cik: "1447669"
+last_reviewed: 2026-12-24
+signals:
+  founder_control:
+    value: no founder control, single share class since 2023
+    tags: [none]
+    status: verified
+    summary: >-
+      Class B shares with 10 votes each converted to one-vote Class A shares on 2023-06-28, seven
+      years after the charter was filed. Co-founder Jeff Lawson resigned as CEO, director and board
+      chair on 2024-01-08, and Khozema Shipchandler became CEO. On 2026-03-31 all directors and
+      officers together held less than 1% of the shares.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1447669/000144766923000139/twlo-20230628.htm
+        title: Twilio Inc. Form 8-K, conversion of Class B common stock
+        publisher: U.S. Securities and Exchange Commission
+        published: 2023-06-29
+        accessed: 2026-12-24
+        kind: primary
+        quote: each outstanding share of the Class B Common Stock
+      - url: https://www.sec.gov/Archives/edgar/data/1447669/000119312524004000/d551551d8k.htm
+        title: Twilio Inc. Form 8-K, CEO transition
+        publisher: U.S. Securities and Exchange Commission
+        published: 2024-01-08
+        accessed: 2026-12-24
+        kind: primary
+        quote: On January 7, 2024, Jeff Lawson resigned as the Company's Chief Executive Officer
+      - url: https://www.sec.gov/Archives/edgar/data/1447669/000114036126017444/ny20050676x1_def14a.htm
+        title: Twilio Inc. definitive proxy statement, 2026 annual meeting
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-04-28
+        accessed: 2026-12-24
+        kind: primary
+  governance_fortress:
+    value: classified board being phased out, supermajority votes removed
+    tags: [some]
+    status: verified
+    summary: >-
+      At the 2025 annual meeting stockholders approved charter changes to declassify the board and
+      remove supermajority voting terms. Directors elected from 2026 serve one-year terms, and the
+      board is fully declassified after the 2028 annual meeting.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1447669/000119312525139163/d898551d8k.htm
+        title: Twilio Inc. Form 8-K, charter amendments and 2025 annual meeting results
+        publisher: U.S. Securities and Exchange Commission
+        published: 2025-06-11
+        accessed: 2026-12-24
+        kind: primary
+        quote: (i) declassify the board of directors, (ii) eliminate supermajority voting provisions
+      - url: https://www.sec.gov/Archives/edgar/data/1447669/000114036126017444/ny20050676x1_def14a.htm
+        title: Twilio Inc. definitive proxy statement, 2026 annual meeting
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-04-28
+        accessed: 2026-12-24
+        kind: primary
+  market_pressure:
+    value: public on NYSE only, activist investors since 2023, quarterly guidance
+    tags: [high, activist_on_board]
+    status: verified
+    summary: >-
+      Twilio listed on the Long-Term Stock Exchange in August 2021 and left it on 2022-12-29 to cut
+      costs, keeping its NYSE listing. In 2023 the activist funds Legion Partners and Anson Funds took
+      stakes of about $50 million each and pushed for a sale or a split of the business. On
+      2024-03-30 Twilio signed a cooperation agreement with Sachem Head and added its partner Andy
+      Stafman to the board. On 2026-03-31 the largest holders were Vanguard (11.8%), BlackRock
+      (10.8%), FMR (7.0%) and JPMorgan (6.0%). Each earnings release gives guidance for the next
+      quarter and the year.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1447669/000144766922000049/twlo-20211231.htm
+        title: Twilio Inc. Form 10-K for fiscal year 2021
+        publisher: U.S. Securities and Exchange Commission
+        published: 2022-02-22
+        accessed: 2026-12-24
+        kind: primary
+        quote: as of August 2021, the Long-Term Stock Exchange
+      - url: https://www.twilio.com/en-us/press/releases/twilio-announces-voluntary-delisting-from-long-term-stock-exchange
+        title: Twilio Announces Voluntary Delisting From Long-Term Stock Exchange
+        publisher: Twilio
+        published: 2022-12-09
+        accessed: 2026-12-24
+        kind: company
+        quote: the Company has evaluated discretionary expenses and determined that the costs associated with maintaining a dual listing were no longer justified
+      - url: https://www.cnbc.com/2023/11/28/activist-fund-anson-takes-twilio-stake-urges-board-to-sell.html
+        title: Activist pressure increases on Twilio after Anson takes stake
+        publisher: CNBC
+        published: 2023-11-28
+        accessed: 2026-12-24
+        kind: secondary
+      - url: https://www.cnbc.com/2024/01/08/twilio-ceo-lawson-steps-down-after-bruising-activist-battles.html
+        title: Twilio CEO Lawson steps down after bruising activist battles
+        publisher: CNBC
+        published: 2024-01-08
+        accessed: 2026-12-24
+        kind: secondary
+        quote: The move comes as Twilio grapples with two activist investors who have been pushing for significant changes.
+      - url: https://www.sec.gov/Archives/edgar/data/1447669/000090266424002744/p24-1367dfan14a.htm
+        title: Anson Funds soliciting material on Twilio, Schedule 14A
+        publisher: U.S. Securities and Exchange Commission
+        published: 2024-04-04
+        accessed: 2026-12-24
+        kind: primary
+      - url: https://www.sec.gov/Archives/edgar/data/1447669/000119312524082747/d819874d8k.htm
+        title: Twilio Inc. Form 8-K, cooperation agreement with Sachem Head
+        publisher: U.S. Securities and Exchange Commission
+        published: 2024-04-01
+        accessed: 2026-12-24
+        kind: primary
+        quote: with Sachem Head Capital Management LP and certain of its affiliates
+      - url: https://www.sec.gov/Archives/edgar/data/1447669/000114036126017444/ny20050676x1_def14a.htm
+        title: Twilio Inc. definitive proxy statement, 2026 annual meeting
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-04-28
+        accessed: 2026-12-24
+        kind: primary
+      - url: https://www.sec.gov/Archives/edgar/data/1447669/000144766926000106/twloq326ex991.htm
+        title: Twilio third quarter 2026 results, press release
+        publisher: Twilio
+        published: 2026-10-29
+        accessed: 2026-12-24
+        kind: company
+        quote: For the fourth quarter ending December 31, 2026, Twilio is initiating a revenue range
+    open_questions:
+      - Do Legion Partners and Anson Funds still hold their stakes?
+      - Legion Partners published a letter to the board on 2024-02-26. Read it and add its demands.
+  layoffs:
+    status: verified
+    summary: >-
+      Three plans in 15 months, about 11%, 17% and 5% of the workforce. The 2025 10-K reports no
+      significant restructuring in 2024 or 2025.
+    events:
+      - date: 2022-09-12
+        share: 0.11
+        summary: Plan to cut operating costs and shift sales capacity, with estimated charges of $70 to $90 million.
+        status: verified
+        sources:
+          - url: https://www.sec.gov/Archives/edgar/data/1447669/000119312522244315/d380990d8k.htm
+            title: Twilio Inc. Form 8-K, Item 2.05
+            publisher: U.S. Securities and Exchange Commission
+            published: 2022-09-14
+            accessed: 2026-12-24
+            kind: primary
+            quote: The Restructuring Plan includes elimination of approximately 11% of the Company's current workforce.
+      - date: 2023-02-13
+        share: 0.17
+        summary: Plan to cut costs and reach profitability. The 2023 charges were $141.1 million.
+        status: verified
+        sources:
+          - url: https://www.sec.gov/Archives/edgar/data/1447669/000119312523034646/d465044d8k.htm
+            title: Twilio Inc. Form 8-K, Item 2.05
+            publisher: U.S. Securities and Exchange Commission
+            published: 2023-02-13
+            accessed: 2026-12-24
+            kind: primary
+            quote: The February Plan includes the elimination of approximately 17% of the Company's current workforce.
+      - date: 2023-12-04
+        share: 0.05
+        summary: Plan tied to the Flex sales approach and lower investment in Segment, with estimated charges of $25 to $35 million.
+        status: verified
+        sources:
+          - url: https://www.sec.gov/Archives/edgar/data/1447669/000119312523288037/d633421d8k.htm
+            title: Twilio Inc. Form 8-K, Item 2.05
+            publisher: U.S. Securities and Exchange Commission
+            published: 2023-12-04
+            accessed: 2026-12-24
+            kind: primary
+            quote: The December Plan includes the elimination of approximately 5% of the Company's current workforce.
+    searched:
+      - SEC EDGAR 8-K filings with Item 2.05, 2020 to 2026
+      - Twilio 10-K restructuring notes for 2021 to 2025
+    open_questions:
+      - Add headcounts for each plan from WARN notices or company letters.
+  capital_allocation:
+    value: large buybacks, CEO pay tied to free cash flow and stock return
+    tags: [returns]
+    status: verified
+    summary: >-
+      Twilio bought back 36.8 million shares for $2.3 billion in 2024 and 8.0 million shares for
+      $854.6 million in 2025. About $1.1 billion of the January 2025 authorization was left at the
+      end of 2025. CEO Khozema Shipchandler's 2025 pay totaled $24,291,917. The 2025 performance
+      stock units vest on three-year cumulative free cash flow (70%) and stock return against the
+      S&P 500 (30%).
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1447669/000144766926000021/twlo-20251231.htm
+        title: Twilio Inc. Form 10-K for fiscal year 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-02-24
+        accessed: 2026-12-24
+        kind: primary
+        quote: the Company repurchased 8.0 million shares and 36.8 million shares of its Class A common stock
+      - url: https://www.sec.gov/Archives/edgar/data/1447669/000114036126017444/ny20050676x1_def14a.htm
+        title: Twilio Inc. definitive proxy statement, 2026 annual meeting
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-04-28
+        accessed: 2026-12-24
+        kind: primary
+  customer_outcomes:
+    value: no SEC or FTC action against the company found, 2022 data breach
+    tags: [none_found]
+    status: verified
+    summary: >-
+      The 10-K says a 2022 incident let attackers use employee credentials to reach customer data,
+      and Twilio notified affected customers and regulators.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1447669/000144766926000021/twlo-20251231.htm
+        title: Twilio Inc. Form 10-K for fiscal year 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-02-24
+        accessed: 2026-12-24
+        kind: primary
+        quote: in 2022, one such incident resulted in threat actors obtaining employee credentials and accessing customer data
+    searched:
+      - Web search for Twilio with FTC, SEC, FCC, enforcement and settlement
+      - Twilio 10-K legal matters note
+    open_questions:
+      - Search results say the FCC Enforcement Bureau sent Twilio a cease-and-desist letter about robocall traffic in January 2023. The FCC PDF could not be read here. Read it before adding it.
+      - Search for later security incidents, 2023 to 2026, in Twilio's own notices.
+  legal_purpose:
+    value: not found
+    status: unknown
+    searched:
+      - Twilio 10-K and 2026 proxy statement, which describe a Delaware corporation and no public benefit purpose
+  b_corp:
+    value: not found
+    status: unknown
+    searched:
+      - Web search for Twilio with B Corp and B Lab
+      - The B Lab directory search page did not return results to an automated read

@@ -32,7 +32,7 @@ The signal names follow *Incorruptible* where the book names a signal. The first
 ## Product shape
 
 - **Registry.** One YAML file per company under `registry/`. Each signal holds a source URL, the date it was checked and a status: `verified`, `claimed` or `stale`. Contributors add companies by pull request. CI rejects any signal without a source.
-- **Page.** A single-file HTML page with inline CSS and JS. It needs no build step and no account. Answers stay in the browser.
+- **Page.** `web/index.html` with inline CSS, plus `web/mission.js`, a plain ES module the tests also load. It needs no build step and no account. Answers stay in the browser.
 - **Worker.** A Cloudflare Worker serves `/api/lodelock/*` and calls the Claude API for matching help and strategy drafts. The page works without the Worker, but it then skips the AI steps.
 - **Fetchers.** Scripts pull filings from SEC EDGAR (the SEC's free public filing database), B Lab listings and state WARN data. They mark old entries `stale`.
 
@@ -49,8 +49,8 @@ The signal names follow *Incorruptible* where the book names a signal. The first
 | 1. Registry seed | 30 companies with cited signals | Every signal links to a source |
 | 2. Mission step | Reads the `/sit/` map, adds the governance values questions | A user can export a mission file |
 | 3. Match | Ranked company list with the evidence for each signal | Each rank shows its evidence |
-| 4. Evidence automation | EDGAR, B Lab and WARN fetchers, stale checks | A weekly CI job opens update pull requests |
-| 5. Strategy | Skill gaps, portfolio project ideas and outreach plan per company | A user finishes with a 90-day plan |
+| 4. Evidence automation | EDGAR, B Lab and WARN fetchers, stale checks ([docs/automation.md](automation.md)) | A weekly CI job opens update pull requests |
+| 5. Strategy | Skill gaps, portfolio project ideas and outreach plan per company ([docs/strategy.md](strategy.md)) | A user finishes with a 90-day plan |
 | 6. Launch | Live at jointlc.org/lodelock/, correction process, docs | An outside pull request merges |
 
 ## Risks

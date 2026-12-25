@@ -1,0 +1,11 @@
+// Standalone Lodelock deploy. Set the key with: npx wrangler secret put ANTHROPIC_API_KEY
+// Build web/registry.json first (npm run build in the repo root).
+{
+  "name": "lodelock",
+  "main": "index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "../web", "binding": "ASSETS" },
+  "ratelimits": [
+    { "name": "STRATEGY_LIMIT", "namespace_id": "2001", "simple": { "limit": 3, "period": 60 } }
+  ]
+}

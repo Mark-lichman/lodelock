@@ -1,0 +1,251 @@
+id: carlsberg
+name: Carlsberg
+legal_name: Carlsberg A/S
+country: DK
+headquarters: Copenhagen, Denmark
+founded: 1847
+founders: [J.C. Jacobsen]
+website: https://www.carlsberggroup.com
+mission_statement:
+  text: Brewing for a better today and tomorrow.
+  sources:
+    - url: https://www.carlsberggroup.com/who-we-are/about-the-carlsberg-group/
+      title: About the Carlsberg Group
+      publisher: Carlsberg Group
+      accessed: 2026-12-24
+      kind: company
+      quote: brewing for a better today and tomorrow
+last_reviewed: 2026-12-24
+signals:
+  legal_purpose:
+    value: not found
+    status: unknown
+    summary: >-
+      Carlsberg A/S is a Danish public limited company. No source read binds its board to a public
+      purpose. The Carlsberg Foundation, which controls it, has philanthropic purposes in its own
+      charter.
+    searched:
+      - Carlsberg Group shareholder and about pages
+      - Carlsberg Foundation purposes and charter pages
+    open_questions:
+      - Read the objects clause of the Carlsberg A/S articles of association.
+  ownership:
+    value: foundation-controlled, listed
+    tags: [foundation, public]
+    status: verified
+    summary: >-
+      The Carlsberg Foundation is the largest shareholder. Its shares give it 77.53% of the votes
+      and 29.99% of the capital, per a Foundation page published in April 2026. MFS has reported a
+      holding above 5%.
+    sources:
+      - url: https://carlsbergfondet.dk/en/about-the-foundation/finance/investment-strategy/
+        title: Investment strategy
+        publisher: Carlsberg Foundation
+        accessed: 2026-12-24
+        kind: company
+        quote: The Carlsberg Foundation's shares in Carlsberg A/S represent 77.53 per cent of the votes in the company and 29.99 per cent of its capital.
+      - url: https://carlsberggroup.com/investor-relations/shareholders
+        title: Shareholders
+        publisher: Carlsberg Group
+        accessed: 2026-12-24
+        kind: company
+        quote: The Company's largest shareholder is the Carlsberg Foundation.
+  mission_guardian:
+    value: Carlsberg Foundation
+    tags: [present]
+    status: verified
+    summary: >-
+      A main purpose of the Foundation is to ensure its long-term ownership of Carlsberg A/S by
+      keeping a voting majority. Since spring 2023 two Foundation board members sit on the Carlsberg
+      A/S supervisory board, with the Foundation chair as deputy chair. Before that all five
+      Foundation board members sat on it.
+    sources:
+      - url: https://carlsbergfondet.dk/en/about-the-foundation/our-purposes/
+        title: Our purposes
+        publisher: Carlsberg Foundation
+        accessed: 2026-12-24
+        kind: company
+        quote: To ensure the long-term ownership by retaining a voting majority in Carlsberg A/S.
+      - url: https://carlsbergfondet.dk/en/about-the-foundation/governance/ownership-of-carlsberg-as/
+        title: Ownership of Carlsberg A/S
+        publisher: Carlsberg Foundation
+        accessed: 2026-12-24
+        kind: company
+      - url: https://carlsbergfondet.dk/en/news/historic-change-in-the-future-representation-of-the-carlsberg-foundation-on-the-supervisory-board-of-carlsberg-group/
+        title: Historic change in the future representation of the Carlsberg Foundation on the Supervisory Board of Carlsberg Group
+        publisher: Carlsberg Foundation
+        published: 2021-02-15
+        accessed: 2026-12-24
+        kind: company
+    open_questions:
+      - Read the Foundation charter PDF for how its board members are chosen.
+  founder_control:
+    value: no founder control, foundation control
+    tags: [none]
+    status: verified
+    summary: >-
+      The Carlsberg Foundation holds the voting majority. No source read shows a founder family
+      member with control.
+    sources:
+      - url: https://carlsbergfondet.dk/en/about-the-foundation/finance/investment-strategy/
+        title: Investment strategy
+        publisher: Carlsberg Foundation
+        accessed: 2026-12-24
+        kind: company
+  governance_fortress:
+    value: foundation must keep 51% of the votes
+    tags: [strong]
+    status: verified
+    summary: >-
+      The Foundation charter requires it to keep at least 51% of the votes in Carlsberg A/S. A 2013
+      change dropped an older rule that it also hold more than 25% of the capital, so new shares can
+      be issued without the Foundation buying its share. Charter changes need approval from the
+      Royal Danish Academy of Sciences and Letters and the Danish Business Authority.
+    sources:
+      - url: https://carlsbergfondet.dk/en/about-the-foundation/finance/investment-strategy/
+        title: Investment strategy
+        publisher: Carlsberg Foundation
+        accessed: 2026-12-24
+        kind: company
+        quote: Under its charter, the foundation must retain at least 51 per cent of the votes in Carlsberg A/S.
+      - url: https://carlsbergfondet.dk/en/about-the-foundation/our-purposes/our-charter/
+        title: Our charter
+        publisher: Carlsberg Foundation
+        accessed: 2026-12-24
+        kind: company
+    open_questions:
+      - Confirm the votes per A and B share in the Carlsberg A/S articles of association.
+  market_pressure:
+    value: listed, foundation holds most votes
+    tags: [medium]
+    status: verified
+    summary: >-
+      Carlsberg A/S has public shareholders, and MFS reported a holding above 5%. The Foundation's
+      77.53% of the votes means outside shareholders cannot outvote it.
+    sources:
+      - url: https://carlsberggroup.com/investor-relations/shareholders
+        title: Shareholders
+        publisher: Carlsberg Group
+        accessed: 2026-12-24
+        kind: company
+        quote: Massachusetts Financial Services Company ("MFS") has informed the Company that their holding of Carlsberg shares exceeds 5%.
+    open_questions:
+      - Confirm the A and B share listings on Nasdaq Copenhagen from a company source.
+  layoffs:
+    status: claimed
+    summary: >-
+      Site closures in the UK and France since 2023. The largest are the Teisseire syrup plant in
+      Crolles, France (205 roles, 2025) and the Marston's Brewery in Burton upon Trent (about 310
+      roles, announced 2026).
+    events:
+      - date: 2023-09-14
+        count: 6
+        summary: Carlsberg Marston's Brewing Company to close the Wychwood brewery in Witney, England, from November 2023.
+        status: claimed
+        sources:
+          - url: https://www.foodmanufacture.co.uk/Article/2023/09/14/Carlsberg-Marston-s-to-close-Hobgoblin-brewery
+            title: Carlsberg Marston's to close Wychwood Brewery
+            publisher: Food Manufacture
+            published: 2023-09-14
+            accessed: 2026-12-24
+            kind: secondary
+            quote: The six people still working at the brewery
+      - date: 2023-12-07
+        count: 10
+        summary: Carlsberg Marston's Brewing Company to close the Ringwood brewery in Hampshire, England, in January 2024 after a sale failed.
+        status: claimed
+        sources:
+          - url: https://wb.camra.org.uk/2023/12/07/ringwood-to-close-after-sale-failure
+            title: Ringwood to close after sale failure
+            publisher: CAMRA What's Brewing
+            published: 2023-12-07
+            accessed: 2026-12-24
+            kind: secondary
+            quote: the remaining 10 workers on the site
+      - date: 2025-10-16
+        count: 205
+        summary: >-
+          Teisseire, a Britvic brand now owned by Carlsberg, announced the closure of its Crolles,
+          France syrup plant. 205 employees faced dismissal. A later report says 170 roles were cut
+          net and the plant closed in April 2026.
+        status: verified
+        sources:
+          - url: https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE11124
+            title: Teisseire, question écrite n° 11124
+            publisher: Assemblée nationale
+            published: 2025-11-25
+            accessed: 2026-12-24
+            kind: primary
+            quote: Teisseire a en effet annoncé le 16 octobre 2025 son projet de fermeture de son site de production de Crolles
+          - url: https://info.fr/teisseire-fermeture-usine-crolles-isere-170-emplois-2026/
+            title: Teisseire ferme son usine de Crolles, 170 emplois menacés en Isère
+            publisher: info.fr
+            published: 2026-04-19
+            accessed: 2026-12-24
+            kind: secondary
+            quote: Sur 205 postes, 170 sont supprimés net.
+      - date: 2026-10-08
+        count: 310
+        summary: >-
+          Carlsberg Britvic proposed closing the Marston's Brewery and logistics operation in Burton
+          upon Trent, England, in summer 2027, citing decline in the ale category. About 310 workers
+          at risk.
+        status: claimed
+        sources:
+          - url: https://www.irishnews.com/news/uk/carlsberg-to-shut-historic-marstons-brewery-with-310-jobs-at-risk-IGWTJKJEKRJJVEVMCIPU6RLFXA
+            title: Carlsberg to shut historic Marston's brewery with 310 jobs at risk
+            publisher: The Irish News
+            published: 2026-10-08
+            accessed: 2026-12-24
+            kind: secondary
+            quote: around 310 workers at risk
+    searched:
+      - Web search for Carlsberg layoffs, job cuts and brewery closures from 2020 on
+      - Web search for Carlsberg Britvic redundancies
+      - Web search in French for Teisseire Crolles
+      - Carlsberg FY 2025 financial statement
+    open_questions:
+      - Carlsberg's FY 2025 statement mentions the Teisseire reorganisation without a count. Find the company's own figure for Crolles.
+      - Check for cuts linked to the Britvic integration, where Carlsberg raised its cost synergy target in 2025 because of people-related synergies.
+  capital_allocation:
+    value: dividends paid, debt raised for Britvic
+    tags: [balanced]
+    status: verified
+    summary: >-
+      For 2025 the board proposed a dividend of DKK 29.0 per share, DKK 3,847m in all, a 48% payout
+      of adjusted net profit. Net debt to EBITDA was 3.28x after the Britvic purchase. Share buybacks
+      and executive pay were not checked.
+    sources:
+      - url: https://www.carlsberggroup.com/reports-downloads/fy-2025-financial-statement
+        title: FY 2025 financial statement
+        publisher: Carlsberg Group
+        published: 2026-02-04
+        accessed: 2026-12-24
+        kind: company
+        quote: The Supervisory Board will propose to the Annual General Meeting a dividend of DKK 29 per share (+7%).
+    open_questions:
+      - Read the 2025 annual report for share buyback status and the remuneration report for incentive measures.
+  customer_outcomes:
+    value: one competition fine found
+    tags: [penalty]
+    status: claimed
+    summary: >-
+      In September 2021 the Competition Commission of India fined Carlsberg India about 1.2 billion
+      rupees for its part in a beer price cartel with United Breweries and AB InBev's Indian unit.
+    sources:
+      - url: https://www.euronews.com/next/2021/09/25/india-brewers-cartel
+        title: India brewers cartel
+        publisher: Euronews (Reuters)
+        published: 2021-09-25
+        accessed: 2026-12-24
+        kind: secondary
+    open_questions:
+      - The Indian government press release (pib.gov.in) refused automated reads. Read the CCI final order and check for appeals.
+  b_corp:
+    value: not found
+    status: unknown
+    searched:
+      - Web search of bcorporation.net for Carlsberg
+      - B Lab Find a B Corp directory (search did not filter by name in an automated browser)
+    open_questions:
+      - Search the B Lab directory by hand for Carlsberg.

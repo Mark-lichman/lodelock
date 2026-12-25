@@ -1,0 +1,307 @@
+id: hershey
+name: Hershey
+legal_name: The Hershey Company
+country: US
+headquarters: Hershey, PA
+founded: 1894
+founders: [Milton S. Hershey]
+website: https://www.thehersheycompany.com
+mission_statement:
+  text: Making more moments of goodness.
+  sources:
+    - url: https://www.thehersheycompany.com/en_us/home/about-us/the-company.html
+      title: The Company
+      publisher: The Hershey Company
+      accessed: 2026-12-24
+      kind: company
+      quote: our purpose, of making more moments of goodness
+in_incorruptible:
+  named: true
+  role: >-
+    Named in summaries as a company with an industrial foundation style structure, in which a
+    trust for a school holds voting control.
+  sources:
+    - url: https://www.leanblog.org/2026/05/eric-ries-incorruptible-lean-practitioners/
+      title: Eric Ries on Incorruptible, Lessons for Lean Leaders
+      publisher: Lean Blog
+      accessed: 2026-12-24
+      kind: secondary
+      quote: Hershey, Ikea, and Patagonia are organized this way.
+    - url: https://arkaro.com/eric-ries-incorruptible-summary/
+      title: Eric Ries Incorruptible
+      publisher: Arkaro
+      accessed: 2026-12-24
+      kind: secondary
+      quote: Costco. Patagonia. Hershey. Vanguard. REI. H-E-B.
+identifiers:
+  sec_cik: "47111"
+last_reviewed: 2026-12-24
+signals:
+  legal_purpose:
+    value: not found
+    status: unknown
+    summary: >-
+      The 10-K says the company was incorporated in Delaware in 1927. No source found calls it a
+      public benefit corporation.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm
+        title: The Hershey Company Form 10-K for 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-02-17
+        accessed: 2026-12-24
+        kind: primary
+        quote: The Hershey Company was incorporated under the laws of the State of Delaware on October 24, 1927
+    searched:
+      - Hershey 2025 Form 10-K
+      - Hershey 2026 proxy statement
+    open_questions:
+      - Read the restated certificate of incorporation, filed as an exhibit to the 10-K.
+  b_corp:
+    value: not found
+    status: unknown
+    summary: A search of the B Lab directory for Hershey returned no Hershey listing.
+    searched:
+      - B Lab Find a B Corp directory, search for Hershey
+  ownership:
+    value: public company controlled by a school trust
+    tags: [foundation, public]
+    status: verified
+    summary: >-
+      Listed on the New York Stock Exchange as HSY. Hershey Trust Company, as trustee for the
+      Milton Hershey School Trust, holds nearly all Class B stock. If it converted that stock, it
+      would own 28.0% of the common stock, per the 2026 proxy.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/47111/000162828026021065/hsy-20260325.htm
+        title: The Hershey Company 2026 Proxy Statement
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-03-25
+        accessed: 2026-12-24
+        kind: primary
+        quote: or 28.0% of the 202,689,450 shares of Common Stock outstanding following the conversion
+  mission_guardian:
+    value: Hershey Trust Company and the Pennsylvania Attorney General
+    tags: [present]
+    status: verified
+    summary: >-
+      Hershey Trust Company, trustee for a trust whose sole beneficiary is Milton Hershey School,
+      holds voting control and has three representatives on the board. Pennsylvania law requires
+      advance notice to the Attorney General of any deal that would end the trust's voting control,
+      and lets the Attorney General ask a court to stop it.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm
+        title: The Hershey Company Form 10-K for 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-02-17
+        accessed: 2026-12-24
+        kind: primary
+        quote: Pennsylvania law requires that the Office of Attorney General be provided advance notice of any transaction that would result in Hershey Trust Company, as trustee for the Trust, no longer having voting control of the Company.
+    open_questions:
+      - The trust's duty runs to the school, not to the company's mission. Read the trust deed and the Pennsylvania statute.
+  founder_control:
+    value: no founder control
+    tags: [none]
+    status: verified
+    summary: >-
+      The founder's trust, not a living founder, holds control. The board, not the trust board, is
+      responsible for management. Kirk Tanner became CEO on 2025-08-18.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm
+        title: The Hershey Company Form 10-K for 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-02-17
+        accessed: 2026-12-24
+        kind: primary
+        quote: The Company’s Board, and not the Hershey Trust Company board, is solely responsible and accountable for the Company’s management and performance.
+  governance_fortress:
+    value: dual class, trust holds 79% of votes
+    tags: [strong]
+    status: verified
+    summary: >-
+      Class B shares carry 10 votes each. The trust can cast 79.0% of votes when both classes vote
+      together. The company needs the trust's approval before any action that would take away the
+      trust's majority vote. In 2002 the trust explored a sale. The Attorney General won a court
+      injunction, and the trust board then rejected all bids, including one from Wrigley.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/47111/000162828026021065/hsy-20260325.htm
+        title: The Hershey Company 2026 Proxy Statement
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-03-25
+        accessed: 2026-12-24
+        kind: primary
+        quote: 79.0% of all of the votes entitled to be cast on matters requiring the vote of the Common Stock and Class B Common Stock voting together as a single class
+      - url: https://www.cbsnews.com/news/hershey-kisses-off-deal
+        title: Hershey Kisses Off Deal
+        publisher: CBS News
+        published: 2002-08-26
+        accessed: 2026-12-24
+        kind: secondary
+        quote: The trust board has rejected all the bids that it received
+    open_questions:
+      - The CBS page date reads 2002-08-26, but the article describes the September 2002 end of the sale. Confirm the date and read the Dauphin County Orphans' Court record.
+  market_pressure:
+    value: public company, NYSE
+    tags: [medium]
+    status: verified
+    summary: >-
+      Common stock trades on the NYSE. Class B stock is not listed. Common holders alone elect
+      one-sixth of the board. Vanguard and BlackRock are large holders of common stock.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm
+        title: The Hershey Company Form 10-K for 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-02-17
+        accessed: 2026-12-24
+        kind: primary
+        quote: Holders of the Common Stock, voting separately as a class, are entitled to elect one-sixth of our Board.
+      - url: https://www.sec.gov/Archives/edgar/data/47111/000162828026021065/hsy-20260325.htm
+        title: The Hershey Company 2026 Proxy Statement
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-03-25
+        accessed: 2026-12-24
+        kind: primary
+  layoffs:
+    status: verified
+    summary: >-
+      Five events found since 2015, from 10-K and 8-K filings and press. The largest was a planned
+      cut of about 15% of the global workforce under Margin for Growth in 2017, mostly hourly roles
+      outside the US. At the end of 2025 the company had about 17,550 full-time and 2,045 part-time
+      employees.
+    events:
+      - date: 2015-12-31
+        count: 300
+        summary: >-
+          2015 Productivity Initiative, a net reduction of about 300 positions in the third and
+          fourth quarters of 2015. Date is the end of that period.
+        status: verified
+        sources:
+          - url: https://www.sec.gov/Archives/edgar/data/47111/000004711117000005/a2016_formx10-kq4.htm
+            title: The Hershey Company Form 10-K for 2016
+            publisher: U.S. Securities and Exchange Commission
+            published: 2017-02-21
+            accessed: 2026-12-24
+            kind: primary
+            quote: resulting in a net reduction of approximately 300 positions, with the majority of the departures taking place by the end of 2015
+      - date: 2017-02-22
+        share: 0.15
+        summary: >-
+          The board approved the Margin for Growth program, expected to cut the global workforce by
+          about 15%, mostly hourly roles outside the US. Fortune reported thousands of jobs.
+        status: verified
+        sources:
+          - url: https://www.sec.gov/Archives/edgar/data/47111/000004711117000015/a8-k_02222017.htm
+            title: The Hershey Company Form 8-K dated 2017-02-22
+            publisher: U.S. Securities and Exchange Commission
+            published: 2017-02-28
+            accessed: 2026-12-24
+            kind: primary
+            quote: The Company expects that implementation of the program will reduce its global workforce by approximately 15%, with a majority of the reductions coming from hourly headcount positions outside of the United States.
+          - url: https://fortune.com/2017/02/28/hershey-cutting-jobs-globally/
+            title: Hershey To Cut Thousands Of Jobs Globally
+            publisher: Fortune
+            published: 2017-02-28
+            accessed: 2026-12-24
+            kind: secondary
+      - date: 2020-10-01
+        count: 350
+        summary: >-
+          International Optimization Program, begun in the fourth quarter of 2020, with workforce
+          reductions of about 350 positions outside the US. Date is the start of that quarter.
+        status: verified
+        sources:
+          - url: https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm
+            title: The Hershey Company Form 10-K for 2025
+            publisher: U.S. Securities and Exchange Commission
+            published: 2026-02-17
+            accessed: 2026-12-24
+            kind: primary
+            quote: primarily related to workforce reductions of approximately 350 positions outside of the United States
+      - date: 2024-02-02
+        summary: >-
+          The board approved the Advancing Agility & Automation Initiative, with $45 million to $60
+          million of expected severance for workforce reductions. The filing gives no headcount.
+        status: verified
+        sources:
+          - url: https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm
+            title: The Hershey Company Form 10-K for 2025
+            publisher: U.S. Securities and Exchange Commission
+            published: 2026-02-17
+            accessed: 2026-12-24
+            kind: primary
+      - date: 2024-09-19
+        count: 200
+        share: 0.01
+        summary: >-
+          Layoffs under the 2024 initiative. Reuters, via Yahoo, reported less than 1% of about
+          20,000 employees. Just Food reported about 200 employees, about 1%.
+        status: claimed
+        sources:
+          - url: https://ca.finance.yahoo.com/news/hershey-co-lays-off-workers-215748872.html
+            title: Hershey Co lays off some workers this week
+            publisher: Reuters via Yahoo Finance
+            published: 2024-09-19
+            accessed: 2026-12-24
+            kind: secondary
+          - url: https://www.just-food.com/news/hershey-cuts-hundreds-of-jobs
+            title: Hershey pushes on with job cuts
+            publisher: Just Food
+            published: 2024-09-25
+            accessed: 2026-12-24
+            kind: secondary
+    searched:
+      - Hershey 10-K filings for 2016, 2017 and 2025
+      - Hershey Form 8-K dated 2017-02-22
+      - Web search for Hershey layoffs and WARN notices, 2017 to 2026
+    open_questions:
+      - The 2016 Operational Optimization Program in China and North America included workforce planning but the 10-K gives no headcount.
+      - Check the Pennsylvania WARN list for 2024 and 2025 notices.
+  capital_allocation:
+    value: dividends and buybacks
+    tags: [returns]
+    status: verified
+    summary: >-
+      Cash dividends in 2025 totaled about $1,085 million. Buybacks were $264.9 million in 2023,
+      including $239.9 million bought from the School Trust, $494.2 million in 2024 and none in
+      2025. 2025 CEO pay was $24,878,662, a ratio of 389 to 1 to the median employee.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm
+        title: The Hershey Company Form 10-K for 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-02-17
+        accessed: 2026-12-24
+        kind: primary
+        quote: the Company purchased 1,000,000 shares of the Company’s Common Stock from the School Trust at a price equal to $239.91 per share
+      - url: https://www.sec.gov/Archives/edgar/data/47111/000162828026021065/hsy-20260325.htm
+        title: The Hershey Company 2026 Proxy Statement
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-03-25
+        accessed: 2026-12-24
+        kind: primary
+        quote: the annual total compensation of our current CEO to the annual total compensation of the median employee for fiscal year 2025 was 389 to 1
+    open_questions:
+      - The CEO pay figure annualizes pay for a CEO who started in August 2025. Read the proxy's pay versus performance section for what incentives reward.
+  customer_outcomes:
+    value: allergen recalls
+    tags: [recall]
+    status: verified
+    summary: >-
+      In May 2021 Hershey recalled one lot of chocolate shell topping, about 1,700 bottles filled
+      with a topping that contains almonds. No illness was reported. In August 2026 Hershey Canada
+      recalled Kisses Creamy Milk Chocolate for undeclared almond, a Class 1 recall with one
+      reported reaction.
+    sources:
+      - url: https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hershey-voluntarily-recalls-hersheys-chocolate-shell-topping-due-undeclared-almonds
+        title: Hershey Voluntarily Recalls Hershey's Chocolate Shell Topping Due to Undeclared Almonds
+        publisher: U.S. Food and Drug Administration
+        published: 2021-05-05
+        accessed: 2026-12-24
+        kind: primary
+        quote: There have been no reports of illness or injury to date.
+      - url: https://recalls-rappels.canada.ca/en/alert-recall/hershey-s-brand-kisses-creamy-milk-chocolate-recalled-due-undeclared-almond
+        title: Hershey's brand Kisses Creamy Milk Chocolate recalled due to undeclared almond
+        publisher: Government of Canada
+        published: 2026-08-01
+        accessed: 2026-12-24
+        kind: primary
+        quote: There has been one reported reaction associated with the consumption of these products.
+    open_questions:
+      - Search the FDA recall database for any Hershey recalls from 2022 to 2026.

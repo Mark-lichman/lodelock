@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lodelock: your 90-day plan</title>
+<meta name="description" content="A 90-day plan for one company: skill gaps, a portfolio project and an outreach plan.">
+<style>
+  :root {
+    --bg: #f6f7f9; --surface: #ffffff; --ink: #16202e; --muted: #4f5b6b; --line: rgba(22, 32, 46, .14);
+    --accent: #2a4fb0; --on-accent: #ffffff; --warn: #8a4b00;
+    --radius: 14px; --font: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 var(--font); }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 28px; }
+  .brand { font-weight: 700; color: inherit; text-decoration: none; }
+  h1 { font-size: 28px; line-height: 1.25; margin: 0 0 12px; }
+  h1:focus { outline: none; }
+  h2 { font-size: 20px; margin: 0 0 10px; }
+  h3 { font-size: 17px; margin: 14px 0 6px; }
+  p { margin: 0 0 12px; }
+  ul, ol { margin: 0 0 12px; padding-left: 22px; }
+  li { margin: 4px 0; }
+  .muted, .small { color: var(--muted); }
+  .small { font-size: 14px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; margin: 0 0 16px; }
+  .btn { font: inherit; font-weight: 600; border-radius: 999px; padding: 11px 20px; cursor: pointer; border: 1.5px solid var(--accent); background: var(--accent); color: var(--on-accent); text-decoration: none; display: inline-block; }
+  .btn.ghost { background: transparent; color: var(--accent); }
+  .btn[disabled] { opacity: .5; cursor: progress; }
+  .btn:focus-visible, textarea:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  label { display: block; font-weight: 600; margin: 0 0 6px; }
+  textarea { width: 100%; font: inherit; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); min-height: 72px; resize: vertical; }
+  .tag { font-size: 13px; font-weight: 600; border-radius: 999px; padding: 1px 10px; background: #eef1f8; }
+  .err { color: var(--warn); }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <header><a class="brand" href="./">Lodelock</a><a class="small" href="match.html">Back to the companies</a></header>
+
+  <section id="missing" hidden>
+    <h1>Nothing to plan yet</h1>
+    <p id="missingWhy"></p>
+    <div class="actions"><a class="btn" href="./">Make my mission</a><a class="btn ghost" href="match.html">See the companies</a></div>
+  </section>
+
+  <section id="plan" hidden>
+    <h1 tabindex="-1" id="title"></h1>
+    <p class="muted" id="summary"></p>
+    <p><span class="tag" id="source"></span></p>
+
+    <div class="card">
+      <label for="skills">What can you already do? (optional)</label>
+      <textarea id="skills" maxlength="800" placeholder="Five years of Python and SQL, led a small data team, no healthcare experience."></textarea>
+      <div class="actions">
+        <button class="btn" type="button" id="draft">Draft with AI</button>
+        <button class="btn ghost" type="button" id="reset">Use the template</button>
+      </div>
+      <p class="small" id="aiNote">The AI draft sends your roles, this note and the company's public evidence to Claude. Lodelock stores none of it.</p>
+      <p class="err" id="aiErr" hidden></p>
+    </div>
+
+    <div class="card"><h2>Skill gaps</h2><ul id="gaps"></ul></div>
+    <div class="card"><h2 id="projTitle"></h2><p id="projWhat"></p><ul id="projWhy"></ul><ol id="projSteps"></ol></div>
+    <div class="card"><h2>Outreach</h2><ul id="outreach"></ul></div>
+    <div class="card"><h2>Questions to ask</h2><ul id="questions"></ul></div>
+    <div class="card"><h2>Week by week</h2><div id="weeks"></div></div>
+
+    <div class="actions"><button class="btn" type="button" id="download">Download the plan</button></div>
+    <p class="small">The plan is a starting point. Check every claim about the company against the evidence on the match page.</p>
+  </section>
+</main>
+
+<script type="module">
+import { templatePlan, planToMarkdown, strategyRequest, isDraft, PLAN_FORMAT } from "./strategy.js";
+
+const $ = (id) => document.getElementById(id);
+const parse = (s) => { try { return JSON.parse(s); } catch { return null; } };
+const get = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
+const set = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
+const list = (el, items) => { el.replaceChildren(...items.map((t) => { const li = document.createElement("li"); li.textContent = t; return li; })); };
+
+const id = new URLSearchParams(location.search).get("company") || "";
+const mission = parse(get("lodelock_mission"));
+const plans = parse(get("lodelock_plans")) || {};
+let company = null, plan = null;
+
+function missing(why) { $("missingWhy").textContent = why; $("missing").hidden = false; }
+
+function render() {
+  const d = plan.draft;
+  $("title").textContent = `Your 90 days: ${plan.company.name}`;
+  $("summary").textContent = d.summary;
+  $("source").textContent = plan.source === "ai" ? "Drafted with Claude. Check it before you act." : "Template from the evidence";
+  $("skills").value = plan.skills || "";
+  list($("gaps"), d.skill_gaps.map((g) => `${g.skill}. ${g.why} ${g.how}`));
+  $("projTitle").textContent = `Project: ${d.project.title}`;
+  $("projWhat").textContent = d.project.what;
+  list($("projWhy"), [`For you: ${d.project.serves_you}`, `For them: ${d.project.serves_them}`]);
+  list($("projSteps"), d.project.steps);
+  list($("outreach"), d.outreach.map((o) => `${o.who}. ${o.why} ${o.how}`));
+  list($("questions"), d.questions);
+  $("weeks").replaceChildren(...d.weeks.flatMap((w) => {
+    const h = document.createElement("h3"); h.textContent = `${w.label}: ${w.focus}`;
+    const ul = document.createElement("ul"); list(ul, w.tasks);
+    return [h, ul];
+  }));
+  plans[company.id] = plan; set("lodelock_plans", JSON.stringify(plans));
+  $("plan").hidden = false;
+}
+
+async function start() {
+  if (!mission || !mission.weights) return missing("The plan needs your mission first.");
+  let registry;
+  try { const r = await fetch("./registry.json"); if (!r.ok) throw 0; registry = await r.json(); }
+  catch { return missing("Could not load the company registry. Reload the page to try again."); }
+  company = registry.companies.find((c) => c.id === id);
+  if (!company) return missing("Pick a company on the match page, then choose \"Make a 90-day plan\".");
+  const saved = plans[id];
+  plan = saved?.format === PLAN_FORMAT && isDraft(saved.draft) ? saved : templatePlan({ mission, company });
+  render();
+  $("title").focus({ preventScroll: true });
+}
+
+$("skills").oninput = (e) => { plan.skills = e.target.value; plans[company.id] = plan; set("lodelock_plans", JSON.stringify(plans)); };
+$("reset").onclick =() => { plan = templatePlan({ mission, company, skills: $("skills").value }); $("aiErr").hidden = true; render(); };
+$("draft").onclick = async () => {
+  const btn = $("draft"); btn.disabled = true; btn.textContent = "Drafting, about a minute...";
+  $("aiErr").hidden = true;
+  try {
+    const r = await fetch("/api/lodelock/strategy", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(strategyRequest(mission, company, $("skills").value)) });
+    const data = r.headers.get("Content-Type")?.includes("json") ? await r.json() : null;
+    if (r.status === 404 || !data) throw new Error("AI drafts are not available on this site. The template plan still works.");
+    if (!r.ok) throw new Error(data.error || "Something went wrong.");
+    if (!isDraft(data.draft)) throw new Error("The draft came back incomplete. Try again.");
+    plan = { ...plan, source: "ai", skills: $("skills").value, created: new Date().toISOString().slice(0, 10), draft: data.draft };
+    render();
+  } catch (e) {
+    $("aiErr").textContent = e.message || "Could not reach the AI service.";
+    $("aiErr").hidden = false;
+  } finally {
+    btn.disabled = false; btn.textContent = "Draft with AI";
+  }
+};
+$("download").onclick = () => {
+  const url = URL.createObjectURL(new Blob([planToMarkdown(plan)], { type: "text/markdown" }));
+  const a = document.createElement("a");
+  a.href = url; a.download = `lodelock-plan-${company.id}-${plan.created}.md`;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+};
+
+start();
+</script>
+</body>
+</html>

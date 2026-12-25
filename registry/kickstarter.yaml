@@ -1,0 +1,205 @@
+id: kickstarter
+name: Kickstarter
+legal_name: Kickstarter, PBC
+country: US
+headquarters: Brooklyn, NY
+founded: 2009
+founders: [Perry Chen, Yancey Strickler, Charles Adler]
+website: https://www.kickstarter.com
+mission_statement:
+  text: Kickstarter’s mission is to help bring creative projects to life.
+  sources:
+    - url: https://www.kickstarter.com/charter
+      title: Charter
+      publisher: Kickstarter
+      accessed: 2026-12-24
+      kind: company
+      quote: Kickstarter’s mission is to help bring creative projects to life
+last_reviewed: 2026-12-24
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags: [benefit_corp]
+    status: verified
+    summary: >-
+      Kickstarter reincorporated as a Delaware public benefit corporation in 2015. Its charter states
+      the mission and commitments, such as never selling user data, no lobbying outside its mission,
+      no tax loopholes and a pledge to donate 5% of after-tax profit. It publishes a benefit
+      statement each year.
+    sources:
+      - url: https://www.kickstarter.com/charter
+        title: Charter
+        publisher: Kickstarter
+        accessed: 2026-12-24
+        kind: company
+        quote: We measure our success as a company by how well we achieve that mission, not by the size of our profits.
+      - url: https://www.kickstarter.com/year/2025/benefit-statement
+        title: Kickstarter PBC 2025 Benefit Statement
+        publisher: Kickstarter
+        accessed: 2026-12-24
+        kind: company
+        quote: When Kickstarter became a PBC in 2015, we hardcoded our mission into our charter
+    open_questions:
+      - Order the certificate of incorporation from the Delaware Division of Corporations to read the exact public benefit clause.
+  b_corp:
+    value: not found in the B Lab directory
+    status: unknown
+    summary: >-
+      A search of the B Lab directory for Kickstarter returned no Kickstarter listing, and the
+      directory page for the name returns not found. Press from 2015 says Kickstarter had been a
+      certified B Corp since 2014, but no current listing was found.
+    searched:
+      - B Lab directory search for "kickstarter" on bcorporation.net, 2026-12-24
+      - B Lab company pages for kickstarter, kickstarter-pbc and kickstarter-inc, all not found
+    open_questions:
+      - When did the B Corp certification end, and did Kickstarter say why?
+  ownership:
+    value: venture-backed private company
+    tags: [venture]
+    status: claimed
+    summary: >-
+      Privately held. Fortune reported in 2024 that a16z crypto led a $100 million tender offer in
+      late 2021 that let employees sell shares to new investors. Fred Wilson of Union Square
+      Ventures sat on the board in 2022.
+    sources:
+      - url: https://fortune.com/2024/06/14/kickstarter-shakeup-a16z-crowdfunding-executives/
+        title: Exclusive, Kickstarter shakes up leadership team
+        publisher: Fortune
+        published: 2024-06-14
+        accessed: 2026-12-24
+        kind: secondary
+      - url: https://updates.kickstarter.com/announcing-kickstarters-new-ceo-everette-taylor/
+        title: Announcing Kickstarter's New CEO, Everette Taylor
+        publisher: Kickstarter
+        published: 2022-09-28
+        accessed: 2026-12-24
+        kind: company
+    open_questions:
+      - Who are the largest shareholders, and which share classes exist?
+  founder_control:
+    value: co-founder chaired the board in 2022
+    tags: [leads]
+    status: verified
+    summary: >-
+      In 2022 Kickstarter named co-founder Perry Chen as board chair. Everette Taylor, not a
+      founder, has been CEO since 2022. The founders' share of the votes is not public.
+    sources:
+      - url: https://updates.kickstarter.com/announcing-kickstarters-new-ceo-everette-taylor/
+        title: Announcing Kickstarter's New CEO, Everette Taylor
+        publisher: Kickstarter
+        published: 2022-09-28
+        accessed: 2026-12-24
+        kind: company
+    open_questions:
+      - Is Perry Chen still board chair in 2026?
+      - Do the founders hold voting control?
+  governance_fortress:
+    value: not found
+    status: unknown
+    searched:
+      - Kickstarter charter page
+      - Kickstarter 2020 and 2025 benefit statements
+  market_pressure:
+    value: private, venture investors
+    tags: [medium]
+    status: claimed
+    summary: >-
+      No public listing, so no quarterly earnings calls. A 2021 tender offer brought in new
+      investors led by a16z crypto, per Fortune.
+    sources:
+      - url: https://fortune.com/2024/06/14/kickstarter-shakeup-a16z-crowdfunding-executives/
+        title: Exclusive, Kickstarter shakes up leadership team
+        publisher: Fortune
+        published: 2024-06-14
+        accessed: 2026-12-24
+        kind: secondary
+  layoffs:
+    status: claimed
+    summary: >-
+      Three known staff cuts since 2020. The largest, in May 2020, cut 39% of staff counting
+      voluntary buyouts negotiated with the union. Kickstarter had 90 staff at the end of 2020.
+    events:
+      - date: 2020-05-13
+        count: 25
+        share: 0.18
+        summary: >-
+          A New York notice showed 25 layoffs, about 18% of staff, and about 30 more people took
+          voluntary buyouts. A company spokesperson put the total reduction at 39%. The union,
+          Kickstarter United, ratified a layoff agreement on 2020-05-01. Date is the report date.
+        status: claimed
+        sources:
+          - url: https://news.slashdot.org/story/20/05/13/2110219/kickstarter-loses-nearly-40-percent-of-its-workforce-after-layoffs-and-buyouts
+            title: Kickstarter Loses Nearly 40 Percent of Its Workforce After Layoffs and Buyouts
+            publisher: Slashdot
+            published: 2020-05-13
+            accessed: 2026-12-24
+            kind: secondary
+          - url: https://www.engadget.com/kickstarter-to-cut-up-to-45-percent-of-staff-201621602.html
+            title: Kickstarter may cut up to 45 percent of its workforce
+            publisher: Engadget
+            published: 2020-05-02
+            accessed: 2026-12-24
+            kind: secondary
+      - date: 2024-06-14
+        count: 7
+        summary: >-
+          Fortune reported that Kickstarter parted ways with seven executives or senior leaders in a
+          restructuring. A spokeswoman called it a strategic restructuring.
+        status: claimed
+        sources:
+          - url: https://fortune.com/2024/06/14/kickstarter-shakeup-a16z-crowdfunding-executives/
+            title: Exclusive, Kickstarter shakes up leadership team
+            publisher: Fortune
+            published: 2024-06-14
+            accessed: 2026-12-24
+            kind: secondary
+      - date: 2026-02-11
+        count: 4
+        summary: >-
+          Management told four union members they would be terminated, about three months after a
+          six-week strike over the second union contract. Kickstarter said the decisions followed a
+          team restructuring, were driven by business needs and were not retaliatory.
+        status: claimed
+        sources:
+          - url: https://www.rascal.news/several-kickstarter-united-members-have-been-laid-off-three-months-after-labor-strike/
+            title: Several Kickstarter United members have been laid off three months after labor strike
+            publisher: Rascal News
+            published: 2026-02-27
+            accessed: 2026-12-24
+            kind: secondary
+    searched:
+      - Web search for Kickstarter layoffs, 2020 to 2026
+      - Kickstarter 2020 and 2025 benefit statements
+    open_questions:
+      - The Verge article with the 39% figure refused automated reads. Read it, and the New York WARN notice, to verify the 2020 event.
+      - Was the 2024 executive change a layoff, and were other staff affected?
+  capital_allocation:
+    value: low CEO pay ratio, 5% profit pledge
+    tags: [reinvest]
+    status: verified
+    summary: >-
+      Kickstarter reports its pay ratios each year under its charter. In 2025 the CEO's total pay
+      including equity was 7.29 times the median non-CEO pay. In 2020 the CEO's salary was 2.8
+      times the median. The charter commits 5% of after-tax profit to arts education and groups
+      fighting inequality.
+    sources:
+      - url: https://d3mlfyygrfdi2i.cloudfront.net/Annual_PBC_Report_2025_V2Final-6104f68.pdf
+        title: Kickstarter PBC 2025 Benefit Statement
+        publisher: Kickstarter
+        accessed: 2026-12-24
+        kind: company
+        quote: total compensation equaled 7.29 times the median total compensation of all non-CEO employees
+      - url: https://d3mlfyygrfdi2i.cloudfront.net/PBCReport_2020-10-19-21-af2e81e.pdf
+        title: Kickstarter PBC 2020 Benefit Statement
+        publisher: Kickstarter
+        accessed: 2026-12-24
+        kind: company
+        quote: makes 2.8 times that of the median non-CEO salary
+      - url: https://www.kickstarter.com/charter
+        title: Charter
+        publisher: Kickstarter
+        accessed: 2026-12-24
+        kind: company
+        quote: Kickstarter will annually donate 5% of its after-tax profit towards arts and music education
+    open_questions:
+      - How much did Kickstarter donate under the 5% pledge in 2025?

@@ -1,0 +1,271 @@
+id: etsy
+name: Etsy
+legal_name: Etsy, Inc.
+country: US
+headquarters: Brooklyn, NY
+founded: 2005
+founders: [Rob Kalin, Chris Maguire, Haim Schoppik, Jared Tarbell]
+website: https://www.etsy.com
+mission_statement:
+  text: Keep Commerce Human
+  sources:
+    - url: https://www.sec.gov/Archives/edgar/data/1370637/000137063726000019/etsy-20251231.htm
+      title: Etsy, Inc. Form 10-K for 2025
+      publisher: U.S. Securities and Exchange Commission
+      published: 2026-02-19
+      accessed: 2026-12-24
+      kind: primary
+      quote: Our Mission to Keep Commerce Human
+identifiers:
+  sec_cik: "1370637"
+last_reviewed: 2026-12-24
+signals:
+  legal_purpose:
+    value: not a benefit corporation
+    tags: [none]
+    status: verified
+    summary: >-
+      Etsy is a Delaware C corporation. In 2017 it chose not to convert to a public benefit
+      corporation, which B Lab required for a Delaware company to stay certified, and so gave up its
+      B Corp status.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1370637/000137063718000020/etsy1231201710k.htm
+        title: Etsy, Inc. Form 10-K for 2017
+        publisher: U.S. Securities and Exchange Commission
+        published: 2018-03-01
+        accessed: 2026-12-24
+        kind: primary
+        quote: >-
+          In 2017, we relinquished our Certified B Corporation status when we chose not to convert
+          from a C Corporation to a public benefit corporation under Delaware law
+  b_corp:
+    value: certification relinquished in 2017
+    tags: [former]
+    status: verified
+    summary: >-
+      Etsy was a certified B Corp from 2012 until 2017. Its November 2017 10-Q warned that its B
+      Corp status may be affected because it did not intend to become a public benefit
+      corporation. Its 2017 10-K says it gave up the status that year. No Etsy listing appears in
+      the B Lab directory today.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1370637/000137063717000119/etsy9301710q.htm
+        title: Etsy, Inc. Form 10-Q for the quarter ended 2017-09-30
+        publisher: U.S. Securities and Exchange Commission
+        published: 2017-11-08
+        accessed: 2026-12-24
+        kind: primary
+        quote: >-
+          since we do not intend to reorganize as a public benefit corporation under Delaware law,
+          our future status as a Certified B Corporation may be affected
+      - url: https://www.sec.gov/Archives/edgar/data/1370637/000137063718000020/etsy1231201710k.htm
+        title: Etsy, Inc. Form 10-K for 2017
+        publisher: U.S. Securities and Exchange Commission
+        published: 2018-03-01
+        accessed: 2026-12-24
+        kind: primary
+        quote: In 2017, we relinquished our Certified B Corporation status
+      - url: https://fortune.com/2017/11/27/etsy-gets-more-businesslike-but-not-without-losses/
+        title: Etsy Gets More Businesslike But Not Without Losses
+        publisher: Fortune
+        published: 2017-11-27
+        accessed: 2026-12-24
+        kind: secondary
+    searched:
+      - B Lab directory search for "etsy" on bcorporation.net, 2026-12-24
+      - B Lab company pages for etsy and etsy-inc, both not found
+    open_questions:
+      - Find Etsy's own 2017 announcement. The EcommerceBytes copy of the CEO's statement is offline because that site closed.
+      - The 2012 certification year comes from press; confirm it in an Etsy filing.
+  ownership:
+    value: public company, one share class
+    tags: [public]
+    status: verified
+    summary: >-
+      Etsy has one class of common stock, listed on the NYSE as of 2026 (it was on Nasdaq in 2023).
+      In February 2024 CNBC reported that the activist fund Elliott had built a stake of about 13%.
+      An Elliott partner, Marc Steinberg, has sat on the board since 2024.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1370637/000137063726000079/etsy-20260803.htm
+        title: Etsy, Inc. Form 8-K filed 2026-08-05
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-08-05
+        accessed: 2026-12-24
+        kind: primary
+      - url: https://www.sec.gov/Archives/edgar/data/1370637/000137063726000026/etsy-20260417.htm
+        title: Etsy, Inc. 2026 proxy statement
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-04-17
+        accessed: 2026-12-24
+        kind: primary
+      - url: https://www.cnbc.com/2024/02/01/activist-elliott-builds-roughly-13percent-stake-in-etsy-secures-board-seat.html
+        title: Activist Elliott builds roughly 13% stake in Etsy, secures board seat
+        publisher: CNBC
+        published: 2024-02-01
+        accessed: 2026-12-24
+        kind: secondary
+    open_questions:
+      - Read the 2026 proxy beneficial ownership table for Elliott's current stake.
+  founder_control:
+    value: no founder control
+    tags: [none]
+    status: verified
+    summary: >-
+      One class of common stock, so no founder voting shares. Kruti Patel Goyal became CEO on
+      2026-01-01. Josh Silverman, CEO from 2017 to 2025, is Executive Chair through 2026-12-31.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1370637/000137063726000019/etsy-20251231.htm
+        title: Etsy, Inc. Form 10-K for 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-02-19
+        accessed: 2026-12-24
+        kind: primary
+        quote: Mr. Silverman is expected to serve as Executive Chair through December 31, 2026.
+  governance_fortress:
+    value: classified board, supermajority votes removed in 2025
+    tags: [some]
+    status: verified
+    summary: >-
+      The board is classified, directors can be removed only for cause, and stockholders cannot
+      call special meetings or act by written consent. In 2025 stockholders approved removing the
+      supermajority vote rules from the charter. The board says it will keep the classified board.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1370637/000137063726000019/etsy-20251231.htm
+        title: Etsy, Inc. Form 10-K for 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-02-19
+        accessed: 2026-12-24
+        kind: primary
+        quote: provide for a classified board of directors so that not all members of our Board of Directors are elected at one time
+      - url: https://www.sec.gov/Archives/edgar/data/1370637/000137063726000026/etsy-20260417.htm
+        title: Etsy, Inc. 2026 proxy statement
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-04-17
+        accessed: 2026-12-24
+        kind: primary
+        quote: >-
+          in 2025 we amended our certificate of incorporation to remove the supermajority voting
+          requirements and replaced them with majority vote provisions
+  market_pressure:
+    value: public, activist investor on the board
+    tags: [high, activist_on_board]
+    status: verified
+    summary: >-
+      Etsy reports quarterly and holds a yearly say-on-pay vote. An Elliott partner joined the
+      board in 2024 after the fund built a stake. The proxy says pay changes followed stockholder
+      feedback on the 2024 say-on-pay vote.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1370637/000137063726000026/etsy-20260417.htm
+        title: Etsy, Inc. 2026 proxy statement
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-04-17
+        accessed: 2026-12-24
+        kind: primary
+      - url: https://www.cnbc.com/2024/02/01/activist-elliott-builds-roughly-13percent-stake-in-etsy-secures-board-seat.html
+        title: Activist Elliott builds roughly 13% stake in Etsy, secures board seat
+        publisher: CNBC
+        published: 2024-02-01
+        accessed: 2026-12-24
+        kind: secondary
+    open_questions:
+      - What was the 2024 say-on-pay vote result?
+  layoffs:
+    status: verified
+    summary: >-
+      Two restructurings since 2020, each disclosed in an 8-K, plus a cut at the former subsidiary
+      Reverb. Headcount was expected to be about 1,600 after the 2026 cut, down from 2,375 at the
+      end of 2025 (which counted about 475 Depop staff; Depop was sold to eBay on 2026-07-30).
+    events:
+      - date: 2023-12-12
+        count: 225
+        share: 0.11
+        summary: >-
+          The board approved a restructuring cutting about 11% of the Etsy marketplace workforce,
+          about 225 employees. Charges were estimated at $25 million to $30 million.
+        status: verified
+        sources:
+          - url: https://www.sec.gov/Archives/edgar/data/1370637/000137063723000091/etsy-20231212.htm
+            title: Etsy, Inc. Form 8-K filed 2023-12-13
+            publisher: U.S. Securities and Exchange Commission
+            published: 2023-12-13
+            accessed: 2026-12-24
+            kind: primary
+            quote: >-
+              The Restructuring Plan includes an approximately 11% reduction of the Etsy marketplace
+              workforce, which is approximately 225 employees, inclusive of the management changes
+              described below.
+      - date: 2023-12-31
+        share: 0.13
+        summary: Reverb, then an Etsy subsidiary, cut about 13% of its workforce in the fourth quarter of 2023.
+        status: verified
+        sources:
+          - url: https://www.sec.gov/Archives/edgar/data/1370637/000137063726000019/etsy-20251231.htm
+            title: Etsy, Inc. Form 10-K for 2025
+            publisher: U.S. Securities and Exchange Commission
+            published: 2026-02-19
+            accessed: 2026-12-24
+            kind: primary
+            quote: in the fourth quarter of 2023 Reverb reduced its workforce by approximately 13 %
+      - date: 2026-08-03
+        count: 220
+        share: 0.12
+        summary: >-
+          The audit committee approved a restructuring cutting about 220 employees, about 12%, with
+          charges of about $35 million. The same 8-K announced a new $2 billion buyback.
+        status: verified
+        sources:
+          - url: https://www.sec.gov/Archives/edgar/data/1370637/000137063726000079/etsy-20260803.htm
+            title: Etsy, Inc. Form 8-K filed 2026-08-05
+            publisher: U.S. Securities and Exchange Commission
+            published: 2026-08-05
+            accessed: 2026-12-24
+            kind: primary
+            quote: reduce the size of our workforce by approximately 220 employees
+    searched:
+      - Etsy 8-K filings 2020 to 2026, checked for Item 2.05
+    open_questions:
+      - The Reverb event date is the quarter end; find the exact date.
+  capital_allocation:
+    value: large buybacks, CEO pay ratio 83 to 1
+    tags: [returns]
+    status: verified
+    summary: >-
+      Since 2023 Etsy has bought back more stock than needed to offset employee equity. In 2025 it
+      repurchased 14.4 million shares for $777.1 million, and in August 2026 it authorized a
+      further $2 billion. CEO Josh Silverman's 2025 total pay was $18,072,322, about 83 times the
+      median employee's $218,815.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1370637/000137063726000019/etsy-20251231.htm
+        title: Etsy, Inc. Form 10-K for 2025
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-02-19
+        accessed: 2026-12-24
+        kind: primary
+        quote: Etsy repurchased 14.4 million shares of our stock during 2025, at a total cost of $777.1 million.
+      - url: https://www.sec.gov/Archives/edgar/data/1370637/000137063726000079/etsy-20260803.htm
+        title: Etsy, Inc. Form 8-K filed 2026-08-05
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-08-05
+        accessed: 2026-12-24
+        kind: primary
+        quote: approved a new stock repurchase program that authorizes Etsy to repurchase up to an additional $2 billion of its common stock
+      - url: https://www.sec.gov/Archives/edgar/data/1370637/000137063726000026/etsy-20260417.htm
+        title: Etsy, Inc. 2026 proxy statement
+        publisher: U.S. Securities and Exchange Commission
+        published: 2026-04-17
+        accessed: 2026-12-24
+        kind: primary
+        quote: >-
+          the annual total compensation of Mr. Silverman, as reported in the Summary Compensation
+          Table included in this proxy statement, was $18,072,322
+  customer_outcomes:
+    value: no federal or state agency action found
+    status: unknown
+    summary: >-
+      No FTC or state attorney general action was found. Search turned up California Proposition
+      65 notices and settlements naming Etsy, which are mostly brought by private plaintiffs; they
+      were not read.
+    searched:
+      - Web search for Etsy with FTC, attorney general, regulator, fine and settlement
+    open_questions:
+      - Read the California Proposition 65 settlements naming Etsy.
+      - Check the Etsy 10-K legal proceedings section.

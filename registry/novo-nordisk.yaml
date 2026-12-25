@@ -1,0 +1,342 @@
+id: novo-nordisk
+name: Novo Nordisk
+legal_name: Novo Nordisk A/S
+country: DK
+headquarters: Bagsværd, Denmark
+website: https://www.novonordisk.com
+mission_statement:
+  text: Driving change to defeat serious chronic diseases.
+  sources:
+    - url: https://annualreport.novonordisk.com/2025/introducing-novo-nordisk/purpose-strategy-and-culture.html
+      title: Purpose, strategy and culture, Annual Report 2025
+      publisher: Novo Nordisk
+      accessed: 2026-12-24
+      kind: company
+      quote: "At Novo Nordisk, our purpose remains clear: driving change to defeat serious chronic diseases."
+in_incorruptible:
+  named: true
+  role: >-
+    The founding example of an industrial foundation. A nonprofit foundation owns and governs the
+    for-profit company through a controlling block of shares.
+  sources:
+    - url: https://www.hardproblems.com/articles/incorruptible-eric-ries
+      title: Incorruptible by Eric Ries, A Book Review
+      publisher: Hard Problems
+      accessed: 2026-12-24
+      kind: secondary
+      quote: Novo Nordisk is his founding example.
+    - url: https://bulletpointpodcast.com/lennyspodcast/how-anthropic-costco-and-patagonia-all-build-incorruptible-companies-eric-ries/
+      title: How Anthropic, Costco and Patagonia all build incorruptible companies, Eric Ries
+      publisher: BulletPoint
+      accessed: 2026-12-24
+      kind: secondary
+      quote: A for-profit company owned and governed by a nonprofit foundation.
+    - url: https://arkaro.com/eric-ries-incorruptible-summary/
+      title: Eric Ries Incorruptible
+      publisher: Arkaro
+      accessed: 2026-12-24
+      kind: secondary
+      quote: "In Europe: Grundfos, Bosch, Novo Nordisk, Carl Zeiss."
+    - url: https://www.leanblog.org/2026/05/eric-ries-incorruptible-lean-practitioners/
+      title: Eric Ries, Incorruptible, for lean practitioners
+      publisher: Lean Blog
+      accessed: 2026-12-24
+      kind: secondary
+      quote: That company became Novo Nordisk.
+    - url: https://news.ycombinator.com/item?id=48477135
+      title: Eric Ries post on Incorruptible
+      publisher: Hacker News
+      accessed: 2026-12-24
+      kind: secondary
+identifiers:
+  warn_names: ["Novo Nordisk"]
+last_reviewed: 2026-12-24
+signals:
+  legal_purpose:
+    value: not found
+    status: unknown
+    summary: >-
+      Novo Nordisk A/S is a Danish public limited company. No source read calls it a benefit
+      company or binds its board to a public purpose in the charter. The public purpose sits with
+      the Novo Nordisk Foundation, which owns the controlling shares.
+    searched:
+      - Novo Nordisk corporate governance page
+      - Novo Nordisk ownership and share model page
+      - Novo Nordisk Annual Report 2025, corporate governance section
+    open_questions:
+      - Read the objects clause of the Novo Nordisk A/S articles of association.
+  ownership:
+    value: foundation-controlled, listed
+    tags: [foundation, public]
+    status: verified
+    summary: >-
+      Novo Holdings A/S, wholly owned by the Novo Nordisk Foundation, holds all A shares. At the end
+      of 2025 it held 28.1% of the share capital and 77.3% of the votes. The B shares trade on
+      Nasdaq Copenhagen and as ADRs in New York.
+    sources:
+      - url: https://www.novonordisk.com/about/corporate-governance.html
+        title: Corporate governance
+        publisher: Novo Nordisk
+        accessed: 2026-12-24
+        kind: company
+        quote: All A shares are held by Novo Holdings A/S
+      - url: https://www.novonordisk.com/investors/stock-information/share-and-ownership-structure.html
+        title: Ownership and share model
+        publisher: Novo Nordisk
+        accessed: 2026-12-24
+        kind: company
+        quote: a Danish public limited liability company wholly owned by the Novo Nordisk Foundation
+      - url: https://novonordiskfonden.dk/en/who-we-are/ownership/
+        title: Ownership
+        publisher: Novo Nordisk Foundation
+        accessed: 2026-12-24
+        kind: company
+  mission_guardian:
+    value: Novo Nordisk Foundation
+    tags: [present]
+    status: verified
+    summary: >-
+      The Foundation's articles require it to keep a majority of the votes through A shares, and its
+      board must block any sale of those A shares by Novo Holdings. The Foundation uses this power.
+      In October 2025 the Novo Nordisk board said it could not agree with the Foundation on the
+      board's future make-up and called an extraordinary general meeting. On 2025-11-14 the meeting
+      elected the Foundation's slate, with Lars Rebien Sørensen as chair, and seven directors left
+      the board.
+    sources:
+      - url: https://novonordiskfonden.dk/en/who-we-are/ownership/
+        title: Ownership
+        publisher: Novo Nordisk Foundation
+        accessed: 2026-12-24
+        kind: company
+        quote: maintain a majority of the votes in the form of A shares in both companies
+      - url: https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916439
+        title: Novo Nordisk announces an Extraordinary General Meeting to be convened to elect new members of the Board of Directors
+        publisher: Novo Nordisk
+        published: 2025-10-21
+        accessed: 2026-12-24
+        kind: company
+        quote: Following dialogue with the Novo Nordisk Foundation regarding the future composition of the Board of Directors, it has not been possible to reach a common understanding.
+      - url: https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916459
+        title: Resolutions from the Extraordinary General Meeting of Novo Nordisk A/S
+        publisher: Novo Nordisk
+        published: 2025-11-14
+        accessed: 2026-12-24
+        kind: company
+      - url: https://www.pharmexec.com/view/novo-nordisk-major-shake-ups-board
+        title: Novo Nordisk board shake-up (article page)
+        publisher: Pharmaceutical Executive
+        published: 2025-10-21
+        accessed: 2026-12-24
+        kind: secondary
+    open_questions:
+      - Read the Novo Nordisk Foundation articles of association in full for the exact sale and control rules.
+  founder_control:
+    value: no founder control, foundation control
+    tags: [none]
+    status: verified
+    summary: >-
+      No founder or founding family holds the votes. Control sits with the Novo Nordisk Foundation
+      through Novo Holdings.
+    sources:
+      - url: https://www.novonordisk.com/about/corporate-governance.html
+        title: Corporate governance
+        publisher: Novo Nordisk
+        accessed: 2026-12-24
+        kind: company
+  governance_fortress:
+    value: dual-class shares held by a foundation
+    tags: [strong]
+    status: verified
+    summary: >-
+      An A share carries ten times the votes of a B share. The company says this voting difference
+      cannot be revoked, and that the A shares cannot be sold by Novo Holdings or the Foundation.
+      The Foundation may give up control in a capital increase or merger only if its board finds
+      this necessary for the company's competitiveness.
+    sources:
+      - url: https://www.novonordisk.com/about/corporate-governance.html
+        title: Corporate governance
+        publisher: Novo Nordisk
+        accessed: 2026-12-24
+        kind: company
+        quote: The current differentiation of voting rights cannot be revoked
+      - url: https://www.novonordisk.com/investors/stock-information/share-and-ownership-structure.html
+        title: Ownership and share model
+        publisher: Novo Nordisk
+        accessed: 2026-12-24
+        kind: company
+        quote: According to the Articles of Association of the Foundation, the A shares cannot be divested.
+      - url: https://novonordiskfonden.dk/en/who-we-are/ownership/
+        title: Ownership
+        publisher: Novo Nordisk Foundation
+        accessed: 2026-12-24
+        kind: company
+  market_pressure:
+    value: listed, foundation holds most votes
+    tags: [medium]
+    status: verified
+    summary: >-
+      The B shares are listed on Nasdaq Copenhagen and trade as ADRs on the New York Stock
+      Exchange, so the company reports quarterly to public investors. The Foundation's 77.3% of the
+      votes means outside shareholders cannot outvote it.
+    sources:
+      - url: https://www.novonordisk.com/about/corporate-governance.html
+        title: Corporate governance
+        publisher: Novo Nordisk
+        accessed: 2026-12-24
+        kind: company
+        quote: of share capital and 77.3% of votes of Novo Nordisk
+  layoffs:
+    status: verified
+    summary: >-
+      A company-wide cut of about 9,000 of 78,400 roles was announced on 2025-09-10. Later cuts
+      followed at US sites in 2026. The company said at its 2026 investor day that its workforce had
+      shrunk by about 13,000 in a year, including attrition.
+    events:
+      - date: 2025-09-10
+        count: 9000
+        share: 0.115
+        summary: >-
+          Company announcement No 26/2025. About 9,000 of 78,400 positions, about 5,000 of them in
+          Denmark, to save about DKK 8 billion a year by the end of 2026.
+        status: verified
+        sources:
+          - url: https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916424
+            title: Novo Nordisk to streamline operations and reinvest for growth
+            publisher: Novo Nordisk
+            published: 2025-09-10
+            accessed: 2026-12-24
+            kind: company
+            quote: reduce the global workforce by approximately 9,000 of the 78,400 positions
+      - date: 2026-03-31
+        count: 400
+        summary: >-
+          About 400 jobs at the Bloomington, Indiana plant (the former Catalent site), effective at
+          the start of May 2026. About 1,400 employees remain. A company spokesperson confirmed it.
+        status: claimed
+        sources:
+          - url: https://www.ipm.org/news/2026-03-31/novo-nordisk-to-lay-off-400-bloomington-employees
+            title: Novo Nordisk to lay off 400 Bloomington employees
+            publisher: Indiana Public Media
+            published: 2026-03-31
+            accessed: 2026-12-24
+            kind: secondary
+            quote: Novo Nordisk will lay off 400 employees at its Bloomington location
+      - date: 2026-11-19
+        count: 215
+        summary: >-
+          A notice to New Jersey lists 215 more layoffs tied to the US headquarters in Plainsboro,
+          effective mid-February 2027. A September 2026 notice listed 108 Plainsboro employees due
+          to leave on 2026-12-31.
+        status: claimed
+        sources:
+          - url: https://nj1015.com/novo-nordisk-new-jersey-layoffs/
+            title: Novo Nordisk New Jersey layoffs
+            publisher: New Jersey 101.5
+            published: 2026-11-19
+            accessed: 2026-12-24
+            kind: secondary
+            quote: Novo Nordisk is eliminating another 215 jobs in New Jersey
+          - url: https://www.ibtimes.co.uk/novo-nordisk-further-layoffs-us-denmark-1839820
+            title: Ozempic Maker Novo Nordisk Announces More Layoffs in US and Denmark After 13,000 Employee Departures
+            publisher: International Business Times UK
+            published: 2026-12-20
+            accessed: 2026-12-24
+            kind: secondary
+      - date: 2026-12-02
+        count: 31
+        summary: >-
+          31 posts at the Bloomington, Indiana plant, per a company statement. The same week the
+          company confirmed cuts in its product and portfolio strategy department in Denmark, with no
+          number given.
+        status: claimed
+        sources:
+          - url: https://www.ibtimes.co.uk/novo-nordisk-further-layoffs-us-denmark-1839820
+            title: Ozempic Maker Novo Nordisk Announces More Layoffs in US and Denmark After 13,000 Employee Departures
+            publisher: International Business Times UK
+            published: 2026-12-20
+            accessed: 2026-12-24
+            kind: secondary
+            quote: The latest cuts affect 31 posts at a manufacturing plant in Bloomington, Indiana.
+          - url: https://www.rttnews.com/3719829/novo-nordisk-cuts-additional-jobs-in-denmark-strategy-unit-amid-restructuring-efforts.aspx
+            title: Novo Nordisk cuts additional jobs in Denmark strategy unit amid restructuring efforts
+            publisher: RTTNews
+            published: 2026-12-02
+            accessed: 2026-12-24
+            kind: secondary
+    searched:
+      - Web search for Novo Nordisk layoffs from 2020 on
+      - Novo Nordisk company announcements
+      - Web search for New Jersey and North Carolina WARN notices for Novo Nordisk
+    open_questions:
+      - Read the New Jersey WARN notice list for the 2025 and 2026 Plainsboro notices. Press reports cite 263 or 811 affected in 2025.
+      - Reuters reported production job cuts at Clayton, North Carolina in October 2025 with no count. Check the North Carolina WARN list.
+      - Check for any Indiana WARN notice for the Bloomington cuts.
+      - The Irish Times reported the 13,000 workforce drop on 2026-09-21. Find the company's own investor-day figure.
+  capital_allocation:
+    value: dividends rising, buybacks cut in 2025
+    tags: [balanced]
+    status: verified
+    summary: >-
+      Dividends rose from DKK 23.7 billion for 2021 to DKK 52.0 billion for 2025. Share buybacks
+      were DKK 19 to 30 billion a year from 2021 to 2024 and fell to DKK 1.4 billion in 2025, the
+      year of the restructuring. Executive pay is linked to financial and non-financial results,
+      and both short- and long-term incentives include sustainability metrics. Executives get 24
+      months' base salary if a takeover ends their job.
+    sources:
+      - url: https://annualreport.novonordisk.com/2025/introducing-novo-nordisk/five-year-overview.html
+        title: Five-year overview, Annual Report 2025
+        publisher: Novo Nordisk
+        accessed: 2026-12-24
+        kind: company
+      - url: https://annualreport.novonordisk.com/2025/governance/corporate-governance.html
+        title: Corporate governance, Annual Report 2025
+        publisher: Novo Nordisk
+        accessed: 2026-12-24
+        kind: company
+        quote: Executive remuneration is linked to financial performance as well as non-financial performance.
+    open_questions:
+      - Read the 2025 remuneration report for the incentive measures and their weights.
+      - Confirm the size of the share buyback programme announced in February 2026.
+  customer_outcomes:
+    value: two FDA warning letters, one UK industry suspension
+    tags: [warning]
+    status: verified
+    summary: >-
+      On 2026-03-05 the FDA sent a warning letter to Novo Nordisk Inc. citing serious violations of
+      adverse drug event reporting rules, after a 2025 inspection in Plainsboro. On 2025-11-20 the
+      FDA sent a warning letter on manufacturing violations at the Bloomington, Indiana plant, which
+      Novo Nordisk owns since buying Catalent's site. In the UK the industry body ABPI suspended
+      Novo Nordisk for two years from March 2023 for serious breaches of its code of practice, and
+      restored membership on 2025-03-17.
+    sources:
+      - url: https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/novo-nordisk-inc-717576-03052026
+        title: Warning letter, Novo Nordisk Inc.
+        publisher: U.S. Food and Drug Administration
+        published: 2026-03-05
+        accessed: 2026-12-24
+        kind: primary
+        quote: The inspection revealed serious violations of PADE reporting requirements
+      - url: https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/catalent-indiana-llc-718189-11202025
+        title: Warning letter, Catalent Indiana, LLC
+        publisher: U.S. Food and Drug Administration
+        published: 2025-11-20
+        accessed: 2026-12-24
+        kind: primary
+        quote: release of potentially contaminated drug products continued to occur well after the Novo Nordisk acquisition
+      - url: https://www.abpi.org.uk/media/news/2025/march/novo-nordisk-abpi-membership-restored/
+        title: Novo Nordisk ABPI membership restored
+        publisher: Association of the British Pharmaceutical Industry
+        published: 2025-03-17
+        accessed: 2026-12-24
+        kind: secondary
+    open_questions:
+      - Have the FDA closed out either warning letter?
+      - The ABPI 2023 suspension page returned 404. Read the PMCPA case report for the 2023 ruling.
+  b_corp:
+    value: not found
+    status: unknown
+    searched:
+      - Web search of bcorporation.net for Novo Nordisk
+      - B Lab Find a B Corp directory (search did not filter by name in an automated browser)
+    open_questions:
+      - Search the B Lab directory by hand for Novo Nordisk.

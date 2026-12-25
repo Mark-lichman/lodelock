@@ -1,0 +1,228 @@
+id: grundfos
+name: Grundfos
+legal_name: Grundfos Holding A/S
+country: DK
+headquarters: Bjerringbro, Denmark
+founders: [Poul Due Jensen]
+website: https://www.grundfos.com
+mission_statement:
+  text: We pioneer solutions to the world's water and climate challenges and improve quality of life for people.
+  sources:
+    - url: https://grundfos.com/about-us
+      title: About us
+      publisher: Grundfos
+      accessed: 2026-12-24
+      kind: company
+      quote: We pioneer solutions to the world’s water and climate challenges and improve quality of life for people.
+in_incorruptible:
+  named: true
+  role: >-
+    An example of a European company owned by a nonprofit industrial foundation that competes as a
+    global leader.
+  sources:
+    - url: https://arkaro.com/eric-ries-incorruptible-summary/
+      title: Eric Ries Incorruptible
+      publisher: Arkaro
+      accessed: 2026-12-24
+      kind: secondary
+      quote: "Grundfos, Bosch, Novo Nordisk, Carl Zeiss: these are not charities. They are global competitive leaders."
+    - url: https://www.hardproblems.com/articles/incorruptible-eric-ries
+      title: Incorruptible by Eric Ries, A Book Review
+      publisher: Hard Problems
+      accessed: 2026-12-24
+      kind: secondary
+      quote: Eric also tells the stories of companies like Grundfos, IKEA, Bosch, Zeiss, Rolex, Patagonia, and Anthropic.
+last_reviewed: 2026-12-24
+signals:
+  legal_purpose:
+    value: not found
+    status: unknown
+    summary: >-
+      Grundfos Holding A/S is a Danish limited company. No source read binds its board to a public
+      purpose. The purpose sits in the charter of the Poul Due Jensen Foundation, its majority owner.
+    searched:
+      - Grundfos leadership, structure and ownership page
+      - Poul Due Jensen Foundation purpose and charter page
+      - Poul Due Jensen Foundation Annual Report 2024
+    open_questions:
+      - Read the Grundfos Holding A/S articles of association.
+  ownership:
+    value: foundation-owned, private
+    tags: [foundation]
+    status: verified
+    summary: >-
+      The Poul Due Jensen Foundation (Grundfos Foundation) owns 88% of the shares as of 2025-12-31.
+      At the end of 2024 the founder's family owned 8.8% and employees 3.3%. The shares are not
+      listed.
+    sources:
+      - url: https://www.pdjf.dk/en/about-us/
+        title: About us
+        publisher: Poul Due Jensen Foundation
+        accessed: 2026-12-24
+        kind: company
+        quote: With 88 % of the shares, the Poul Due Jensen Foundation is the majority shareholder in Grundfos.
+      - url: https://pdjf.dk/wp-content/uploads/2025/03/Annual-Report-2024-Poul-Due-Jensens-Fond-SIGNED.pdf
+        title: Annual Report 2024, Poul Due Jensens Fond
+        publisher: Poul Due Jensen Foundation
+        accessed: 2026-12-24
+        kind: company
+        quote: Poul Due Jensens Fond owns 87.9% of the share capital in Grundfos Holding A/S
+      - url: https://grundfos.com/about-us/who-we-are/leadership-structure-and-ownership
+        title: A foundation-owned company
+        publisher: Grundfos
+        accessed: 2026-12-24
+        kind: company
+        quote: Employees own 3.3%, with the remaining 8.8% belonging to the founder's family.
+  mission_guardian:
+    value: Poul Due Jensen Foundation
+    tags: [present]
+    status: verified
+    summary: >-
+      The Foundation elects the Grundfos Holding board, including its chair and vice chair. Its own
+      board has 12 members, four elected by EU employees, four descendants of the founder and four
+      external members. The Foundation says philanthropy comes second to owning Grundfos.
+    sources:
+      - url: https://pdjf.dk/wp-content/uploads/2025/03/Annual-Report-2024-Poul-Due-Jensens-Fond-SIGNED.pdf
+        title: Annual Report 2024, Poul Due Jensens Fond
+        publisher: Poul Due Jensen Foundation
+        accessed: 2026-12-24
+        kind: company
+        quote: the Foundation is therefore destined and committed to continue to own, protect and develop Grundfos
+      - url: https://www.pdjf.dk/en/purpose-and-charter/
+        title: Purpose and charter
+        publisher: Poul Due Jensen Foundation
+        accessed: 2026-12-24
+        kind: company
+  founder_control:
+    value: founder's family leads and holds board seats
+    tags: [leads]
+    status: verified
+    summary: >-
+      The CEO is Poul Due Jensen, who carries the founder's name. The founder's family owns 8.8% of
+      the shares, and the Foundation charter aims for four of the founder's descendants on its
+      board.
+    sources:
+      - url: https://grundfos.com/about-us/who-we-are/leadership-structure-and-ownership
+        title: A foundation-owned company
+        publisher: Grundfos
+        accessed: 2026-12-24
+        kind: company
+      - url: https://www.pdjf.dk/en/purpose-and-charter/
+        title: Purpose and charter
+        publisher: Poul Due Jensen Foundation
+        accessed: 2026-12-24
+        kind: company
+        quote: it shall be the aim to have four of his descendants on the Board of Directors
+    open_questions:
+      - Confirm from a company source that the CEO is a descendant of the founder.
+  governance_fortress:
+    value: foundation must keep a qualified majority
+    tags: [strong]
+    status: verified
+    summary: >-
+      The charter requires the Foundation board to keep the Foundation as owner of a qualified
+      majority of the group. Selling control or winding up needs three quarters of eligible board
+      members, at least two from each board group, and approval by the supervisory authority.
+    sources:
+      - url: https://www.pdjf.dk/en/purpose-and-charter/
+        title: Purpose and charter
+        publisher: Poul Due Jensen Foundation
+        accessed: 2026-12-24
+        kind: company
+        quote: remains the direct or indirect owner of a qualified majority in the group enterprises
+    open_questions:
+      - Read the charter PDF for the exact text of clauses 13.1 and 14.10.
+  market_pressure:
+    value: private, foundation-owned
+    tags: [low]
+    status: verified
+    summary: >-
+      No public listing. The shares are held by the Foundation, the founder's family and employees,
+      so there are no outside public investors.
+    sources:
+      - url: https://grundfos.com/about-us/who-we-are/leadership-structure-and-ownership
+        title: A foundation-owned company
+        publisher: Grundfos
+        accessed: 2026-12-24
+        kind: company
+  layoffs:
+    status: claimed
+    summary: >-
+      About 600 roles cut worldwide in a 2020 reorganisation. In April 2024 Grundfos announced it
+      would close its plant in Wahlstedt, Germany, about 530 roles, with production moving to
+      Denmark, Hungary and Serbia by mid-2027.
+    events:
+      - date: 2020-09-22
+        count: 600
+        summary: Reorganisation of sales, marketing, technology and operations into four customer segments.
+        status: verified
+        sources:
+          - url: https://www.grundfos.com/media/latest-news/grundfos-announces-organisational-changes-to-improve-customer-pr
+            title: Grundfos announces organisational changes (news page)
+            publisher: Grundfos
+            published: 2020-09-22
+            accessed: 2026-12-24
+            kind: company
+            quote: This transformation results in a reduction of approximately 600 employees worldwide.
+      - date: 2024-04-18
+        count: 530
+        summary: >-
+          Closure of the Grundfos Pumpenfabrik plant in Wahlstedt, Germany, over about three years.
+          Production moves to Denmark, Hungary and Serbia.
+        status: claimed
+        sources:
+          - url: https://www.leinetal24.de/wirtschaft/traditionsunternehmen-schliesst-werk-grundfos-wahlstedt-waermepumpe-zr-93018180.html
+            title: Traditionsunternehmen schließt Werk, über 500 Stellen betroffen
+            publisher: leinetal24
+            published: 2024-04-18
+            accessed: 2026-12-24
+            kind: secondary
+            quote: Insgesamt betrifft diese Schließung rund 530 Stellen.
+    searched:
+      - Web search for Grundfos layoffs from 2020 on, in English, German and Danish
+      - Grundfos news pages
+    open_questions:
+      - Eurofound lists a cut of 120 manufacturing jobs in Bjerringbro and Ålestrup announced 2023-06-14, but its page did not load. Read it before adding the event.
+      - Find Grundfos's own statement on Wahlstedt. The event date is the article's update date, not the announcement date.
+      - No 2025 or 2026 layoff was found.
+  capital_allocation:
+    value: half of profit paid out, mostly to the foundation
+    tags: [balanced]
+    status: verified
+    summary: >-
+      Grundfos expected to pay 50% of its 2024 profit of DKK 3,433m to its shareholders, the
+      Foundation, the founder's descendants and employee shareholders. The Foundation gave DKK 295m
+      in donations in 2024. Executive pay was not checked.
+    sources:
+      - url: https://pdjf.dk/wp-content/uploads/2025/03/Annual-Report-2024-Poul-Due-Jensens-Fond-SIGNED.pdf
+        title: Annual Report 2024, Poul Due Jensens Fond
+        publisher: Poul Due Jensen Foundation
+        accessed: 2026-12-24
+        kind: company
+        quote: The Foundation made donations of DKK 295m in 2024
+    open_questions:
+      - Read the Grundfos Holding annual report for the dividend actually paid and executive pay.
+  customer_outcomes:
+    value: one 2026 product recall found
+    tags: [recall]
+    status: verified
+    summary: >-
+      Grundfos recalled some 3-inch SQFlex solar submersible pumps made between 2025-09-29 and
+      2026-05-31 because of a shock hazard. Affected pumps are repaired at no cost.
+    sources:
+      - url: https://www.grundfos.com/ca/legal/safety-notices/safety-recall-notice---certain-3--sqflex-pump-models
+        title: Certain 3" SQFlex solar submersible pumps recalled due to shock hazard
+        publisher: Grundfos
+        accessed: 2026-12-24
+        kind: company
+        quote: Electric shock can cause serious injury or death.
+    open_questions:
+      - Check the US CPSC and Health Canada recall databases for the regulator records of this recall.
+  b_corp:
+    value: not found
+    status: unknown
+    searched:
+      - Web search of bcorporation.net for Grundfos
+      - B Lab Find a B Corp directory (search did not filter by name in an automated browser)
+    open_questions:
+      - Search the B Lab directory by hand for Grundfos.

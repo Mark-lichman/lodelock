@@ -5,54 +5,361 @@
   "description": "One company in the Lodelock registry. Every signal cites its evidence. See docs/signals.md.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "name", "country", "last_reviewed", "signals"],
+  "required": [
+    "id",
+    "name",
+    "country",
+    "last_reviewed",
+    "signals"
+  ],
   "properties": {
-    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Matches the file name without .yaml." },
-    "name": { "type": "string", "minLength": 1 },
-    "legal_name": { "type": "string" },
-    "country": { "type": "string", "pattern": "^[A-Z]{2}$", "description": "ISO 3166-1 alpha-2 code of the parent company." },
-    "headquarters": { "type": "string" },
-    "founded": { "type": "integer", "minimum": 1600, "maximum": 2100 },
-    "founders": { "type": "array", "items": { "type": "string" } },
-    "website": { "type": "string", "format": "uri" },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Matches the file name without .yaml."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "legal_name": {
+      "type": "string"
+    },
+    "country": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$",
+      "description": "ISO 3166-1 alpha-2 code of the parent company."
+    },
+    "headquarters": {
+      "type": "string"
+    },
+    "founded": {
+      "type": "integer",
+      "minimum": 1600,
+      "maximum": 2100
+    },
+    "founders": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "website": {
+      "type": "string",
+      "format": "uri"
+    },
     "mission_statement": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["text", "sources"],
+      "required": [
+        "text",
+        "sources"
+      ],
       "properties": {
-        "text": { "type": "string", "minLength": 1 },
-        "sources": { "$ref": "#/$defs/sources" }
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sources": {
+          "$ref": "#/$defs/sources"
+        }
       }
     },
     "in_incorruptible": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["named", "sources"],
+      "required": [
+        "named",
+        "sources"
+      ],
       "description": "Whether Eric Ries's book Incorruptible names the company.",
       "properties": {
-        "named": { "type": "boolean" },
-        "role": { "type": "string", "description": "How the book uses the company, in plain words." },
-        "sources": { "$ref": "#/$defs/sources" }
+        "named": {
+          "type": "boolean"
+        },
+        "role": {
+          "type": "string",
+          "description": "How the book uses the company, in plain words."
+        },
+        "sources": {
+          "$ref": "#/$defs/sources"
+        }
       }
     },
-    "last_reviewed": { "type": "string", "format": "date" },
+    "identifiers": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "IDs the weekly update uses to look the company up. See docs/automation.md.",
+      "properties": {
+        "sec_cik": {
+          "type": "string",
+          "pattern": "^[0-9]{1,10}$",
+          "description": "SEC Central Index Key. For a subsidiary, the parent that files."
+        },
+        "b_lab_slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$",
+          "description": "The last part of the company page URL in the B Lab directory."
+        },
+        "warn_names": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 3
+          },
+          "description": "Names to look for in WARN notices. Defaults to the company name. An empty list turns the WARN check off."
+        }
+      }
+    },
+    "last_reviewed": {
+      "type": "string",
+      "format": "date"
+    },
     "signals": {
       "type": "object",
       "additionalProperties": false,
       "description": "Every signal key is optional. A missing key means nobody has looked yet.",
       "properties": {
-        "legal_purpose": { "$ref": "#/$defs/signal", "description": "Public benefit corporation, benefit corporation or similar legal purpose." },
-        "b_corp": { "$ref": "#/$defs/signal", "description": "B Lab certification." },
-        "ownership": { "$ref": "#/$defs/signal", "description": "Who owns the company: foundation, purpose trust, employees, co-op, family, founders, venture funds, public shareholders." },
-        "mission_guardian": { "$ref": "#/$defs/signal", "description": "A person or body whose job is to protect the mission, with real power over the board." },
-        "founder_control": { "$ref": "#/$defs/signal", "description": "Founders hold voting control or lead the company." },
-        "governance_fortress": { "$ref": "#/$defs/signal", "description": "Charter terms that block a hostile sale or activist takeover." },
-        "mission_drive": { "$ref": "#/$defs/signal", "description": "The business model earns money only by serving the mission." },
-        "market_pressure": { "$ref": "#/$defs/signal", "description": "Exposure to short-term investor pressure: listing, guidance, investor type." },
-        "layoffs": { "$ref": "#/$defs/layoffSignal" },
-        "capital_allocation": { "$ref": "#/$defs/signal", "description": "Buybacks and dividends versus investment, and what executive pay rewards." },
-        "customer_outcomes": { "$ref": "#/$defs/signal", "description": "Regulator findings, quality ratings and other public records of how customers fare." },
-        "director_oath": { "$ref": "#/$defs/signal", "description": "Directors take a public oath to the mission." }
+        "legal_purpose": {
+          "description": "Public benefit corporation, benefit corporation or similar legal purpose.",
+          "type": "object",
+          "allOf": [
+            {
+              "$ref": "#/$defs/signal"
+            }
+          ],
+          "properties": {
+            "tags": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "benefit_corp",
+                  "nonprofit",
+                  "none"
+                ]
+              }
+            }
+          }
+        },
+        "b_corp": {
+          "description": "B Lab certification.",
+          "type": "object",
+          "allOf": [
+            {
+              "$ref": "#/$defs/signal"
+            }
+          ],
+          "properties": {
+            "tags": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "certified",
+                  "former",
+                  "none"
+                ]
+              }
+            }
+          }
+        },
+        "ownership": {
+          "description": "Who owns the company: foundation, purpose trust, employees, co-op, family, founders, venture funds, public shareholders.",
+          "type": "object",
+          "allOf": [
+            {
+              "$ref": "#/$defs/signal"
+            }
+          ],
+          "properties": {
+            "tags": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "foundation",
+                  "employees",
+                  "cooperative",
+                  "founders",
+                  "family",
+                  "public",
+                  "venture",
+                  "parent"
+                ]
+              }
+            }
+          }
+        },
+        "mission_guardian": {
+          "description": "A person or body whose job is to protect the mission, with real power over the board.",
+          "type": "object",
+          "allOf": [
+            {
+              "$ref": "#/$defs/signal"
+            }
+          ],
+          "properties": {
+            "tags": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "present",
+                  "weak",
+                  "disputed",
+                  "none"
+                ]
+              }
+            }
+          }
+        },
+        "founder_control": {
+          "description": "Founders hold voting control or lead the company.",
+          "type": "object",
+          "allOf": [
+            {
+              "$ref": "#/$defs/signal"
+            }
+          ],
+          "properties": {
+            "tags": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "control",
+                  "leads",
+                  "none"
+                ]
+              }
+            }
+          }
+        },
+        "governance_fortress": {
+          "description": "Charter terms that block a hostile sale or activist takeover.",
+          "type": "object",
+          "allOf": [
+            {
+              "$ref": "#/$defs/signal"
+            }
+          ],
+          "properties": {
+            "tags": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "strong",
+                  "some",
+                  "none"
+                ]
+              }
+            }
+          }
+        },
+        "mission_drive": {
+          "description": "The business model earns money only by serving the mission.",
+          "type": "object",
+          "allOf": [
+            {
+              "$ref": "#/$defs/signal"
+            }
+          ],
+          "properties": {
+            "tags": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "present",
+                  "none"
+                ]
+              }
+            }
+          }
+        },
+        "market_pressure": {
+          "description": "Exposure to short-term investor pressure: listing, guidance, investor type.",
+          "type": "object",
+          "allOf": [
+            {
+              "$ref": "#/$defs/signal"
+            }
+          ],
+          "properties": {
+            "tags": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "low",
+                  "medium",
+                  "high",
+                  "activist_on_board"
+                ]
+              }
+            }
+          }
+        },
+        "layoffs": {
+          "$ref": "#/$defs/layoffSignal"
+        },
+        "capital_allocation": {
+          "description": "Buybacks and dividends versus investment, and what executive pay rewards.",
+          "type": "object",
+          "allOf": [
+            {
+              "$ref": "#/$defs/signal"
+            }
+          ],
+          "properties": {
+            "tags": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "reinvest",
+                  "balanced",
+                  "returns"
+                ]
+              }
+            }
+          }
+        },
+        "customer_outcomes": {
+          "description": "Regulator findings, quality ratings and other public records of how customers fare.",
+          "type": "object",
+          "allOf": [
+            {
+              "$ref": "#/$defs/signal"
+            }
+          ],
+          "properties": {
+            "tags": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "none_found",
+                  "recall",
+                  "warning",
+                  "penalty"
+                ]
+              }
+            }
+          }
+        },
+        "director_oath": {
+          "description": "Directors take a public oath to the mission.",
+          "type": "object",
+          "allOf": [
+            {
+              "$ref": "#/$defs/signal"
+            }
+          ],
+          "properties": {
+            "tags": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "present",
+                  "none"
+                ]
+              }
+            }
+          }
+        }
       }
     }
   },
@@ -60,83 +367,293 @@
     "source": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["url", "title", "publisher", "accessed", "kind"],
+      "required": [
+        "url",
+        "title",
+        "publisher",
+        "accessed",
+        "kind"
+      ],
       "properties": {
-        "url": { "type": "string", "format": "uri" },
-        "title": { "type": "string", "minLength": 1 },
-        "publisher": { "type": "string", "minLength": 1 },
-        "published": { "type": "string", "format": "date" },
-        "accessed": { "type": "string", "format": "date" },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "publisher": {
+          "type": "string",
+          "minLength": 1
+        },
+        "published": {
+          "type": "string",
+          "format": "date"
+        },
+        "accessed": {
+          "type": "string",
+          "format": "date"
+        },
         "kind": {
-          "enum": ["primary", "company", "secondary"],
+          "enum": [
+            "primary",
+            "company",
+            "secondary"
+          ],
           "description": "primary: a filing, charter or regulator record. company: the company's own words. secondary: press, reviews, summaries."
         },
-        "quote": { "type": "string", "description": "The exact words that support the claim." }
+        "quote": {
+          "type": "string",
+          "description": "The exact words that support the claim."
+        }
       }
     },
-    "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    },
     "status": {
-      "enum": ["verified", "claimed", "unknown"],
+      "enum": [
+        "verified",
+        "claimed",
+        "unknown"
+      ],
       "description": "verified: a contributor read a primary or company source that says this. claimed: only secondary sources, or a source nobody has read in full. unknown: someone looked and found nothing."
     },
     "signal": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["value", "status"],
+      "required": [
+        "value",
+        "status"
+      ],
       "properties": {
-        "value": { "type": "string", "minLength": 1, "description": "A short answer, in the words docs/signals.md gives for this signal." },
-        "status": { "$ref": "#/$defs/status" },
-        "summary": { "type": "string" },
-        "sources": { "$ref": "#/$defs/sources" },
+        "value": {
+          "type": "string",
+          "minLength": 1,
+          "description": "A short answer, in the words docs/signals.md gives for this signal."
+        },
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "sources": {
+          "$ref": "#/$defs/sources"
+        },
         "searched": {
           "type": "array",
-          "items": { "type": "string" },
+          "items": {
+            "type": "string"
+          },
           "description": "Where someone looked. Required when status is unknown."
         },
-        "open_questions": { "type": "array", "items": { "type": "string" } }
+        "open_questions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tags": {
+          "type": "array",
+          "uniqueItems": true,
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          },
+          "description": "Controlled words the matcher reads. The allowed words for each signal are listed in docs/signals.md. Leave tags out when status is unknown."
+        },
+        "stale_since": {
+          "type": "string",
+          "format": "date",
+          "description": "Set by the weekly update when the newest source is over a year old. Recheck the signal, update accessed, and the next update removes it."
+        }
       },
       "allOf": [
         {
-          "if": { "properties": { "status": { "enum": ["verified", "claimed"] } } },
-          "then": { "required": ["sources"], "properties": { "sources": { "type": "array", "minItems": 1 } } }
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "verified",
+                  "claimed"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "sources"
+            ],
+            "properties": {
+              "sources": {
+                "type": "array",
+                "minItems": 1
+              }
+            }
+          }
         },
         {
-          "if": { "properties": { "status": { "const": "unknown" } } },
-          "then": { "required": ["searched"], "properties": { "searched": { "type": "array", "minItems": 1 } } }
+          "if": {
+            "properties": {
+              "status": {
+                "const": "unknown"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "searched"
+            ],
+            "properties": {
+              "searched": {
+                "type": "array",
+                "minItems": 1
+              }
+            }
+          }
         }
       ]
     },
     "layoffSignal": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["status", "events"],
+      "required": [
+        "status",
+        "events"
+      ],
       "description": "Every known layoff. An empty list with status unknown means nobody found one.",
       "properties": {
-        "status": { "$ref": "#/$defs/status" },
-        "summary": { "type": "string" },
-        "searched": { "type": "array", "items": { "type": "string" } },
-        "open_questions": { "type": "array", "items": { "type": "string" } },
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "searched": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "open_questions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
         "events": {
           "type": "array",
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["date", "status", "sources"],
+            "required": [
+              "date",
+              "status",
+              "sources"
+            ],
             "properties": {
-              "date": { "type": "string", "format": "date" },
-              "count": { "type": "integer", "minimum": 0 },
-              "share": { "type": "number", "exclusiveMinimum": 0, "maximum": 1, "description": "Share of the workforce, 0 to 1." },
-              "summary": { "type": "string" },
-              "status": { "$ref": "#/$defs/status" },
-              "sources": { "allOf": [{ "$ref": "#/$defs/sources" }], "type": "array", "minItems": 1 }
+              "date": {
+                "type": "string",
+                "format": "date"
+              },
+              "count": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "share": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "maximum": 1,
+                "description": "Share of the workforce, 0 to 1."
+              },
+              "summary": {
+                "type": "string"
+              },
+              "status": {
+                "$ref": "#/$defs/status"
+              },
+              "sources": {
+                "allOf": [
+                  {
+                    "$ref": "#/$defs/sources"
+                  }
+                ],
+                "type": "array",
+                "minItems": 1
+              },
+              "entity": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Set when the layoff was at a related entity, such as a parent foundation, that this file does not describe. The match shows the event but does not score it."
+              }
             }
           }
+        },
+        "sources": {
+          "$ref": "#/$defs/sources",
+          "description": "Sources for the signal as a whole, such as a company's own no-layoff statement. Required when there are no events and status is not unknown."
+        },
+        "stale_since": {
+          "type": "string",
+          "format": "date",
+          "description": "Set by the weekly update when the newest source is over a year old. Recheck the signal, update accessed, and the next update removes it."
         }
       },
       "allOf": [
         {
-          "if": { "properties": { "status": { "const": "unknown" } } },
-          "then": { "required": ["searched"], "properties": { "searched": { "type": "array", "minItems": 1 } } }
+          "if": {
+            "properties": {
+              "status": {
+                "const": "unknown"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "searched"
+            ],
+            "properties": {
+              "searched": {
+                "type": "array",
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "verified",
+                  "claimed"
+                ]
+              },
+              "events": {
+                "type": "array",
+                "maxItems": 0
+              }
+            },
+            "required": [
+              "events"
+            ]
+          },
+          "then": {
+            "required": [
+              "sources"
+            ],
+            "properties": {
+              "sources": {
+                "type": "array",
+                "minItems": 1
+              }
+            }
+          }
         }
       ]
     }

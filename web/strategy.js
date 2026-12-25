@@ -1,0 +1,155 @@
+// Lodelock strategy step: a 90-day plan for one company. Runs in the browser and in Node (tests).
+// templatePlan() works offline from the mission and the registry evidence.
+// The Worker (worker/strategy.js) can draft a richer plan with Claude. It returns the same shape.
+import { matchCompany } from "./match.js";
+
+export const PLAN_FORMAT = "lodelock-plan/1";
+
+// The shape the Worker asks Claude for, and the shape templatePlan() returns under `draft`.
+export const DRAFT_SCHEMA = {
+  type: "object", additionalProperties: false,
+  required: ["summary", "skill_gaps", "project", "outreach", "questions", "weeks"],
+  properties: {
+    summary: { type: "string", description: "Two plain sentences: why this company fits the mission, and the biggest open question." },
+    skill_gaps: {
+      type: "array", description: "Two to four gaps between what the person can do now and what this company's work needs.",
+      items: {
+        type: "object", additionalProperties: false, required: ["skill", "why", "how"],
+        properties: {
+          skill: { type: "string", description: "The skill, in a few words." },
+          why: { type: "string", description: "One sentence on why this company needs it." },
+          how: { type: "string", description: "One sentence on how to close the gap in 90 days, with a free or cheap resource type." },
+        },
+      },
+    },
+    project: {
+      type: "object", additionalProperties: false, required: ["title", "what", "serves_you", "serves_them", "steps"],
+      properties: {
+        title: { type: "string", description: "3 to 8 words." },
+        what: { type: "string", description: "Two sentences: what the person builds and who can use it." },
+        serves_you: { type: "string", description: "One sentence on how it serves the person's mission." },
+        serves_them: { type: "string", description: "One sentence on how it serves the company's mission or customers." },
+        steps: { type: "array", items: { type: "string" }, description: "Four to six steps, each one sentence." },
+      },
+    },
+    outreach: {
+      type: "array", description: "Three to five people to reach, by role, never by name.",
+      items: {
+        type: "object", additionalProperties: false, required: ["who", "why", "how"],
+        properties: {
+          who: { type: "string", description: "A role or group, for example 'engineers on the claims team'." },
+          why: { type: "string", description: "One sentence on what they can tell or do for the person." },
+          how: { type: "string", description: "One sentence on where to find them and what to send." },
+        },
+      },
+    },
+    questions: { type: "array", items: { type: "string" }, description: "Three to five questions to ask in conversations, about the governance evidence that is weak, missing or stale." },
+    weeks: {
+      type: "array", description: "Six two-week blocks covering days 1 to 90, in order.",
+      items: {
+        type: "object", additionalProperties: false, required: ["label", "focus", "tasks"],
+        properties: {
+          label: { type: "string", description: "For example 'Weeks 1-2'." },
+          focus: { type: "string", description: "A few words." },
+          tasks: { type: "array", items: { type: "string" }, description: "Two to four tasks, each one sentence." },
+        },
+      },
+    },
+  },
+};
+
+const clip = (v, max) => String(v ?? "").replace(/\s+/g, " ").trim().slice(0, max);
+const nonEmpty = (a) => Array.isArray(a) && a.length > 0;
+
+// True if `d` has every field the plan page shows. Used on Worker output before it is trusted.
+export function isDraft(d) {
+  if (!d || typeof d !== "object" || typeof d.summary !== "string") return false;
+  const strings = (o, keys) => o && keys.every((k) => typeof o[k] === "string");
+  return nonEmpty(d.skill_gaps) && d.skill_gaps.every((g) => strings(g, ["skill", "why", "how"])) &&
+    strings(d.project, ["title", "what", "serves_you", "serves_them"]) && nonEmpty(d.project.steps) &&
+    nonEmpty(d.outreach) && d.outreach.every((o) => strings(o, ["who", "why", "how"])) &&
+    nonEmpty(d.questions) && d.questions.every((q) => typeof q === "string") &&
+    nonEmpty(d.weeks) && d.weeks.every((w) => strings(w, ["label", "focus"]) && nonEmpty(w.tasks));
+}
+
+// What the page sends to the Worker: only the mission's work, the person's own skills note,
+// and the company's public evidence. Clipped so a large file cannot run up the bill.
+export function strategyRequest(mission, company, skills = "") {
+  const roles = (mission.roles ?? []).slice(0, 3).map((r) => ({ title: clip(r.title, 120), buyer: clip(r.buyer, 300), problem: clip(r.problem, 300), offer: clip(r.offer, 300) }));
+  const own = Object.fromEntries(Object.entries(mission.own_words ?? {}).map(([k, v]) => [k, clip(v, 400)]).filter(([, v]) => v));
+  const signals = Object.entries(company.signals ?? {}).map(([key, s]) => ({
+    key, status: s.status, value: clip(s.value, 200), summary: clip(s.summary, 600),
+    ...(s.stale_since ? { stale_since: s.stale_since } : {}),
+  }));
+  return {
+    mission: { persona: clip(mission.persona, 300), roles, own_words: own, weights: mission.weights ?? {}, dealbreakers: mission.dealbreakers ?? [] },
+    skills: clip(skills, 800),
+    company: { id: company.id, name: clip(company.name, 120), country: company.country, mission: clip(company.mission, 400), signals },
+  };
+}
+
+const WEAK = new Set(["none", "concern", "against"]);
+
+// Offline plan from the evidence alone. No AI, no network.
+export function templatePlan({ mission, company, skills = "", today = new Date() }) {
+  const match = matchCompany(company, mission, today);
+  const work = mission.roles?.[0]?.title || mission.own_words?.work || "the work you want";
+  const problem = mission.roles?.[0]?.problem || mission.own_words?.problem || "a problem you care about";
+  const important = match.rows.filter((r) => r.weight >= 2);
+  const toCheck = important.filter((r) => WEAK.has(r.fit) || r.signal?.status !== "verified" || r.signal?.stale_since).slice(0, 4);
+  const careers = company.website ? `${company.website.replace(/\/$/, "")}` : `${company.name}'s website`;
+  const questions = toCheck.length
+    ? toCheck.map((r) => `${r.label}: ${r.fit === "none" ? "Nobody has checked this. What is the real answer?" : `the registry says "${r.reason}". Is that still true, and how does it affect your team?`}`)
+    : ["Which decisions does the board make that affect your team's work?", "When did the company last cut costs, and how did it decide?"];
+  const draft = {
+    summary: `${company.name} scores ${match.score > 0 ? "+" : ""}${match.score} against your mission, with evidence for ${match.evidence} of 12 signals. ` +
+      (toCheck.length ? `Check ${toCheck.map((r) => r.label.toLowerCase()).join(", ")} before you commit.` : "The signals that matter most to you have verified evidence."),
+    skill_gaps: [
+      { skill: "Fit with the open roles", why: `${company.name}'s job posts name the skills it hires for.`, how: `Read three current posts on ${careers}, list each skill you lack, and pick the one that shows up most.` },
+      { skill: "Knowledge of the company's customers", why: "Interviews reward people who already understand the customer's problem.", how: "Read the company's last annual report or impact report, and write one page on its customers' biggest problem." },
+    ],
+    project: {
+      title: `A small tool for ${problem}`.slice(0, 80),
+      what: `Build something small and public that applies ${work} to a problem ${company.name}'s customers have. Keep it to one weekend a week for six weeks.`,
+      serves_you: `It is practice at ${work}, the work your mission names.`,
+      serves_them: `It shows ${company.name} you understand its customers before you ask for anything.`,
+      steps: [
+        "Pick one customer problem from the company's own reports or reviews.",
+        "Sketch the smallest thing that helps, and write down how you will know it works.",
+        "Build it in the open, with a short weekly note on what you learned.",
+        "Show it to two people who have that problem and fix what they point out.",
+        "Write a one-page case study with a link and a screenshot.",
+      ],
+    },
+    outreach: [
+      { who: `People who do ${work} at ${company.name}`, why: "They know what the job is like and which skills matter.", how: "Find them on LinkedIn or the company blog, and ask one specific question about their work." },
+      { who: "Former employees", why: "They can speak freely about how the company treats staff in hard years.", how: "Search LinkedIn for past titles at the company and ask for 15 minutes." },
+      { who: "The hiring manager for the role you want", why: "They decide, and a project that fits their customers stands out.", how: "Send the case study with two sentences on why you built it." },
+    ],
+    questions,
+    weeks: [
+      { label: "Weeks 1-2", focus: "Check the evidence", tasks: [
+        ...toCheck.slice(0, 2).map((r) => `Read the sources for ${r.label.toLowerCase()} and note anything that changed.`),
+        `Read the company's mission and its last annual or impact report.`,
+      ].slice(0, 4) },
+      { label: "Weeks 3-4", focus: "Find the gap", tasks: ["Read three open job posts and list the skills you lack.", "Have two conversations with people who work there now or did before."] },
+      { label: "Weeks 5-6", focus: "Start the project", tasks: ["Pick the customer problem and sketch the smallest useful version.", "Start one course or book for your biggest skill gap."] },
+      { label: "Weeks 7-8", focus: "Build in the open", tasks: ["Finish a first version and show it to two people with the problem.", "Post a short note on what you learned."] },
+      { label: "Weeks 9-10", focus: "Reach out", tasks: ["Write the one-page case study.", "Send it to the people on your outreach list, one at a time."] },
+      { label: "Weeks 11-12", focus: "Apply", tasks: ["Apply to the best-fit role with the case study linked.", "Ask your questions about governance in every interview."] },
+    ],
+  };
+  return { format: PLAN_FORMAT, created: today.toISOString().slice(0, 10), company: { id: company.id, name: company.name }, score: match.score, skills: clip(skills, 800), source: "template", draft };
+}
+
+export function planToMarkdown(plan) {
+  const d = plan.draft;
+  const out = [`# 90-day plan: ${plan.company.name}`, "", `Made ${plan.created} with Lodelock (${plan.source === "ai" ? "drafted with Claude, check it before you act" : "template"}).`, "", d.summary, ""];
+  out.push("## Skill gaps", "", ...d.skill_gaps.map((g) => `- **${g.skill}.** ${g.why} ${g.how}`), "");
+  out.push(`## Portfolio project: ${d.project.title}`, "", d.project.what, "", `- For you: ${d.project.serves_you}`, `- For them: ${d.project.serves_them}`, "", ...d.project.steps.map((s, i) => `${i + 1}. ${s}`), "");
+  out.push("## Outreach", "", ...d.outreach.map((o) => `- **${o.who}.** ${o.why} ${o.how}`), "");
+  out.push("## Questions to ask", "", ...d.questions.map((q) => `- ${q}`), "");
+  out.push("## Week by week", "");
+  for (const w of d.weeks) out.push(`### ${w.label}: ${w.focus}`, "", ...w.tasks.map((t) => `- [ ] ${t}`), "");
+  return out.join("\n");
+}

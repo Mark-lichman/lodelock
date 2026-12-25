@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lodelock: companies that fit your mission</title>
+<meta name="description" content="Companies ranked by how well their governance fits your mission, with the evidence for every signal.">
+<style>
+  :root {
+    --bg: #f6f7f9; --surface: #ffffff; --ink: #16202e; --muted: #4f5b6b; --line: rgba(22, 32, 46, .14);
+    --accent: #2a4fb0; --on-accent: #ffffff; --pick: #e8eefc; --warn: #8a4b00;
+    --fit: #1f6b4a; --fit-bg: #e3f3ea; --part-bg: #eef1f8; --bad: #9b2c1f; --bad-bg: #fbe9e5; --none-bg: #f1f2f4;
+    --radius: 14px; --font: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 var(--font); }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 28px; }
+  .brand { font-weight: 700; letter-spacing: .02em; color: inherit; text-decoration: none; }
+  h1 { font-size: 28px; line-height: 1.25; margin: 0 0 12px; }
+  h1:focus { outline: none; }
+  h2 { font-size: 21px; margin: 32px 0 12px; }
+  p { margin: 0 0 14px; }
+  .muted { color: var(--muted); }
+  .small { font-size: 14px; }
+  .btn { font: inherit; font-weight: 600; border-radius: 999px; padding: 11px 20px; cursor: pointer; border: 1.5px solid var(--accent); background: var(--accent); color: var(--on-accent); text-decoration: none; display: inline-block; }
+  .btn.ghost { background: transparent; color: var(--accent); }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0; }
+  ol.list { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+  .co { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+  .co-head { display: flex; gap: 14px; align-items: baseline; }
+  .rank { font-weight: 700; color: var(--muted); min-width: 1.6em; }
+  .co-name { font-size: 19px; font-weight: 700; margin: 0; }
+  .score { margin-left: auto; font-weight: 700; white-space: nowrap; }
+  .meta { font-size: 14px; color: var(--muted); margin: 2px 0 8px; }
+  .hl { list-style: none; padding: 0; margin: 6px 0 0; font-size: 15px; }
+  .hl li { margin: 2px 0; }
+  .hl .g::before { content: "+ "; color: var(--fit); font-weight: 700; }
+  .hl .b::before { content: "\2212 "; color: var(--bad); font-weight: 700; }
+  .hl .x::before { content: "\00d7 "; color: var(--bad); font-weight: 700; }
+  details { margin-top: 10px; }
+  summary { cursor: pointer; color: var(--accent); font-weight: 600; }
+  summary:focus-visible, .btn:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .sig { border-top: 1px solid var(--line); padding: 12px 0 4px; }
+  .sig-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; }
+  .sig-name { font-weight: 600; }
+  .w { font-size: 13px; color: var(--muted); }
+  .badge { font-size: 13px; font-weight: 600; border-radius: 999px; padding: 1px 10px; }
+  .b-meets { background: var(--fit-bg); color: var(--fit); }
+  .b-partial, .b-neutral { background: var(--part-bg); color: var(--ink); }
+  .b-concern, .b-against { background: var(--bad-bg); color: var(--bad); }
+  .b-none { background: var(--none-bg); color: var(--muted); }
+  .status { font-size: 13px; color: var(--muted); }
+  .sig p { margin: 4px 0; font-size: 15px; }
+  .src { margin: 4px 0 0; padding-left: 18px; font-size: 14px; }
+  .src li { margin: 2px 0; }
+  .ev { font-size: 14px; margin: 4px 0; padding-left: 18px; }
+  .err { color: var(--warn); }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <header><a class="brand" href="./">Lodelock</a><span class="muted small" id="count"></span></header>
+
+  <section id="nomission" hidden>
+    <h1>First, make your mission</h1>
+    <p>The match needs your answers to the ten mission questions.</p>
+    <div class="actions">
+      <a class="btn" href="./">Make my mission</a>
+      <button class="btn ghost" type="button" id="openFile">Open a mission file</button>
+      <input type="file" id="fileInput" accept="application/json,.json" hidden>
+    </div>
+    <p class="err" id="fileErr" hidden></p>
+  </section>
+
+  <section id="results" hidden>
+    <h1 tabindex="-1">Companies that fit your mission</h1>
+    <p class="muted">Each company scores from -100 to 100 against your answers. Signals that matter more to you count more. A signal nobody could check scores zero, so a company that publishes less ranks lower. Open a company to see the evidence behind every signal.</p>
+    <div class="actions">
+      <a class="btn ghost" href="./">Change my answers</a>
+    </div>
+    <ol class="list" id="ranked"></ol>
+    <div id="outBox" hidden>
+      <h2>Ruled out by your dealbreakers</h2>
+      <ol class="list" id="ruledOut"></ol>
+    </div>
+    <p class="muted small" style="margin-top:28px">The registry is public and every claim cites its source. "Claimed" evidence counts half, because only secondary sources back it. Found an error? Open an issue at <a href="https://github.com/Mark-lichman/lodelock">github.com/Mark-lichman/lodelock</a>.</p>
+  </section>
+
+  <p class="err" id="loadErr" hidden></p>
+</main>
+
+<script type="module">
+import { matchAll, highlights, FIT_LABELS, DEALBREAKER_LABELS } from "./match.js";
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const WEIGHT = ["ignored", "noted", "matters", "matters a lot"];
+const parse = (s) => { try { return JSON.parse(s); } catch { return null; } };
+const isMission = (m) => m && m.format === "lodelock-mission/1" && m.weights;
+
+let registry = null;
+
+async function start() {
+  try {
+    const r = await fetch("./registry.json");
+    if (!r.ok) throw new Error(r.status);
+    registry = await r.json();
+  } catch {
+    $("loadErr").textContent = "Could not load the company registry. Reload the page to try again.";
+    $("loadErr").hidden = false;
+    return;
+  }
+  let mission = null;
+  try { mission = parse(localStorage.getItem("lodelock_mission")); } catch {}
+  if (isMission(mission)) render(mission); else $("nomission").hidden = false;
+}
+
+$("openFile").onclick = () => $("fileInput").click();
+$("fileInput").onchange = async (e) => {
+  const file = e.target.files[0]; e.target.value = "";
+  if (!file) return;
+  const m = parse(await file.text());
+  if (!isMission(m)) { $("fileErr").textContent = "That file is not a Lodelock mission file."; $("fileErr").hidden = false; return; }
+  try { localStorage.setItem("lodelock_mission", JSON.stringify(m)); } catch {}
+  $("nomission").hidden = true;
+  render(m);
+};
+
+function sourceList(sources) {
+  if (!sources?.length) return "";
+  return `<ul class="src">${sources.map((s) => `<li><a href="${esc(s.url)}" rel="noopener" target="_blank">${esc(s.title)}</a>, ${esc(s.publisher)}${s.published ? `, ${esc(s.published)}` : ""} <span class="status">(${esc(s.kind)})</span>${s.quote ? `<br><q>${esc(s.quote)}</q>` : ""}</li>`).join("")}</ul>`;
+}
+
+function rowHtml(r) {
+  const s = r.signal;
+  const events = r.key === "layoffs" && s?.events?.length
+    ? `<ul class="ev">${s.events.map((e) => `<li>${esc(e.date)}${e.entity ? ` (at ${esc(e.entity)}, not scored)` : ""}: ${e.count != null ? `${e.count} people` : "count not known"}${typeof e.share === "number" ? `, ${Math.round(e.share * 1000) / 10}% of staff` : ""} <span class="status">(${esc(e.status)})</span>${sourceList(e.sources)}</li>`).join("")}</ul>` : "";
+  return `<div class="sig">
+    <div class="sig-head"><span class="sig-name">${esc(r.label)}</span><span class="badge b-${r.fit}">${FIT_LABELS[r.fit]}</span><span class="w">${WEIGHT[r.weight]} to you</span>${s ? `<span class="status">${esc(s.status)}${s.stale_since ? `, stale since ${esc(s.stale_since)}` : ""}</span>` : ""}</div>
+    <p>${esc(r.reason)}</p>
+    ${s?.summary ? `<p class="muted">${esc(s.summary)}</p>` : ""}
+    ${events}${sourceList(s?.sources)}
+  </div>`;
+}
+
+function card(m, i, out) {
+  const { good, bad } = highlights(m);
+  const lines = out
+    ? m.dealbreakers.map((d) => `<li class="x">${esc(DEALBREAKER_LABELS[d.id])}: ${esc(d.reason)}</li>`).join("")
+    : good.map((r) => `<li class="g">${esc(r.reason)}</li>`).join("") + bad.map((r) => `<li class="b">${esc(r.reason)}</li>`).join("");
+  return `<li class="co">
+    <div class="co-head"><span class="rank">${out ? "" : i + 1}</span><p class="co-name">${esc(m.name)}</p><span class="score" title="Fit score, -100 to 100">${m.score > 0 ? "+" : ""}${m.score}</span></div>
+    <p class="meta">${esc(m.country)} · evidence for ${m.evidence} of 12 signals · reviewed ${esc(m.last_reviewed)}${m.in_incorruptible ? " · named in <i>Incorruptible</i>" : ""}</p>
+    ${lines ? `<ul class="hl">${lines}</ul>` : ""}
+    <details><summary>See the evidence</summary>${m.rows.map(rowHtml).join("")}</details>
+    ${out ? "" : `<p style="margin:12px 0 0"><a href="plan.html?company=${encodeURIComponent(m.id)}">Make a 90-day plan</a></p>`}
+  </li>`;
+}
+
+function render(mission) {
+  const { ranked, ruledOut } = matchAll(mission, registry);
+  $("ranked").innerHTML = ranked.map((m, i) => card(m, i, false)).join("");
+  $("ruledOut").innerHTML = ruledOut.map((m, i) => card(m, i, true)).join("");
+  $("outBox").hidden = !ruledOut.length;
+  $("count").textContent = `${ranked.length} ranked${ruledOut.length ? `, ${ruledOut.length} ruled out` : ""}`;
+  $("results").hidden = false;
+  $("results").querySelector("h1").focus({ preventScroll: true });
+}
+
+start();
+</script>
+</body>
+</html>
