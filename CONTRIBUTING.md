@@ -1,34 +1,55 @@
-# Contributing
+# Contributing to Lodelock
 
-Thank you for helping. The registry is only as good as its sources.
+Thank you for helping. The registry is only as good as its sources, so most help is research.
 
-## Add or update a company
+## Ways to help
 
-1. Read [docs/signals.md](docs/signals.md).
-2. Copy [registry/devoted-health.yaml](registry/devoted-health.yaml) to `registry/<company-id>.yaml`. The id is lowercase words joined by hyphens.
-3. Fill in the signals you can source. Leave out the ones nobody has checked.
-4. Run the checks:
+| Task | Start here |
+|---|---|
+| Fix a wrong claim | [docs/corrections.md](docs/corrections.md) |
+| Answer an open question | Search the registry for `open_questions` and pick one |
+| Add a company | The "Add a company" issue form, then a pull request |
+| Add a WARN state | `SOURCES` in `scripts/update/warn.mjs` |
+| Improve the pages | `web/`, then run `npm run serve` |
 
-   ```
-   npm ci
-   npm run validate
-   npm test
-   ```
+Issues labeled `good first issue` are small and have a clear source to read.
 
-5. Open a pull request. CI runs the same checks.
+## Set up
 
-## Evidence rules
+You need Node 20 or later.
 
-- Every claim cites a source with a URL, a title, a publisher, an access date and a kind.
-- `verified` needs a primary or company source that you read in full.
-- If you searched and found nothing, use `unknown` and list where you looked.
-- Quote the exact supporting words when you can.
-- Use neutral words. Report what a record says, never a judgment.
+```sh
+npm ci
+npm test
+npm run serve
+```
 
-## Corrections
+Then open http://localhost:5190/?demo=sit to see the tool with a sample mission.
 
-If a company file is wrong, open an issue with the signal, what it says and a source that shows the fix. Companies can request corrections the same way. We fix sourced errors fast.
+## Edit a company file
+
+Each company is one YAML file in `registry/`. The [signal guide](docs/signals.md) explains each signal, its tags and its sources. To add a company, copy [registry/devoted-health.yaml](registry/devoted-health.yaml) to `registry/<company-id>.yaml`. The id is lowercase words joined by hyphens. Leave out the signals nobody has checked.
+
+1. Read the source yourself, in full. Do not copy a claim from a summary you have not checked.
+2. Add the source with `url`, `title`, `publisher`, `accessed` and `kind`. Add `quote` with the exact words when you can.
+3. Set `status`:
+   - `verified` only if you read a primary or company source that says it
+   - `claimed` if only secondary sources say it
+   - `unknown` if you looked and found nothing, with `searched` listing where you looked
+4. Set `last_reviewed` to today.
+5. Run `npm run validate`, `npm run build` and `npm test`.
+
+## Pull requests
+
+- Change one company, or one kind of fix, per pull request.
+- Say which sources you read in the description.
+- CI must pass. It checks every file against the schema and the source rules.
+- A maintainer reviews within 7 days. Registry changes need one approval.
+
+## Neutral words
+
+Write what a source says, not what you think of it. "CMS fined the company $18,668 for overcharges in 2022" is right. "The company cheats members" is not.
 
 ## Licenses
 
-By contributing you agree that your code is MIT licensed and your registry data is CC BY 4.0 licensed.
+Code you contribute is under [MIT](LICENSE). Registry data you contribute is under [CC BY 4.0](LICENSE-DATA).

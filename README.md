@@ -12,9 +12,32 @@ Lodelock has three steps:
 
 The idea draws on Eric Ries's book *Incorruptible*. Lodelock also runs at jointlc.org/lodelock/ as a tool of [The Learning Collective](https://jointlc.org).
 
-## Status
+## Use it
 
-Phase 0: the registry schema, the [signal guide](docs/signals.md), the [seed list](docs/seed-list.md) and a [trial run on Devoted Health](docs/trials/devoted-health.md). Phase 2 adds the mission step in `web/`, which writes a [mission file](docs/mission-file.md). Phase 3 adds the [match](docs/match.md), a ranked list with the evidence behind every rank. Phase 4 adds a [weekly evidence update](docs/automation.md). Phase 5 adds a [90-day plan](docs/strategy.md) for each company. See [docs/plan.md](docs/plan.md) for the full plan.
+- **Online:** [jointlc.org/lodelock/](https://jointlc.org/lodelock/), in The Learning Collective's look, with AI plan drafts.
+- **On your machine:** `npm ci`, then `npm run serve`, then open http://localhost:5190/. Add `?demo=sit` for a sample mission.
+
+Your answers stay in your browser. Only the optional AI plan draft sends anything, and Lodelock stores none of it.
+
+## How it works
+
+| Part | Docs |
+|---|---|
+| The registry: 30 companies, every claim cited | [signals.md](docs/signals.md), [seed-list.md](docs/seed-list.md) |
+| The mission file | [mission-file.md](docs/mission-file.md) |
+| The match and its score | [match.md](docs/match.md) |
+| The weekly evidence update | [automation.md](docs/automation.md) |
+| The 90-day plan and the Worker | [strategy.md](docs/strategy.md) |
+
+The full plan is in [docs/plan.md](docs/plan.md). Changes are in [CHANGELOG.md](CHANGELOG.md).
+
+## Found a mistake?
+
+Open a "Correct a claim" issue. [docs/corrections.md](docs/corrections.md) explains what happens next, and companies can use it too.
+
+## Help out
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md). Issues labeled `good first issue` are small and come with a source to read.
 
 ## Licenses
 

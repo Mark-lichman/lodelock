@@ -1,0 +1,33 @@
+name: Add a company
+description: Suggest a company whose governance may protect its mission.
+title: "Add: <company>"
+labels: [add-company]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Website
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs
+      description: Which governance signal makes it interesting? A foundation owner, an employee trust, a benefit charter, a no-layoff record?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links that show the signal. Filings and charters are best.
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Can you help?
+      options:
+        - label: I can write the company file myself.

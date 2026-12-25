@@ -1,0 +1,59 @@
+name: Correct a claim
+description: A claim about a company is wrong, out of date or missing a source.
+title: "Correction: <company>, <signal>"
+labels: [correction]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company
+      description: The company's name or its file name in registry/.
+    validations:
+      required: true
+  - type: dropdown
+    id: signal
+    attributes:
+      label: Signal
+      options:
+        - legal_purpose
+        - b_corp
+        - ownership
+        - mission_guardian
+        - founder_control
+        - governance_fortress
+        - mission_drive
+        - market_pressure
+        - layoffs
+        - capital_allocation
+        - customer_outcomes
+        - director_oath
+        - Other or not sure
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong
+      description: Quote the claim, then say what it should say.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A link to a filing, charter, regulator record or the company's own page. Quote the words that matter.
+    validations:
+      required: true
+  - type: dropdown
+    id: relation
+    attributes:
+      label: Your relation to the company
+      description: This does not change how we review the request. It helps us read the source in context.
+      options:
+        - None
+        - I work there or used to
+        - I speak for the company
+        - Other
+  - type: markdown
+    attributes:
+      value: "Please do not post personal data. See [docs/corrections.md](https://github.com/Mark-lichman/lodelock/blob/main/docs/corrections.md) for what happens next."
