@@ -51,7 +51,7 @@ The signal names follow *Incorruptible* where the book names a signal. The first
 | 3. Match | Ranked company list with the evidence for each signal | Each rank shows its evidence |
 | 4. Evidence automation | EDGAR, B Lab and WARN fetchers, stale checks ([docs/automation.md](automation.md)) | A weekly CI job opens update pull requests |
 | 5. Strategy | Skill gaps, portfolio project ideas and outreach plan per company ([docs/strategy.md](strategy.md)) | A user finishes with a 90-day plan |
-| 6. Launch | Live at jointlc.org/lodelock/, correction process, docs | An outside pull request merges |
+| 6. Launch | Live at jointlc.org/lodelock/, correction process ([docs/corrections.md](corrections.md)), docs | An outside pull request merges |
 
 ## Risks
 
