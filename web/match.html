@@ -155,6 +155,7 @@ function card(m, i, out) {
     <p class="meta">${esc(m.country)} · evidence for ${m.evidence} of 12 signals · reviewed ${esc(m.last_reviewed)}${m.in_incorruptible ? " · named in <i>Incorruptible</i>" : ""}</p>
     ${lines ? `<ul class="hl">${lines}</ul>` : ""}
     <details><summary>See the evidence</summary>${m.rows.map(rowHtml).join("")}</details>
+    ${out ? "" : `<p style="margin:12px 0 0"><a href="plan.html?company=${encodeURIComponent(m.id)}">Make a 90-day plan</a></p>`}
   </li>`;
 }
 

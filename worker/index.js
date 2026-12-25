@@ -1,0 +1,35 @@
+// Lodelock Worker: serves web/ and POST /api/lodelock/strategy.
+// The mission is sent to Claude and never stored or logged.
+// jointlc.org can mount handle() inside its own Worker instead of deploying this one.
+import Anthropic from "@anthropic-ai/sdk";
+import { strategy } from "./strategy.js";
+
+const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { "Content-Type": "application/json" } });
+
+export async function handle(req, env) {
+  const url = new URL(req.url);
+  if (url.pathname !== "/api/lodelock/strategy") return null;
+  if (req.method !== "POST") return json({ error: "Use POST." }, 405);
+
+  // Same origin only, so other sites cannot spend the API key.
+  let originHost = "";
+  try { originHost = new URL(req.headers.get("Origin") || "").host; } catch {}
+  if (originHost !== url.host) return json({ error: "Not allowed." }, 403);
+
+  const ip = req.headers.get("CF-Connecting-IP") || "local";
+  if (env.STRATEGY_LIMIT && !(await env.STRATEGY_LIMIT.limit({ key: ip })).success) {
+    return json({ error: "Too many tries in a row. Wait a minute and try again." }, 429);
+  }
+  if (Number(req.headers.get("Content-Length") || 0) > 64_000) return json({ error: "Request too large." }, 413);
+
+  let body;
+  try { body = await req.json(); } catch { return json({ error: "Bad request." }, 400); }
+  const { status, data } = await strategy(new Anthropic({ apiKey: env.ANTHROPIC_API_KEY }), body);
+  return json(data, status);
+}
+
+export default {
+  async fetch(req, env) {
+    return (await handle(req, env)) ?? env.ASSETS.fetch(req);
+  },
+};
