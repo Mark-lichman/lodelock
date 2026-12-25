@@ -13,6 +13,8 @@ mission_statement:
       accessed: 2026-12-24
       kind: company
       quote: Our mission at Publix is to be the premier quality food retailer in the world.
+identifiers:
+  sec_cik: "81061"
 last_reviewed: 2026-12-24
 signals:
   legal_purpose:

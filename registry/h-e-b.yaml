@@ -30,6 +30,8 @@ in_incorruptible:
       accessed: 2026-12-24
       kind: secondary
       quote: During the eggflation episode — when egg prices spiked sharply across the US — H-E-B simply refused to raise its prices.
+identifiers:
+  warn_names: ["H-E-B", "HEB Grocery"]
 last_reviewed: 2026-12-24
 signals:
   legal_purpose:

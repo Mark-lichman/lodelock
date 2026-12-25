@@ -6,6 +6,9 @@ headquarters: New York, NY
 founded: 2015
 founders: [Daniel Schreiber, Shai Wininger]
 website: https://www.lemonade.com
+identifiers:
+  sec_cik: "1691421"
+  b_lab_slug: "lemonade-inc"
 last_reviewed: 2026-12-24
 signals:
   legal_purpose:

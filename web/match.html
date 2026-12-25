@@ -138,7 +138,7 @@ function rowHtml(r) {
   const events = r.key === "layoffs" && s?.events?.length
     ? `<ul class="ev">${s.events.map((e) => `<li>${esc(e.date)}${e.entity ? ` (at ${esc(e.entity)}, not scored)` : ""}: ${e.count != null ? `${e.count} people` : "count not known"}${typeof e.share === "number" ? `, ${Math.round(e.share * 1000) / 10}% of staff` : ""} <span class="status">(${esc(e.status)})</span>${sourceList(e.sources)}</li>`).join("")}</ul>` : "";
   return `<div class="sig">
-    <div class="sig-head"><span class="sig-name">${esc(r.label)}</span><span class="badge b-${r.fit}">${FIT_LABELS[r.fit]}</span><span class="w">${WEIGHT[r.weight]} to you</span>${s ? `<span class="status">${esc(s.status)}</span>` : ""}</div>
+    <div class="sig-head"><span class="sig-name">${esc(r.label)}</span><span class="badge b-${r.fit}">${FIT_LABELS[r.fit]}</span><span class="w">${WEIGHT[r.weight]} to you</span>${s ? `<span class="status">${esc(s.status)}${s.stale_since ? `, stale since ${esc(s.stale_since)}` : ""}</span>` : ""}</div>
     <p>${esc(r.reason)}</p>
     ${s?.summary ? `<p class="muted">${esc(s.summary)}</p>` : ""}
     ${events}${sourceList(s?.sources)}

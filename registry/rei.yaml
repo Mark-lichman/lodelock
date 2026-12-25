@@ -25,6 +25,8 @@ in_incorruptible:
       accessed: 2026-12-24
       kind: secondary
       quote: REI.
+identifiers:
+  warn_names: ["Recreational Equipment"]
 last_reviewed: 2026-12-24
 signals:
   legal_purpose:

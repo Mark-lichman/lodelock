@@ -86,6 +86,31 @@
         }
       }
     },
+    "identifiers": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "IDs the weekly update uses to look the company up. See docs/automation.md.",
+      "properties": {
+        "sec_cik": {
+          "type": "string",
+          "pattern": "^[0-9]{1,10}$",
+          "description": "SEC Central Index Key. For a subsidiary, the parent that files."
+        },
+        "b_lab_slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$",
+          "description": "The last part of the company page URL in the B Lab directory."
+        },
+        "warn_names": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 3
+          },
+          "description": "Names to look for in WARN notices. Defaults to the company name. An empty list turns the WARN check off."
+        }
+      }
+    },
     "last_reviewed": {
       "type": "string",
       "format": "date"
@@ -441,6 +466,11 @@
             "type": "string"
           },
           "description": "Controlled words the matcher reads. The allowed words for each signal are listed in docs/signals.md. Leave tags out when status is unknown."
+        },
+        "stale_since": {
+          "type": "string",
+          "format": "date",
+          "description": "Set by the weekly update when the newest source is over a year old. Recheck the signal, update accessed, and the next update removes it."
         }
       },
       "allOf": [
@@ -567,6 +597,11 @@
         "sources": {
           "$ref": "#/$defs/sources",
           "description": "Sources for the signal as a whole, such as a company's own no-layoff statement. Required when there are no events and status is not unknown."
+        },
+        "stale_since": {
+          "type": "string",
+          "format": "date",
+          "description": "Set by the weekly update when the newest source is over a year old. Recheck the signal, update accessed, and the next update removes it."
         }
       },
       "allOf": [

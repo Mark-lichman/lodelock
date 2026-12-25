@@ -5,6 +5,8 @@ country: US
 headquarters: San Francisco, CA
 founders: [Jeff Lawson]
 website: https://www.twilio.com
+identifiers:
+  sec_cik: "1447669"
 last_reviewed: 2026-12-24
 signals:
   founder_control:

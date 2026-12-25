@@ -18,6 +18,7 @@ export function buildRegistry() {
     for (const [key, s] of Object.entries(c.signals ?? {})) {
       signals[key] = {
         status: s.status,
+        ...(s.stale_since ? { stale_since: s.stale_since } : {}),
         ...(s.value ? { value: s.value } : {}),
         ...(s.tags ? { tags: s.tags } : {}),
         ...(s.summary ? { summary: s.summary } : {}),

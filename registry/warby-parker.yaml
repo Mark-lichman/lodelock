@@ -16,6 +16,9 @@ mission_statement:
       accessed: 2026-12-24
       kind: primary
       quote: our mission to inspire and impact the world with vision, purpose, and style (without charging a premium for it)
+identifiers:
+  sec_cik: "1504776"
+  b_lab_slug: "warby-parker"
 last_reviewed: 2026-12-24
 signals:
   legal_purpose:

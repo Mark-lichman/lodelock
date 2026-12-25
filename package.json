@@ -11,6 +11,7 @@
   "scripts": {
     "validate": "node scripts/validate.mjs",
     "build": "node scripts/build-registry.mjs",
+    "update": "node scripts/update.mjs",
     "test": "node --test test/*.test.mjs",
     "serve": "node scripts/build-registry.mjs && node scripts/serve.mjs"
   },

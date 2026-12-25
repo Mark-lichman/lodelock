@@ -14,6 +14,8 @@ mission_statement:
       accessed: 2026-12-24
       kind: company
       quote: From farms to kitchens, we're on a mission to use the power of baking to restore nature and build a more equitable world.
+identifiers:
+  b_lab_slug: "king-arthur-baking-company"
 last_reviewed: 2026-12-24
 signals:
   legal_purpose:

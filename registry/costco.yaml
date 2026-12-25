@@ -47,6 +47,8 @@ in_incorruptible:
       publisher: Arkaro
       accessed: 2026-12-24
       kind: secondary
+identifiers:
+  sec_cik: "909832"
 last_reviewed: 2026-12-24
 signals:
   legal_purpose:

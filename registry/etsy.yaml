@@ -16,6 +16,8 @@ mission_statement:
       accessed: 2026-12-24
       kind: primary
       quote: Our Mission to Keep Commerce Human
+identifiers:
+  sec_cik: "1370637"
 last_reviewed: 2026-12-24
 signals:
   legal_purpose:

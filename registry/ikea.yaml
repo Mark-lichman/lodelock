@@ -35,6 +35,8 @@ in_incorruptible:
       accessed: 2026-12-24
       kind: secondary
       quote: Hershey, Ikea, and Patagonia are organized this way.
+identifiers:
+  warn_names: ["IKEA"]
 last_reviewed: 2026-12-24
 signals:
   b_corp:

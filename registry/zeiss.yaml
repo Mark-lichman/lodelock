@@ -22,6 +22,8 @@ in_incorruptible:
       accessed: 2026-12-24
       kind: secondary
       quote: Eric also tells the stories of companies like Grundfos, IKEA, Bosch, Zeiss, Rolex, Patagonia, and Anthropic.
+identifiers:
+  warn_names: ["Carl Zeiss", "ZEISS"]
 last_reviewed: 2026-12-24
 signals:
   b_corp:

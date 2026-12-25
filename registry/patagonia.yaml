@@ -51,6 +51,8 @@ in_incorruptible:
       accessed: 2026-12-24
       kind: secondary
       quote: Costco. Patagonia. Hershey. Vanguard. REI. H-E-B.
+identifiers:
+  b_lab_slug: "patagonia-inc"
 last_reviewed: 2026-12-24
 signals:
   legal_purpose:

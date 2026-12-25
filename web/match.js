@@ -127,9 +127,19 @@ export function fitLayoffs(signal, mission, today) {
   return { fit: max != null && max >= BIG_LAYOFF ? "concern" : "neutral", reason, recent };
 }
 
+// A stale signal (newest source over a year old) counts half.
+const STALE_FACTOR = 0.5;
+
 // One row per signal, with the evidence attached.
 export function rowsFor(company, mission, today) {
   return SIGNALS.map((key) => {
+    const row = rowFor(company, mission, today, key);
+    return row.signal?.stale_since ? { ...row, confidence: row.confidence * STALE_FACTOR } : row;
+  });
+}
+
+function rowFor(company, mission, today, key) {
+  {
     const weight = mission.weights?.[key] ?? 1;
     const s = company.signals?.[key];
     const base = { key, label: SIGNAL_LABELS[key], weight, signal: s ?? null };
@@ -141,7 +151,7 @@ export function rowsFor(company, mission, today) {
     }
     if (s.status === "unknown" || !s.tags?.length) return { ...base, fit: "none", reason: `${s.value ?? "Not found"}`, confidence: 0 };
     return { ...base, ...fitTags(key, s.tags, mission), confidence: CONFIDENCE[s.status] ?? 0 };
-  });
+  }
 }
 
 export function dealbreakersFor(company, rows, mission, today) {

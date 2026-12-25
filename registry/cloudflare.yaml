@@ -33,6 +33,8 @@ in_incorruptible:
       accessed: 2026-12-24
       kind: secondary
       quote: which led them to give away SSL encryption for free, ultimately growing their top of funnel by an order of magnitude
+identifiers:
+  sec_cik: "1477333"
 last_reviewed: 2026-12-24
 signals:
   founder_control:
