@@ -6,13 +6,16 @@ import { execFileSync } from "node:child_process";
 import { loadCompanies } from "./update.mjs";
 
 // Questions that point at one public document are the easiest start.
-const EASY = /\b(read|check|order|confirm|find)\b/i;
+const EASY = /\b(read|check|confirm|find)\b/i;
+// Ordering a record or reading a book costs money, so it is not a first issue.
+const PAID = /^order\b|\bbook\b/i;
 
 export function drafts(companies, limit = 8) {
   const all = [];
   for (const { company: c } of companies) {
     for (const [key, s] of Object.entries(c.signals ?? {})) {
       for (const q of s.open_questions ?? []) {
+        if (PAID.test(q)) continue;
         all.push({
           title: `${c.name}: ${q.length > 70 ? `${q.slice(0, 67)}...` : q}`,
           body: [
