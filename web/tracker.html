@@ -61,6 +61,15 @@
     <input type="file" id="fileInput" accept="application/json,.json" hidden>
   </div>
   <p class="err" id="err" hidden></p>
+  <section class="card" id="scoutBox">
+    <h2>Applications from job scout</h2>
+    <p class="small muted" id="scoutLine">None imported. Import job scout's <code>applied.txt</code> or <code>state/applied.csv</code>, and the match page marks the companies you applied to. The file stays in this browser.</p>
+    <div class="actions">
+      <button class="btn ghost" type="button" id="scoutOpen">Import job scout applications</button>
+      <button class="btn ghost" type="button" id="scoutClear" hidden>Remove them</button>
+      <input type="file" id="scoutInput" accept=".txt,.csv,text/plain,text/csv" hidden>
+    </div>
+  </section>
   <p id="empty" hidden>No plans yet. Open a company on the <a href="match.html">match page</a> and choose "Make a plan".</p>
   <div id="rows"></div>
   <p class="small muted">The calendar file has one all-day event per step still to do. Import it again after you push or finish a step: the events keep the same ids, so most calendars update them in place. The applied list uses job scout's <code>state/applied.csv</code> format, so job scout never sends those roles again.</p>
@@ -69,6 +78,7 @@
 <script type="module">
 import { trackerRows, markDone, skip, undo, pushWeek, setNotes, addApplied, appliedCsv, toIcs, trackerFile, readTracker, APPLIED_STATUSES } from "./tracker.js";
 import { KIND_LABELS } from "./attention.js";
+import { APPLIED_KEY, readScoutApplied } from "./applied.js";
 
 const $ = (id) => document.getElementById(id);
 const parse = (s) => { try { return JSON.parse(s); } catch { return null; } };
@@ -162,6 +172,31 @@ $("fileInput").onchange = async (e) => {
   plans = res.plans; persist(); render();
 };
 
+// Job scout's applications: replaced on each import, never merged, so the file stays the source.
+function scoutRender() {
+  const rows = parse(localStorage.getItem(APPLIED_KEY) ?? "null")?.rows ?? [];
+  const companies = new Set(rows.map((r) => r.company.toLowerCase())).size;
+  const meta = parse(localStorage.getItem(APPLIED_KEY) ?? "null");
+  $("scoutLine").textContent = rows.length
+    ? `${rows.length} applications at ${companies} companies, imported ${meta.imported}. Import the file again after job scout adds more.`
+    : "None imported. Import job scout's applied.txt or state/applied.csv, and the match page marks the companies you applied to. The file stays in this browser.";
+  $("scoutClear").hidden = !rows.length;
+}
+$("scoutOpen").onclick = () => $("scoutInput").click();
+$("scoutInput").onchange = async (e) => {
+  const file = e.target.files[0]; e.target.value = "";
+  if (!file) return;
+  const rows = readScoutApplied(await file.text());
+  $("err").hidden = !!rows.length;
+  if (!rows.length) { $("err").textContent = "No applications found. The file needs job scout's applied.txt or applied.csv format."; return; }
+  try { localStorage.setItem(APPLIED_KEY, JSON.stringify({ format: "lodelock-applied/1", imported: today(), rows })); } catch {
+    $("err").textContent = "This browser refused to save the list."; $("err").hidden = false; return;
+  }
+  scoutRender();
+};
+$("scoutClear").onclick = () => { try { localStorage.removeItem(APPLIED_KEY); } catch {} scoutRender(); };
+
+scoutRender();
 render();
 document.querySelector("h1").focus({ preventScroll: true });
 </script>
