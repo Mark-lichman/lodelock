@@ -39,6 +39,24 @@ The hourly cron takes up to `ENRICH_PER_RUN` queued companies. For each one, it 
 LODELOCK_API=https://jointlc.org/api/lodelock/v1/ LODELOCK_MAINTAINER_KEY=... node scripts/free-checks.mjs --dry-run
 ```
 
+## Website check
+
+`scripts/check-websites.mjs` compares each company's saved website with the website its own job board names. Intake guesses a website from the board name, and a guess often lands on another company: `headway.com` is a disk-drive parts maker, not Headway the mental health company. No AI call, so it costs nothing.
+
+| Board | Where the website comes from | Trusted when |
+|---|---|---|
+| Ashby | The board's `publicWebsite` field | Always |
+| Workable | The account's `url` field | Always |
+| Greenhouse, Lever | The first link on the board page that is not a script, image, tracker or social site | The link's domain carries a word from the company id or board name |
+
+- Without `--apply` the script only reports. With `--apply` and a maintainer key, it saves each trusted fix, with the board as the reason.
+- It reads `GET /v1/boards` for the list of boards.
+- Run it before enrichment and before the free checks, because both read the company's own pages.
+
+```
+LODELOCK_API=https://jointlc.org/api/lodelock/v1/ node scripts/check-websites.mjs --only=unreviewed
+```
+
 ## 3. Anyone adds a link
 
 `POST /v1/evidence` takes a link and the exact words from anyone, such as a founder essay or a public post. It waits as a `sub:` row, unreviewed, and counts toward no score. A link on the company's own site counts as the company's words. Any other site counts as press. At most 20 submissions wait per company.

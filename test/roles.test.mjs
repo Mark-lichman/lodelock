@@ -122,3 +122,11 @@ test("posting text comes out plain from each board's format", async () => {
   assert.equal((await fetchPosting("workable", "acme", "ab12cd", fake({ jobs: [{ shortcode: "AB12CD", description: "<p>Workable text</p>" }] }))).text, "Workable text");
   assert.match((await fetchPosting("smartrecruiters", "acme", "7", fake({ jobAd: { sections: { jobDescription: { text: "<p>SR job</p>" }, qualifications: { text: "<p>SR quals</p>" } } } }))).text, /SR job\n\nSR quals/);
 });
+
+test("the boards route lists every board with its company", async () => {
+  const db = await seed();
+  const data = await (await get(db, "boards")).json();
+  assert.ok(data.boards.length >= 1);
+  assert.deepEqual(Object.keys(data.boards[0]).sort(), ["ats", "board", "company_id", "last_ok"]);
+  assert.equal(data.boards[0].company_id, "acme");
+});
