@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lodelock: your profile</title>
+<meta name="description" content="Paste your resume and say what you want. Lodelock reads it in your browser and keeps it there.">
+<style>
+  :root {
+    --bg: #f6f7f9; --surface: #ffffff; --ink: #16202e; --muted: #4f5b6b; --line: rgba(22, 32, 46, .14);
+    --accent: #2a4fb0; --on-accent: #ffffff; --pick: #e8eefc; --warn: #8a4b00; --bad: #9b2c1f;
+    --radius: 14px; --font: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 var(--font); }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 28px; }
+  .brand { font-weight: 700; letter-spacing: .02em; color: inherit; text-decoration: none; }
+  h1 { font-size: 28px; line-height: 1.25; margin: 0 0 12px; }
+  h1:focus { outline: none; }
+  h2 { font-size: 21px; margin: 0 0 6px; }
+  p { margin: 0 0 12px; }
+  .muted { color: var(--muted); }
+  .small { font-size: 14px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; margin: 0 0 18px; }
+  label, .lbl { display: block; font-weight: 600; margin: 14px 0 6px; }
+  .hint { font-weight: 400; color: var(--muted); font-size: 14px; }
+  textarea, input[type=text], input[type=number], input[type=date], select {
+    width: 100%; font: inherit; padding: 9px 12px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink);
+  }
+  textarea { min-height: 80px; resize: vertical; }
+  #resume { min-height: 220px; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 600px) { .row { grid-template-columns: 1fr; } }
+  .checks { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+  .checks label { display: inline-flex; gap: 6px; align-items: center; font-weight: 400; margin: 0; }
+  .btn { font: inherit; font-weight: 600; border-radius: 999px; padding: 10px 18px; cursor: pointer; border: 1.5px solid var(--accent); background: var(--accent); color: var(--on-accent); text-decoration: none; display: inline-block; }
+  .btn.ghost { background: transparent; color: var(--accent); }
+  .btn.small { padding: 5px 12px; font-size: 14px; }
+  .btn[disabled] { opacity: .45; cursor: not-allowed; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 0; }
+  .chips { list-style: none; padding: 0; margin: 8px 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; background: var(--pick); border-radius: 999px; padding: 3px 6px 3px 12px; }
+  .chip input { width: 9em; padding: 2px 6px; border-radius: 6px; font-size: 15px; }
+  .chip select { width: auto; padding: 2px 4px; font-size: 14px; border-radius: 6px; }
+  .chip button { border: 0; background: transparent; font-size: 18px; line-height: 1; cursor: pointer; color: var(--muted); padding: 2px 6px; }
+  .preview { white-space: pre-wrap; background: #f1f2f4; border-radius: 10px; padding: 10px 12px; font-size: 14px; max-height: 260px; overflow: auto; }
+  .removed { color: var(--bad); font-size: 14px; }
+  .err { color: var(--warn); }
+  .errs li { color: var(--warn); }
+  .ok { color: #1f6b4a; }
+  :is(button, a, input, select, textarea):focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  a { color: var(--accent); }
+</style>
+<!-- lodelock:head: a host site such as jointlc.org replaces this line with its fonts and theme.css -->
+</head>
+<body>
+<main>
+  <header><a class="brand" href="./">Lodelock</a><span class="muted small">Step 1 of 3: profile</span></header>
+  <h1 tabindex="-1">Your profile</h1>
+  <p class="muted">Paste your resume and say what work you want. The profile stays in this browser. Nothing leaves it unless you press a button that says so.</p>
+
+  <section class="card" aria-labelledby="h-resume">
+    <h2 id="h-resume">1. Resume</h2>
+    <label for="resume">Paste your resume <span class="hint">or open a .txt or .md file</span></label>
+    <textarea id="resume" placeholder="Staff Software Engineer, Gridline Energy    Mar 2021 – Present&#10;- Moved batch ETL to streaming with Kafka and Spark.&#10;&#10;Senior Software Engineer, CareTrack Health    2017 – 2021&#10;- Built FHIR APIs in Python and PostgreSQL."></textarea>
+    <div class="actions">
+      <button class="btn" type="button" id="readLocal">Read it here</button>
+      <button class="btn ghost" type="button" id="readAi">Read it with AI</button>
+      <button class="btn ghost" type="button" id="openResume">Open a file</button>
+      <input type="file" id="resumeFile" accept=".txt,.md,text/plain,text/markdown" hidden>
+    </div>
+    <p class="small muted" style="margin-top:10px">"Read it here" uses word lists in your browser: free, and nothing is sent. "Read it with AI" sends the resume to Claude, without your name and contact lines, for one AI call. Lodelock stores none of it.</p>
+    <div id="aiBox" hidden>
+      <p class="lbl">This is exactly what the AI read sends</p>
+      <div class="preview" id="aiText"></div>
+      <p class="removed" id="aiRemoved"></p>
+      <div class="actions"><button class="btn" type="button" id="aiSend">Send (one AI call)</button><button class="btn ghost" type="button" id="aiCancel">Cancel</button></div>
+    </div>
+    <p id="readMsg" aria-live="polite"></p>
+    <div class="checks" style="margin-top:6px"><label><input type="checkbox" id="keepResume"> Keep my resume text in this browser</label></div>
+    <p class="small muted" style="margin-top:12px">Coming from verified-job-scout? <button class="btn ghost small" type="button" id="openImport">Import profile.md or a profile file</button><input type="file" id="importFile" accept=".md,.json,text/markdown,application/json" hidden></p>
+  </section>
+
+  <section class="card" aria-labelledby="h-read">
+    <h2 id="h-read">What the read found</h2>
+    <p class="small muted">Fix anything wrong. Every skill is yours to rename, change or remove.</p>
+    <span class="lbl">Skills</span>
+    <ul class="chips" id="skills"></ul>
+    <div class="row"><input type="text" id="newSkill" placeholder="Add a skill" aria-label="Add a skill"><div><button class="btn ghost small" type="button" id="addSkill">Add</button></div></div>
+    <div class="row">
+      <div><label for="years">Years of work</label><input type="number" id="years" min="0" max="60" step="0.5"></div>
+      <div><label for="expDomains">Fields you worked in <span class="hint">comma separated</span></label><input type="text" id="expDomains"></div>
+    </div>
+    <label for="recent">Recent titles <span class="hint">one per line, newest first, at most 5</span></label>
+    <textarea id="recent"></textarea>
+    <label for="summary">Who you are <span class="hint">two or three plain sentences</span></label>
+    <textarea id="summary" maxlength="1500"></textarea>
+  </section>
+
+  <section class="card" aria-labelledby="h-want">
+    <h2 id="h-want">2. What you want</h2>
+    <span class="lbl">How long can you search before you need a new job?</span>
+    <div class="checks" id="months" role="radiogroup" aria-label="Search length"></div>
+    <p class="small muted" style="margin-top:6px">A 1 or 3 month search counts the mission signals that matter less to you for less, and leans on companies hiring now.</p>
+    <label for="start">Search starts</label><input type="date" id="start">
+    <label for="titles">Target titles <span class="hint">one per line, at most 10</span></label>
+    <textarea id="titles"></textarea>
+    <label for="exclude">Titles to leave out <span class="hint">one per line, for example "sales engineer"</span></label>
+    <textarea id="exclude"></textarea>
+    <span class="lbl">Kind of work</span><div class="checks" id="functions"></div>
+    <span class="lbl">Level</span><div class="checks" id="levels"></div>
+    <label for="domains">Fields you want <span class="hint">comma separated</span></label><input type="text" id="domains">
+    <span class="lbl">Company stage</span><div class="checks" id="stages"></div>
+    <div class="row">
+      <div><label for="locations">Places <span class="hint">comma separated</span></label><input type="text" id="locations"></div>
+      <div><label for="remote">Remote</label><select id="remote"><option value="ok">Remote or on site</option><option value="only">Remote only</option><option value="no">On site only</option></select></div>
+    </div>
+    <label for="pay">Pay floor <span class="hint">yearly base in USD, 0 for none</span></label><input type="number" id="pay" min="0" step="1000">
+  </section>
+
+  <section class="card" aria-labelledby="h-rules">
+    <h2 id="h-rules">3. Rules and strengths</h2>
+    <label for="rules">Rules <span class="hint">a role that breaks one is dropped, one per line</span></label>
+    <textarea id="rules" placeholder="No more than 20% travel."></textarea>
+    <label for="strengths">Strengths to lead with <span class="hint">one per line, at most 5</span></label>
+    <textarea id="strengths"></textarea>
+  </section>
+
+  <ul class="errs" id="errs" aria-live="polite"></ul>
+  <div class="actions">
+    <button class="btn" type="button" id="save">Save and continue</button>
+    <button class="btn ghost" type="button" id="download">Download profile</button>
+    <button class="btn ghost" type="button" id="exportScout">Export for job scout</button>
+  </div>
+  <p id="saveMsg" class="small" aria-live="polite"></p>
+</main>
+
+<script type="module">
+import { emptyProfile, localRead, applyRead, aiReadRequest, checkProfile, cleanRead, fromScoutProfileMd, toScoutProfileMd, toScoutConfig, inferWant,
+  SKILL_LEVELS, FUNCTIONS, LEVELS, STAGES, SEARCH_MONTHS } from "./profile.js";
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const lines = (id, max) => $(id).value.split("\n").map((l) => l.trim()).filter(Boolean).slice(0, max);
+const commas = (id, max) => $(id).value.split(",").map((l) => l.trim()).filter(Boolean).slice(0, max);
+const LABELS = { engineering: "Engineering", product: "Product", design: "Design", data: "Data", research: "Research", other: "Other",
+  junior: "Junior", mid: "Mid", senior: "Senior", staff: "Staff or principal", lead: "Lead or manager", director: "Director", exec: "Executive",
+  seed: "Seed", early: "Early", growth: "Growth", late: "Late", public: "Public", nonprofit: "Nonprofit", any: "Any" };
+
+let profile = emptyProfile();
+try { const saved = JSON.parse(localStorage.getItem("lodelock_profile") || "null"); if (saved && !checkProfile(saved).length) profile = saved; } catch {}
+
+function checks(id, values, chosen, type = "checkbox") {
+  $(id).innerHTML = values.map((v) => `<label><input type="${type}" name="${id}" value="${v}" ${chosen.includes(v) ? "checked" : ""}> ${esc(LABELS[v] ?? (v === "1" ? "1 month" : `${v} months`))}</label>`).join("");
+}
+const picked = (id) => [...document.querySelectorAll(`#${id} input:checked`)].map((i) => i.value);
+
+function drawSkills() {
+  $("skills").innerHTML = profile.skills.map((s, i) => `<li class="chip"><input type="text" value="${esc(s.name)}" data-i="${i}" aria-label="Skill name">
+    <select data-i="${i}" aria-label="Level for ${esc(s.name)}">${SKILL_LEVELS.map((l) => `<option ${l === s.level ? "selected" : ""}>${l}</option>`).join("")}</select>
+    <button type="button" data-rm="${i}" aria-label="Remove ${esc(s.name)}">&times;</button></li>`).join("") || `<li class="muted small">No skills yet. Read your resume or add them.</li>`;
+}
+$("skills").addEventListener("input", (e) => {
+  const i = Number(e.target.dataset.i);
+  if (e.target.tagName === "INPUT") profile.skills[i].name = e.target.value.slice(0, 60);
+  if (e.target.tagName === "SELECT") profile.skills[i].level = e.target.value;
+});
+$("skills").addEventListener("click", (e) => { if (e.target.dataset.rm) { profile.skills.splice(Number(e.target.dataset.rm), 1); drawSkills(); } });
+$("addSkill").onclick = () => {
+  const name = $("newSkill").value.trim().slice(0, 60);
+  if (name && profile.skills.length < 60) { profile.skills.push({ name, level: "working" }); $("newSkill").value = ""; drawSkills(); }
+};
+
+function draw() {
+  drawSkills();
+  $("years").value = profile.experience.years;
+  $("expDomains").value = (profile.experience.domains ?? []).join(", ");
+  $("recent").value = profile.experience.recent_titles.join("\n");
+  $("summary").value = profile.summary;
+  checks("months", SEARCH_MONTHS.map(String), [String(profile.search.months)], "radio");
+  $("start").value = profile.search.start;
+  $("titles").value = profile.want.titles.join("\n");
+  $("exclude").value = (profile.want.exclude_titles ?? []).join("\n");
+  checks("functions", FUNCTIONS, profile.want.functions);
+  checks("levels", LEVELS, profile.want.levels);
+  $("domains").value = (profile.want.domains ?? []).join(", ");
+  checks("stages", STAGES, profile.want.stages ?? []);
+  $("locations").value = (profile.want.locations ?? []).join(", ");
+  $("remote").value = profile.want.remote;
+  $("pay").value = profile.want.pay_floor ?? 0;
+  $("rules").value = profile.rules.join("\n");
+  $("strengths").value = profile.strengths.join("\n");
+  if (profile.resume_text) { $("resume").value = profile.resume_text; $("keepResume").checked = true; }
+}
+
+// The form, read back into a profile file.
+function collect() {
+  const titles = lines("titles", 10);
+  let functions = picked("functions");
+  let levels = picked("levels");
+  const inferred = inferWant(titles);
+  if (!functions.length && titles.length) functions = inferred.functions;
+  if (!levels.length && titles.length) levels = inferred.levels;
+  const want = { titles, functions, levels, remote: $("remote").value };
+  const exclude = lines("exclude", 20); if (exclude.length) want.exclude_titles = exclude;
+  const domains = commas("domains", 10); if (domains.length) want.domains = domains;
+  const stages = picked("stages"); if (stages.length) want.stages = stages;
+  const locations = commas("locations", 10); if (locations.length) want.locations = locations;
+  const pay = Number.parseInt($("pay").value, 10); if (pay > 0) want.pay_floor = pay;
+  const expDomains = commas("expDomains", 10);
+  const p = {
+    format: profile.format, created: new Date().toISOString().slice(0, 10), read_by: profile.read_by,
+    summary: $("summary").value.trim().slice(0, 1500),
+    skills: profile.skills.filter((s) => s.name.trim()).map((s) => ({ ...s, name: s.name.trim() })),
+    experience: { years: Math.max(0, Math.min(60, Number($("years").value) || 0)), recent_titles: lines("recent", 5), ...(expDomains.length ? { domains: expDomains } : {}) },
+    search: { months: Number(picked("months")[0] ?? 6), start: $("start").value || new Date().toISOString().slice(0, 10) },
+    want, rules: lines("rules", 15), strengths: lines("strengths", 5),
+  };
+  if ($("keepResume").checked && $("resume").value.trim()) p.resume_text = $("resume").value.slice(0, 40000);
+  return p;
+}
+
+function showErrors(errs) {
+  $("errs").innerHTML = errs.map((e) => `<li>${esc(e.message)}</li>`).join("");
+  return !errs.length;
+}
+
+function save() {
+  profile = collect();
+  if (!showErrors(checkProfile(profile))) return false;
+  try { localStorage.setItem("lodelock_profile", JSON.stringify(profile)); } catch {}
+  return true;
+}
+
+function download(name, text, type) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], { type }));
+  a.download = name;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+$("readLocal").onclick = () => {
+  const text = $("resume").value;
+  if (text.trim().length < 50) { $("readMsg").textContent = "Paste your resume first."; return; }
+  profile = applyRead(collect(), localRead(text), "local");
+  draw();
+  $("readMsg").innerHTML = `<span class="ok">Read in your browser: ${profile.skills.length} skills, ${profile.experience.years} years of work. Fix anything below.</span>`;
+};
+
+$("readAi").onclick = () => {
+  const { resume, removed } = aiReadRequest($("resume").value);
+  if (resume.length < 200) { $("readMsg").textContent = "Paste more of your resume first: the AI read needs a few lines of work history."; return; }
+  $("aiText").textContent = resume;
+  $("aiRemoved").textContent = removed.length ? `Removed first: ${removed.join(" · ")}` : "No name or contact lines found to remove. Check the text above before you send it.";
+  $("aiBox").hidden = false;
+  $("aiSend").focus();
+};
+$("aiCancel").onclick = () => { $("aiBox").hidden = true; };
+$("aiSend").onclick = async () => {
+  $("aiSend").disabled = true;
+  $("readMsg").textContent = "Reading with AI. This takes about 20 seconds.";
+  try {
+    const r = await fetch("/api/lodelock/profile", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ resume: $("aiText").textContent }) });
+    const data = await r.json().catch(() => ({}));
+    const read = r.ok ? cleanRead(data.read) : null;
+    if (!read) throw new Error(data.error || "The AI read did not work. Your profile still works with the local read.");
+    profile = applyRead(collect(), read, "ai");
+    draw();
+    $("aiBox").hidden = true;
+    $("readMsg").innerHTML = `<span class="ok">Read by AI: ${profile.skills.length} skills, ${profile.experience.years} years of work. Fix anything below.</span>`;
+  } catch (e) {
+    $("readMsg").innerHTML = `<span class="err">${esc(e.message.includes("fetch") ? "The AI read did not work. Your profile still works with the local read." : e.message)}</span>`;
+  } finally { $("aiSend").disabled = false; }
+};
+
+$("openResume").onclick = () => $("resumeFile").click();
+$("resumeFile").onchange = async (e) => { const f = e.target.files[0]; e.target.value = ""; if (f) $("resume").value = (await f.text()).slice(0, 40000); };
+
+$("openImport").onclick = () => $("importFile").click();
+$("importFile").onchange = async (e) => {
+  const f = e.target.files[0]; e.target.value = "";
+  if (!f) return;
+  const text = await f.text();
+  let p;
+  if (/\.json$/i.test(f.name) || text.trim().startsWith("{")) {
+    try { p = JSON.parse(text); } catch { showErrors([{ message: "That file is not JSON. Open a profile file or a job scout profile.md." }]); return; }
+    const errs = checkProfile(p);
+    if (errs.length) { showErrors(errs.map((x) => ({ message: `${x.message} (field ${x.path || "file"})` }))); return; }
+  } else p = fromScoutProfileMd(text);
+  profile = p;
+  draw();
+  showErrors([]);
+  $("readMsg").innerHTML = `<span class="ok">Imported ${esc(f.name)}. Check each part below.</span>`;
+};
+
+$("save").onclick = () => { if (save()) location.href = "./"; };
+$("download").onclick = () => { if (save()) download("lodelock-profile.json", JSON.stringify(profile, null, 2) + "\n", "application/json"); };
+$("exportScout").onclick = () => {
+  if (!save()) return;
+  download("profile.md", toScoutProfileMd(profile), "text/markdown");
+  setTimeout(() => download("config-lodelock.toml", toScoutConfig(profile), "text/plain"), 300);
+  $("saveMsg").textContent = "Downloaded profile.md and config-lodelock.toml. Copy the config parts into your job scout config.toml.";
+};
+
+draw();
+$("readMsg").textContent = "";
+</script>
+</body>
+</html>
