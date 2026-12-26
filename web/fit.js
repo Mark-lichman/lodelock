@@ -66,8 +66,19 @@ export function yearAgo(today = new Date()) {
 export const SEARCH_FACTOR = { 1: 0.5, 3: 0.75, 6: 1, 12: 1 };
 export const searchFactor = (months) => SEARCH_FACTOR[months] ?? 1;
 // What the fit page does by default for each search length.
+// The page looks for target companies, with or without an open role, so no length hides companies by default.
 export function searchDefaults(months) {
-  return { sort: months <= 3 ? "hiring" : "governance", openOnly: months === 1 };
+  return { sort: months === 1 ? "hiring" : "best", openOnly: false };
+}
+
+// True if the company hires for your work: an open role fits or comes close, or it hired for your kinds of work this year.
+export const needsYou = (h) => !!h && h.fits.length + h.near.length + h.similar > 0;
+
+// Best fit: companies that fit your mission (governance above 0) and hire for your work come first.
+// Inside each group, the higher governance score comes first, then more hiring for your work.
+export function bestFitOrder(a, b) {
+  const both = (m) => (m.score > 0 && needsYou(m.hiring) ? 1 : 0);
+  return both(b) - both(a) || b.score - a.score || (b.hiring?.rank ?? 0) - (a.hiring?.rank ?? 0) || a.name.localeCompare(b.name);
 }
 // How many mission signals a search length counts for less.
 export function loweredCount(mission, months) {

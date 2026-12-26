@@ -33,12 +33,24 @@ A board that does not answer closes nothing. Boards with no public list (Workday
 
 The profile's search length changes the fit page. The person changes it on the fit page too.
 
-| Search length | Mission weights 1 and 2 count | Sort by default | Companies with no fitting open role |
-|---|---|---|---|
-| 1 month | 0.5 | Hiring fit | Hidden ("Open roles that fit only" is on) |
-| 3 months | 0.75 | Hiring fit | Shown, below companies with one |
-| 6 months | 1 | Governance | Shown |
-| 12 months | 1 | Governance | Shown |
+| Search length | Mission weights 1 and 2 count | Sort by default |
+|---|---|---|
+| 1 month | 0.5 | Open roles now |
+| 3 months | 0.75 | Best fit |
+| 6 months | 1 | Best fit |
+| 12 months | 1 | Best fit |
+
+The page finds target companies, with or without an open role. So "Open roles that fit only" is off at every length, and the person turns it on.
+
+## Sort
+
+| Sort | Order |
+|---|---|
+| Best fit: mission and skills | Companies with governance above 0 that hire for your work come first. Then the rest. Inside each group, higher governance comes first, then more hiring for your work. |
+| Governance only | Governance score |
+| Open roles now | Fitting open roles, then roles close to your titles, then similar roles this year |
+
+A company hires for your work if an open role fits or comes close, or if it hired in your kinds of work in the last 12 months. Best fit is an order, not a blended score. A card in the first group says "Best fit: fits your mission and hires for your kinds of work."
 
 If the person has not chosen a length, the page assumes 3 months for the plan and the sort, but counts every weight in full. The lower weights apply only to a length the person chose.
 
