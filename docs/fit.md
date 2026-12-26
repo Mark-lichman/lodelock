@@ -1,0 +1,69 @@
+# Hiring fit
+
+The match page and the company page show two scores side by side: governance (the 0.1 score, from -100 to 100) and hiring fit. There is no blended score. Hiring fit needs a profile from [profile.md](profile.md). Without one, the pages work as before and say "Add a profile".
+
+## Which open roles fit
+
+`web/fit.js` rates each open role against the profile. The rules follow verified-job-scout's filters, in this order:
+
+1. **Title exclude.** A title with a word from your excluded titles does not fit.
+2. **Place.** "Remote only" keeps remote roles. "Remote OK" keeps remote roles and roles in a place you picked. "No remote" keeps roles in a place you picked. With no places picked, every place passes, as in job scout.
+3. **Pay floor.** A role whose top pay is below your floor does not fit. A role with no pay listed passes.
+4. **Title.** A title that matches one of your titles **fits**. A title that misses, for your kind of work at one of your levels, is **close to your titles**.
+
+A role that names one of your skills in its title sorts first.
+
+## Hiring history
+
+The roles table keeps every role the scout saw, with its first and last day on the board. Hiring fit counts the roles seen in the last 12 months in your kinds of work, open or closed. The card says, for example, "2 open roles fit, 5 similar roles this year".
+
+A company with no open role stays on the list, as "No open role now", because the plan is long term. The company page shows the 12-month history as a table of work and level.
+
+## Live roles
+
+Before a page lists a role as open, the Worker reads the company's job board:
+
+- The company page asks for `GET /v1/companies/<id>/roles?open=1&live=1`. The Worker reads each of the company's boards, unless it read the board in the last hour. It closes each role the board no longer lists.
+- The hourly cron reads up to `BOARD_CHECKS_PER_RUN` boards (default 20), oldest check first. This costs no AI call.
+- Reading a posting that the board no longer has also closes the role.
+
+A board that does not answer closes nothing. Boards with no public list (Workday, iCIMS) are never checked, so their roles show the board link only.
+
+## Search length
+
+The profile's search length changes the fit page. The person changes it on the fit page too.
+
+| Search length | Mission weights 1 and 2 count | Sort by default | Companies with no fitting open role |
+|---|---|---|---|
+| 1 month | 0.5 | Hiring fit | Hidden ("Open roles that fit only" is on) |
+| 3 months | 0.75 | Hiring fit | Shown, below companies with one |
+| 6 months | 1 | Governance | Shown |
+| 12 months | 1 | Governance | Shown |
+
+Weight 3 ("matters a lot") and dealbreakers never drop. A banner names how many signals count for less, and each card shows the score at full weights when the two differ.
+
+## Work like yours
+
+If the company's `automation_stance` names a replaced role that matches your work, the card and the company page show a warning. Your work comes from your kinds of work and your titles: engineering matches software engineering and QA testing, design matches design, and a title such as "Technical Writer" matches writing. The warning says whether the company replaces its own staff or sells a product that replaces them. It never changes a score.
+
+## Keyword check
+
+Each open role on the company page has a "Check my resume against this role" button.
+
+1. The page asks for `GET /v1/roles/<id>/posting`. Only the role id is sent. The Worker reads the posting from the company's job board and keeps the text for 6 hours. It stores nothing about the person.
+2. The browser scores the resume against the posting with [`@pranavraut033/ats-checker`](https://github.com/Pranavraut033/ats-checker) 2.0.0 (MIT), pinned in `web/vendor/ats-checker/` and called only through `web/keywords.js`. The resume never leaves the browser.
+3. The page shows the keyword match: the share of the posting's keywords found in the resume, with the matched and missing keywords. Each missing keyword has an "Add to my skills" link.
+4. A second line shows the library's overall score. It also takes points off for missing resume sections and format. Notes about contact lines are left out, because Lodelock removes them on purpose.
+
+The page calls it a keyword match. No ATS (applicant tracking system) publishes how it ranks resumes, so Lodelock never claims to predict one. A posting with too little text shows "No basis for a match".
+
+The resume text comes from the profile if you kept it there. Otherwise the page asks you to paste it, and keeps it only on the page.
+
+## API
+
+| Route | Returns |
+|---|---|
+| `GET /v1/roles?open=1&limit=` | Open roles across companies, up to 5,000, each with its board's `checked_at` |
+| `GET /v1/roles/history?since=YYYY-MM-DD` | Role counts by company, work and level since the date. Defaults to 12 months. |
+| `GET /v1/companies/<id>/roles?open=1&live=1` | One company's roles after a live board read, its 12-month history, and the boards read |
+| `GET /v1/roles/<id>/posting` | The posting text. 410 if the board dropped it, 501 for a board with no posting API, 502 if the board did not answer. |

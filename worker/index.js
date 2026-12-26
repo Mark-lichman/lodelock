@@ -5,6 +5,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { strategy } from "./strategy.js";
 import { readProfile } from "./profile.js";
 import { handleApi, runQueue } from "./api.js";
+import { checkBoards } from "./roles.js";
 
 const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { "Content-Type": "application/json" } });
 
@@ -33,11 +34,17 @@ export async function handle(req, env) {
   return json(data, status);
 }
 
-// The cron trigger in wrangler.jsonc runs the enrichment queue. ENRICH_PER_RUN caps the Claude calls per run.
+// The cron trigger in wrangler.jsonc runs two jobs. The board check reads job boards and closes roles they dropped:
+// it costs no AI call. The enrichment queue runs only with an API key. ENRICH_PER_RUN caps its Claude calls per run.
 export async function scheduled(env) {
-  if (!env.DB || !env.ANTHROPIC_API_KEY) return [];
+  if (!env.DB) return {};
+  const fetchFn = (u, o) => fetch(u, o);
+  const boardLimit = Math.max(0, Math.min(100, Number.parseInt(env.BOARD_CHECKS_PER_RUN ?? "20", 10) || 0));
+  const boards = boardLimit ? await checkBoards(env.DB, { fetchFn, limit: boardLimit }) : [];
+  if (!env.ANTHROPIC_API_KEY) return { boards, enriched: [] };
   const limit = Math.max(0, Math.min(20, Number.parseInt(env.ENRICH_PER_RUN ?? "5", 10) || 0));
-  return runQueue(env.DB, { client: new Anthropic({ apiKey: env.ANTHROPIC_API_KEY }), fetchFn: (u, o) => fetch(u, o), limit });
+  const enriched = limit ? await runQueue(env.DB, { client: new Anthropic({ apiKey: env.ANTHROPIC_API_KEY }), fetchFn, limit }) : [];
+  return { boards, enriched };
 }
 
 export default {

@@ -15,7 +15,8 @@
     { "name": "SUBMIT_LIMIT", "namespace_id": "2003", "simple": { "limit": 5, "period": 60 } },
     { "name": "INTAKE_LIMIT", "namespace_id": "2004", "simple": { "limit": 10, "period": 60 } }
   ],
-  // The enrichment queue runs each hour, at most ENRICH_PER_RUN companies (one Claude call each).
+  // Each hour: the board check reads at most BOARD_CHECKS_PER_RUN job boards (no AI cost), then the enrichment
+  // queue reads at most ENRICH_PER_RUN companies (one Claude call each). Set either to "0" to pause it.
   "triggers": { "crons": ["17 * * * *"] },
-  "vars": { "ENRICH_PER_RUN": "5" }
+  "vars": { "ENRICH_PER_RUN": "5", "BOARD_CHECKS_PER_RUN": "20" }
 }

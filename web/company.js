@@ -3,6 +3,8 @@
 import { matchCompany, cutoffDate, FIT_LABELS, SIGNAL_LABELS } from "./match.js";
 import { buildMission } from "./mission.js";
 import { DEPTH_LABELS, POSITION_LABELS, TAG_LABELS, ROLE_LABELS, FOUNDER_TAGS, positionOf } from "./evidence.js";
+import { companyHiring, hiringLine, workLikeYours, workLikeYoursText } from "./fit.js";
+import { FUNCTIONS, LEVELS } from "./roles.js";
 
 export const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 // Only http and https links become links.
@@ -72,7 +74,9 @@ function placePanel(place, title, data) {
   </div>`;
 }
 
-export function automationSection(company, row, mission) {
+const warnBox = (hits) => (hits?.length ? `<p class="warn-box" role="note"><b>${esc(workLikeYoursText(hits))}</b> This does not change the score.</p>` : "");
+
+export function automationSection(company, row, mission, hits = []) {
   const s = company.signals?.automation_stance;
   const intro = `<p class="small muted">Does the company aim to make people's work easier, or to replace people? This reads what the company says, not what its software really does.</p>`;
   if (!s || s.status === "unknown") {
@@ -80,6 +84,7 @@ export function automationSection(company, row, mission) {
   }
   return `<section id="automation"><h2>People and automation</h2>${intro}
     <div class="co-head">${badge(row.fit, mission)}${statusNote(s)}</div>
+    ${warnBox(hits)}
     <div class="side">${placePanel("product", "Its product, for customers' workers", s.product)}${placePanel("inside", "Inside the company, for its own staff", s.inside)}</div>
     ${s.summary ? `<p class="small">${esc(s.summary)}</p>` : ""}
     ${sourceList(s.sources)}
@@ -126,8 +131,77 @@ export function candidatesSection(candidates) {
   </section>`;
 }
 
+const money = (n) => `$${Math.round(n / 1000)}k`;
+function payText(r) {
+  if (r.pay_min && r.pay_max) return `${money(r.pay_min)} to ${money(r.pay_max)}`;
+  if (r.pay_max || r.pay_min) return money(r.pay_max || r.pay_min);
+  return "";
+}
+
+function roleItem(r, withFit) {
+  const url = safeUrl(r.url);
+  const bits = [r.location, r.remote ? "remote" : "", payText(r), r.first_seen ? `posted ${r.first_seen}` : ""].filter(Boolean).map(esc).join(" · ");
+  const why = withFit && r.fit ? `<br><span class="small muted">${esc(r.fit.why)}${r.fit.skills?.length ? `, names ${esc(r.fit.skills.join(", "))}` : ""}</span>` : "";
+  return `<li class="role" data-role="${esc(r.id)}">
+    ${url ? `<a href="${esc(url)}" rel="noopener" target="_blank">${esc(r.title)}</a>` : esc(r.title)}
+    <span class="small muted">${bits}</span>${why}
+    <div><button type="button" class="btn ghost kw-btn" data-role="${esc(r.id)}">Check my resume against this role</button></div>
+    <div class="kw-out" aria-live="polite"></div>
+  </li>`;
+}
+
+// The 12-month history as a table: one row per function, one column per level, counts in the cells.
+export function historyTable(history) {
+  if (!history?.length) return `<p class="small muted">No roles seen in the last 12 months.</p>`;
+  const fns = FUNCTIONS.filter((f) => history.some((h) => h.function === f));
+  const lvls = LEVELS.filter((l) => history.some((h) => h.level === l));
+  const n = (f, l) => history.filter((h) => h.function === f && h.level === l).reduce((a, h) => a + h.n, 0);
+  return `<table class="hist"><caption class="small muted">Roles seen in the last 12 months, open or closed</caption>
+    <thead><tr><th scope="col">Work</th>${lvls.map((l) => `<th scope="col">${esc(l)}</th>`).join("")}</tr></thead>
+    <tbody>${fns.map((f) => `<tr><th scope="row">${esc(f)}</th>${lvls.map((l) => `<td>${n(f, l) || ""}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+}
+
+// data: { roles, history } from GET /v1/companies/<id>/roles?open=1&live=1, { offline: true }, or null while it loads.
+export function rolesSection(data, profile) {
+  const head = `<section id="roles"><h2>Roles</h2>`;
+  if (!data) return `${head}<p class="small muted">Loading roles from the job boards.</p></section>`;
+  if (data.offline) return `${head}<p class="small muted">Hiring data is offline. Open roles and the roles history come from the Lodelock database, which this server does not reach.</p></section>`;
+  const open = (data.roles ?? []).filter((r) => !r.closed_at);
+  const note = `<p class="small muted">Open roles come from the company's own job board. The Worker reads the board before it lists a role as open. The keyword check runs in your browser: your resume is never sent.</p>`;
+  const resumeBox = `<div class="kw-resume" hidden><label for="kwResume"><b>Your resume text</b> <span class="small muted">(stays in this browser)</span></label><textarea id="kwResume" rows="6"></textarea></div>`;
+  let lists;
+  if (!profile) {
+    lists = `<p class="small"><a href="profile.html">Add a profile</a> to see which roles fit you.</p>
+      ${open.length ? `<ul class="roles">${open.map((r) => roleItem(r, false)).join("")}</ul>` : `<p>No open role now.</p>`}`;
+  } else {
+    const h = companyHiring(open, data.history ?? [], profile);
+    const rest = open.length - h.fits.length - h.near.length;
+    const others = open.filter((r) => !h.fits.some((x) => x.id === r.id) && !h.near.some((x) => x.id === r.id));
+    lists = `<p class="big">${esc(hiringLine(h))}</p>
+      ${h.fits.length ? `<h3>Open roles that fit</h3><ul class="roles">${h.fits.map((r) => roleItem(r, true)).join("")}</ul>` : ""}
+      ${h.near.length ? `<h3>Close to your titles</h3><ul class="roles">${h.near.map((r) => roleItem(r, true)).join("")}</ul>` : ""}
+      ${!open.length ? `<p>No open role now. The plan is long term, so the company stays on your list.</p>` : ""}
+      ${rest ? `<details><summary>Other open roles (${rest})</summary><ul class="roles">${others.map((r) => roleItem(r, false)).join("")}</ul></details>` : ""}`;
+  }
+  return `${head}${note}${resumeBox}${lists}<h3>Hiring in the last 12 months</h3>${historyTable(data.history)}</section>`;
+}
+
+// The keyword check result for one role. r comes from keywordMatch() in web/keywords.js.
+export function keywordHtml(r) {
+  if (!r.basis) return `<p class="small">${esc(r.reason)}</p>`;
+  const chips = (list, add) => list.map((k) => `<li>${esc(k)}${add ? ` <button type="button" class="link add-skill" data-skill="${esc(k)}">Add to my skills</button>` : ""}</li>`).join("");
+  return `<div class="kw">
+    <p><b>Keyword match: ${r.score}%</b> <span class="small">of the posting's keywords are in your resume (${r.matched.length} of ${r.matched.length + r.missing.length}).</span><br><span class="small muted">This is a keyword match, not an ATS score: no ATS publishes how it ranks resumes.</span></p>
+    ${r.matched.length ? `<p class="small"><b>In your resume</b></p><ul class="chips">${chips(r.matched, false)}</ul>` : ""}
+    ${r.missing.length ? `<p class="small"><b>Missing from your resume</b>. Add a keyword only if you have the skill.</p><ul class="chips">${chips(r.missing, true)}</ul>` : ""}
+    <details class="small"><summary>The library's overall score: ${r.overall} of 100</summary><p class="small">It also takes points off for resume sections and format.${r.notes.length ? "" : " It found nothing to take off."} Contact lines are left out, because Lodelock removes them.</p>${r.notes.length ? `<ul>${r.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>` : ""}</details>
+    <p class="small muted">Scored in your browser by ${esc(r.lib.name)} ${esc(r.lib.version)} (${esc(r.lib.license)}).</p>
+  </div>`;
+}
+
 // The whole page body for one company. mission may be null: then the page shows evidence without fits.
-export function companyPage(company, mission, today = new Date(), candidates = []) {
+// extra.roles: the roles data for rolesSection(). extra.profile: the person's saved profile, or null.
+export function companyPage(company, mission, today = new Date(), candidates = [], { roles = null, profile = null } = {}) {
   const m = matchCompany(company, mission ?? buildMission({ today }), today);
   const row = (key) => m.rows.find((r) => r.key === key);
   const site = safeUrl(company.website);
@@ -143,10 +217,10 @@ export function companyPage(company, mission, today = new Date(), candidates = [
     ${company.mission ? `<p class="muted">Stated mission: ${esc(company.mission)}</p>` : ""}
     ${mission ? "" : `<p class="small"><a href="./">Make your mission</a> to see how each signal fits you.</p>`}
     ${layoffSection(company, row("layoffs"), mission, today)}
-    ${automationSection(company, row("automation_stance"), mission)}
+    ${automationSection(company, row("automation_stance"), mission, workLikeYours(company, profile))}
     ${founderSection(company, row("founder_mission"), mission)}
     ${governanceSection(company, m.rows, mission)}
     ${candidatesSection(candidates)}
-    <section id="roles"><h2>Roles</h2><p class="small muted">Open roles arrive with the job scout feed in a later release.</p></section>
+    ${rolesSection(roles, profile)}
     <p class="actions">${mission ? `<a class="btn" href="plan.html?company=${encodeURIComponent(company.id)}">Make a 90-day plan</a>` : ""}<a class="btn ghost" href="match.html">Back to the list</a></p>`;
 }

@@ -13,6 +13,11 @@
 - **Roles history:** each role keeps `first_seen`, `last_seen` and `closed_at`, with a function and a level from its title.
 - **Enrichment queue:** an hourly cron enriches new companies, at most `ENRICH_PER_RUN` (5) a run. Companies with no evidence yet stay off the match page.
 - **Profile:** `web/profile.html` reads a pasted resume in the browser with word lists, or with Claude after it shows the exact text it sends, with no name or contact lines. It exports job scout's `profile.md` and config parts, and imports them back. See docs/profile.md.
+- **Hiring fit:** the match page shows hiring fit next to governance, with a sort switch and no blended score. It counts open roles that fit the profile and similar roles from the last 12 months. Filters hide unreviewed companies, companies with no fitting open role, and roles that are not remote. See docs/fit.md.
+- **Search length:** a 1 or 3 month search counts mission weights of 1 and 2 at 0.5 or 0.75, sorts by hiring fit, and shows the score at full weights. Weight 3 and dealbreakers never drop.
+- **Live roles:** the Worker reads a company's job board before the company page lists a role as open, and the hourly cron reads up to `BOARD_CHECKS_PER_RUN` boards (20). Both close roles the board dropped.
+- **Keyword check:** each open role on the company page checks the resume against the posting in the browser, with `@pranavraut033/ats-checker` 2.0.0 (MIT), vendored in `web/vendor/`. Only the role id goes to the Worker. The page calls the result a keyword match, not an ATS score.
+- **Work like yours:** a warning on the card and the company page when a company says it replaces roles like the person's own. It does not change the score.
 - Rankings shift slightly: the two new signals add to every company's best possible score, so near ties swap places. No company moves on or off the ruled-out list.
 
 ## 0.1.0 (first release)

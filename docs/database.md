@@ -26,8 +26,10 @@ Every route is `GET`, needs no key, sends `Access-Control-Allow-Origin: *`, and 
 |---|---|
 | `/api/lodelock/v1/companies?depth=&review=&signal=&tag=` | Each company with its signals' status, value, tags and stale date |
 | `/api/lodelock/v1/companies/<id>` | `review`, `depth`, the full `company` record, and `candidates`: evidence waiting for review |
-| `/api/lodelock/v1/companies/<id>/roles?open=1&since=` | Roles for one company (empty until Phase 3) |
-| `/api/lodelock/v1/roles?function=&level=&open=1&since=` | Roles across companies |
+| `/api/lodelock/v1/companies/<id>/roles?open=1&since=&live=1` | Roles for one company and its 12-month history. `live=1` reads its job boards first. See [fit.md](fit.md#live-roles). |
+| `/api/lodelock/v1/roles?function=&level=&open=1&since=&limit=` | Roles across companies, up to 5,000 |
+| `/api/lodelock/v1/roles/history?since=` | Role counts by company, work and level |
+| `/api/lodelock/v1/roles/<id>/posting` | The posting text from the job board, kept 6 hours, for the keyword check |
 | `/api/lodelock/v1/changes?after=<seq>` | The change log, 500 rows a page |
 | `/api/lodelock/v1/changes/<seq>` | One change, with the record before and after |
 | `/api/lodelock/v1/dump` | Every record, as `lodelock-dump/1`, under CC BY 4.0 |
