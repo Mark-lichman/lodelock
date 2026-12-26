@@ -204,6 +204,11 @@ export async function getChange(db, seq) {
   return r && { ...r, before: pj(r.before) ?? null, after: pj(r.after) ?? null };
 }
 
+// Every job board with its company, for checks that compare a board with the company record.
+export async function listBoards(db) {
+  return (await db.prepare("SELECT company_id, ats, board, last_ok FROM boards ORDER BY company_id, ats, board").all()).results;
+}
+
 // Roles, newest first. Each row carries checked_at: when the Worker last read its board's live list.
 export async function listRoles(db, { company, fn, level, open, since, limit = 1000 } = {}) {
   const where = [];

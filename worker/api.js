@@ -3,7 +3,7 @@
 // to its writer, for example {"9f86...": "maintainer:Mark-lichman", "2c26...": "fetcher:weekly"}.
 import validateCompany from "./db/validate-company.js";
 import { getCompany, getMeta, listCompanies, dumpAll, putCompany, setStale, listChanges, getChange, listRoles,
-  addCandidates, listCandidates, countSubmissions, roleHistory } from "./db/store.js";
+  addCandidates, listCandidates, countSubmissions, roleHistory, listBoards } from "./db/store.js";
 import { enrich, signalsFrom } from "./enrich.js";
 import { handleIntake } from "./intake.js";
 import { checkBoards, getPosting } from "./roles.js";
@@ -126,6 +126,8 @@ export async function handleApi(req, env, deps = {}) {
       const limit = Number.parseInt(q.get("limit") || "1000", 10) || 1000;
       return read({ roles: await listRoles(db, { fn: q.get("function"), level: q.get("level"), open: q.get("open") === "1", since: dateParam(q.get("since")), limit }) });
     }
+    // GET /boards: every job board and its company. Boards are public pages, so this needs no key.
+    if (parts[0] === "boards" && parts.length === 1) return read({ boards: await listBoards(db) });
     // GET /roles/history?since=YYYY-MM-DD: counts by company, function and level. Defaults to the last 12 months.
     if (parts[0] === "roles" && parts[1] === "history" && parts.length === 2) {
       return read({ history: await roleHistory(db, { since: dateParam(q.get("since")) ?? yearBefore(new Date()) }) });
