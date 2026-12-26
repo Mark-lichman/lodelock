@@ -22,6 +22,7 @@
   h3 { font-size: 16px; margin: 14px 0 6px; }
   p { margin: 0 0 10px; }
   .muted { color: var(--muted); }
+  .open-alert { border-left: 4px solid var(--accent, #2a7); padding: 8px 12px; margin: 12px 0; }
   .small { font-size: 14px; }
   .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; margin: 0 0 16px; }
   .head { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
@@ -76,6 +77,7 @@
 </main>
 
 <script type="module">
+import { openRoleAlert } from "./tracker.js";
 import { trackerRows, markDone, skip, undo, pushWeek, setNotes, addApplied, appliedCsv, toIcs, trackerFile, readTracker, APPLIED_STATUSES } from "./tracker.js";
 import { KIND_LABELS } from "./attention.js";
 import { APPLIED_KEY, readScoutApplied } from "./applied.js";
@@ -109,6 +111,7 @@ function rowHtml(r) {
         <button class="btn" type="button" data-act="done" data-tp="${esc(n.id)}">Mark done</button>
         <button class="btn ghost" type="button" data-act="push" data-tp="${esc(n.id)}">Push a week</button>
         <button class="btn ghost" type="button" data-act="skip" data-tp="${esc(n.id)}">Skip</button></div></div>` : `<p>Every step is done or skipped. <a href="plan.html?company=${encodeURIComponent(r.id)}">Open the plan</a> to make a new one.</p>`}
+    ${p.on_open ? `<div class="open-alert" data-open="${esc(r.id)}" hidden></div>` : ""}
     ${r.done.length ? `<h3>Done</h3><ul class="done">${r.done.map((t) => `<li>${esc(KIND_LABELS[t.kind])}, ${esc(t.done_on)}${t.note ? `: ${esc(t.note)}` : ""} <button class="btn ghost" style="padding:0 8px;font-size:13px" type="button" data-act="undo" data-tp="${esc(t.id)}">Undo</button></li>`).join("")}</ul>` : ""}
     <div class="actions"><button class="btn ghost" type="button" data-act="ics">Add to calendar</button><a class="btn ghost" href="plan.html?company=${encodeURIComponent(r.id)}">Open the plan</a></div>
     <details><summary>Notes and applications${p.applied?.length ? ` (${p.applied.length} applied)` : ""}</summary>
@@ -126,8 +129,25 @@ function rowHtml(r) {
 function render() {
   const rows = trackerRows(plans);
   $("rows").innerHTML = rows.map(rowHtml).join("");
+  checkOpenRoles(rows);
   $("empty").hidden = rows.length > 0;
   for (const b of ["icsAll", "csv", "save"]) $(b).disabled = !rows.length;
+}
+
+// For each plan with an on_open step, ask the database for the company's open roles. A role that fits makes the
+// referral step due now. Offline, the cards show nothing extra.
+const profileNow = (() => { const p = parse(localStorage.getItem("lodelock_profile") ?? "null"); return p?.format === "lodelock-profile/1" && p.want ? p : null; })();
+async function checkOpenRoles(rows) {
+  for (const r of rows) {
+    if (!r.plan.on_open) continue;
+    let roles = [];
+    try { const res = await fetch(`/api/lodelock/v1/companies/${encodeURIComponent(r.id)}/roles?open=1`); if (res.ok) roles = (await res.json()).roles ?? []; } catch {}
+    const hits = openRoleAlert(r.plan, roles, profileNow);
+    const box = document.querySelector(`[data-open="${CSS.escape(r.id)}"]`);
+    if (!box || !hits.length) continue;
+    box.innerHTML = `<p><b>A role that fits is open. Ask for a referral now.</b></p><ul>${hits.slice(0, 3).map((h) => `<li>${safeUrl(h.url) ? `<a href="${esc(h.url)}" rel="noopener" target="_blank">${esc(h.title)}</a>` : esc(h.title)}</li>`).join("")}</ul><p>${esc(r.plan.on_open.action)}</p>${r.plan.on_open.draft_message ? `<blockquote>${esc(r.plan.on_open.draft_message)}</blockquote>` : ""}`;
+    box.hidden = false;
+  }
 }
 
 $("rows").addEventListener("click", (e) => {

@@ -7,7 +7,7 @@ import addFormats from "ajv-formats";
 import { buildMission, readSitMap, DEMO_SIT } from "../web/mission.js";
 import { emptyProfile } from "../web/profile.js";
 import { buildRegistry } from "../scripts/build-registry.mjs";
-import { longPlan, targetRole, teamOf, researchList, touchpoints, asksSpaced, factCheck, checkPlan, applyAi, sourceText, fullMarkdown, LADDERS } from "../web/attention.js";
+import { longPlan, targetRole, teamOf, researchList, touchpoints, asksSpaced, factCheck, checkPlan, applyAi, sourceText, fullMarkdown, LADDERS, SPAN, onOpen, DEFAULT_MONTHS } from "../web/attention.js";
 import { strategyRequest, LONG_SCHEMA } from "../web/strategy.js";
 import { strategy, prompt } from "../worker/strategy.js";
 
@@ -56,35 +56,42 @@ test("the research list is searches the person runs, with a LinkedIn people sear
   const t = targetRole(duolingo, ROLES, HISTORY, profile());
   const list = researchList(duolingo, t);
   assert.ok(list.length >= 2 && list.length <= 8);
+  assert.equal(list[0].kind, "connections", "people you know come first");
+  assert.match(list[0].url, /network=/);
   assert.ok(list.some((r) => r.kind === "people_search" && r.url.startsWith("https://www.linkedin.com/search/results/people/?keywords=")));
   for (const r of list) assert.doesNotThrow(() => new URL(r.url));
   assert.ok(list.find((r) => r.kind === "blog").url.includes(encodeURIComponent("site:duolingo.com")));
 });
 
-test("the ladder follows the search length, drops slow steps in short searches, and spaces asks 90 days apart", () => {
+test("every length maps who you know, asks for a talk by week 6, ends with a review, and spaces asks 90 days apart", () => {
   const ctx = { company: "Duolingo", target: { role: "Engineering manager, Growth", team: "Growth" }, project: "Streak data tool" };
   const start = new Date("2026-12-26T00:00:00Z");
   const kinds = (m) => touchpoints(m, start, ctx).map((t) => t.kind);
-  assert.deepEqual(kinds(1), ["engage", "share", "ask"]);
-  assert.deepEqual(kinds(3), ["follow", "engage", "share", "ask"]);
-  assert.deepEqual(kinds(6), ["follow", "engage", "contribute", "publish", "share", "ask"]);
-  assert.equal(kinds(12).length, 8);
-  for (const m of [1, 3]) assert.ok(!kinds(m).includes("contribute") && !kinds(m).includes("publish"), `${m} month search skips slow steps`);
-  // A 1 month search asks in week 2.
-  const ask1 = touchpoints(1, start, ctx).find((t) => t.kind === "ask");
   const day = (d) => (new Date(d) - start) / 86400_000;
-  assert.ok(day(ask1.window.start) >= 7 && day(ask1.window.start) < 14, `ask starts day ${day(ask1.window.start)}`);
+  assert.deepEqual(kinds(1), ["connect", "talk", "share", "review"]);
+  assert.deepEqual(kinds(3), ["connect", "follow", "talk", "engage", "share", "review"]);
+  assert.deepEqual(kinds(6), ["connect", "follow", "talk", "engage", "contribute", "publish", "share", "ask", "review"]);
+  assert.equal(kinds(12).length, 11);
+  for (const m of [1, 3]) assert.ok(!kinds(m).includes("contribute") && !kinds(m).includes("publish"), `${m} month search skips slow steps`);
   for (const m of [1, 3, 6, 12]) {
     const tps = touchpoints(m, start, ctx);
+    assert.equal(tps[0].kind, "connect", `${m} months: starts with who you know`);
+    assert.ok(day(tps.find((t) => t.kind === "talk").window.start) <= 41, `${m} months: the talk comes by week 6`);
+    assert.equal(tps.at(-1).kind, "review");
     assert.ok(asksSpaced(tps), `${m} months: asks 90 days apart`);
-    assert.equal(tps.filter((t) => t.kind === "ask").length, m === 12 ? 2 : 1);
-    for (let i = 1; i < tps.length; i++) assert.ok(tps[i].window.start > tps[i - 1].window.end, "windows follow each other");
-    assert.ok(day(tps.at(-1).window.end) <= { 1: 15, 3: 90, 6: 182, 12: 365 }[m] + 1, `${m} months: ends within the search`);
+    assert.equal(tps.filter((t) => t.kind === "ask").length, { 1: 0, 3: 0, 6: 1, 12: 2 }[m]);
+    for (let i = 1; i < tps.length; i++) assert.ok(tps[i].window.start >= tps[i - 1].window.start, "windows start in order");
+    for (const t of tps) assert.ok(t.window.end >= t.window.start);
+    assert.ok(day(tps.at(-1).window.end) <= SPAN[m], `${m} months: ends within the search`);
   }
   // Short searches share past work, because there is no project write-up yet.
   assert.match(touchpoints(3, start, ctx).find((t) => t.kind === "share").action, /past work/);
   assert.match(touchpoints(6, start, ctx).find((t) => t.kind === "share").action, /write-up of Streak data tool/);
   assert.deepEqual(Object.keys(LADDERS).map(Number), [1, 3, 6, 12]);
+  // The referral waits for a role to open, not for a date.
+  const open = onOpen(ctx);
+  assert.match(open.action, /within three days/);
+  assert.match(open.draft_message, /referring me/);
 });
 
 test("the fact check removes sentences with numbers from no source, swaps dashes and flags stock phrases", () => {
@@ -106,13 +113,15 @@ test("the long plan fits the schema, cites its target and checks every draft", (
   }
   const noProfile = longPlan({ mission, company: duolingo, today: TODAY });
   assert.ok(validPlan(noProfile), JSON.stringify(validPlan.errors));
-  assert.equal(noProfile.search_months, 6);
+  assert.equal(noProfile.search_months, DEFAULT_MONTHS);
+  assert.equal(DEFAULT_MONTHS, 3);
+  assert.ok(noProfile.on_open, "every new plan has the referral step");
   assert.equal(longPlan({ mission, company: duolingo, search: { months: 1 }, today: TODAY }).search_months, 1, "the mission page answer, without a profile");
   assert.equal(longPlan({ mission, company: duolingo, profile: profile(12), search: { months: 1 }, today: TODAY }).search_months, 12, "the profile wins");
   for (const c of registry.companies) assert.ok(validPlan(longPlan({ mission, company: c, today: TODAY })), c.id);
   const md = fullMarkdown(longPlan({ mission, company: duolingo, profile: profile(), roles: ROLES, history: HISTORY, today: TODAY }));
   assert.match(md, /commit\.\n\n## Target role/);
-  for (const h of ["# Plan: Duolingo", "## Target role: Engineering manager, Growth", "## Research list", "## Touchpoints over 6 months", "### Ask: ", "## Your first 90 days", "### Skill gaps", "#### Weeks 11-12"]) assert.ok(md.includes(h), h);
+  for (const h of ["# Plan: Duolingo", "## Target role: Engineering manager, Growth", "## Research list", "## Touchpoints over 6 months", "### When a role opens", "### Ask: ", "## Your first 90 days", "### Skill gaps", "#### Weeks 11-12"]) assert.ok(md.includes(h), h);
 });
 
 test("an AI draft replaces the messages, and the fact check runs on them", () => {

@@ -301,7 +301,7 @@ function renderReview() {
   }
   const missing = QUESTIONS.filter((q) => !m.answers[q.id]).length;
   const wait = timeLabel(searchMonths(savedProfile(), parse(safeGet(SEARCH_KEY))));
-  $("reviewAnswers").innerHTML = `<dt>${esc(TIME_QUESTION.prompt)}</dt><dd>${esc(wait ?? "Not answered yet: Lodelock assumes 6 months.")}</dd>` +
+  $("reviewAnswers").innerHTML = `<dt>${esc(TIME_QUESTION.prompt)}</dt><dd>${esc(wait ?? "Not answered yet: Lodelock assumes 3 months.")}</dd>` +
     describe(m).map((l) => `<dt>${esc(l.question)}</dt><dd>${esc(l.answer)}</dd>`).join("") +
     (missing ? `<dt class="err">${missing} question${missing > 1 ? "s" : ""} unanswered</dt>` : "");
   show("review");

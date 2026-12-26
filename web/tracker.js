@@ -2,6 +2,7 @@
 // Runs in the browser and in Node (tests). No network calls. Exports a calendar file (.ics), job scout's
 // state/applied.csv, and a tracker file to move the plans to another browser. See docs/tracker.md.
 import { PLAN2_FORMAT, KIND_LABELS } from "./attention.js";
+import { roleFit } from "./fit.js";
 
 export const TRACKER_FORMAT = "lodelock-tracker/1";
 export const APPLIED_FIELDS = ["date", "company", "title", "url", "status"];
@@ -24,6 +25,16 @@ export function trackerRows(plans, today = new Date()) {
     return { id: plan.company.id, name: plan.company.name, plan, next, when, done, left: plan.touchpoints.filter((t) => t.state === "todo").length };
   }).sort((a, b) => ({ late: 0, now: 1, later: 2, finished: 3 })[a.when] - ({ late: 0, now: 1, later: 2, finished: 3 })[b.when]
     || String(a.next?.window.start ?? "9").localeCompare(String(b.next?.window.start ?? "9")) || a.name.localeCompare(b.name));
+}
+
+// The plan's on_open step is due when the company has an open role that fits: the roles that fit, then the near ones.
+// Without a profile, any open role in the target role's ids counts. Roles that closed never count.
+export function openRoleAlert(plan, roles, profile) {
+  if (!plan?.on_open) return [];
+  const open = (roles ?? []).filter((r) => !r.closed_at);
+  if (!profile) return open.filter((r) => (plan.target?.role_ids ?? []).includes(r.id));
+  const rated = open.map((r) => ({ ...r, fit: roleFit(r, profile) }));
+  return [...rated.filter((r) => r.fit.state === "fits"), ...rated.filter((r) => r.fit.state === "near")];
 }
 
 const update = (plan, id, fn) => ({ ...plan, touchpoints: plan.touchpoints.map((t) => (t.id === id ? fn(t) : t)) });

@@ -12,8 +12,8 @@ You get their mission (the roles they want, or their own words), an optional not
 
 Write a plan they can follow:
 - Skill gaps compare what they can do with what this company's work needs. If they gave no skills note, infer from their roles and say so in "why".
-- The portfolio project serves both their mission and the company's customers. It is small enough to finish in six weeks of spare time.
-- Outreach names roles and groups, never named people. Never invent contacts, emails, job openings, programs or facts about the company.
+- The portfolio project serves both their mission and the company's customers. It is small enough to finish in two or three weeks of spare time, so it never delays an ask.
+- Outreach starts with people the person already knows at the company, as a group. It names roles and groups, never named people. Never invent contacts, emails, job openings, programs or facts about the company.
 - Questions target the evidence that is weak, claimed, stale or missing, starting with the signals that matter most to them.
 - Use only the evidence given for claims about the company. If something is unknown, say so.
 - Plain words, short sentences, no hype, no em dashes.`;
@@ -23,8 +23,9 @@ const clip = (v, max) => String(v ?? "").replace(/\s+/g, " ").trim().slice(0, ma
 // The long plan adds three message drafts. Dates, the target role and the research list are made in the browser.
 export const LONG_SYSTEM = `${SYSTEM}
 
-This plan is longer than 90 days. The person aims to be known by one role at the company before a job opens.
-- Write three short messages: engage (a reply to a public post), share (sends the project write-up) and ask (one clear ask).
+The person aims to be known by one role at the company before a job opens. The plan asks early: a talk request in weeks 3 to 6, and a referral request as soon as a matching role opens.
+- Write four short messages: talk (a request for a 20 minute talk, to someone they know there), engage (a reply to a public post), share (sends the project write-up) and ask (one clear ask).
+- Each message names one specific, checkable detail about the team as a placeholder, such as <one specific thing the team shipped>, so it never reads as a form letter.
 - Address the target role, never a named person. Never invent a person's name, a post title or a number.
 - Use placeholders in angle brackets for what the person fills in: <topic>, <link>, <open role>, <your past team>.
 - Use numbers only if they appear in the profile or the evidence. Avoid stock phrases such as "reach out", "passionate" and "touch base".`;
@@ -36,7 +37,7 @@ export function longPrompt(l) {
   return [
     "",
     "LONG PLAN",
-    `Search length: ${[1, 3, 6, 12].includes(l.search_months) ? l.search_months : 6} months`,
+    `Search length: ${[1, 3, 6, 12].includes(l.search_months) ? l.search_months : 3} months`,
     t.role ? `Target role: ${clip(t.role, 100)}, team: ${clip(t.team, 100)}. ${clip(t.why, 300)}` : "",
     `Their skills: ${list(l.profile?.skills, 30, 60).join(", ") || "(none given)"}`,
     `Their strengths: ${list(l.profile?.strengths, 5, 200).join("; ") || "(none given)"}`,

@@ -6,7 +6,10 @@ import { roleFit } from "./fit.js";
 import { searchMonths } from "./profile.js";
 
 export const PLAN2_FORMAT = "lodelock-plan/2";
-export const KINDS = ["follow", "engage", "contribute", "publish", "share", "ask"];
+export const KINDS = ["connect", "follow", "talk", "engage", "contribute", "publish", "share", "ask", "review"];
+// The default search length when the person has not said how long they can wait. Technical roles fill in about
+// 75 days (Ashby, 2026), so a longer default plan asks too late. See docs/strategy.md.
+export const DEFAULT_MONTHS = 3;
 const DAY = 86400_000;
 const ASK_GAP_DAYS = 90;
 
@@ -68,6 +71,8 @@ export function researchList(company, target) {
   const team = target.team;
   const host = hostOf(company.website);
   const out = [];
+  // People you already know there come first: a warm path is the cheapest one (Rajkumar et al., Science 2022).
+  out.push({ kind: "connections", label: `Your 1st and 2nd degree connections at ${name}`, url: `https://www.linkedin.com/search/results/people/?keywords=${q(name)}&network=${q('["F","S"]')}` });
   if (host) out.push({ kind: "blog", label: `${name}'s own posts about ${team}`, url: `https://www.google.com/search?q=${q(`site:${host} ${team}`)}` });
   out.push({ kind: "talks", label: `Talks by ${name}'s ${team} team`, url: `https://www.youtube.com/results?search_query=${q(`${name} ${team} talk`)}` });
   out.push({ kind: "github", label: `${name} on GitHub`, url: `https://github.com/search?q=${q(name)}&type=users` });
@@ -77,28 +82,35 @@ export function researchList(company, target) {
   return out;
 }
 
-// The touchpoint ladder for each search length, with each step's share of the time.
-// Short searches drop the slow steps (contribute, publish). A 12-month search has a second round.
+// The touchpoints for each search length: [kind, first day, last day], counted from the plan's start.
+// Every length has two tracks. The fast track maps who you know and asks for a talk in weeks 3 to 6.
+// The long track (follow, engage, share) builds the tie for the top company. Every plan ends with a review.
+// A talk and an ask are both asks, so they sit at least 90 days apart. The referral for an open role is not on
+// the calendar: it is the plan's on_open step, and it fires when a matching role opens.
 export const LADDERS = {
-  1: [["engage", 5], ["share", 3], ["ask", 7]],
-  3: [["follow", 2], ["engage", 4], ["share", 3], ["ask", 4]],
-  6: [["follow", 2], ["engage", 4], ["contribute", 6], ["publish", 6], ["share", 4], ["ask", 4]],
-  12: [["follow", 3], ["engage", 6], ["contribute", 8], ["publish", 8], ["share", 5], ["ask", 5], ["engage", 9], ["ask", 8]],
+  1: [["connect", 0, 3], ["talk", 4, 10], ["share", 7, 13], ["review", 28, 30]],
+  3: [["connect", 0, 7], ["follow", 0, 13], ["talk", 14, 41], ["engage", 28, 55], ["share", 42, 69], ["review", 84, 90]],
+  6: [["connect", 0, 7], ["follow", 0, 13], ["talk", 14, 41], ["engage", 28, 55], ["contribute", 42, 62], ["publish", 56, 76],
+    ["share", 77, 104], ["ask", 112, 139], ["review", 175, 182]],
+  12: [["connect", 0, 7], ["follow", 0, 20], ["talk", 14, 41], ["engage", 28, 62], ["contribute", 56, 83], ["publish", 77, 104],
+    ["share", 105, 139], ["ask", 140, 167], ["engage", 200, 240], ["ask", 250, 280], ["review", 358, 365]],
 };
-// Days each search length covers. A 1 month search puts the ask in week 2, and leaves the rest to apply.
-const SPAN = { 1: 15, 3: 90, 6: 182, 12: 365 };
+export const SPAN = { 1: 30, 3: 90, 6: 182, 12: 365 };
 
 function stepText(kind, ctx, round) {
   const { role, team } = ctx.target;
   const project = ctx.project;
   const work = ctx.published ? `the write-up of ${project}` : "one piece of your past work that fits a problem they named";
   switch (kind) {
+    case "connect": return { action: `Run the connections search in the research list. Write down everyone you already know at ${ctx.company}, and who could introduce you to the ${team} team.`, why: "A warm introduction beats a cold message, and most people already know someone two steps away." };
+    case "talk": return { action: `Ask one person you know at ${ctx.company}, or one they introduce you to, for a 20 minute talk about the ${team} team.`, why: "An early, small ask. It teaches you what the team needs and makes you known before a role opens.", draft_message: `I saw <one specific thing the team shipped or said>. Would you have 20 minutes in the next few weeks to tell me how the ${team} team works? I do similar work at <your past team>.` };
+    case "review": return { action: "Review the plan. If no role fits yet, extend it to a longer search, or move to the next company on your list.", why: "A plan with an end date gets a decision instead of drifting." };
     case "follow": return { action: `Read the ${team} team's recent posts, talks and code. Note two problems they named in public.`, why: "You need a problem they said in public before you can help with it." };
     case "engage": return round > 1
       ? { action: `Reply to a new post from the ${team} team with what you learned since you shared your work.`, why: "Stay in touch with something new, not a reminder.", draft_message: `Your post on <topic> lines up with what I found while building ${project}: <one finding>. Thought it might be useful.` }
       : { action: `Reply to one post or talk from the ${team} team with a real point or question.`, why: "Show up with something useful before you ask for anything.", draft_message: "Your post on <topic> made me think about <one specific point>. Have you tried <idea>? I ran into the same problem at <your past team>." };
     case "contribute": return { action: `Open an issue or a small pull request on ${ctx.company}'s public code, if it has any. If not, answer a question in its community forum.`, why: "Work they can see says more than a line on a resume." };
-    case "publish": return { action: `Finish the portfolio project (${project}) and write it up in one page.`, why: "One link that shows the work they hire for." };
+    case "publish": return { action: `Finish the portfolio project (${project}) in two or three weeks, and write it up in one page.`, why: "One link that shows the work they hire for. Keep it small, so it never delays the next ask." };
     case "share": return { action: `Send ${work} to the ${role}.`, why: "It ties your work to a problem they named.", draft_message: ctx.published
       ? `I built ${project} after reading your post on <topic>. It <what it does>. It takes two minutes to read: <link>.`
       : `Your post on <topic> matched work I did at <your past team>: <what you did and what changed>. Here is a short note on it: <link>.` };
@@ -111,25 +123,29 @@ function stepText(kind, ctx, round) {
 
 // Dated touchpoints for one plan. ctx: { company, target, project }. start: the first day.
 export function touchpoints(months, start, ctx) {
-  const ladder = LADDERS[months] ?? LADDERS[6];
-  const span = SPAN[months] ?? SPAN[6];
-  const total = ladder.reduce((n, [, w]) => n + w, 0);
-  let day = 0;
+  const ladder = LADDERS[months] ?? LADDERS[DEFAULT_MONTHS];
   const seen = {};
   const published = ladder.some(([k]) => k === "publish");
-  return ladder.map(([kind, w], i) => {
-    const len = Math.max(2, Math.round((w / total) * span));
-    const from = day;
-    day += len;
+  return ladder.map(([kind, from, to], i) => {
     seen[kind] = (seen[kind] ?? 0) + 1;
     const text = stepText(kind, { ...ctx, published }, seen[kind]);
-    return { id: `t${i + 1}`, kind, window: { start: iso(addDays(start, from)), end: iso(addDays(start, day - 1)) }, ...text, state: "todo" };
+    return { id: `t${i + 1}`, kind, window: { start: iso(addDays(start, from)), end: iso(addDays(start, to)) }, ...text, state: "todo" };
   });
 }
 
-// The rule from the design: at most one ask per 90 days.
+// The step that waits for a role to open: ask a person you know for a referral within days, whatever the date.
+export function onOpen(ctx) {
+  const { role, team } = ctx.target;
+  return {
+    action: `When a role that fits you opens on the ${team} team, ask the person you know best at ${ctx.company} for a referral within three days. Then apply.`,
+    why: "Roles like this fill in about 75 days, and referred people reach interviews far more often than cold applicants.",
+    draft_message: `The ${team} team just posted <role title>. It matches <one specific piece of your work>. Would you be open to referring me, or telling me who the ${role} is?`,
+  };
+}
+
+// The rule from the design: at most one ask per 90 days. A talk request counts as an ask.
 export function asksSpaced(points) {
-  const asks = points.filter((p) => p.kind === "ask").map((p) => new Date(p.window.start).getTime());
+  const asks = points.filter((p) => p.kind === "ask" || p.kind === "talk").map((p) => new Date(p.window.start).getTime());
   return asks.every((t, i) => i === 0 || (t - asks[i - 1]) / DAY >= ASK_GAP_DAYS);
 }
 
@@ -176,8 +192,10 @@ export function sourceText({ profile, mission, company, roles = [], target }) {
 
 // Run the fact check on every draft message in a plan. Returns the plan with checked drafts and a note per step.
 export function checkPlan(plan, sources) {
+  const open = plan.on_open?.draft_message ? factCheck(plan.on_open.draft_message, sources) : null;
   return {
     ...plan,
+    ...(open ? { on_open: { ...plan.on_open, draft_message: clip(open.text, 1200) } } : {}),
     touchpoints: plan.touchpoints.map((t) => {
       if (!t.draft_message) return t;
       const c = factCheck(t.draft_message, sources);
@@ -192,13 +210,14 @@ export function checkPlan(plan, sources) {
 // search: the saved answer to "How long can you wait?", used when there is no profile.
 export function longPlan({ mission, company, profile = null, search = null, roles = [], history = [], skills = "", today = new Date() }) {
   const base = templatePlan({ mission, company, skills, today });
-  const months = searchMonths(profile, search) ?? 6;
+  const months = searchMonths(profile, search) ?? DEFAULT_MONTHS;
   const target = targetRole(company, roles, history, profile);
   const start = addDays(today, 1);
   const plan = {
     format: PLAN2_FORMAT, created: iso(today), company: base.company, score: base.score, source: "template",
     search_months: months, skills: base.skills, draft: base.draft, target, research: researchList(company, target),
     touchpoints: touchpoints(months, start, { company: company.name, target, project: base.draft.project.title }),
+    on_open: onOpen({ company: company.name, target }),
   };
   return checkPlan(plan, sourceText({ profile, mission, company, roles, target }));
 }
@@ -219,12 +238,13 @@ export function applyAi(plan, ai, sources) {
   return checkPlan(next, sources);
 }
 
-const KIND_LABELS = { follow: "Follow", engage: "Engage", contribute: "Contribute", publish: "Publish", share: "Share", ask: "Ask" };
+const KIND_LABELS = { connect: "Find who you know", follow: "Follow", talk: "Ask for a talk", engage: "Engage", contribute: "Contribute", publish: "Publish", share: "Share", ask: "Ask", review: "Review" };
 export { KIND_LABELS };
 
 export function plan2ToMarkdown(plan) {
   const out = [`## Target role: ${plan.target.role}`, "", plan.target.why, "", "## Research list", "",
     ...plan.research.map((r) => `- [${r.label}](${r.url})`), "", `## Touchpoints over ${plural(plan.search_months, "month")}`, ""];
+  if (plan.on_open) out.push("### When a role opens", "", `- [ ] ${plan.on_open.action}`, "", `Why: ${plan.on_open.why}`, "", `> ${plan.on_open.draft_message}`, "");
   for (const t of plan.touchpoints) {
     out.push(`### ${KIND_LABELS[t.kind]}: ${t.window.start} to ${t.window.end}`, "", `- [ ] ${t.action}`, "", `Why: ${t.why}`, "");
     if (t.draft_message) out.push(`> ${t.draft_message}`, "");

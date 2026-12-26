@@ -111,6 +111,7 @@
         "properties": {
           "kind": {
             "enum": [
+              "connections",
               "blog",
               "talks",
               "github",
@@ -134,7 +135,7 @@
     "touchpoints": {
       "type": "array",
       "minItems": 3,
-      "maxItems": 8,
+      "maxItems": 12,
       "items": {
         "type": "object",
         "additionalProperties": false,
@@ -152,12 +153,15 @@
           },
           "kind": {
             "enum": [
+              "connect",
               "follow",
+              "talk",
               "engage",
               "contribute",
               "publish",
               "share",
-              "ask"
+              "ask",
+              "review"
             ]
           },
           "window": {
@@ -262,6 +266,29 @@
               "skipped"
             ]
           }
+        }
+      }
+    },
+    "on_open": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "action",
+        "why"
+      ],
+      "description": "The step that waits for a matching role to open: ask a known person for a referral within days.",
+      "properties": {
+        "action": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "why": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "draft_message": {
+          "type": "string",
+          "maxLength": 1200
         }
       }
     }
