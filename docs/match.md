@@ -47,6 +47,8 @@ A dealbreaker moves a company to the "ruled out" list and says why:
 
 Each card shows the company's evidence depth (full, partial, light) and an "Unreviewed" label when no maintainer has checked it. A checkbox hides companies with light evidence.
 
+A company with no evidence at all has no score, so it never ranks. It appears in a closed "Not checked yet" list below the ranking. With a profile, that list puts the best hiring fit first, and the hiring filters apply to it. Pick a company there to enrich next.
+
 Each card links to the company page, `web/company.html?id=<id>`. It shows, in order: layoff history for the last 3 years with every place searched, people and automation (product and inside, with roles helped and replaced, and any softening statement), founder mission, the other governance signals, evidence waiting for review, and roles.
 
 ## What the match does not do yet

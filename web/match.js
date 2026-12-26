@@ -243,14 +243,16 @@ export function matchCompany(company, mission, today = new Date(), { factor = 1 
   return { id: company.id, name: company.name, country: company.country, website: company.website ?? null, in_incorruptible: !!company.in_incorruptible, last_reviewed: company.last_reviewed, review: company.review ?? "reviewed", depth: company.depth ?? depthOf(company), score, fullScore, evidence, rows, dealbreakers };
 }
 
-// Ranked list and ruled-out list. Ties break on evidence, then name.
+// Ranked list, ruled-out list, and the companies nobody has checked yet. Ties break on evidence, then name.
 export function matchAll(mission, registry, today = new Date(), options = {}) {
-  // A company with no evidence yet, such as a fresh intake, waits for enrichment and does not show.
-  const all = registry.companies.map((c) => matchCompany(c, mission, today, options)).filter((m) => m.depth !== "none");
+  const every = registry.companies.map((c) => matchCompany(c, mission, today, options));
+  // A company with no evidence yet, such as a fresh intake, has no score: it goes to the unchecked list, by name.
+  const all = every.filter((m) => m.depth !== "none");
   const order = (a, b) => b.score - a.score || b.evidence - a.evidence || a.name.localeCompare(b.name);
   return {
     ranked: all.filter((m) => !m.dealbreakers.length).sort(order),
     ruledOut: all.filter((m) => m.dealbreakers.length).sort(order),
+    unchecked: every.filter((m) => m.depth === "none").sort((a, b) => a.name.localeCompare(b.name)),
   };
 }
 

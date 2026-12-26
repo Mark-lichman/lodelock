@@ -27,6 +27,8 @@
   .btn.ghost { background: transparent; color: var(--accent); }
   .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0; }
   ol.list { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+  .plain { list-style: none; padding: 0; margin: 12px 0 0; }
+  .plain li { padding: 8px 0; border-top: 1px solid var(--line); }
   .co { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
   .co-head { display: flex; gap: 14px; align-items: baseline; }
   .rank { font-weight: 700; color: var(--muted); min-width: 1.6em; }
@@ -119,6 +121,11 @@
       <h2>Ruled out by your dealbreakers</h2>
       <ol class="list" id="ruledOut"></ol>
     </div>
+    <details id="uncheckedBox" hidden>
+      <summary><h2 style="display:inline" id="uncheckedHead">Not checked yet</h2></summary>
+      <p class="muted small">Nobody has gathered governance evidence for these companies yet, so they have no score. They came from job boards. <span id="uncheckedSort"></span> Open a company page to see what is known.</p>
+      <ul class="plain" id="unchecked"></ul>
+    </details>
     <p class="muted small" style="margin-top:28px">Governance and hiring fit are two scores. There is no blended score. Hiring fit counts open roles that fit your profile and roles like yours seen in the last 12 months. The registry is public and every claim cites its source. "Claimed" evidence counts half, because only secondary sources back it. "Light evidence" means no filing and none of the company's own words: press, founder posts or inferences only, so each signal counts at most a third to a half. Found an error? Open an issue at <a href="https://github.com/Mark-lichman/lodelock">github.com/Mark-lichman/lodelock</a>.</p>
   </section>
 
@@ -209,6 +216,12 @@ function rowHtml(r) {
   </div>`;
 }
 
+// One line for a company with no evidence: name, website and, with a profile, its hiring fit.
+function uncheckedRow(m) {
+  const site = safeUrl(m.website);
+  return `<li><a href="company.html?id=${encodeURIComponent(m.id)}">${esc(m.name)}</a>${site ? ` <span class="status">${esc(new URL(site).host.replace(/^www\./, ""))}</span>` : ""}${m.hiring ? `<br><span class="small">${esc(hiringLine(m.hiring))}</span>` : ""}</li>`;
+}
+
 const signed = (n) => `${n > 0 ? "+" : ""}${n}`;
 
 function hireHtml(m) {
@@ -264,6 +277,10 @@ function render(mission) {
     if (profile) m.warn = workLikeYoursText(workLikeYours(company, profile));
     if (hiring) m.hiring = companyHiring(hiring.open.get(m.id) ?? [], hiring.history.get(m.id) ?? [], profile);
   }
+  for (const m of all.unchecked) {
+    m.website = registry.companies.find((c) => c.id === m.id)?.website;
+    if (hiring) m.hiring = companyHiring(hiring.open.get(m.id) ?? [], hiring.history.get(m.id) ?? [], profile);
+  }
   const keep = (m) => {
     if ($("hideLight").checked && LIGHT.includes(m.depth)) return false;
     if ($("hideUnrev").checked && m.review === "unreviewed") return false;
@@ -294,7 +311,15 @@ function render(mission) {
   }
   $("ruledOut").innerHTML = ruledOut.map((m, i) => card(m, i, true)).join("");
   $("outBox").hidden = !ruledOut.length;
-  $("count").textContent = `${ranked.length} ranked${ruledOut.length ? `, ${ruledOut.length} ruled out` : ""}${hidden ? `, ${hidden} hidden` : ""}`;
+  // Only the hiring filters apply here: every unchecked company is unreviewed and has no evidence.
+  const unchecked = all.unchecked.filter((m) => !m.hiring
+    || ((!$("openOnly").checked || m.hiring.fits.length + m.hiring.near.length) && (!$("remoteOnly").checked || [...m.hiring.fits, ...m.hiring.near].some(remoteable))));
+  if (hiring) unchecked.sort((a, b) => b.hiring.rank - a.hiring.rank || a.name.localeCompare(b.name));
+  $("unchecked").innerHTML = unchecked.map(uncheckedRow).join("");
+  $("uncheckedHead").textContent = `Not checked yet (${unchecked.length})`;
+  $("uncheckedSort").textContent = hiring ? "Best hiring fit first." : "Add a profile to sort them by hiring fit.";
+  $("uncheckedBox").hidden = !unchecked.length;
+  $("count").textContent = `${ranked.length} ranked${ruledOut.length ? `, ${ruledOut.length} ruled out` : ""}${hidden ? `, ${hidden} hidden` : ""}${unchecked.length ? `, ${unchecked.length} not checked yet` : ""}`;
   $("results").hidden = false;
   $("results").querySelector("h1").focus({ preventScroll: true });
 }

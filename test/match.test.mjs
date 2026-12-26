@@ -144,3 +144,15 @@ test("Duolingo's contractor policy scores against for a mission that avoids repl
   assert.equal(duolingo.depth, "light", "press reports only");
   assert.ok(duolingo.signals.automation_stance.counter.sources.length, "the CEO's reply stays on the record");
 });
+
+test("a company with no evidence goes to the unchecked list, by name, never ranked", () => {
+  const reg = { companies: [
+    company({ b_corp: { status: "verified", tags: ["certified"], sources: src() } }),
+    { id: "zeta", name: "Zeta", country: "XX", last_reviewed: "2026-12-01", review: "unreviewed", signals: {} },
+    { id: "beta", name: "Beta", country: "XX", last_reviewed: "2026-12-01", review: "unreviewed", signals: {} },
+  ] };
+  const { ranked, ruledOut, unchecked } = matchAll(strict, reg, today);
+  assert.deepEqual(ranked.map((m) => m.id), ["acme"]);
+  assert.equal(ruledOut.length, 0);
+  assert.deepEqual(unchecked.map((m) => m.id), ["beta", "zeta"]);
+});
