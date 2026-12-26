@@ -1,7 +1,7 @@
 // Phase 5: hiring fit, search length and the "work like yours" warning. No network.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { roleFit, companyHiring, hiringLine, searchFactor, searchDefaults, loweredCount, yourRoles, workLikeYours, workLikeYoursText, yearAgo } from "../web/fit.js";
+import { roleFit, companyHiring, hiringLine, searchFactor, searchDefaults, needsYou, bestFitOrder, loweredCount, yourRoles, workLikeYours, workLikeYoursText, yearAgo } from "../web/fit.js";
 import { matchCompany, matchAll } from "../web/match.js";
 import { SIGNALS } from "../web/mission.js";
 import { emptyProfile } from "../web/profile.js";
@@ -98,9 +98,25 @@ test("a short search counts mission weights of 1 and 2 for less, and never weigh
   assert.equal(loweredCount(m, 1), 1);
   assert.equal(loweredCount(m, 6), 0);
   assert.deepEqual([1, 3, 6, 12].map(searchFactor), [0.5, 0.75, 1, 1]);
-  assert.deepEqual(searchDefaults(1), { sort: "hiring", openOnly: true });
-  assert.deepEqual(searchDefaults(3), { sort: "hiring", openOnly: false });
-  assert.deepEqual(searchDefaults(12), { sort: "governance", openOnly: false });
+  assert.deepEqual(searchDefaults(1), { sort: "hiring", openOnly: false });
+  assert.deepEqual(searchDefaults(3), { sort: "best", openOnly: false });
+  assert.deepEqual(searchDefaults(12), { sort: "best", openOnly: false });
+});
+
+test("best fit puts mission fit plus hiring for your work first, with or without an open role", () => {
+  const h = (fits, similar) => ({ fits: Array(fits).fill({}), near: [], similar, rank: fits * 1000 + similar });
+  const list = [
+    { name: "High governance, no hiring", score: 30, hiring: h(0, 0) },
+    { name: "Both, past hiring only", score: 10, hiring: h(0, 4) },
+    { name: "Both, open role", score: 5, hiring: h(1, 0) },
+    { name: "Hiring, poor mission", score: -5, hiring: h(2, 9) },
+  ];
+  assert.equal(needsYou(h(0, 0)), false);
+  assert.equal(needsYou(h(0, 1)), true);
+  assert.equal(needsYou(null), false);
+  assert.deepEqual([...list].sort(bestFitOrder).map((m) => m.name), [
+    "Both, past hiring only", "Both, open role", "High governance, no hiring", "Hiring, poor mission",
+  ]);
 });
 
 test("work like yours warns when a replaced role matches the person's work, and leaves the score alone", () => {

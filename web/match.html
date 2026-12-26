@@ -28,6 +28,7 @@
   .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0; }
   ol.list { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
   .applied { color: var(--muted); font-weight: 600; margin: 6px 0; }
+  .best { color: var(--good, #1a7f37); margin: 6px 0; }
   .plain { list-style: none; padding: 0; margin: 12px 0 0; }
   .plain li { padding: 8px 0; border-top: 1px solid var(--line); }
   .co { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
@@ -104,8 +105,9 @@
       <p class="small muted" id="offline" hidden>Hiring data is offline. The ranking below uses governance only.</p>
       <div class="row">
         <label>How long you can wait <select id="months"><option value="1">1 month</option><option value="3">3 months</option><option value="6">6 months</option><option value="12">12 months or more</option></select></label>
-        <span id="hireControls" hidden><label>Sort by <select id="sort"><option value="governance">Governance</option><option value="hiring">Hiring fit</option></select></label></span>
+        <span id="hireControls" hidden><label>Sort by <select id="sort"><option value="best">Best fit: mission and skills</option><option value="governance">Governance only</option><option value="hiring">Open roles now</option></select></label></span>
       </div>
+      <p class="small muted" id="bestNote" hidden>Best fit lists first the companies that fit your mission and hire for your kinds of work, with or without an open role today. Higher governance comes first.</p>
       <p class="banner" id="shortBanner" hidden></p>
       <div class="row">
         <label class="filter"><input type="checkbox" id="hideLight"> Hide light evidence</label>
@@ -140,7 +142,7 @@ import { DEPTH_LABELS } from "./evidence.js";
 import { sourceList } from "./company.js";
 import { SEARCH_KEY, searchMonths } from "./profile.js";
 import { APPLIED_KEY, appliedIndex, appliedAt, appliedLine } from "./applied.js";
-import { companyHiring, hiringLine, searchFactor, searchDefaults, loweredCount, workLikeYours, workLikeYoursText, yearAgo } from "./fit.js";
+import { companyHiring, hiringLine, searchFactor, searchDefaults, needsYou, bestFitOrder, loweredCount, workLikeYours, workLikeYoursText, yearAgo } from "./fit.js";
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -197,6 +199,7 @@ async function start() {
 function applyDefaults(months) {
   const d = searchDefaults(months);
   $("sort").value = hiring ? d.sort : "governance";
+  $("bestNote").hidden = $("sort").value !== "best";
   $("openOnly").checked = !!hiring && d.openOnly;
 }
 
@@ -250,6 +253,7 @@ function card(m, i, out) {
     <div class="co-head"><span class="rank">${out ? "" : i + 1}</span><p class="co-name">${esc(m.name)}</p><span class="score" title="Governance score, -100 to 100">${signed(m.score)}</span></div>
     <p class="meta">${esc(m.country)} · <span class="depth d-${m.depth}">${DEPTH_LABELS[m.depth]}</span>${m.review === "unreviewed" ? ` <span class="unrev">Unreviewed</span>` : ""} · evidence for ${m.evidence} of ${m.rows.length} signals · reviewed ${esc(m.last_reviewed)}${m.in_incorruptible ? " · named in <i>Incorruptible</i>" : ""}</p>
     ${hiring ? `<p class="two"><span><b>Governance</b> ${signed(m.score)}${full}</span></p>${hireHtml(m)}` : full ? `<p class="two">${full}</p>` : ""}
+    ${!out && m.score > 0 && needsYou(m.hiring) ? `<p class="best"><b>Best fit:</b> fits your mission and hires for your kinds of work.</p>` : ""}
     ${m.applied ? `<p class="applied">${esc(m.applied)}</p>` : ""}
     ${m.warn ? `<p class="warn-box">${esc(m.warn)} It does not change the score.</p>` : ""}
     ${lines ? `<ul class="hl">${lines}</ul>` : ""}
@@ -266,7 +270,7 @@ for (const [id, key] of Object.entries(BOXES)) {
   $(id).onchange = () => { save(key, $(id).checked ? "1" : "0"); if (current) render(current); };
 }
 $("openOnly").onchange = () => current && render(current);
-$("sort").onchange = () => current && render(current);
+$("sort").onchange = () => { $("bestNote").hidden = $("sort").value !== "best"; if (current) render(current); };
 $("months").onchange = () => {
   const months = Number($("months").value);
   save(SEARCH_KEY, { months });
@@ -302,6 +306,7 @@ function render(mission) {
     return true;
   };
   const ranked = all.ranked.filter(keep);
+  if (hiring && $("sort").value === "best") ranked.sort(bestFitOrder);
   if (hiring && $("sort").value === "hiring") ranked.sort((a, b) => b.hiring.rank - a.hiring.rank || b.score - a.score || a.name.localeCompare(b.name));
   const ruledOut = all.ruledOut.filter(keep);
   const hidden = all.ranked.length + all.ruledOut.length - ranked.length - ruledOut.length;
