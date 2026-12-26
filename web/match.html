@@ -153,6 +153,8 @@ const load = (key) => { try { return parse(localStorage.getItem(key)); } catch {
 const save = (key, v) => { try { localStorage.setItem(key, typeof v === "string" ? v : JSON.stringify(v)); } catch {} };
 
 let registry = null;
+// The search length the person chose, or null. The shorter-search discount applies only to a chosen length.
+let chosen = null;
 // Applications from job scout (tracker page) and from plans, by company name.
 const applied = appliedIndex(load(APPLIED_KEY)?.rows ?? [], load("lodelock_plans") ?? {});
 let profile = null;
@@ -183,8 +185,9 @@ async function start() {
       hiring = { open: group(open.roles ?? []), history: group(hist.history ?? []) };
     } catch { hiring = null; }
   }
-  // The answer from the mission page or the profile. Not asked yet: 6 months, the full match.
-  const months = searchMonths(profile, load(SEARCH_KEY)) ?? 6;
+  // The answer from the mission page or the profile. Not asked yet: 3 months, with the full match.
+  chosen = searchMonths(profile, load(SEARCH_KEY));
+  const months = chosen ?? 3;
   $("months").value = String(months);
   applyDefaults(months);
   const mission = load("lodelock_mission");
@@ -267,6 +270,7 @@ $("sort").onchange = () => current && render(current);
 $("months").onchange = () => {
   const months = Number($("months").value);
   save(SEARCH_KEY, { months });
+  chosen = months;
   if (profile) { profile.search = { ...profile.search, months }; save("lodelock_profile", profile); }
   applyDefaults(months);
   if (current) render(current);
@@ -277,7 +281,8 @@ const remoteable = (r) => r.remote === true || /\bremote\b/i.test(r.location ?? 
 function render(mission) {
   current = mission;
   const months = Number($("months").value);
-  const all = matchAll(mission, registry, new Date(), { factor: searchFactor(months) });
+  const factor = chosen ? searchFactor(months) : 1;
+  const all = matchAll(mission, registry, new Date(), { factor });
   for (const m of [...all.ranked, ...all.ruledOut]) {
     const company = registry.companies.find((c) => c.id === m.id);
     if (profile) m.warn = workLikeYoursText(workLikeYours(company, profile));
@@ -307,7 +312,7 @@ function render(mission) {
   $("hireControls").hidden = !profile;
   $("sort").disabled = !hiring;
   $("hireFilters").hidden = !hiring;
-  const lowered = loweredCount(mission, months);
+  const lowered = chosen ? loweredCount(mission, months) : 0;
   $("shortBanner").hidden = !lowered;
   if (lowered) $("shortBanner").textContent = `Your ${months} month search counts ${lowered} mission signal${lowered === 1 ? "" : "s"} at ${searchFactor(months) === 0.5 ? "half" : "three-quarter"} weight. Signals you marked "matters a lot" and your dealbreakers keep full weight. Choose a longer wait to see the full match.`;
 

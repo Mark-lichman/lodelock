@@ -40,6 +40,8 @@ The profile's search length changes the fit page. The person changes it on the f
 | 6 months | 1 | Governance | Shown |
 | 12 months | 1 | Governance | Shown |
 
+If the person has not chosen a length, the page assumes 3 months for the plan and the sort, but counts every weight in full. The lower weights apply only to a length the person chose.
+
 Weight 3 ("matters a lot") and dealbreakers never drop. A banner names how many signals count for less, and each card shows the score at full weights when the two differ.
 
 ## Work like yours

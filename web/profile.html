@@ -218,7 +218,7 @@ function collect() {
     summary: $("summary").value.trim().slice(0, 1500),
     skills: profile.skills.filter((s) => s.name.trim()).map((s) => ({ ...s, name: s.name.trim() })),
     experience: { years: Math.max(0, Math.min(60, Number($("years").value) || 0)), recent_titles: lines("recent", 5), ...(expDomains.length ? { domains: expDomains } : {}) },
-    search: { months: Number(picked("months")[0] ?? 6), start: $("start").value || new Date().toISOString().slice(0, 10) },
+    search: { months: Number(picked("months")[0] ?? 3), start: $("start").value || new Date().toISOString().slice(0, 10) },
     want, rules: lines("rules", 15), strengths: lines("strengths", 5),
   };
   if ($("keepResume").checked && $("resume").value.trim()) p.resume_text = $("resume").value.slice(0, 40000);

@@ -183,7 +183,7 @@ export function emptyProfile(today = new Date()) {
   return {
     format: PROFILE_FORMAT, created: today10(today), read_by: "hand", summary: "", skills: [],
     experience: { years: 0, recent_titles: [] },
-    search: { months: 6, start: today10(today) },
+    search: { months: 3, start: today10(today) },
     want: { titles: [], functions: [], levels: [], remote: "ok" },
     rules: [], strengths: [],
   };

@@ -8,7 +8,7 @@ import { buildMission, readSitMap, DEMO_SIT } from "../web/mission.js";
 import { emptyProfile } from "../web/profile.js";
 import { buildRegistry } from "../scripts/build-registry.mjs";
 import { longPlan, asksSpaced } from "../web/attention.js";
-import { trackerRows, markDone, skip, undo, pushWeek, setNotes, addApplied, appliedCsv, toIcs, trackerFile, readTracker, TRACKER_FORMAT } from "../web/tracker.js";
+import { trackerRows, markDone, skip, undo, pushWeek, setNotes, addApplied, appliedCsv, toIcs, trackerFile, readTracker, openRoleAlert, TRACKER_FORMAT } from "../web/tracker.js";
 
 const TODAY = new Date("2026-12-25T12:00:00Z");
 const registry = JSON.parse(buildRegistry());
@@ -67,7 +67,7 @@ test("the calendar file has one all-day event per step still to do, escaped and 
   const ics = toIcs({ patagonia: plan, duolingo: planFor("duolingo", 1) }, { today: TODAY });
   assert.ok(ics.startsWith("BEGIN:VCALENDAR\r\nVERSION:2.0\r\n"));
   assert.ok(ics.endsWith("END:VCALENDAR\r\n"));
-  assert.equal((ics.match(/BEGIN:VEVENT/g) ?? []).length, 5 + 3);
+  assert.equal((ics.match(/BEGIN:VEVENT/g) ?? []).length, 8 + 4);
   assert.doesNotMatch(ics, /UID:patagonia-t1-/, "a done step is not in the calendar");
   const t2 = plan.touchpoints[1];
   assert.match(ics, new RegExp(`DTSTART;VALUE=DATE:${t2.window.start.replace(/-/g, "")}`));
@@ -79,7 +79,22 @@ test("the calendar file has one all-day event per step still to do, escaped and 
   assert.match(unfolded, /DESCRIPTION:.*\\nWhy: /, "newlines are escaped");
   assert.doesNotMatch(unfolded.split("\r\n").filter((l) => l.startsWith("DESCRIPTION:")).join(""), /[^\\][,;]/, "commas and semicolons are escaped");
   const one = toIcs({ patagonia: plan, duolingo: planFor("duolingo", 1) }, { today: TODAY, ids: ["duolingo"] });
-  assert.equal((one.match(/BEGIN:VEVENT/g) ?? []).length, 3);
+  assert.equal((one.match(/BEGIN:VEVENT/g) ?? []).length, 4);
+});
+
+test("the referral step is due when an open role fits, and never for a closed one", () => {
+  const plan = planFor("patagonia", 3);
+  const p = emptyProfile(TODAY);
+  p.want = { titles: ["Engineering Manager"], functions: ["engineering"], levels: ["lead"], remote: "ok" };
+  const roles = [
+    { id: "a", title: "Engineering Manager, Platform", function: "engineering", level: "lead" },
+    { id: "b", title: "Engineering Manager, Data", function: "engineering", level: "lead", closed_at: "2026-12-01" },
+    { id: "c", title: "Store Associate", function: "other", level: "ic" },
+  ];
+  assert.deepEqual(openRoleAlert(plan, roles, p).map((r) => r.id), ["a"]);
+  assert.deepEqual(openRoleAlert({ ...plan, target: { ...plan.target, role_ids: ["c"] } }, roles, null).map((r) => r.id), ["c"], "without a profile, the target's roles count");
+  const { on_open, ...old } = plan;
+  assert.deepEqual(openRoleAlert(old, roles, p), [], "an old plan has no referral step");
 });
 
 test("the applied list exports in job scout's applied.csv format", () => {

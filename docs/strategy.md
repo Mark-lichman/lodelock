@@ -2,25 +2,40 @@
 
 The strategy step turns a mission, a profile and one company into a long plan. Its aim: one person inside the company knows your work before a role opens. The page is `web/plan.html`. Open it from "Make a plan" on any card on the match page or on a company page.
 
-The plan file is `lodelock-plan/2` ([schema/plan.schema.json](../schema/plan.schema.json)). It has five parts, in this order:
+The plan file is `lodelock-plan/2` ([schema/plan.schema.json](../schema/plan.schema.json)). It has six parts, in this order:
 
 1. **Target role.** One role to reach, such as "Engineering manager, Growth". The reason cites the roles history, for example "6 engineering roles seen in 12 months, 3 open now, 2 of the roles that fit you name the Growth team". A team is named only when at least two roles name it. With no roles history, the plan says so.
-2. **Research list.** Searches you run to find the team and its public work: the company's own site, talks, GitHub, podcasts, news, and a LinkedIn people search for the target role. Every link is a search. The plan never names a person, and no code fetches LinkedIn.
-3. **Touchpoints.** Dated steps over your profile's search length (6 months without a profile). Each has a kind, a date window, an action, a reason, and for engage, share and ask, a draft message.
-4. **The first 90 days:** skill gaps, a portfolio project, an outreach list, questions to ask and a week-by-week task list, as in 0.1.
+2. **Research list.** Searches you run. The first finds your 1st and 2nd degree LinkedIn connections at the company. The rest find the team and its public work: the company's own site, talks, GitHub, podcasts, news, and a LinkedIn people search for the target role. Every link is a search. The plan never names a person, and no code fetches LinkedIn.
+3. **Touchpoints.** Dated steps over your profile's search length (3 months if you have not said). Each has a kind, a date window, an action, a reason, and for talk, engage, share and ask, a draft message.
+4. **When a role opens** (`on_open`). A referral request with no date. The tracker shows it as due as soon as the company has an open role that fits you.
+5. **The first 90 days:** skill gaps, a portfolio project, an outreach list, questions to ask and a week-by-week task list, as in 0.1.
 
 ## Touchpoints
 
-| Search length | Steps |
-|---|---|
-| 1 month | engage, share, ask. The ask comes in week 2. |
-| 3 months | follow, engage, share, ask |
-| 6 months | follow, engage, contribute, publish, share, ask |
-| 12 months | follow, engage, contribute, publish, share, ask, engage, ask |
+Every plan has two tracks. The fast track finds who you already know and asks for a talk in weeks 3 to 6. The long track (follow, engage, share) builds the tie with the team. The steps overlap.
 
-- Short searches skip `contribute` and `publish`, because those take months. Their `share` step sends past work in place of a project write-up.
-- The plan has at most one `ask` per 90 days. A test checks it for every search length.
-- Each window follows the one before it, and the last one ends inside the search length.
+| Search length | Steps | Talk request | Later ask |
+|---|---|---|---|
+| 1 month | connect, talk, share, review | Days 5 to 11 | None |
+| 3 months (default) | connect, follow, talk, engage, share, review | Weeks 3 to 6 | None |
+| 6 months | connect, follow, talk, engage, contribute, publish, share, ask, review | Weeks 3 to 6 | Days 113 to 140 |
+| 12 months | the 6 month steps, plus engage, ask, review | Weeks 3 to 6 | Days 141 to 168, and 251 to 281 |
+
+- A talk and an ask both count as asks. The plan has at most one per 90 days, and a test checks it for every length.
+- The referral request for an open role (`on_open`) is the one ask that does not wait. A role like yours fills in about 75 days, so a dated ask misses it.
+- Every plan ends with a review: extend the plan, or move to the next company.
+- Short searches skip `contribute` and `publish`. Their `share` step sends past work in place of a project write-up. In longer plans the project takes two or three weeks.
+
+### Why 3 months is the default
+
+| Finding | Source |
+|---|---|
+| Referred candidates reach an interview 40% of the time, cold applicants 3% | [Ashby, referrals report](https://www.ashbyhq.com/talent-trends-report/reports/referrals?read=full), data 2021 to 2024 |
+| Moderately weak ties produce the most job moves, more so in digital industries | [Rajkumar et al., Science, 2022](https://pubmed.ncbi.nlm.nih.gov/36107999/) |
+| Technical roles take a median 75 days to fill | [Ashby 2026 benchmarks](https://www.ashbyhq.com/talent-trends-report/reports/recruiting-operations-benchmarks-talent-trends?view=full), data to March 2026 |
+| The median unemployment spell in professional and business services was 10.6 weeks in 2025, the mean 23.7 | [BLS table 32](https://www.bls.gov/cps/cpsaat32.htm) |
+
+No study measures informational interviews, or how long a contact takes to become a referral. The 90 days between asks is a design choice.
 
 ## The fact check
 
@@ -42,7 +57,7 @@ The page shows what the check removed or flagged under each message.
 | Uses | The match result, the registry evidence, the profile and the roles history | The same, plus the person's skills note |
 | Sends data | No | Mission roles, own words and weights, the skills note, the profile's skills, strengths and target titles, the target role, the company's open role titles and its public evidence go to Claude. Never the resume text, the rules or the pay floor. |
 
-The AI draft returns `LONG_SCHEMA` in `web/strategy.js`: the 0.1 draft plus three messages (engage, share, ask). The schema has no field for a person's name. The target role, the research list and the dates always come from the browser, so the AI cannot change what the plan cites. The page checks the draft with `isDraft()` and runs the fact check on the messages before it shows them. "Download the plan" saves a Markdown file with a checkbox per step and task.
+The AI draft returns `LONG_SCHEMA` in `web/strategy.js`: the 0.1 draft plus four messages (talk, engage, share, ask). Each message names one specific detail about the team as a placeholder. The schema has no field for a person's name. The target role, the research list and the dates always come from the browser, so the AI cannot change what the plan cites. The page checks the draft with `isDraft()` and runs the fact check on the messages before it shows them. "Download the plan" saves a Markdown file with a checkbox per step and task.
 
 The template's questions come from signals that matter to the person (weight 2 or 3) and have weak, claimed, stale or missing evidence.
 

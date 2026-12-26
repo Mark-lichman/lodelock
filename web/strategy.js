@@ -79,8 +79,9 @@ export const LONG_SCHEMA = {
   properties: {
     draft: DRAFT_SCHEMA,
     messages: {
-      type: "object", additionalProperties: false, required: ["engage", "share", "ask"],
+      type: "object", additionalProperties: false, required: ["talk", "engage", "share", "ask"],
       properties: {
+        talk: { type: "string", description: "A request for a 20 minute talk about the team, sent to someone the person knows there, under 60 words. Name one specific thing the team shipped or said, as <one specific thing>." },
         engage: { type: "string", description: "A reply to one of the team's public posts or talks, under 75 words. Use <topic> for the post." },
         share: { type: "string", description: "A note that sends the portfolio project write-up to the target role, under 120 words. Use <link> for the link." },
         ask: { type: "string", description: "One clear ask: a 20 minute talk or a referral for an open role, under 75 words." },
@@ -115,7 +116,7 @@ export function strategyRequest(mission, company, skills = "", extra = null) {
 function longRequest({ profile, target, roles = [], months }) {
   const p = profile ?? {};
   return {
-    search_months: [1, 3, 6, 12].includes(months) ? months : 6,
+    search_months: [1, 3, 6, 12].includes(months) ? months : 3,
     profile: {
       skills: (p.skills ?? []).slice(0, 30).map((x) => clip(x.name, 60)),
       strengths: (p.strengths ?? []).slice(0, 5).map((x) => clip(x, 200)),
@@ -148,7 +149,7 @@ export function templatePlan({ mission, company, skills = "", today = new Date()
     ],
     project: {
       title: `Proof of work: ${work}`.slice(0, 80),
-      what: `Build something small and public that applies ${work} to a problem ${company.name}'s customers have. Keep it to one weekend a week for six weeks.`,
+      what: `Build something small and public that applies ${work} to a problem ${company.name}'s customers have. Keep it to two or three weeks, so it never delays an ask.`,
       serves_you: `It is practice at ${work}, the work your mission names.`,
       serves_them: `It shows ${company.name} you understand its customers before you ask for anything.`,
       steps: [
@@ -160,21 +161,22 @@ export function templatePlan({ mission, company, skills = "", today = new Date()
       ],
     },
     outreach: [
+      { who: `People you already know at ${company.name}`, why: "A warm introduction is the fastest path in, and referred people reach interviews far more often.", how: "Run the connections search in the research list, and ask the closest one for a 20 minute talk." },
       { who: `People who do ${work} at ${company.name}`, why: "They know what the job is like and which skills matter.", how: "Find them on LinkedIn or the company blog, and ask one specific question about their work." },
       { who: "Former employees", why: "They can speak freely about how the company treats staff in hard years.", how: "Search LinkedIn for past titles at the company and ask for 15 minutes." },
       { who: "The hiring manager for the role you want", why: "They decide, and a project that fits their customers stands out.", how: "Send the case study with two sentences on why you built it." },
     ],
     questions,
     weeks: [
-      { label: "Weeks 1-2", focus: "Check the evidence", tasks: [
+      { label: "Weeks 1-2", focus: "Find who you know", tasks: [
+        "Run the connections search and list everyone you know there, or one step away.",
         ...toCheck.slice(0, 2).map((r) => `Read the sources for ${r.label.toLowerCase()} and note anything that changed.`),
-        `Read the company's mission and its last annual or impact report.`,
       ].slice(0, 4) },
-      { label: "Weeks 3-4", focus: "Find the gap", tasks: ["Read three open job posts and list the skills you lack.", "Have two conversations with people who work there now or did before."] },
-      { label: "Weeks 5-6", focus: "Start the project", tasks: ["Pick the customer problem and sketch the smallest useful version.", "Start one course or book for your biggest skill gap."] },
-      { label: "Weeks 7-8", focus: "Build in the open", tasks: ["Finish a first version and show it to two people with the problem.", "Post a short note on what you learned."] },
-      { label: "Weeks 9-10", focus: "Reach out", tasks: ["Write the one-page case study.", "Send it to the people on your outreach list, one at a time."] },
-      { label: "Weeks 11-12", focus: "Apply", tasks: ["Apply to the best-fit role with the case study linked.", "Ask your questions about governance in every interview."] },
+      { label: "Weeks 3-4", focus: "Ask for a talk", tasks: ["Ask the closest contact for a 20 minute talk about the team.", "Read three open job posts and list the skills you lack."] },
+      { label: "Weeks 5-6", focus: "Start a small project", tasks: ["Pick one customer problem from the talk or the company's reports.", "Sketch the smallest useful version."] },
+      { label: "Weeks 7-8", focus: "Build in the open", tasks: ["Finish a first version and show it to two people with the problem.", "Write the one-page case study."] },
+      { label: "Weeks 9-10", focus: "Share the work", tasks: ["Send the case study to the people you talked to, one at a time.", "If a role that fits opens, ask your contact for a referral within three days."] },
+      { label: "Weeks 11-12", focus: "Review", tasks: ["Apply to any role that fits, with the case study linked.", "Decide: extend the plan, or move to the next company on your list."] },
     ],
   };
   return { format: PLAN_FORMAT, created: today.toISOString().slice(0, 10), company: { id: company.id, name: company.name }, score: match.score, skills: clip(skills, 800), source: "template", draft };
