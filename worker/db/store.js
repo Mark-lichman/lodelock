@@ -225,11 +225,21 @@ export async function putGrowth(db, companyId, events, { writer, at = new Date()
 // Roles first seen in the last 30 days, and in the 90 days before, by company. The pace of new roles.
 // first_seen is the posting date, so a board read for the first time shows only roles still open, and those skew
 // new. watched is 1 only if a role of the company closed 90 days ago or more: proof the board was read back then.
+// Postings that never lead to a hire are left out (docs/fit.md#likely-to-hire-soon):
+// - a repost: the same title and place again within 60 days counts once;
+// - an evergreen role: open more than 60 days, closed or not.
 export async function hiringMomentum(db, { today = new Date() } = {}) {
   const day = (n) => new Date(today.getTime() - n * 86400000).toISOString().slice(0, 10);
-  return (await db.prepare(`SELECT r.company_id, SUM(r.first_seen >= ?) AS last30, SUM(r.first_seen < ?) AS prior90,
+  const role = "lower(r.title) || '|' || coalesce(lower(r.location), '')";
+  return (await db.prepare(`SELECT r.company_id,
+      COUNT(DISTINCT CASE WHEN r.first_seen >= ? AND NOT EXISTS (SELECT 1 FROM roles p WHERE p.company_id = r.company_id
+        AND lower(p.title) = lower(r.title) AND coalesce(lower(p.location), '') = coalesce(lower(r.location), '')
+        AND p.first_seen < r.first_seen AND julianday(r.first_seen) - julianday(p.first_seen) <= 60) THEN ${role} END) AS last30,
+      COUNT(DISTINCT CASE WHEN r.first_seen < ? THEN ${role} END) AS prior90,
       EXISTS (SELECT 1 FROM roles c WHERE c.company_id = r.company_id AND c.closed_at <= ?) AS watched
-    FROM roles r WHERE r.first_seen >= ? GROUP BY r.company_id ORDER BY r.company_id`).bind(day(30), day(30), day(90), day(120)).all()).results;
+    FROM roles r WHERE r.first_seen >= ?
+      AND julianday(coalesce(r.closed_at, ?)) - julianday(r.first_seen) <= 60
+    GROUP BY r.company_id ORDER BY r.company_id`).bind(day(30), day(30), day(90), day(120), day(0)).all()).results;
 }
 
 export async function listBoards(db) {

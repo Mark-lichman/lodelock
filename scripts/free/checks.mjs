@@ -116,6 +116,44 @@ export function txRows(rows, source) {
   }));
 }
 
+// A CSV file as rows of strings. Handles quoted fields with commas, quotes and line breaks.
+export function parseCsv(text) {
+  const rows = [];
+  let row = [], cell = "", quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (quoted) {
+      if (ch === '"' && text[i + 1] === '"') { cell += '"'; i++; }
+      else if (ch === '"') quoted = false;
+      else cell += ch;
+    } else if (ch === '"') quoted = true;
+    else if (ch === ",") { row.push(cell); cell = ""; }
+    else if (ch === "\n" || ch === "\r") {
+      if (ch === "\r" && text[i + 1] === "\n") i++;
+      row.push(cell); rows.push(row); row = []; cell = "";
+    } else cell += ch;
+  }
+  if (cell || row.length) { row.push(cell); rows.push(row); }
+  return rows.filter((r) => r.some((c) => c !== ""));
+}
+
+// Big Local News's consolidated WARN file: one row per notice from about 40 states, gathered from each state's
+// own WARN records. Columns: hash_id, postal_code, company, location, notice_date, effective_date, jobs,
+// is_temporary, is_closure, is_amendment. Amendments are left out, so one notice counts once.
+// skip: postal codes read from the state's own file instead.
+export function blnRows(rows, source, skip = []) {
+  const h = rows[0] ?? [];
+  const at = (n) => h.indexOf(n);
+  const [si, ci, li, ni, ei, ki, xi, ai] = ["postal_code", "company", "location", "notice_date", "effective_date", "jobs", "is_closure", "is_amendment"].map(at);
+  if (ci < 0 || si < 0) return [];
+  const day = (s) => (/^\d{4}-\d{2}-\d{2}/.test(s ?? "") ? s.slice(0, 10) : null);
+  return rows.slice(1).filter((r) => r[ci] && /^[A-Z]{2}$/.test(r[si]) && !skip.includes(r[si]) && !/^true$/i.test(r[ai] ?? "")).map((r) => ({
+    name: r[ci].replace(/\s+/g, " ").trim(), key: warnName(r[ci]), notice: day(r[ni]), date: day(r[ei]) ?? day(r[ni]),
+    count: Number.parseInt(r[ki], 10) || null, place: [r[li], r[si]].filter(Boolean).join(", ").replace(/\s+/g, " ").trim(),
+    type: /^true$/i.test(r[xi] ?? "") ? "Closure" : "", source: { ...source, title: `${source.title} (${r[si]})` },
+  }));
+}
+
 // A layoffs signal from the WARN rows that name this company exactly, or null.
 // Only a company with at least one notice gets a signal: no notice in two states is not proof of no layoffs.
 export function warnSignal(company, rows, today, searched) {
@@ -137,6 +175,27 @@ export function warnSignal(company, rows, today, searched) {
     summary: `${n} WARN ${n > 1 ? "notices name" : "notice names"} ${company.name}. Matched by the exact company name, so check that each notice is this company.`,
     events, searched,
     ...(oneWord ? { open_questions: ["The company name is one word, so the notice is likely another company with that name. Check the place and the date."] } : {}),
+  };
+}
+
+// Adds WARN events to a layoffs signal the record already has, so the company page's layoff history lists them.
+// An event with the same date and source as one already there is left out. Returns the new signal, or null if
+// no event is new. The signal keeps its own status and summary, and gains one sentence on the notices added.
+export function mergeWarn(old, warn) {
+  if (!old || !warn?.events?.length) return null;
+  const events = old.events ?? [];
+  const seen = new Set(events.map((e) => `${e.date} ${e.sources?.[0]?.url ?? ""} ${e.summary ?? ""}`));
+  const fresh = warn.events.filter((e) => !seen.has(`${e.date} ${e.sources[0].url} ${e.summary}`)
+    && !events.some((x) => x.date === e.date && x.sources?.some((s) => s.url === e.sources[0].url)));
+  if (!fresh.length) return null;
+  const n = fresh.length;
+  const note = `${n} WARN ${n > 1 ? "notices" : "notice"} added from state records, matched by the exact company name.`;
+  return {
+    ...old,
+    summary: [old.summary, note].filter(Boolean).join(" "),
+    events: [...events, ...fresh].sort((a, b) => a.date.localeCompare(b.date)),
+    searched: [...new Set([...(old.searched ?? []), ...(warn.searched ?? [])])],
+    ...(warn.open_questions ? { open_questions: [...new Set([...(old.open_questions ?? []), ...warn.open_questions])] } : {}),
   };
 }
 

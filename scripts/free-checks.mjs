@@ -8,26 +8,43 @@
 import { readFileSync } from "node:fs";
 import validateCompany from "../worker/db/validate-company.js";
 import { readXlsx } from "./free/xlsx.mjs";
-import { USER_AGENT, BCORP_BASE, bcorpSlugs, bcorpGuesses, bcorpSignal, bcorpListed, pbcSignal, readOwnPages, caRows, txRows, warnSignal } from "./free/checks.mjs";
+import { USER_AGENT, BCORP_BASE, bcorpSlugs, bcorpGuesses, bcorpSignal, bcorpListed, pbcSignal, readOwnPages, caRows, txRows, blnRows, parseCsv, warnSignal, mergeWarn } from "./free/checks.mjs";
 
 export const WARN_FILES = [
   { state: "ca", url: "https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn_report1.xlsx", title: "WARN report, July 2026 to date", publisher: "California Employment Development Department", sheet: "Detailed WARN Report" },
   ...[2024, 2025, 2026].map((y) => ({ state: "tx", url: `https://www.twc.texas.gov/sites/default/files/oei/docs/warn-act-listings-${y}-twc.xlsx`, title: `WARN Act listings ${y}`, publisher: "Texas Workforce Commission" })),
 ];
-export const WARN_SEARCHED = ["California EDD WARN report, July 2026 to date", "Texas Workforce Commission WARN listings, 2024 to 2026"];
+// Every other state: Big Local News (Stanford University) gathers each state's WARN records into one file,
+// under the Apache 2.0 license. California and Texas come from the states' own files above.
+export const WARN_BLN = {
+  url: "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/transformer/data/warn-transformer/processed/consolidated.csv",
+  page: "https://github.com/biglocalnews/warn-github-flow/blob/transformer/data/warn-transformer/processed/consolidated.csv",
+  title: "WARN notices from state records", publisher: "Big Local News, Stanford University", skip: ["CA", "TX"],
+};
+// WARN notices from the last 10 years only.
+export const WARN_SINCE = (today) => `${Number(today.slice(0, 4)) - 10}${today.slice(4)}`;
+export const WARN_SEARCHED = ["California EDD WARN report, July 2026 to date", "Texas Workforce Commission WARN listings, 2024 to 2026",
+  "Big Local News WARN notices from about 40 other states and DC"];
 
 const arg = (n) => process.argv.find((a) => a.startsWith(`--${n}=`))?.slice(n.length + 3);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const get = (u, accept = "*/*") => fetch(u, { headers: { "User-Agent": USER_AGENT, Accept: accept }, redirect: "follow" });
 
 // Pure: the record with the new signals, and the names of the signals added.
-export function withSignals(company, found) {
+// found: new signals, kept only where the record has none. merged: signals that replace the record's own,
+// such as a layoffs signal with WARN events added.
+export function withSignals(company, found, merged = {}) {
   const signals = { ...(company.signals ?? {}) };
   const added = [];
   for (const [key, s] of Object.entries(found)) {
     if (!s) continue;
     const old = signals[key];
     if (old && old.status !== "unknown") continue;
+    signals[key] = s;
+    added.push(key);
+  }
+  for (const [key, s] of Object.entries(merged)) {
+    if (!s || added.includes(key)) continue;
     signals[key] = s;
     added.push(key);
   }
@@ -71,13 +88,25 @@ async function main() {
       const source = { url: f.url, title: f.title, publisher: f.publisher };
       warn.push(...(f.state === "ca" ? caRows(rows, source) : txRows(rows, source)));
     }
-    console.log(`WARN: ${warn.length} notices`);
+    const bln = await get(WARN_BLN.url, "text/csv");
+    if (bln.ok) warn.push(...blnRows(parseCsv(await bln.text()), { url: WARN_BLN.page, title: WARN_BLN.title, publisher: WARN_BLN.publisher }, WARN_BLN.skip));
+    else console.log(`Big Local News WARN file: HTTP ${bln.status}, so only California and Texas are read`);
+    // Older notices often name a different company that once used the name, such as a 1998 "Lovable Company".
+    warn = warn.filter((r) => r.date >= WARN_SINCE(today));
+    console.log(`WARN: ${warn.length} notices since ${WARN_SINCE(today)}`);
   }
 
   const tally = { b_corp: 0, legal_purpose: 0, layoffs: 0, written: 0, failed: 0 };
   for (const [i, c] of companies.entries()) {
     const found = {};
-    if (only.has("warn") && !(c.signals?.layoffs)) found.layoffs = warnSignal(c, warn, today, WARN_SEARCHED);
+    const merged = {};
+    if (only.has("warn")) {
+      const w = warnSignal(c, warn, today, WARN_SEARCHED);
+      const old = c.signals?.layoffs;
+      // A record with no layoff evidence gets the WARN signal. A record with some gets the new notices added.
+      if (!old || (old.status === "unknown" && !old.events?.length)) found.layoffs = w;
+      else merged.layoffs = mergeWarn(old, w);
+    }
     if (only.has("bcorp") && !(c.signals?.b_corp)) {
       const guesses = bcorpGuesses(c, slugs);
       for (const slug of guesses) {
@@ -97,7 +126,7 @@ async function main() {
     if (only.has("pbc") && c.website && !(c.signals?.legal_purpose && c.signals.legal_purpose.status !== "unknown")) {
       found.legal_purpose = pbcSignal(c, await readOwnPages(c.website, (u, o) => fetch(u, o)), today);
     }
-    const { company, added } = withSignals(c, found);
+    const { company, added } = withSignals(c, found, merged);
     if (!added.length) continue;
     for (const k of added) tally[k]++;
     if (!validateCompany(company)) { tally.failed++; console.log(`${c.id}: fails the schema`, JSON.stringify(validateCompany.errors.slice(0, 3))); continue; }
