@@ -105,7 +105,7 @@ A new page per company. Sections:
 3. **People and automation:** where the company sits between "makes work easier" and "replaces people", shown twice: for its product and for its own staff. Under each, the roles it says it helps and the roles it says it replaces, each with a quote. If a replaced role matches the person's own function, a warning says so. See `automation_stance` in [database.md](database.md#the-automation-stance-signal).
 4. **Founder mission:** the protection tags as a scored row, and the completeness tags as a 0 to 5 count. Each tag opens its quote, speaker and link. The founder's quote sits beside the person's own words from the mission step.
 5. **Governance signals:** the 0.1 evidence panel, with the evidence kind on each source.
-6. **Roles:** open roles that fit, then the 12-month history by function and level. Each open role links to its live posting.
+6. **Roles:** open roles that fit, then the 12-month history by function and level. Each open role links to its live posting and has a "Check my resume against this role" button. The check runs [`@pranavraut033/ats-checker`](https://pranavraut033.github.io/ats-checker/docs) in the browser and shows a keyword match score, matched and missing keywords, and "Add to my skills" for each missing one. The page calls it a keyword match, not an ATS score.
 7. **Actions:** "Make a plan", "Suggest a correction", "Add evidence".
 
 ### 5. Strategy
@@ -143,6 +143,7 @@ One row per company in the person's plans:
 |---|---|---|---|
 | Resume read | `POST /api/lodelock/profile` | Resume text with email, phone, street and URL lines removed | Name line, contact lines |
 | Strategy draft | `POST /api/lodelock/strategy` | Profile skills, strengths and target titles, mission own words and weights, the company's public evidence and roles | Resume text, rules, pay floor |
+| Keyword check | `GET /api/lodelock/v1/roles/<id>/posting` | Only the role id. The resume stays in the browser. | The resume |
 | Enrichment | Server side | The company's public web pages | Anything about a job seeker |
 
 Each button that sends data says so, and says it costs one AI call.
@@ -190,5 +191,6 @@ Import from job scout reads the four `profile.md` headings and maps each one bac
 | Short searches | Mission weights of 1 and 2 count at 0.5 (1 month) or 0.75 (3 months). Weight 3 and dealbreakers never drop. |
 | Who the person reaches | A role, plus searches. Never a name. |
 | Automation stance | Signal 14, shown for the product and for the staff, with the roles touched. A match with the person's own function shows a warning but does not change the score. |
+| Keyword check | `ats-checker` (MIT), pinned in `web/vendor/`, behind the `web/keywords.js` wrapper |
 | Founder mission score | Protection tags score. Completeness tags show but do not score. |
 | Company statements | 1.0 once a person verifies them, 0.5 before. See [database.md](database.md). |
