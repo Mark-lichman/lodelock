@@ -106,7 +106,7 @@ Surveys find 18 to 30% of postings never lead to a hire. The pace count leaves o
 
 ### On the page
 
-Each card lists the signs under "Likely to hire soon", and each links to its public record. A recent layoff shows under "Caution, recent layoff". The "Likely to hire soon only" box hides every other company.
+Each card lists the signs under "Likely to hire soon", and each links to its public record. A recent layoff shows under "Caution, recent layoff". The "Likely to hire for roles that fit soon" box shows only companies with a sign that is not weak and a need for your kinds of work: an open role that fits or comes close, or a similar role this year.
 
 `scripts/growth-signals.mjs` reads the records and saves them. It makes no AI call, so it costs nothing:
 
