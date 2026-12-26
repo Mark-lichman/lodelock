@@ -9,28 +9,27 @@ This runbook takes Lodelock 0.2 live at jointlc.org/lodelock/, with the public d
 
 ## 2. Point jointlc.org at the release (maintainer)
 
-In the jointlc.org repo:
+Merge the jointlc.org pull request "Mount Lodelock 0.2" (jointlc PR 3). It does the following:
 
-1. Set `ref` in `lodelock.json` to `v0.2.0`.
-2. Mount every Lodelock route: `/api/lodelock/strategy`, `/api/lodelock/profile` and `/api/lodelock/v1/*`. Import `handle` and `scheduled` from `vendor/lodelock/worker/index.js`.
-3. Give Lodelock its own rate limit bindings. jointlc.org already uses `READ_LIMIT` for its own routes at 4 a minute, which is too low for Lodelock's pages. Bind Lodelock's limits under `LODELOCK_*` names and pass them to `handle()` under Lodelock's names:
+- Pins `lodelock.json` to `v0.2.0`.
+- Hands every `/api/lodelock/*` path to Lodelock's `handle()`, and runs its `scheduled()` from the cron `17 * * * *`.
+- Sets the vars `ENRICH_PER_RUN: "0"` and `BOARD_CHECKS_PER_RUN: "20"`. Enrichment stays off until step 5 below.
+- Gives Lodelock its own rate limit bindings. jointlc.org already uses `READ_LIMIT` for its own routes at 4 a minute, which is too low for Lodelock's pages. `lodelockEnv()` in its `worker/index.js` passes these to `handle()` under Lodelock's names:
 
 | Lodelock reads | jointlc.org binding | Limit |
 |---|---|---|
-| `STRATEGY_LIMIT` | `STRATEGY_LIMIT` (exists) | 3 a minute |
+| `STRATEGY_LIMIT` | `STRATEGY_LIMIT` | 3 a minute |
 | `READ_LIMIT` | `LODELOCK_READ_LIMIT` | 120 a minute |
 | `SUBMIT_LIMIT` | `LODELOCK_SUBMIT_LIMIT` | 5 a minute |
 | `INTAKE_LIMIT` | `LODELOCK_INTAKE_LIMIT` | 10 a minute |
 
-4. Add the D1 binding `DB`, with `migrations_dir` set to `vendor/lodelock/worker/db/migrations`.
-5. Add the cron trigger `17 * * * *` and call Lodelock's `scheduled()` from the Worker's `scheduled` handler.
-6. Add the vars `ENRICH_PER_RUN: "0"` and `BOARD_CHECKS_PER_RUN: "20"`. Enrichment stays off until step 5 below.
+Until the database exists, the database routes answer 503 and the cron does nothing.
 
 ## 3. Create the database (maintainer, Cloudflare account)
 
 In the jointlc.org repo, after `node lodelock.cjs` fetched the release:
 
-1. `npx wrangler d1 create lodelock`. Put the id it prints into the `DB` binding.
+1. `npx wrangler d1 create lodelock`. In `wrangler.jsonc`, uncomment the `d1_databases` block and put in the id it prints.
 2. `npx wrangler d1 migrations apply lodelock --remote`
 3. In the Lodelock repo, `npm run seed`. Then, in the jointlc.org repo, `npx wrangler d1 execute lodelock --remote --file <lodelock>/worker/db/seed.sql`.
 4. `npx wrangler secret put LODELOCK_KEYS`: the JSON map from each key's SHA-256 to its writer ([database.md](database.md#write-api)). Make one `maintainer:`, one `fetcher:` and one `scout:` key.
