@@ -3,7 +3,8 @@
 // to its writer, for example {"9f86...": "maintainer:Mark-lichman", "2c26...": "fetcher:weekly"}.
 import validateCompany from "./db/validate-company.js";
 import { getCompany, getMeta, listCompanies, dumpAll, putCompany, setStale, listChanges, getChange, listRoles,
-  addCandidates, listCandidates, countSubmissions, roleHistory, listBoards } from "./db/store.js";
+  addCandidates, listCandidates, countSubmissions, roleHistory, listBoards, listGrowth, putGrowth, hiringMomentum } from "./db/store.js";
+import { growthEventError } from "../web/growth.js";
 import { enrich, signalsFrom } from "./enrich.js";
 import { handleIntake } from "./intake.js";
 import { checkBoards, getPosting } from "./roles.js";
@@ -128,6 +129,14 @@ export async function handleApi(req, env, deps = {}) {
     }
     // GET /boards: every job board and its company. Boards are public pages, so this needs no key.
     if (parts[0] === "boards" && parts.length === 1) return read({ boards: await listBoards(db) });
+    // GET /growth?since=YYYY-MM-DD: fund raises and contracts since the date (default 12 months), and the pace of
+    // new roles by company. See docs/fit.md#likely-to-hire-soon.
+    if (parts[0] === "growth" && parts.length === 1) {
+      return read({
+        growth: await listGrowth(db, { since: dateParam(q.get("since")) ?? yearBefore(new Date()) }),
+        momentum: await hiringMomentum(db),
+      });
+    }
     // GET /roles/history?since=YYYY-MM-DD: counts by company, function and level. Defaults to the last 12 months.
     if (parts[0] === "roles" && parts[1] === "history" && parts.length === 2) {
       return read({ history: await roleHistory(db, { since: dateParam(q.get("since")) ?? yearBefore(new Date()) }) });
@@ -216,6 +225,18 @@ export async function handleApi(req, env, deps = {}) {
       if (!validateCompany(company)) return send({ error: "The company fails the schema.", details: validateCompany.errors.slice(0, 20) }, 422);
       const { created } = await putCompany(db, company, { writer, reason: reasonOf(reason) });
       return send({ ok: true, created }, created ? 201 : 200);
+    }
+
+    // PUT /companies/<id>/growth: a maintainer or fetcher adds growth signals from public records.
+    if (req.method === "PUT" && parts[0] === "companies" && parts[2] === "growth" && parts.length === 3) {
+      if (!/^(maintainer|fetcher):/.test(writer)) return send({ error: "Only a maintainer or fetcher key can add growth signals." }, 403);
+      const { events, reason } = b.data ?? {};
+      if (!reasonOf(reason)) return send({ error: "Give a reason, such as the script that found them." }, 400);
+      if (!Array.isArray(events) || !events.length || events.length > 50) return send({ error: "Give 1 to 50 events." }, 400);
+      const bad = events.map(growthEventError).find(Boolean);
+      if (bad) return send({ error: bad }, 400);
+      if (!(await getCompany(db, parts[1], { includeHidden: true }))) return send({ error: "No such company." }, 404);
+      return send({ ok: true, ...(await putGrowth(db, parts[1], events, { writer })) });
     }
 
     // PATCH /companies/<id>/signals/<key>: set or clear stale_since.

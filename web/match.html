@@ -29,6 +29,8 @@
   ol.list { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
   .applied { color: var(--muted); font-weight: 600; margin: 6px 0; }
   .best { color: var(--good, #1a7f37); margin: 6px 0; }
+  .soon { font-size: 15px; margin: 6px 0 0; }
+  .soon ul { margin: 2px 0 0; }
   .plain { list-style: none; padding: 0; margin: 12px 0 0; }
   .plain li { padding: 8px 0; border-top: 1px solid var(--line); }
   .co { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
@@ -112,6 +114,7 @@
       <div class="row">
         <label class="filter"><input type="checkbox" id="hideLight"> Hide light evidence</label>
         <label class="filter"><input type="checkbox" id="hideUnrev"> Hide unreviewed</label>
+        <label class="filter" id="soonBox" hidden><input type="checkbox" id="soonOnly"> Likely to hire soon only</label>
         <label class="filter" id="hideAppliedBox" hidden><input type="checkbox" id="hideApplied"> Hide companies I applied to</label>
         <span id="hireFilters" hidden>
           <label class="filter" style="display:inline-flex"><input type="checkbox" id="openOnly"> Open roles that fit only</label>
@@ -141,6 +144,7 @@ import { matchAll, highlights, FIT_LABELS, DEALBREAKER_LABELS } from "./match.js
 import { DEPTH_LABELS } from "./evidence.js";
 import { sourceList } from "./company.js";
 import { SEARCH_KEY, searchMonths } from "./profile.js";
+import { growthIndex, soonSigns } from "./growth.js";
 import { APPLIED_KEY, appliedIndex, appliedAt, appliedLine } from "./applied.js";
 import { companyHiring, hiringLine, searchFactor, searchDefaults, needsYou, bestFitOrder, loweredCount, workLikeYours, workLikeYoursText, yearAgo } from "./fit.js";
 
@@ -162,6 +166,8 @@ const applied = appliedIndex(load(APPLIED_KEY)?.rows ?? [], load("lodelock_plans
 let profile = null;
 // hiring: { open: Map(company id -> roles), history: Map(company id -> rows) }, or null when the database is offline.
 let hiring = null;
+// Growth signals by company id (growth.js), or null when the database is offline. Needs no profile.
+let growth = null;
 
 async function getJson(url) {
   const r = await fetch(url);
@@ -176,6 +182,7 @@ async function start() {
     $("loadErr").hidden = false;
     return;
   }
+  try { growth = growthIndex(await getJson("/api/lodelock/v1/growth")); } catch { growth = null; }
   profile = load("lodelock_profile");
   if (!isProfile(profile)) profile = null;
   if (profile) {
@@ -230,7 +237,14 @@ function rowHtml(r) {
 // One line for a company with no evidence: name, website and, with a profile, its hiring fit.
 function uncheckedRow(m) {
   const site = safeUrl(m.website);
-  return `<li><a href="company.html?id=${encodeURIComponent(m.id)}">${esc(m.name)}</a>${site ? ` <span class="status">${esc(new URL(site).host.replace(/^www\./, ""))}</span>` : ""}${m.hiring ? `<br><span class="small">${esc(hiringLine(m.hiring))}</span>` : ""}${m.applied ? `<br><span class="small applied">${esc(m.applied)}</span>` : ""}</li>`;
+  return `<li><a href="company.html?id=${encodeURIComponent(m.id)}">${esc(m.name)}</a>${site ? ` <span class="status">${esc(new URL(site).host.replace(/^www\./, ""))}</span>` : ""}${m.hiring ? `<br><span class="small">${esc(hiringLine(m.hiring))}</span>` : ""}${m.soon?.length ? `<br><span class="small soon">Likely to hire soon: ${esc(m.soon.map((s) => s.text).join(". "))}</span>` : ""}${m.applied ? `<br><span class="small applied">${esc(m.applied)}</span>` : ""}</li>`;
+}
+
+// Likely to hire soon: each sign links to its public record. See docs/fit.md#likely-to-hire-soon.
+function soonHtml(m) {
+  if (!m.soon?.length) return "";
+  const li = (s) => `<li>${safeUrl(s.url) ? `<a href="${esc(s.url)}" rel="noopener" target="_blank">${esc(s.text)}</a>` : esc(s.text)}</li>`;
+  return `<div class="soon"><b>Likely to hire soon:</b><ul>${m.soon.map(li).join("")}</ul></div>`;
 }
 
 const signed = (n) => `${n > 0 ? "+" : ""}${n}`;
@@ -254,6 +268,7 @@ function card(m, i, out) {
     <p class="meta">${esc(m.country)} · <span class="depth d-${m.depth}">${DEPTH_LABELS[m.depth]}</span>${m.review === "unreviewed" ? ` <span class="unrev">Unreviewed</span>` : ""} · evidence for ${m.evidence} of ${m.rows.length} signals · reviewed ${esc(m.last_reviewed)}${m.in_incorruptible ? " · named in <i>Incorruptible</i>" : ""}</p>
     ${hiring ? `<p class="two"><span><b>Governance</b> ${signed(m.score)}${full}</span></p>${hireHtml(m)}` : full ? `<p class="two">${full}</p>` : ""}
     ${!out && m.score > 0 && needsYou(m.hiring) ? `<p class="best"><b>Best fit:</b> fits your mission and hires for your kinds of work.</p>` : ""}
+    ${soonHtml(m)}
     ${m.applied ? `<p class="applied">${esc(m.applied)}</p>` : ""}
     ${m.warn ? `<p class="warn-box">${esc(m.warn)} It does not change the score.</p>` : ""}
     ${lines ? `<ul class="hl">${lines}</ul>` : ""}
@@ -263,7 +278,7 @@ function card(m, i, out) {
 }
 
 const LIGHT = ["light", "none"];
-const BOXES = { hideLight: "lodelock_hide_light", hideUnrev: "lodelock_hide_unreviewed", remoteOnly: "lodelock_remote_only", hideApplied: "lodelock_hide_applied" };
+const BOXES = { hideLight: "lodelock_hide_light", hideUnrev: "lodelock_hide_unreviewed", remoteOnly: "lodelock_remote_only", hideApplied: "lodelock_hide_applied", soonOnly: "lodelock_soon_only" };
 let current = null;
 for (const [id, key] of Object.entries(BOXES)) {
   $(id).checked = load(key) === 1;
@@ -292,7 +307,11 @@ function render(mission) {
     if (profile) m.warn = workLikeYoursText(workLikeYours(company, profile));
     if (hiring) m.hiring = companyHiring(hiring.open.get(m.id) ?? [], hiring.history.get(m.id) ?? [], profile);
   }
-  for (const m of [...all.ranked, ...all.ruledOut, ...all.unchecked]) m.applied = appliedLine(appliedAt(applied, m.name));
+  for (const m of [...all.ranked, ...all.ruledOut, ...all.unchecked]) {
+    m.applied = appliedLine(appliedAt(applied, m.name));
+    m.soon = growth ? soonSigns(growth.get(m.id)) : [];
+  }
+  const soonOnly = !!growth && $("soonOnly").checked;
   for (const m of all.unchecked) {
     m.website = registry.companies.find((c) => c.id === m.id)?.website;
     if (hiring) m.hiring = companyHiring(hiring.open.get(m.id) ?? [], hiring.history.get(m.id) ?? [], profile);
@@ -301,6 +320,7 @@ function render(mission) {
     if ($("hideLight").checked && LIGHT.includes(m.depth)) return false;
     if ($("hideUnrev").checked && m.review === "unreviewed") return false;
     if ($("hideApplied").checked && m.applied) return false;
+    if (soonOnly && !m.soon.length) return false;
     if (m.hiring && $("openOnly").checked && !(m.hiring.fits.length + m.hiring.near.length)) return false;
     if (m.hiring && $("remoteOnly").checked && ![...m.hiring.fits, ...m.hiring.near].some(remoteable)) return false;
     return true;
@@ -313,6 +333,7 @@ function render(mission) {
 
   $("noProfile").hidden = !!profile;
   $("hideAppliedBox").hidden = !applied.size;
+  $("soonBox").hidden = !growth;
   $("offline").hidden = !profile || !!hiring;
   $("hireControls").hidden = !profile;
   $("sort").disabled = !hiring;
@@ -331,9 +352,11 @@ function render(mission) {
   $("ruledOut").innerHTML = ruledOut.map((m, i) => card(m, i, true)).join("");
   $("outBox").hidden = !ruledOut.length;
   // Only the hiring filters apply here: every unchecked company is unreviewed and has no evidence.
-  const unchecked = all.unchecked.filter((m) => !($("hideApplied").checked && m.applied)).filter((m) => !m.hiring
+  const unchecked = all.unchecked.filter((m) => !($("hideApplied").checked && m.applied) && !(soonOnly && !m.soon.length)).filter((m) => !m.hiring
     || ((!$("openOnly").checked || m.hiring.fits.length + m.hiring.near.length) && (!$("remoteOnly").checked || [...m.hiring.fits, ...m.hiring.near].some(remoteable))));
-  if (hiring) unchecked.sort((a, b) => b.hiring.rank - a.hiring.rank || a.name.localeCompare(b.name));
+  const soonFirst = (a, b) => (b.soon.length ? 1 : 0) - (a.soon.length ? 1 : 0);
+  if (hiring) unchecked.sort((a, b) => soonFirst(a, b) || b.hiring.rank - a.hiring.rank || a.name.localeCompare(b.name));
+  else unchecked.sort((a, b) => soonFirst(a, b) || a.name.localeCompare(b.name));
   $("unchecked").innerHTML = unchecked.map(uncheckedRow).join("");
   $("uncheckedHead").textContent = `Not checked yet (${unchecked.length})`;
   $("uncheckedSort").textContent = hiring ? "Best hiring fit first." : "Add a profile to sort them by hiring fit.";
