@@ -61,6 +61,28 @@ Make a key and its hash:
 node -e "const k=require('crypto').randomBytes(24).toString('hex');console.log(k, require('crypto').createHash('sha256').update(k).digest('hex'))"
 ```
 
+## Intake
+
+`POST /api/lodelock/v1/intake` takes companies, job boards and open roles from a sender such as [verified-job-scout](https://github.com/Mark-lichman/verified-job-scout). The body follows [schema/intake.schema.json](../schema/intake.schema.json). The schema has no field for a person: no profile, score, application or email.
+
+A sender key (writer `scout:<name>`) is optional. Without one, the Worker stores a hash of the IP as the sender.
+
+Each item goes through these checks, in order. The first that fails rejects the item, with the reason in the reply:
+
+1. The body passes the schema.
+2. The board answers its public API (Greenhouse, Ashby, Lever, Workable, SmartRecruiters). A board that is gone or lists no jobs is rejected. Other board types need a sender key, because the Worker cannot list them.
+3. The name, board and website are not a job board, an aggregator or a staffing agency.
+4. A given website answers. With no website, the Worker tries `<board>.com`, `.io`, `.ai` and `.org`, and keeps the first whose page title names the company.
+5. A known board, the same website or the same name (without "Inc." and the like) merges the roles into the known company.
+6. Rate limit: 60 new companies an hour per sender key, 20 per IP without one.
+7. Daily cap: 50 new companies a day in all.
+
+A new company gets `review: unreviewed`, country `XX` (unknown) until a maintainer sets it, and no signals, so its depth is `none` and the match page hides it. With a website, it joins the enrichment queue.
+
+**Roles.** Each role is stored by `<ats>:<board>:<job id>`, with a function (engineering, product, design, data, research, other) and a level read from its title. `first_seen` is the posting date or the first day a sender saw it, and `last_seen` moves on every send. When a keyed sender marks an item `complete`, open roles of that board missing from the list get `closed_at`. A role that comes back reopens. Without a key, the Worker keeps only the roles the board itself lists now, and closes nothing.
+
+**The enrichment queue.** A cron trigger runs each hour at minute 17. It enriches at most `ENRICH_PER_RUN` queued companies (default 5, so at most 120 Claude calls a day), oldest first. A busy AI service leaves a company queued. Any other failure marks it `failed`, and a maintainer runs `POST /v1/companies/<id>/enrich` by hand.
+
 ## Set it up
 
 In `worker/`:
@@ -68,8 +90,9 @@ In `worker/`:
 1. `npx wrangler d1 create lodelock`. Put the id it prints into `database_id` in `wrangler.jsonc`.
 2. `npx wrangler d1 migrations apply lodelock --remote`
 3. `npm run seed` in the repo root, then `npx wrangler d1 execute lodelock --remote --file db/seed.sql`.
-4. `npx wrangler secret put LODELOCK_KEYS`, with the JSON above.
-5. `npx wrangler deploy`
+4. `npx wrangler secret put LODELOCK_KEYS`, with the JSON above. Add a `scout:<name>` key for each trusted sender.
+5. `npx wrangler secret put ANTHROPIC_API_KEY` for enrichment. The hourly cron starts calling Claude once intake queues a company. Set `ENRICH_PER_RUN` to `0` in `wrangler.jsonc` to pause it.
+6. `npx wrangler deploy`
 
 Then, in the GitHub repository settings:
 
@@ -95,4 +118,6 @@ To rebuild a database from a release: `node scripts/import-registry.mjs --dump=c
 
 - Layoff event sources live inside the `signals.events` column, not in `evidence` rows.
 - The match page still reads `web/registry.json`. The nightly job builds it from the dump, so it matches the database within a day.
-- jointlc.org mounts only the strategy route so far. It mounts the database routes in Phase 8.
+- jointlc.org mounts only the strategy route so far. It mounts the database routes in Phase 8. Until then, point the scout's `[lodelock] api` at the standalone Worker.
+- Boards and roles live only in the database. The nightly dump and the YAML files hold company records, not roles.
+- Intake writes one `intake` row per item, not a `changes` row per role.

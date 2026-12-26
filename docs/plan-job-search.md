@@ -213,6 +213,8 @@ Status: built and tested locally. Enrichment runs by hand through `POST /v1/comp
 
 Done when: one scout run adds a new company and its roles, and the enrichment job gives it evidence.
 
+Status: built and tested locally. The scout sender lives in verified-job-scout. On a local Worker, a sender run on two live Greenhouse boards merged Duolingo's 61 roles and added GitLab. A second run added Figma with a checked website and queued it. The live enrichment call waits for the deployed database and an approved Claude spend.
+
 ### Phase 4: Profile
 
 - `web/profile.html` and `web/profile.js`: resume box, role preferences, rules and strengths.

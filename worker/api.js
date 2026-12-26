@@ -5,10 +5,12 @@ import validateCompany from "./db/validate-company.js";
 import { getCompany, getMeta, listCompanies, dumpAll, putCompany, setStale, listChanges, getChange, listRoles,
   addCandidates, listCandidates, countSubmissions } from "./db/store.js";
 import { enrich, signalsFrom } from "./enrich.js";
+import { handleIntake } from "./intake.js";
 import { SIGNALS } from "../web/mission.js";
 
 export const API_PREFIX = "/api/lodelock/v1/";
 const MAX_BODY = 256_000;
+const MAX_INTAKE = 2_000_000;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 const send = (data, status = 200, extra = {}) => new Response(JSON.stringify(data), {
@@ -33,16 +35,53 @@ export async function writerFor(req, env) {
   return typeof writer === "string" && /^(maintainer|fetcher|scout|enrich):[\w.-]+$/.test(writer) ? writer : null;
 }
 
-async function body(req) {
-  if (Number(req.headers.get("Content-Length") || 0) > MAX_BODY) return { error: send({ error: "Request too large." }, 413) };
+async function body(req, max = MAX_BODY) {
+  if (Number(req.headers.get("Content-Length") || 0) > max) return { error: send({ error: "Request too large." }, 413) };
   const text = await req.text();
-  if (text.length > MAX_BODY) return { error: send({ error: "Request too large." }, 413) };
+  if (text.length > max) return { error: send({ error: "Request too large." }, 413) };
   try { return { data: JSON.parse(text) }; } catch { return { error: send({ error: "Send JSON." }, 400) }; }
 }
 
 const MAX_OPEN_SUBMISSIONS = 20;
 const today = () => new Date().toISOString().slice(0, 10);
 const hostOf = (u) => { try { return new URL(u).host.replace(/^www\./, ""); } catch { return ""; } };
+
+// Read the pages of one company, add new signals as extracted and keep the other quotes as candidates.
+// Returns { status, error } or { status: 200, pages, added, candidates, dropped }.
+export async function runEnrichment(db, doc, { writer, client, fetchFn }) {
+  const res = await enrich(doc, { fetchFn, client });
+  if (res.status !== 200) return res;
+  const added = signalsFrom(doc, res.candidates, { accessed: today() });
+  let addedKeys = Object.keys(added);
+  if (addedKeys.length) {
+    const next = { ...doc, signals: { ...doc.signals, ...added } };
+    if (validateCompany(next)) await putCompany(db, next, { writer, reason: "enrichment: new signals from the company's own pages" });
+    else addedKeys = [];
+  }
+  // Candidates for a signal the record already had wait for a maintainer.
+  const rest = res.candidates.filter((c) => !addedKeys.includes(c.signal));
+  await addCandidates(db, doc.id, rest.map((c) => ({
+    signal: c.signal, kind: c.kind, url: c.url, title: c.title, publisher: doc.name, speaker: c.speaker, quote: c.quote,
+    tags: c.tags, roles_touched: c.place ? { place: c.place, helps: c.roles_helped, replaces: c.roles_replaced } : undefined,
+  })), { writer, reason: "enrichment" });
+  return { status: 200, pages: res.pages, added: addedKeys, candidates: rest.length, dropped: res.dropped };
+}
+
+// The enrichment queue: companies that intake marked 'queued', oldest first. The cron trigger runs it.
+export async function runQueue(db, { client, fetchFn, limit = 5, now = new Date() }) {
+  const rows = (await db.prepare("SELECT id FROM companies WHERE enrich_state = 'queued' AND review != 'hidden' ORDER BY created_at LIMIT ?").bind(limit).all()).results;
+  const out = [];
+  for (const { id } of rows) {
+    const doc = await getCompany(db, id, { includeHidden: true });
+    let res;
+    try { res = doc ? await runEnrichment(db, doc, { writer: "enrich:queue", client, fetchFn }) : { status: 404 }; } catch { res = { status: 500 }; }
+    // A busy AI service leaves the company queued for the next run. Anything else ends its turn.
+    const state = res.status === 200 ? "done" : res.status === 503 ? "queued" : "failed";
+    await db.prepare("UPDATE companies SET enrich_state = ?, enriched_at = ? WHERE id = ?").bind(state, now.toISOString(), id).run();
+    out.push({ id, state, ...(res.added ? { added: res.added } : {}) });
+  }
+  return out;
+}
 
 const reasonOf = (r) => (typeof r === "string" && r.trim() ? r.trim().slice(0, 500) : null);
 
@@ -116,22 +155,25 @@ export async function handleApi(req, env, deps = {}) {
     if (!deps.client || !deps.fetch) return send({ error: "Enrichment is not set up on this server." }, 503);
     const doc = await getCompany(db, parts[1], { includeHidden: true });
     if (!doc) return send({ error: "No such company." }, 404);
-    const res = await enrich(doc, { fetchFn: deps.fetch, client: deps.client() });
+    const res = await runEnrichment(db, doc, { writer, client: deps.client(), fetchFn: deps.fetch });
     if (res.status !== 200) return send({ error: res.error }, res.status);
-    const added = signalsFrom(doc, res.candidates, { accessed: today() });
-    let addedKeys = Object.keys(added);
-    if (addedKeys.length) {
-      const next = { ...doc, signals: { ...doc.signals, ...added } };
-      if (validateCompany(next)) await putCompany(db, next, { writer, reason: "enrichment: new signals from the company's own pages" });
-      else addedKeys = [];
-    }
-    // Candidates for a signal the record already had wait for a maintainer.
-    const rest = res.candidates.filter((c) => !addedKeys.includes(c.signal));
-    await addCandidates(db, doc.id, rest.map((c) => ({
-      signal: c.signal, kind: c.kind, url: c.url, title: c.title, publisher: doc.name, speaker: c.speaker, quote: c.quote,
-      tags: c.tags, roles_touched: c.place ? { place: c.place, helps: c.roles_helped, replaces: c.roles_replaced } : undefined,
-    })), { writer, reason: "enrichment" });
-    return send({ ok: true, pages: res.pages, added: addedKeys, candidates: rest.length, dropped: res.dropped });
+    await db.prepare("UPDATE companies SET enrich_state = 'done', enriched_at = ? WHERE id = ?").bind(new Date().toISOString(), doc.id).run();
+    const { status, ...rest } = res;
+    return send({ ok: true, ...rest });
+  }
+
+  // POST /intake: companies, boards and roles from a sender such as verified-job-scout. A scout key raises the limits.
+  if (req.method === "POST" && parts[0] === "intake" && parts.length === 1) {
+    const writer = await writerFor(req, env);
+    const keyed = !!writer && /^(scout|maintainer):/.test(writer);
+    const ip = req.headers.get("CF-Connecting-IP") || "local";
+    const sender = keyed ? writer : `ip:${(await sha256Hex(`lodelock-intake:${ip}`)).slice(0, 16)}`;
+    if (env.INTAKE_LIMIT && !(await env.INTAKE_LIMIT.limit({ key: sender })).success) return read({ error: "Too many requests. Wait a minute." }, 429);
+    if (!deps.fetch) return send({ error: "Intake is not set up on this server." }, 503);
+    const b = await body(req, MAX_INTAKE);
+    if (b.error) return b.error;
+    const { status, data } = await handleIntake(db, b.data, { sender, keyed, fetchFn: deps.fetch });
+    return read(data, status);
   }
 
   if (req.method === "PUT" || req.method === "PATCH") {

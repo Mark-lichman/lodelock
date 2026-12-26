@@ -237,7 +237,8 @@ export function matchCompany(company, mission, today = new Date()) {
 
 // Ranked list and ruled-out list. Ties break on evidence, then name.
 export function matchAll(mission, registry, today = new Date()) {
-  const all = registry.companies.map((c) => matchCompany(c, mission, today));
+  // A company with no evidence yet, such as a fresh intake, waits for enrichment and does not show.
+  const all = registry.companies.map((c) => matchCompany(c, mission, today)).filter((m) => m.depth !== "none");
   const order = (a, b) => b.score - a.score || b.evidence - a.evidence || a.name.localeCompare(b.name);
   return {
     ranked: all.filter((m) => !m.dealbreakers.length).sort(order),
