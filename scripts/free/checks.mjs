@@ -23,7 +23,9 @@ export function bcorpSlugs(sitemapXml) {
 // The directory slugs that could be this company, from its name and its website host.
 export function bcorpGuesses(company, slugs) {
   const bases = new Set([slugify(company.name)]);
-  const host = hostOf(company.website ?? "").split(".")[0];
+  // The label before the top-level domain, so home.tomorrowhealth.com gives "tomorrowhealth", never "home".
+  const labels = hostOf(company.website ?? "").split(".");
+  const host = labels.length >= 2 ? labels[labels.length - 2] : "";
   if (host && host.length > 2) bases.add(host);
   const out = [];
   for (const b of bases) for (const e of SLUG_ENDINGS) if (slugs.has(b + e) && !out.includes(b + e)) out.push(b + e);

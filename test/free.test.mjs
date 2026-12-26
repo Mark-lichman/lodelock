@@ -15,6 +15,7 @@ test("B Corp: sitemap slugs, guesses from name and host, and a page that must na
   const slugs = bcorpSlugs(`<loc>https://www.bcorporation.net//en-us/find-a-b-corp/company/acme-health-inc</loc><loc>https://x/find-a-b-corp/company/other</loc>`);
   assert.deepEqual([...slugs], ["acme-health-inc", "other"]);
   assert.deepEqual(bcorpGuesses(base, slugs), ["acme-health-inc"]);
+  assert.deepEqual(bcorpGuesses({ name: "Tomorrow Health", website: "https://home.tomorrowhealth.com" }, bcorpSlugs("find-a-b-corp/company/home-ltd")), [], "a subdomain is not the company");
   const page = `<title>Acme Health - Certified B Corporation - B Lab</title><p>Based on the B Impact assessment, Acme Health earned an overall score of 92.4.</p>`;
   const s = bcorpSignal(base, "https://www.bcorporation.net/en-us/find-a-b-corp/company/acme-health-inc/", page, TODAY);
   assert.equal(s.status, "verified");
