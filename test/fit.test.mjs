@@ -1,7 +1,7 @@
 // Phase 5: hiring fit, search length and the "work like yours" warning. No network.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { roleFit, companyHiring, hiringLine, searchFactor, searchDefaults, needsYou, bestFitOrder, loweredCount, yourRoles, workLikeYours, workLikeYoursText, yearAgo } from "../web/fit.js";
+import { roleFit, companyHiring, hiringLine, searchFactor, searchDefaults, needsYou, soonForYou, bestFitOrder, loweredCount, yourRoles, workLikeYours, workLikeYoursText, yearAgo } from "../web/fit.js";
 import { matchCompany, matchAll } from "../web/match.js";
 import { SIGNALS } from "../web/mission.js";
 import { emptyProfile } from "../web/profile.js";
@@ -114,6 +114,11 @@ test("best fit puts mission fit plus hiring for your work first, with or without
   assert.equal(needsYou(h(0, 0)), false);
   assert.equal(needsYou(h(0, 1)), true);
   assert.equal(needsYou(null), false);
+  // Likely to hire for roles that fit soon: a sign that is not weak, and a need for your work.
+  assert.equal(soonForYou({ soon: [{ kind: "raise" }], hiring: h(0, 1) }), true);
+  assert.equal(soonForYou({ soon: [{ kind: "raise" }], hiring: h(0, 0) }), false, "no roles like yours");
+  assert.equal(soonForYou({ soon: [{ kind: "raise", weak: true }], hiring: h(1, 0) }), false, "a weak sign only");
+  assert.equal(soonForYou({ soon: [], hiring: h(1, 0) }), false);
   assert.deepEqual([...list].sort(bestFitOrder).map((m) => m.name), [
     "Both, past hiring only", "Both, open role", "High governance, no hiring", "Hiring, poor mission",
   ]);

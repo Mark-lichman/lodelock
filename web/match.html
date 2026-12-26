@@ -115,7 +115,7 @@
       <div class="row">
         <label class="filter"><input type="checkbox" id="hideLight"> Hide light evidence</label>
         <label class="filter"><input type="checkbox" id="hideUnrev"> Hide unreviewed</label>
-        <label class="filter" id="soonBox" hidden><input type="checkbox" id="soonOnly"> Likely to hire soon only</label>
+        <label class="filter" id="soonBox" hidden><input type="checkbox" id="soonOnly"> Likely to hire for roles that fit soon</label>
         <label class="filter" id="hideAppliedBox" hidden><input type="checkbox" id="hideApplied"> Hide companies I applied to</label>
         <span id="hireFilters" hidden>
           <label class="filter" style="display:inline-flex"><input type="checkbox" id="openOnly"> Open roles that fit only</label>
@@ -147,7 +147,7 @@ import { sourceList } from "./company.js";
 import { SEARCH_KEY, searchMonths } from "./profile.js";
 import { growthIndex, soonSigns, layoffCaution, soonRank } from "./growth.js";
 import { APPLIED_KEY, appliedIndex, appliedAt, appliedLine } from "./applied.js";
-import { companyHiring, hiringLine, searchFactor, searchDefaults, needsYou, bestFitOrder, loweredCount, workLikeYours, workLikeYoursText, yearAgo } from "./fit.js";
+import { companyHiring, hiringLine, searchFactor, searchDefaults, needsYou, soonForYou, bestFitOrder, loweredCount, workLikeYours, workLikeYoursText, yearAgo } from "./fit.js";
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -324,7 +324,7 @@ function render(mission) {
     if ($("hideLight").checked && LIGHT.includes(m.depth)) return false;
     if ($("hideUnrev").checked && m.review === "unreviewed") return false;
     if ($("hideApplied").checked && m.applied) return false;
-    if (soonOnly && !m.soon.length) return false;
+    if (soonOnly && !soonForYou(m)) return false;
     if (m.hiring && $("openOnly").checked && !(m.hiring.fits.length + m.hiring.near.length)) return false;
     if (m.hiring && $("remoteOnly").checked && ![...m.hiring.fits, ...m.hiring.near].some(remoteable)) return false;
     return true;
@@ -356,7 +356,7 @@ function render(mission) {
   $("ruledOut").innerHTML = ruledOut.map((m, i) => card(m, i, true)).join("");
   $("outBox").hidden = !ruledOut.length;
   // Only the hiring filters apply here: every unchecked company is unreviewed and has no evidence.
-  const unchecked = all.unchecked.filter((m) => !($("hideApplied").checked && m.applied) && !(soonOnly && !m.soon.length)).filter((m) => !m.hiring
+  const unchecked = all.unchecked.filter((m) => !($("hideApplied").checked && m.applied) && !(soonOnly && !soonForYou(m))).filter((m) => !m.hiring
     || ((!$("openOnly").checked || m.hiring.fits.length + m.hiring.near.length) && (!$("remoteOnly").checked || [...m.hiring.fits, ...m.hiring.near].some(remoteable))));
   const soonFirst = (a, b) => b.soonRank - a.soonRank;
   if (hiring) unchecked.sort((a, b) => soonFirst(a, b) || b.hiring.rank - a.hiring.rank || a.name.localeCompare(b.name));

@@ -74,6 +74,10 @@ export function searchDefaults(months) {
 // True if the company hires for your work: an open role fits or comes close, or it hired for your kinds of work this year.
 export const needsYou = (h) => !!h && h.fits.length + h.near.length + h.similar > 0;
 
+// True if the company is likely to hire soon for your kinds of work: a sign that is not weak, and needsYou.
+// m.soon: signs from growth.js soonSigns. m.hiring: from companyHiring.
+export const soonForYou = (m) => !!m.soon?.some((s) => !s.weak) && needsYou(m.hiring);
+
 // Best fit: companies that fit your mission (governance above 0) and hire for your work come first.
 // Inside each group, the higher governance score comes first, then a company likely to hire soon (m.soon, from
 // growth.js), then more hiring for your work.
