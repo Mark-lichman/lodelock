@@ -123,9 +123,9 @@ Each scout run also updates `last_seen` on known roles, and closes roles that le
 | 1. Public database | D1 schema, YAML import, public read API, change log, nightly dump | The match page reads from the database, and the dump rebuilds it |
 | 2. Light evidence | Evidence tiers, evidence depth, website extraction, link submissions | A company with no filings shows a loose score with cited quotes |
 | 3. Scout intake | Intake API, checks, the scout's sender, roles history | A scout run adds a new company and its roles without a person's help |
-| 4. Profile | Resume and preferences page, local and AI resume reading, job scout export | A user leaves with a profile file and a working job scout `profile.md` |
+| 4. Profile | Resume and preferences page, search length, local and AI resume reading, job scout export | A user leaves with a profile file and a working job scout `profile.md` |
 | 5. Hiring fit | Fit from open roles and roles history, next to governance | Each card shows fitting open roles and recent hiring |
-| 6. Attention strategy | Target role, research list, portfolio project, touchpoints over 6 to 12 months | A user finishes with a plan for one target company |
+| 6. Attention strategy | Target role, research list, portfolio project, touchpoints over the search length | A user finishes with a plan for one target company |
 | 7. Tracker | Touchpoints, reminders, calendar export, applied list for the scout | A user records a touchpoint and gets the next one on a calendar |
 | 8. Launch | v0.2.0 on jointlc.org, docs, review backlog cleared | The full flow runs live, from resume to a tracked touchpoint |
 
@@ -218,7 +218,8 @@ The 0.1 plan covers 90 days. This phase grows it into a long plan aimed at one p
 - **Target role.** From the roles history, the plan names the role to reach, for example "the hiring manager for the data platform team".
 - **Research list.** Searches that find that person and their public work: company blog, talks, GitHub organization, podcasts, and a LinkedIn search link the job seeker opens.
 - **Portfolio project.** A project aimed at a problem the team has stated in public, with the source cited.
-- **Touchpoints.** A ladder over 6 to 12 months: follow their work, add something useful, share the project, then one clear ask. Each step has a date window and a reason.
+- **Touchpoints.** A ladder over the profile's search length (1, 3, 6 or 12 months): follow their work, add something useful, share the project, then one clear ask. Each step has a date window and a reason. Short searches drop the slow steps.
+- **Search length tradeoff.** Searches of 1 or 3 months count mission weights of 1 and 2 for less (0.5 or 0.75) and put open roles first. Weight 3 and dealbreakers never drop. The fit page shows both scores. See [design/job-search.md](design/job-search.md#search-length).
 - **Message drafts.** Short notes per touchpoint. The fact check from job scout runs on them: a number that is in neither the profile nor a source gets removed.
 - The AI draft extends `worker/strategy.js`, and its output schema has no field for a person's name. The template works offline.
 

@@ -29,6 +29,12 @@ test("plan example: touchpoint windows run in order, with at most one ask per 90
   for (let i = 1; i < asks.length; i++) assert.ok(asks[i] - asks[i - 1] >= 90);
 });
 
+test("plan example: touchpoint count fits its search length", () => {
+  const plan = read("plan.example.json");
+  const range = { 1: [3, 3], 3: [4, 4], 6: [5, 6], 12: [6, 8] }[plan.search_months];
+  assert.ok(plan.touchpoints.length >= range[0] && plan.touchpoints.length <= range[1]);
+});
+
 test("intake schema has no field for a person", () => {
   const text = JSON.stringify(read("intake.schema.json").properties.items);
   for (const word of ["email", "profile", "applied", "score"]) assert.ok(!text.includes(`"${word}"`), word);

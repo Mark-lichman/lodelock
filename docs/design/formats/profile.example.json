@@ -15,6 +15,7 @@
     "recent_titles": ["Staff Software Engineer", "Senior Software Engineer"],
     "domains": ["climate", "health"]
   },
+  "search": { "months": 6, "start": "2027-01-04" },
   "want": {
     "titles": ["Staff Engineer", "Senior Software Engineer", "Engineering Manager"],
     "exclude_titles": ["sales engineer", "intern"],

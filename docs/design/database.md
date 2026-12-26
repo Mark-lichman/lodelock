@@ -43,7 +43,8 @@ CREATE TABLE boards (
 CREATE TABLE evidence (
   id            TEXT PRIMARY KEY,
   company_id    TEXT NOT NULL REFERENCES companies(id),
-  signal        TEXT NOT NULL,         -- one of the 13 signal keys
+  signal        TEXT NOT NULL,         -- one of the 14 signal keys
+  roles_touched TEXT,                  -- automation_stance only: JSON array from the roles list
   tags          TEXT NOT NULL,         -- JSON array, from the signal's controlled list
   kind          TEXT NOT NULL,         -- 'primary', 'company', 'leader', 'secondary', 'inferred'
   url           TEXT,                  -- null only for kind 'inferred'
@@ -180,6 +181,72 @@ Fit rules for the match (the same scale as 0.1: meets, partial, neutral, concern
 
 The weight of `founder_mission` comes from a new mission question in Phase 2: "How much do you trust a founder's own words?"
 
+## The automation stance signal
+
+`automation_stance` is signal 14. It shows whether the company aims to replace people with software and AI, or to make their work easier. It covers two places, because they often differ:
+
+- **Product:** what the company sells does to its customers' workers.
+- **Inside:** what the company does with its own staff.
+
+Each place gets a position on a three-step scale, from its tags:
+
+| Position | Meaning |
+|---|---|
+| `augments` | The company says its tools help people do their work, and people keep the decisions |
+| `mixed` | Some roles get help, and some get replaced |
+| `replaces` | The company says its goal is to do the work instead of people, or to cut headcount |
+| `none` | Product only: the product does not touch anyone's job, such as a game or a consumer app |
+
+Tags:
+
+| Place | Tag | Meaning | Typical evidence |
+|---|---|---|---|
+| Product | `augments_workers` | The product helps a named role work faster or better | Product page: "helps nurses chart in half the time" |
+| Product | `human_in_loop` | The company commits that a person makes the final call | Product docs, AI policy page |
+| Product | `replaces_roles` | The product claims to do a role's work instead of a person | "An AI SDR that replaces your outbound team", "AI employee", "digital worker" |
+| Product | `sells_headcount_cuts` | The main pitch is fewer staff or lower labor cost | Pricing or ROI page: "save 3 hires" |
+| Inside | `retrains_staff` | The company commits to retrain or move staff whose work changes | Annual report, founder essay |
+| Inside | `ai_hiring_freeze` | The company says it will not hire for work AI can do | CEO memo, earnings call |
+| Inside | `ai_layoffs` | The company ties a layoff to AI or automation | WARN notice reason, press release, earnings call |
+| Inside | `replaces_contractors` | The company says it will stop using contractors for work AI can do | CEO memo, press coverage of one |
+| Inside | `ai_first_policy` | A company-wide rule puts AI ahead of people, such as AI use in performance reviews or hiring | CEO memo, all-hands notes |
+
+Rules for the position:
+
+- `replaces`: `replaces_roles` or `sells_headcount_cuts` (product), or any of `ai_hiring_freeze`, `ai_layoffs`, `replaces_contractors` or `ai_first_policy` (inside).
+- `augments`: `augments_workers` or `retrains_staff`, and no replace tag in that place.
+- `mixed`: tags of both kinds in the same place.
+
+Each replace tag lists the **roles touched**, from a short controlled list:
+
+`customer_support`, `sales_development`, `recruiting`, `data_entry`, `bookkeeping`, `writing`, `translation`, `design`, `software_engineering`, `qa_testing`, `paralegal`, `clinical_documentation`, `call_center`, `driving`, `warehouse`, `other`
+
+Each augment tag also lists roles, so the page shows which roles the company says it helps.
+
+Fit rules for the match:
+
+- A new mission question in Phase 2 asks: "How do you feel about a company that replaces people's jobs with AI, its own staff or its customers' staff?" The options are: avoid it, accept it if people keep the final call, or no view.
+- A product `replaces` position counts `against` for "avoid it" and `concern` for "accept it if people keep the final call".
+- An inside `replaces` position with two or more inside replace tags counts `against` for "avoid it" and for anyone who weights layoffs 2 or 3. It counts `concern` for everyone else. One inside replace tag counts `concern`.
+- The reason: a company that replaces its own staff tells a job seeker the most about how it will treat them.
+- A later statement that softens a policy stays on the page next to it, but it does not remove the tags unless the company reverses the policy.
+- **Your role at risk.** If a role touched inside the company matches the person's own function, the company page shows "This company says it aims to automate work like yours." This does not change the score. It is a fact the person needs before a long search.
+
+This signal reads stated intent, from the company's own words and filings. It says nothing about what the software really does. The page says so in one line under the section.
+
+### Test case: Duolingo
+
+Duolingo is the test case for the `replaces` end of the scale. Phase 2 adds it to the registry, and a test checks that it scores `against` for a person who answers "avoid it". The draft reading, from press coverage of the CEO's April 28, 2025 memo:
+
+| Place | Position | Tags | Evidence |
+|---|---|---|---|
+| Inside | `replaces` | `replaces_contractors`, `ai_hiring_freeze`, `ai_first_policy` | The memo says Duolingo will "gradually stop using contractors to do work that AI can handle", approve new headcount only when automation is not possible, and count AI use in hiring and performance reviews ([The Register](https://www.theregister.com/2025/04/29/duolingo_ceo_ai_first_shift), [Tom's Guide](https://www.tomsguide.com/ai/duolingo-wants-to-ditch-contractors-in-favor-of-ai)) |
+| Product | `none` | | A language learning app for consumers |
+
+The page also shows the CEO's August 2025 statement: Duolingo "never laid off any full-time employees" and does not plan to ([Fortune](https://fortune.com/2025/08/18/duolingo-ceo-admits-controversial-ai-memo-did-not-give-enough-context-insists-company-never-laid-off-full-time-employees/)). That statement softens the memo but does not reverse the contractor policy, so the tags stay.
+
+The memo itself was posted on LinkedIn. A maintainer reads the archived copy before the tags become `verified`. The roles touched (which contractor roles) wait for that read.
+
 ## People in the evidence
 
 - `speaker` holds the name and role of a leader who speaks for the company in public. No other personal data goes into any table.
@@ -259,3 +326,4 @@ A fresh D1 database rebuilds from the latest dump with `scripts/import-registry.
 1. Should the bot merge the nightly YAML pull request without a person? The default says yes, because the Worker already logged every change.
 2. Is 50 new companies a day the right intake cap?
 3. Should completeness tags stay out of the score? The default keeps them out.
+4. Is the roles touched list for `automation_stance` the right size? It has 16 entries.

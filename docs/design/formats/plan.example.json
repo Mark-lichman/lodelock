@@ -4,6 +4,7 @@
   "company": { "id": "example-climate", "name": "Example Climate Data Co" },
   "score": 42,
   "source": "template",
+  "search_months": 6,
   "draft": {},
   "target": {
     "role": "Engineering manager",

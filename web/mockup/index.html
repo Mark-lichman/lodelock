@@ -78,6 +78,12 @@
   dialog { border: 1px solid var(--line); border-radius: var(--radius); max-width: 560px; padding: 20px; }
   dialog pre { white-space: pre-wrap; font-size: 13px; background: var(--bg); padding: 10px; border-radius: 8px; max-height: 260px; overflow: auto; }
   .redact { background: var(--bad-bg); color: var(--bad); text-decoration: line-through; }
+  .scale { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin: 6px 0 4px; }
+  .scale span { text-align: center; font-size: 13px; padding: 4px 0; border-radius: 6px; background: var(--none-bg); color: var(--muted); }
+  .scale span.at-augments { background: var(--fit-bg); color: var(--fit); font-weight: 700; }
+  .scale span.at-mixed { background: #fdf1dc; color: var(--warn); font-weight: 700; }
+  .scale span.at-replaces { background: var(--bad-bg); color: var(--bad); font-weight: 700; }
+  .warn { background: var(--bad-bg); color: var(--bad); border-radius: 8px; padding: 6px 10px; font-size: 14px; font-weight: 600; margin: 8px 0 0; }
   .banner { background: var(--pick); border-radius: var(--radius); padding: 10px 14px; font-size: 15px; margin: 0 0 16px; }
   a { color: var(--accent); }
   :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
@@ -112,12 +118,23 @@ Staff Software Engineer, Fieldnote Health (2022 to now)
 Senior Software Engineer, Gridwise Energy (2017 to 2022)
 - Built meter data ingest in Python and PostgreSQL, 2 billion rows a month.`;
 
+// score: at full weights. short: at the 1 month and 3 month weights (signals rated 1 or 2 count less).
 const COMPANIES = [
-  { id: "fieldwork", name: "Fieldwork Co-op", depth: "full", review: "reviewed", score: 64, open: 2, similar: 5, note: "Worker cooperative since 2009. No layoffs on record." },
-  { id: "tidewater", name: "Tidewater Labs", depth: "light", review: "unreviewed", score: 18, open: 1, similar: 3, note: "12 people. Founder essays only, no filings yet.", founder: { protection: 3, complete: 4 } },
-  { id: "northpine", name: "Northpine Energy", depth: "partial", review: "reviewed", score: 31, open: 0, similar: 4, note: "Mission page and annual letter. No charter found." },
-  { id: "brightline", name: "Brightline Analytics", depth: "full", review: "reviewed", score: -12, open: 3, similar: 9, note: "Venture backed. One layoff of 15% in 2025." },
+  { id: "fieldwork", name: "Fieldwork Co-op", depth: "full", review: "reviewed", score: 64, short: { 1: 41, 3: 52 }, open: 2, similar: 5, note: "Worker cooperative since 2009. No layoffs on record." },
+  { id: "tidewater", name: "Tidewater Labs", depth: "light", review: "unreviewed", score: 18, short: { 1: 11, 3: 14 }, open: 1, similar: 3, note: "12 people. Founder essays only, no filings yet.", founder: { protection: 3, complete: 4 } },
+  { id: "northpine", name: "Northpine Energy", depth: "partial", review: "reviewed", score: 31, short: { 1: 20, 3: 26 }, open: 0, similar: 4, note: "Mission page and annual letter. No charter found." },
+  { id: "brightline", name: "Brightline Analytics", depth: "full", review: "reviewed", score: -12, short: { 1: 2, 3: -5 }, open: 3, similar: 9, note: "Venture backed. One layoff of 15% in 2025.", automation: "Says it aims to automate work like yours: its CEO wrote that it will hire no new data engineers, because AI agents will do that work." },
 ];
+let months = 6;
+const LENGTH = { 1: "1 month", 3: "3 months", 6: "6 months", 12: "12 months" };
+const FACTOR = { 1: 0.5, 3: 0.75, 6: 1, 12: 1 };
+const scoreAt = (c) => (months <= 3 ? c.short[months] : c.score);
+const signed = (n) => `${n > 0 ? "+" : ""}${n}`;
+function fitList() {
+  let list = COMPANIES.filter((c) => months > 1 || c.open > 0);
+  list = [...list].sort(months <= 3 ? (a, b) => (b.open > 0) - (a.open > 0) || b.open - a.open : (a, b) => b.score - a.score);
+  return list;
+}
 
 const DEPTH = { full: "Full evidence", partial: "Partial evidence", light: "Light evidence" };
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
@@ -140,6 +157,9 @@ const views = {
     </div>
     <div class="panel">
       <h2 style="margin-top:0">What I want</h2>
+      <label for="months">How long can you search before you need a new job?</label>
+      <select id="months">${[1, 3, 6, 12].map((m) => `<option value="${m}"${m === months ? " selected" : ""}>${m === 1 ? "1 month" : `${m} months`}</option>`).join("")}</select>
+      <p class="small muted" style="margin:4px 0 0">A short search counts mission signals you rated 1 or 2 for less, and puts open roles first. Signals you rated 3 and your dealbreakers never drop.</p>
       <div class="row2">
         <div><label for="titles">Titles</label><input id="titles" type="text" value="Staff Engineer, Senior Software Engineer, Engineering Manager"></div>
         <div><label for="excl">Never these titles</label><input id="excl" type="text" value="Sales engineer, Intern"></div>
@@ -179,18 +199,24 @@ Mentoring engineers through their first on-call rotation.</textarea>
     <h1>Companies that fit</h1>
     <p class="muted">Two separate views: how well the company protects its mission, and whether it hires people like you. There is no blended score.</p>
     <div class="bar">
+      <span>Search length</span>
+      <span class="seg" role="group" aria-label="Search length">${[1, 3, 6, 12].map((m) => `<button type="button" data-months="${m}" aria-pressed="${m === months}">${LENGTH[m]}</button>`).join("")}</span>
+    </div>
+    ${months <= 3 ? `<div class="banner">Your ${LENGTH[months]} search counts 4 mission signals at ${FACTOR[months] === 0.5 ? "half" : "three quarters"} weight, and puts open roles first.${months === 1 ? " Companies with no open role are hidden." : ""} Signals you rated 3 and your dealbreakers keep their full weight. <a href="#fit" data-months="6">See the full match</a>.</div>` : ""}
+    <div class="bar">
       <span>Sort by</span>
-      <span class="seg" role="group" aria-label="Sort"><button type="button" aria-pressed="true">Governance</button><button type="button" aria-pressed="false">Hiring fit</button></span>
+      <span class="seg" role="group" aria-label="Sort"><button type="button" aria-pressed="${months > 3}">Governance</button><button type="button" aria-pressed="${months <= 3}">Hiring fit</button></span>
       <label><input type="checkbox"> Hide light evidence</label>
       <label><input type="checkbox"> Hide unreviewed</label>
       <label><input type="checkbox"> Open roles only</label>
     </div>
-    <ol class="list">${COMPANIES.map((c) => `
+    <ol class="list">${fitList().map((c) => `
       <li class="panel" style="margin:0">
         <div class="co-head"><h2 class="co-name">${esc(c.name)}</h2>${badge(c)}</div>
         <p class="small muted" style="margin:4px 0 0">${esc(c.note)}</p>
+        ${c.automation ? `<div class="warn">${esc(c.automation)}</div>` : ""}
         <div class="cols">
-          <div class="col"><div class="k">Governance</div><div class="big">${c.score > 0 ? "+" : ""}${c.score}</div>${c.founder ? `<div class="small">Founder mission: ${c.founder.protection} of 5 protection tags, ${c.founder.complete} of 5 complete</div>` : ""}</div>
+          <div class="col"><div class="k">Governance</div><div class="big">${signed(scoreAt(c))}</div>${months <= 3 ? `<div class="small muted">${signed(c.score)} at full weights</div>` : ""}${c.founder ? `<div class="small">Founder mission: ${c.founder.protection} of 5 protection tags, ${c.founder.complete} of 5 complete</div>` : ""}</div>
           <div class="col"><div class="k">Hiring fit</div><div class="big">${c.open ? `${c.open} open role${c.open > 1 ? "s" : ""} fit` : "No open role now"}</div><div class="small">${c.similar} similar roles in 12 months</div></div>
         </div>
         <div class="actions" style="margin-bottom:0"><a class="btn small" href="#company">Open</a><a class="btn ghost small" href="#plan">Make a plan</a></div>
@@ -200,6 +226,41 @@ Mentoring engineers through their first on-call rotation.</textarea>
   company: () => `
     <div class="co-head"><h1 style="margin:0">Tidewater Labs</h1>${badge(COMPANIES[1])}</div>
     <p class="muted small">tidewater.example &middot; 11 to 50 people &middot; Added by job scout on 2026-12-20. No maintainer has checked this company yet.</p>
+
+    <h2>Layoff history</h2>
+    <div class="panel">
+      <div class="co-head"><span class="big">No layoffs found</span><span class="badge b-meets">meets your "keep everyone" answer</span></div>
+      <p class="small" style="margin:6px 0 0">Searched the last 3 years. A clean record from a 12 person company says less than one from a large company, because small layoffs do not need a WARN notice (a legal notice required for large layoffs).</p>
+      <table style="margin-top:10px">
+        <tr><th>Where we looked</th><th>Checked</th><th>Found</th></tr>
+        <tr><td>Texas WARN notices</td><td style="white-space:nowrap">2026-12-21</td><td>None</td></tr>
+        <tr><td>Louisiana WARN notices</td><td style="white-space:nowrap">2026-12-21</td><td>None</td></tr>
+        <tr><td>News search: "Tidewater Labs" layoffs</td><td style="white-space:nowrap">2026-12-21</td><td>None</td></tr>
+        <tr><td>Founder essays</td><td style="white-space:nowrap">2026-12-21</td><td>No promise about layoffs (<code>people_commitment</code> not found)</td></tr>
+      </table>
+    </div>
+
+    <h2>People and automation</h2>
+    <p class="small muted">Does the company aim to make people's work easier, or to replace people? This reads what the company says, not what its software really does.</p>
+    <div class="side">
+      <div class="panel" style="margin:0">
+        <div class="k small muted">Its product, for customers' workers</div>
+        <div class="scale"><span>Makes work easier</span><span class="at-mixed">Mixed</span><span>Replaces people</span></div>
+        <div class="tag on"><b>Helps:</b>&nbsp;town planners, flood engineers</div>
+        <div class="quote">"Planners still make every call. We give them the map in minutes, not weeks."</div>
+        <div class="tag neg"><b>Replaces:</b>&nbsp;data entry (flood claim intake)</div>
+        <div class="quote">"Towns no longer need staff to retype claim forms."</div>
+        <div class="small muted">Product page, 2026-11-02. <code>augments_workers</code>, <code>human_in_loop</code>, <code>replaces_roles</code></div>
+      </div>
+      <div class="panel" style="margin:0">
+        <div class="k small muted">Inside the company, for its own staff</div>
+        <div class="scale"><span class="at-augments">Makes work easier</span><span>Mixed</span><span>Replaces people</span></div>
+        <div class="tag on"><b>Retrains:</b>&nbsp;its two intake staff moved to field surveys</div>
+        <div class="quote">"When we automated our own intake, nobody lost a job. Both intake staff now run our field surveys."</div>
+        <div class="small muted">Dana Okafor, founder essay, 2025-03-02. <code>retrains_staff</code></div>
+        <p class="small" style="margin:8px 0 0">None of the roles it replaces match your work (engineering, data).</p>
+      </div>
+    </div>
 
     <h2>Founder mission</h2>
     <p class="small muted">From two founder essays. Each counts at 0.35, so it never outweighs a legal filing.</p>
@@ -238,9 +299,7 @@ Mentoring engineers through their first on-call rotation.</textarea>
     <table>
       <tr><th>Signal</th><th>Fit</th><th>Evidence</th></tr>
       <tr><td>Ownership</td><td><span class="badge b-partial">partial</span></td><td>Founders own it, says a leader post. <span class="muted">Leader statement, unreviewed</span></td></tr>
-      <tr><td>Market pressure</td><td><span class="badge b-meets">meets</span></td><td>Funded by customers, inferred from a pricing page and an essay. <span class="muted">Inferred, 0.2</span></td></tr>
-      <tr><td>Layoffs</td><td><span class="badge b-partial">none found</span></td><td>No WARN notice in Texas or Louisiana. <span class="muted">Filing search</span></td></tr>
-    </table>
+      <tr><td>Market pressure</td><td><span class="badge b-meets">meets</span></td><td>Funded by customers, inferred from a pricing page and an essay. <span class="muted">Inferred, 0.2</span></td></tr>    </table>
 
     <h2>Roles</h2>
     <table>
@@ -253,7 +312,8 @@ Mentoring engineers through their first on-call rotation.</textarea>
 
   plan: () => `
     <h1>Plan: Tidewater Labs</h1>
-    <p class="muted">A 6 month plan to make the data team know your work before you ask for anything. Drafted from the template. Check it before you act.</p>
+    <p class="muted">A ${LENGTH[Math.max(months, 6)]} plan to make the data team know your work before you ask for anything. Drafted from the template. Check it before you act.</p>
+    ${months <= 3 ? `<div class="banner">Your search length is ${LENGTH[months]}. The real plan would have ${months === 1 ? "3 touchpoints: engage, share, then the ask in week 2" : "4 touchpoints: follow, engage, share, ask"}. It drops Contribute and Publish, because they take months. This mockup shows the 6 month plan.</div>` : ""}
     <div class="panel">
       <div class="k small muted">Target role</div>
       <div class="big">Engineering manager, data team</div>
@@ -299,6 +359,11 @@ function show() {
     else a.removeAttribute("aria-current");
   }
   window.scrollTo(0, 0);
+  for (const b of document.querySelectorAll("#view [data-months]")) {
+    b.onclick = (e) => { e.preventDefault(); months = Number(b.dataset.months); show(); };
+  }
+  const sel = document.getElementById("months");
+  if (sel) sel.onchange = () => { months = Number(sel.value); };
   if (name === "profile") {
     document.getElementById("readLocal").onclick = () => { document.getElementById("readOut").hidden = false; };
     document.getElementById("readAi").onclick = () => {
