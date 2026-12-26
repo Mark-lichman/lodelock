@@ -3,6 +3,7 @@
 // and the research list gives searches the job seeker runs. See docs/strategy.md.
 import { templatePlan, planToMarkdown } from "./strategy.js";
 import { roleFit } from "./fit.js";
+import { searchMonths } from "./profile.js";
 
 export const PLAN2_FORMAT = "lodelock-plan/2";
 export const KINDS = ["follow", "engage", "contribute", "publish", "share", "ask"];
@@ -188,9 +189,10 @@ export function checkPlan(plan, sources) {
 }
 
 // The whole long plan. roles and history come from the database API, or are empty when it is offline.
-export function longPlan({ mission, company, profile = null, roles = [], history = [], skills = "", today = new Date() }) {
+// search: the saved answer to "How long can you wait?", used when there is no profile.
+export function longPlan({ mission, company, profile = null, search = null, roles = [], history = [], skills = "", today = new Date() }) {
   const base = templatePlan({ mission, company, skills, today });
-  const months = [1, 3, 6, 12].includes(profile?.search?.months) ? profile.search.months : 6;
+  const months = searchMonths(profile, search) ?? 6;
   const target = targetRole(company, roles, history, profile);
   const start = addDays(today, 1);
   const plan = {

@@ -20,6 +20,25 @@ The hourly cron takes up to `ENRICH_PER_RUN` queued companies. For each one, it 
 - A candidate for a signal the record does not have yet goes into the record with status `extracted`.
 - A candidate for a signal the record already has waits as a `cand:` row for a maintainer.
 
+## Free checks
+
+`scripts/free-checks.mjs` fills three signals with no AI call, so it costs nothing. It fills only a signal the record does not have yet, and writes through the API with a maintainer key.
+
+| Signal | Source | Status | How it matches |
+|---|---|---|---|
+| `b_corp` | The B Lab directory page for the company | verified, or claimed if B Lab blocks the page read | The page title must say "Certified B Corporation" and name the company. A name match alone is claimed, for a reviewer to confirm |
+| `legal_purpose` | The company's own pages, within `robots.txt` | extracted | A sentence with "we", "our" or the company's name says "benefit corporation" or "PBC" |
+| `layoffs` | State WARN notices (layoff notices that state law requires): California from July 2026, Texas 2024 to 2026 | verified | The notice's company name, without the site and the legal suffix, equals the company's name |
+
+- A company with no WARN notice gets no `layoffs` signal, because two states' notices cannot prove there were no layoffs.
+- The B Lab site allows search and reference use and bans AI training. The check stores a link and one sentence, and sends nothing to a model.
+- B Lab blocks automated reads. Save https://www.bcorporation.net/sitemap.xml in a browser, then pass `--bcorp-sitemap=<file>`.
+- California's earlier years exist only as PDF files, so the check skips them for now.
+
+```
+LODELOCK_API=https://jointlc.org/api/lodelock/v1/ LODELOCK_MAINTAINER_KEY=... node scripts/free-checks.mjs --dry-run
+```
+
 ## 3. Anyone adds a link
 
 `POST /v1/evidence` takes a link and the exact words from anyone, such as a founder essay or a public post. It waits as a `sub:` row, unreviewed, and counts toward no score. A link on the company's own site counts as the company's words. Any other site counts as press. At most 20 submissions wait per company.

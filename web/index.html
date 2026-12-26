@@ -56,7 +56,7 @@
   <!-- intro -->
   <section id="intro" hidden>
     <h1>What do you want your next employer to protect?</h1>
-    <p>Answer ten short questions about how a company should be owned and run. Lodelock turns your answers into a mission file. The next step compares that file with the governance of real companies.</p>
+    <p>Answer <span id="qCount">13</span> short questions: how long you can wait, then how a company should be owned and run. Lodelock turns your answers into a mission file. The next step compares that file with the governance of real companies.</p>
     <div class="card" id="foundMap" hidden>
       <h2>We found your circles</h2>
       <p class="muted" id="foundPersona"></p>
@@ -102,6 +102,17 @@
     </div>
   </section>
 
+  <!-- how long they can wait: sets the search length the match and the plan use -->
+  <section id="time" hidden>
+    <h1 id="timeQ" tabindex="-1"></h1>
+    <p class="help" id="timeHelp"></p>
+    <ul class="opts" id="timeOpts"></ul>
+    <div class="actions">
+      <button class="btn ghost" type="button" id="timeBack">Back</button>
+      <button class="btn" type="button" id="timeNext" disabled>Next</button>
+    </div>
+  </section>
+
   <!-- one governance question per screen -->
   <section id="ask" hidden>
     <h1 id="askQ" tabindex="-1"></h1>
@@ -130,6 +141,7 @@
 
 <script type="module">
 import { QUESTIONS, readSitMap, toggle, isAnswered, buildMission, describe, DEMO_SIT } from "./mission.js";
+import { TIME_QUESTION, SEARCH_KEY, SEARCH_MONTHS, searchMonths, timeLabel } from "./profile.js";
 
 const $ = (id) => document.getElementById(id);
 const DRAFT = "lodelock_draft";
@@ -150,16 +162,17 @@ function parse(s) { try { return JSON.parse(s); } catch { return null; } }
 function save() { safeSet(DRAFT, JSON.stringify(D)); }
 function esc(s) { return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]); }
 
-const SECTIONS = ["intro", "roles", "own", "ask", "review"];
+const SECTIONS = ["intro", "roles", "own", "time", "ask", "review"];
 function show(id) {
   for (const s of SECTIONS) $(s).hidden = s !== id;
-  $("step").textContent = id === "ask" ? `Question ${D.i + 1} of ${QUESTIONS.length}` : id === "review" ? "Done" : "";
+  $("step").textContent = id === "time" ? `Question 1 of ${QUESTIONS.length + 1}` : id === "ask" ? `Question ${D.i + 2} of ${QUESTIONS.length + 1}` : id === "review" ? "Done" : "";
   window.scrollTo(0, 0);
   const h = $(id).querySelector("h1"); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); }
 }
 
 // ---- intro ----
 function renderIntro() {
+  $("qCount").textContent = String(QUESTIONS.length + 1);
   $("foundMap").hidden = !map;
   $("sitNote").hidden = !!map;
   if (map) {
@@ -202,7 +215,7 @@ function renderRoles() {
   $("rolesNext").disabled = !D.chosen.length;
   if ($("roles").hidden) show("roles");
 }
-$("rolesNext").onclick = () => { D.i = 0; save(); renderAsk(); };
+$("rolesNext").onclick = () => { save(); renderTime(); };
 
 // ---- own words ----
 function renderOwn() {
@@ -212,7 +225,34 @@ function renderOwn() {
 for (const [id, k] of [["ownWork", "work"], ["ownPeople", "people"], ["ownProblem", "problem"]]) {
   $(id).oninput = (e) => { D.own[k] = e.target.value; save(); };
 }
-$("ownNext").onclick = () => { D.i = 0; save(); renderAsk(); };
+$("ownNext").onclick = () => { save(); renderTime(); };
+
+// ---- how long they can wait ----
+// The answer goes to SEARCH_KEY, and into the saved profile when there is one, so every page reads one value.
+function savedProfile() { const p = parse(safeGet("lodelock_profile")); return p && p.format === "lodelock-profile/1" && p.search ? p : null; }
+function setMonths(months) {
+  D.months = months; save();
+  safeSet(SEARCH_KEY, JSON.stringify({ months }));
+  const p = savedProfile();
+  if (p) { p.search = { ...p.search, months }; safeSet("lodelock_profile", JSON.stringify(p)); }
+}
+function renderTime() {
+  if (!SEARCH_MONTHS.includes(D.months)) D.months = searchMonths(savedProfile(), parse(safeGet(SEARCH_KEY)));
+  $("timeQ").textContent = TIME_QUESTION.prompt;
+  $("timeHelp").textContent = TIME_QUESTION.help;
+  const ul = $("timeOpts"); ul.innerHTML = "";
+  for (const o of TIME_QUESTION.options) {
+    const li = document.createElement("li"), b = document.createElement("button");
+    b.type = "button"; b.textContent = o.label;
+    b.setAttribute("aria-pressed", D.months === o.months ? "true" : "false");
+    b.onclick = () => { setMonths(o.months); renderTime(); };
+    li.appendChild(b); ul.appendChild(li);
+  }
+  $("timeNext").disabled = !SEARCH_MONTHS.includes(D.months);
+  if ($("time").hidden) show("time");
+}
+$("timeBack").onclick = () => { if (D.from === "sit") renderRoles(); else if (D.from === "own") renderOwn(); else renderIntro(); };
+$("timeNext").onclick = () => { D.i = 0; save(); renderAsk(); };
 
 // ---- questions ----
 function renderAsk() {
@@ -229,13 +269,11 @@ function renderAsk() {
   }
   $("askNext").disabled = !isAnswered(q, picked);
   $("askNext").textContent = D.i === QUESTIONS.length - 1 ? "See my mission" : "Next";
-  if ($("ask").hidden || $("step").textContent !== `Question ${D.i + 1} of ${QUESTIONS.length}`) show("ask");
+  if ($("ask").hidden || $("step").textContent !== `Question ${D.i + 2} of ${QUESTIONS.length + 1}`) show("ask");
 }
 $("askBack").onclick = () => {
   if (D.i > 0) { D.i--; save(); renderAsk(); }
-  else if (D.from === "sit") renderRoles();
-  else if (D.from === "own") renderOwn();
-  else renderIntro();
+  else renderTime();
 };
 $("askNext").onclick = () => {
   if (D.i < QUESTIONS.length - 1) { D.i++; save(); renderAsk(); } else renderReview();
@@ -262,7 +300,9 @@ function renderReview() {
       : `<p class="muted">You skipped this part. The match step still works from your answers below.</p>`);
   }
   const missing = QUESTIONS.filter((q) => !m.answers[q.id]).length;
-  $("reviewAnswers").innerHTML = describe(m).map((l) => `<dt>${esc(l.question)}</dt><dd>${esc(l.answer)}</dd>`).join("") +
+  const wait = timeLabel(searchMonths(savedProfile(), parse(safeGet(SEARCH_KEY))));
+  $("reviewAnswers").innerHTML = `<dt>${esc(TIME_QUESTION.prompt)}</dt><dd>${esc(wait ?? "Not answered yet: Lodelock assumes 6 months.")}</dd>` +
+    describe(m).map((l) => `<dt>${esc(l.question)}</dt><dd>${esc(l.answer)}</dd>`).join("") +
     (missing ? `<dt class="err">${missing} question${missing > 1 ? "s" : ""} unanswered</dt>` : "");
   show("review");
 }
@@ -274,7 +314,7 @@ $("download").onclick = () => {
   document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 2000);
 };
-$("edit").onclick = () => { D.i = 0; save(); renderAsk(); };
+$("edit").onclick = () => { D.i = 0; save(); renderTime(); };
 $("restart").onclick = () => { D = { from: null, chosen: [], own: {}, answers: {}, i: 0 }; fileRoles = []; save(); renderIntro(); };
 document.addEventListener("click", (e) => { const go = e.target.closest("[data-go]"); if (go && go.dataset.go === "intro") renderIntro(); });
 

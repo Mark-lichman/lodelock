@@ -103,6 +103,7 @@ const mission = parse(get("lodelock_mission"));
 const profileRaw = parse(get("lodelock_profile"));
 const profile = profileRaw?.format === "lodelock-profile/1" && profileRaw.want ? profileRaw : null;
 const plans = parse(get("lodelock_plans")) || {};
+const search = parse(get("lodelock_search"));
 let company = null, plan = null, roles = [], history = [];
 
 function missing(why) { $("missingWhy").textContent = why; $("missing").hidden = false; }
@@ -120,7 +121,7 @@ function render() {
     const li = el("li"); const a = el("a", r.label); a.href = r.url; a.target = "_blank"; a.rel = "noopener"; li.append(a); return li;
   }));
   $("tpTitle").textContent = `Touchpoints over ${plan.search_months} month${plan.search_months === 1 ? "" : "s"}`;
-  $("tpNote").textContent = profile ? "The search length comes from your profile. Change it there to change the ladder." : "No profile yet, so the plan assumes a 6 month search. Add a profile to set it.";
+  $("tpNote").textContent = profile || search ? "The length comes from your answer to \"How long can you wait?\". Change it on the match page or in your profile, then press \"Use the template\"." : "You have not said how long you can wait, so the plan assumes 6 months.";
   $("touchpoints").replaceChildren(...plan.touchpoints.map((t) => {
     const box = el("div", null, "tp");
     const head = el("div", null, "tp-head"); head.append(el("span", KIND_LABELS[t.kind], "tag"), el("span", `${t.window.start} to ${t.window.end}`, "when"));
@@ -144,7 +145,7 @@ function render() {
   $("plan").hidden = false;
 }
 
-const fresh = () => longPlan({ mission, company, profile, roles, history, skills: $("skills").value });
+const fresh = () => longPlan({ mission, company, profile, search, roles, history, skills: $("skills").value });
 
 async function start() {
   if (!mission || !mission.weights) return missing("The plan needs your mission first.");
