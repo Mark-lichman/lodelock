@@ -1,0 +1,34 @@
+{
+  "format": "lodelock-profile/1",
+  "created": "2026-12-25",
+  "read_by": "local",
+  "summary": "Backend engineer, 9 years, the last 4 on data platforms for climate and health companies.",
+  "skills": [
+    { "name": "Python", "level": "expert", "years": 9 },
+    { "name": "PostgreSQL", "level": "strong", "years": 7 },
+    { "name": "Data pipelines", "level": "strong", "years": 4 },
+    { "name": "Kubernetes", "level": "working", "years": 3 },
+    { "name": "Rust", "level": "learning" }
+  ],
+  "experience": {
+    "years": 9,
+    "recent_titles": ["Staff Software Engineer", "Senior Software Engineer"],
+    "domains": ["climate", "health"]
+  },
+  "want": {
+    "titles": ["Staff Engineer", "Senior Software Engineer", "Engineering Manager"],
+    "exclude_titles": ["sales engineer", "intern"],
+    "functions": ["engineering", "data"],
+    "levels": ["senior", "staff", "lead"],
+    "domains": ["climate", "health", "outdoor"],
+    "stages": ["early", "growth", "nonprofit"],
+    "locations": ["Denver", "Boulder"],
+    "remote": "ok",
+    "pay_floor": 150000
+  },
+  "rules": ["No more than 20% travel.", "No ad tech."],
+  "strengths": [
+    "Turning a slow batch pipeline into a reliable streaming one.",
+    "Mentoring engineers through their first on-call rotation."
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Mark-lichman/lodelock/docs/design/formats/plan.schema.json",
+  "title": "Lodelock plan file, version 2 (draft)",
+  "description": "A long-term plan to get noticed at one company. It keeps the 0.1 plan under draft and adds a target role, a research list and touchpoints. Draft for Phase 0, see docs/design/job-search.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format", "created", "company", "source", "draft", "target", "research", "touchpoints"],
+  "properties": {
+    "format": { "const": "lodelock-plan/2" },
+    "created": { "type": "string", "format": "date" },
+    "company": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name"],
+      "properties": { "id": { "type": "string" }, "name": { "type": "string" } }
+    },
+    "score": { "type": "integer", "minimum": -100, "maximum": 100 },
+    "source": { "enum": ["template", "ai"] },
+    "draft": { "type": "object", "description": "The 0.1 plan: DRAFT_SCHEMA in web/strategy.js." },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["role", "team", "why"],
+      "properties": {
+        "role": { "type": "string", "maxLength": 100, "description": "A role, never a person's name." },
+        "team": { "type": "string", "maxLength": 100 },
+        "why": { "type": "string", "maxLength": 300, "description": "Cites the roles history, for example '4 data platform roles in 12 months'." },
+        "role_ids": { "type": "array", "items": { "type": "string" }, "description": "Database role ids behind the why." }
+      }
+    },
+    "research": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["kind", "label", "url"],
+        "properties": {
+          "kind": { "enum": ["blog", "talks", "github", "podcast", "people_search", "news", "other"] },
+          "label": { "type": "string", "maxLength": 120 },
+          "url": { "type": "string", "format": "uri" }
+        }
+      }
+    },
+    "touchpoints": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "kind", "window", "action", "why", "state"],
+        "properties": {
+          "id": { "type": "string" },
+          "kind": { "enum": ["follow", "engage", "contribute", "publish", "share", "ask"] },
+          "window": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["start", "end"],
+            "properties": { "start": { "type": "string", "format": "date" }, "end": { "type": "string", "format": "date" } }
+          },
+          "action": { "type": "string", "maxLength": 300 },
+          "why": { "type": "string", "maxLength": 300 },
+          "draft_message": { "type": "string", "maxLength": 1200 },
+          "state": { "enum": ["todo", "done", "skipped"] },
+          "done_on": { "type": "string", "format": "date" },
+          "note": { "type": "string", "maxLength": 1000 }
+        }
+      }
+    }
+  }
+}

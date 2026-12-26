@@ -133,6 +133,8 @@ Each scout run also updates `last_seen` on known roles, and closes roles that le
 
 Design before code. This phase ends with decisions, not features.
 
+Status: drafts ready for approval in [design/job-search.md](design/job-search.md), [design/database.md](design/database.md), [design/formats/](design/formats/) and `web/mockup/`.
+
 Deliverables:
 
 - `docs/design/job-search.md`: the job seeker flow, each screen, empty and error states, and what each AI step sends.
