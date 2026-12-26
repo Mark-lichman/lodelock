@@ -24,7 +24,8 @@ const base = () => ({
 });
 
 test("the registry passes", () => {
-  const results = validateDir(join(here, "..", "registry"), today);
+  // The real date: new registry files carry today's date.
+  const results = validateDir(join(here, "..", "registry"), new Date());
   assert.ok(results.length > 0);
   for (const r of results) assert.deepEqual(r.errors, [], r.file);
 });
@@ -50,11 +51,11 @@ test("an unlisted signal name fails the schema", () => {
   assert.equal(loadValidator()(c), false);
 });
 
-test("verified needs a primary or company source", () => {
+test("verified needs a primary, company or leader source", () => {
   const c = base();
   c.signals.ownership = { value: "family", status: "verified", sources: [source("secondary")] };
   assert.equal(loadValidator()(c), true);
-  assert.match(checkRules(c, "acme", today).errors.join(), /no primary or company source/);
+  assert.match(checkRules(c, "acme", today).errors.join(), /no primary, company or leader source/);
   c.signals.ownership.sources.push(source("primary"));
   assert.deepEqual(checkRules(c, "acme", today).errors, []);
 });

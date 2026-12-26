@@ -1,6 +1,7 @@
 // Lodelock match step: ranks registry companies against a mission file and keeps the evidence
 // behind every rank. Runs in the browser (ES module) and in Node (tests). No network calls.
 import { SIGNALS } from "./mission.js";
+import { confidenceOf, depthOf, positionOf, insideReplaceCount, POSITION_LABELS } from "./evidence.js";
 
 export const SIGNAL_LABELS = {
   legal_purpose: "Legal purpose",
@@ -15,13 +16,16 @@ export const SIGNAL_LABELS = {
   capital_allocation: "Use of profits",
   customer_outcomes: "Customer record",
   director_oath: "Director's oath",
+  founder_mission: "Founder mission",
+  automation_stance: "People and automation",
 };
 
 // Points for each fit. A signal with no evidence scores 0 but still counts in the maximum,
 // so a company that publishes less ranks lower.
 export const FIT_POINTS = { meets: 2, partial: 1, neutral: 0, concern: -1, against: -2 };
 export const FIT_LABELS = { meets: "Fits", partial: "Partly fits", neutral: "Neutral", concern: "Concern", against: "Does not fit", none: "No evidence" };
-const CONFIDENCE = { verified: 1, claimed: 0.5 };
+// The 12 governance signals from 0.1. "Publishes too little to check" counts only these.
+const CORE = SIGNALS.slice(0, 12);
 const YEARS_BACK = 3;
 const BIG_LAYOFF = 0.1;
 
@@ -32,7 +36,7 @@ export const DEALBREAKER_LABELS = {
   too_little_public: "Publishes too little to check",
 };
 
-function cutoffDate(today) {
+export function cutoffDate(today) {
   const d = new Date(today);
   d.setUTCFullYear(d.getUTCFullYear() - YEARS_BACK);
   return d.toISOString().slice(0, 10);
@@ -101,6 +105,17 @@ export function fitTags(key, tags, mission) {
     case "director_oath":
       if (has(tags, "present")) return { fit: stance === "want" ? "meets" : "partial", reason: "Directors take a public oath to the mission" };
       return { fit: "neutral", reason: "No director's oath" };
+    case "founder_mission": {
+      // Only protection tags score. Completeness tags show on the company page.
+      const protect = ["states_purpose", "long_term_intent", "people_commitment", "customer_funded"].filter((t) => has(tags, t)).length;
+      if (has(tags, "exit_focus")) {
+        const cares = (mission.weights?.market_pressure ?? 1) >= 2;
+        return { fit: cares ? "against" : "concern", reason: "The founder talks mostly about a sale or a fast exit" };
+      }
+      if (protect >= 3) return { fit: "meets", reason: `The founder commits to the mission in ${protect} of 4 ways` };
+      if (protect >= 1) return { fit: "partial", reason: `The founder commits to the mission in ${protect} of 4 ways` };
+      return { fit: "neutral", reason: "The founder states no commitment that protects the mission" };
+    }
     default:
       return { fit: "neutral", reason: "" };
   }
@@ -127,6 +142,28 @@ export function fitLayoffs(signal, mission, today) {
   return { fit: max != null && max >= BIG_LAYOFF ? "concern" : "neutral", reason, recent };
 }
 
+// automation_stance has two places, product and inside, so it reads them, not a single tag list.
+export function fitAutomation(signal, mission) {
+  const stance = mission.stances?.automation_stance;
+  const product = positionOf("product", signal.product?.tags);
+  const inside = positionOf("inside", signal.inside?.tags);
+  const insideCount = insideReplaceCount(signal.inside?.tags);
+  const reason = [product && `Product: ${POSITION_LABELS[product].toLowerCase()}`, inside && `Its own staff: ${POSITION_LABELS[inside].toLowerCase()}`].filter(Boolean).join(". ");
+  const fits = [];
+  if (inside === "replaces" || inside === "mixed") {
+    const strong = insideCount >= 2 && (stance === "avoid" || (mission.weights?.layoffs ?? 1) >= 2);
+    fits.push(strong ? "against" : "concern");
+  }
+  if (product === "replaces" || product === "mixed") fits.push(stance === "avoid" ? "against" : stance === "accept_hitl" ? "concern" : "neutral");
+  if (!fits.length) {
+    const good = inside === "augments" || product === "augments";
+    fits.push(good && stance !== "no_view" ? "meets" : "neutral");
+  }
+  // The worst place decides the fit.
+  const fit = fits.sort((a, b) => FIT_POINTS[a] - FIT_POINTS[b])[0];
+  return { fit, reason: reason || "No stated aim about people's jobs" };
+}
+
 // A stale signal (newest source over a year old) counts half.
 const STALE_FACTOR = 0.5;
 
@@ -146,11 +183,15 @@ function rowFor(company, mission, today, key) {
     if (!s) return { ...base, fit: "none", reason: "Nobody has checked this yet", confidence: 0 };
     if (key === "layoffs") {
       // A search that found nothing is weak evidence of no layoffs.
-      const confidence = s.status === "unknown" ? 0.5 : CONFIDENCE[s.status] ?? 0;
+      const confidence = s.status === "unknown" ? 0.5 : confidenceOf(s);
       return { ...base, ...fitLayoffs(s, mission, today), confidence };
     }
+    if (key === "automation_stance") {
+      if (s.status === "unknown" || (!s.product && !s.inside)) return { ...base, fit: "none", reason: "Not found", confidence: 0 };
+      return { ...base, ...fitAutomation(s, mission), confidence: confidenceOf(s) };
+    }
     if (s.status === "unknown" || !s.tags?.length) return { ...base, fit: "none", reason: `${s.value ?? "Not found"}`, confidence: 0 };
-    return { ...base, ...fitTags(key, s.tags, mission), confidence: CONFIDENCE[s.status] ?? 0 };
+    return { ...base, ...fitTags(key, s.tags, mission), confidence: confidenceOf(s) };
   }
 }
 
@@ -173,8 +214,8 @@ export function dealbreakersFor(company, rows, mission, today) {
     hits.push({ id: "activist_on_board", reason: company.signals.market_pressure.value });
   }
   if (wanted.includes("too_little_public")) {
-    const known = rows.filter((r) => r.confidence > 0).length;
-    if (known < SIGNALS.length / 2) hits.push({ id: "too_little_public", reason: `Evidence for ${known} of ${SIGNALS.length} signals` });
+    const known = rows.filter((r) => r.confidence > 0 && CORE.includes(r.key)).length;
+    if (known < CORE.length / 2) hits.push({ id: "too_little_public", reason: `Evidence for ${known} of ${CORE.length} governance signals` });
   }
   return hits;
 }
@@ -191,7 +232,7 @@ export function matchCompany(company, mission, today = new Date()) {
   const evidence = rows.filter((r) => r.confidence > 0).length;
   const dealbreakers = dealbreakersFor(company, rows, mission, today);
   rows.sort((a, b) => b.weight - a.weight || FIT_POINTS[b.fit === "none" ? "neutral" : b.fit] - FIT_POINTS[a.fit === "none" ? "neutral" : a.fit]);
-  return { id: company.id, name: company.name, country: company.country, website: company.website ?? null, in_incorruptible: !!company.in_incorruptible, last_reviewed: company.last_reviewed, score, evidence, rows, dealbreakers };
+  return { id: company.id, name: company.name, country: company.country, website: company.website ?? null, in_incorruptible: !!company.in_incorruptible, last_reviewed: company.last_reviewed, review: company.review ?? "reviewed", depth: company.depth ?? depthOf(company), score, evidence, rows, dealbreakers };
 }
 
 // Ranked list and ruled-out list. Ties break on evidence, then name.

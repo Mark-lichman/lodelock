@@ -4,10 +4,12 @@
 
 export const MISSION_FORMAT = "lodelock-mission/1";
 
-// The twelve registry signals, in the order docs/signals.md lists them.
+// The registry signals, in the order docs/signals.md lists them: the twelve 0.1 governance signals,
+// then founder_mission and automation_stance.
 export const SIGNALS = [
   "legal_purpose", "b_corp", "ownership", "mission_guardian", "founder_control", "governance_fortress",
   "mission_drive", "market_pressure", "layoffs", "capital_allocation", "customer_outcomes", "director_oath",
+  "founder_mission", "automation_stance",
 ];
 
 export const OWNERS = [
@@ -116,6 +118,27 @@ export const QUESTIONS = [
       { id: "a_lot", label: "A lot", weights: { customer_outcomes: 3 } },
       { id: "some", label: "Some", weights: { customer_outcomes: 2 } },
       { id: "little", label: "Not much", weights: { customer_outcomes: 1 } },
+    ],
+  },
+  {
+    id: "founder_words",
+    prompt: "How much do you trust a founder's own words?",
+    help: "Small companies often have no filings, only what the founders write. Lodelock always counts founder words for less than a legal record.",
+    kind: "one",
+    options: [
+      { id: "some", label: "Some: count them, but less than legal records", weights: { founder_mission: 2 } },
+      { id: "a_lot", label: "A lot: they matter to me as much as a charter", weights: { founder_mission: 3 } },
+      { id: "not_at_all", label: "Not at all: show me only filings", weights: { founder_mission: 0 } },
+    ],
+  },
+  {
+    id: "automation",
+    prompt: "How do you feel about a company that replaces people's jobs with AI, its own staff or its customers' staff?",
+    kind: "one",
+    options: [
+      { id: "avoid", label: "I want to avoid it", weights: { automation_stance: 3 }, stances: { automation_stance: "avoid" } },
+      { id: "accept_hitl", label: "It is OK if people keep the final call", weights: { automation_stance: 2 }, stances: { automation_stance: "accept_hitl" } },
+      { id: "no_view", label: "I have no view", weights: { automation_stance: 1 }, stances: { automation_stance: "no_view" } },
     ],
   },
   {

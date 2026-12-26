@@ -34,7 +34,7 @@ test("every signal has a label, and the matcher knows every tag in the schema", 
   assert.deepEqual(Object.keys(SIGNAL_LABELS), SIGNALS);
   const props = schema.properties.signals.properties;
   for (const key of SIGNALS) {
-    if (key === "layoffs") continue;
+    if (key === "layoffs" || key === "automation_stance") continue;
     for (const tag of props[key].properties.tags.items.enum) {
       const r = fitTags(key, [tag], strict);
       assert.ok(r.fit in FIT_POINTS, `${key}:${tag} -> ${r.fit}`);
@@ -43,11 +43,11 @@ test("every signal has a label, and the matcher knows every tag in the schema", 
   }
 });
 
-test("all 30 companies rank, and every rank carries its evidence", () => {
+test("all 31 companies rank, and every rank carries its evidence", () => {
   const { ranked, ruledOut } = matchAll(strict, registry, today);
-  assert.equal(ranked.length + ruledOut.length, 30);
+  assert.equal(ranked.length + ruledOut.length, 31);
   for (const m of ranked) {
-    assert.equal(m.rows.length, 12);
+    assert.equal(m.rows.length, SIGNALS.length);
     for (const r of m.rows) {
       assert.ok(r.reason, `${m.id}.${r.key} has a reason`);
       if (r.fit !== "none" && r.signal.status !== "unknown") {
@@ -132,6 +132,15 @@ test("highlights only use signals that matter", () => {
 test("every question option is reachable from the mission file", () => {
   for (const q of QUESTIONS) for (const o of q.options) {
     const m = buildMission({ answers: { [q.id]: [o.id] }, today });
-    assert.ok(matchAll(m, registry, today).ranked.length + matchAll(m, registry, today).ruledOut.length === 30);
+    assert.ok(matchAll(m, registry, today).ranked.length + matchAll(m, registry, today).ruledOut.length === 31);
   }
+});
+
+test("Duolingo's contractor policy scores against for a mission that avoids replacing people", () => {
+  const duolingo = registry.companies.find((c) => c.id === "duolingo");
+  const row = (answer) => matchCompany(duolingo, buildMission({ answers: { automation: [answer] }, today }), today).rows.find((r) => r.key === "automation_stance");
+  assert.equal(row("avoid").fit, "against");
+  assert.equal(row("accept_hitl").fit, "concern");
+  assert.equal(duolingo.depth, "light", "press reports only");
+  assert.ok(duolingo.signals.automation_stance.counter.sources.length, "the CEO's reply stays on the record");
 });

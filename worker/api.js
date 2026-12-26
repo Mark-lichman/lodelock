@@ -2,7 +2,10 @@
 // Reads are public. Writes need a key: env.LODELOCK_KEYS is a JSON object that maps the SHA-256 hex of each key
 // to its writer, for example {"9f86...": "maintainer:Mark-lichman", "2c26...": "fetcher:weekly"}.
 import validateCompany from "./db/validate-company.js";
-import { getCompany, getMeta, listCompanies, dumpAll, putCompany, setStale, listChanges, getChange, listRoles } from "./db/store.js";
+import { getCompany, getMeta, listCompanies, dumpAll, putCompany, setStale, listChanges, getChange, listRoles,
+  addCandidates, listCandidates, countSubmissions } from "./db/store.js";
+import { enrich, signalsFrom } from "./enrich.js";
+import { SIGNALS } from "../web/mission.js";
 
 export const API_PREFIX = "/api/lodelock/v1/";
 const MAX_BODY = 256_000;
@@ -37,9 +40,14 @@ async function body(req) {
   try { return { data: JSON.parse(text) }; } catch { return { error: send({ error: "Send JSON." }, 400) }; }
 }
 
+const MAX_OPEN_SUBMISSIONS = 20;
+const today = () => new Date().toISOString().slice(0, 10);
+const hostOf = (u) => { try { return new URL(u).host.replace(/^www\./, ""); } catch { return ""; } };
+
 const reasonOf = (r) => (typeof r === "string" && r.trim() ? r.trim().slice(0, 500) : null);
 
-export async function handleApi(req, env) {
+// deps.client() returns a Claude client and deps.fetch reads web pages. Both are only for enrichment.
+export async function handleApi(req, env, deps = {}) {
   const url = new URL(req.url);
   if (!url.pathname.startsWith(API_PREFIX)) return null;
   const parts = url.pathname.slice(API_PREFIX.length).split("/").filter(Boolean).map(decodeURIComponent);
@@ -56,7 +64,8 @@ export async function handleApi(req, env) {
     }
     if (parts[0] === "companies" && parts.length === 2) {
       const company = await getCompany(db, parts[1]);
-      return company ? read({ ...(await getMeta(db, parts[1])), company }) : read({ error: "No such company." }, 404);
+      if (!company) return read({ error: "No such company." }, 404);
+      return read({ ...(await getMeta(db, parts[1])), company, candidates: await listCandidates(db, parts[1]) });
     }
     if (parts[0] === "companies" && parts[2] === "roles" && parts.length === 3) {
       if (!(await getCompany(db, parts[1]))) return read({ error: "No such company." }, 404);
@@ -77,6 +86,52 @@ export async function handleApi(req, env) {
       return read({ format: "lodelock-dump/1", license: "CC-BY-4.0", generated: new Date().toISOString(), companies: await dumpAll(db) });
     }
     return read({ error: "No such route." }, 404);
+  }
+
+  // POST /evidence: anyone submits a link and a quote. It waits as an unreviewed row for a maintainer.
+  if (req.method === "POST" && parts[0] === "evidence" && parts.length === 1) {
+    const ip = req.headers.get("CF-Connecting-IP") || "local";
+    if (env.SUBMIT_LIMIT && !(await env.SUBMIT_LIMIT.limit({ key: ip })).success) return read({ error: "Too many submissions. Wait a minute." }, 429);
+    const b = await body(req);
+    if (b.error) return b.error;
+    const { company: id, signal, url: link, quote, note } = b.data ?? {};
+    if (!SIGNALS.includes(signal)) return read({ error: "Pick a signal from the list." }, 400);
+    if (typeof link !== "string" || !/^https:\/\/[^\s]{4,2000}$/.test(link) || !hostOf(link)) return read({ error: "Give an https link." }, 400);
+    if (typeof quote !== "string" || quote.trim().length < 10 || quote.length > 1000) return read({ error: "Give the exact words, 10 to 1000 characters." }, 400);
+    const company = typeof id === "string" ? await getCompany(db, id) : null;
+    if (!company) return read({ error: "No such company." }, 404);
+    if ((await countSubmissions(db, id)) >= MAX_OPEN_SUBMISSIONS) return read({ error: "This company has many submissions waiting. Try again after a review." }, 429);
+    // The company's own site counts as its own words. Any other site counts as press.
+    const own = company.website && (hostOf(link) === hostOf(company.website) || hostOf(link).endsWith(`.${hostOf(company.website)}`));
+    const { ids } = await addCandidates(db, id, [{
+      signal, kind: own ? "company" : "secondary", url: link, title: "Submitted link", publisher: hostOf(link), quote: quote.trim(),
+    }], { writer: "submission", prefix: "sub", reason: reasonOf(note) });
+    return read({ ok: true, id: ids[0], review: "unreviewed" }, 201);
+  }
+
+  // POST /companies/<id>/enrich: read the company's pages and add candidate evidence. Maintainer or enrich key.
+  if (req.method === "POST" && parts[0] === "companies" && parts[2] === "enrich" && parts.length === 3) {
+    const writer = await writerFor(req, env);
+    if (!writer || !/^(maintainer|enrich):/.test(writer)) return send({ error: "A maintainer or enrich key is needed." }, 401);
+    if (!deps.client || !deps.fetch) return send({ error: "Enrichment is not set up on this server." }, 503);
+    const doc = await getCompany(db, parts[1], { includeHidden: true });
+    if (!doc) return send({ error: "No such company." }, 404);
+    const res = await enrich(doc, { fetchFn: deps.fetch, client: deps.client() });
+    if (res.status !== 200) return send({ error: res.error }, res.status);
+    const added = signalsFrom(doc, res.candidates, { accessed: today() });
+    let addedKeys = Object.keys(added);
+    if (addedKeys.length) {
+      const next = { ...doc, signals: { ...doc.signals, ...added } };
+      if (validateCompany(next)) await putCompany(db, next, { writer, reason: "enrichment: new signals from the company's own pages" });
+      else addedKeys = [];
+    }
+    // Candidates for a signal the record already had wait for a maintainer.
+    const rest = res.candidates.filter((c) => !addedKeys.includes(c.signal));
+    await addCandidates(db, doc.id, rest.map((c) => ({
+      signal: c.signal, kind: c.kind, url: c.url, title: c.title, publisher: doc.name, speaker: c.speaker, quote: c.quote,
+      tags: c.tags, roles_touched: c.place ? { place: c.place, helps: c.roles_helped, replaces: c.roles_replaced } : undefined,
+    })), { writer, reason: "enrichment" });
+    return send({ ok: true, pages: res.pages, added: addedKeys, candidates: rest.length, dropped: res.dropped });
   }
 
   if (req.method === "PUT" || req.method === "PATCH") {
@@ -109,7 +164,7 @@ export async function handleApi(req, env) {
   }
 
   if (req.method === "OPTIONS") {
-    return new Response(null, { status: 204, headers: { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Methods": "GET", "Access-Control-Max-Age": "86400" } });
+    return new Response(null, { status: 204, headers: { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Methods": "GET, POST", "Access-Control-Allow-Headers": "Content-Type", "Access-Control-Max-Age": "86400" } });
   }
   return send({ error: "Method not allowed." }, 405);
 }

@@ -27,6 +27,8 @@ body:
         - capital_allocation
         - customer_outcomes
         - director_oath
+        - founder_mission
+        - automation_stance
         - Other or not sure
     validations:
       required: true

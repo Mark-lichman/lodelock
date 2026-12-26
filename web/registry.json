@@ -9,6 +9,7 @@
    "mission": "Our mission is the responsible development and maintenance of advanced AI for the long-term benefit of humanity.",
    "in_incorruptible": true,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "legal_purpose": {
      "status": "verified",
@@ -40,7 +41,10 @@
      "status": "unknown",
      "value": "not found",
      "summary": "No B Lab directory listing for Anthropic was found. A public benefit corporation is a legal form and is not the same as B Corp certification.",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Web search of bcorporation.net for Anthropic"
+     ]
     },
     "ownership": {
      "status": "verified",
@@ -173,7 +177,11 @@
      "status": "unknown",
      "summary": "No layoff found. The prospectus reports about 5,300 employees as of 2026-09-30 and has no mention of a layoff.",
      "sources": [],
-     "events": []
+     "events": [],
+     "searched": [
+      "Web search for Anthropic layoffs and job cuts",
+      "Keyword search of the 2026-11-19 prospectus for layoff and reduction in force"
+     ]
     },
     "capital_allocation": {
      "status": "verified",
@@ -228,7 +236,11 @@
     "director_oath": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Anthropic company page, governance section",
+      "Keyword search of the 2026-11-19 prospectus"
+     ]
     }
    }
   },
@@ -240,6 +252,7 @@
    "mission": "Asana's mission is to help humanity thrive by enabling the world's teams to work together effortlessly.",
    "in_incorruptible": false,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "founder_control": {
      "status": "verified",
@@ -368,6 +381,11 @@
         }
        ]
       }
+     ],
+     "searched": [
+      "SEC EDGAR 8-K filings with Item 2.05, 2020 to 2026",
+      "Asana 10-K and 10-Q restructuring notes, fiscal 2024 to fiscal 2027",
+      "Web search for Asana layoffs"
      ]
     },
     "capital_allocation": {
@@ -424,17 +442,28 @@
        "kind": "primary",
        "published": "2026-03-13"
       }
+     ],
+     "searched": [
+      "Web search for Asana with FTC, SEC and data exposure",
+      "Asana 10-K legal proceedings section"
      ]
     },
     "legal_purpose": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Asana 10-K and 2026 proxy statement, which describe a Delaware corporation and no public benefit purpose"
+     ]
     },
     "b_corp": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Web search for Asana with B Corp and B Lab",
+      "The B Lab directory search page did not return results to an automated read"
+     ]
     }
    }
   },
@@ -446,6 +475,7 @@
    "mission": "We have a progressive, nonpartisan social mission that seeks to meet human needs and eliminate injustices in our local, national, and international communities by integrating these concerns in our day-to-day business activities.",
    "in_incorruptible": false,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "legal_purpose": {
      "status": "verified",
@@ -623,7 +653,11 @@
      "status": "unknown",
      "summary": "No layoff at Ben & Jerry's since 2020 was confirmed. In 2024 Unilever announced about 7,500 job cuts across the group alongside the ice cream spin-off, but no source read says how many fell at Ben & Jerry's.",
      "sources": [],
-     "events": []
+     "events": [],
+     "searched": [
+      "Web search for Ben & Jerry's layoffs and job cuts, 2020 to 2026",
+      "Magnum Form 20-F registration statement and 2025 annual report"
+     ]
     }
    }
   },
@@ -635,11 +669,16 @@
    "mission": "With technology that is \"Invented for life,\" Bosch wants to help improve quality of life.",
    "in_incorruptible": true,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "b_corp": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "B Lab Find a B Corp directory, query \"bosch\" (29 fuzzy results, none a Bosch Group company)",
+      "Web search of bcorporation.net for Bosch"
+     ]
     },
     "ownership": {
      "status": "verified",
@@ -783,6 +822,11 @@
         }
        ]
       }
+     ],
+     "searched": [
+      "Bosch Media Service press releases",
+      "Bosch annual reports 2024 and 2025",
+      "Web search for Bosch job cuts 2024 and 2025"
      ]
     },
     "capital_allocation": {
@@ -831,6 +875,10 @@
        "kind": "company",
        "quote": "the French antitrust authority fined the French subsidiary of BSH Hausgeräte EUR 54 million on December 19, 2024. This decision is final."
       }
+     ],
+     "searched": [
+      "Web search for Bosch diesel fines and settlements",
+      "Bosch annual reports 2024 and 2025, legal risks section"
      ]
     }
    }
@@ -843,12 +891,17 @@
    "mission": "Brewing for a better today and tomorrow.",
    "in_incorruptible": false,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "legal_purpose": {
      "status": "unknown",
      "value": "not found",
      "summary": "Carlsberg A/S is a Danish public limited company. No source read binds its board to a public purpose. The Carlsberg Foundation, which controls it, has philanthropic purposes in its own charter.",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Carlsberg Group shareholder and about pages",
+      "Carlsberg Foundation purposes and charter pages"
+     ]
     },
     "ownership": {
      "status": "verified",
@@ -1038,6 +1091,12 @@
         }
        ]
       }
+     ],
+     "searched": [
+      "Web search for Carlsberg layoffs, job cuts and brewery closures from 2020 on",
+      "Web search for Carlsberg Britvic redundancies",
+      "Web search in French for Teisseire Crolles",
+      "Carlsberg FY 2025 financial statement"
      ]
     },
     "capital_allocation": {
@@ -1078,7 +1137,11 @@
     "b_corp": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Web search of bcorporation.net for Carlsberg",
+      "B Lab Find a B Corp directory (search did not filter by name in an automated browser)"
+     ]
     }
    }
   },
@@ -1090,6 +1153,7 @@
    "mission": "Cloudflare's mission is to help build a better Internet.",
    "in_incorruptible": true,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "founder_control": {
      "status": "verified",
@@ -1228,6 +1292,11 @@
         }
        ]
       }
+     ],
+     "searched": [
+      "SEC EDGAR 8-K filings with Item 2.05, 2020 to 2026",
+      "Cloudflare 10-K and 10-Q restructuring notes",
+      "Web search for Cloudflare layoffs"
      ]
     },
     "capital_allocation": {
@@ -1270,17 +1339,28 @@
        "published": "2026-11-05",
        "quote": "OFAC was closing its review without penalties or further action"
       }
+     ],
+     "searched": [
+      "Web search for Cloudflare with FTC, SEC, enforcement and settlement",
+      "Cloudflare 10-K and 10-Q legal proceedings sections"
      ]
     },
     "legal_purpose": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Cloudflare 2025 10-K and 2026 proxy statement, which describe a Delaware corporation and no public benefit purpose"
+     ]
     },
     "b_corp": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Web search for Cloudflare with B Corp and B Lab",
+      "The B Lab directory search page did not return results to an automated read"
+     ]
     }
    }
   },
@@ -1292,6 +1372,7 @@
    "mission": "At Costco, our mission is to continually provide our members with quality goods and services at the lowest possible prices.",
    "in_incorruptible": true,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "legal_purpose": {
      "status": "unknown",
@@ -1304,12 +1385,20 @@
        "publisher": "U.S. Securities and Exchange Commission",
        "kind": "primary"
       }
+     ],
+     "searched": [
+      "Costco articles of incorporation as amended through 2020-01-24 (SEC Exhibit 3.1)",
+      "Costco 2026 proxy statement"
      ]
     },
     "b_corp": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "B Lab Find a B Corp directory, search for costco",
+      "B Lab company pages for the slugs costco, costco-wholesale and costco-wholesale-corporation (all 404)"
+     ]
     },
     "ownership": {
      "status": "verified",
@@ -1339,7 +1428,12 @@
     "mission_guardian": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Costco 2026 proxy statement",
+      "Costco articles of incorporation",
+      "Summaries and reviews of Incorruptible"
+     ]
     },
     "founder_control": {
      "status": "verified",
@@ -1460,6 +1554,13 @@
         }
        ]
       }
+     ],
+     "searched": [
+      "Web search for Costco layoffs, WARN notices and corporate job cuts, 2008 to 2026",
+      "Texas Workforce Commission WARN listings 2020 to 2026 (no Costco rows)",
+      "WARNTracker (no Costco notices shown)",
+      "Stratrix layoff tracker for Costco (no SEC restructuring notice since 2016)",
+      "Costco fiscal 2026 10-K"
      ]
     },
     "capital_allocation": {
@@ -1527,6 +1628,7 @@
    "mission": "To dramatically improve the health and well-being of our members by caring for every person like family.",
    "in_incorruptible": true,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "legal_purpose": {
      "status": "unknown",
@@ -1540,6 +1642,11 @@
        "kind": "primary",
        "quote": "Devoted Health, Inc. (DHI), a Delaware Corporation"
       }
+     ],
+     "searched": [
+      "Web search for Devoted Health with public benefit corporation and benefit corporation",
+      "Delaware Department of Insurance examination report",
+      "California articles of incorporation for Devoted Health Plan of California, Inc."
      ]
     },
     "ownership": {
@@ -1585,12 +1692,19 @@
     "mission_guardian": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Web search for Devoted Health governance, board and mission protection",
+      "Summaries and reviews of Incorruptible"
+     ]
     },
     "governance_fortress": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Web search for Devoted Health governance, board and mission protection"
+     ]
     },
     "mission_drive": {
      "status": "claimed",
@@ -1653,6 +1767,9 @@
         }
        ]
       }
+     ],
+     "searched": [
+      "Web search for Devoted Health layoffs"
      ]
     },
     "customer_outcomes": {
@@ -1676,6 +1793,58 @@
    }
   },
   {
+   "id": "duolingo",
+   "name": "Duolingo",
+   "country": "US",
+   "website": "https://www.duolingo.com",
+   "in_incorruptible": false,
+   "last_reviewed": "2026-12-25",
+   "depth": "light",
+   "signals": {
+    "automation_stance": {
+     "status": "claimed",
+     "summary": "In an April 2025 all-hands email, CEO Luis von Ahn said Duolingo would gradually stop using contractors for work AI can handle, and would add headcount only when a team cannot automate more of its work. Press reports this email. Nobody has read the original in full for this file yet.",
+     "sources": [
+      {
+       "url": "https://fortune.com/2025/08/18/duolingo-ceo-admits-controversial-ai-memo-did-not-give-enough-context-insists-company-never-laid-off-full-time-employees/",
+       "title": "Duolingo CEO admits his controversial AI memo did not give enough context and insists the company never laid off full-time employees",
+       "publisher": "Fortune",
+       "kind": "secondary",
+       "published": "2025-08-18",
+       "quote": "do work that AI can handle"
+      },
+      {
+       "url": "https://fortune.com/2025/08/18/duolingo-ceo-admits-controversial-ai-memo-did-not-give-enough-context-insists-company-never-laid-off-full-time-employees/",
+       "title": "Duolingo CEO admits his controversial AI memo did not give enough context and insists the company never laid off full-time employees",
+       "publisher": "Fortune",
+       "kind": "secondary",
+       "published": "2025-08-18",
+       "quote": "a team cannot automate more of their work"
+      }
+     ],
+     "inside": {
+      "tags": [
+       "replaces_contractors",
+       "ai_hiring_freeze"
+      ]
+     },
+     "counter": {
+      "summary": "In August 2025 the CEO said the email did not give enough context, and that Duolingo has never laid off full-time employees and does not plan to. This does not reverse the contractor policy.",
+      "sources": [
+       {
+        "url": "https://fortune.com/2025/08/18/duolingo-ceo-admits-controversial-ai-memo-did-not-give-enough-context-insists-company-never-laid-off-full-time-employees/",
+        "title": "Duolingo CEO admits his controversial AI memo did not give enough context and insists the company never laid off full-time employees",
+        "publisher": "Fortune",
+        "kind": "secondary",
+        "published": "2025-08-18",
+        "quote": "We’ve never laid off any full-time employees. We don’t plan to."
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
    "id": "etsy",
    "name": "Etsy",
    "country": "US",
@@ -1683,6 +1852,7 @@
    "mission": "Keep Commerce Human",
    "in_incorruptible": false,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "legal_purpose": {
      "status": "verified",
@@ -1733,6 +1903,10 @@
        "kind": "secondary",
        "published": "2017-11-27"
       }
+     ],
+     "searched": [
+      "B Lab directory search for \"etsy\" on bcorporation.net, 2026-12-24",
+      "B Lab company pages for etsy and etsy-inc, both not found"
      ]
     },
     "ownership": {
@@ -1890,6 +2064,9 @@
         }
        ]
       }
+     ],
+     "searched": [
+      "Etsy 8-K filings 2020 to 2026, checked for Item 2.05"
      ]
     },
     "capital_allocation": {
@@ -1930,7 +2107,10 @@
      "status": "unknown",
      "value": "no federal or state agency action found",
      "summary": "No FTC or state attorney general action was found. Search turned up California Proposition 65 notices and settlements naming Etsy, which are mostly brought by private plaintiffs; they were not read.",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Web search for Etsy with FTC, attorney general, regulator, fine and settlement"
+     ]
     }
    }
   },
@@ -1942,12 +2122,18 @@
    "mission": "We pioneer solutions to the world's water and climate challenges and improve quality of life for people.",
    "in_incorruptible": true,
    "last_reviewed": "2026-12-24",
+   "depth": "partial",
    "signals": {
     "legal_purpose": {
      "status": "unknown",
      "value": "not found",
      "summary": "Grundfos Holding A/S is a Danish limited company. No source read binds its board to a public purpose. The purpose sits in the charter of the Poul Due Jensen Foundation, its majority owner.",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Grundfos leadership, structure and ownership page",
+      "Poul Due Jensen Foundation purpose and charter page",
+      "Poul Due Jensen Foundation Annual Report 2024"
+     ]
     },
     "ownership": {
      "status": "verified",
@@ -2096,6 +2282,10 @@
         }
        ]
       }
+     ],
+     "searched": [
+      "Web search for Grundfos layoffs from 2020 on, in English, German and Danish",
+      "Grundfos news pages"
      ]
     },
     "capital_allocation": {
@@ -2135,7 +2325,11 @@
     "b_corp": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Web search of bcorporation.net for Grundfos",
+      "B Lab Find a B Corp directory (search did not filter by name in an automated browser)"
+     ]
     }
    }
   },
@@ -2147,16 +2341,24 @@
    "mission": "To hire the best people, offer the best service, provide the best products at budget sensitive prices, and operate our business in a way that reflects our deeply ingrained value system.",
    "in_incorruptible": true,
    "last_reviewed": "2026-12-24",
+   "depth": "partial",
    "signals": {
     "legal_purpose": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "H-E-B newsroom releases from 2015 and 2025",
+      "Web search for H-E-B legal structure"
+     ]
     },
     "b_corp": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "B Lab company pages for the slugs h-e-b, heb and h-e-b-grocery-company (all 404)"
+     ]
     },
     "ownership": {
      "status": "verified",
@@ -2189,6 +2391,10 @@
        "kind": "company",
        "published": "2025-09-30"
       }
+     ],
+     "searched": [
+      "H-E-B newsroom releases from 2015 and 2025",
+      "Summaries of Incorruptible"
      ]
     },
     "founder_control": {
@@ -2221,7 +2427,11 @@
      "status": "unknown",
      "value": "not found",
      "summary": "As a private family company H-E-B has no public shares to buy. No charter or partnership terms are public.",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "H-E-B newsroom releases from 2015 and 2025",
+      "Web search for H-E-B governance"
+     ]
     },
     "market_pressure": {
      "status": "verified",
@@ -2245,7 +2455,12 @@
      "status": "unknown",
      "summary": "No H-E-B layoff since 2008 was found. The 2025 release says H-E-B employs over 175,000 Partners. No no-layoff policy was found either.",
      "sources": [],
-     "events": []
+     "events": [],
+     "searched": [
+      "Web search for H-E-B layoffs and job cuts, 2008 to 2026",
+      "Texas Workforce Commission WARN listings 2020 to 2026 (no H-E-B, HEB, Butt Grocery, Central Market or Joe V's rows)",
+      "Web search for Favor Delivery layoffs"
+     ]
     },
     "capital_allocation": {
      "status": "verified",
@@ -2313,6 +2528,7 @@
    "mission": "Making more moments of goodness.",
    "in_incorruptible": true,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "legal_purpose": {
      "status": "unknown",
@@ -2327,13 +2543,20 @@
        "published": "2026-02-17",
        "quote": "The Hershey Company was incorporated under the laws of the State of Delaware on October 24, 1927"
       }
+     ],
+     "searched": [
+      "Hershey 2025 Form 10-K",
+      "Hershey 2026 proxy statement"
      ]
     },
     "b_corp": {
      "status": "unknown",
      "value": "not found",
      "summary": "A search of the B Lab directory for Hershey returned no Hershey listing.",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "B Lab Find a B Corp directory, search for Hershey"
+     ]
     },
     "ownership": {
      "status": "verified",
@@ -2538,6 +2761,11 @@
         }
        ]
       }
+     ],
+     "searched": [
+      "Hershey 10-K filings for 2016, 2017 and 2025",
+      "Hershey Form 8-K dated 2017-02-22",
+      "Web search for Hershey layoffs and WARN notices, 2017 to 2026"
      ]
     },
     "capital_allocation": {
@@ -2602,11 +2830,16 @@
    "mission": "The IKEA vision is to create a better everyday life for the many people.",
    "in_incorruptible": true,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "b_corp": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "B Lab Find a B Corp directory, query \"ikea\" (459 fuzzy results; the first page held no IKEA or Ingka entity)",
+      "Web search of bcorporation.net for IKEA"
+     ]
     },
     "ownership": {
      "status": "verified",
@@ -2729,6 +2962,10 @@
         }
        ]
       }
+     ],
+     "searched": [
+      "Ingka Group newsroom",
+      "Web search for Ingka Group job cuts 2024, 2025 and 2026"
      ]
     },
     "capital_allocation": {
@@ -2764,6 +3001,9 @@
        "published": "2025-07-31",
        "quote": "Small metal pieces can detach from the garlic press, posing a laceration or ingestion hazard to consumers."
       }
+     ],
+     "searched": [
+      "CPSC recall pages for IKEA (via web search)"
      ]
     }
    }
@@ -2776,6 +3016,7 @@
    "mission": "Kickstarter’s mission is to help bring creative projects to life.",
    "in_incorruptible": false,
    "last_reviewed": "2026-12-24",
+   "depth": "partial",
    "signals": {
     "legal_purpose": {
      "status": "verified",
@@ -2805,7 +3046,11 @@
      "status": "unknown",
      "value": "not found in the B Lab directory",
      "summary": "A search of the B Lab directory for Kickstarter returned no Kickstarter listing, and the directory page for the name returns not found. Press from 2015 says Kickstarter had been a certified B Corp since 2014, but no current listing was found.",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "B Lab directory search for \"kickstarter\" on bcorporation.net, 2026-12-24",
+      "B Lab company pages for kickstarter, kickstarter-pbc and kickstarter-inc, all not found"
+     ]
     },
     "ownership": {
      "status": "claimed",
@@ -2851,7 +3096,11 @@
     "governance_fortress": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Kickstarter charter page",
+      "Kickstarter 2020 and 2025 benefit statements"
+     ]
     },
     "market_pressure": {
      "status": "claimed",
@@ -2928,6 +3177,10 @@
         }
        ]
       }
+     ],
+     "searched": [
+      "Web search for Kickstarter layoffs, 2020 to 2026",
+      "Kickstarter 2020 and 2025 benefit statements"
      ]
     },
     "capital_allocation": {
@@ -2971,6 +3224,7 @@
    "mission": "From farms to kitchens, we're on a mission to use the power of baking to restore nature and build a more equitable world.",
    "in_incorruptible": false,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "legal_purpose": {
      "status": "verified",
@@ -3058,6 +3312,10 @@
        "published": "2026-02-12",
        "quote": "The Board of Trustees is authorized to vote on all shares of common stock held by the Plan"
       }
+     ],
+     "searched": [
+      "King Arthur about, history and employee ownership pages",
+      "Form 5500 for the King Arthur Employee Stock Ownership Plan"
      ]
     },
     "founder_control": {
@@ -3141,6 +3399,9 @@
         }
        ]
       }
+     ],
+     "searched": [
+      "Web search for King Arthur Baking Company layoffs"
      ]
     },
     "capital_allocation": {
@@ -3196,6 +3457,7 @@
    "website": "https://www.lemonade.com",
    "in_incorruptible": false,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "legal_purpose": {
      "status": "verified",
@@ -3355,6 +3617,10 @@
         }
        ]
       }
+     ],
+     "searched": [
+      "Web search for Lemonade layoffs",
+      "Lemonade 8-K filings 2020 to 2026 (no Item 2.05 filing found)"
      ]
     },
     "capital_allocation": {
@@ -3426,6 +3692,7 @@
    "mission": "Our mission is to ensure the Internet is a global public resource, open and accessible to all.",
    "in_incorruptible": false,
    "last_reviewed": "2026-12-24",
+   "depth": "partial",
    "signals": {
     "legal_purpose": {
      "status": "verified",
@@ -3454,7 +3721,10 @@
     "b_corp": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Web search of bcorporation.net for Mozilla"
+     ]
     },
     "ownership": {
      "status": "verified",
@@ -3640,6 +3910,9 @@
         }
        ]
       }
+     ],
+     "searched": [
+      "Web search for Mozilla layoffs from 2020 to 2026"
      ]
     },
     "customer_outcomes": {
@@ -3662,7 +3935,11 @@
     "director_oath": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Mozilla leadership page",
+      "About the Mozilla Corporation page"
+     ]
     }
    }
   },
@@ -3674,12 +3951,18 @@
    "mission": "Driving change to defeat serious chronic diseases.",
    "in_incorruptible": true,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "legal_purpose": {
      "status": "unknown",
      "value": "not found",
      "summary": "Novo Nordisk A/S is a Danish public limited company. No source read calls it a benefit company or binds its board to a public purpose in the charter. The public purpose sits with the Novo Nordisk Foundation, which owns the controlling shares.",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Novo Nordisk corporate governance page",
+      "Novo Nordisk ownership and share model page",
+      "Novo Nordisk Annual Report 2025, corporate governance section"
+     ]
     },
     "ownership": {
      "status": "verified",
@@ -3898,6 +4181,11 @@
         }
        ]
       }
+     ],
+     "searched": [
+      "Web search for Novo Nordisk layoffs from 2020 on",
+      "Novo Nordisk company announcements",
+      "Web search for New Jersey and North Carolina WARN notices for Novo Nordisk"
      ]
     },
     "capital_allocation": {
@@ -3959,7 +4247,11 @@
     "b_corp": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Web search of bcorporation.net for Novo Nordisk",
+      "B Lab Find a B Corp directory (search did not filter by name in an automated browser)"
+     ]
     }
    }
   },
@@ -3971,6 +4263,7 @@
    "mission": "We're here to better our world with biology.",
    "in_incorruptible": false,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "legal_purpose": {
      "status": "unknown",
@@ -3985,6 +4278,10 @@
        "published": "2026-03-23",
        "quote": "The company strives to operate in a sustainable and responsible manner"
       }
+     ],
+     "searched": [
+      "Novonesis articles of association, revised 2026-03-23",
+      "Novonesis corporate governance pages"
      ]
     },
     "ownership": {
@@ -4097,7 +4394,11 @@
      "status": "unknown",
      "summary": "No layoff round by Novonesis since the January 2024 merger was found. Predecessor Novozymes cut jobs in 2017 and 2019, before the window.",
      "sources": [],
-     "events": []
+     "events": [],
+     "searched": [
+      "Web search in English for Novonesis layoffs, job cuts and WARN notices, 2024 to 2026",
+      "Web search in Danish for Novonesis afskedigelser"
+     ]
     },
     "capital_allocation": {
      "status": "claimed",
@@ -4120,7 +4421,11 @@
     "b_corp": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Web search of bcorporation.net for Novonesis",
+      "B Lab Find a B Corp directory (search did not filter by name in an automated browser)"
+     ]
     }
    }
   },
@@ -4132,6 +4437,7 @@
    "mission": "Its mission is to ensure that artificial general intelligence benefits all of humanity.",
    "in_incorruptible": true,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "legal_purpose": {
      "status": "verified",
@@ -4161,7 +4467,10 @@
     "b_corp": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Web search of bcorporation.net for OpenAI"
+     ]
     },
     "ownership": {
      "status": "verified",
@@ -4282,13 +4591,20 @@
      "status": "unknown",
      "summary": "No broad layoff found. In October 2026 OpenAI fired three researchers. They say the firings punished them for speaking about safety, and OpenAI says they broke policies on handling sensitive information. This is recorded here for context and is not a layoff.",
      "sources": [],
-     "events": []
+     "events": [],
+     "searched": [
+      "Web search for OpenAI layoffs and laid off employees"
+     ]
     },
     "capital_allocation": {
      "status": "unknown",
      "value": "not found",
      "summary": "OpenAI is private and publishes no proxy statement, so buyback, dividend and executive pay data are not public.",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "OpenAI structure and funding pages",
+      "Delaware Attorney General statement on the recapitalization"
+     ]
     },
     "customer_outcomes": {
      "status": "verified",
@@ -4317,7 +4633,11 @@
     "director_oath": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "OpenAI structure page",
+      "Delaware Attorney General statement on the recapitalization"
+     ]
     }
    }
   },
@@ -4329,6 +4649,7 @@
    "mission": "We're in business to save our home planet.",
    "in_incorruptible": true,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "legal_purpose": {
      "status": "verified",
@@ -4542,6 +4863,10 @@
         }
        ]
       }
+     ],
+     "searched": [
+      "Web search for Patagonia layoffs",
+      "WARN Tracker company page for Patagonia Works"
      ]
     },
     "capital_allocation": {
@@ -4604,16 +4929,25 @@
    "mission": "Our mission at Publix is to be the premier quality food retailer in the world.",
    "in_incorruptible": false,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "legal_purpose": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Publix 10-K for fiscal 2025",
+      "Publix 2026 proxy statement"
+     ]
     },
     "b_corp": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "B Lab Find a B Corp directory, search for publix (results were fuzzy matches only)",
+      "B Lab company pages for the slugs publix and publix-super-markets (both 404)"
+     ]
     },
     "ownership": {
      "status": "verified",
@@ -4653,6 +4987,10 @@
        "published": "2026-03-05",
        "quote": "The ESOP Committee will vote the ESOP shares at its discretion only if no instructions are received from ESOP participants."
       }
+     ],
+     "searched": [
+      "Publix 2026 proxy statement",
+      "Publix 10-K for fiscal 2025"
      ]
     },
     "founder_control": {
@@ -4735,7 +5073,13 @@
        "published": "2026-07-21"
       }
      ],
-     "events": []
+     "events": [],
+     "searched": [
+      "Web search for Publix layoffs, 2008 to 2026",
+      "WARNTracker company page for Publix Super Markets",
+      "Texas Workforce Commission WARN listings 2020 to 2026 (no Publix rows)",
+      "Publix 10-K for fiscal 2025 (no workforce reduction mentioned)"
+     ]
     },
     "capital_allocation": {
      "status": "verified",
@@ -4796,17 +5140,25 @@
    "mission": "We are Recreational Equipment Inc., a consumer co-operative that exists to inspire and equip everyone to get outside.",
    "in_incorruptible": true,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "legal_purpose": {
      "status": "unknown",
      "value": "not found",
      "summary": "REI is a consumer co-operative. No charter purpose clause was read.",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "REI About Us page",
+      "REI 2025 financial results release"
+     ]
     },
     "b_corp": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "B Lab company pages for the slugs rei, rei-co-op and recreational-equipment-inc (all 404)"
+     ]
     },
     "ownership": {
      "status": "verified",
@@ -4886,7 +5238,11 @@
      "status": "unknown",
      "value": "not found",
      "summary": "As a co-op REI has no tradable shares. Its charter and bylaw terms on a sale or conversion were not read.",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "REI About Us page",
+      "Cascade PBS report on the 2025 board election"
+     ]
     },
     "market_pressure": {
      "status": "verified",
@@ -5037,6 +5393,11 @@
         }
        ]
       }
+     ],
+     "searched": [
+      "Web search for REI layoffs, 2008 to 2026",
+      "WARNTracker company page for REI",
+      "Texas Workforce Commission WARN listings 2020 to 2026 (no REI rows)"
      ]
     },
     "capital_allocation": {
@@ -5092,11 +5453,16 @@
    "website": "https://www.rolex.com",
    "in_incorruptible": true,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "b_corp": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "B Lab Find a B Corp directory, query \"rolex\" (202 fuzzy results; the first page held no Rolex entity)",
+      "Web search of bcorporation.net for Rolex"
+     ]
     },
     "ownership": {
      "status": "claimed",
@@ -5230,6 +5596,9 @@
         }
        ]
       }
+     ],
+     "searched": [
+      "Web search for Rolex layoffs and job cuts 2020 to 2026, in English"
      ]
     },
     "capital_allocation": {
@@ -5272,6 +5641,9 @@
        "published": "2023-12-19",
        "quote": "prohibiting its retailers from selling Rolex watches online for more than ten years"
       }
+     ],
+     "searched": [
+      "Web search for Rolex fines, regulator actions and appeal"
      ]
     }
    }
@@ -5284,6 +5656,7 @@
    "mission": "Protect free expression and enable secure global communication through open source privacy technology.",
    "in_incorruptible": false,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "legal_purpose": {
      "status": "verified",
@@ -5317,7 +5690,10 @@
     "b_corp": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Web search of bcorporation.net for Signal"
+     ]
     },
     "ownership": {
      "status": "claimed",
@@ -5411,7 +5787,11 @@
      "status": "unknown",
      "summary": "No layoff found. Signal said in November 2023 that about 50 full-time employees work on Signal.",
      "sources": [],
-     "events": []
+     "events": [],
+     "searched": [
+      "Web search for Signal Foundation layoffs and staff cuts",
+      "Signal blog"
+     ]
     },
     "capital_allocation": {
      "status": "verified",
@@ -5457,12 +5837,19 @@
        "publisher": "Digital Policy Alert",
        "kind": "secondary"
       }
+     ],
+     "searched": [
+      "Web search for Signal regulator fines and data protection investigations"
      ]
     },
     "director_oath": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Signal Technology Foundation website",
+      "Signal blog"
+     ]
     }
    }
   },
@@ -5473,6 +5860,7 @@
    "website": "https://www.twilio.com",
    "in_incorruptible": false,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "founder_control": {
      "status": "verified",
@@ -5657,6 +6045,10 @@
         }
        ]
       }
+     ],
+     "searched": [
+      "SEC EDGAR 8-K filings with Item 2.05, 2020 to 2026",
+      "Twilio 10-K restructuring notes for 2021 to 2025"
      ]
     },
     "capital_allocation": {
@@ -5700,17 +6092,28 @@
        "published": "2026-02-24",
        "quote": "in 2022, one such incident resulted in threat actors obtaining employee credentials and accessing customer data"
       }
+     ],
+     "searched": [
+      "Web search for Twilio with FTC, SEC, FCC, enforcement and settlement",
+      "Twilio 10-K legal matters note"
      ]
     },
     "legal_purpose": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Twilio 10-K and 2026 proxy statement, which describe a Delaware corporation and no public benefit purpose"
+     ]
     },
     "b_corp": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Web search for Twilio with B Corp and B Lab",
+      "The B Lab directory search page did not return results to an automated read"
+     ]
     }
    }
   },
@@ -5722,6 +6125,7 @@
    "mission": "To take a stand for all investors, to treat them fairly, and to give them the best chance for investment success.",
    "in_incorruptible": true,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "ownership": {
      "status": "verified",
@@ -5791,6 +6195,10 @@
         }
        ]
       }
+     ],
+     "searched": [
+      "Web search for Vanguard layoffs, job cuts and voluntary separation, 2020 to 2026",
+      "WARN data sites listing Vanguard notices"
      ]
     },
     "customer_outcomes": {
@@ -5822,7 +6230,11 @@
     "b_corp": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Web search for Vanguard with B Corp and B Lab",
+      "The B Lab directory search page did not return results to an automated read"
+     ]
     }
    }
   },
@@ -5834,18 +6246,27 @@
    "mission": "Together, improving life.",
    "in_incorruptible": false,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "legal_purpose": {
      "status": "unknown",
      "value": "not found",
      "summary": "No source found calls the company a benefit corporation.",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Gore about, culture and our story pages",
+      "Gore backgrounder, August 2025",
+      "Form 5500 for the Gore Restated Associate Stock Ownership Plan"
+     ]
     },
     "b_corp": {
      "status": "unknown",
      "value": "not found",
      "summary": "A search of the B Lab directory for Gore returned no W. L. Gore listing.",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "B Lab Find a B Corp directory, search for Gore"
+     ]
     },
     "ownership": {
      "status": "verified",
@@ -5883,7 +6304,11 @@
     "mission_guardian": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "Gore about, culture and our story pages",
+      "Form 5500 for the Gore Restated Associate Stock Ownership Plan"
+     ]
     },
     "founder_control": {
      "status": "verified",
@@ -5924,6 +6349,10 @@
        "published": "2025-09-10",
        "quote": "The put option is the right to demand that the Company or the ASOP Trust buy any shares of its stock distributed to Participants for which there is no market."
       }
+     ],
+     "searched": [
+      "Gore about, culture and our story pages",
+      "Form 5500 for the Gore Restated Associate Stock Ownership Plan"
      ]
     },
     "market_pressure": {
@@ -5947,7 +6376,12 @@
      "status": "unknown",
      "summary": "No layoff since 2015 found. The only WARN notice found is from 2008, 67 workers in Oak Ridge, New Jersey, before this registry's window.",
      "sources": [],
-     "events": []
+     "events": [],
+     "searched": [
+      "Web search for W. L. Gore layoffs and WARN notices",
+      "Web search for Gore job cuts 2023 to 2025 in Newark, Delaware",
+      "WARN Tracker company page for W.L. Gore & Associates"
+     ]
     },
     "capital_allocation": {
      "status": "verified",
@@ -6001,6 +6435,7 @@
    "mission": "To inspire and impact the world with vision, purpose, and style (without charging a premium for it).",
    "in_incorruptible": false,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "legal_purpose": {
      "status": "verified",
@@ -6137,6 +6572,10 @@
         }
        ]
       }
+     ],
+     "searched": [
+      "Web search for Warby Parker layoffs",
+      "Warby Parker 8-K filings 2021 to 2026 (no Item 2.05 filing found)"
      ]
     },
     "capital_allocation": {
@@ -6192,11 +6631,16 @@
    "website": "https://www.zeiss.com",
    "in_incorruptible": true,
    "last_reviewed": "2026-12-24",
+   "depth": "full",
    "signals": {
     "b_corp": {
      "status": "unknown",
      "value": "not found",
-     "sources": []
+     "sources": [],
+     "searched": [
+      "B Lab Find a B Corp directory, query \"zeiss\" (6 fuzzy results, none a ZEISS company)",
+      "Web search of bcorporation.net for Zeiss"
+     ]
     },
     "ownership": {
      "status": "verified",
@@ -6333,6 +6777,10 @@
         }
        ]
       }
+     ],
+     "searched": [
+      "ZEISS corporate and Carl Zeiss Meditec press releases, 2026",
+      "Web search for ZEISS Stellenabbau 2025 and 2026"
      ]
     },
     "capital_allocation": {
@@ -6389,6 +6837,10 @@
        "published": "2026-05-12",
        "quote": "the recall of bifocal intraocular lenses from the distribution channel"
       }
+     ],
+     "searched": [
+      "FDA medical device recall database (via web search)",
+      "Web search for ZEISS fines and FDA warning letters"
      ]
     }
    }

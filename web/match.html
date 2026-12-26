@@ -56,6 +56,11 @@
   .src li { margin: 2px 0; }
   .ev { font-size: 14px; margin: 4px 0; padding-left: 18px; }
   .err { color: var(--warn); }
+  .depth { font-weight: 600; }
+  .d-light, .d-none { color: var(--warn); }
+  .unrev { font-size: 12px; font-weight: 600; border-radius: 999px; padding: 1px 8px; background: var(--bad-bg); color: var(--bad); }
+  .filter { display: flex; gap: 8px; align-items: center; font-size: 15px; margin: 0 0 16px; }
+  .filter input { width: 18px; height: 18px; }
   a { color: var(--accent); }
 </style>
 <!-- lodelock:head: a host site such as jointlc.org replaces this line with its fonts and theme.css -->
@@ -81,12 +86,13 @@
     <div class="actions">
       <a class="btn ghost" href="./">Change my answers</a>
     </div>
+    <label class="filter"><input type="checkbox" id="hideLight"> Hide companies with light evidence (press, founder posts or inferred only)</label>
     <ol class="list" id="ranked"></ol>
     <div id="outBox" hidden>
       <h2>Ruled out by your dealbreakers</h2>
       <ol class="list" id="ruledOut"></ol>
     </div>
-    <p class="muted small" style="margin-top:28px">The registry is public and every claim cites its source. "Claimed" evidence counts half, because only secondary sources back it. Found an error? Open an issue at <a href="https://github.com/Mark-lichman/lodelock">github.com/Mark-lichman/lodelock</a>.</p>
+    <p class="muted small" style="margin-top:28px">The registry is public and every claim cites its source. "Claimed" evidence counts half, because only secondary sources back it. "Light evidence" means no filing and none of the company's own words: press, founder posts or inferences only, so each signal counts at most a third to a half. Found an error? Open an issue at <a href="https://github.com/Mark-lichman/lodelock">github.com/Mark-lichman/lodelock</a>.</p>
   </section>
 
   <p class="err" id="loadErr" hidden></p>
@@ -94,6 +100,8 @@
 
 <script type="module">
 import { matchAll, highlights, FIT_LABELS, DEALBREAKER_LABELS } from "./match.js";
+import { DEPTH_LABELS } from "./evidence.js";
+import { sourceList } from "./company.js";
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -129,11 +137,6 @@ $("fileInput").onchange = async (e) => {
   render(m);
 };
 
-function sourceList(sources) {
-  if (!sources?.length) return "";
-  return `<ul class="src">${sources.map((s) => `<li><a href="${esc(s.url)}" rel="noopener" target="_blank">${esc(s.title)}</a>, ${esc(s.publisher)}${s.published ? `, ${esc(s.published)}` : ""} <span class="status">(${esc(s.kind)})</span>${s.quote ? `<br><q>${esc(s.quote)}</q>` : ""}</li>`).join("")}</ul>`;
-}
-
 function rowHtml(r) {
   const s = r.signal;
   const events = r.key === "layoffs" && s?.events?.length
@@ -143,6 +146,7 @@ function rowHtml(r) {
     <p>${esc(r.reason)}</p>
     ${s?.summary ? `<p class="muted">${esc(s.summary)}</p>` : ""}
     ${events}${sourceList(s?.sources)}
+    ${s?.counter ? `<p class="muted small">Later statement: ${esc(s.counter.summary)}</p>${sourceList(s.counter.sources)}` : ""}
   </div>`;
 }
 
@@ -153,19 +157,29 @@ function card(m, i, out) {
     : good.map((r) => `<li class="g">${esc(r.reason)}</li>`).join("") + bad.map((r) => `<li class="b">${esc(r.reason)}</li>`).join("");
   return `<li class="co">
     <div class="co-head"><span class="rank">${out ? "" : i + 1}</span><p class="co-name">${esc(m.name)}</p><span class="score" title="Fit score, -100 to 100">${m.score > 0 ? "+" : ""}${m.score}</span></div>
-    <p class="meta">${esc(m.country)} · evidence for ${m.evidence} of 12 signals · reviewed ${esc(m.last_reviewed)}${m.in_incorruptible ? " · named in <i>Incorruptible</i>" : ""}</p>
+    <p class="meta">${esc(m.country)} · <span class="depth d-${m.depth}">${DEPTH_LABELS[m.depth]}</span>${m.review === "unreviewed" ? ` <span class="unrev">Unreviewed</span>` : ""} · evidence for ${m.evidence} of ${m.rows.length} signals · reviewed ${esc(m.last_reviewed)}${m.in_incorruptible ? " · named in <i>Incorruptible</i>" : ""}</p>
     ${lines ? `<ul class="hl">${lines}</ul>` : ""}
     <details><summary>See the evidence</summary>${m.rows.map(rowHtml).join("")}</details>
-    ${out ? "" : `<p style="margin:12px 0 0"><a href="plan.html?company=${encodeURIComponent(m.id)}">Make a 90-day plan</a></p>`}
+    <p style="margin:12px 0 0"><a href="company.html?id=${encodeURIComponent(m.id)}">Open the company page</a>${out ? "" : ` · <a href="plan.html?company=${encodeURIComponent(m.id)}">Make a 90-day plan</a>`}</p>
   </li>`;
 }
 
+const LIGHT = ["light", "none"];
+let current = null;
+$("hideLight").onchange = () => { try { localStorage.setItem("lodelock_hide_light", $("hideLight").checked ? "1" : ""); } catch {} if (current) render(current); };
+try { $("hideLight").checked = localStorage.getItem("lodelock_hide_light") === "1"; } catch {}
+
 function render(mission) {
-  const { ranked, ruledOut } = matchAll(mission, registry);
+  current = mission;
+  const all = matchAll(mission, registry);
+  const keep = (m) => !($("hideLight").checked && LIGHT.includes(m.depth));
+  const ranked = all.ranked.filter(keep);
+  const ruledOut = all.ruledOut.filter(keep);
+  const hidden = all.ranked.length + all.ruledOut.length - ranked.length - ruledOut.length;
   $("ranked").innerHTML = ranked.map((m, i) => card(m, i, false)).join("");
   $("ruledOut").innerHTML = ruledOut.map((m, i) => card(m, i, true)).join("");
   $("outBox").hidden = !ruledOut.length;
-  $("count").textContent = `${ranked.length} ranked${ruledOut.length ? `, ${ruledOut.length} ruled out` : ""}`;
+  $("count").textContent = `${ranked.length} ranked${ruledOut.length ? `, ${ruledOut.length} ruled out` : ""}${hidden ? `, ${hidden} hidden` : ""}`;
   $("results").hidden = false;
   $("results").querySelector("h1").focus({ preventScroll: true });
 }

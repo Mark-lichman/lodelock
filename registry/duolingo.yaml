@@ -1,0 +1,50 @@
+id: duolingo
+name: Duolingo
+legal_name: Duolingo, Inc.
+country: US
+headquarters: Pennsylvania
+website: https://www.duolingo.com
+last_reviewed: 2026-12-25
+signals:
+  automation_stance:
+    inside:
+      tags: [replaces_contractors, ai_hiring_freeze]
+    status: claimed
+    summary: >-
+      In an April 2025 all-hands email, CEO Luis von Ahn said Duolingo would gradually stop using
+      contractors for work AI can handle, and would add headcount only when a team cannot automate more
+      of its work. Press reports this email. Nobody has read the original in full for this file yet.
+    sources:
+      - url: https://fortune.com/2025/08/18/duolingo-ceo-admits-controversial-ai-memo-did-not-give-enough-context-insists-company-never-laid-off-full-time-employees/
+        title: Duolingo CEO admits his controversial AI memo did not give enough context and insists the company never laid off full-time employees
+        publisher: Fortune
+        published: 2025-08-18
+        accessed: 2026-12-25
+        kind: secondary
+        quote: do work that AI can handle
+      - url: https://fortune.com/2025/08/18/duolingo-ceo-admits-controversial-ai-memo-did-not-give-enough-context-insists-company-never-laid-off-full-time-employees/
+        title: Duolingo CEO admits his controversial AI memo did not give enough context and insists the company never laid off full-time employees
+        publisher: Fortune
+        published: 2025-08-18
+        accessed: 2026-12-25
+        kind: secondary
+        quote: a team cannot automate more of their work
+    counter:
+      summary: >-
+        In August 2025 the CEO said the email did not give enough context, and that Duolingo has never
+        laid off full-time employees and does not plan to. This does not reverse the contractor policy.
+      sources:
+        - url: https://fortune.com/2025/08/18/duolingo-ceo-admits-controversial-ai-memo-did-not-give-enough-context-insists-company-never-laid-off-full-time-employees/
+          title: Duolingo CEO admits his controversial AI memo did not give enough context and insists the company never laid off full-time employees
+          publisher: Fortune
+          published: 2025-08-18
+          accessed: 2026-12-25
+          kind: secondary
+          quote: We’ve never laid off any full-time employees. We don’t plan to.
+    open_questions:
+      - >-
+        Read the email Duolingo posted on LinkedIn
+        (https://www.linkedin.com/posts/duolingo_below-is-an-all-hands-email-from-our-activity-7322560534824865792-l9vh),
+        quote it as a company source, and mark the signal verified.
+      - Press reports say the email also counts AI use in hiring and performance reviews. Confirm it from the email before adding ai_first_policy.
+      - Find which contractor roles the policy touched, for inside.replaces.
