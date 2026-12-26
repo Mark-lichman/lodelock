@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lodelock: the research behind it</title>
+<meta name="description" content="The studies and data behind Lodelock's search length, plan steps and likely to hire soon signs, with links to each source.">
+<style>
+  :root {
+    --bg: #f6f7f9; --surface: #ffffff; --ink: #16202e; --muted: #4f5b6b; --line: rgba(22, 32, 46, .14);
+    --accent: #2a4fb0; --warn: #8a4b00;
+    --radius: 14px; --font: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 var(--font); }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 28px; }
+  .brand { font-weight: 700; color: inherit; text-decoration: none; }
+  h1 { font-size: 28px; line-height: 1.25; margin: 0 0 12px; }
+  h2 { font-size: 21px; margin: 0 0 10px; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 22px; }
+  li { margin: 4px 0; }
+  .muted, .small { color: var(--muted); }
+  .small { font-size: 14px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; margin: 0 0 18px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 0 0 12px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 6px; border-top: 1px solid var(--line); }
+  th { font-size: 13px; color: var(--muted); border-top: 0; }
+  .s { font-size: 12px; font-weight: 700; border-radius: 999px; padding: 1px 8px; white-space: nowrap; }
+  .strong { background: #e3f4e8; color: #1a5c2e; }
+  .moderate { background: #eef1f8; color: #2a4fb0; }
+  .weak { background: #fdf0e1; color: var(--warn); }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  nav.toc a { margin-right: 14px; }
+</style>
+<!-- lodelock:head: a host site such as jointlc.org replaces this line with its fonts and theme.css -->
+</head>
+<body>
+<main>
+  <header><a class="brand" href="./">Lodelock</a><a class="small" href="match.html">All companies</a></header>
+  <h1>The research behind Lodelock</h1>
+  <p class="muted">Each choice below names the study or data behind it. Where no study exists, the page says the choice is ours. Most findings come from each paper's abstract or summary, not a full read. Found a better source? Open an issue at <a href="https://github.com/Mark-lichman/lodelock">github.com/Mark-lichman/lodelock</a>.</p>
+  <nav class="toc small"><a href="#search">How long to search</a><a href="#soon">Likely to hire soon</a><a href="#governance">Governance</a></nav>
+
+  <section class="card" id="search">
+    <h2>How long to search, and the plan steps</h2>
+    <p>The plan defaults to 3 months, with a faster track for 1 month. These findings set that default.</p>
+    <table>
+      <thead><tr><th>Finding</th><th>Used for</th><th>Source</th></tr></thead>
+      <tbody>
+        <tr><td>Referred candidates reach an interview 40% of the time, cold applicants 3%.</td><td>Every plan starts with people you know and asks for a referral when a role opens.</td><td><a href="https://www.ashbyhq.com/talent-trends-report/reports/referrals?read=full">Ashby, referrals report</a>, data 2021 to 2024</td></tr>
+        <tr><td>Moderately weak ties produce the most job moves, more so in digital industries.</td><td>The plan reaches past close friends to people you know less well.</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/36107999/">Rajkumar and others, Science, 2022</a></td></tr>
+        <tr><td>Technical roles take a median 75 days to fill.</td><td>The referral ask for an open role does not wait for its date.</td><td><a href="https://www.ashbyhq.com/talent-trends-report/reports/recruiting-operations-benchmarks-talent-trends?view=full">Ashby 2026 benchmarks</a>, data to March 2026</td></tr>
+        <tr><td>The median unemployment spell in professional and business services was 10.6 weeks in 2025, the mean 23.7.</td><td>3 months is the default length.</td><td><a href="https://www.bls.gov/cps/cpsaat32.htm">US Bureau of Labor Statistics, table 32</a></td></tr>
+      </tbody>
+    </table>
+    <p class="small">No study measures informational interviews, or how long a contact takes to become a referral. The 90 days between asks is our choice.</p>
+  </section>
+
+  <section class="card" id="soon">
+    <h2>Likely to hire soon</h2>
+    <p>The research supports separate signs, not a combined score. No published study tests a 1 to 2 month forecast for one company against its later hiring. No vendor's "hiring intent" score has an independent check. So Lodelock orders the signs and never adds them up. Weights wait until our own data can test them.</p>
+    <table>
+      <thead><tr><th>Sign</th><th>Evidence</th><th>What it says</th><th>Source</th></tr></thead>
+      <tbody>
+        <tr><td>Pace of new roles</td><td><span class="s strong">Strong</span></td><td>Hiring rises with job openings at each employer. Postings for growth predict later company performance.</td><td><a href="https://www.nber.org/papers/w16265">Davis, Faberman and Haltiwanger, Quarterly Journal of Economics, 2013</a><br><a href="https://pubsonline.informs.org/doi/10.1287/mnsc.2019.3450">Gutiérrez and others, Management Science, 2020</a></td></tr>
+        <tr><td>Fund raise</td><td><span class="s moderate">Moderate</span> that funded companies grow<br><span class="s weak">Weak</span> on timing</td><td>Companies backed by venture capital grow much larger. One vendor study finds 23% of funded companies show hiring, a median of 35 days after the raise, and 89% of those within 90 days.</td><td><a href="https://www.nber.org/papers/w14250">Puri and Zarutskie, Journal of Finance, 2012</a><br><a href="https://www.trysignalbase.com/article/is-the-fundraising-signal-still-useful-in-2026">Signalbase, 2026</a> (vendor study)</td></tr>
+        <tr><td>Federal contract</td><td><span class="s moderate">Moderate</span></td><td>A company that narrowly wins a government contract grows faster for at least nine quarters. The study is from Brazil.</td><td><a href="https://econbiz.de/Record/procuring-firm-growth-the-effects-of-government-purchases-on-firm-dynamics-ferraz-amaral-claudio/10011807463">Ferraz, Finan and Szerman</a> (working paper)</td></tr>
+        <tr><td>Recent layoff (caution)</td><td><span class="s strong">Strong</span> across the economy</td><td>WARN notices (legal notices before large layoffs) come 1 to 2 months before the job loss. No study tests when a company hires again.</td><td><a href="https://www.clevelandfed.org/publications/working-paper/wp-2003r-advance-layoff-notices-and-aggregate-job-loss">Krolikowski and Lunsford, Journal of Applied Econometrics, 2024</a></td></tr>
+        <tr><td>Postings that never hire</td><td><span class="s weak">Weak</span></td><td>Surveys find 18 to 30% of postings never lead to a hire. The pace count leaves out reposts and roles open more than 60 days.</td><td><a href="https://www.cpapracticeadvisor.com/2025/11/12/ghost-jobs-up-to-1-in-3-job-listings-dont-result-in-hires/173044/">Ghost job surveys, 2025</a></td></tr>
+      </tbody>
+    </table>
+    <p class="small">Our choices, not from a study: the 90 day window for a raise, the $100K floor for a contract, the 60 day cut for long-open roles, and the order of the signs. <code>scripts/check-signs.mjs</code> tests each sign against our own job board data as it grows.</p>
+  </section>
+
+  <section class="card" id="governance">
+    <h2>Governance</h2>
+    <p>The idea comes from Eric Ries's book <i>Incorruptible</i>: a mission lasts only if the company's legal and ownership structure protects it. The signal names follow the book where it names an idea. Our book terms come from reviews and summaries until a contributor checks them against the book.</p>
+    <p>The completeness tags for a founder's mission follow the five layers in Vishen Lakhiani's <i>The Buddha and the Badass</i>.</p>
+    <p class="small">Every company claim cites its own public source on the company page. See <a href="https://github.com/Mark-lichman/lodelock/blob/main/docs/evidence.md">how evidence is graded</a>.</p>
+  </section>
+</main>
+</body>
+</html>

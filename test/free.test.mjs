@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { zipSync, strToU8 } from "fflate";
 import validateCompany from "../worker/db/validate-company.js";
 import { readXlsx, xlsxDate } from "../scripts/free/xlsx.mjs";
-import { bcorpSlugs, bcorpGuesses, bcorpSignal, bcorpListed, pbcSignal, caRows, txRows, warnSignal, warnName, mergeWarn } from "../scripts/free/checks.mjs";
+import { bcorpSlugs, bcorpGuesses, bcorpSignal, bcorpListed, pbcSignal, caRows, txRows, blnRows, parseCsv, warnSignal, warnName, mergeWarn } from "../scripts/free/checks.mjs";
 import { withSignals } from "../scripts/free-checks.mjs";
 
 const TODAY = "2026-12-26";
@@ -119,4 +119,29 @@ test("the xlsx reader: shared strings, numbers and a named sheet", () => {
   assert.deepEqual(readXlsx(zip), [["hi"]]);
   assert.deepEqual(readXlsx(zip, { sheet: "Data" }), [["Company"], ["A & B", "", "46232"]]);
   assert.equal(xlsxDate("46232"), "2026-07-29");
+});
+
+test("WARN: the Big Local News file, with quoted fields, amendments left out and the states read elsewhere skipped", () => {
+  const csv = [
+    "hash_id,postal_code,company,location,notice_date,effective_date,jobs,is_temporary,is_closure,is_amendment",
+    'a1,NJ,"Acme Health, Inc.",Newark,2026-10-01,2026-12-01,64,,True,False',
+    'a2,NJ,"Acme Health, Inc.",Newark,2026-10-05,2026-12-01,64,,,True',
+    'a3,CA,Acme Health,San Jose,2026-09-01,,10,,,False',
+    'a4,WA,"Acme ""Labs""\nSeattle",Seattle,2026-08-01,,,,,False',
+    "",
+  ].join("\r\n");
+  const rows = parseCsv(csv);
+  assert.equal(rows.length, 5);
+  assert.equal(rows[4][2], 'Acme "Labs"\nSeattle');
+  const src = { url: "https://github.com/biglocalnews/x.csv", title: "WARN notices from state records", publisher: "Big Local News, Stanford University" };
+  const out = blnRows(rows, src, ["CA", "TX"]);
+  assert.deepEqual(out.map((r) => r.place), ["Newark, NJ", "Seattle, WA"]);
+  assert.equal(out[0].key, "acme health");
+  assert.equal(out[0].date, "2026-12-01");
+  assert.equal(out[0].type, "Closure");
+  assert.equal(out[0].source.title, "WARN notices from state records (NJ)");
+  assert.equal(out[1].date, "2026-08-01", "no effective date: the notice date");
+  const s = warnSignal(base, out, TODAY, ["BLN"]);
+  assert.equal(s.events.length, 1);
+  valid({ layoffs: s });
 });

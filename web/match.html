@@ -84,7 +84,7 @@
 </head>
 <body>
 <main>
-  <header><a class="brand" href="./">Lodelock</a><span class="muted small" id="count"></span></header>
+  <header><a class="brand" href="./">Lodelock</a><span class="small"><span class="muted" id="count"></span> · <a href="research.html">Research</a></span></header>
 
   <section id="nomission" hidden>
     <h1>First, make your mission</h1>
@@ -110,7 +110,7 @@
         <label>How long you can wait <select id="months"><option value="1">1 month</option><option value="3">3 months</option><option value="6">6 months</option><option value="12">12 months or more</option></select></label>
         <span id="hireControls" hidden><label>Sort by <select id="sort"><option value="best">Best fit: mission and skills</option><option value="governance">Governance only</option><option value="hiring">Open roles now</option></select></label></span>
       </div>
-      <p class="small muted" id="bestNote" hidden>Best fit lists first the companies that fit your mission and hire for your kinds of work, with or without an open role today. Higher governance comes first.</p>
+      <p class="small muted" id="bestNote" hidden>Best fit lists first the companies that fit your mission and hire for your kinds of work, with or without an open role today. Higher governance comes first. <a href="research.html#soon">The research behind the signs</a></p>
       <p class="banner" id="shortBanner" hidden></p>
       <div class="row">
         <label class="filter"><input type="checkbox" id="hideLight"> Hide light evidence</label>
@@ -134,7 +134,7 @@
       <p class="muted small">Nobody has gathered governance evidence for these companies yet, so they have no score. They came from job boards. <span id="uncheckedSort"></span> Open a company page to see what is known.</p>
       <ul class="plain" id="unchecked"></ul>
     </details>
-    <p class="muted small" style="margin-top:28px">Governance and hiring fit are two scores. There is no blended score. Hiring fit counts open roles that fit your profile and roles like yours seen in the last 12 months. The registry is public and every claim cites its source. "Claimed" evidence counts half, because only secondary sources back it. "Light evidence" means no filing and none of the company's own words: press, founder posts or inferences only, so each signal counts at most a third to a half. Found an error? Open an issue at <a href="https://github.com/Mark-lichman/lodelock">github.com/Mark-lichman/lodelock</a>.</p>
+    <p class="muted small" style="margin-top:28px">Governance and hiring fit are two scores. There is no blended score. Hiring fit counts open roles that fit your profile and roles like yours seen in the last 12 months. The registry is public and every claim cites its source. "Claimed" evidence counts half, because only secondary sources back it. "Light evidence" means no filing and none of the company's own words: press, founder posts or inferences only, so each signal counts at most a third to a half. The research behind the search length and the hiring signs is on <a href="research.html">the research page</a>. Found an error? Open an issue at <a href="https://github.com/Mark-lichman/lodelock">github.com/Mark-lichman/lodelock</a>.</p>
   </section>
 
   <p class="err" id="loadErr" hidden></p>
@@ -244,9 +244,9 @@ function uncheckedRow(m) {
 const li = (s) => `<li>${safeUrl(s.url) ? `<a href="${esc(s.url)}" rel="noopener" target="_blank">${esc(s.text)}</a>` : esc(s.text)}</li>`;
 // Likely to hire soon: each sign links to its public record. A recent layoff shows as a caution. See docs/fit.md#likely-to-hire-soon.
 function soonHtml(m) {
-  const caution = m.caution?.length ? `<div class="soon caution"><b>Caution, recent layoff:</b><ul>${m.caution.map(li).join("")}</ul></div>` : "";
+  const caution = m.caution?.length ? `<div class="soon caution"><b>Caution, recent layoff</b> <a class="small" href="research.html#soon">(why)</a><b>:</b><ul>${m.caution.map(li).join("")}</ul></div>` : "";
   if (!m.soon?.length) return caution;
-  return `<div class="soon"><b>Likely to hire soon:</b><ul>${m.soon.map(li).join("")}</ul></div>${caution}`;
+  return `<div class="soon"><b>Likely to hire soon</b> <a class="small" href="research.html#soon">(research)</a><b>:</b><ul>${m.soon.map(li).join("")}</ul></div>${caution}`;
 }
 
 const signed = (n) => `${n > 0 ? "+" : ""}${n}`;

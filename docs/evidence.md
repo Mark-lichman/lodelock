@@ -28,9 +28,11 @@ The hourly cron takes up to `ENRICH_PER_RUN` queued companies. For each one, it 
 |---|---|---|---|
 | `b_corp` | The B Lab directory page for the company | verified, or claimed if B Lab blocks the page read | The page title must say "Certified B Corporation" and name the company. A name match alone is claimed, for a reviewer to confirm |
 | `legal_purpose` | The company's own pages, within `robots.txt` | extracted | A sentence with "we", "our" or the company's name says "benefit corporation" or "PBC" |
-| `layoffs` | State WARN notices (layoff notices that state law requires): California from July 2026, Texas 2024 to 2026 | verified | The notice's company name, without the site and the legal suffix, equals the company's name |
+| `layoffs` | State WARN notices (layoff notices that state law requires) from the last 10 years: California from July 2026 and Texas 2024 to 2026 from the states' own files, and about 40 other states and DC from [Big Local News](https://github.com/biglocalnews/warn-github-flow) at Stanford University, which gathers each state's records (Apache 2.0 license) | verified | The notice's company name, without the site and the legal suffix, equals the company's name |
 
-- A company with no WARN notice gets no `layoffs` signal, because two states' notices cannot prove there were no layoffs.
+- A company with no WARN notice gets no `layoffs` signal, because the notices cannot prove there were no layoffs. Some states publish only part of their history, and small layoffs need no notice.
+- Notices older than 10 years are left out, because an old notice often names a different company that once used the name.
+- Big Local News leaves out amended notices, so each notice counts once.
 - A company with a layoff history already gets each new WARN notice added to it, so the company page lists every notice. The record keeps its own status, and its summary gains one sentence on the notices added. A notice with the same date and source is never added twice.
 - A layoff in the last 90 days also shows as a caution on the match page. See [fit.md](fit.md#likely-to-hire-soon).
 - The B Lab site allows search and reference use and bans AI training. The check stores a link and one sentence, and sends nothing to a model.

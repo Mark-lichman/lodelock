@@ -8,13 +8,23 @@
 import { readFileSync } from "node:fs";
 import validateCompany from "../worker/db/validate-company.js";
 import { readXlsx } from "./free/xlsx.mjs";
-import { USER_AGENT, BCORP_BASE, bcorpSlugs, bcorpGuesses, bcorpSignal, bcorpListed, pbcSignal, readOwnPages, caRows, txRows, warnSignal, mergeWarn } from "./free/checks.mjs";
+import { USER_AGENT, BCORP_BASE, bcorpSlugs, bcorpGuesses, bcorpSignal, bcorpListed, pbcSignal, readOwnPages, caRows, txRows, blnRows, parseCsv, warnSignal, mergeWarn } from "./free/checks.mjs";
 
 export const WARN_FILES = [
   { state: "ca", url: "https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn_report1.xlsx", title: "WARN report, July 2026 to date", publisher: "California Employment Development Department", sheet: "Detailed WARN Report" },
   ...[2024, 2025, 2026].map((y) => ({ state: "tx", url: `https://www.twc.texas.gov/sites/default/files/oei/docs/warn-act-listings-${y}-twc.xlsx`, title: `WARN Act listings ${y}`, publisher: "Texas Workforce Commission" })),
 ];
-export const WARN_SEARCHED = ["California EDD WARN report, July 2026 to date", "Texas Workforce Commission WARN listings, 2024 to 2026"];
+// Every other state: Big Local News (Stanford University) gathers each state's WARN records into one file,
+// under the Apache 2.0 license. California and Texas come from the states' own files above.
+export const WARN_BLN = {
+  url: "https://raw.githubusercontent.com/biglocalnews/warn-github-flow/transformer/data/warn-transformer/processed/consolidated.csv",
+  page: "https://github.com/biglocalnews/warn-github-flow/blob/transformer/data/warn-transformer/processed/consolidated.csv",
+  title: "WARN notices from state records", publisher: "Big Local News, Stanford University", skip: ["CA", "TX"],
+};
+// WARN notices from the last 10 years only.
+export const WARN_SINCE = (today) => `${Number(today.slice(0, 4)) - 10}${today.slice(4)}`;
+export const WARN_SEARCHED = ["California EDD WARN report, July 2026 to date", "Texas Workforce Commission WARN listings, 2024 to 2026",
+  "Big Local News WARN notices from about 40 other states and DC"];
 
 const arg = (n) => process.argv.find((a) => a.startsWith(`--${n}=`))?.slice(n.length + 3);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -78,7 +88,12 @@ async function main() {
       const source = { url: f.url, title: f.title, publisher: f.publisher };
       warn.push(...(f.state === "ca" ? caRows(rows, source) : txRows(rows, source)));
     }
-    console.log(`WARN: ${warn.length} notices`);
+    const bln = await get(WARN_BLN.url, "text/csv");
+    if (bln.ok) warn.push(...blnRows(parseCsv(await bln.text()), { url: WARN_BLN.page, title: WARN_BLN.title, publisher: WARN_BLN.publisher }, WARN_BLN.skip));
+    else console.log(`Big Local News WARN file: HTTP ${bln.status}, so only California and Texas are read`);
+    // Older notices often name a different company that once used the name, such as a 1998 "Lovable Company".
+    warn = warn.filter((r) => r.date >= WARN_SINCE(today));
+    console.log(`WARN: ${warn.length} notices since ${WARN_SINCE(today)}`);
   }
 
   const tally = { b_corp: 0, legal_purpose: 0, layoffs: 0, written: 0, failed: 0 };
