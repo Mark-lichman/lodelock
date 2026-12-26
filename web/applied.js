@@ -1,0 +1,74 @@
+// Job scout's applied list, kept in this browser (lodelock_applied), so the match page marks the companies
+// you already applied to. Reads job scout's applied.txt ("date | Company | Title | status | how found")
+// and state/applied.csv ("date,company,title,url,status"). See docs/tracker.md.
+import { APPLIED_STATUSES } from "./tracker.js";
+
+export const APPLIED_KEY = "lodelock_applied";
+export const APPLIED_LABELS = { applied: "applied", interview: "interviewed", rejected: "rejected", offer: "offer", skipped: "skipped" };
+
+const SUFFIX = /\b(the|inc|incorporated|llc|ltd|limited|corp|corporation|co|company|gmbh|plc|sa|ag|bv|pbc)\b/g;
+// The same rule as the database's company names (worker/intake.js), so "Acme, Inc." finds "Acme".
+export const normName = (n) => String(n).toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9 ]+/g, " ").replace(SUFFIX, " ").replace(/\s+/g, " ").trim();
+
+// "Cambiar (Oluko Learning)" is known by either name.
+export const nameKeys = (name) => {
+  const s = String(name);
+  const inner = /\(([^)]+)\)/.exec(s)?.[1];
+  return [...new Set([normName(s.replace(/\([^)]*\)/g, "")), ...(inner ? [normName(inner)] : [])])].filter(Boolean);
+};
+
+// Job scout writes free text after the date. The last word that settles it wins: an offer, then a rejection.
+export function scoutStatus(text) {
+  const t = String(text);
+  if (APPLIED_STATUSES.includes(t.trim().toLowerCase())) return t.trim().toLowerCase();
+  if (/not submitted|skipped/i.test(t)) return "skipped";
+  if (/\boffer/i.test(t)) return "offer";
+  if (/reject/i.test(t)) return "rejected";
+  if (/interview/i.test(t)) return "interview";
+  return "applied";
+}
+
+const csvLine = (line) => {
+  const out = []; let cur = ""; let q = false;
+  for (let i = 0; i < line.length; i++) {
+    const c = line[i];
+    if (q) { if (c === '"' && line[i + 1] === '"') { cur += '"'; i++; } else if (c === '"') q = false; else cur += c; }
+    else if (c === '"') q = true; else if (c === ",") { out.push(cur); cur = ""; } else cur += c;
+  }
+  return [...out, cur];
+};
+
+// Rows { date, company, title, url, status } from either job scout file. Lines that are not rows are skipped.
+export function readScoutApplied(text) {
+  const lines = String(text).split(/\r?\n/).map((l) => l.trim()).filter((l) => l && !l.startsWith("#"));
+  const rows = [];
+  const csv = /^date,company,title/i.test(lines[0] ?? "");
+  for (const line of csv ? lines.slice(1) : lines) {
+    const f = csv ? csvLine(line) : line.split("|").map((x) => x.trim());
+    if (!/^\d{4}-\d{2}-\d{2}/.test(f[0] ?? "") || !f[1]) continue;
+    const [date, company, title = "", a, b] = f;
+    rows.push({ date: date.slice(0, 10), company: company.slice(0, 200), title: title.slice(0, 200),
+      url: csv && /^https?:\/\//i.test(a ?? "") ? a.slice(0, 2000) : "", status: scoutStatus(csv ? b : a) });
+  }
+  return rows;
+}
+
+// Map from a normalized company name to its applications, newest first. Plans' own applied lists count too.
+export function appliedIndex(rows = [], plans = {}) {
+  const all = [...rows, ...Object.values(plans).flatMap((p) => (p.applied ?? []).map((a) => ({ ...a, company: p.company?.name ?? "" })))];
+  const map = new Map();
+  for (const r of all) for (const k of nameKeys(r.company)) map.set(k, [...(map.get(k) ?? []), r]);
+  for (const list of map.values()) list.sort((a, b) => b.date.localeCompare(a.date));
+  return map;
+}
+
+// The applications at one company, or an empty list.
+export const appliedAt = (index, name) => [...new Set(nameKeys(name).flatMap((k) => index.get(k) ?? []))];
+
+// "Applied: 3 roles, newest 2026-11-02 (rejected)". Skipped roles do not count as applications.
+export function appliedLine(list) {
+  const real = list.filter((a) => a.status !== "skipped");
+  if (!real.length) return "";
+  const n = real.length;
+  return `You applied to ${n} role${n > 1 ? "s" : ""} here, newest ${real[0].date} (${APPLIED_LABELS[real[0].status]}).`;
+}

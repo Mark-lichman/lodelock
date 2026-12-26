@@ -25,6 +25,10 @@ The tracker page, `web/tracker.html`, shows one row per company you have a plan 
 | Download tracker file | `lodelock-tracker-<date>.json` | Every plan, as `lodelock-tracker/1`. Keep it as a copy, or import it in another browser. |
 | Import tracker file | | Reads a tracker file back. For a company in both, the newer plan wins. With the same date, the copy with more steps done wins. |
 
+## Applications from job scout
+
+"Import job scout applications" reads job scout's `applied.txt` (`date | Company | Title | status | how found`) or `state/applied.csv`. The list stays in this browser as `lodelock_applied`, and each import replaces it. The match page then says "You applied to N roles here" on each company you applied to, and offers "Hide companies I applied to". It matches by company name, without legal endings such as "Inc.", and a name in brackets counts too. Job scout's free-text statuses become `offer`, `rejected`, `interview`, `skipped` (for skipped or not submitted) or `applied`. Skipped roles do not count as applications.
+
 Application statuses are `applied`, `interview`, `rejected`, `offer` and `skipped`. Job scout reads them with its own rules: `interview`, `rejected` and `skipped` hold their meaning there, and the rest count as pending.
 
 ## Where it is stored

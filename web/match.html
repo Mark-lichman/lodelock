@@ -27,6 +27,7 @@
   .btn.ghost { background: transparent; color: var(--accent); }
   .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0; }
   ol.list { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+  .applied { color: var(--muted); font-weight: 600; margin: 6px 0; }
   .plain { list-style: none; padding: 0; margin: 12px 0 0; }
   .plain li { padding: 8px 0; border-top: 1px solid var(--line); }
   .co { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
@@ -109,6 +110,7 @@
       <div class="row">
         <label class="filter"><input type="checkbox" id="hideLight"> Hide light evidence</label>
         <label class="filter"><input type="checkbox" id="hideUnrev"> Hide unreviewed</label>
+        <label class="filter" id="hideAppliedBox" hidden><input type="checkbox" id="hideApplied"> Hide companies I applied to</label>
         <span id="hireFilters" hidden>
           <label class="filter" style="display:inline-flex"><input type="checkbox" id="openOnly"> Open roles that fit only</label>
           <label class="filter" style="display:inline-flex"><input type="checkbox" id="remoteOnly"> Remote roles only</label>
@@ -137,6 +139,7 @@ import { matchAll, highlights, FIT_LABELS, DEALBREAKER_LABELS } from "./match.js
 import { DEPTH_LABELS } from "./evidence.js";
 import { sourceList } from "./company.js";
 import { SEARCH_KEY, searchMonths } from "./profile.js";
+import { APPLIED_KEY, appliedIndex, appliedAt, appliedLine } from "./applied.js";
 import { companyHiring, hiringLine, searchFactor, searchDefaults, loweredCount, workLikeYours, workLikeYoursText, yearAgo } from "./fit.js";
 
 const $ = (id) => document.getElementById(id);
@@ -150,6 +153,8 @@ const load = (key) => { try { return parse(localStorage.getItem(key)); } catch {
 const save = (key, v) => { try { localStorage.setItem(key, typeof v === "string" ? v : JSON.stringify(v)); } catch {} };
 
 let registry = null;
+// Applications from job scout (tracker page) and from plans, by company name.
+const applied = appliedIndex(load(APPLIED_KEY)?.rows ?? [], load("lodelock_plans") ?? {});
 let profile = null;
 // hiring: { open: Map(company id -> roles), history: Map(company id -> rows) }, or null when the database is offline.
 let hiring = null;
@@ -219,7 +224,7 @@ function rowHtml(r) {
 // One line for a company with no evidence: name, website and, with a profile, its hiring fit.
 function uncheckedRow(m) {
   const site = safeUrl(m.website);
-  return `<li><a href="company.html?id=${encodeURIComponent(m.id)}">${esc(m.name)}</a>${site ? ` <span class="status">${esc(new URL(site).host.replace(/^www\./, ""))}</span>` : ""}${m.hiring ? `<br><span class="small">${esc(hiringLine(m.hiring))}</span>` : ""}</li>`;
+  return `<li><a href="company.html?id=${encodeURIComponent(m.id)}">${esc(m.name)}</a>${site ? ` <span class="status">${esc(new URL(site).host.replace(/^www\./, ""))}</span>` : ""}${m.hiring ? `<br><span class="small">${esc(hiringLine(m.hiring))}</span>` : ""}${m.applied ? `<br><span class="small applied">${esc(m.applied)}</span>` : ""}</li>`;
 }
 
 const signed = (n) => `${n > 0 ? "+" : ""}${n}`;
@@ -242,6 +247,7 @@ function card(m, i, out) {
     <div class="co-head"><span class="rank">${out ? "" : i + 1}</span><p class="co-name">${esc(m.name)}</p><span class="score" title="Governance score, -100 to 100">${signed(m.score)}</span></div>
     <p class="meta">${esc(m.country)} · <span class="depth d-${m.depth}">${DEPTH_LABELS[m.depth]}</span>${m.review === "unreviewed" ? ` <span class="unrev">Unreviewed</span>` : ""} · evidence for ${m.evidence} of ${m.rows.length} signals · reviewed ${esc(m.last_reviewed)}${m.in_incorruptible ? " · named in <i>Incorruptible</i>" : ""}</p>
     ${hiring ? `<p class="two"><span><b>Governance</b> ${signed(m.score)}${full}</span></p>${hireHtml(m)}` : full ? `<p class="two">${full}</p>` : ""}
+    ${m.applied ? `<p class="applied">${esc(m.applied)}</p>` : ""}
     ${m.warn ? `<p class="warn-box">${esc(m.warn)} It does not change the score.</p>` : ""}
     ${lines ? `<ul class="hl">${lines}</ul>` : ""}
     <details><summary>See the evidence</summary>${m.rows.map(rowHtml).join("")}</details>
@@ -250,7 +256,7 @@ function card(m, i, out) {
 }
 
 const LIGHT = ["light", "none"];
-const BOXES = { hideLight: "lodelock_hide_light", hideUnrev: "lodelock_hide_unreviewed", remoteOnly: "lodelock_remote_only" };
+const BOXES = { hideLight: "lodelock_hide_light", hideUnrev: "lodelock_hide_unreviewed", remoteOnly: "lodelock_remote_only", hideApplied: "lodelock_hide_applied" };
 let current = null;
 for (const [id, key] of Object.entries(BOXES)) {
   $(id).checked = load(key) === 1;
@@ -277,6 +283,7 @@ function render(mission) {
     if (profile) m.warn = workLikeYoursText(workLikeYours(company, profile));
     if (hiring) m.hiring = companyHiring(hiring.open.get(m.id) ?? [], hiring.history.get(m.id) ?? [], profile);
   }
+  for (const m of [...all.ranked, ...all.ruledOut, ...all.unchecked]) m.applied = appliedLine(appliedAt(applied, m.name));
   for (const m of all.unchecked) {
     m.website = registry.companies.find((c) => c.id === m.id)?.website;
     if (hiring) m.hiring = companyHiring(hiring.open.get(m.id) ?? [], hiring.history.get(m.id) ?? [], profile);
@@ -284,6 +291,7 @@ function render(mission) {
   const keep = (m) => {
     if ($("hideLight").checked && LIGHT.includes(m.depth)) return false;
     if ($("hideUnrev").checked && m.review === "unreviewed") return false;
+    if ($("hideApplied").checked && m.applied) return false;
     if (m.hiring && $("openOnly").checked && !(m.hiring.fits.length + m.hiring.near.length)) return false;
     if (m.hiring && $("remoteOnly").checked && ![...m.hiring.fits, ...m.hiring.near].some(remoteable)) return false;
     return true;
@@ -294,6 +302,7 @@ function render(mission) {
   const hidden = all.ranked.length + all.ruledOut.length - ranked.length - ruledOut.length;
 
   $("noProfile").hidden = !!profile;
+  $("hideAppliedBox").hidden = !applied.size;
   $("offline").hidden = !profile || !!hiring;
   $("hireControls").hidden = !profile;
   $("sort").disabled = !hiring;
@@ -312,7 +321,7 @@ function render(mission) {
   $("ruledOut").innerHTML = ruledOut.map((m, i) => card(m, i, true)).join("");
   $("outBox").hidden = !ruledOut.length;
   // Only the hiring filters apply here: every unchecked company is unreviewed and has no evidence.
-  const unchecked = all.unchecked.filter((m) => !m.hiring
+  const unchecked = all.unchecked.filter((m) => !($("hideApplied").checked && m.applied)).filter((m) => !m.hiring
     || ((!$("openOnly").checked || m.hiring.fits.length + m.hiring.near.length) && (!$("remoteOnly").checked || [...m.hiring.fits, ...m.hiring.near].some(remoteable))));
   if (hiring) unchecked.sort((a, b) => b.hiring.rank - a.hiring.rank || a.name.localeCompare(b.name));
   $("unchecked").innerHTML = unchecked.map(uncheckedRow).join("");
