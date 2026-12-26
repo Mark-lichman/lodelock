@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Mark-lichman/lodelock/docs/design/formats/profile.schema.json",
+  "title": "Lodelock profile file (draft)",
+  "description": "A job seeker's resume read and role preferences. It stays in the browser. Draft for Phase 0, see docs/design/job-search.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format", "created", "read_by", "summary", "skills", "experience", "search", "want", "rules", "strengths"],
+  "properties": {
+    "format": { "const": "lodelock-profile/1" },
+    "created": { "type": "string", "format": "date" },
+    "read_by": { "enum": ["local", "ai", "scout_import", "hand"], "description": "How the skills and experience were filled." },
+    "resume_text": { "type": "string", "maxLength": 40000, "description": "Optional. The pasted resume. Never sent to the database." },
+    "summary": { "type": "string", "maxLength": 1500, "description": "Who I am, in plain words." },
+    "skills": {
+      "type": "array",
+      "maxItems": 60,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "level"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1, "maxLength": 60 },
+          "level": { "enum": ["learning", "working", "strong", "expert"] },
+          "years": { "type": "number", "minimum": 0, "maximum": 60 }
+        }
+      }
+    },
+    "experience": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["years", "recent_titles"],
+      "properties": {
+        "years": { "type": "number", "minimum": 0, "maximum": 60 },
+        "recent_titles": { "type": "array", "maxItems": 5, "items": { "type": "string", "maxLength": 100 } },
+        "domains": { "type": "array", "maxItems": 10, "items": { "type": "string", "maxLength": 60 } }
+      }
+    },
+    "search": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["months", "start"],
+      "description": "How long the person can search. Shorter searches count mission weights of 1 and 2 for less. See docs/design/job-search.md.",
+      "properties": {
+        "months": { "enum": [1, 3, 6, 12] },
+        "start": { "type": "string", "format": "date" }
+      }
+    },
+    "want": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["titles", "functions", "levels", "remote"],
+      "properties": {
+        "titles": { "type": "array", "minItems": 1, "maxItems": 10, "items": { "type": "string", "maxLength": 80 } },
+        "exclude_titles": { "type": "array", "maxItems": 20, "items": { "type": "string", "maxLength": 80 } },
+        "functions": { "type": "array", "minItems": 1, "items": { "enum": ["engineering", "product", "design", "data", "research", "other"] } },
+        "levels": { "type": "array", "minItems": 1, "items": { "enum": ["junior", "mid", "senior", "staff", "lead", "director", "exec"] } },
+        "domains": { "type": "array", "maxItems": 10, "items": { "type": "string", "maxLength": 60 } },
+        "stages": { "type": "array", "items": { "enum": ["seed", "early", "growth", "late", "public", "nonprofit", "any"] } },
+        "locations": { "type": "array", "maxItems": 10, "items": { "type": "string", "maxLength": 80 } },
+        "remote": { "enum": ["only", "ok", "no"] },
+        "pay_floor": { "type": "integer", "minimum": 0, "description": "Yearly base in USD. 0 means no floor." }
+      }
+    },
+    "rules": { "type": "array", "maxItems": 15, "items": { "type": "string", "maxLength": 200 }, "description": "Dealbreakers for a role, one per line." },
+    "strengths": { "type": "array", "maxItems": 5, "items": { "type": "string", "maxLength": 200 } }
+  }
+}

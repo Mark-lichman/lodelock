@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lodelock mockup: job search flow</title>
+<meta name="robots" content="noindex">
+<style>
+  :root {
+    --bg: #f6f7f9; --surface: #ffffff; --ink: #16202e; --muted: #4f5b6b; --line: rgba(22, 32, 46, .14);
+    --accent: #2a4fb0; --on-accent: #ffffff; --pick: #e8eefc; --warn: #8a4b00;
+    --fit: #1f6b4a; --fit-bg: #e3f3ea; --part-bg: #eef1f8; --bad: #9b2c1f; --bad-bg: #fbe9e5; --none-bg: #f1f2f4;
+    --radius: 14px; --font: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 var(--font); }
+  main { max-width: 820px; margin: 0 auto; padding: 24px 20px 64px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+  .brand { font-weight: 700; letter-spacing: .02em; color: inherit; text-decoration: none; }
+  .mock { font-size: 13px; font-weight: 600; color: var(--warn); }
+  nav.steps { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 28px; padding: 0; list-style: none; }
+  nav.steps a { font-size: 14px; text-decoration: none; padding: 5px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); background: var(--surface); }
+  nav.steps a[aria-current="page"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  h1 { font-size: 28px; line-height: 1.25; margin: 0 0 12px; }
+  h2 { font-size: 21px; margin: 32px 0 12px; }
+  h3 { font-size: 17px; margin: 18px 0 6px; }
+  p { margin: 0 0 14px; }
+  .muted { color: var(--muted); }
+  .small { font-size: 14px; }
+  .btn { font: inherit; font-weight: 600; border-radius: 999px; padding: 10px 18px; cursor: pointer; border: 1.5px solid var(--accent); background: var(--accent); color: var(--on-accent); text-decoration: none; display: inline-block; }
+  .btn.ghost { background: transparent; color: var(--accent); }
+  .btn.small { padding: 5px 12px; font-size: 14px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; margin: 0 0 14px; }
+  label { display: block; font-weight: 600; margin: 12px 0 4px; }
+  input[type=text], input[type=number], textarea, select { font: inherit; width: 100%; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); }
+  textarea { min-height: 150px; }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+  @media (max-width: 640px) { .row2 { grid-template-columns: 1fr; } }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
+  .chip { font-size: 14px; border-radius: 999px; padding: 3px 10px; background: var(--pick); }
+  .chip b { font-weight: 600; }
+  .badge { font-size: 13px; font-weight: 600; border-radius: 999px; padding: 1px 10px; white-space: nowrap; }
+  .d-full { background: var(--fit-bg); color: var(--fit); }
+  .d-partial { background: var(--part-bg); color: var(--ink); }
+  .d-light { background: #fdf1dc; color: var(--warn); }
+  .unrev { background: var(--none-bg); color: var(--muted); }
+  .b-meets { background: var(--fit-bg); color: var(--fit); }
+  .b-partial { background: var(--part-bg); color: var(--ink); }
+  .b-concern { background: var(--bad-bg); color: var(--bad); }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 15px; margin: 8px 0 18px; }
+  .bar label { display: inline; font-weight: 400; margin: 0; }
+  .seg { display: inline-flex; border: 1px solid var(--accent); border-radius: 999px; overflow: hidden; }
+  .seg button { font: inherit; font-size: 14px; border: 0; padding: 5px 12px; background: transparent; color: var(--accent); cursor: pointer; }
+  .seg button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+  ol.list { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+  .co-head { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; }
+  .co-name { font-size: 19px; font-weight: 700; margin: 0; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 10px; }
+  @media (max-width: 640px) { .cols { grid-template-columns: 1fr; } }
+  .col { border-top: 1px solid var(--line); padding-top: 8px; font-size: 15px; }
+  .col .k { font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .big { font-size: 22px; font-weight: 700; }
+  .quote { border-left: 3px solid var(--accent); padding: 4px 0 4px 12px; margin: 8px 0; font-size: 15px; }
+  .side { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 640px) { .side { grid-template-columns: 1fr; } }
+  .tag { display: flex; gap: 8px; align-items: baseline; padding: 6px 0; border-top: 1px solid var(--line); font-size: 15px; }
+  .tag code { font-size: 13px; }
+  .on::before { content: "\2713 "; color: var(--fit); font-weight: 700; }
+  .off::before { content: "\00b7 "; color: var(--muted); font-weight: 700; }
+  .neg::before { content: "\2212 "; color: var(--bad); font-weight: 700; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 6px; border-top: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 13px; color: var(--muted); font-weight: 600; }
+  .tp { display: grid; grid-template-columns: 110px 1fr; gap: 4px 14px; padding: 10px 0; border-top: 1px solid var(--line); }
+  .tp .when { font-size: 14px; color: var(--muted); }
+  .kind { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--accent); }
+  dialog { border: 1px solid var(--line); border-radius: var(--radius); max-width: 560px; padding: 20px; }
+  dialog pre { white-space: pre-wrap; font-size: 13px; background: var(--bg); padding: 10px; border-radius: 8px; max-height: 260px; overflow: auto; }
+  .redact { background: var(--bad-bg); color: var(--bad); text-decoration: line-through; }
+  .scale { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin: 6px 0 4px; }
+  .scale span { text-align: center; font-size: 13px; padding: 4px 0; border-radius: 6px; background: var(--none-bg); color: var(--muted); }
+  .scale span.at-augments { background: var(--fit-bg); color: var(--fit); font-weight: 700; }
+  .scale span.at-mixed { background: #fdf1dc; color: var(--warn); font-weight: 700; }
+  .scale span.at-replaces { background: var(--bad-bg); color: var(--bad); font-weight: 700; }
+  .warn { background: var(--bad-bg); color: var(--bad); border-radius: 8px; padding: 6px 10px; font-size: 14px; font-weight: 600; margin: 8px 0 0; }
+  .banner { background: var(--pick); border-radius: var(--radius); padding: 10px 14px; font-size: 15px; margin: 0 0 16px; }
+  a { color: var(--accent); }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+</style>
+<!-- lodelock:head: a host site such as jointlc.org replaces this line with its fonts and theme.css -->
+</head>
+<body>
+<main>
+  <header><a class="brand" href="../">Lodelock</a><span class="mock">Design mockup. Every company, role and person here is made up.</span></header>
+  <nav class="steps" aria-label="Steps">
+    <a href="#profile">1. Profile</a><a href="#mission">2. Mission</a><a href="#fit">3. Fit</a><a href="#company">4. Company</a><a href="#plan">5. Strategy</a><a href="#tracker">6. Tracker</a>
+  </nav>
+  <div id="view"></div>
+</main>
+
+<dialog id="send">
+  <h2 style="margin-top:0">Send your resume to the AI read?</h2>
+  <p class="small">This sends the text below to Claude through Lodelock's server. The server keeps nothing. Lines in red stay in your browser. This costs one AI call.</p>
+  <pre id="sendText"></pre>
+  <div class="actions"><button class="btn" type="button" data-close="send">Send</button><button class="btn ghost" type="button" data-close>Cancel</button></div>
+</dialog>
+
+<script type="module">
+const RESUME = `Alex Rivera
+alex.rivera@example.com | (555) 010-0199 | 12 Pine St, Denver CO
+linkedin.com/in/example
+
+Staff Software Engineer, Fieldnote Health (2022 to now)
+- Rebuilt the claims data pipeline from nightly batch to streaming, Python and Kafka.
+- Led on-call for 6 engineers.
+
+Senior Software Engineer, Gridwise Energy (2017 to 2022)
+- Built meter data ingest in Python and PostgreSQL, 2 billion rows a month.`;
+
+// score: at full weights. short: at the 1 month and 3 month weights (signals rated 1 or 2 count less).
+const COMPANIES = [
+  { id: "fieldwork", name: "Fieldwork Co-op", depth: "full", review: "reviewed", score: 64, short: { 1: 41, 3: 52 }, open: 2, similar: 5, note: "Worker cooperative since 2009. No layoffs on record." },
+  { id: "tidewater", name: "Tidewater Labs", depth: "light", review: "unreviewed", score: 18, short: { 1: 11, 3: 14 }, open: 1, similar: 3, note: "12 people. Founder essays only, no filings yet.", founder: { protection: 3, complete: 4 } },
+  { id: "northpine", name: "Northpine Energy", depth: "partial", review: "reviewed", score: 31, short: { 1: 20, 3: 26 }, open: 0, similar: 4, note: "Mission page and annual letter. No charter found." },
+  { id: "brightline", name: "Brightline Analytics", depth: "full", review: "reviewed", score: -12, short: { 1: 2, 3: -5 }, open: 3, similar: 9, note: "Venture backed. One layoff of 15% in 2025.", automation: "Says it aims to automate work like yours: its CEO wrote that it will hire no new data engineers, because AI agents will do that work." },
+];
+let months = 6;
+const LENGTH = { 1: "1 month", 3: "3 months", 6: "6 months", 12: "12 months" };
+const FACTOR = { 1: 0.5, 3: 0.75, 6: 1, 12: 1 };
+const scoreAt = (c) => (months <= 3 ? c.short[months] : c.score);
+const signed = (n) => `${n > 0 ? "+" : ""}${n}`;
+function fitList() {
+  let list = COMPANIES.filter((c) => months > 1 || c.open > 0);
+  list = [...list].sort(months <= 3 ? (a, b) => (b.open > 0) - (a.open > 0) || b.open - a.open : (a, b) => b.score - a.score);
+  return list;
+}
+
+const DEPTH = { full: "Full evidence", partial: "Partial evidence", light: "Light evidence" };
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const badge = (c) => `<span class="badge d-${c.depth}">${DEPTH[c.depth]}</span>${c.review === "unreviewed" ? ' <span class="badge unrev">Unreviewed</span>' : ""}`;
+
+const views = {
+  profile: () => `
+    <h1>Your profile</h1>
+    <p class="muted">Paste your resume and say what you want. It stays in this browser unless you choose the AI read.</p>
+    <div class="panel">
+      <label for="resume">Resume</label>
+      <textarea id="resume">${esc(RESUME)}</textarea>
+      <p class="small muted">Or upload a .txt or .md file, or <a href="#profile">import a job scout profile.md</a>.</p>
+      <div class="actions"><button class="btn" type="button" id="readLocal">Read it here</button><button class="btn ghost" type="button" id="readAi">Read it with AI</button></div>
+      <div id="readOut" hidden>
+        <h3>What the read found <span class="small muted">(edit any chip)</span></h3>
+        <div class="chips"><span class="chip"><b>Python</b> expert, 9 yrs</span><span class="chip"><b>Data pipelines</b> strong</span><span class="chip"><b>PostgreSQL</b> strong</span><span class="chip"><b>Kafka</b> working</span><span class="chip"><b>On-call leadership</b> working</span><span class="chip">+ add</span></div>
+        <p class="small">9 years of work. Recent titles: Staff Software Engineer, Senior Software Engineer. Domains: health, energy.</p>
+      </div>
+    </div>
+    <div class="panel">
+      <h2 style="margin-top:0">What I want</h2>
+      <label for="months">How long can you search before you need a new job?</label>
+      <select id="months">${[1, 3, 6, 12].map((m) => `<option value="${m}"${m === months ? " selected" : ""}>${m === 1 ? "1 month" : `${m} months`}</option>`).join("")}</select>
+      <p class="small muted" style="margin:4px 0 0">A short search counts mission signals you rated 1 or 2 for less, and puts open roles first. Signals you rated 3 and your dealbreakers never drop.</p>
+      <div class="row2">
+        <div><label for="titles">Titles</label><input id="titles" type="text" value="Staff Engineer, Senior Software Engineer, Engineering Manager"></div>
+        <div><label for="excl">Never these titles</label><input id="excl" type="text" value="Sales engineer, Intern"></div>
+        <div><label for="fn">Work</label><input id="fn" type="text" value="Engineering, Data"></div>
+        <div><label for="lvl">Levels</label><input id="lvl" type="text" value="Senior, Staff, Lead"></div>
+        <div><label for="dom">Domains</label><input id="dom" type="text" value="Climate, Health, Outdoor"></div>
+        <div><label for="stage">Company stage</label><input id="stage" type="text" value="Early, Growth, Nonprofit"></div>
+        <div><label for="loc">Places</label><input id="loc" type="text" value="Denver, Boulder"></div>
+        <div><label for="remote">Remote</label><select id="remote"><option>Remote is fine</option><option>Remote only</option><option>No remote</option></select></div>
+        <div><label for="pay">Pay floor (yearly base, USD)</label><input id="pay" type="number" value="150000"></div>
+      </div>
+    </div>
+    <div class="panel">
+      <h2 style="margin-top:0">Rules and strengths</h2>
+      <label for="rules">Dealbreakers, one per line</label>
+      <textarea id="rules" style="min-height:70px">No more than 20% travel.
+No ad tech.</textarea>
+      <label for="str">Strengths to lead with, up to five</label>
+      <textarea id="str" style="min-height:70px">Turning a slow batch pipeline into a reliable streaming one.
+Mentoring engineers through their first on-call rotation.</textarea>
+    </div>
+    <div class="actions"><a class="btn" href="#mission">Save and continue</a><button class="btn ghost" type="button">Download profile</button><button class="btn ghost" type="button">Export for job scout</button></div>`,
+
+  mission: () => `
+    <h1>Your mission</h1>
+    <p class="muted">This is the 0.1 mission page, unchanged, plus one new question.</p>
+    <div class="panel">
+      <h3 style="margin-top:0">How much do you trust a founder's own words?</h3>
+      <p class="small muted">Small companies often have no filings, only what the founders write.</p>
+      <label style="font-weight:400"><input type="radio" name="fw" checked> Some: count them, but less than legal records</label>
+      <label style="font-weight:400"><input type="radio" name="fw"> A lot: they matter to me as much as a charter</label>
+      <label style="font-weight:400"><input type="radio" name="fw"> Not at all: show me only filings</label>
+    </div>
+    <div class="actions"><a class="btn" href="#fit">See companies</a><a class="btn ghost" href="../">Open the real mission page</a></div>`,
+
+  fit: () => `
+    <h1>Companies that fit</h1>
+    <p class="muted">Two separate views: how well the company protects its mission, and whether it hires people like you. There is no blended score.</p>
+    <div class="bar">
+      <span>Search length</span>
+      <span class="seg" role="group" aria-label="Search length">${[1, 3, 6, 12].map((m) => `<button type="button" data-months="${m}" aria-pressed="${m === months}">${LENGTH[m]}</button>`).join("")}</span>
+    </div>
+    ${months <= 3 ? `<div class="banner">Your ${LENGTH[months]} search counts 4 mission signals at ${FACTOR[months] === 0.5 ? "half" : "three quarters"} weight, and puts open roles first.${months === 1 ? " Companies with no open role are hidden." : ""} Signals you rated 3 and your dealbreakers keep their full weight. <a href="#fit" data-months="6">See the full match</a>.</div>` : ""}
+    <div class="bar">
+      <span>Sort by</span>
+      <span class="seg" role="group" aria-label="Sort"><button type="button" aria-pressed="${months > 3}">Governance</button><button type="button" aria-pressed="${months <= 3}">Hiring fit</button></span>
+      <label><input type="checkbox"> Hide light evidence</label>
+      <label><input type="checkbox"> Hide unreviewed</label>
+      <label><input type="checkbox"> Open roles only</label>
+    </div>
+    <ol class="list">${fitList().map((c) => `
+      <li class="panel" style="margin:0">
+        <div class="co-head"><h2 class="co-name">${esc(c.name)}</h2>${badge(c)}</div>
+        <p class="small muted" style="margin:4px 0 0">${esc(c.note)}</p>
+        ${c.automation ? `<div class="warn">${esc(c.automation)}</div>` : ""}
+        <div class="cols">
+          <div class="col"><div class="k">Governance</div><div class="big">${signed(scoreAt(c))}</div>${months <= 3 ? `<div class="small muted">${signed(c.score)} at full weights</div>` : ""}${c.founder ? `<div class="small">Founder mission: ${c.founder.protection} of 5 protection tags, ${c.founder.complete} of 5 complete</div>` : ""}</div>
+          <div class="col"><div class="k">Hiring fit</div><div class="big">${c.open ? `${c.open} open role${c.open > 1 ? "s" : ""} fit` : "No open role now"}</div><div class="small">${c.similar} similar roles in 12 months</div></div>
+        </div>
+        <div class="actions" style="margin-bottom:0"><a class="btn small" href="#company">Open</a><a class="btn ghost small" href="#plan">Make a plan</a></div>
+      </li>`).join("")}
+    </ol>`,
+
+  company: () => `
+    <div class="co-head"><h1 style="margin:0">Tidewater Labs</h1>${badge(COMPANIES[1])}</div>
+    <p class="muted small">tidewater.example &middot; 11 to 50 people &middot; Added by job scout on 2026-12-20. No maintainer has checked this company yet.</p>
+
+    <h2>Layoff history</h2>
+    <div class="panel">
+      <div class="co-head"><span class="big">No layoffs found</span><span class="badge b-meets">meets your "keep everyone" answer</span></div>
+      <p class="small" style="margin:6px 0 0">Searched the last 3 years. A clean record from a 12 person company says less than one from a large company, because small layoffs do not need a WARN notice (a legal notice required for large layoffs).</p>
+      <table style="margin-top:10px">
+        <tr><th>Where we looked</th><th>Checked</th><th>Found</th></tr>
+        <tr><td>Texas WARN notices</td><td style="white-space:nowrap">2026-12-21</td><td>None</td></tr>
+        <tr><td>Louisiana WARN notices</td><td style="white-space:nowrap">2026-12-21</td><td>None</td></tr>
+        <tr><td>News search: "Tidewater Labs" layoffs</td><td style="white-space:nowrap">2026-12-21</td><td>None</td></tr>
+        <tr><td>Founder essays</td><td style="white-space:nowrap">2026-12-21</td><td>No promise about layoffs (<code>people_commitment</code> not found)</td></tr>
+      </table>
+    </div>
+
+    <h2>People and automation</h2>
+    <p class="small muted">Does the company aim to make people's work easier, or to replace people? This reads what the company says, not what its software really does.</p>
+    <div class="side">
+      <div class="panel" style="margin:0">
+        <div class="k small muted">Its product, for customers' workers</div>
+        <div class="scale"><span>Makes work easier</span><span class="at-mixed">Mixed</span><span>Replaces people</span></div>
+        <div class="tag on"><b>Helps:</b>&nbsp;town planners, flood engineers</div>
+        <div class="quote">"Planners still make every call. We give them the map in minutes, not weeks."</div>
+        <div class="tag neg"><b>Replaces:</b>&nbsp;data entry (flood claim intake)</div>
+        <div class="quote">"Towns no longer need staff to retype claim forms."</div>
+        <div class="small muted">Product page, 2026-11-02. <code>augments_workers</code>, <code>human_in_loop</code>, <code>replaces_roles</code></div>
+      </div>
+      <div class="panel" style="margin:0">
+        <div class="k small muted">Inside the company, for its own staff</div>
+        <div class="scale"><span class="at-augments">Makes work easier</span><span>Mixed</span><span>Replaces people</span></div>
+        <div class="tag on"><b>Retrains:</b>&nbsp;its two intake staff moved to field surveys</div>
+        <div class="quote">"When we automated our own intake, nobody lost a job. Both intake staff now run our field surveys."</div>
+        <div class="small muted">Dana Okafor, founder essay, 2025-03-02. <code>retrains_staff</code></div>
+        <p class="small" style="margin:8px 0 0">None of the roles it replaces match your work (engineering, data).</p>
+      </div>
+    </div>
+
+    <h2>Founder mission</h2>
+    <p class="small muted">From two founder essays. Each counts at 0.35, so it never outweighs a legal filing.</p>
+    <div class="side">
+      <div class="panel" style="margin:0">
+        <div class="k small muted">The founder wrote</div>
+        <div class="quote">"We will not sell Tidewater. The people who work here, and the coastal towns we serve, are the reason it exists."</div>
+        <div class="small muted">Dana Okafor, cofounder and CEO. <a href="#company">Why we will stay small</a>, 2025-03-02.</div>
+      </div>
+      <div class="panel" style="margin:0">
+        <div class="k small muted">You wrote</div>
+        <div class="quote">"I want my work to help towns plan for floods without selling their data."</div>
+        <div class="small muted">From your mission, own words.</div>
+      </div>
+    </div>
+    <div class="cols">
+      <div class="col">
+        <div class="k">Protection <span class="badge b-meets">meets</span></div>
+        <div class="tag on"><code>states_purpose</code> names who it serves</div>
+        <div class="tag on"><code>long_term_intent</code> no plan to sell</div>
+        <div class="tag on"><code>customer_funded</code> funded by town contracts</div>
+        <div class="tag off"><code>people_commitment</code> not found</div>
+        <div class="tag off"><code>exit_focus</code> not found (good)</div>
+      </div>
+      <div class="col">
+        <div class="k">Completeness: 4 of 5 <span class="small">(shown, not scored)</span></div>
+        <div class="tag on"><code>founder_values</code> honesty, place, craft</div>
+        <div class="tag on"><code>values_trace</code> same three on the careers page</div>
+        <div class="tag on"><code>world_mission</code> coastal towns, not only buyers</div>
+        <div class="tag on"><code>bold_goal</code> every Gulf town with a flood plan by 2030</div>
+        <div class="tag off"><code>growth_culture</code> not found</div>
+      </div>
+    </div>
+
+    <h2>Governance signals</h2>
+    <table>
+      <tr><th>Signal</th><th>Fit</th><th>Evidence</th></tr>
+      <tr><td>Ownership</td><td><span class="badge b-partial">partial</span></td><td>Founders own it, says a leader post. <span class="muted">Leader statement, unreviewed</span></td></tr>
+      <tr><td>Market pressure</td><td><span class="badge b-meets">meets</span></td><td>Funded by customers, inferred from a pricing page and an essay. <span class="muted">Inferred, 0.2</span></td></tr>    </table>
+
+    <h2>Roles</h2>
+    <table>
+      <tr><th>Role</th><th>Where</th><th>Status</th></tr>
+      <tr><td><a href="#company">Senior Data Engineer</a><br><button class="btn ghost small" type="button" onclick="this.nextElementSibling.hidden=false">Check my resume against this role</button>
+        <div class="panel small" style="margin:8px 0 0" hidden>
+          <div class="co-head"><span class="big">72</span><span>keyword match, checked in your browser</span></div>
+          <div><b>Matched:</b> Python, PostgreSQL, Kafka, data pipelines, on-call</div>
+          <div><b>Missing:</b> dbt <a href="#profile">Add to my skills</a>, GIS <a href="#profile">Add to my skills</a>, Terraform <a href="#profile">Add to my skills</a></div>
+          <div class="muted">A keyword match, not an ATS score. No ATS publishes how it ranks resumes.</div>
+        </div></td><td>Remote, US</td><td><span class="badge b-meets">Open, fits</span></td></tr>
+      <tr><td>Data Engineer</td><td>New Orleans</td><td class="muted">Closed 2026-08-14</td></tr>
+      <tr><td>Engineering Manager, Data</td><td>Remote, US</td><td class="muted">Closed 2026-05-02</td></tr>
+    </table>
+    <div class="actions"><a class="btn" href="#plan">Make a plan</a><button class="btn ghost" type="button">Suggest a correction</button><button class="btn ghost" type="button">Add evidence</button></div>`,
+
+  plan: () => `
+    <h1>Plan: Tidewater Labs</h1>
+    <p class="muted">A ${LENGTH[Math.max(months, 6)]} plan to make the data team know your work before you ask for anything. Drafted from the template. Check it before you act.</p>
+    ${months <= 3 ? `<div class="banner">Your search length is ${LENGTH[months]}. The real plan would have ${months === 1 ? "3 touchpoints: engage, share, then the ask in week 2" : "4 touchpoints: follow, engage, share, ask"}. It drops Contribute and Publish, because they take months. This mockup shows the 6 month plan.</div>` : ""}
+    <div class="panel">
+      <div class="k small muted">Target role</div>
+      <div class="big">Engineering manager, data team</div>
+      <p class="small" style="margin:4px 0 0">3 data roles in 12 months, 1 open now. Lodelock names a role, never a person. Use the research list to find who holds it.</p>
+    </div>
+    <h2>Research list</h2>
+    <ul>
+      <li><a href="#plan">The Tidewater blog</a>: the last 6 posts, for problems the team named.</li>
+      <li><a href="#plan">Tidewater on GitHub</a>: open issues on their flood map tool.</li>
+      <li><a href="#plan">Conference talks</a>: a search for "Tidewater Labs" talks.</li>
+      <li><a href="#plan">LinkedIn people search</a>: "engineering manager data Tidewater Labs". You open it, Lodelock does not.</li>
+    </ul>
+    <h2>Touchpoints</h2>
+    <div>
+      <div class="tp"><div class="when">Jan 1 to 14</div><div><div class="kind">Follow</div>Read the blog and note two open problems. <span class="muted small">Why: find a problem they said in public.</span></div></div>
+      <div class="tp"><div class="when">Jan 15 to Feb 7</div><div><div class="kind">Engage</div>Reply to the post on late sensor data with one real point. <span class="muted small">Why: give value first.</span></div></div>
+      <div class="tp"><div class="when">Feb 8 to Mar 21</div><div><div class="kind">Contribute</div>Open a pull request on their flood map tool. <span class="muted small">Why: work they can see.</span></div></div>
+      <div class="tp"><div class="when">Mar 22 to May 2</div><div><div class="kind">Publish</div>Write up your portfolio project: a streaming fix for late sensor data. <span class="muted small">Why: one link that shows the skill they hire for.</span></div></div>
+      <div class="tp"><div class="when">May 3 to 30</div><div><div class="kind">Share</div>Send the write-up to the data team lead.
+        <div class="quote">"Your post on late sensor data stuck with me, so I built a small fix and wrote it up. Two minutes to read: &lt;link&gt;."</div></div></div>
+      <div class="tp"><div class="when">June</div><div><div class="kind">Ask</div>Ask for a 20 minute talk about the team's next year. <span class="muted small">The only ask in this plan.</span></div></div>
+    </div>
+    <p class="small muted">The 0.1 sections follow here: skill gaps, the portfolio project steps, questions to ask and the first 90 days week by week.</p>
+    <div class="actions"><a class="btn" href="#tracker">Track this plan</a><button class="btn ghost" type="button">Draft with AI</button><button class="btn ghost" type="button">Download the plan</button></div>`,
+
+  tracker: () => `
+    <h1>Your companies</h1>
+    <div class="banner">Next up: <b>Tidewater Labs</b>, engage, by Feb 7.</div>
+    <table>
+      <tr><th>Company</th><th>Next touchpoint</th><th>Done</th><th></th></tr>
+      <tr><td>Tidewater Labs</td><td><span class="kind">Engage</span><br>Jan 15 to Feb 7</td><td>1 of 6</td><td><button class="btn small" type="button">Mark done</button> <button class="btn ghost small" type="button">Push a week</button></td></tr>
+      <tr><td>Fieldwork Co-op</td><td><span class="kind">Contribute</span><br>Jan 20 to Mar 1</td><td>2 of 7</td><td><button class="btn small" type="button">Mark done</button> <button class="btn ghost small" type="button">Push a week</button></td></tr>
+      <tr><td>Northpine Energy</td><td><span class="kind">Follow</span><br>Feb 1 to 14</td><td>0 of 5</td><td><button class="btn small" type="button">Mark done</button> <button class="btn ghost small" type="button">Push a week</button></td></tr>
+    </table>
+    <div class="actions"><button class="btn" type="button">Add to calendar (.ics)</button><button class="btn ghost" type="button">Export applied list for job scout</button><button class="btn ghost" type="button">Download all plans</button></div>`,
+};
+
+function show() {
+  const name = location.hash.slice(1) in views ? location.hash.slice(1) : "profile";
+  document.getElementById("view").innerHTML = views[name]();
+  for (const a of document.querySelectorAll("nav.steps a")) {
+    if (a.hash === `#${name}`) a.setAttribute("aria-current", "page");
+    else a.removeAttribute("aria-current");
+  }
+  window.scrollTo(0, 0);
+  for (const b of document.querySelectorAll("#view [data-months]")) {
+    b.onclick = (e) => { e.preventDefault(); months = Number(b.dataset.months); show(); };
+  }
+  const sel = document.getElementById("months");
+  if (sel) sel.onchange = () => { months = Number(sel.value); };
+  if (name === "profile") {
+    document.getElementById("readLocal").onclick = () => { document.getElementById("readOut").hidden = false; };
+    document.getElementById("readAi").onclick = () => {
+      const contact = /@|\(\d{3}\)|\d+ \w+ (St|Ave|Rd)|linkedin\.com|^[A-Z][a-z]+ [A-Z][a-z]+$/;
+      document.getElementById("sendText").innerHTML = document.getElementById("resume").value.split("\n")
+        .map((l) => contact.test(l) ? `<span class="redact">${esc(l)}</span>` : esc(l)).join("\n");
+      document.getElementById("send").showModal();
+    };
+  }
+}
+for (const b of document.querySelectorAll("[data-close]")) b.onclick = () => {
+  b.closest("dialog").close();
+  if (b.dataset.close === "send") document.getElementById("readOut").hidden = false;
+};
+addEventListener("hashchange", show);
+show();
+</script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Mark-lichman/lodelock/docs/design/formats/intake.schema.json",
+  "title": "Lodelock intake request (draft)",
+  "description": "What verified-job-scout sends after a sweep: companies and roles, nothing about the person. Draft for Phase 0, see docs/design/database.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format", "sent_at", "items"],
+  "properties": {
+    "format": { "const": "lodelock-intake/1" },
+    "sent_at": { "type": "string", "format": "date-time" },
+    "client": { "type": "string", "maxLength": 80, "description": "The sender's name and version, for example 'verified-job-scout 0.9'. Never a person's name or email." },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 200,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["company", "board", "roles"],
+        "properties": {
+          "company": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name"],
+            "properties": {
+              "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+              "website": { "type": "string", "format": "uri", "maxLength": 200 },
+              "country": { "type": "string", "pattern": "^[A-Z]{2}$" }
+            }
+          },
+          "board": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["ats", "board"],
+            "properties": {
+              "ats": { "enum": ["greenhouse", "ashby", "lever", "workable", "workday", "smartrecruiters", "rippling", "teamtailor", "paylocity", "icims"] },
+              "board": { "type": "string", "minLength": 1, "maxLength": 200 }
+            }
+          },
+          "roles": {
+            "type": "array",
+            "maxItems": 500,
+            "description": "Every open role on the board that the scout saw this run. A known role missing from this list is closed.",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["job_id", "title", "url"],
+              "properties": {
+                "job_id": { "type": "string", "minLength": 1, "maxLength": 120 },
+                "title": { "type": "string", "minLength": 1, "maxLength": 200 },
+                "url": { "type": "string", "format": "uri", "maxLength": 500 },
+                "location": { "type": "string", "maxLength": 200 },
+                "remote": { "type": "boolean" },
+                "pay_min": { "type": "integer", "minimum": 0 },
+                "pay_max": { "type": "integer", "minimum": 0 },
+                "posted": { "type": "string", "format": "date" }
+              }
+            }
+          },
+          "complete": { "type": "boolean", "description": "True if roles lists the whole board. Only a complete list closes missing roles." }
+        }
+      }
+    }
+  }
+}

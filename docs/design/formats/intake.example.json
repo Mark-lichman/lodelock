@@ -1,0 +1,24 @@
+{
+  "format": "lodelock-intake/1",
+  "sent_at": "2026-12-25T14:05:00Z",
+  "client": "verified-job-scout 0.9",
+  "items": [
+    {
+      "company": { "name": "Example Climate Data Co", "website": "https://example.org", "country": "US" },
+      "board": { "ats": "ashby", "board": "example-climate" },
+      "complete": true,
+      "roles": [
+        {
+          "job_id": "9f1c2e",
+          "title": "Staff Data Engineer",
+          "url": "https://jobs.ashbyhq.com/example-climate/9f1c2e",
+          "location": "Remote, US",
+          "remote": true,
+          "pay_min": 170000,
+          "pay_max": 210000,
+          "posted": "2026-12-20"
+        }
+      ]
+    }
+  ]
+}

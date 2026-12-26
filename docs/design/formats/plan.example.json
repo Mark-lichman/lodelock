@@ -1,0 +1,28 @@
+{
+  "format": "lodelock-plan/2",
+  "created": "2026-12-25",
+  "company": { "id": "example-climate", "name": "Example Climate Data Co" },
+  "score": 42,
+  "source": "template",
+  "search_months": 6,
+  "draft": {},
+  "target": {
+    "role": "Engineering manager",
+    "team": "Data platform",
+    "why": "4 data platform roles in 12 months, 1 open now.",
+    "role_ids": ["ashby:example-climate:9f1c2e"]
+  },
+  "research": [
+    { "kind": "blog", "label": "The company engineering blog", "url": "https://example.org/blog" },
+    { "kind": "github", "label": "The company GitHub organization", "url": "https://github.com/example" },
+    { "kind": "people_search", "label": "LinkedIn search: engineering manager, data platform", "url": "https://www.linkedin.com/search/results/people/?keywords=example%20climate%20data%20platform%20engineering%20manager" }
+  ],
+  "touchpoints": [
+    { "id": "t1", "kind": "follow", "window": { "start": "2026-12-28", "end": "2027-01-10" }, "action": "Read the last six blog posts and note open problems.", "why": "Find a problem the team said in public.", "state": "todo" },
+    { "id": "t2", "kind": "engage", "window": { "start": "2027-01-11", "end": "2027-02-07" }, "action": "Reply to one post with a real point.", "why": "Show up with something useful first.", "state": "todo" },
+    { "id": "t3", "kind": "contribute", "window": { "start": "2027-02-08", "end": "2027-03-21" }, "action": "Open a pull request on their open source ingest tool.", "why": "Work they can see beats a claim on a resume.", "state": "todo" },
+    { "id": "t4", "kind": "publish", "window": { "start": "2027-03-22", "end": "2027-05-02" }, "action": "Write up the portfolio project.", "why": "One link that shows the skill they hire for.", "state": "todo" },
+    { "id": "t5", "kind": "share", "window": { "start": "2027-05-03", "end": "2027-05-30" }, "action": "Send the write-up to the data platform manager.", "why": "Ties your work to their stated problem.", "draft_message": "Your post on late sensor data stuck with me, so I built a small fix and wrote it up. Two minutes to read: <link>.", "state": "todo" },
+    { "id": "t6", "kind": "ask", "window": { "start": "2027-06-01", "end": "2027-06-30" }, "action": "Ask for a 20 minute talk about the team's next year.", "why": "One clear ask, after you gave value first.", "state": "todo" }
+  ]
+}

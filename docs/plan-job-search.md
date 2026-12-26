@@ -121,17 +121,19 @@ Each scout run also updates `last_seen` on known roles, and closes roles that le
 |---|---|---|
 | 0. Target design | Flows, screens, database schema, evidence tiers, intake rules, as a design doc and a clickable mockup | The user approves the design |
 | 1. Public database | D1 schema, YAML import, public read API, change log, nightly dump | The match page reads from the database, and the dump rebuilds it |
-| 2. Light evidence | Evidence tiers, evidence depth, website extraction, link submissions | A company with no filings shows a loose score with cited quotes |
+| 2. Light evidence and company page | Evidence tiers, evidence depth, website extraction, link submissions, `founder_mission` and `automation_stance` signals, the company page with layoff history first | A company with no filings shows a loose score with cited quotes, and its page shows layoff history and automation stance |
 | 3. Scout intake | Intake API, checks, the scout's sender, roles history | A scout run adds a new company and its roles without a person's help |
-| 4. Profile | Resume and preferences page, local and AI resume reading, job scout export | A user leaves with a profile file and a working job scout `profile.md` |
-| 5. Hiring fit | Fit from open roles and roles history, next to governance | Each card shows fitting open roles and recent hiring |
-| 6. Attention strategy | Target role, research list, portfolio project, touchpoints over 6 to 12 months | A user finishes with a plan for one target company |
+| 4. Profile | Resume and preferences page, search length, local and AI resume reading, job scout export | A user leaves with a profile file and a working job scout `profile.md` |
+| 5. Hiring fit | Fit from open roles and roles history, the keyword check of a resume against a role, the "work like yours" warning | Each card shows fitting open roles and recent hiring, and each open role offers a keyword check |
+| 6. Attention strategy | Target role, research list, portfolio project, touchpoints over the search length | A user finishes with a plan for one target company |
 | 7. Tracker | Touchpoints, reminders, calendar export, applied list for the scout | A user records a touchpoint and gets the next one on a calendar |
 | 8. Launch | v0.2.0 on jointlc.org, docs, review backlog cleared | The full flow runs live, from resume to a tracked touchpoint |
 
 ### Phase 0: Target design
 
 Design before code. This phase ends with decisions, not features.
+
+Status: drafts ready for approval in [design/job-search.md](design/job-search.md), [design/database.md](design/database.md), [design/formats/](design/formats/) and `web/mockup/`.
 
 Deliverables:
 
@@ -143,6 +145,10 @@ Deliverables:
   - The intake request the scout sends.
   - `lodelock-plan/2`: adds the target role, research list and touchpoints to the 0.1 plan.
 - A mapping table between `lodelock-profile/1` and job scout's `profile.md` and `config.toml`.
+- Company page sections, in order: header, layoff history, people and automation, founder mission, governance signals, roles, actions.
+- The `automation_stance` signal: positions, tags, roles touched, fit rules, and Duolingo as the test case.
+- The search length and its effect on mission weights.
+- The keyword check of a resume against a role.
 
 Decisions to settle in this phase:
 
@@ -170,15 +176,29 @@ Done when: the user walks the mockup from resume to strategy, and approves the s
 
 Done when: the match page gives the same ranking from the database as from 0.1's YAML, and a fresh database rebuilds from the dump.
 
-### Phase 2: Light evidence
+### Phase 2: Light evidence and company page
+
+Scoring:
 
 - Add the tiers, the confidence factors and evidence depth to the scoring in `web/match.js`.
 - Add the `founder_mission` signal and its tags to the schema, `docs/signals.md` and the mission questions.
-- Enrichment job: fetch a company's own pages, ask Claude for candidate evidence with quotes, keep only quotes found word for word.
+- Add the `automation_stance` signal (signal 14): the product and inside positions, the tags, the roles touched list and the fit rules in [design/database.md](design/database.md#the-automation-stance-signal).
+- Add two mission questions: "How much do you trust a founder's own words?" and "How do you feel about a company that replaces people's jobs with AI?"
+- Add Duolingo to the registry from the archived memo, read by a maintainer. A test checks that it scores `against` for a person who answers "avoid it".
+
+Evidence:
+
+- Enrichment job: fetch a company's own pages, ask Claude for candidate evidence with quotes, keep only quotes found word for word. The prompt covers founder mission and automation stance. It looks for words such as "replace", "AI employee", "digital worker", "headcount" and "save hires".
 - `POST /api/lodelock/v1/evidence`: anyone submits a link and a quote. It enters as unreviewed.
 - The match page shows the depth label and a filter.
 
-Done when: a small company with no filings shows a light score with a founder mission, and each point links to its quote.
+Company page (`web/company.html` and `web/company.js`):
+
+- **Layoff history, first.** Each layoff in the last 3 years with its size, date, source and fit against the person's "hard year" answer. With none found, it lists every place searched and its date, from the signal's `searched` list and the WARN fetcher's runs. For a company under 100 people, it says that small layoffs need no WARN notice, so a clean record says less.
+- **People and automation.** The product and inside positions on the three-step scale, the roles helped and the roles replaced, each with its quote. A later statement that softens a policy shows next to it.
+- **Founder mission**, then **governance signals**, then **roles** (Phase 5 fills the roles).
+
+Done when: a small company with no filings shows a light score with a founder mission and each point links to its quote. The company page shows layoff history first, and Duolingo shows "replaces people" inside the company with its sources.
 
 ### Phase 3: Scout intake
 
@@ -206,8 +226,19 @@ Done when: the profile round-trips, and job scout runs with the exported files.
 - The match page adds hiring fit next to governance. The person sorts by either one. There is still no single blended score.
 - A company with no open role still shows, as "no open role now", because the plan is long term.
 - Before it shows a role as open, the Worker checks the live board.
+- **Search length.** Searches of 1 or 3 months count mission weights of 1 and 2 at 0.5 or 0.75, sort by hiring fit and show both scores. A 1 month search hides companies with no open role.
+- **Work like yours.** If a role the company says it replaces matches the person's function, the card and the company page show a warning. It does not change the score.
 
-Done when: each card shows fitting open roles with live links and recent hiring, and a test proves a closed role drops out.
+Keyword check (a "Check my resume against this role" button on each open role):
+
+- `GET /api/lodelock/v1/roles/<id>/posting` returns the posting text from the company's ATS. The Worker caches it for 6 hours and keeps no personal data.
+- The browser scores the resume against the posting with [`@pranavraut033/ats-checker`](https://pranavraut033.github.io/ats-checker/docs) (MIT, no dependencies). The resume never leaves the browser.
+- Pin one version and keep a copy in `web/vendor/`. Call it only through a wrapper, `web/keywords.js`, so a Lodelock scorer can replace it.
+- The page shows the score, the matched and missing keywords, and an "Add to my skills" link for each missing one.
+- The page calls it a "keyword match", because no ATS publishes how it ranks resumes.
+- Tests: the wrapper gives the same score for the same input, and a role with an empty posting shows "no basis for a match" in place of a score.
+
+Done when: each card shows fitting open roles with live links and recent hiring, a test proves a closed role drops out, and a keyword check runs on an open role with no network call that carries the resume.
 
 ### Phase 6: Attention strategy
 
@@ -216,7 +247,8 @@ The 0.1 plan covers 90 days. This phase grows it into a long plan aimed at one p
 - **Target role.** From the roles history, the plan names the role to reach, for example "the hiring manager for the data platform team".
 - **Research list.** Searches that find that person and their public work: company blog, talks, GitHub organization, podcasts, and a LinkedIn search link the job seeker opens.
 - **Portfolio project.** A project aimed at a problem the team has stated in public, with the source cited.
-- **Touchpoints.** A ladder over 6 to 12 months: follow their work, add something useful, share the project, then one clear ask. Each step has a date window and a reason.
+- **Touchpoints.** A ladder over the profile's search length (1, 3, 6 or 12 months): follow their work, add something useful, share the project, then one clear ask. Each step has a date window and a reason. Short searches drop the slow steps.
+- **Search length tradeoff.** Searches of 1 or 3 months count mission weights of 1 and 2 for less (0.5 or 0.75) and put open roles first. Weight 3 and dealbreakers never drop. The fit page shows both scores. See [design/job-search.md](design/job-search.md#search-length).
 - **Message drafts.** Short notes per touchpoint. The fact check from job scout runs on them: a number that is in neither the profile nor a source gets removed.
 - The AI draft extends `worker/strategy.js`, and its output schema has no field for a person's name. The template works offline.
 
@@ -248,4 +280,7 @@ Done when: the full flow runs live on jointlc.org, from resume to a tracked touc
 - **Unsupported job boards.** Workday and iCIMS have no simple list call. Phase 5 covers the boards the scout supports, and shows a careers link for the rest.
 - **Outreach that feels like spam.** The plan gives value before any ask, and caps asks at one per stage.
 - **Cost.** Enrichment, resume reads and strategy drafts are paid Claude calls. Job seeker steps say so before each call. Enrichment has a daily cap.
-- **Resume privacy.** The resume stays in the browser. The optional AI read removes contact lines and asks first.
+- **Resume privacy.** The resume stays in the browser. The optional AI read removes contact lines and asks first. The keyword check runs in the browser.
+- **A wrong automation reading.** Marketing words such as "AI employee" can overstate what a product does. The signal reads stated intent only, says so on the page, and shows softening statements next to the policy they soften.
+- **A small keyword library.** `ats-checker` has one maintainer. The pinned copy and the wrapper keep Lodelock working if the project stops.
+- **Keyword match is not an ATS score.** The page names it a keyword match and never claims to predict a real ATS.
