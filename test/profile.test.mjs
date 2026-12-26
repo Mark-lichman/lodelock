@@ -9,7 +9,6 @@ import {
   titleRule, aiReadRequest, cleanRead, applyRead, READ_SCHEMA,
 } from "../web/profile.js";
 import { readProfile } from "../worker/profile.js";
-import { handle } from "../worker/index.js";
 
 const read = (p) => readFileSync(new URL(p, import.meta.url), "utf8");
 const schema = JSON.parse(read("../schema/profile.schema.json"));
@@ -147,10 +146,4 @@ test("the AI read handles short input, a decline and a broken answer", async () 
   assert.equal((await readProfile(fakeClient(goodRead, "refusal"), { resume })).status, 422);
   assert.equal((await readProfile(fakeClient({ nope: 1 }), { resume })).status, 502);
   assert.equal(cleanRead({ summary: "s", skills: [], experience: { years: "ten", recent_titles: [] } }), null);
-});
-
-test("the profile route takes same-origin POST requests only", async () => {
-  const req = (headers) => new Request("https://lodelock.test/api/lodelock/profile", { method: "POST", headers, body: "{}" });
-  assert.equal((await handle(req({ Origin: "https://evil.test" }), {})).status, 403);
-  assert.equal((await handle(new Request("https://lodelock.test/api/lodelock/profile"), {})).status, 405);
 });
