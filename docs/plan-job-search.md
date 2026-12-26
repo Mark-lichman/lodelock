@@ -225,6 +225,8 @@ Status: built and tested locally. The scout sender lives in verified-job-scout. 
 
 Done when: the profile round-trips, and job scout runs with the exported files.
 
+Status: built and tested locally. A profile round-trips through job scout's `profile.md`, and job scout's own example profile imports. Job scout ran a dry run on the exported `profile.md` and config parts against GitLab's live board, and kept 4 engineering roles from 246. The AI read is tested with a fake client. No live Claude call ran.
+
 ### Phase 5: Hiring fit
 
 - `web/fit.js` scores roles against the profile: title rules, location, pay floor and skills, the same rules as job scout.

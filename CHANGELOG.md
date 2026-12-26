@@ -12,6 +12,7 @@
 - **Scout intake:** `POST /v1/intake` takes companies, boards and roles from verified-job-scout, after checks: the board answers, the site answers, no job boards, duplicates merge, rate limits and a daily cap. See docs/database.md#intake.
 - **Roles history:** each role keeps `first_seen`, `last_seen` and `closed_at`, with a function and a level from its title.
 - **Enrichment queue:** an hourly cron enriches new companies, at most `ENRICH_PER_RUN` (5) a run. Companies with no evidence yet stay off the match page.
+- **Profile:** `web/profile.html` reads a pasted resume in the browser with word lists, or with Claude after it shows the exact text it sends, with no name or contact lines. It exports job scout's `profile.md` and config parts, and imports them back. See docs/profile.md.
 - Rankings shift slightly: the two new signals add to every company's best possible score, so near ties swap places. No company moves on or off the ruled-out list.
 
 ## 0.1.0 (first release)

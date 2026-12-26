@@ -1,0 +1,20 @@
+Jordan Rivera
+jordan.rivera@example.com | (555) 123-4567 | linkedin.com/in/jordanrivera
+123 Main Street
+Denver, CO 80202
+
+Backend engineer with nine years building data platforms for climate and health companies.
+
+Experience
+Staff Software Engineer, Gridline Energy    Mar 2021 – Present
+- Led the move of batch ETL to streaming with Kafka and Spark for grid and solar data.
+- Mentored 6 engineers. Python, PostgreSQL, Kubernetes, Terraform on AWS.
+
+Senior Software Engineer at CareTrack Health    2017 - 2021
+- Built FHIR APIs for clinical data used by 40 hospitals. HIPAA compliance.
+- Python and PostgreSQL services, Docker, data pipelines, Airflow.
+
+Software Engineer, Acme Analytics    Jun 2015 - Dec 2016
+- Python, SQL and React dashboards for patients and care teams.
+
+Skills: Python, PostgreSQL, Kafka, Spark, Kubernetes, Rust (learning)

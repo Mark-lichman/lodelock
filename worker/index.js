@@ -1,8 +1,9 @@
-// Lodelock Worker: serves web/, POST /api/lodelock/strategy and the database API at /api/lodelock/v1/.
-// The mission is sent to Claude and never stored or logged.
+// Lodelock Worker: serves web/, POST /api/lodelock/strategy, POST /api/lodelock/profile and the database API at /api/lodelock/v1/.
+// The mission and the resume are sent to Claude and never stored or logged.
 // jointlc.org can mount handle() inside its own Worker instead of deploying this one.
 import Anthropic from "@anthropic-ai/sdk";
 import { strategy } from "./strategy.js";
+import { readProfile } from "./profile.js";
 import { handleApi, runQueue } from "./api.js";
 
 const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { "Content-Type": "application/json" } });
@@ -11,7 +12,8 @@ export async function handle(req, env) {
   const url = new URL(req.url);
   const api = await handleApi(req, env, { client: () => new Anthropic({ apiKey: env.ANTHROPIC_API_KEY }), fetch: (u, o) => fetch(u, o) });
   if (api) return api;
-  if (url.pathname !== "/api/lodelock/strategy") return null;
+  const route = { "/api/lodelock/strategy": strategy, "/api/lodelock/profile": readProfile }[url.pathname];
+  if (!route) return null;
   if (req.method !== "POST") return json({ error: "Use POST." }, 405);
 
   // Same origin only, so other sites cannot spend the API key.
@@ -27,7 +29,7 @@ export async function handle(req, env) {
 
   let body;
   try { body = await req.json(); } catch { return json({ error: "Bad request." }, 400); }
-  const { status, data } = await strategy(new Anthropic({ apiKey: env.ANTHROPIC_API_KEY }), body);
+  const { status, data } = await route(new Anthropic({ apiKey: env.ANTHROPIC_API_KEY }), body);
   return json(data, status);
 }
 
