@@ -62,6 +62,16 @@
   .filter { display: flex; gap: 8px; align-items: center; font-size: 15px; margin: 0 0 16px; }
   .filter input { width: 18px; height: 18px; }
   a { color: var(--accent); }
+  .bar { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 16px; margin: 0 0 16px; display: grid; gap: 8px; }
+  .bar .row { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 15px; }
+  .bar select { font: inherit; font-size: 15px; padding: 3px 6px; }
+  .bar .filter { margin: 0; }
+  .banner { border-left: 4px solid var(--warn); background: #fff6e8; padding: 10px 12px; border-radius: 8px; font-size: 15px; }
+  .two { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; margin: 6px 0 0; }
+  .two b { font-weight: 700; }
+  .hire { font-size: 15px; margin: 6px 0 0; }
+  .hire ul { margin: 4px 0 0; padding-left: 18px; font-size: 14px; }
+  .warn-box { border-left: 4px solid var(--bad); background: var(--bad-bg); padding: 6px 10px; border-radius: 8px; font-size: 14px; margin: 8px 0 0; }
 </style>
 <!-- lodelock:head: a host site such as jointlc.org replaces this line with its fonts and theme.css -->
 </head>
@@ -86,13 +96,29 @@
     <div class="actions">
       <a class="btn ghost" href="./">Change my answers</a>
     </div>
-    <label class="filter"><input type="checkbox" id="hideLight"> Hide companies with light evidence (press, founder posts or inferred only)</label>
+    <div class="bar" id="bar">
+      <p class="banner" id="noProfile" hidden><a href="profile.html">Add a profile</a> to see hiring fit: which open roles fit you, and how much each company hired for work like yours this year.</p>
+      <p class="small muted" id="offline" hidden>Hiring data is offline. The ranking below uses governance only.</p>
+      <div class="row" id="hireControls" hidden>
+        <label>Search length <select id="months"><option value="1">1 month</option><option value="3">3 months</option><option value="6">6 months</option><option value="12">12 months</option></select></label>
+        <label>Sort by <select id="sort"><option value="governance">Governance</option><option value="hiring">Hiring fit</option></select></label>
+      </div>
+      <p class="banner" id="shortBanner" hidden></p>
+      <div class="row">
+        <label class="filter"><input type="checkbox" id="hideLight"> Hide light evidence</label>
+        <label class="filter"><input type="checkbox" id="hideUnrev"> Hide unreviewed</label>
+        <span id="hireFilters" hidden>
+          <label class="filter" style="display:inline-flex"><input type="checkbox" id="openOnly"> Open roles that fit only</label>
+          <label class="filter" style="display:inline-flex"><input type="checkbox" id="remoteOnly"> Remote roles only</label>
+        </span>
+      </div>
+    </div>
     <ol class="list" id="ranked"></ol>
     <div id="outBox" hidden>
       <h2>Ruled out by your dealbreakers</h2>
       <ol class="list" id="ruledOut"></ol>
     </div>
-    <p class="muted small" style="margin-top:28px">The registry is public and every claim cites its source. "Claimed" evidence counts half, because only secondary sources back it. "Light evidence" means no filing and none of the company's own words: press, founder posts or inferences only, so each signal counts at most a third to a half. Found an error? Open an issue at <a href="https://github.com/Mark-lichman/lodelock">github.com/Mark-lichman/lodelock</a>.</p>
+    <p class="muted small" style="margin-top:28px">Governance and hiring fit are two scores. There is no blended score. Hiring fit counts open roles that fit your profile and roles like yours seen in the last 12 months. The registry is public and every claim cites its source. "Claimed" evidence counts half, because only secondary sources back it. "Light evidence" means no filing and none of the company's own words: press, founder posts or inferences only, so each signal counts at most a third to a half. Found an error? Open an issue at <a href="https://github.com/Mark-lichman/lodelock">github.com/Mark-lichman/lodelock</a>.</p>
   </section>
 
   <p class="err" id="loadErr" hidden></p>
@@ -102,28 +128,58 @@
 import { matchAll, highlights, FIT_LABELS, DEALBREAKER_LABELS } from "./match.js";
 import { DEPTH_LABELS } from "./evidence.js";
 import { sourceList } from "./company.js";
+import { companyHiring, hiringLine, searchFactor, searchDefaults, loweredCount, workLikeYours, workLikeYoursText, yearAgo } from "./fit.js";
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const safeUrl = (u) => (/^https?:\/\//i.test(String(u ?? "")) ? String(u) : null);
 const WEIGHT = ["ignored", "noted", "matters", "matters a lot"];
 const parse = (s) => { try { return JSON.parse(s); } catch { return null; } };
 const isMission = (m) => m && m.format === "lodelock-mission/1" && m.weights;
+const isProfile = (p) => p && p.format === "lodelock-profile/1" && p.want;
+const load = (key) => { try { return parse(localStorage.getItem(key)); } catch { return null; } };
+const save = (key, v) => { try { localStorage.setItem(key, typeof v === "string" ? v : JSON.stringify(v)); } catch {} };
 
 let registry = null;
+let profile = null;
+// hiring: { open: Map(company id -> roles), history: Map(company id -> rows) }, or null when the database is offline.
+let hiring = null;
+
+async function getJson(url) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(r.status);
+  return r.json();
+}
+const group = (rows) => rows.reduce((m, r) => m.set(r.company_id, [...(m.get(r.company_id) ?? []), r]), new Map());
 
 async function start() {
-  try {
-    const r = await fetch("./registry.json");
-    if (!r.ok) throw new Error(r.status);
-    registry = await r.json();
-  } catch {
+  try { registry = await getJson("./registry.json"); } catch {
     $("loadErr").textContent = "Could not load the company registry. Reload the page to try again.";
     $("loadErr").hidden = false;
     return;
   }
-  let mission = null;
-  try { mission = parse(localStorage.getItem("lodelock_mission")); } catch {}
+  profile = load("lodelock_profile");
+  if (!isProfile(profile)) profile = null;
+  if (profile) {
+    try {
+      const [open, hist] = await Promise.all([
+        getJson("/api/lodelock/v1/roles?open=1&limit=5000"),
+        getJson(`/api/lodelock/v1/roles/history?since=${yearAgo()}`),
+      ]);
+      hiring = { open: group(open.roles ?? []), history: group(hist.history ?? []) };
+    } catch { hiring = null; }
+    const months = profile.search?.months ?? 6;
+    $("months").value = String(months);
+    applyDefaults(months);
+  }
+  const mission = load("lodelock_mission");
   if (isMission(mission)) render(mission); else $("nomission").hidden = false;
+}
+
+function applyDefaults(months) {
+  const d = searchDefaults(months);
+  $("sort").value = hiring ? d.sort : "governance";
+  $("openOnly").checked = !!hiring && d.openOnly;
 }
 
 $("openFile").onclick = () => $("fileInput").click();
@@ -132,7 +188,7 @@ $("fileInput").onchange = async (e) => {
   if (!file) return;
   const m = parse(await file.text());
   if (!isMission(m)) { $("fileErr").textContent = "That file is not a Lodelock mission file."; $("fileErr").hidden = false; return; }
-  try { localStorage.setItem("lodelock_mission", JSON.stringify(m)); } catch {}
+  save("lodelock_mission", m);
   $("nomission").hidden = true;
   render(m);
 };
@@ -150,14 +206,27 @@ function rowHtml(r) {
   </div>`;
 }
 
+const signed = (n) => `${n > 0 ? "+" : ""}${n}`;
+
+function hireHtml(m) {
+  if (!m.hiring) return "";
+  const h = m.hiring;
+  const top = [...h.fits, ...h.near].slice(0, 3);
+  return `<div class="hire"><b>Hiring fit:</b> ${esc(hiringLine(h))}
+    ${top.length ? `<ul>${top.map((r) => `<li>${safeUrl(r.url) ? `<a href="${esc(r.url)}" rel="noopener" target="_blank">${esc(r.title)}</a>` : esc(r.title)}${r.location ? ` <span class="status">${esc(r.location)}</span>` : ""}${r.fit.state === "near" ? ` <span class="status">(close to your titles)</span>` : ""}</li>`).join("")}</ul>` : ""}</div>`;
+}
+
 function card(m, i, out) {
   const { good, bad } = highlights(m);
   const lines = out
     ? m.dealbreakers.map((d) => `<li class="x">${esc(DEALBREAKER_LABELS[d.id])}: ${esc(d.reason)}</li>`).join("")
     : good.map((r) => `<li class="g">${esc(r.reason)}</li>`).join("") + bad.map((r) => `<li class="b">${esc(r.reason)}</li>`).join("");
+  const full = m.fullScore !== m.score ? ` <span class="status">(${signed(m.fullScore)} at full weights)</span>` : "";
   return `<li class="co">
-    <div class="co-head"><span class="rank">${out ? "" : i + 1}</span><p class="co-name">${esc(m.name)}</p><span class="score" title="Fit score, -100 to 100">${m.score > 0 ? "+" : ""}${m.score}</span></div>
+    <div class="co-head"><span class="rank">${out ? "" : i + 1}</span><p class="co-name">${esc(m.name)}</p><span class="score" title="Governance score, -100 to 100">${signed(m.score)}</span></div>
     <p class="meta">${esc(m.country)} · <span class="depth d-${m.depth}">${DEPTH_LABELS[m.depth]}</span>${m.review === "unreviewed" ? ` <span class="unrev">Unreviewed</span>` : ""} · evidence for ${m.evidence} of ${m.rows.length} signals · reviewed ${esc(m.last_reviewed)}${m.in_incorruptible ? " · named in <i>Incorruptible</i>" : ""}</p>
+    ${hiring ? `<p class="two"><span><b>Governance</b> ${signed(m.score)}${full}</span></p>${hireHtml(m)}` : full ? `<p class="two">${full}</p>` : ""}
+    ${m.warn ? `<p class="warn-box">${esc(m.warn)} It does not change the score.</p>` : ""}
     ${lines ? `<ul class="hl">${lines}</ul>` : ""}
     <details><summary>See the evidence</summary>${m.rows.map(rowHtml).join("")}</details>
     <p style="margin:12px 0 0"><a href="company.html?id=${encodeURIComponent(m.id)}">Open the company page</a>${out ? "" : ` · <a href="plan.html?company=${encodeURIComponent(m.id)}">Make a 90-day plan</a>`}</p>
@@ -165,17 +234,53 @@ function card(m, i, out) {
 }
 
 const LIGHT = ["light", "none"];
+const BOXES = { hideLight: "lodelock_hide_light", hideUnrev: "lodelock_hide_unreviewed", remoteOnly: "lodelock_remote_only" };
 let current = null;
-$("hideLight").onchange = () => { try { localStorage.setItem("lodelock_hide_light", $("hideLight").checked ? "1" : ""); } catch {} if (current) render(current); };
-try { $("hideLight").checked = localStorage.getItem("lodelock_hide_light") === "1"; } catch {}
+for (const [id, key] of Object.entries(BOXES)) {
+  $(id).checked = load(key) === 1;
+  $(id).onchange = () => { save(key, $(id).checked ? "1" : "0"); if (current) render(current); };
+}
+$("openOnly").onchange = () => current && render(current);
+$("sort").onchange = () => current && render(current);
+$("months").onchange = () => {
+  const months = Number($("months").value);
+  if (profile) { profile.search = { ...profile.search, months }; save("lodelock_profile", profile); }
+  applyDefaults(months);
+  if (current) render(current);
+};
+
+const remoteable = (r) => r.remote === true || /\bremote\b/i.test(r.location ?? "");
 
 function render(mission) {
   current = mission;
-  const all = matchAll(mission, registry);
-  const keep = (m) => !($("hideLight").checked && LIGHT.includes(m.depth));
+  const months = profile ? Number($("months").value) : 6;
+  const all = matchAll(mission, registry, new Date(), { factor: profile ? searchFactor(months) : 1 });
+  for (const m of [...all.ranked, ...all.ruledOut]) {
+    const company = registry.companies.find((c) => c.id === m.id);
+    if (profile) m.warn = workLikeYoursText(workLikeYours(company, profile));
+    if (hiring) m.hiring = companyHiring(hiring.open.get(m.id) ?? [], hiring.history.get(m.id) ?? [], profile);
+  }
+  const keep = (m) => {
+    if ($("hideLight").checked && LIGHT.includes(m.depth)) return false;
+    if ($("hideUnrev").checked && m.review === "unreviewed") return false;
+    if (m.hiring && $("openOnly").checked && !(m.hiring.fits.length + m.hiring.near.length)) return false;
+    if (m.hiring && $("remoteOnly").checked && ![...m.hiring.fits, ...m.hiring.near].some(remoteable)) return false;
+    return true;
+  };
   const ranked = all.ranked.filter(keep);
+  if (hiring && $("sort").value === "hiring") ranked.sort((a, b) => b.hiring.rank - a.hiring.rank || b.score - a.score || a.name.localeCompare(b.name));
   const ruledOut = all.ruledOut.filter(keep);
   const hidden = all.ranked.length + all.ruledOut.length - ranked.length - ruledOut.length;
+
+  $("noProfile").hidden = !!profile;
+  $("offline").hidden = !profile || !!hiring;
+  $("hireControls").hidden = !profile;
+  $("sort").disabled = !hiring;
+  $("hireFilters").hidden = !hiring;
+  const lowered = profile ? loweredCount(mission, months) : 0;
+  $("shortBanner").hidden = !lowered;
+  if (lowered) $("shortBanner").textContent = `Your ${months} month search counts ${lowered} mission signal${lowered === 1 ? "" : "s"} at ${searchFactor(months) === 0.5 ? "half" : "three-quarter"} weight. Signals you marked "matters a lot" and your dealbreakers keep full weight. Change the search length to see the full match.`;
+
   $("ranked").innerHTML = ranked.map((m, i) => card(m, i, false)).join("");
   $("ruledOut").innerHTML = ruledOut.map((m, i) => card(m, i, true)).join("");
   $("outBox").hidden = !ruledOut.length;

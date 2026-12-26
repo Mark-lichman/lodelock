@@ -248,6 +248,8 @@ Keyword check (a "Check my resume against this role" button on each open role):
 
 Done when: each card shows fitting open roles with live links and recent hiring, a test proves a closed role drops out, and a keyword check runs on an open role with no network call that carries the resume.
 
+Status: built and tested locally. See [fit.md](fit.md). On a local Worker, the company page read Duolingo's live Greenhouse board, listed 3 fitting roles for a test profile, and ran a keyword check on a live posting. The headline is the share of the posting's keywords found in the resume. The library's own score shows as a second line, because it takes points off for removed contact lines and missing resume sections.
+
 ### Phase 6: Attention strategy
 
 The 0.1 plan covers 90 days. This phase grows it into a long plan aimed at one person.

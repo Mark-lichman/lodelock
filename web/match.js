@@ -220,25 +220,33 @@ export function dealbreakersFor(company, rows, mission, today) {
   return hits;
 }
 
-export function matchCompany(company, mission, today = new Date()) {
-  const rows = rowsFor(company, mission, today);
+// The score from -100 to 100. factor scales mission weights of 1 and 2 (a short search). Weight 3 never drops.
+function scoreOf(rows, factor) {
   let points = 0, max = 0;
   for (const r of rows) {
     if (!r.weight) continue;
-    max += r.weight * FIT_POINTS.meets;
-    if (r.fit !== "none") points += r.weight * FIT_POINTS[r.fit] * r.confidence;
+    const w = r.weight >= 3 ? r.weight : r.weight * factor;
+    max += w * FIT_POINTS.meets;
+    if (r.fit !== "none") points += w * FIT_POINTS[r.fit] * r.confidence;
   }
-  const score = max ? Math.round((points / max) * 100) : 0;
+  return max ? Math.round((points / max) * 100) : 0;
+}
+
+// options.factor: the search length factor (see web/fit.js). With a factor below 1, fullScore keeps the score at full weights.
+export function matchCompany(company, mission, today = new Date(), { factor = 1 } = {}) {
+  const rows = rowsFor(company, mission, today);
+  const score = scoreOf(rows, factor);
+  const fullScore = factor < 1 ? scoreOf(rows, 1) : score;
   const evidence = rows.filter((r) => r.confidence > 0).length;
   const dealbreakers = dealbreakersFor(company, rows, mission, today);
   rows.sort((a, b) => b.weight - a.weight || FIT_POINTS[b.fit === "none" ? "neutral" : b.fit] - FIT_POINTS[a.fit === "none" ? "neutral" : a.fit]);
-  return { id: company.id, name: company.name, country: company.country, website: company.website ?? null, in_incorruptible: !!company.in_incorruptible, last_reviewed: company.last_reviewed, review: company.review ?? "reviewed", depth: company.depth ?? depthOf(company), score, evidence, rows, dealbreakers };
+  return { id: company.id, name: company.name, country: company.country, website: company.website ?? null, in_incorruptible: !!company.in_incorruptible, last_reviewed: company.last_reviewed, review: company.review ?? "reviewed", depth: company.depth ?? depthOf(company), score, fullScore, evidence, rows, dealbreakers };
 }
 
 // Ranked list and ruled-out list. Ties break on evidence, then name.
-export function matchAll(mission, registry, today = new Date()) {
+export function matchAll(mission, registry, today = new Date(), options = {}) {
   // A company with no evidence yet, such as a fresh intake, waits for enrichment and does not show.
-  const all = registry.companies.map((c) => matchCompany(c, mission, today)).filter((m) => m.depth !== "none");
+  const all = registry.companies.map((c) => matchCompany(c, mission, today, options)).filter((m) => m.depth !== "none");
   const order = (a, b) => b.score - a.score || b.evidence - a.evidence || a.name.localeCompare(b.name);
   return {
     ranked: all.filter((m) => !m.dealbreakers.length).sort(order),

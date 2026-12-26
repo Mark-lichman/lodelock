@@ -204,16 +204,29 @@ export async function getChange(db, seq) {
   return r && { ...r, before: pj(r.before) ?? null, after: pj(r.after) ?? null };
 }
 
-export async function listRoles(db, { company, fn, level, open, since } = {}) {
+// Roles, newest first. Each row carries checked_at: when the Worker last read its board's live list.
+export async function listRoles(db, { company, fn, level, open, since, limit = 1000 } = {}) {
   const where = [];
   const params = [];
+  if (company) { where.push("r.company_id = ?"); params.push(company); }
+  if (fn) { where.push("r.function = ?"); params.push(fn); }
+  if (level) { where.push("r.level = ?"); params.push(level); }
+  if (open) where.push("r.closed_at IS NULL");
+  if (since) { where.push("r.last_seen >= ?"); params.push(since); }
+  const sql = `SELECT r.*, b.checked_at FROM roles r
+    LEFT JOIN boards b ON b.company_id = r.company_id AND substr(r.id, 1, length(b.ats) + length(b.board) + 2) = b.ats || ':' || lower(b.board) || ':'
+    ${where.length ? "WHERE " + where.join(" AND ") : ""} ORDER BY r.first_seen DESC, r.id LIMIT ?`;
+  const cap = Math.max(1, Math.min(5000, limit));
+  return (await db.prepare(sql).bind(...params, cap).all()).results.map((r) => ({ ...r, remote: r.remote === null ? null : r.remote === 1 }));
+}
+
+// Roles seen since a date, counted by company, function and level. The fit page reads it as the hiring history.
+export async function roleHistory(db, { since, company } = {}) {
+  const where = ["last_seen >= ?"];
+  const params = [since];
   if (company) { where.push("company_id = ?"); params.push(company); }
-  if (fn) { where.push("function = ?"); params.push(fn); }
-  if (level) { where.push("level = ?"); params.push(level); }
-  if (open) where.push("closed_at IS NULL");
-  if (since) { where.push("last_seen >= ?"); params.push(since); }
-  const sql = `SELECT * FROM roles ${where.length ? "WHERE " + where.join(" AND ") : ""} ORDER BY first_seen DESC LIMIT 1000`;
-  return (await db.prepare(sql).bind(...params).all()).results.map((r) => ({ ...r, remote: r.remote === null ? null : r.remote === 1 }));
+  return (await db.prepare(`SELECT company_id, function, level, COUNT(*) AS n FROM roles WHERE ${where.join(" AND ")}
+    GROUP BY company_id, function, level ORDER BY company_id, function, level`).bind(...params).all()).results;
 }
 
 // Seed SQL for `wrangler d1 execute --file`: the statements, with values written inline.

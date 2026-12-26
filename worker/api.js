@@ -3,15 +3,18 @@
 // to its writer, for example {"9f86...": "maintainer:Mark-lichman", "2c26...": "fetcher:weekly"}.
 import validateCompany from "./db/validate-company.js";
 import { getCompany, getMeta, listCompanies, dumpAll, putCompany, setStale, listChanges, getChange, listRoles,
-  addCandidates, listCandidates, countSubmissions } from "./db/store.js";
+  addCandidates, listCandidates, countSubmissions, roleHistory } from "./db/store.js";
 import { enrich, signalsFrom } from "./enrich.js";
 import { handleIntake } from "./intake.js";
+import { checkBoards, getPosting } from "./roles.js";
 import { SIGNALS } from "../web/mission.js";
 
 export const API_PREFIX = "/api/lodelock/v1/";
 const MAX_BODY = 256_000;
 const MAX_INTAKE = 2_000_000;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
+const dateParam = (v) => (v && DATE.test(v) ? v : null);
+const yearBefore = (d) => { const x = new Date(d); x.setUTCFullYear(x.getUTCFullYear() - 1); return x.toISOString().slice(0, 10); };
 
 const send = (data, status = 200, extra = {}) => new Response(JSON.stringify(data), {
   status,
@@ -108,10 +111,30 @@ export async function handleApi(req, env, deps = {}) {
     }
     if (parts[0] === "companies" && parts[2] === "roles" && parts.length === 3) {
       if (!(await getCompany(db, parts[1]))) return read({ error: "No such company." }, 404);
-      return read({ roles: await listRoles(db, { company: parts[1], open: q.get("open") === "1", since: q.get("since") }) });
+      // live=1: read the company's boards first, so a role the board dropped does not show as open.
+      // A board read within the last hour is not read again.
+      let checked = [];
+      if (q.get("live") === "1" && deps.fetch) checked = await checkBoards(db, { company: parts[1], fetchFn: deps.fetch, limit: 5 });
+      const open = q.get("open") === "1";
+      return read({
+        roles: await listRoles(db, { company: parts[1], open, since: dateParam(q.get("since")) }),
+        history: await roleHistory(db, { company: parts[1], since: dateParam(q.get("since")) ?? yearBefore(new Date()) }),
+        checked,
+      });
     }
     if (parts[0] === "roles" && parts.length === 1) {
-      return read({ roles: await listRoles(db, { fn: q.get("function"), level: q.get("level"), open: q.get("open") === "1", since: q.get("since") }) });
+      const limit = Number.parseInt(q.get("limit") || "1000", 10) || 1000;
+      return read({ roles: await listRoles(db, { fn: q.get("function"), level: q.get("level"), open: q.get("open") === "1", since: dateParam(q.get("since")), limit }) });
+    }
+    // GET /roles/history?since=YYYY-MM-DD: counts by company, function and level. Defaults to the last 12 months.
+    if (parts[0] === "roles" && parts[1] === "history" && parts.length === 2) {
+      return read({ history: await roleHistory(db, { since: dateParam(q.get("since")) ?? yearBefore(new Date()) }) });
+    }
+    // GET /roles/<id>/posting: the posting text from the company's job board, for the keyword check in the browser.
+    if (parts[0] === "roles" && parts[2] === "posting" && parts.length === 3) {
+      if (!deps.fetch) return read({ error: "Postings are not set up on this server." }, 503);
+      const { status, data } = await getPosting(db, parts[1], { fetchFn: deps.fetch });
+      return send(data, status, { "Access-Control-Allow-Origin": "*", "Cache-Control": status === 200 ? "public, max-age=3600" : "no-store" });
     }
     if (parts[0] === "changes" && parts.length === 1) {
       const after = Math.max(0, Number.parseInt(q.get("after") || "0", 10) || 0);

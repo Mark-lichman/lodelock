@@ -68,6 +68,20 @@
   summary:focus-visible, .btn:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
   .err { color: var(--warn); }
   a { color: var(--accent); }
+  h3 { font-size: 17px; margin: 18px 0 8px; }
+  .roles { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  .role { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; }
+  .role .btn { font-size: 14px; padding: 6px 14px; margin-top: 8px; }
+  .kw { margin-top: 10px; }
+  .chips { list-style: none; padding: 0; margin: 4px 0 10px; display: flex; flex-wrap: wrap; gap: 6px; font-size: 14px; }
+  .chips li { background: var(--part-bg); border-radius: 999px; padding: 2px 10px; }
+  .link { font: inherit; font-size: 13px; background: none; border: 0; padding: 0; color: var(--accent); text-decoration: underline; cursor: pointer; }
+  .warn-box { border-left: 4px solid var(--bad); background: var(--bad-bg); padding: 10px 12px; border-radius: 8px; font-size: 15px; }
+  .kw-resume textarea { width: 100%; font: 14px/1.4 var(--font); margin: 4px 0 12px; }
+  .hist { border-collapse: collapse; font-size: 14px; margin: 4px 0; }
+  .hist caption { text-align: left; margin-bottom: 4px; }
+  .hist th, .hist td { border: 1px solid var(--line); padding: 4px 10px; text-align: center; }
+  .hist th[scope=row] { text-align: left; }
 </style>
 <!-- lodelock:head: a host site such as jointlc.org replaces this line with its fonts and theme.css -->
 </head>
@@ -79,13 +93,19 @@
 </main>
 
 <script type="module">
-import { companyPage } from "./company.js";
+import { companyPage, keywordHtml } from "./company.js";
+import { keywordMatch } from "./keywords.js";
 
 const $ = (id) => document.getElementById(id);
 const parse = (s) => { try { return JSON.parse(s); } catch { return null; } };
 const isMission = (m) => m && m.format === "lodelock-mission/1" && m.weights;
+const isProfile = (p) => p && p.format === "lodelock-profile/1" && p.want;
+const load = (key) => { try { return parse(localStorage.getItem(key)); } catch { return null; } };
 
 function fail(text) { $("loadErr").textContent = text; $("loadErr").hidden = false; }
+
+let company, mission, profile, candidates = [], roles = null;
+const draw = () => { $("page").innerHTML = companyPage(company, mission, new Date(), candidates, { roles, profile }); $("page").hidden = false; };
 
 async function start() {
   const id = new URLSearchParams(location.search).get("id");
@@ -96,21 +116,65 @@ async function start() {
     if (!r.ok) throw new Error(r.status);
     registry = await r.json();
   } catch { return fail("Could not load the company registry. Reload the page to try again."); }
-  const company = registry.companies.find((c) => c.id === id);
+  company = registry.companies.find((c) => c.id === id);
   if (!company) return fail("That company is not in the registry.");
-  let mission = null;
-  try { mission = parse(localStorage.getItem("lodelock_mission")); } catch {}
+  mission = load("lodelock_mission");
   if (!isMission(mission)) mission = null;
+  profile = load("lodelock_profile");
+  if (!isProfile(profile)) profile = null;
   document.title = `Lodelock: ${company.name}`;
-  const draw = (candidates) => { $("page").innerHTML = companyPage(company, mission, new Date(), candidates); $("page").hidden = false; };
-  draw([]);
+  draw();
   $("page").querySelector("h1").focus({ preventScroll: true });
-  // Evidence waiting for review comes from the database API, where it runs. The page works without it.
-  try {
-    const r = await fetch(`/api/lodelock/v1/companies/${encodeURIComponent(id)}`);
-    if (r.ok) { const data = await r.json(); if (data.candidates?.length) draw(data.candidates); }
-  } catch {}
+  // Evidence waiting for review and the roles come from the database API, where it runs. The page works without it.
+  const api = `/api/lodelock/v1/companies/${encodeURIComponent(id)}`;
+  const [meta, live] = await Promise.all([
+    fetch(api).then((r) => (r.ok ? r.json() : null)).catch(() => null),
+    fetch(`${api}/roles?open=1&live=1`).then((r) => (r.ok ? r.json() : null)).catch(() => null),
+  ]);
+  candidates = meta?.candidates ?? [];
+  roles = live ?? { offline: true };
+  draw();
 }
+
+// The keyword check: fetch the posting text (only the role id is sent), then score it in this browser.
+const postings = new Map();
+$("page").addEventListener("click", async (e) => {
+  const btn = e.target.closest(".kw-btn");
+  if (btn) {
+    const out = btn.closest(".role").querySelector(".kw-out");
+    const resume = profile?.resume_text || $("kwResume")?.value || "";
+    if (!resume.trim()) {
+      document.querySelector(".kw-resume").hidden = false;
+      out.innerHTML = `<p class="small">Your profile keeps no resume text. Paste it in the box above the roles, then press the button again.</p>`;
+      $("kwResume").focus();
+      return;
+    }
+    out.innerHTML = `<p class="small muted">Reading the posting from the job board.</p>`;
+    const roleId = btn.dataset.role;
+    let posting = postings.get(roleId);
+    if (!posting) {
+      try {
+        const r = await fetch(`/api/lodelock/v1/roles/${encodeURIComponent(roleId)}/posting`);
+        posting = await r.json();
+        if (!r.ok) { out.innerHTML = `<p class="small err">${(posting.error || "Could not read the posting.").replace(/[<&]/g, "")}</p>`; return; }
+        postings.set(roleId, posting);
+      } catch { out.innerHTML = `<p class="small err">Could not reach the job board. Try again later.</p>`; return; }
+    }
+    out.innerHTML = keywordHtml(keywordMatch(resume, posting.text));
+    return;
+  }
+  const add = e.target.closest(".add-skill");
+  if (add && profile) {
+    const name = add.dataset.skill.slice(0, 60);
+    if (!profile.skills.some((s) => s.name.toLowerCase() === name.toLowerCase()) && profile.skills.length < 60) {
+      profile.skills.push({ name, level: "working" });
+      try { localStorage.setItem("lodelock_profile", JSON.stringify(profile)); } catch {}
+    }
+    add.replaceWith(Object.assign(document.createElement("span"), { className: "small muted", textContent: "added to your skills" }));
+  } else if (add) {
+    add.replaceWith(Object.assign(document.createElement("span"), { className: "small muted", textContent: "make a profile first" }));
+  }
+});
 
 start();
 </script>
