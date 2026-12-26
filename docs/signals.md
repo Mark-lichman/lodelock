@@ -1,6 +1,6 @@
 # Signal guide
 
-A signal is one public fact about how a company protects its mission. Each company file in `registry/` holds up to twelve signals. The schema in `schema/company.schema.json` enforces the names and the evidence rules.
+A signal is one public fact about how a company protects its mission. Each company file in `registry/` holds up to fourteen signals. The schema in `schema/company.schema.json` enforces the names and the evidence rules.
 
 The names follow Eric Ries's book *Incorruptible* where the book names an idea. Our book terms come from reviews and summaries until a contributor checks them against the book itself.
 
@@ -11,7 +11,9 @@ Every signal has a status.
 | Status | Meaning | Evidence rule |
 |---|---|---|
 | `verified` | A contributor read a primary or company source that says this | At least one source of kind `primary` or `company` |
+| `verified` also accepts a `leader` source | | |
 | `claimed` | Only secondary sources say this, or nobody has read the source in full | At least one source |
+| `extracted` | The enrichment job found it on the company's own pages. No maintainer has read it yet | At least one source, with a quote found word for word on the page |
 | `unknown` | Someone looked and found nothing | A `searched` list of where they looked |
 
 A missing signal means nobody has looked yet. `unknown` is different: it records a search that found nothing.
@@ -20,11 +22,28 @@ A missing signal means nobody has looked yet. `unknown` is different: it records
 
 - `primary`: a filing, a charter, a court record or a regulator record.
 - `company`: the company's own words, such as its website, press releases or annual report.
+- `leader`: a founder or leader speaking for the company, such as an essay, a talk or a public post. Needs `speaker`, the name and role.
 - `secondary`: press, reviews, book summaries and databases.
+- `inferred`: a conclusion drawn from two or more other sources. Needs `derived_from`, their URLs, and no `url` of its own.
+
+The best source kind behind a signal caps how much it counts:
+
+| Kind | Most it counts |
+|---|---|
+| `primary`, `company` | 1 |
+| `secondary` | 0.5 |
+| `leader` | 0.35 |
+| `inferred` | 0.2 |
+
+The status sets a second cap: `verified` 1, `claimed` and `extracted` 0.5. The lower cap wins.
+
+A company's evidence depth comes from its best source: `full` with any `primary` source, `partial` with a `company` source, `light` with only other kinds, `none` with no sources.
+
+A company file can set `review: unreviewed` when no maintainer has checked it. The match page labels it.
 
 Quote the exact words that support the claim in `quote` when you can.
 
-## The twelve signals
+## The fourteen signals
 
 | Key | Question it answers | Book term | Typical primary source |
 |---|---|---|---|
@@ -40,6 +59,8 @@ Quote the exact words that support the claim in `quote` when you can.
 | `capital_allocation` | Does the company favor buybacks or investment? What does executive pay reward? | | Proxy statement (DEF 14A), 10-K |
 | `customer_outcomes` | How do customers fare, per regulators and ratings? | | Regulator actions, quality ratings |
 | `director_oath` | Do directors take a public oath to the mission? | Director's oath | Company governance page |
+| `founder_mission` | What do the founders say the company exists to do? | | Founder essays, founding letters, talks |
+| `automation_stance` | Does the company use AI to make work easier, or to replace people? | | CEO memos, product pages, careers pages, press |
 
 ## Writing a value
 
@@ -62,6 +83,16 @@ Quote the exact words that support the claim in `quote` when you can.
 | `capital_allocation` | `reinvest`, `balanced`, `returns` |
 | `customer_outcomes` | `none_found`, `recall`, `warning`, `penalty` |
 | `director_oath` | `present`, `none` |
+| `founder_mission` | Protection, scored: `states_purpose`, `long_term_intent`, `people_commitment`, `customer_funded`, `exit_focus`. Completeness, shown only: `founder_values`, `values_trace`, `world_mission`, `bold_goal`, `growth_culture` |
+
+`automation_stance` has no top-level tags. It has two places, each with `tags` and optional `helps` and `replaces` role lists:
+
+- `product`, what the product does to its customers' workers: `augments_workers`, `human_in_loop`, `replaces_roles`, `sells_headcount_cuts`, `no_worker_impact`.
+- `inside`, what the company does with its own staff: `retrains_staff`, `ai_hiring_freeze`, `ai_layoffs`, `replaces_contractors`, `ai_first_policy`.
+
+Roles: `customer_support`, `sales_development`, `recruiting`, `data_entry`, `bookkeeping`, `writing`, `translation`, `design`, `software_engineering`, `qa_testing`, `paralegal`, `clinical_documentation`, `call_center`, `driving`, `warehouse`, `other`.
+
+A later statement that softens a policy goes in `counter`, with its own `summary` and `sources`. It shows next to the policy and does not change the score. `registry/duolingo.yaml` is the worked example.
 
 `layoffs` has no tags. The match reads its events. If a layoff happened at a related entity that the file does not describe, such as a parent foundation, set `entity` on the event. The match then shows the event but does not score it.
 

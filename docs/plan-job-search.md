@@ -202,6 +202,8 @@ Company page (`web/company.html` and `web/company.js`):
 
 Done when: a small company with no filings shows a light score with a founder mission and each point links to its quote. The company page shows layoff history first, and Duolingo shows "replaces people" inside the company with its sources.
 
+Status: built and tested locally. Enrichment runs by hand through `POST /v1/companies/<id>/enrich` until Phase 3 adds the queue. The Duolingo file uses press reports, so it stays `claimed` until a maintainer reads the archived memo.
+
 ### Phase 3: Scout intake
 
 - Intake API and its checks: board answers, website resolves, no duplicate, rate limit.

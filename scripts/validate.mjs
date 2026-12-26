@@ -36,11 +36,11 @@ export function checkRules(company, fileId, today = new Date()) {
     }
   });
 
-  // verified needs a source a contributor can read first-hand: primary or company.
+  // verified needs a source a contributor can read first-hand: primary, company or leader.
   const signals = company.signals ?? {};
   for (const [name, signal] of Object.entries(signals)) {
     if (signal.status === "verified" && Array.isArray(signal.sources) && !hasFirstHand(signal.sources)) {
-      errors.push(`signals.${name} is verified but cites no primary or company source`);
+      errors.push(`signals.${name} is verified but cites no primary, company or leader source`);
     }
   }
   for (const [i, event] of (signals.layoffs?.events ?? []).entries()) {
@@ -56,7 +56,7 @@ export function checkRules(company, fileId, today = new Date()) {
 }
 
 function hasFirstHand(sources) {
-  return sources.some((s) => s.kind === "primary" || s.kind === "company");
+  return sources.some((s) => s.kind === "primary" || s.kind === "company" || s.kind === "leader");
 }
 
 function walk(node, path, visit) {

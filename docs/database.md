@@ -25,7 +25,7 @@ Every route is `GET`, needs no key, sends `Access-Control-Allow-Origin: *`, and 
 | Route | Returns |
 |---|---|
 | `/api/lodelock/v1/companies?depth=&review=&signal=&tag=` | Each company with its signals' status, value, tags and stale date |
-| `/api/lodelock/v1/companies/<id>` | `review`, `depth` and the full `company` record |
+| `/api/lodelock/v1/companies/<id>` | `review`, `depth`, the full `company` record, and `candidates`: evidence waiting for review |
 | `/api/lodelock/v1/companies/<id>/roles?open=1&since=` | Roles for one company (empty until Phase 3) |
 | `/api/lodelock/v1/roles?function=&level=&open=1&since=` | Roles across companies |
 | `/api/lodelock/v1/changes?after=<seq>` | The change log, 500 rows a page |
@@ -40,6 +40,12 @@ Writes need `Authorization: Bearer <key>`.
 |---|---|---|
 | `PUT /api/lodelock/v1/companies/<id>` | Maintainer | `{ "company": <record>, "reason": "<issue link>" }` |
 | `PATCH /api/lodelock/v1/companies/<id>/signals/<key>` | Maintainer or fetcher | `{ "stale_since": "YYYY-MM-DD" or null, "reason": "..." }` |
+| `POST /api/lodelock/v1/companies/<id>/enrich` | Maintainer or enrich | `{}` |
+| `POST /api/lodelock/v1/evidence` | None. 5 a minute per IP, 20 waiting per company | `{ "company": "<id>", "signal": "<key>", "url": "https://...", "quote": "exact words", "note": "optional" }` |
+
+**Submissions.** `POST /evidence` stores the link and quote as an `extracted` row with an id that starts `sub:`. A link on the company's own site counts as `company`, any other as `secondary`. It never changes the record or the score. It shows on the company page under "Waiting for review".
+
+**Enrichment.** `POST /enrich` reads the company's home, about, mission, values, careers and blog pages, on its own host only, following `robots.txt`, with the User-Agent `lodelock-enrich`. It sends the page text to Claude (`claude-opus-5-5`, structured output) and asks for founder mission and automation stance quotes. A quote survives only if it is on its page word for word. For a signal the record lacks, the job adds it as `extracted`. For a signal the record has, the quotes wait as `cand:` rows for a maintainer. One run is one Claude call, about 10,000 tokens in and 1,500 out. The route needs `ANTHROPIC_API_KEY`. Phase 3 adds the queue that runs it for new companies.
 
 The Worker checks each record against the schema before it writes. A record write keeps evidence rows that a machine found and nobody reviewed yet.
 

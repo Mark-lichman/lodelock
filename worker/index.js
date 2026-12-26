@@ -9,7 +9,7 @@ const json = (data, status = 200) => new Response(JSON.stringify(data), { status
 
 export async function handle(req, env) {
   const url = new URL(req.url);
-  const api = await handleApi(req, env);
+  const api = await handleApi(req, env, { client: () => new Anthropic({ apiKey: env.ANTHROPIC_API_KEY }), fetch: (u, o) => fetch(u, o) });
   if (api) return api;
   if (url.pathname !== "/api/lodelock/strategy") return null;
   if (req.method !== "POST") return json({ error: "Use POST." }, 405);

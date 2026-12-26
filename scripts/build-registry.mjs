@@ -5,11 +5,22 @@ import { readFileSync, readdirSync, writeFileSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parse } from "yaml";
+import { depthOf } from "../web/evidence.js";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const out = join(root, "web", "registry.json");
 
-const pickSource = (s) => ({ url: s.url, title: s.title, publisher: s.publisher, kind: s.kind, ...(s.published ? { published: s.published } : {}), ...(s.quote ? { quote: s.quote } : {}) });
+const pickSource = (s) => ({
+  ...(s.url ? { url: s.url } : {}),
+  title: s.title,
+  publisher: s.publisher,
+  kind: s.kind,
+  ...(s.published ? { published: s.published } : {}),
+  ...(s.quote ? { quote: s.quote } : {}),
+  ...(s.speaker ? { speaker: s.speaker } : {}),
+  ...(s.derived_from ? { derived_from: s.derived_from } : {}),
+});
+const pickPlace = (p) => ({ tags: p.tags ?? [], ...(p.helps ? { helps: p.helps } : {}), ...(p.replaces ? { replaces: p.replaces } : {}) });
 
 export function loadDocs(dir = join(root, "registry")) {
   return readdirSync(dir).filter((f) => f.endsWith(".yaml")).sort().map((f) => parse(readFileSync(join(dir, f), "utf8")));
@@ -28,8 +39,13 @@ export function buildRegistry(docs = loadDocs()) {
         ...(s.summary ? { summary: s.summary } : {}),
         sources: (s.sources ?? []).map(pickSource),
         ...(s.events ? { events: s.events.map((e) => ({ ...e, sources: e.sources.map(pickSource) })) } : {}),
+        ...(s.product ? { product: pickPlace(s.product) } : {}),
+        ...(s.inside ? { inside: pickPlace(s.inside) } : {}),
+        ...(s.searched?.length ? { searched: s.searched } : {}),
+        ...(s.counter ? { counter: { summary: s.counter.summary, sources: (s.counter.sources ?? []).map(pickSource) } } : {}),
       };
     }
+    const record = { ...c, signals };
     return {
       id: c.id,
       name: c.name,
@@ -38,6 +54,8 @@ export function buildRegistry(docs = loadDocs()) {
       ...(c.mission_statement ? { mission: c.mission_statement.text } : {}),
       in_incorruptible: c.in_incorruptible?.named === true,
       last_reviewed: c.last_reviewed,
+      ...(c.review === "unreviewed" ? { review: "unreviewed" } : {}),
+      depth: depthOf(record),
       signals,
     };
   });

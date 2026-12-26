@@ -12,7 +12,7 @@ Lodelock reads `tlc_sit` but never writes to it. Nothing leaves the browser. The
 
 ## The ten questions
 
-Each answer sets weights for the twelve registry signals in `docs/signals.md`. A weight is 0 (ignore), 1 (note), 2 (matters) or 3 (matters a lot). A signal no question touches keeps weight 1. Some answers also set a stance, which says which way a signal should point.
+Each answer sets weights for the fourteen registry signals in `docs/signals.md`. A weight is 0 (ignore), 1 (note), 2 (matters) or 3 (matters a lot). A signal no question touches keeps weight 1. Some answers also set a stance, which says which way a signal should point.
 
 | Question | Signals it sets |
 |---|---|
@@ -25,6 +25,8 @@ Each answer sets weights for the twelve registry signals in `docs/signals.md`. A
 | Should the company earn money only when its customers do well? | `mission_drive` |
 | When the company makes a profit, what should it do with it? | `capital_allocation` |
 | How much does the company's record with customers and regulators matter? | `customer_outcomes` |
+| How much do you trust a founder's own words? | `founder_mission` |
+| How do you feel about a company that replaces people's jobs with AI? | `automation_stance` (stance: avoid, accept with a person in charge, no view) |
 | Rule a company out if it... | `dealbreakers` |
 
 If an owner type is on both lists, the trust list wins.
@@ -47,7 +49,7 @@ If an owner type is on both lists, the trust list wins.
 }
 ```
 
-The example is shortened. A real file lists all twelve weights.
+The example is shortened. A real file lists all fourteen weights. A file made before 0.2 has twelve, and the two new signals default to weight 1.
 
 ## Try it locally
 

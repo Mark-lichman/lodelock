@@ -43,7 +43,7 @@
     "weights": {
       "type": "object",
       "additionalProperties": false,
-      "description": "0 ignore, 1 note, 2 matters, 3 matters a lot. One entry per registry signal.",
+      "description": "0 ignore, 1 note, 2 matters, 3 matters a lot. One entry per registry signal. founder_mission and automation_stance are optional, because mission files made before 0.2 lack them.",
       "required": ["legal_purpose", "b_corp", "ownership", "mission_guardian", "founder_control", "governance_fortress", "mission_drive", "market_pressure", "layoffs", "capital_allocation", "customer_outcomes", "director_oath"],
       "properties": {
         "legal_purpose": { "$ref": "#/$defs/weight" },
@@ -57,7 +57,9 @@
         "layoffs": { "$ref": "#/$defs/weight" },
         "capital_allocation": { "$ref": "#/$defs/weight" },
         "customer_outcomes": { "$ref": "#/$defs/weight" },
-        "director_oath": { "$ref": "#/$defs/weight" }
+        "director_oath": { "$ref": "#/$defs/weight" },
+        "founder_mission": { "$ref": "#/$defs/weight" },
+        "automation_stance": { "$ref": "#/$defs/weight" }
       }
     },
     "stances": {

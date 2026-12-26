@@ -5,48 +5,35 @@
 // A company record keeps the 0.1 YAML shape (schema/company.schema.json). putCompany() splits it into
 // rows, and getCompany() joins the rows back into the same record.
 
+import { tierOf, depthOf } from "../../web/evidence.js";
+
+export { tierOf, depthOf };
+
 const TOP = ["id", "name", "legal_name", "country", "headquarters", "founded", "founders", "website",
-  "mission_statement", "in_incorruptible", "identifiers", "last_reviewed", "signals"];
+  "mission_statement", "in_incorruptible", "identifiers", "last_reviewed", "review", "signals"];
 const EXTRA = ["headquarters", "founded", "founders", "mission_statement", "in_incorruptible"];
-const SIGNAL = ["value", "tags", "status", "stale_since", "summary", "sources", "events", "searched", "open_questions"];
-const SOURCE = ["url", "title", "publisher", "published", "accessed", "kind", "quote"];
-const KIND_RANK = { primary: 4, company: 3, leader: 2, secondary: 1, inferred: 0 };
+const SIGNAL = ["value", "tags", "product", "inside", "status", "stale_since", "summary", "sources", "counter", "events", "searched", "open_questions"];
+// Signal fields with no column of their own. They live in signals.detail as JSON.
+const DETAIL = ["product", "inside", "counter"];
+const SOURCE = ["url", "title", "publisher", "speaker", "published", "accessed", "kind", "quote", "derived_from"];
 
 const js = (v) => (v === undefined || v === null ? null : JSON.stringify(v));
 const pj = (v) => (v === null || v === undefined ? undefined : JSON.parse(v));
 const nn = (v) => (v === undefined ? null : v);
 const ordered = (obj, keys) => Object.fromEntries(keys.filter((k) => obj[k] !== undefined && obj[k] !== null).map((k) => [k, obj[k]]));
 
-// Every source a signal rests on, including the sources of each layoff event.
-function allSources(signal) {
-  return [...(signal.sources ?? []), ...(signal.events ?? []).flatMap((e) => e.sources ?? [])];
-}
-
-// The best evidence kind behind one signal, or null if it has no sources.
-export function tierOf(signal) {
-  let best = null;
-  for (const s of allSources(signal)) if (best === null || KIND_RANK[s.kind] > KIND_RANK[best]) best = s.kind;
-  return best;
-}
-
-// Evidence depth for a whole company, by the rules in docs/design/database.md.
-export function depthOf(doc) {
-  const tiers = Object.values(doc.signals ?? {}).map(tierOf).filter(Boolean);
-  if (tiers.includes("primary")) return "full";
-  if (tiers.includes("company")) return "partial";
-  return tiers.length ? "light" : "none";
-}
-
 const evidenceStatus = (signalStatus) => (signalStatus === "verified" ? "verified" : signalStatus === "extracted" ? "extracted" : "claimed");
 
 // The statements that write one company record. Pure: it reads nothing, so it also builds seed SQL files.
-export function companyStatements(doc, { writer, at, reason = null, before = null, review = "reviewed" }) {
+// The record's own review field wins. A record without one is reviewed.
+export function companyStatements(doc, { writer, at, reason = null, before = null, review = doc.review ?? "reviewed" }) {
   const id = doc.id;
   const extra = ordered(doc, EXTRA);
   const out = [
     { sql: "DELETE FROM signals WHERE company_id = ?", params: [id] },
-    // Rows a machine found and nobody reviewed are not part of the record, so a record write keeps them.
-    { sql: "DELETE FROM evidence WHERE company_id = ? AND status != 'extracted'", params: [id] },
+    // Record rows have ids "<company>:<signal>:<n>". Other rows, such as submissions and enrichment
+    // candidates for a reviewed signal, are not part of the record, so a record write keeps them.
+    { sql: "DELETE FROM evidence WHERE company_id = ? AND substr(id, 1, ?) = ?", params: [id, id.length + 1, `${id}:`] },
     {
       sql: `INSERT INTO companies (id, name, legal_name, country, website, size_band, review, depth, identifiers, extra, last_reviewed, created_at, reviewed_at)
             VALUES (?, ?, ?, ?, ?, NULL, ?, ?, ?, ?, ?, ?, ?)
@@ -59,15 +46,16 @@ export function companyStatements(doc, { writer, at, reason = null, before = nul
   ];
   Object.entries(doc.signals ?? {}).forEach(([key, s], ord) => {
     out.push({
-      sql: `INSERT INTO signals (company_id, signal, ord, value, tags, status, tier, summary, stale_since, searched, open_questions, events)
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
-      params: [id, key, ord, nn(s.value), js(s.tags), s.status, tierOf(s), nn(s.summary), nn(s.stale_since), js(s.searched), js(s.open_questions), js(s.events)],
+      sql: `INSERT INTO signals (company_id, signal, ord, value, tags, status, tier, summary, stale_since, searched, open_questions, events, detail)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+      params: [id, key, ord, nn(s.value), js(s.tags), s.status, tierOf(s), nn(s.summary), nn(s.stale_since), js(s.searched), js(s.open_questions), js(s.events),
+        DETAIL.some((k) => s[k] !== undefined) ? JSON.stringify(ordered(s, DETAIL)) : null],
     });
     (s.sources ?? []).forEach((src, i) => {
       out.push({
-        sql: `INSERT INTO evidence (id, company_id, signal, ord, kind, url, title, publisher, published, accessed, quote, added_by, status)
-              VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
-        params: [`${id}:${key}:${i}`, id, key, i, src.kind, src.url, src.title, src.publisher, nn(src.published), src.accessed, nn(src.quote), writer, evidenceStatus(s.status)],
+        sql: `INSERT INTO evidence (id, company_id, signal, ord, kind, url, title, publisher, speaker, published, accessed, quote, derived_from, added_by, status)
+              VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+        params: [`${id}:${key}:${i}`, id, key, i, src.kind, nn(src.url), src.title, src.publisher, nn(src.speaker), nn(src.published), src.accessed, nn(src.quote), js(src.derived_from), writer, evidenceStatus(s.status)],
       });
     });
   });
@@ -85,7 +73,7 @@ export async function putCompany(db, doc, { writer, reason = null, at = new Date
   if (!writer) throw new Error("putCompany needs a writer");
   const before = await getCompany(db, doc.id);
   const meta = before ? await db.prepare("SELECT review FROM companies WHERE id = ?").bind(doc.id).first() : null;
-  await run(db, companyStatements(doc, { writer, at, reason, before, review: review ?? meta?.review ?? "reviewed" }));
+  await run(db, companyStatements(doc, { writer, at, reason, before, review: review ?? doc.review ?? meta?.review ?? "reviewed" }));
   return { created: !before };
 }
 
@@ -94,11 +82,13 @@ export async function getCompany(db, id, { includeHidden = false } = {}) {
   const c = await db.prepare("SELECT * FROM companies WHERE id = ?").bind(id).first();
   if (!c || (c.review === "hidden" && !includeHidden)) return null;
   const sigs = (await db.prepare("SELECT * FROM signals WHERE company_id = ? ORDER BY ord").bind(id).all()).results;
-  const ev = (await db.prepare("SELECT * FROM evidence WHERE company_id = ? AND status IN ('verified', 'claimed') ORDER BY signal, ord").bind(id).all()).results;
+  // Record rows only: rows added outside a record write (submissions, enrichment of a reviewed signal) are not in it.
+  const ev = (await db.prepare("SELECT * FROM evidence WHERE company_id = ? AND substr(id, 1, ?) = ? ORDER BY signal, ord").bind(id, id.length + 1, `${id}:`).all()).results;
   const signals = {};
   for (const s of sigs) {
-    const sources = ev.filter((e) => e.signal === s.signal).map((e) => ordered(e, SOURCE));
+    const sources = ev.filter((e) => e.signal === s.signal).map((e) => ordered({ ...e, derived_from: pj(e.derived_from) }, SOURCE));
     signals[s.signal] = ordered({
+      ...pj(s.detail),
       value: s.value ?? undefined, tags: pj(s.tags), status: s.status, stale_since: s.stale_since ?? undefined,
       summary: s.summary ?? undefined, sources: sources.length ? sources : undefined, events: pj(s.events),
       searched: pj(s.searched), open_questions: pj(s.open_questions),
@@ -106,8 +96,14 @@ export async function getCompany(db, id, { includeHidden = false } = {}) {
   }
   return ordered({
     id: c.id, name: c.name, legal_name: c.legal_name ?? undefined, country: c.country, website: c.website ?? undefined,
-    identifiers: pj(c.identifiers), last_reviewed: c.last_reviewed ?? undefined, ...pj(c.extra), signals,
+    identifiers: pj(c.identifiers), last_reviewed: c.last_reviewed ?? undefined, ...pj(c.extra),
+    review: c.review === "unreviewed" ? "unreviewed" : undefined, signals,
   }, TOP);
+}
+
+// The review state stored for one company: unreviewed, reviewed or hidden.
+export async function reviewOf(db, id) {
+  return (await db.prepare("SELECT review FROM companies WHERE id = ?").bind(id).first())?.review ?? null;
 }
 
 // Review state and depth for one company, for API responses.
@@ -156,6 +152,47 @@ export async function setStale(db, id, key, staleSince, { writer, reason = null,
   else delete next.signals[key].stale_since;
   await putCompany(db, next, { writer, reason, at });
   return { status: 200, changed: true };
+}
+
+// Evidence rows outside the record: enrichment candidates ("cand:") and public submissions ("sub:").
+// They wait for a maintainer, who copies a good one into the record and rejects the rest.
+// rows: [{ signal, kind, url, title, publisher, speaker, quote, tags, roles_touched }]
+export async function addCandidates(db, companyId, rows, { writer, prefix = "cand", at = new Date().toISOString(), reason = null } = {}) {
+  if (!writer) throw new Error("addCandidates needs a writer");
+  const accessed = at.slice(0, 10);
+  const stmts = [];
+  const ids = [];
+  for (const r of rows) {
+    const id = `${prefix}:${companyId}:${crypto.randomUUID()}`;
+    ids.push(id);
+    stmts.push({
+      sql: `INSERT INTO evidence (id, company_id, signal, ord, tags, kind, url, title, publisher, speaker, published, accessed, quote, derived_from, roles_touched, added_by, status)
+            VALUES (?, ?, ?, 0, ?, ?, ?, ?, ?, ?, NULL, ?, ?, NULL, ?, ?, 'extracted')`,
+      params: [id, companyId, r.signal, js(r.tags), r.kind, nn(r.url), nn(r.title), nn(r.publisher), nn(r.speaker), accessed, nn(r.quote), js(r.roles_touched), writer],
+    });
+  }
+  if (!stmts.length) return { ids };
+  stmts.push({
+    sql: "INSERT INTO changes (at, writer, table_name, row_key, before, after, reason) VALUES (?, ?, 'evidence', ?, NULL, ?, ?)",
+    params: [at, writer, companyId, JSON.stringify(rows.map((r, i) => ({ id: ids[i], ...r }))), reason],
+  });
+  await run(db, stmts);
+  return { ids };
+}
+
+// The candidate and submitted rows for one company that are not rejected, newest first.
+export async function listCandidates(db, companyId) {
+  const rows = (await db.prepare(`SELECT id, signal, tags, kind, url, title, publisher, speaker, accessed, quote, roles_touched, added_by, status
+      FROM evidence WHERE company_id = ? AND substr(id, 1, ?) != ? AND status != 'rejected' ORDER BY accessed DESC, id`)
+    .bind(companyId, companyId.length + 1, `${companyId}:`).all()).results;
+  return rows.map((r) => ordered({ ...r, tags: pj(r.tags), roles_touched: pj(r.roles_touched) },
+    ["id", "signal", "tags", "kind", "url", "title", "publisher", "speaker", "accessed", "quote", "roles_touched", "added_by", "status"]));
+}
+
+// How many open public submissions one company has. The submit route caps it.
+export async function countSubmissions(db, companyId) {
+  const r = await db.prepare("SELECT COUNT(*) AS n FROM evidence WHERE company_id = ? AND substr(id, 1, 4) = 'sub:' AND status = 'extracted'").bind(companyId).first();
+  return r?.n ?? 0;
 }
 
 export async function listChanges(db, after = 0, limit = 500) {
