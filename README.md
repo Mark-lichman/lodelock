@@ -16,8 +16,19 @@ The idea draws on Eric Ries's book *Incorruptible*. Lodelock also runs at jointl
 
 ## Use it
 
-- **Online:** [jointlc.org/lodelock/](https://jointlc.org/lodelock/), in The Learning Collective's look, with AI plan drafts.
+- **Online:** [jointlc.org/lodelock/](https://jointlc.org/lodelock/), for members of The Learning Collective (free, with an email).
 - **On your machine:** `npm ci`, then `npm run serve`, then open http://localhost:5190/. Add `?demo=sit` for a sample mission.
+- **Your own copy:** fork this repository. The code is MIT and the data is CC BY 4.0.
+
+### What is free
+
+| Step | Cost to you |
+|---|---|
+| Profile, mission, match, keyword check, tracker | Free, runs in your browser |
+| Registry and its free checks (B Corp, benefit corporation, state layoff notices) | Free |
+| AI steps: resume read, plan draft, company enrichment | Your own Claude key, or the maintainer's key at cost plus 50% (planned) |
+
+[docs/plan-open-access.md](docs/plan-open-access.md) explains the key options and the prices.
 
 Your resume, profile, mission and plans stay in your browser. Two optional AI steps send text to Claude: the resume read (without your name and contact lines) and the plan draft. Each asks first, and Lodelock stores none of it.
 
@@ -45,7 +56,7 @@ Open a "Correct a claim" issue. [docs/corrections.md](docs/corrections.md) expla
 
 ## Help out
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md). Issues labeled `good first issue` are small and come with a source to read.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [code of conduct](CODE_OF_CONDUCT.md). Report a security problem as [SECURITY.md](SECURITY.md) says. Issues labeled `good first issue` are small and come with a source to read.
 
 ## Licenses
 
