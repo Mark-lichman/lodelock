@@ -221,6 +221,49 @@
       "type": "string",
       "maxLength": 800,
       "description": "The person's own skills note from the plan page."
+    },
+    "notes": {
+      "type": "string",
+      "maxLength": 4000,
+      "description": "The person's own notes on this company, from the tracker."
+    },
+    "applied": {
+      "type": "array",
+      "maxItems": 100,
+      "description": "Roles applied to at this company. Exports to job scout state/applied.csv.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "date",
+          "title",
+          "status"
+        ],
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "url": {
+            "type": "string",
+            "maxLength": 2000
+          },
+          "status": {
+            "enum": [
+              "applied",
+              "interview",
+              "rejected",
+              "offer",
+              "skipped"
+            ]
+          }
+        }
+      }
     }
   }
 }

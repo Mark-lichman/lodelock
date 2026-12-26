@@ -274,6 +274,8 @@ Status: built and tested locally. See [strategy.md](strategy.md). On a local Wor
 
 Done when: a user records a touchpoint, sees the next one move, and imports the dates into a calendar.
 
+Status: built and tested locally. See [tracker.md](tracker.md). In a browser, a step marked done moved the next one up, "Push a week" moved the later steps, and a recorded application exported as `applied.csv`. Job scout's own ledger read that file and blocks the role by its job id. A calendar parser (the Python `icalendar` package) read all 8 events of a 12 month plan.
+
 ### Phase 8: Launch
 
 - Release v0.2.0 and update the pinned version on jointlc.org.

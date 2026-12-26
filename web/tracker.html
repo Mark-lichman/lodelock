@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lodelock: tracker</title>
+<meta name="description" content="Your touchpoints at each company: what is next, what is done, and a calendar file.">
+<style>
+  :root {
+    --bg: #f6f7f9; --surface: #ffffff; --ink: #16202e; --muted: #4f5b6b; --line: rgba(22, 32, 46, .14);
+    --accent: #2a4fb0; --on-accent: #ffffff; --warn: #8a4b00; --fit: #1f6b4a; --fit-bg: #e3f3ea; --bad: #9b2c1f; --bad-bg: #fbe9e5;
+    --radius: 14px; --font: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 var(--font); }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 28px; }
+  .brand { font-weight: 700; color: inherit; text-decoration: none; }
+  h1 { font-size: 28px; line-height: 1.25; margin: 0 0 12px; }
+  h1:focus { outline: none; }
+  h2 { font-size: 20px; margin: 0; }
+  h3 { font-size: 16px; margin: 14px 0 6px; }
+  p { margin: 0 0 10px; }
+  .muted { color: var(--muted); }
+  .small { font-size: 14px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; margin: 0 0 16px; }
+  .head { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .btn { font: inherit; font-size: 15px; font-weight: 600; border-radius: 999px; padding: 7px 14px; cursor: pointer; border: 1.5px solid var(--accent); background: var(--accent); color: var(--on-accent); text-decoration: none; display: inline-block; }
+  .btn.ghost { background: transparent; color: var(--accent); }
+  .btn:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+  .pill { font-size: 13px; font-weight: 600; border-radius: 999px; padding: 1px 10px; background: #eef1f8; }
+  .w-late { background: var(--bad-bg); color: var(--bad); }
+  .w-now { background: var(--fit-bg); color: var(--fit); }
+  .next { border-left: 4px solid var(--accent); padding: 4px 0 4px 12px; margin: 6px 0 10px; }
+  blockquote { margin: 6px 0; padding: 6px 10px; background: #f2f5fc; border-radius: 6px; font-size: 15px; }
+  ul.done { padding-left: 20px; margin: 4px 0 8px; font-size: 15px; }
+  input, textarea, select { font: inherit; font-size: 15px; padding: 6px 8px; border: 1.5px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); }
+  textarea { width: 100%; min-height: 60px; resize: vertical; }
+  .row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .row input[type=text], .row input[type=url] { flex: 1 1 180px; }
+  details { margin-top: 8px; }
+  summary { cursor: pointer; color: var(--accent); font-weight: 600; font-size: 15px; }
+  .err { color: var(--warn); }
+  a { color: var(--accent); }
+  table { border-collapse: collapse; font-size: 14px; margin: 4px 0; }
+  td, th { border: 1px solid var(--line); padding: 3px 8px; text-align: left; }
+</style>
+<!-- lodelock:head: a host site such as jointlc.org replaces this line with its fonts and theme.css -->
+</head>
+<body>
+<main>
+  <header><a class="brand" href="./">Lodelock</a><a class="small" href="match.html">All companies</a></header>
+  <h1 tabindex="-1">Your tracker</h1>
+  <p class="muted">One row per company you have a plan for. Everything stays in this browser. Download the tracker file to keep a copy or to move it to another browser.</p>
+  <div class="actions">
+    <button class="btn" type="button" id="icsAll">Add all to my calendar</button>
+    <button class="btn ghost" type="button" id="csv">Export applied list for job scout</button>
+    <button class="btn ghost" type="button" id="save">Download tracker file</button>
+    <button class="btn ghost" type="button" id="open">Import tracker file</button>
+    <input type="file" id="fileInput" accept="application/json,.json" hidden>
+  </div>
+  <p class="err" id="err" hidden></p>
+  <p id="empty" hidden>No plans yet. Open a company on the <a href="match.html">match page</a> and choose "Make a plan".</p>
+  <div id="rows"></div>
+  <p class="small muted">The calendar file has one all-day event per step still to do. Import it again after you push or finish a step: the events keep the same ids, so most calendars update them in place. The applied list uses job scout's <code>state/applied.csv</code> format, so job scout never sends those roles again.</p>
+</main>
+
+<script type="module">
+import { trackerRows, markDone, skip, undo, pushWeek, setNotes, addApplied, appliedCsv, toIcs, trackerFile, readTracker, APPLIED_STATUSES } from "./tracker.js";
+import { KIND_LABELS } from "./attention.js";
+
+const $ = (id) => document.getElementById(id);
+const parse = (s) => { try { return JSON.parse(s); } catch { return null; } };
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const safeUrl = (u) => (/^https?:\/\//i.test(String(u ?? "")) ? String(u) : null);
+let plans = {};
+try { plans = parse(localStorage.getItem("lodelock_plans")) || {}; } catch {}
+const persist = () => { try { localStorage.setItem("lodelock_plans", JSON.stringify(plans)); } catch {} };
+const today = () => new Date().toISOString().slice(0, 10);
+
+function download(name, text, type) {
+  const url = URL.createObjectURL(new Blob([text], { type }));
+  const a = document.createElement("a"); a.href = url; a.download = name;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+}
+
+const WHEN = { late: "Late", now: "Due now", later: "Coming up", finished: "All steps done" };
+
+function rowHtml(r) {
+  const n = r.next;
+  const p = r.plan;
+  return `<section class="card" data-id="${esc(r.id)}">
+    <div class="head"><h2>${esc(r.name)}</h2><span class="pill w-${r.when}">${WHEN[r.when]}</span><span class="small muted">${r.done.length} done, ${r.left} to do · target: ${esc(p.target?.role)}</span></div>
+    ${n ? `<div class="next"><p><b>${esc(KIND_LABELS[n.kind])}</b> <span class="small muted">${esc(n.window.start)} to ${esc(n.window.end)}</span></p>
+      <p>${esc(n.action)}</p><p class="small muted">Why: ${esc(n.why)}</p>${n.draft_message ? `<blockquote>${esc(n.draft_message)}</blockquote>` : ""}
+      <div class="row"><input type="text" class="note" placeholder="A note on what you did (optional)" aria-label="Note for this step" maxlength="1000">
+        <button class="btn" type="button" data-act="done" data-tp="${esc(n.id)}">Mark done</button>
+        <button class="btn ghost" type="button" data-act="push" data-tp="${esc(n.id)}">Push a week</button>
+        <button class="btn ghost" type="button" data-act="skip" data-tp="${esc(n.id)}">Skip</button></div></div>` : `<p>Every step is done or skipped. <a href="plan.html?company=${encodeURIComponent(r.id)}">Open the plan</a> to make a new one.</p>`}
+    ${r.done.length ? `<h3>Done</h3><ul class="done">${r.done.map((t) => `<li>${esc(KIND_LABELS[t.kind])}, ${esc(t.done_on)}${t.note ? `: ${esc(t.note)}` : ""} <button class="btn ghost" style="padding:0 8px;font-size:13px" type="button" data-act="undo" data-tp="${esc(t.id)}">Undo</button></li>`).join("")}</ul>` : ""}
+    <div class="actions"><button class="btn ghost" type="button" data-act="ics">Add to calendar</button><a class="btn ghost" href="plan.html?company=${encodeURIComponent(r.id)}">Open the plan</a></div>
+    <details><summary>Notes and applications${p.applied?.length ? ` (${p.applied.length} applied)` : ""}</summary>
+      <label class="small" for="notes-${esc(r.id)}"><b>Notes</b></label>
+      <textarea id="notes-${esc(r.id)}" class="notes" maxlength="4000">${esc(p.notes)}</textarea>
+      <h3>Applications</h3>
+      ${p.applied?.length ? `<table><thead><tr><th>Date</th><th>Role</th><th>Status</th></tr></thead><tbody>${p.applied.map((a) => `<tr><td>${esc(a.date)}</td><td>${safeUrl(a.url) ? `<a href="${esc(a.url)}" rel="noopener" target="_blank">${esc(a.title)}</a>` : esc(a.title)}</td><td>${esc(a.status)}</td></tr>`).join("")}</tbody></table>` : `<p class="small muted">None recorded.</p>`}
+      <div class="row"><input type="text" class="a-title" placeholder="Role title" aria-label="Role title" maxlength="200"><input type="url" class="a-url" placeholder="Posting link (optional)" aria-label="Posting link">
+        <select class="a-status" aria-label="Status">${APPLIED_STATUSES.map((s) => `<option>${s}</option>`).join("")}</select>
+        <button class="btn ghost" type="button" data-act="apply">Record</button></div>
+    </details>
+  </section>`;
+}
+
+function render() {
+  const rows = trackerRows(plans);
+  $("rows").innerHTML = rows.map(rowHtml).join("");
+  $("empty").hidden = rows.length > 0;
+  for (const b of ["icsAll", "csv", "save"]) $(b).disabled = !rows.length;
+}
+
+$("rows").addEventListener("click", (e) => {
+  const btn = e.target.closest("button[data-act]");
+  if (!btn) return;
+  const card = btn.closest("[data-id]");
+  const id = card.dataset.id;
+  const tp = btn.dataset.tp;
+  const act = btn.dataset.act;
+  if (act === "ics") return download(`lodelock-${id}.ics`, toIcs(plans, { ids: [id] }), "text/calendar");
+  if (act === "done") plans[id] = markDone(plans[id], tp, { note: card.querySelector(".note")?.value });
+  if (act === "push") plans[id] = pushWeek(plans[id], tp);
+  if (act === "skip") plans[id] = skip(plans[id], tp);
+  if (act === "undo") plans[id] = undo(plans[id], tp);
+  if (act === "apply") {
+    plans[id] = addApplied(plans[id], { title: card.querySelector(".a-title").value, url: card.querySelector(".a-url").value, status: card.querySelector(".a-status").value });
+  }
+  persist();
+  render();
+  const again = document.querySelector(`[data-id="${CSS.escape(id)}"]`);
+  if (act === "apply") again?.querySelector("details")?.setAttribute("open", "");
+  again?.querySelector("h2")?.setAttribute("tabindex", "-1");
+  again?.querySelector("h2")?.focus({ preventScroll: true });
+});
+$("rows").addEventListener("change", (e) => {
+  if (!e.target.classList.contains("notes")) return;
+  const id = e.target.closest("[data-id]").dataset.id;
+  plans[id] = setNotes(plans[id], e.target.value);
+  persist();
+});
+
+$("icsAll").onclick = () => download(`lodelock-touchpoints-${today()}.ics`, toIcs(plans), "text/calendar");
+$("csv").onclick = () => download("applied.csv", appliedCsv(plans), "text/csv");
+$("save").onclick = () => download(`lodelock-tracker-${today()}.json`, JSON.stringify(trackerFile(plans), null, 1), "application/json");
+$("open").onclick = () => $("fileInput").click();
+$("fileInput").onchange = async (e) => {
+  const file = e.target.files[0]; e.target.value = "";
+  if (!file) return;
+  const res = readTracker(parse(await file.text()), plans);
+  $("err").hidden = !res.error;
+  if (res.error) { $("err").textContent = res.error; return; }
+  plans = res.plans; persist(); render();
+};
+
+render();
+document.querySelector("h1").focus({ preventScroll: true });
+</script>
+</body>
+</html>
