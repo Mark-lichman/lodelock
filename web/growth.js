@@ -3,8 +3,9 @@
 // They sit beside governance and hiring fit and never change a score. See docs/fit.md#likely-to-hire-soon.
 
 export const KINDS = ["raise", "contract"];
-// A raise or contract older than this no longer counts as a sign of hiring soon.
-export const RECENT_DAYS = 180;
+// How long each sign counts, in days. Funded companies hire within about 35 to 90 days when they hire at all
+// (docs/fit.md#likely-to-hire-soon). A contract win raises growth for many quarters, so it counts longer.
+export const WINDOW = { raise: 90, contract: 180, layoff: 90 };
 // The pace counts as up with at least this many new roles in 30 days, and twice the monthly pace before.
 export const PACE_MIN = 3;
 
@@ -56,8 +57,8 @@ export function growthIndex(data) {
 // Contracts from one source become one line: how many, the total, and the largest.
 export function soonSigns(g, today = new Date()) {
   if (!g) return [];
-  const since = daysAgo(today, RECENT_DAYS);
-  const recent = g.events.filter((e) => e.date >= since);
+  const since = daysAgo(today, WINDOW.contract);
+  const recent = g.events.filter((e) => e.date >= daysAgo(today, WINDOW[e.kind] ?? WINDOW.contract));
   const note = (e) => (e.match === "name_only" ? " (matched by name only, check it)" : "");
   const signs = recent.filter((e) => e.kind === "raise").map((e) => ({
     kind: "raise", date: e.date, url: e.url,
@@ -85,3 +86,25 @@ export function soonSigns(g, today = new Date()) {
 }
 
 export const likelySoon = (g, today) => soonSigns(g, today).length > 0;
+
+// Layoffs in the last 90 days, from the company's layoffs signal (WARN notices and press): [{ kind, date, text, url }].
+// A caution only: it lowers the company in the order and never hides it. WARN notices lead job loss by 1 to 2 months.
+export function layoffCaution(layoffs, today = new Date()) {
+  const since = daysAgo(today, WINDOW.layoff);
+  return (layoffs?.events ?? []).filter((e) => e.date >= since && !e.entity && e.status !== "rejected")
+    .sort((a, b) => b.date.localeCompare(a.date))
+    .map((e) => ({
+      kind: "layoff", date: e.date, url: e.sources?.[0]?.url ?? null,
+      text: `Layoff on ${e.date}${e.count != null ? ` of ${e.count} people` : ""}${e.summary ? `: ${e.summary.replace(/\.$/, "")}` : ""}`,
+    }));
+}
+
+// The order of signs, never a sum: the pace of new roles ranks first because it measures hiring itself. Then
+// two other signs, then one. A layoff caution puts a company below others with the same signs.
+// Returns a number for sorting: higher first.
+export function soonRank(signs, cautions = []) {
+  const kinds = new Set(signs.map((s) => s.kind));
+  const other = ["raise", "contract"].filter((k) => kinds.has(k)).length;
+  const tier = kinds.has("pace") ? 3 : other;
+  return tier * 2 - (cautions.length ? 1 : 0);
+}

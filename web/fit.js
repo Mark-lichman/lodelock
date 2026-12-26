@@ -79,7 +79,8 @@ export const needsYou = (h) => !!h && h.fits.length + h.near.length + h.similar 
 // growth.js), then more hiring for your work.
 export function bestFitOrder(a, b) {
   const both = (m) => (m.score > 0 && needsYou(m.hiring) ? 1 : 0);
-  const soon = (m) => (m.soon?.length ? 1 : 0);
+  // m.soonRank from growth.js: the pace of new roles first, then two signs, then one, a recent layoff lower.
+  const soon = (m) => m.soonRank ?? (m.soon?.length ? 2 : 0);
   return both(b) - both(a) || b.score - a.score || soon(b) - soon(a) || (b.hiring?.rank ?? 0) - (a.hiring?.rank ?? 0) || a.name.localeCompare(b.name);
 }
 // How many mission signals a search length counts for less.

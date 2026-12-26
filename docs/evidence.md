@@ -31,6 +31,8 @@ The hourly cron takes up to `ENRICH_PER_RUN` queued companies. For each one, it 
 | `layoffs` | State WARN notices (layoff notices that state law requires): California from July 2026, Texas 2024 to 2026 | verified | The notice's company name, without the site and the legal suffix, equals the company's name |
 
 - A company with no WARN notice gets no `layoffs` signal, because two states' notices cannot prove there were no layoffs.
+- A company with a layoff history already gets each new WARN notice added to it, so the company page lists every notice. The record keeps its own status, and its summary gains one sentence on the notices added. A notice with the same date and source is never added twice.
+- A layoff in the last 90 days also shows as a caution on the match page. See [fit.md](fit.md#likely-to-hire-soon).
 - The B Lab site allows search and reference use and bans AI training. The check stores a link and one sentence, and sends nothing to a model.
 - B Lab blocks automated reads. Save https://www.bcorporation.net/sitemap.xml in a browser, then pass `--bcorp-sitemap=<file>`.
 - California's earlier years exist only as PDF files, so the check skips them for now.

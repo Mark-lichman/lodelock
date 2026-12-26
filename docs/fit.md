@@ -60,17 +60,49 @@ Weight 3 ("matters a lot") and dealbreakers never drop. A banner names how many 
 
 A company that raised money, won a large contract or posts roles faster than before often hires in the next month or two. The page shows these signs beside governance and hiring fit. They never change a score. They need no profile.
 
+The research supports separate signs, not a combined score. No published study tests a 1 to 2 month forecast for one company against its later hiring, and no vendor's "hiring intent" score has an independent check. So the signs are ordered, never added, until our own data supports weights (see [Check the signs](#check-the-signs)).
+
 | Sign | Source | Counts if |
 |---|---|---|
-| Fund raise | SEC Form D (a private company's notice of a share sale), through EDGAR full-text search | Filed in the last 180 days by an issuer with the company's name |
-| Federal contract | USAspending.gov | At least $100K, starting in the last 180 days, to a recipient with the company's name |
 | Pace of new roles | The roles table | At least 3 new roles in 30 days, at least twice the monthly pace of the 90 days before, and a board watched for 90 days or more |
+| Fund raise | SEC Form D (a private company's notice of a share sale), through EDGAR full-text search | Filed in the last 90 days by an issuer with the company's name |
+| Federal contract | USAspending.gov | At least $100K, starting in the last 180 days, to a recipient with the company's name |
+| Caution: layoff | The company's layoff history: WARN notices (a legal notice before large layoffs) and press | A layoff in the last 90 days |
+
+| Sign | Evidence | Why this window |
+|---|---|---|
+| Pace of new roles | Strong. Hiring rises with vacancies at each employer (Davis, Faberman and Haltiwanger, QJE 2013). Growth postings predict later performance (Gutiérrez and others, Management Science 2020). | It measures hiring itself, so it ranks first |
+| Fund raise | Moderate that funded companies grow (Puri and Zarutskie, Journal of Finance 2012). Weak on timing: one vendor study finds 23% of funded companies show hiring, with a median of 35 days to the first hire and 89% within 90 days. | 90 days covers most hires that follow a raise |
+| Federal contract | Moderate. A narrow contract win raises growth for at least nine quarters (Ferraz, Finan and Szerman, Brazil). | Longer than a raise, because the effect lasts |
+| Layoff | Strong in aggregate. WARN notices lead job loss by 1 to 2 months (Krolikowski and Lunsford, Journal of Applied Econometrics 2024). | A caution only: no study tests when hiring returns |
+
+A form D is due 15 days after the first sale, so the filing can come after the money arrives.
 
 A board read for the first time lists only roles still open, and those skew new. So the pace counts only after one of the company's roles closed 90 days ago or more, which proves the board was read back then.
 
 Names match after legal endings such as Inc, LLC and PBC are removed. A one-word name, such as "Trellis", saves as `name_only`, because another company with that name matches too. Its line says "matched by name only, check it". Form D amendments are left out, so one raise counts once. Form D covers US private raises only.
 
-Each card lists the signs under "Likely to hire soon", and each links to its public record. The "Likely to hire soon only" box hides every other company. Companies not checked yet with a sign list first.
+### Order
+
+The signs set an order, never a sum:
+
+1. The pace of new roles.
+2. Two other signs: a raise and a contract.
+3. One other sign.
+4. A recent layoff puts a company below others with the same signs. It never hides one.
+
+Best fit uses this order after governance. The list of companies not checked yet uses it first.
+
+### Postings that do not count
+
+Surveys find 18 to 30% of postings never lead to a hire. The pace count leaves out:
+
+- a repost: the same title and place again within 60 days;
+- an evergreen role: open more than 60 days, closed or not.
+
+### On the page
+
+Each card lists the signs under "Likely to hire soon", and each links to its public record. A recent layoff shows under "Caution, recent layoff". The "Likely to hire soon only" box hides every other company.
 
 `scripts/growth-signals.mjs` reads the records and saves them. It makes no AI call, so it costs nothing:
 
@@ -80,6 +112,34 @@ LODELOCK_API=... SEC_USER_AGENT=... LODELOCK_MAINTAINER_KEY=... node scripts/gro
 ```
 
 The SEC refuses a client with no contact email in its User-Agent. Without `SEC_USER_AGENT`, the script skips Form D and reads contracts only. `--since=YYYY-MM-DD` sets the start (default 12 months ago), and `--only=id1,id2` reads only those companies.
+
+### Check the signs
+
+`scripts/check-signs.mjs` tests each sign against the roles table. It writes nothing and costs nothing:
+
+```sh
+LODELOCK_API=https://jointlc.org/api/lodelock/v1/ node scripts/check-signs.mjs
+```
+
+For each kind of sign it prints:
+
+- **hired:** the share of signs followed by 3 or more new roles in the next 60 days;
+- **base:** the same share for companies with no such sign, on the same dates;
+- **lift:** hired divided by base.
+
+A sign counts only if it came after the first role closed in the table, because before that the table misses roles that closed. It also needs 60 days of roles after it. Below 30 signs of one kind, the script says the rate means little.
+
+Weights wait for about 200 signs of each kind. Then a fitted model (logistic regression), tested on companies it did not see, can set them. Each card would then show each sign's hired rate.
+
+### Sources
+
+- Davis, Faberman and Haltiwanger, QJE 2013: https://www.nber.org/papers/w16265
+- Gutiérrez, Lourie, Nekrasov and Shevlin, Management Science 2020: https://pubsonline.informs.org/doi/10.1287/mnsc.2019.3450
+- Puri and Zarutskie, Journal of Finance 2012: https://www.nber.org/papers/w14250
+- Ferraz, Finan and Szerman, working paper: https://econbiz.de/Record/procuring-firm-growth-the-effects-of-government-purchases-on-firm-dynamics-ferraz-amaral-claudio/10011807463
+- Krolikowski and Lunsford: https://www.clevelandfed.org/publications/working-paper/wp-2003r-advance-layoff-notices-and-aggregate-job-loss
+- Signalbase, vendor study, 2026: https://www.trysignalbase.com/article/is-the-fundraising-signal-still-useful-in-2026
+- Ghost job surveys, 2025: https://www.cpapracticeadvisor.com/2025/11/12/ghost-jobs-up-to-1-in-3-job-listings-dont-result-in-hires/173044/
 
 ## Work like yours
 

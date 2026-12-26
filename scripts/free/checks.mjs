@@ -140,6 +140,27 @@ export function warnSignal(company, rows, today, searched) {
   };
 }
 
+// Adds WARN events to a layoffs signal the record already has, so the company page's layoff history lists them.
+// An event with the same date and source as one already there is left out. Returns the new signal, or null if
+// no event is new. The signal keeps its own status and summary, and gains one sentence on the notices added.
+export function mergeWarn(old, warn) {
+  if (!old || !warn?.events?.length) return null;
+  const events = old.events ?? [];
+  const seen = new Set(events.map((e) => `${e.date} ${e.sources?.[0]?.url ?? ""} ${e.summary ?? ""}`));
+  const fresh = warn.events.filter((e) => !seen.has(`${e.date} ${e.sources[0].url} ${e.summary}`)
+    && !events.some((x) => x.date === e.date && x.sources?.some((s) => s.url === e.sources[0].url)));
+  if (!fresh.length) return null;
+  const n = fresh.length;
+  const note = `${n} WARN ${n > 1 ? "notices" : "notice"} added from state records, matched by the exact company name.`;
+  return {
+    ...old,
+    summary: [old.summary, note].filter(Boolean).join(" "),
+    events: [...events, ...fresh].sort((a, b) => a.date.localeCompare(b.date)),
+    searched: [...new Set([...(old.searched ?? []), ...(warn.searched ?? [])])],
+    ...(warn.open_questions ? { open_questions: [...new Set([...(old.open_questions ?? []), ...warn.open_questions])] } : {}),
+  };
+}
+
 // ---------- page reading for the word match ----------
 
 // The company's own pages, full text, robots.txt respected. Returns [{ url, title, text }].

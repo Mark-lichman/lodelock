@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { zipSync, strToU8 } from "fflate";
 import validateCompany from "../worker/db/validate-company.js";
 import { readXlsx, xlsxDate } from "../scripts/free/xlsx.mjs";
-import { bcorpSlugs, bcorpGuesses, bcorpSignal, bcorpListed, pbcSignal, caRows, txRows, warnSignal, warnName } from "../scripts/free/checks.mjs";
+import { bcorpSlugs, bcorpGuesses, bcorpSignal, bcorpListed, pbcSignal, caRows, txRows, warnSignal, warnName, mergeWarn } from "../scripts/free/checks.mjs";
 import { withSignals } from "../scripts/free-checks.mjs";
 
 const TODAY = "2026-12-26";
@@ -79,6 +79,26 @@ test("WARN: a one-word name match is claimed, with a question for a reviewer", (
   assert.match(s.summary, /^1 WARN notice names Trellis\./);
   assert.equal(s.open_questions.length, 1);
   valid({ layoffs: s });
+});
+
+test("WARN notices join a layoff history the record has, once", () => {
+  const src = { url: "https://twc/x.xlsx", title: "WARN", publisher: "Texas Workforce Commission" };
+  const rows = txRows([["NOTICE_DATE", "JOB_SITE_NAME", "TOTAL_LAYOFF_NUMBER", "LayOff_Date", "CITY_NAME"],
+    ["46367", "Acme Health LLC-Austin", "60", "46380", "Austin"]], src);
+  const w = warnSignal(base, rows, TODAY, ["TX"]);
+  const press = { date: "2025-03-01", count: 20, summary: "Press report.", status: "claimed", sources: [{ url: "https://news.example/a", title: "News", publisher: "News", accessed: TODAY, kind: "secondary" }] };
+  const old = { status: "claimed", summary: "One layoff in the press.", events: [press], searched: ["press"] };
+  const merged = mergeWarn(old, w);
+  assert.deepEqual(merged.events.map((e) => e.date), ["2025-03-01", xlsxDate("46380")]);
+  assert.equal(merged.status, "claimed", "the record keeps its own status");
+  assert.equal(merged.summary, "One layoff in the press. 1 WARN notice added from state records, matched by the exact company name.");
+  assert.deepEqual(merged.searched, ["press", "TX"]);
+  valid({ layoffs: merged });
+  assert.equal(mergeWarn(merged, w), null, "a notice already there is not added again");
+  assert.equal(mergeWarn(old, null), null);
+  const { company, added } = withSignals({ ...base, signals: { layoffs: old } }, {}, { layoffs: merged });
+  assert.deepEqual(added, ["layoffs"]);
+  assert.equal(company.signals.layoffs.events.length, 2);
 });
 
 test("a free check never replaces a signal the record has", () => {
