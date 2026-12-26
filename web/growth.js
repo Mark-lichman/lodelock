@@ -22,6 +22,7 @@ export function growthEventError(e) {
   if (typeof e.url !== "string" || !/^https:\/\/\S{4,2000}$/.test(e.url)) return "url must be an https link.";
   if (typeof e.source !== "string" || !/^[\w. ]{2,60}$/.test(e.source)) return "source must name the record, such as SEC Form D.";
   if (!["exact", "name_only"].includes(e.match)) return "match must be exact or name_only.";
+  if (e.doubt != null && (typeof e.doubt !== "string" || !e.doubt.trim() || e.doubt.length > 300)) return "doubt must be 1 to 300 characters, or null.";
   return "";
 }
 
@@ -60,11 +61,14 @@ export function soonSigns(g, today = new Date()) {
   const since = daysAgo(today, WINDOW.contract);
   const recent = g.events.filter((e) => e.date >= daysAgo(today, WINDOW[e.kind] ?? WINDOW.contract));
   const note = (e) => (e.match === "name_only" ? " (matched by name only, check it)" : "");
-  const signs = recent.filter((e) => e.kind === "raise").map((e) => ({
-    kind: "raise", date: e.date, url: e.url,
-    text: `Raised ${e.amount ? money(e.amount) : "money"} on ${e.date} (${e.source})${note(e)}`,
-  }));
-  const deals = recent.filter((e) => e.kind === "contract");
+  // A weak sign: a maintainer doubts the record belongs to this company. It shows, marked, and never ranks.
+  const weak = (e) => ({ ...line(e), weak: true, text: `Weak sign: ${line(e).text.replace(note(e), "")}. Doubt: ${e.doubt.replace(/\.$/, "")}` });
+  const line = (e) => e.kind === "raise"
+    ? { kind: "raise", date: e.date, url: e.url, text: `Raised ${e.amount ? money(e.amount) : "money"} on ${e.date} (${e.source})${note(e)}` }
+    : { kind: "contract", date: e.date, url: e.url, text: `Won a ${money(e.amount)} contract on ${e.date}: ${e.title} (${e.source})${note(e)}` };
+  const signs = recent.filter((e) => e.doubt).map(weak);
+  signs.push(...recent.filter((e) => e.kind === "raise" && !e.doubt).map(line));
+  const deals = recent.filter((e) => e.kind === "contract" && !e.doubt);
   if (deals.length) {
     const top = [...deals].sort((a, b) => (b.amount ?? 0) - (a.amount ?? 0))[0];
     const total = deals.reduce((n, e) => n + (e.amount ?? 0), 0);
@@ -101,9 +105,9 @@ export function layoffCaution(layoffs, today = new Date()) {
 
 // The order of signs, never a sum: the pace of new roles ranks first because it measures hiring itself. Then
 // two other signs, then one. A layoff caution puts a company below others with the same signs.
-// Returns a number for sorting: higher first.
+// Returns a number for sorting: higher first. A weak sign does not count.
 export function soonRank(signs, cautions = []) {
-  const kinds = new Set(signs.map((s) => s.kind));
+  const kinds = new Set(signs.filter((s) => !s.weak).map((s) => s.kind));
   const other = ["raise", "contract"].filter((k) => kinds.has(k)).length;
   const tier = kinds.has("pace") ? 3 : other;
   return tier * 2 - (cautions.length ? 1 : 0);

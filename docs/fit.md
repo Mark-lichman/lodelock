@@ -82,6 +82,10 @@ A board read for the first time lists only roles still open, and those skew new.
 
 Names match after legal endings such as Inc, LLC and PBC are removed. A one-word name, such as "Trellis", saves as `name_only`, because another company with that name matches too. Its line says "matched by name only, check it". Form D amendments are left out, so one raise counts once. Form D covers US private raises only.
 
+### Weak signs
+
+A maintainer who doubts that a record belongs to the company saves a `doubt` with it, such as "A fund named Lantern filed it." The record stays, and its line starts "Weak sign:" and ends with the doubt. A weak sign does not raise the company in the order. A script that saves the same record again keeps the doubt. To clear it, save the record with `"doubt": null`.
+
 ### Order
 
 The signs set an order, never a sum:

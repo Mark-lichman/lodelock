@@ -210,14 +210,20 @@ export async function listGrowth(db, { since, company } = {}) {
   const where = ["date >= ?"];
   const params = [since];
   if (company) { where.push("company_id = ?"); params.push(company); }
-  return (await db.prepare(`SELECT id, company_id, kind, date, amount, title, url, source, match FROM growth
+  return (await db.prepare(`SELECT id, company_id, kind, date, amount, title, url, source, match, doubt FROM growth
     WHERE ${where.join(" AND ")} ORDER BY date DESC, id`).bind(...params).all()).results;
 }
 
-// Adds or replaces a company's growth signals. Each event: { id, kind, date, amount, title, url, source, match }.
+// Adds or replaces a company's growth signals. Each event: { id, kind, date, amount, title, url, source, match, doubt? }.
+// An event without a doubt field keeps the doubt already saved, so a script rerun does not clear a maintainer's flag.
+// doubt: null clears it.
 export async function putGrowth(db, companyId, events, { writer, at = new Date().toISOString() }) {
-  const stmts = events.map((e) => db.prepare(`INSERT OR REPLACE INTO growth (id, company_id, kind, date, amount, title, url, source, match, added_at, added_by)
-    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`).bind(e.id, companyId, e.kind, e.date, e.amount ?? null, e.title, e.url, e.source, e.match, at, writer));
+  const stmts = events.map((e) => db.prepare(`INSERT INTO growth (id, company_id, kind, date, amount, title, url, source, match, doubt, added_at, added_by)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+    ON CONFLICT(id) DO UPDATE SET company_id = excluded.company_id, kind = excluded.kind, date = excluded.date,
+      amount = excluded.amount, title = excluded.title, url = excluded.url, source = excluded.source, match = excluded.match,
+      doubt = CASE WHEN ? THEN growth.doubt ELSE excluded.doubt END, added_at = excluded.added_at, added_by = excluded.added_by`)
+    .bind(e.id, companyId, e.kind, e.date, e.amount ?? null, e.title, e.url, e.source, e.match, e.doubt ?? null, at, writer, "doubt" in e ? 0 : 1));
   if (stmts.length) await db.batch(stmts);
   return { written: stmts.length };
 }

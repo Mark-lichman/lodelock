@@ -138,6 +138,30 @@ test("a maintainer saves growth signals, and GET /growth lists them with the pac
   const later = await (await call(env, "growth")).json();
   assert.equal(later.momentum[0].watched, 1);
   assert.equal(soonSigns(growthIndex(later).get("acme"))[0].kind, "pace");
+
+  // A maintainer's doubt stays when a script saves the same event again without one, and null clears it.
+  const doubtOf = async () => (await (await call(env, "growth")).json()).growth[0].doubt;
+  assert.equal((await put(MAINT, { events: [{ ...event, doubt: "" }], reason: "test" })).status, 400);
+  await put(MAINT, { events: [{ ...event, doubt: "A different Acme filed it." }], reason: "test" });
+  assert.equal(await doubtOf(), "A different Acme filed it.");
+  await put(MAINT, { events: [event], reason: "script rerun" });
+  assert.equal(await doubtOf(), "A different Acme filed it.");
+  await put(MAINT, { events: [{ ...event, doubt: null }], reason: "test" });
+  assert.equal(await doubtOf(), null);
+});
+
+test("a doubted signal shows as a weak sign and does not raise the order", () => {
+  const base = { company_id: "lan", date: "2026-12-01", url: "https://www.sec.gov/z", source: "SEC Form D", match: "name_only" };
+  const g = growthIndex({ growth: [
+    { ...base, kind: "raise", amount: 500_000, title: "Form D filed by Lantern LLC", doubt: "A fund named Lantern filed it." },
+    { ...base, kind: "contract", amount: 300_000, title: "VA: Care", doubt: "Another Lantern." },
+  ] }).get("lan");
+  const signs = soonSigns(g, TODAY);
+  assert.equal(signs.length, 2);
+  assert.ok(signs.every((s) => s.weak));
+  assert.equal(signs.find((s) => s.kind === "raise").text, "Weak sign: Raised $500K on 2026-12-01 (SEC Form D). Doubt: A fund named Lantern filed it");
+  assert.equal(soonRank(signs), 0);
+  assert.equal(soonRank([...signs, { kind: "raise" }]), 2, "a strong sign still counts beside a weak one");
 });
 
 test("a recent layoff is a caution, and the order puts the pace first and a caution lower", () => {
