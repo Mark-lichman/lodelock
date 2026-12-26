@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lodelock: your 90-day plan</title>
-<meta name="description" content="A 90-day plan for one company: skill gaps, a portfolio project and an outreach plan.">
+<title>Lodelock: your plan</title>
+<meta name="description" content="A plan for one company: the role to reach, what to research, dated touchpoints, skill gaps and a portfolio project.">
 <style>
   :root {
     --bg: #f6f7f9; --surface: #ffffff; --ink: #16202e; --muted: #4f5b6b; --line: rgba(22, 32, 46, .14);
@@ -36,6 +36,12 @@
   .tag { font-size: 13px; font-weight: 600; border-radius: 999px; padding: 1px 10px; background: var(--pick, #eef1f8); }
   .err { color: var(--warn); }
   a { color: var(--accent); }
+  .tp { border-top: 1px solid var(--line); padding: 12px 0 4px; }
+  .tp:first-of-type { border-top: 0; padding-top: 0; }
+  .tp-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; }
+  .when { font-size: 14px; color: var(--muted); }
+  blockquote { margin: 6px 0 8px; padding: 8px 12px; border-left: 3px solid var(--accent); background: #f2f5fc; border-radius: 6px; font-size: 15px; }
+  .checks { font-size: 13px; color: var(--warn); margin: 0 0 8px; }
 </style>
 <!-- lodelock:head: a host site such as jointlc.org replaces this line with its fonts and theme.css -->
 </head>
@@ -61,10 +67,15 @@
         <button class="btn" type="button" id="draft">Draft with AI</button>
         <button class="btn ghost" type="button" id="reset">Use the template</button>
       </div>
-      <p class="small" id="aiNote">The AI draft sends your roles, this note and the company's public evidence to Claude. Lodelock stores none of it.</p>
+      <p class="small" id="aiNote">The AI draft is one Claude call. It sends your mission's roles and own words, this note, your profile's skills, strengths and target titles, and the company's public evidence and roles. It never sends your resume, your rules or your pay floor. Lodelock stores none of it.</p>
       <p class="err" id="aiErr" hidden></p>
     </div>
 
+    <div class="card"><h2>Target role</h2><p class="big" id="targetRole"></p><p id="targetWhy"></p><p class="small">The plan names a role, never a person. Use the research list to find who holds it.</p></div>
+    <div class="card"><h2>Research list</h2><p class="small">Searches that find the team and its public work. Each opens in a new tab.</p><ul id="research"></ul></div>
+    <div class="card"><h2 id="tpTitle">Touchpoints</h2><p class="small" id="tpNote"></p><div id="touchpoints"></div>
+      <p class="small">Each draft passed the fact check: a sentence with a number that is in neither your profile nor the sources is removed. Fill in the parts in angle brackets before you send.</p></div>
+    <h2 style="margin:28px 0 12px">Your first 90 days</h2>
     <div class="card"><h2>Skill gaps</h2><ul id="gaps"></ul></div>
     <div class="card"><h2 id="projTitle"></h2><p id="projWhat"></p><ul id="projWhy"></ul><ol id="projSteps"></ol></div>
     <div class="card"><h2>Outreach</h2><ul id="outreach"></ul></div>
@@ -77,27 +88,47 @@
 </main>
 
 <script type="module">
-import { templatePlan, planToMarkdown, strategyRequest, isDraft, PLAN_FORMAT } from "./strategy.js";
+import { strategyRequest, isDraft } from "./strategy.js";
+import { longPlan, applyAi, fullMarkdown, sourceText, PLAN2_FORMAT, KIND_LABELS } from "./attention.js";
 
 const $ = (id) => document.getElementById(id);
 const parse = (s) => { try { return JSON.parse(s); } catch { return null; } };
 const get = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
 const set = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
-const list = (el, items) => { el.replaceChildren(...items.map((t) => { const li = document.createElement("li"); li.textContent = t; return li; })); };
+const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
+const list = (node, items) => { node.replaceChildren(...items.map((t) => el("li", t))); };
 
 const id = new URLSearchParams(location.search).get("company") || "";
 const mission = parse(get("lodelock_mission"));
+const profileRaw = parse(get("lodelock_profile"));
+const profile = profileRaw?.format === "lodelock-profile/1" && profileRaw.want ? profileRaw : null;
 const plans = parse(get("lodelock_plans")) || {};
-let company = null, plan = null;
+let company = null, plan = null, roles = [], history = [];
 
 function missing(why) { $("missingWhy").textContent = why; $("missing").hidden = false; }
+const save = () => { plans[company.id] = plan; set("lodelock_plans", JSON.stringify(plans)); };
 
 function render() {
   const d = plan.draft;
-  $("title").textContent = `Your 90 days: ${plan.company.name}`;
+  $("title").textContent = `Your plan: ${plan.company.name}`;
   $("summary").textContent = d.summary;
   $("source").textContent = plan.source === "ai" ? "Drafted with Claude. Check it before you act." : "Template from the evidence";
   $("skills").value = plan.skills || "";
+  $("targetRole").textContent = plan.target.role;
+  $("targetWhy").textContent = plan.target.why;
+  $("research").replaceChildren(...plan.research.map((r) => {
+    const li = el("li"); const a = el("a", r.label); a.href = r.url; a.target = "_blank"; a.rel = "noopener"; li.append(a); return li;
+  }));
+  $("tpTitle").textContent = `Touchpoints over ${plan.search_months} month${plan.search_months === 1 ? "" : "s"}`;
+  $("tpNote").textContent = profile ? "The search length comes from your profile. Change it there to change the ladder." : "No profile yet, so the plan assumes a 6 month search. Add a profile to set it.";
+  $("touchpoints").replaceChildren(...plan.touchpoints.map((t) => {
+    const box = el("div", null, "tp");
+    const head = el("div", null, "tp-head"); head.append(el("span", KIND_LABELS[t.kind], "tag"), el("span", `${t.window.start} to ${t.window.end}`, "when"));
+    box.append(head, el("p", t.action), el("p", `Why: ${t.why}`, "small"));
+    if (t.draft_message) box.append(el("blockquote", t.draft_message));
+    if (t.checks?.length) box.append(el("p", `Fact check: ${t.checks.join(" ")}`, "checks"));
+    return box;
+  }));
   list($("gaps"), d.skill_gaps.map((g) => `${g.skill}. ${g.why} ${g.how}`));
   $("projTitle").textContent = `Project: ${d.project.title}`;
   $("projWhat").textContent = d.project.what;
@@ -106,13 +137,14 @@ function render() {
   list($("outreach"), d.outreach.map((o) => `${o.who}. ${o.why} ${o.how}`));
   list($("questions"), d.questions);
   $("weeks").replaceChildren(...d.weeks.flatMap((w) => {
-    const h = document.createElement("h3"); h.textContent = `${w.label}: ${w.focus}`;
-    const ul = document.createElement("ul"); list(ul, w.tasks);
-    return [h, ul];
+    const ul = el("ul"); list(ul, w.tasks);
+    return [el("h3", `${w.label}: ${w.focus}`), ul];
   }));
-  plans[company.id] = plan; set("lodelock_plans", JSON.stringify(plans));
+  save();
   $("plan").hidden = false;
 }
+
+const fresh = () => longPlan({ mission, company, profile, roles, history, skills: $("skills").value });
 
 async function start() {
   if (!mission || !mission.weights) return missing("The plan needs your mission first.");
@@ -120,25 +152,32 @@ async function start() {
   try { const r = await fetch("./registry.json"); if (!r.ok) throw 0; registry = await r.json(); }
   catch { return missing("Could not load the company registry. Reload the page to try again."); }
   company = registry.companies.find((c) => c.id === id);
-  if (!company) return missing("Pick a company on the match page, then choose \"Make a 90-day plan\".");
+  if (!company) return missing("Pick a company on the match page, then choose \"Make a plan\".");
+  // The roles and their history come from the database API. Without it the target role says the history is missing.
+  try {
+    const r = await fetch(`/api/lodelock/v1/companies/${encodeURIComponent(id)}/roles?live=1`);
+    if (r.ok) { const data = await r.json(); roles = data.roles ?? []; history = data.history ?? []; }
+  } catch {}
   const saved = plans[id];
-  plan = saved?.format === PLAN_FORMAT && isDraft(saved.draft) ? saved : templatePlan({ mission, company });
+  plan = saved?.format === PLAN2_FORMAT && isDraft(saved.draft) && saved.touchpoints ? saved : fresh();
   render();
   $("title").focus({ preventScroll: true });
 }
 
-$("skills").oninput = (e) => { plan.skills = e.target.value; plans[company.id] = plan; set("lodelock_plans", JSON.stringify(plans)); };
-$("reset").onclick =() => { plan = templatePlan({ mission, company, skills: $("skills").value }); $("aiErr").hidden = true; render(); };
+$("skills").oninput = (e) => { plan.skills = e.target.value; save(); };
+$("reset").onclick = () => { plan = fresh(); $("aiErr").hidden = true; render(); };
 $("draft").onclick = async () => {
   const btn = $("draft"); btn.disabled = true; btn.textContent = "Drafting, about a minute...";
   $("aiErr").hidden = true;
   try {
-    const r = await fetch("/api/lodelock/strategy", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(strategyRequest(mission, company, $("skills").value)) });
+    const body = strategyRequest(mission, company, $("skills").value, { profile, target: plan.target, roles, months: plan.search_months });
+    const r = await fetch("/api/lodelock/strategy", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
     const data = r.headers.get("Content-Type")?.includes("json") ? await r.json() : null;
     if (r.status === 404 || !data) throw new Error("AI drafts are not available on this site. The template plan still works.");
     if (!r.ok) throw new Error(data.error || "Something went wrong.");
     if (!isDraft(data.draft)) throw new Error("The draft came back incomplete. Try again.");
-    plan = { ...plan, source: "ai", skills: $("skills").value, created: new Date().toISOString().slice(0, 10), draft: data.draft };
+    const sources = sourceText({ profile, mission, company, roles, target: plan.target });
+    plan = applyAi({ ...plan, skills: $("skills").value, created: new Date().toISOString().slice(0, 10) }, { draft: data.draft, messages: data.messages }, sources);
     render();
   } catch (e) {
     $("aiErr").textContent = e.message || "Could not reach the AI service.";
@@ -148,7 +187,8 @@ $("draft").onclick = async () => {
   }
 };
 $("download").onclick = () => {
-  const url = URL.createObjectURL(new Blob([planToMarkdown(plan)], { type: "text/markdown" }));
+  const md = fullMarkdown(plan);
+  const url = URL.createObjectURL(new Blob([md], { type: "text/markdown" }));
   const a = document.createElement("a");
   a.href = url; a.download = `lodelock-plan-${company.id}-${plan.created}.md`;
   document.body.appendChild(a); a.click(); a.remove();

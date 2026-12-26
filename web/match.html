@@ -229,7 +229,7 @@ function card(m, i, out) {
     ${m.warn ? `<p class="warn-box">${esc(m.warn)} It does not change the score.</p>` : ""}
     ${lines ? `<ul class="hl">${lines}</ul>` : ""}
     <details><summary>See the evidence</summary>${m.rows.map(rowHtml).join("")}</details>
-    <p style="margin:12px 0 0"><a href="company.html?id=${encodeURIComponent(m.id)}">Open the company page</a>${out ? "" : ` · <a href="plan.html?company=${encodeURIComponent(m.id)}">Make a 90-day plan</a>`}</p>
+    <p style="margin:12px 0 0"><a href="company.html?id=${encodeURIComponent(m.id)}">Open the company page</a>${out ? "" : ` · <a href="plan.html?company=${encodeURIComponent(m.id)}">Make a plan</a>`}</p>
   </li>`;
 }
 

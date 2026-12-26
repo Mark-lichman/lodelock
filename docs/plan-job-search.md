@@ -264,6 +264,8 @@ The 0.1 plan covers 90 days. This phase grows it into a long plan aimed at one p
 
 Done when: a user finishes with a plan that names a target role, cites each claim and dates each touchpoint.
 
+Status: built and tested locally. See [strategy.md](strategy.md). On a local Worker, the plan page for Duolingo named "Engineering manager" from 12 engineering roles in the roles history, and dated 3 touchpoints for a 1 month search, with the ask in week 2. The AI draft is tested with a fake client. No live Claude call ran.
+
 ### Phase 7: Tracker
 
 - Per company: touchpoints done, the next step and its date, and notes. It lives in localStorage and exports as a file.
