@@ -3,7 +3,7 @@
 // jointlc.org can mount handle() inside its own Worker instead of deploying this one.
 import Anthropic from "@anthropic-ai/sdk";
 import { strategy } from "./strategy.js";
-import { handleApi } from "./api.js";
+import { handleApi, runQueue } from "./api.js";
 
 const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { "Content-Type": "application/json" } });
 
@@ -31,8 +31,18 @@ export async function handle(req, env) {
   return json(data, status);
 }
 
+// The cron trigger in wrangler.jsonc runs the enrichment queue. ENRICH_PER_RUN caps the Claude calls per run.
+export async function scheduled(env) {
+  if (!env.DB || !env.ANTHROPIC_API_KEY) return [];
+  const limit = Math.max(0, Math.min(20, Number.parseInt(env.ENRICH_PER_RUN ?? "5", 10) || 0));
+  return runQueue(env.DB, { client: new Anthropic({ apiKey: env.ANTHROPIC_API_KEY }), fetchFn: (u, o) => fetch(u, o), limit });
+}
+
 export default {
   async fetch(req, env) {
     return (await handle(req, env)) ?? env.ASSETS.fetch(req);
+  },
+  async scheduled(_event, env, ctx) {
+    ctx.waitUntil(scheduled(env));
   },
 };
