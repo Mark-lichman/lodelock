@@ -30,6 +30,7 @@ Every route is `GET`, needs no key, sends `Access-Control-Allow-Origin: *`, and 
 | `/api/lodelock/v1/roles?function=&level=&open=1&since=&limit=` | Roles across companies, up to 5,000 |
 | `/api/lodelock/v1/roles/history?since=` | Role counts by company, work and level |
 | `/api/lodelock/v1/boards` | Every job board (`ats`, `board`) with its `company_id` |
+| `/api/lodelock/v1/growth` | Fund raises, contracts and the pace of new roles. See [fit.md](fit.md#likely-to-hire-soon). |
 | `/api/lodelock/v1/roles/<id>/posting` | The posting text from the job board, kept 6 hours, for the keyword check |
 | `/api/lodelock/v1/changes?after=<seq>` | The change log, 500 rows a page |
 | `/api/lodelock/v1/changes/<seq>` | One change, with the record before and after |

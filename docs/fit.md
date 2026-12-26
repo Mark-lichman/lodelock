@@ -46,7 +46,7 @@ The page finds target companies, with or without an open role. So "Open roles th
 
 | Sort | Order |
 |---|---|
-| Best fit: mission and skills | Companies with governance above 0 that hire for your work come first. Then the rest. Inside each group, higher governance comes first, then more hiring for your work. |
+| Best fit: mission and skills | Companies with governance above 0 that hire for your work come first. Then the rest. Inside each group, higher governance comes first, then a company likely to hire soon, then more hiring for your work. |
 | Governance only | Governance score |
 | Open roles now | Fitting open roles, then roles close to your titles, then similar roles this year |
 
@@ -55,6 +55,31 @@ A company hires for your work if an open role fits or comes close, or if it hire
 If the person has not chosen a length, the page assumes 3 months for the plan and the sort, but counts every weight in full. The lower weights apply only to a length the person chose.
 
 Weight 3 ("matters a lot") and dealbreakers never drop. A banner names how many signals count for less, and each card shows the score at full weights when the two differ.
+
+## Likely to hire soon
+
+A company that raised money, won a large contract or posts roles faster than before often hires in the next month or two. The page shows these signs beside governance and hiring fit. They never change a score. They need no profile.
+
+| Sign | Source | Counts if |
+|---|---|---|
+| Fund raise | SEC Form D (a private company's notice of a share sale), through EDGAR full-text search | Filed in the last 180 days by an issuer with the company's name |
+| Federal contract | USAspending.gov | At least $100K, starting in the last 180 days, to a recipient with the company's name |
+| Pace of new roles | The roles table | At least 3 new roles in 30 days, at least twice the monthly pace of the 90 days before, and a board watched for 90 days or more |
+
+A board read for the first time lists only roles still open, and those skew new. So the pace counts only after one of the company's roles closed 90 days ago or more, which proves the board was read back then.
+
+Names match after legal endings such as Inc, LLC and PBC are removed. A one-word name, such as "Trellis", saves as `name_only`, because another company with that name matches too. Its line says "matched by name only, check it". Form D amendments are left out, so one raise counts once. Form D covers US private raises only.
+
+Each card lists the signs under "Likely to hire soon", and each links to its public record. The "Likely to hire soon only" box hides every other company. Companies not checked yet with a sign list first.
+
+`scripts/growth-signals.mjs` reads the records and saves them. It makes no AI call, so it costs nothing:
+
+```sh
+LODELOCK_API=https://jointlc.org/api/lodelock/v1/ SEC_USER_AGENT="Name contact@example.org" node scripts/growth-signals.mjs           report only
+LODELOCK_API=... SEC_USER_AGENT=... LODELOCK_MAINTAINER_KEY=... node scripts/growth-signals.mjs --apply                            save them
+```
+
+The SEC refuses a client with no contact email in its User-Agent. Without `SEC_USER_AGENT`, the script skips Form D and reads contracts only. `--since=YYYY-MM-DD` sets the start (default 12 months ago), and `--only=id1,id2` reads only those companies.
 
 ## Work like yours
 
@@ -80,4 +105,6 @@ The resume text comes from the profile if you kept it there. Otherwise the page 
 | `GET /v1/roles?open=1&limit=` | Open roles across companies, up to 5,000, each with its board's `checked_at` |
 | `GET /v1/roles/history?since=YYYY-MM-DD` | Role counts by company, work and level since the date. Defaults to 12 months. |
 | `GET /v1/companies/<id>/roles?open=1&live=1` | One company's roles after a live board read, its 12-month history, and the boards read |
+| `GET /v1/growth?since=YYYY-MM-DD` | Fund raises and contracts since the date (default 12 months), and new roles by company: `last30` and `prior90` |
+| `PUT /v1/companies/<id>/growth` | Saves up to 50 growth events. Needs a maintainer or fetcher key and a `reason`. |
 | `GET /v1/roles/<id>/posting` | The posting text. 410 if the board dropped it, 501 for a board with no posting API, 502 if the board did not answer. |

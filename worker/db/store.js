@@ -205,6 +205,33 @@ export async function getChange(db, seq) {
 }
 
 // Every job board with its company, for checks that compare a board with the company record.
+// Growth signals since a date (YYYY-MM-DD), newest first. See docs/fit.md#likely-to-hire-soon.
+export async function listGrowth(db, { since, company } = {}) {
+  const where = ["date >= ?"];
+  const params = [since];
+  if (company) { where.push("company_id = ?"); params.push(company); }
+  return (await db.prepare(`SELECT id, company_id, kind, date, amount, title, url, source, match FROM growth
+    WHERE ${where.join(" AND ")} ORDER BY date DESC, id`).bind(...params).all()).results;
+}
+
+// Adds or replaces a company's growth signals. Each event: { id, kind, date, amount, title, url, source, match }.
+export async function putGrowth(db, companyId, events, { writer, at = new Date().toISOString() }) {
+  const stmts = events.map((e) => db.prepare(`INSERT OR REPLACE INTO growth (id, company_id, kind, date, amount, title, url, source, match, added_at, added_by)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`).bind(e.id, companyId, e.kind, e.date, e.amount ?? null, e.title, e.url, e.source, e.match, at, writer));
+  if (stmts.length) await db.batch(stmts);
+  return { written: stmts.length };
+}
+
+// Roles first seen in the last 30 days, and in the 90 days before, by company. The pace of new roles.
+// first_seen is the posting date, so a board read for the first time shows only roles still open, and those skew
+// new. watched is 1 only if a role of the company closed 90 days ago or more: proof the board was read back then.
+export async function hiringMomentum(db, { today = new Date() } = {}) {
+  const day = (n) => new Date(today.getTime() - n * 86400000).toISOString().slice(0, 10);
+  return (await db.prepare(`SELECT r.company_id, SUM(r.first_seen >= ?) AS last30, SUM(r.first_seen < ?) AS prior90,
+      EXISTS (SELECT 1 FROM roles c WHERE c.company_id = r.company_id AND c.closed_at <= ?) AS watched
+    FROM roles r WHERE r.first_seen >= ? GROUP BY r.company_id ORDER BY r.company_id`).bind(day(30), day(30), day(90), day(120)).all()).results;
+}
+
 export async function listBoards(db) {
   return (await db.prepare("SELECT company_id, ats, board, last_ok FROM boards ORDER BY company_id, ats, board").all()).results;
 }
