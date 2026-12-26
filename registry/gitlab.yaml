@@ -1,0 +1,75 @@
+id: gitlab
+name: GitLab
+legal_name: GitLab Inc.
+country: US
+website: https://about.gitlab.com
+mission_statement:
+  text: Our mission is to unlock every team to ship trusted software at the speed of imagination.
+  sources:
+    - url: https://about.gitlab.com/company/
+      title: About GitLab - The Intelligent Orchestration Platform
+      publisher: GitLab
+      accessed: 2026-12-26
+      kind: company
+      quote: Our mission is to unlock every team to ship trusted software at the speed of imagination.
+last_reviewed: 2026-12-26
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - founder_values
+      - values_trace
+      - people_commitment
+    status: extracted
+    summary: Found on the company's own pages by an AI read, and every quote matched its page word for word. No maintainer has read it yet.
+    sources:
+      - url: https://about.gitlab.com/company/
+        title: About GitLab - The Intelligent Orchestration Platform
+        publisher: GitLab
+        accessed: 2026-12-26
+        kind: company
+        quote: Our mission is to unlock every team to ship trusted software at the speed of imagination.
+      - url: https://about.gitlab.com/company/
+        title: About GitLab - The Intelligent Orchestration Platform
+        publisher: GitLab
+        accessed: 2026-12-26
+        kind: company
+        quote: Since the beginning, we've been firm believers in remote work, open source, DevSecOps, and iteration.
+      - url: https://about.gitlab.com/company/
+        title: About GitLab - The Intelligent Orchestration Platform
+        publisher: GitLab
+        accessed: 2026-12-26
+        kind: company
+        quote: We strive to create an all-remote environment where all team members around the world can show up as their full selves, contribute their best, feel their voices are heard and welcomed, and truly prioritize work-life balance.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+        - augments_workers
+      helps:
+        - software_engineering
+        - qa_testing
+    status: extracted
+    summary: Found on the company's own pages by an AI read, and every quote matched its page word for word. No maintainer has read it yet.
+    sources:
+      - url: https://about.gitlab.com/
+        title: GitLab - Speed with control for agentic software engineering
+        publisher: GitLab
+        accessed: 2026-12-26
+        kind: company
+        quote: Teams orchestrate, agents execute, turning issues into merge requests, remediating vulnerabilities, and reviewing code, all inside the guardrails you set.
+      - url: https://about.gitlab.com/
+        title: GitLab - Speed with control for agentic software engineering
+        publisher: GitLab
+        accessed: 2026-12-26
+        kind: company
+        quote: Policies, approvals, and scanning apply to human and agent changes alike.
+      - url: https://about.gitlab.com/
+        title: GitLab - Speed with control for agentic software engineering
+        publisher: GitLab
+        accessed: 2026-12-26
+        kind: company
+        quote: Our developers are experiencing meaningful productivity gains, freeing them up to focus on higher-value problem solving.

@@ -43,9 +43,9 @@ test("every signal has a label, and the matcher knows every tag in the schema", 
   }
 });
 
-test("all 31 companies rank, and every rank carries its evidence", () => {
+test("every company in the registry ranks, and every rank carries its evidence", () => {
   const { ranked, ruledOut } = matchAll(strict, registry, today);
-  assert.equal(ranked.length + ruledOut.length, 31);
+  assert.equal(ranked.length + ruledOut.length, registry.companies.length);
   for (const m of ranked) {
     assert.equal(m.rows.length, SIGNALS.length);
     for (const r of m.rows) {
@@ -132,7 +132,7 @@ test("highlights only use signals that matter", () => {
 test("every question option is reachable from the mission file", () => {
   for (const q of QUESTIONS) for (const o of q.options) {
     const m = buildMission({ answers: { [q.id]: [o.id] }, today });
-    assert.ok(matchAll(m, registry, today).ranked.length + matchAll(m, registry, today).ruledOut.length === 31);
+    assert.ok(matchAll(m, registry, today).ranked.length + matchAll(m, registry, today).ruledOut.length === registry.companies.length);
   }
 });
 
