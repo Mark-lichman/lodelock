@@ -26,8 +26,12 @@ jobs:
           cache: npm
       - run: npm ci --ignore-scripts
       - name: Check sources
+        # With LODELOCK_API and the fetcher key set, stale marks go to the database and reach git
+        # through the nightly dump. Without them, the marks go into the company files here.
         env:
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+          LODELOCK_API: ${{ vars.LODELOCK_API }}
+          LODELOCK_WRITE_KEY: ${{ secrets.LODELOCK_FETCHER_KEY }}
         run: node scripts/update.mjs
       - run: node scripts/build-registry.mjs
       - run: npm run validate

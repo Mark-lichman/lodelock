@@ -20,6 +20,10 @@ A signal is stale when its newest source was read more than 365 days ago. The jo
 
 To clear the mark, recheck the signal and update the `accessed` date on its sources. The next weekly run removes `stale_since`.
 
+## With the database
+
+If the repository has the variable `LODELOCK_API` and the secret `LODELOCK_FETCHER_KEY`, the job reads companies from the database and sends stale marks to it through the API. The marks then reach git with the nightly copy. The pull request holds only the report. See [database.md](database.md).
+
 ## Setup
 
 1. In the repository settings, under **Actions > General**, turn on "Allow GitHub Actions to create and approve pull requests".

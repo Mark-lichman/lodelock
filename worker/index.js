@@ -1,13 +1,16 @@
-// Lodelock Worker: serves web/ and POST /api/lodelock/strategy.
+// Lodelock Worker: serves web/, POST /api/lodelock/strategy and the database API at /api/lodelock/v1/.
 // The mission is sent to Claude and never stored or logged.
 // jointlc.org can mount handle() inside its own Worker instead of deploying this one.
 import Anthropic from "@anthropic-ai/sdk";
 import { strategy } from "./strategy.js";
+import { handleApi } from "./api.js";
 
 const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { "Content-Type": "application/json" } });
 
 export async function handle(req, env) {
   const url = new URL(req.url);
+  const api = await handleApi(req, env);
+  if (api) return api;
   if (url.pathname !== "/api/lodelock/strategy") return null;
   if (req.method !== "POST") return json({ error: "Use POST." }, 405);
 

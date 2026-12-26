@@ -167,6 +167,8 @@ Done when: the user walks the mockup from resume to strategy, and approves the s
 
 ### Phase 1: Public database
 
+Status: built and tested locally. The live database waits for the setup steps in [database.md](database.md#set-it-up).
+
 - D1 schema and migrations in `worker/db/`.
 - `scripts/import-registry.mjs` loads the 30 YAML files. A test checks the import and export round trip.
 - Read API: companies, one company with its evidence, roles, and a search by signal.

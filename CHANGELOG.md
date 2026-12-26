@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Public database:** company records in Cloudflare D1, a public read API, a write API with hashed keys, an append-only change log, seed SQL from YAML or a dump, and a nightly job that copies the database back to git and publishes a release. See docs/database.md.
+
 ## 0.1.0 (first release)
 
 - **Registry:** 30 companies with cited governance signals, a schema, a signal guide and a validator.
