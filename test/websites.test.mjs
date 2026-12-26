@@ -1,7 +1,7 @@
 // The website check: what each board names, the domain compare, and which board sites to trust. No network.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { boardSite, domainOf, judge, boardUrl } from "../scripts/websites/check.mjs";
+import { boardSite, domainOf, judge, boardUrl, pickFix } from "../scripts/websites/check.mjs";
 
 test("each board names its website its own way", () => {
   assert.equal(boardSite("ashby", 'x{"publicWebsite":"https://headway.co/"}x'), "https://headway.co/");
@@ -32,4 +32,12 @@ test("a board field is trusted, and a board link only if it names the company", 
   assert.equal(odd.trust, false);
   assert.equal(odd.website, undefined);
   assert.equal(judge(row("lever", "x", "https://x.com"), null).verdict, "board names none");
+});
+
+test("one fix per company: a website field beats a link, and two fields that disagree cancel out", () => {
+  const v = (ats, website) => ({ ats, trust: true, website });
+  assert.equal(pickFix([v("lever", "https://www.myparadigmhealth.com"), v("ashby", "https://www.paradigmhealth.ai")]).website, "https://www.paradigmhealth.ai");
+  assert.equal(pickFix([v("ashby", "https://a.com"), v("workable", "https://b.com")]), null);
+  assert.equal(pickFix([v("greenhouse", "https://a.com"), v("lever", "https://www.a.com")]).website, "https://a.com");
+  assert.equal(pickFix([{ ats: "ashby", trust: false }]), null);
 });

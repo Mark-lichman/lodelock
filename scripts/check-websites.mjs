@@ -6,7 +6,7 @@
 // See docs/evidence.md#website-check.
 import { writeFileSync } from "node:fs";
 import validateCompany from "../worker/db/validate-company.js";
-import { USER_AGENT, boardUrl, boardSite, judge } from "./websites/check.mjs";
+import { USER_AGENT, boardUrl, boardSite, judge, pickFix } from "./websites/check.mjs";
 
 const arg = (n) => process.argv.find((a) => a.startsWith(`--${n}=`))?.slice(n.length + 3);
 
@@ -23,23 +23,39 @@ async function main() {
     .filter((b) => arg("only") !== "unreviewed" || byId.get(b.company_id).review === "unreviewed")
     .map((b) => ({ ...b, website: byId.get(b.company_id).website ?? null }));
 
+  // Two at a time with a short pause, because the boards slow down a fast reader. A board that refuses gets one
+  // more try after 5 seconds, so a refusal is never read as "the board names no website".
+  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  const read = async (r) => {
+    for (const wait of [0, 5000]) {
+      await sleep(wait);
+      try {
+        const res = await fetch(boardUrl(r.ats, r.board), { headers: { "User-Agent": USER_AGENT } });
+        if (res.ok) return { site: boardSite(r.ats, await res.text()), read: true };
+      } catch {}
+    }
+    return { site: null, read: false };
+  };
   const out = [];
   let i = 0;
   const worker = async () => {
     while (i < rows.length) {
       const r = rows[i++];
-      let site = null;
-      try { const res = await fetch(boardUrl(r.ats, r.board), { headers: { "User-Agent": USER_AGENT } }); if (res.ok) site = boardSite(r.ats, await res.text()); } catch {}
-      out.push({ ...r, board_site: site, ...judge(r, site) });
+      const { site, read: ok } = await read(r);
+      out.push({ ...r, board_site: site, ...(ok ? judge(r, site) : { verdict: "board did not answer", trust: false }) });
+      await sleep(250);
     }
   };
-  await Promise.all([1, 2, 3, 4].map(worker));
+  await Promise.all([1, 2].map(worker));
 
   const tally = {};
   for (const o of out) tally[o.verdict] = (tally[o.verdict] ?? 0) + 1;
-  // One fix per company: the first trusted board wins.
+  // One fix per company, from all of its boards.
   const fixes = new Map();
-  for (const o of out) if (o.trust && !fixes.has(o.company_id)) fixes.set(o.company_id, o);
+  for (const id of new Set(out.map((o) => o.company_id))) {
+    const fix = pickFix(out.filter((o) => o.company_id === id));
+    if (fix) fixes.set(id, fix);
+  }
   for (const o of fixes.values()) console.log(`${o.company_id}: ${byId.get(o.company_id).website ?? "none"} -> ${o.website} (${o.why})`);
   for (const o of out.filter((x) => !x.trust && (x.verdict === "mismatch" || x.verdict === "missing"))) console.log(`left: ${o.company_id} (${o.why}: ${o.board_site})`);
   if (arg("out")) writeFileSync(arg("out"), JSON.stringify(out, null, 1));

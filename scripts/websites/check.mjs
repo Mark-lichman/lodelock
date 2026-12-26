@@ -34,6 +34,19 @@ export function domainOf(url) {
   } catch { return null; }
 }
 
+// One fix per company from all its boards' verdicts. A website field beats a link. Two boards of the same
+// strength that name different sites cancel out, so a run never flips a company between two answers.
+export function pickFix(verdicts) {
+  const trusted = verdicts.filter((v) => v.trust);
+  for (const strong of [true, false]) {
+    const tier = trusted.filter((v) => (v.ats === "ashby" || v.ats === "workable") === strong);
+    const sites = new Set(tier.map((v) => domainOf(v.website)));
+    if (sites.size === 1) return tier[0];
+    if (sites.size > 1) return null;
+  }
+  return null;
+}
+
 // One board's verdict. row: { company_id, ats, board, website }. site: what the board names.
 // Returns { verdict, trust, website }: website is the origin to save when the board is trusted and differs.
 export function judge(row, site) {
