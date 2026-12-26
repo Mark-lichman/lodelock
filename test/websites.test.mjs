@@ -40,4 +40,6 @@ test("one fix per company: a website field beats a link, and two fields that dis
   assert.equal(pickFix([v("ashby", "https://a.com"), v("workable", "https://b.com")]), null);
   assert.equal(pickFix([v("greenhouse", "https://a.com"), v("lever", "https://www.a.com")]).website, "https://a.com");
   assert.equal(pickFix([{ ats: "ashby", trust: false }]), null);
+  assert.equal(pickFix([{ ats: "ashby", verdict: "match", trust: false }, v("lever", "https://other.com")]), null, "a board that already matches wins");
+  assert.equal(pickFix([{ ats: "ashby", verdict: "board did not answer", trust: false }, v("lever", "https://other.com")]), null, "wait for the stronger board");
 });
