@@ -284,6 +284,8 @@ Status: built and tested locally. See [tracker.md](tracker.md). In a browser, a 
 
 Done when: the full flow runs live on jointlc.org, from resume to a tracked touchpoint.
 
+Status: the code, docs and runbook are ready. See [launch.md](launch.md). The release tag, the jointlc.org change, the database setup and the live check wait for a maintainer.
+
 ## Risks
 
 - **Harm to a real company from a loose score.** Light evidence is easy to misread. Each card shows evidence depth, each point links to its quote, and unreviewed companies carry a label.

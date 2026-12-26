@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 (the job search release)
+
+A profile, hiring fit, a long plan aimed at one role, and a tracker, on a public database the job scout feeds. See docs/plan-job-search.md and docs/launch.md.
 
 - **Public database:** company records in Cloudflare D1, a public read API, a write API with hashed keys, an append-only change log, seed SQL from YAML or a dump, and a nightly job that copies the database back to git and publishes a release. See docs/database.md.
 
@@ -20,6 +22,7 @@
 - **Work like yours:** a warning on the card and the company page when a company says it replaces roles like the person's own. It does not change the score.
 - **Attention strategy:** the plan page makes a `lodelock-plan/2` plan with a target role cited from the roles history, a research list of searches, and dated touchpoints over the search length. Asks come at most once per 90 days. Every draft message passes job scout's fact check. The AI draft adds three messages and has no field for a person's name. See docs/strategy.md.
 - **Tracker:** `web/tracker.html` shows the next step at each company, with "Mark done", "Push a week" and "Skip", notes and an applied list. It exports a calendar file (`.ics`), job scout's `state/applied.csv` and a tracker file. See docs/tracker.md.
+- **Review backlog:** `scripts/review.mjs` lists unreviewed companies and approves them with a maintainer key. See docs/evidence.md.
 - Rankings shift slightly: the two new signals add to every company's best possible score, so near ties swap places. No company moves on or off the ruled-out list.
 
 ## 0.1.0 (first release)

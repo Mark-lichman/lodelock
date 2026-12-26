@@ -120,6 +120,6 @@ To rebuild a database from a release: `node scripts/import-registry.mjs --dump=c
 
 - Layoff event sources live inside the `signals.events` column, not in `evidence` rows.
 - The match page still reads `web/registry.json`. The nightly job builds it from the dump, so it matches the database within a day.
-- jointlc.org mounts only the strategy route so far. It mounts the database routes in Phase 8. Until then, point the scout's `[lodelock] api` at the standalone Worker.
+- jointlc.org mounts the database routes from 0.2.0. See [launch.md](launch.md) for its bindings.
 - Boards and roles live only in the database. The nightly dump and the YAML files hold company records, not roles.
 - Intake writes one `intake` row per item, not a `changes` row per role.
