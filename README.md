@@ -4,11 +4,13 @@ Find your guide star, then find companies built to keep theirs.
 
 Lodelock helps technical job seekers find companies whose legal and ownership structure protects their mission. It favors companies that avoid layoffs and serve customers and staff ahead of short-term market pressure. Every claim about a company cites a public source.
 
-Lodelock has three steps:
+Lodelock has five steps:
 
-1. **Mission:** name the work you want and the kind of company you want to do it at.
-2. **Match:** compare your mission with the governance signals of real companies, with the evidence for each signal.
-3. **Strategy:** draft a 90-day plan to build the right skills and get noticed.
+1. **Profile:** paste your resume and say what you want: titles, kind of work, places, pay floor and how long you can search.
+2. **Mission:** name the work you want and the kind of company you want to do it at.
+3. **Fit:** compare your mission with the governance signals of real companies, with the evidence for each signal, and see which of them hire people like you.
+4. **Plan:** pick one company and get a plan aimed at one role there: what to research, and dated steps to get noticed before a job opens.
+5. **Track:** mark steps done, push them, and add them to your calendar.
 
 The idea draws on Eric Ries's book *Incorruptible*. Lodelock also runs at jointlc.org/lodelock/ as a tool of [The Learning Collective](https://jointlc.org).
 
@@ -17,19 +19,25 @@ The idea draws on Eric Ries's book *Incorruptible*. Lodelock also runs at jointl
 - **Online:** [jointlc.org/lodelock/](https://jointlc.org/lodelock/), in The Learning Collective's look, with AI plan drafts.
 - **On your machine:** `npm ci`, then `npm run serve`, then open http://localhost:5190/. Add `?demo=sit` for a sample mission.
 
-Your answers stay in your browser. Only the optional AI plan draft sends anything, and Lodelock stores none of it.
+Your resume, profile, mission and plans stay in your browser. Two optional AI steps send text to Claude: the resume read (without your name and contact lines) and the plan draft. Each asks first, and Lodelock stores none of it.
 
 ## How it works
 
 | Part | Docs |
 |---|---|
-| The registry: 30 companies, every claim cited | [signals.md](docs/signals.md), [seed-list.md](docs/seed-list.md) |
+| The registry: every claim cited | [signals.md](docs/signals.md), [seed-list.md](docs/seed-list.md) |
+| How evidence grows, from the scout to a review | [evidence.md](docs/evidence.md) |
+| The public database and its API | [database.md](docs/database.md) |
+| Your profile | [profile.md](docs/profile.md) |
 | The mission file | [mission-file.md](docs/mission-file.md) |
 | The match and its score | [match.md](docs/match.md) |
+| Hiring fit, search length and the keyword check | [fit.md](docs/fit.md) |
+| The plan and the Worker | [strategy.md](docs/strategy.md) |
+| The tracker | [tracker.md](docs/tracker.md) |
 | The weekly evidence update | [automation.md](docs/automation.md) |
-| The 90-day plan and the Worker | [strategy.md](docs/strategy.md) |
+| Going live | [launch.md](docs/launch.md) |
 
-The full plan is in [docs/plan.md](docs/plan.md). Changes are in [CHANGELOG.md](CHANGELOG.md).
+The plans are in [docs/plan.md](docs/plan.md) (0.1) and [docs/plan-job-search.md](docs/plan-job-search.md) (0.2). Changes are in [CHANGELOG.md](CHANGELOG.md).
 
 ## Found a mistake?
 
