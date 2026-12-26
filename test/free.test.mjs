@@ -66,6 +66,19 @@ test("WARN: California and Texas rows, exact name match, and no signal without a
   assert.match(s.events[1].summary, /Austin, Texas/);
   valid({ layoffs: s });
   assert.equal(warnSignal({ ...base, name: "Nobody Co" }, ca, TODAY, []), null);
+  assert.equal(s.status, "verified");
+  assert.match(s.summary, /^2 WARN notices name Acme Health\./);
+});
+
+test("WARN: a one-word name match is claimed, with a question for a reviewer", () => {
+  const rows = txRows([["NOTICE_DATE", "JOB_SITE_NAME", "TOTAL_LAYOFF_NUMBER", "LayOff_Date", "CITY_NAME"],
+    ["45000", "Trellis Company", "105", "45020", "Round Rock"]], { url: "https://twc/x.xlsx", title: "WARN", publisher: "Texas Workforce Commission" });
+  const s = warnSignal({ ...base, id: "trellis", name: "Trellis" }, rows, TODAY, ["TX"]);
+  assert.equal(s.status, "claimed");
+  assert.equal(s.events[0].status, "claimed");
+  assert.match(s.summary, /^1 WARN notice names Trellis\./);
+  assert.equal(s.open_questions.length, 1);
+  valid({ layoffs: s });
 });
 
 test("a free check never replaces a signal the record has", () => {

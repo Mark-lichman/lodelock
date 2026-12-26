@@ -123,15 +123,20 @@ export function warnSignal(company, rows, today, searched) {
   if (key.length < 3) return null;
   const hits = rows.filter((r) => r.key === key && r.date);
   if (!hits.length) return null;
+  // A one-word name such as "Trellis" often belongs to another company, so its match stays claimed until a reviewer checks it.
+  const oneWord = !key.includes(" ");
+  const status = oneWord ? "claimed" : "verified";
   const events = hits.sort((a, b) => a.date.localeCompare(b.date)).map((r) => ({
     date: r.date, ...(r.count ? { count: r.count } : {}),
     summary: `WARN notice${r.type ? ` (${r.type.toLowerCase()})` : ""} for ${r.name}${r.place ? `, ${r.place}` : ""}${r.notice ? `, filed ${r.notice}` : ""}.`.slice(0, 600),
-    status: "verified", sources: [{ ...r.source, accessed: today, kind: "primary" }],
+    status, sources: [{ ...r.source, accessed: today, kind: "primary" }],
   }));
+  const n = events.length;
   return {
-    status: "verified",
-    summary: `${events.length} WARN notice${events.length > 1 ? "s" : ""} name ${company.name}. Matched by the exact company name, so check that each notice is this company.`,
+    status,
+    summary: `${n} WARN ${n > 1 ? "notices name" : "notice names"} ${company.name}. Matched by the exact company name, so check that each notice is this company.`,
     events, searched,
+    ...(oneWord ? { open_questions: ["The company name is one word, so the notice is likely another company with that name. Check the place and the date."] } : {}),
   };
 }
 
