@@ -100,8 +100,8 @@
 
   <section class="card" aria-labelledby="h-want">
     <h2 id="h-want">2. What you want</h2>
-    <span class="lbl">How long can you search before you need a new job?</span>
-    <div class="checks" id="months" role="radiogroup" aria-label="Search length"></div>
+    <span class="lbl" id="monthsQ">How long can you wait to find the right company?</span>
+    <div class="checks" id="months" role="radiogroup" aria-labelledby="monthsQ"></div>
     <p class="small muted" style="margin-top:6px">A 1 or 3 month search counts the mission signals that matter less to you for less, and leans on companies hiring now.</p>
     <label for="start">Search starts</label><input type="date" id="start">
     <label for="titles">Target titles <span class="hint">one per line, at most 10</span></label>
@@ -138,7 +138,7 @@
 
 <script type="module">
 import { emptyProfile, localRead, applyRead, aiReadRequest, checkProfile, cleanRead, fromScoutProfileMd, toScoutProfileMd, toScoutConfig, inferWant,
-  SKILL_LEVELS, FUNCTIONS, LEVELS, STAGES, SEARCH_MONTHS } from "./profile.js";
+  SKILL_LEVELS, FUNCTIONS, LEVELS, STAGES, SEARCH_MONTHS, SEARCH_KEY, searchMonths, TIME_QUESTION } from "./profile.js";
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -148,8 +148,12 @@ const LABELS = { engineering: "Engineering", product: "Product", design: "Design
   junior: "Junior", mid: "Mid", senior: "Senior", staff: "Staff or principal", lead: "Lead or manager", director: "Director", exec: "Executive",
   seed: "Seed", early: "Early", growth: "Growth", late: "Late", public: "Public", nonprofit: "Nonprofit", any: "Any" };
 
+// The search length radios read as answers to "How long can you wait?", the same words as the mission page.
+for (const o of TIME_QUESTION.options) LABELS[String(o.months)] = o.label;
 let profile = emptyProfile();
 try { const saved = JSON.parse(localStorage.getItem("lodelock_profile") || "null"); if (saved && !checkProfile(saved).length) profile = saved; } catch {}
+// No profile yet: start from the answer the mission page saved.
+try { const s = searchMonths(null, JSON.parse(localStorage.getItem(SEARCH_KEY) || "null")); if (s && !localStorage.getItem("lodelock_profile")) profile.search.months = s; } catch {}
 
 function checks(id, values, chosen, type = "checkbox") {
   $(id).innerHTML = values.map((v) => `<label><input type="${type}" name="${id}" value="${v}" ${chosen.includes(v) ? "checked" : ""}> ${esc(LABELS[v] ?? (v === "1" ? "1 month" : `${v} months`))}</label>`).join("");
@@ -229,7 +233,7 @@ function showErrors(errs) {
 function save() {
   profile = collect();
   if (!showErrors(checkProfile(profile))) return false;
-  try { localStorage.setItem("lodelock_profile", JSON.stringify(profile)); } catch {}
+  try { localStorage.setItem("lodelock_profile", JSON.stringify(profile)); localStorage.setItem(SEARCH_KEY, JSON.stringify({ months: profile.search.months })); } catch {}
   return true;
 }
 

@@ -107,6 +107,8 @@ test("the long plan fits the schema, cites its target and checks every draft", (
   const noProfile = longPlan({ mission, company: duolingo, today: TODAY });
   assert.ok(validPlan(noProfile), JSON.stringify(validPlan.errors));
   assert.equal(noProfile.search_months, 6);
+  assert.equal(longPlan({ mission, company: duolingo, search: { months: 1 }, today: TODAY }).search_months, 1, "the mission page answer, without a profile");
+  assert.equal(longPlan({ mission, company: duolingo, profile: profile(12), search: { months: 1 }, today: TODAY }).search_months, 12, "the profile wins");
   for (const c of registry.companies) assert.ok(validPlan(longPlan({ mission, company: c, today: TODAY })), c.id);
   const md = fullMarkdown(longPlan({ mission, company: duolingo, profile: profile(), roles: ROLES, history: HISTORY, today: TODAY }));
   assert.match(md, /commit\.\n\n## Target role/);

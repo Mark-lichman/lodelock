@@ -100,3 +100,13 @@ test("the prompt clips hostile input", () => {
   const p = prompt({ company: { name: "A".repeat(10_000), signals: Array(50).fill({ key: "k", summary: "s".repeat(10_000) }) }, mission: { roles: [] }, skills: "z".repeat(10_000) });
   assert.ok(p.length < 12_000, String(p.length));
 });
+
+test("own words keep no end mark inside the plan's sentences", async () => {
+  const { templatePlan } = await import("../web/strategy.js");
+  const registry = JSON.parse((await import("node:fs")).readFileSync(new URL("../web/registry.json", import.meta.url), "utf8"));
+  const mission = { format: "lodelock-mission/1", roles: [], own_words: { work: "Lead product for AI tools that take admin work off clinicians." }, weights: {}, dealbreakers: [] };
+  const plan = templatePlan({ mission, company: registry.companies[0], skills: "", today: new Date("2026-12-25") });
+  const text = JSON.stringify(plan);
+  assert.doesNotMatch(text, /clinicians\.[ ,]/);
+  assert.match(plan.draft.project.title, /clinicians$/);
+});

@@ -147,3 +147,14 @@ test("the AI read handles short input, a decline and a broken answer", async () 
   assert.equal((await readProfile(fakeClient({ nope: 1 }), { resume })).status, 502);
   assert.equal(cleanRead({ summary: "s", skills: [], experience: { years: "ten", recent_titles: [] } }), null);
 });
+
+test("the wait question: one answer for every page, the profile's first", async () => {
+  const { TIME_QUESTION, SEARCH_MONTHS, searchMonths, timeLabel } = await import("../web/profile.js");
+  assert.deepEqual(TIME_QUESTION.options.map((o) => o.months), SEARCH_MONTHS);
+  assert.equal(searchMonths({ search: { months: 3 } }, { months: 12 }), 3);
+  assert.equal(searchMonths(null, { months: 12 }), 12);
+  assert.equal(searchMonths({ search: { months: 5 } }, { months: 7 }), null, "unknown values do not count");
+  assert.equal(searchMonths(null, null), null);
+  assert.match(timeLabel(1), /within a month/);
+  assert.equal(timeLabel(2), null);
+});

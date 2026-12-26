@@ -131,7 +131,8 @@ const WEAK = new Set(["none", "concern", "against"]);
 // Offline plan from the evidence alone. No AI, no network.
 export function templatePlan({ mission, company, skills = "", today = new Date() }) {
   const match = matchCompany(company, mission, today);
-  const work = mission.roles?.[0]?.title || mission.own_words?.work || "the work you want";
+  // Own words are a sentence: drop its end mark, because the plan puts the work inside other sentences.
+  const work = (mission.roles?.[0]?.title || mission.own_words?.work || "the work you want").trim().replace(/[.!?]+$/, "");
   const important = match.rows.filter((r) => r.weight >= 2);
   const toCheck = important.filter((r) => WEAK.has(r.fit) || r.signal?.status !== "verified" || r.signal?.stale_since).slice(0, 4);
   const careers = company.website ? `${company.website.replace(/\/$/, "")}` : `${company.name}'s website`;

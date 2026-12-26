@@ -8,6 +8,28 @@ export const SKILL_LEVELS = ["learning", "working", "strong", "expert"];
 export const REMOTE = ["only", "ok", "no"];
 export const STAGES = ["seed", "early", "growth", "late", "public", "nonprofit", "any"];
 export const SEARCH_MONTHS = [1, 3, 6, 12];
+
+// How long the person can wait for the right company. The mission page asks it, and the profile shows it too.
+// The profile's value wins. Without a profile, the mission page saves it alone under SEARCH_KEY.
+export const SEARCH_KEY = "lodelock_search";
+export const TIME_QUESTION = {
+  prompt: "How long can you wait to find the right company?",
+  help: "If you need a job soon, Lodelock counts the mission signals that matter less to you for less, and leans on companies hiring now.",
+  options: [
+    { months: 1, label: "Not long: I need a job within a month" },
+    { months: 3, label: "About 3 months" },
+    { months: 6, label: "About 6 months" },
+    { months: 12, label: "A year or more: I can wait for the right company" },
+  ],
+};
+export const timeLabel = (months) => TIME_QUESTION.options.find((o) => o.months === months)?.label ?? null;
+
+// The search length in months: the profile's, else the saved answer, else null (not asked yet).
+export function searchMonths(profile, search) {
+  if (SEARCH_MONTHS.includes(profile?.search?.months)) return profile.search.months;
+  if (SEARCH_MONTHS.includes(search?.months)) return search.months;
+  return null;
+}
 export { FUNCTIONS, LEVELS };
 
 // --- Contact lines ---

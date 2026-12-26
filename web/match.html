@@ -99,9 +99,9 @@
     <div class="bar" id="bar">
       <p class="banner" id="noProfile" hidden><a href="profile.html">Add a profile</a> to see hiring fit: which open roles fit you, and how much each company hired for work like yours this year.</p>
       <p class="small muted" id="offline" hidden>Hiring data is offline. The ranking below uses governance only.</p>
-      <div class="row" id="hireControls" hidden>
-        <label>Search length <select id="months"><option value="1">1 month</option><option value="3">3 months</option><option value="6">6 months</option><option value="12">12 months</option></select></label>
-        <label>Sort by <select id="sort"><option value="governance">Governance</option><option value="hiring">Hiring fit</option></select></label>
+      <div class="row">
+        <label>How long you can wait <select id="months"><option value="1">1 month</option><option value="3">3 months</option><option value="6">6 months</option><option value="12">12 months or more</option></select></label>
+        <span id="hireControls" hidden><label>Sort by <select id="sort"><option value="governance">Governance</option><option value="hiring">Hiring fit</option></select></label></span>
       </div>
       <p class="banner" id="shortBanner" hidden></p>
       <div class="row">
@@ -113,6 +113,7 @@
         </span>
       </div>
     </div>
+    <p class="banner" id="allHidden" hidden></p>
     <ol class="list" id="ranked"></ol>
     <div id="outBox" hidden>
       <h2>Ruled out by your dealbreakers</h2>
@@ -128,6 +129,7 @@
 import { matchAll, highlights, FIT_LABELS, DEALBREAKER_LABELS } from "./match.js";
 import { DEPTH_LABELS } from "./evidence.js";
 import { sourceList } from "./company.js";
+import { SEARCH_KEY, searchMonths } from "./profile.js";
 import { companyHiring, hiringLine, searchFactor, searchDefaults, loweredCount, workLikeYours, workLikeYoursText, yearAgo } from "./fit.js";
 
 const $ = (id) => document.getElementById(id);
@@ -168,10 +170,11 @@ async function start() {
       ]);
       hiring = { open: group(open.roles ?? []), history: group(hist.history ?? []) };
     } catch { hiring = null; }
-    const months = profile.search?.months ?? 6;
-    $("months").value = String(months);
-    applyDefaults(months);
   }
+  // The answer from the mission page or the profile. Not asked yet: 6 months, the full match.
+  const months = searchMonths(profile, load(SEARCH_KEY)) ?? 6;
+  $("months").value = String(months);
+  applyDefaults(months);
   const mission = load("lodelock_mission");
   if (isMission(mission)) render(mission); else $("nomission").hidden = false;
 }
@@ -244,6 +247,7 @@ $("openOnly").onchange = () => current && render(current);
 $("sort").onchange = () => current && render(current);
 $("months").onchange = () => {
   const months = Number($("months").value);
+  save(SEARCH_KEY, { months });
   if (profile) { profile.search = { ...profile.search, months }; save("lodelock_profile", profile); }
   applyDefaults(months);
   if (current) render(current);
@@ -253,8 +257,8 @@ const remoteable = (r) => r.remote === true || /\bremote\b/i.test(r.location ?? 
 
 function render(mission) {
   current = mission;
-  const months = profile ? Number($("months").value) : 6;
-  const all = matchAll(mission, registry, new Date(), { factor: profile ? searchFactor(months) : 1 });
+  const months = Number($("months").value);
+  const all = matchAll(mission, registry, new Date(), { factor: searchFactor(months) });
   for (const m of [...all.ranked, ...all.ruledOut]) {
     const company = registry.companies.find((c) => c.id === m.id);
     if (profile) m.warn = workLikeYoursText(workLikeYours(company, profile));
@@ -277,11 +281,17 @@ function render(mission) {
   $("hireControls").hidden = !profile;
   $("sort").disabled = !hiring;
   $("hireFilters").hidden = !hiring;
-  const lowered = profile ? loweredCount(mission, months) : 0;
+  const lowered = loweredCount(mission, months);
   $("shortBanner").hidden = !lowered;
-  if (lowered) $("shortBanner").textContent = `Your ${months} month search counts ${lowered} mission signal${lowered === 1 ? "" : "s"} at ${searchFactor(months) === 0.5 ? "half" : "three-quarter"} weight. Signals you marked "matters a lot" and your dealbreakers keep full weight. Change the search length to see the full match.`;
+  if (lowered) $("shortBanner").textContent = `Your ${months} month search counts ${lowered} mission signal${lowered === 1 ? "" : "s"} at ${searchFactor(months) === 0.5 ? "half" : "three-quarter"} weight. Signals you marked "matters a lot" and your dealbreakers keep full weight. Choose a longer wait to see the full match.`;
 
   $("ranked").innerHTML = ranked.map((m, i) => card(m, i, false)).join("");
+  // Every company hidden by a filter: say which one, so the page is never blank without a reason.
+  $("allHidden").hidden = !(hidden && !ranked.length);
+  if (hidden && !ranked.length) {
+    const why = $("openOnly").checked && hiring ? 'No company has an open role that fits your profile yet. Untick "Open roles that fit only"' : "Your filters hide every company. Untick a filter";
+    $("allHidden").textContent = `${why} to see all ${hidden}.`;
+  }
   $("ruledOut").innerHTML = ruledOut.map((m, i) => card(m, i, true)).join("");
   $("outBox").hidden = !ruledOut.length;
   $("count").textContent = `${ranked.length} ranked${ruledOut.length ? `, ${ruledOut.length} ruled out` : ""}${hidden ? `, ${hidden} hidden` : ""}`;
