@@ -72,9 +72,32 @@ export function isDraft(d) {
     nonEmpty(d.weeks) && d.weeks.every((w) => strings(w, ["label", "focus"]) && nonEmpty(w.tasks));
 }
 
+// The long plan's AI shape: the 0.1 draft plus one message per touchpoint kind.
+// It has no field for a person's name: messages address a role, and placeholders stand in for the rest.
+export const LONG_SCHEMA = {
+  type: "object", additionalProperties: false, required: ["draft", "messages"],
+  properties: {
+    draft: DRAFT_SCHEMA,
+    messages: {
+      type: "object", additionalProperties: false, required: ["engage", "share", "ask"],
+      properties: {
+        engage: { type: "string", description: "A reply to one of the team's public posts or talks, under 75 words. Use <topic> for the post." },
+        share: { type: "string", description: "A note that sends the portfolio project write-up to the target role, under 120 words. Use <link> for the link." },
+        ask: { type: "string", description: "One clear ask: a 20 minute talk or a referral for an open role, under 75 words." },
+      },
+    },
+  },
+};
+
+export function isLongDraft(d) {
+  return !!d && isDraft(d.draft) && ["engage", "share", "ask"].every((k) => typeof d.messages?.[k] === "string");
+}
+
 // What the page sends to the Worker: only the mission's work, the person's own skills note,
 // and the company's public evidence. Clipped so a large file cannot run up the bill.
-export function strategyRequest(mission, company, skills = "") {
+// extra (the long plan): profile skills, strengths and titles, the target role, the company's role titles and the
+// search length. Never the resume text, the rules or the pay floor.
+export function strategyRequest(mission, company, skills = "", extra = null) {
   const roles = (mission.roles ?? []).slice(0, 3).map((r) => ({ title: clip(r.title, 120), buyer: clip(r.buyer, 300), problem: clip(r.problem, 300), offer: clip(r.offer, 300) }));
   const own = Object.fromEntries(Object.entries(mission.own_words ?? {}).map(([k, v]) => [k, clip(v, 400)]).filter(([, v]) => v));
   const signals = Object.entries(company.signals ?? {}).map(([key, s]) => ({
@@ -85,6 +108,21 @@ export function strategyRequest(mission, company, skills = "") {
     mission: { persona: clip(mission.persona, 300), roles, own_words: own, weights: mission.weights ?? {}, dealbreakers: mission.dealbreakers ?? [] },
     skills: clip(skills, 800),
     company: { id: company.id, name: clip(company.name, 120), country: company.country, mission: clip(company.mission, 400), signals },
+    ...(extra ? { long: longRequest(extra) } : {}),
+  };
+}
+
+function longRequest({ profile, target, roles = [], months }) {
+  const p = profile ?? {};
+  return {
+    search_months: [1, 3, 6, 12].includes(months) ? months : 6,
+    profile: {
+      skills: (p.skills ?? []).slice(0, 30).map((x) => clip(x.name, 60)),
+      strengths: (p.strengths ?? []).slice(0, 5).map((x) => clip(x, 200)),
+      titles: (p.want?.titles ?? []).slice(0, 10).map((x) => clip(x, 80)),
+    },
+    target: target ? { role: clip(target.role, 100), team: clip(target.team, 100), why: clip(target.why, 300) } : null,
+    roles: roles.filter((r) => !r.closed_at).slice(0, 15).map((r) => clip(r.title, 120)),
   };
 }
 

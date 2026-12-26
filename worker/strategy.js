@@ -1,6 +1,6 @@
 // POST /api/lodelock/strategy: a mission and one company's evidence -> a 90-day plan draft.
 // The client is passed in, so tests run without the network or the SDK.
-import { DRAFT_SCHEMA, isDraft } from "../web/strategy.js";
+import { DRAFT_SCHEMA, LONG_SCHEMA, isDraft, isLongDraft } from "../web/strategy.js";
 
 export const MODEL = "claude-opus-5-5";
 // On a policy decline the API reroutes to a fallback model inside the same call.
@@ -19,6 +19,31 @@ Write a plan they can follow:
 - Plain words, short sentences, no hype, no em dashes.`;
 
 const clip = (v, max) => String(v ?? "").replace(/\s+/g, " ").trim().slice(0, max);
+
+// The long plan adds three message drafts. Dates, the target role and the research list are made in the browser.
+export const LONG_SYSTEM = `${SYSTEM}
+
+This plan is longer than 90 days. The person aims to be known by one role at the company before a job opens.
+- Write three short messages: engage (a reply to a public post), share (sends the project write-up) and ask (one clear ask).
+- Address the target role, never a named person. Never invent a person's name, a post title or a number.
+- Use placeholders in angle brackets for what the person fills in: <topic>, <link>, <open role>, <your past team>.
+- Use numbers only if they appear in the profile or the evidence. Avoid stock phrases such as "reach out", "passionate" and "touch base".`;
+
+export function longPrompt(l) {
+  if (!l || typeof l !== "object") return "";
+  const list = (a, n, m) => (Array.isArray(a) ? a : []).slice(0, n).map((x) => clip(x, m)).filter(Boolean);
+  const t = l.target ?? {};
+  return [
+    "",
+    "LONG PLAN",
+    `Search length: ${[1, 3, 6, 12].includes(l.search_months) ? l.search_months : 6} months`,
+    t.role ? `Target role: ${clip(t.role, 100)}, team: ${clip(t.team, 100)}. ${clip(t.why, 300)}` : "",
+    `Their skills: ${list(l.profile?.skills, 30, 60).join(", ") || "(none given)"}`,
+    `Their strengths: ${list(l.profile?.strengths, 5, 200).join("; ") || "(none given)"}`,
+    `Titles they want: ${list(l.profile?.titles, 10, 80).join(", ") || "(none given)"}`,
+    `Open roles at the company: ${list(l.roles, 15, 120).join("; ") || "(none known)"}`,
+  ].filter((x) => x !== "").join("\n");
+}
 
 export function prompt(b) {
   const m = b?.mission ?? {};
@@ -44,6 +69,7 @@ export function prompt(b) {
     c.mission ? `Stated mission: ${clip(c.mission, 400)}` : "",
     "Governance evidence:",
     ...signals,
+    longPrompt(b?.long),
   ].filter((l) => l !== "").join("\n");
 }
 
@@ -56,10 +82,11 @@ export async function strategy(client, b) {
   if (!name) return reply({ error: "Pick a company first." }, 400);
   if (!any) return reply({ error: "Add your roles or your own words to the mission first." }, 400);
   try {
+    const long = !!b?.long;
     const res = await client.beta.messages.create({
       model: MODEL, max_tokens: 16000, ...FALLBACK,
-      output_config: { effort: "medium", format: { type: "json_schema", schema: DRAFT_SCHEMA } },
-      system: SYSTEM,
+      output_config: { effort: "medium", format: { type: "json_schema", schema: long ? LONG_SCHEMA : DRAFT_SCHEMA } },
+      system: long ? LONG_SYSTEM : SYSTEM,
       messages: [{ role: "user", content: prompt(b) }],
     });
     if (res.stop_reason === "refusal") return reply({ error: "Could not draft a plan from this mission. Try rewording a role." }, 422);
@@ -67,6 +94,10 @@ export async function strategy(client, b) {
     const text = res.content.find((c) => c.type === "text")?.text;
     let draft;
     try { draft = JSON.parse(text); } catch { return reply({ error: "The draft came back broken. Try again." }, 502); }
+    if (long) {
+      if (!isLongDraft(draft)) return reply({ error: "The draft came back incomplete. Try again." }, 502);
+      return reply({ draft: draft.draft, messages: draft.messages, model: res.model });
+    }
     if (!isDraft(draft)) return reply({ error: "The draft came back incomplete. Try again." }, 502);
     return reply({ draft, model: res.model });
   } catch (e) {

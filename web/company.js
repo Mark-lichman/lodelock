@@ -222,5 +222,5 @@ export function companyPage(company, mission, today = new Date(), candidates = [
     ${governanceSection(company, m.rows, mission)}
     ${candidatesSection(candidates)}
     ${rolesSection(roles, profile)}
-    <p class="actions">${mission ? `<a class="btn" href="plan.html?company=${encodeURIComponent(company.id)}">Make a 90-day plan</a>` : ""}<a class="btn ghost" href="match.html">Back to the list</a></p>`;
+    <p class="actions">${mission ? `<a class="btn" href="plan.html?company=${encodeURIComponent(company.id)}">Make a plan</a>` : ""}<a class="btn ghost" href="match.html">Back to the list</a></p>`;
 }

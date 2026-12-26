@@ -18,6 +18,7 @@
 - **Live roles:** the Worker reads a company's job board before the company page lists a role as open, and the hourly cron reads up to `BOARD_CHECKS_PER_RUN` boards (20). Both close roles the board dropped.
 - **Keyword check:** each open role on the company page checks the resume against the posting in the browser, with `@pranavraut033/ats-checker` 2.0.0 (MIT), vendored in `web/vendor/`. Only the role id goes to the Worker. The page calls the result a keyword match, not an ATS score.
 - **Work like yours:** a warning on the card and the company page when a company says it replaces roles like the person's own. It does not change the score.
+- **Attention strategy:** the plan page makes a `lodelock-plan/2` plan with a target role cited from the roles history, a research list of searches, and dated touchpoints over the search length. Asks come at most once per 90 days. Every draft message passes job scout's fact check. The AI draft adds three messages and has no field for a person's name. See docs/strategy.md.
 - Rankings shift slightly: the two new signals add to every company's best possible score, so near ties swap places. No company moves on or off the ruled-out list.
 
 ## 0.1.0 (first release)
