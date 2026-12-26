@@ -82,7 +82,7 @@
     <div class="card"><h2>Questions to ask</h2><ul id="questions"></ul></div>
     <div class="card"><h2>Week by week</h2><div id="weeks"></div></div>
 
-    <div class="actions"><button class="btn" type="button" id="download">Download the plan</button></div>
+    <div class="actions"><button class="btn" type="button" id="download">Download the plan</button><a class="btn ghost" href="tracker.html">Track it</a></div>
     <p class="small">The plan is a starting point. Check every claim about the company against the evidence on the match page.</p>
   </section>
 </main>
@@ -165,7 +165,12 @@ async function start() {
 }
 
 $("skills").oninput = (e) => { plan.skills = e.target.value; save(); };
-$("reset").onclick = () => { plan = fresh(); $("aiErr").hidden = true; render(); };
+$("reset").onclick = () => {
+  const started = plan.touchpoints?.some((t) => t.state !== "todo") || plan.applied?.length || plan.notes;
+  if (started && !confirm("This makes a new plan and clears the steps you marked in the tracker. Your notes and applications stay. Go on?")) return;
+  plan = { ...fresh(), ...(plan.notes ? { notes: plan.notes } : {}), ...(plan.applied ? { applied: plan.applied } : {}) };
+  $("aiErr").hidden = true; render();
+};
 $("draft").onclick = async () => {
   const btn = $("draft"); btn.disabled = true; btn.textContent = "Drafting, about a minute...";
   $("aiErr").hidden = true;
