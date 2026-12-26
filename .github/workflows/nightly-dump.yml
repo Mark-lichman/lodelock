@@ -1,0 +1,54 @@
+name: nightly dump
+
+# Every night: pull the public database dump, write changed company files to git through a pull request
+# that this job merges once the checks pass, and publish the dump as a CC BY 4.0 release.
+# It does nothing until the repository variable LODELOCK_API is set. See docs/database.md.
+on:
+  schedule:
+    - cron: "23 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: nightly-dump
+  cancel-in-progress: false
+
+jobs:
+  dump:
+    if: ${{ vars.LODELOCK_API != '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Pull the dump
+        env:
+          LODELOCK_API: ${{ vars.LODELOCK_API }}
+        run: node scripts/pull-dump.mjs
+      - run: node scripts/build-registry.mjs
+      - run: npm run validate
+      - run: npm test
+      - name: Merge the changes and publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain -- registry web/registry.json)" ]; then echo "no changes"; exit 0; fi
+          date=$(date -u +%F)
+          branch="dump/$date"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add registry web/registry.json
+          git commit -m "Database dump for $date"
+          git push --force origin "$branch"
+          gh pr create --title "Database dump for $date" \
+            --body "The nightly copy of the public database. Every change in it is in the database change log at ${{ vars.LODELOCK_API }}changes."
+          gh pr merge "$branch" --squash --delete-branch
+          gh release create "dump-$date" dump/companies.json --title "Database dump $date" \
+            --notes "Lodelock company records, CC BY 4.0. Rebuild a database with: node scripts/import-registry.mjs --dump=companies.json"

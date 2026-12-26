@@ -7,6 +7,8 @@
 //   node scripts/update.mjs --only=etsy     check one company
 //
 // Env: SEC_USER_AGENT, a name and contact email for the SEC (EDGAR is skipped without it).
+//      LODELOCK_API and LODELOCK_WRITE_KEY: read companies from the database API and write stale
+//      marks through it, instead of the YAML files. The nightly dump then brings the marks to git.
 // Output: docs/updates/<date>.md when there is anything to report. Exit code 0 either way.
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from "node:fs";
 import { join, dirname } from "node:path";
@@ -25,6 +27,32 @@ export function loadCompanies(dir = join(root, "registry")) {
     const text = readFileSync(join(dir, f), "utf8");
     return { file: join(dir, f), text, company: parse(text) };
   });
+}
+
+// Companies from the database dump, in the same shape loadCompanies() returns, without files.
+export async function loadCompaniesFromApi(api, { fetch }) {
+  const res = await fetch(new URL("dump", api.endsWith("/") ? api : api + "/"));
+  if (!res.ok) throw new Error(`dump: HTTP ${res.status}`);
+  const { companies } = await res.json();
+  return companies.map((company) => ({ file: null, text: null, company }));
+}
+
+// Send each stale mark or clear to the API. Returns the number of signals changed.
+export async function writeStaleToApi(results, api, key, { fetch }) {
+  let changed = 0;
+  const base = api.endsWith("/") ? api : api + "/";
+  for (const r of results) {
+    for (const ch of r.stale) {
+      const res = await fetch(new URL(`companies/${encodeURIComponent(r.company.id)}/signals/${encodeURIComponent(ch.key)}`, base), {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}` },
+        body: JSON.stringify({ stale_since: ch.action === "mark" ? ch.date : null, reason: `weekly stale check: newest source ${ch.newest}` }),
+      });
+      if (!res.ok) throw new Error(`stale ${r.company.id}.${ch.key}: HTTP ${res.status}`);
+      if ((await res.json()).changed) changed++;
+    }
+  }
+  return changed;
 }
 
 // Runs every check. `fetch` is passed in so tests run offline.
@@ -80,16 +108,23 @@ async function main() {
   const dry = args.includes("--dry-run");
   const only = args.find((a) => a.startsWith("--only="))?.slice(7);
   const today = new Date();
-  let entries = loadCompanies();
+  const api = process.env.LODELOCK_API;
+  const key = process.env.LODELOCK_WRITE_KEY;
+  if (api && !key) throw new Error("LODELOCK_API needs LODELOCK_WRITE_KEY");
+  let entries = api ? await loadCompaniesFromApi(api, { fetch: globalThis.fetch }) : loadCompanies();
   if (only) entries = entries.filter((e) => e.company.id === only);
   const results = await runUpdate(entries, { fetch: globalThis.fetch, userAgent: process.env.SEC_USER_AGENT, today });
   const report = renderReport(results, today);
   const news = results.some((r) => r.leads.length || r.stale.length);
   if (dry) { console.log(report); return; }
-  for (const r of results) {
-    if (!r.stale.length) continue;
-    const e = entries.find((x) => x.company.id === r.company.id);
-    writeFileSync(e.file, applyStale(e.text, r.stale));
+  if (api) {
+    console.log(`stale marks sent to the database: ${await writeStaleToApi(results, api, key, { fetch: globalThis.fetch })}`);
+  } else {
+    for (const r of results) {
+      if (!r.stale.length) continue;
+      const e = entries.find((x) => x.company.id === r.company.id);
+      writeFileSync(e.file, applyStale(e.text, r.stale));
+    }
   }
   if (news) {
     mkdirSync(join(root, "docs", "updates"), { recursive: true });

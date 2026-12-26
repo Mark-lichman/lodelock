@@ -11,9 +11,13 @@ const out = join(root, "web", "registry.json");
 
 const pickSource = (s) => ({ url: s.url, title: s.title, publisher: s.publisher, kind: s.kind, ...(s.published ? { published: s.published } : {}), ...(s.quote ? { quote: s.quote } : {}) });
 
-export function buildRegistry() {
-  const companies = readdirSync(join(root, "registry")).filter((f) => f.endsWith(".yaml")).sort().map((f) => {
-    const c = parse(readFileSync(join(root, "registry", f), "utf8"));
+export function loadDocs(dir = join(root, "registry")) {
+  return readdirSync(dir).filter((f) => f.endsWith(".yaml")).sort().map((f) => parse(readFileSync(join(dir, f), "utf8")));
+}
+
+// The match page's registry.json, from company records (YAML files or the database dump).
+export function buildRegistry(docs = loadDocs()) {
+  const companies = docs.map((c) => {
     const signals = {};
     for (const [key, s] of Object.entries(c.signals ?? {})) {
       signals[key] = {
