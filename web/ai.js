@@ -81,7 +81,15 @@ The person aims to be known by one role at the company before a job opens. The p
 - Each message names one specific, checkable detail about the team as a placeholder, such as <one specific thing the team shipped>, so it never reads as a form letter.
 - Address the target role, never a named person. Never invent a person's name, a post title or a number.
 - Use placeholders in angle brackets for what the person fills in: <topic>, <link>, <open role>, <your past team>.
-- Use numbers only if they appear in the profile or the evidence. Avoid stock phrases such as "reach out", "passionate" and "touch base".`;
+- Use numbers only if they appear in the profile or the evidence. Avoid stock phrases such as "reach out", "passionate" and "touch base".
+- If the person gave stories, each message cites one story by its exact title in one sentence. Spread the stories across the messages. Then write one bridge per story: a sentence that ties it to this company's work. Use only the story's own facts. If there are no stories, return an empty bridges list.`;
+
+// The person's stories, as the plan picked them. The person sees this text before it is sent.
+function storyLines(stories) {
+  const s = (Array.isArray(stories) ? stories : []).slice(0, 3).filter((x) => clip(x?.title, 60));
+  if (!s.length) return ["Their stories: (none given)"];
+  return ["Their stories:", ...s.map((x, i) => `${i + 1}. ${clip(x.title, 60)}. Proves: ${clip(x.proves, 200)} Customer: ${clip(x.customer, 100)}. Their decision: ${clip(x.decision, 200)} Number: ${clip(x.number, 200)} Result: ${clip(x.result, 200)}`)];
+}
 
 export function longPrompt(l) {
   if (!l || typeof l !== "object") return "";
@@ -96,6 +104,7 @@ export function longPrompt(l) {
     `Their strengths: ${list(l.profile?.strengths, 5, 200).join("; ") || "(none given)"}`,
     `Titles they want: ${list(l.profile?.titles, 10, 80).join(", ") || "(none given)"}`,
     `Open roles at the company: ${list(l.roles, 15, 120).join("; ") || "(none known)"}`,
+    ...storyLines(l.stories),
   ].filter((x) => x !== "").join("\n");
 }
 
@@ -153,7 +162,7 @@ export const PLAN_STEP = {
     try { draft = JSON.parse(textOf(res)); } catch { return reply({ error: "The draft came back broken. Try again." }, 502); }
     if (built.long) {
       if (!isLongDraft(draft)) return reply({ error: "The draft came back incomplete. Try again." }, 502);
-      return reply({ draft: draft.draft, messages: draft.messages, model: res.model });
+      return reply({ draft: draft.draft, messages: draft.messages, bridges: Array.isArray(draft.bridges) ? draft.bridges.slice(0, 3) : [], model: res.model });
     }
     if (!isDraft(draft)) return reply({ error: "The draft came back incomplete. Try again." }, 502);
     return reply({ draft, model: res.model });

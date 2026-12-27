@@ -75,7 +75,7 @@ export function isDraft(d) {
 // The long plan's AI shape: the 0.1 draft plus one message per touchpoint kind.
 // It has no field for a person's name: messages address a role, and placeholders stand in for the rest.
 export const LONG_SCHEMA = {
-  type: "object", additionalProperties: false, required: ["draft", "messages"],
+  type: "object", additionalProperties: false, required: ["draft", "messages", "bridges"],
   properties: {
     draft: DRAFT_SCHEMA,
     messages: {
@@ -87,6 +87,16 @@ export const LONG_SCHEMA = {
         ask: { type: "string", description: "One clear ask: a 20 minute talk or a referral for an open role, under 75 words." },
       },
     },
+    bridges: {
+      type: "array", description: "One per story in the request, in the same order. Empty if the request has no stories.",
+      items: {
+        type: "object", additionalProperties: false, required: ["title", "bridge"],
+        properties: {
+          title: { type: "string", description: "The story's title, exactly as given." },
+          bridge: { type: "string", description: "One sentence under 40 words that ties the story to this company's work or open roles. Use only facts from the story and the evidence." },
+        },
+      },
+    },
   },
 };
 
@@ -96,8 +106,8 @@ export function isLongDraft(d) {
 
 // What the page sends to the Worker: only the mission's work, the person's own skills note,
 // and the company's public evidence. Clipped so a large file cannot run up the bill.
-// extra (the long plan): profile skills, strengths and titles, the target role, the company's role titles and the
-// search length. Never the resume text, the rules or the pay floor.
+// extra (the long plan): profile skills, strengths and titles, the target role, the company's role titles, the
+// search length, and the two or three stories the plan picked. Never the resume text, the rules or the pay floor.
 export function strategyRequest(mission, company, skills = "", extra = null) {
   const roles = (mission.roles ?? []).slice(0, 3).map((r) => ({ title: clip(r.title, 120), buyer: clip(r.buyer, 300), problem: clip(r.problem, 300), offer: clip(r.offer, 300) }));
   const own = Object.fromEntries(Object.entries(mission.own_words ?? {}).map(([k, v]) => [k, clip(v, 400)]).filter(([, v]) => v));
@@ -113,8 +123,12 @@ export function strategyRequest(mission, company, skills = "", extra = null) {
   };
 }
 
-function longRequest({ profile, target, roles = [], months }) {
+function longRequest({ profile, target, roles = [], months, stories = [] }) {
   const p = profile ?? {};
+  const told = (stories ?? []).slice(0, 3).map((s) => ({
+    title: clip(s.title, 60), proves: clip(s.proves, 200), customer: clip(s.customer, 100),
+    decision: clip(s.decision, 200), number: clip(s.number, 200), result: clip(s.result, 200),
+  }));
   return {
     search_months: [1, 3, 6, 12].includes(months) ? months : 3,
     profile: {
@@ -124,6 +138,7 @@ function longRequest({ profile, target, roles = [], months }) {
     },
     target: target ? { role: clip(target.role, 100), team: clip(target.team, 100), why: clip(target.why, 300) } : null,
     roles: roles.filter((r) => !r.closed_at).slice(0, 15).map((r) => clip(r.title, 120)),
+    ...(told.length ? { stories: told } : {}),
   };
 }
 

@@ -115,7 +115,7 @@ function rowHtml(r) {
   return `<section class="card" data-id="${esc(r.id)}">
     <div class="head"><h2>${esc(r.name)}</h2><span class="pill w-${r.when}">${WHEN[r.when]}</span><span class="small muted">${r.done.length} done, ${r.left} to do · target: ${esc(p.target?.role)}</span></div>
     ${n ? `<div class="next"><p><b>${esc(KIND_LABELS[n.kind])}</b> <span class="small muted">${esc(n.window.start)} to ${esc(n.window.end)}</span></p>
-      <p>${esc(n.action)}</p><p class="small muted">Why: ${esc(n.why)}</p>${n.draft_message ? `<blockquote>${esc(n.draft_message)}</blockquote>` : ""}
+      <p>${esc(n.action)}</p><p class="small muted">Why: ${esc(n.why)}</p>${n.draft_message ? `<blockquote>${esc(n.draft_message)}</blockquote>` : ""}${n.story ? `<p class="small muted">Story: ${esc(n.story)}</p>` : ""}
       <div class="row"><input type="text" class="note" placeholder="A note on what you did (optional)" aria-label="Note for this step" maxlength="1000">
         <button class="btn" type="button" data-act="done" data-tp="${esc(n.id)}">Mark done</button>
         <button class="btn ghost" type="button" data-act="push" data-tp="${esc(n.id)}">Push a week</button>
@@ -127,12 +127,13 @@ function rowHtml(r) {
       <label class="small" for="notes-${esc(r.id)}"><b>Notes</b></label>
       <textarea id="notes-${esc(r.id)}" class="notes" maxlength="4000">${esc(p.notes)}</textarea>
       <h3>Applications</h3>
-      ${p.applied?.length ? `<table><thead><tr><th>Date</th><th>Role</th><th>Status</th><th>Channel</th></tr></thead><tbody>${p.applied.map((a) => `<tr><td>${esc(a.date)}</td><td>${safeUrl(a.url) ? `<a href="${esc(a.url)}" rel="noopener" target="_blank">${esc(a.title)}</a>` : esc(a.title)}</td><td>${esc(a.status)}</td><td>${esc(CHANNEL_LABELS[a.channel ?? "unknown"])}</td></tr>`).join("")}</tbody></table>` : `<p class="small muted">None recorded.</p>`}
+      ${p.applied?.length ? `<table><thead><tr><th>Date</th><th>Role</th><th>Status</th><th>Channel</th><th>Story</th></tr></thead><tbody>${p.applied.map((a) => `<tr><td>${esc(a.date)}</td><td>${safeUrl(a.url) ? `<a href="${esc(a.url)}" rel="noopener" target="_blank">${esc(a.title)}</a>` : esc(a.title)}</td><td>${esc(a.status)}</td><td>${esc(CHANNEL_LABELS[a.channel ?? "unknown"])}</td><td>${esc(a.story_used ?? "")}</td></tr>`).join("")}</tbody></table>` : `<p class="small muted">None recorded.</p>`}
       <div class="row"><input type="text" class="a-title" placeholder="Role title" aria-label="Role title" maxlength="200"><input type="url" class="a-url" placeholder="Posting link (optional)" aria-label="Posting link">
         <select class="a-status" aria-label="Status">${APPLIED_STATUSES.map((s) => `<option>${s}</option>`).join("")}</select>
         <select class="a-channel" aria-label="How it reached the company">${channelOptions()}</select>
         <input type="number" class="a-days" min="0" max="365" placeholder="Days posted" aria-label="Days the role had been posted when you applied">
         <input type="text" class="a-resume" placeholder="Resume version (optional)" aria-label="Resume version" maxlength="60">
+        <select class="a-story" aria-label="The story you led with">${storyOptions(p)}</select>
         <button class="btn ghost" type="button" data-act="apply">Record</button></div>
     </details>
   </section>`;
@@ -147,6 +148,13 @@ function render() {
   worksRender();
 }
 
+// The stories to pick from: the plan's picks first, then the rest of the profile's story bank.
+function storyOptions(plan) {
+  let bank = [];
+  try { bank = parse(localStorage.getItem("lodelock_profile") ?? "null")?.stories ?? []; } catch {}
+  const titles = [...new Set([...(plan.stories ?? []), ...bank].map((s) => s?.title).filter((t) => typeof t === "string" && t.trim()))];
+  return [`<option value="">No story recorded</option>`, ...titles.map((t) => `<option value="${esc(t)}">${esc(t)}</option>`)].join("");
+}
 const channelOptions = (pick = "unknown") => CHANNELS.map((c) => `<option value="${c}"${c === pick ? " selected" : ""}>${esc(CHANNEL_LABELS[c])}</option>`).join("");
 
 // The panel reads job scout's imported rows and every plan's own applications. A channel set by hand on an
@@ -170,6 +178,7 @@ function worksRender() {
   $("worksBody").innerHTML = groupTable("By how it reached the company", w.channel)
     + groupTable("By title level", w.level)
     + groupTable("By the role's age when you applied", w.age)
+    + (w.story.length ? groupTable("By the story you led with", w.story) : "")
     + (fix.length ? `<details><summary>Set the channel for ${w.unknown.length} application${w.unknown.length > 1 ? "s" : ""} not recorded</summary>
       <p class="small muted">Pick how each one reached the company. The choice stays in this browser, and the next import keeps it.${w.unknown.length > fix.length ? ` The first ${fix.length} show here.` : ""}</p>
       <table><thead><tr><th scope="col">Date</th><th scope="col">Company and role</th><th scope="col">Channel</th></tr></thead><tbody>${fix.map((r) => `<tr><td>${esc(r.date)}</td><td>${esc(r.company)}: ${esc(r.title)}${r.interviewed ? " (reached an interview)" : ""}</td>
@@ -217,7 +226,7 @@ $("rows").addEventListener("click", (e) => {
   if (act === "undo") plans[id] = undo(plans[id], tp);
   if (act === "apply") {
     plans[id] = addApplied(plans[id], { title: card.querySelector(".a-title").value, url: card.querySelector(".a-url").value, status: card.querySelector(".a-status").value,
-      channel: card.querySelector(".a-channel").value, days_posted: card.querySelector(".a-days").value, resume_version: card.querySelector(".a-resume").value });
+      channel: card.querySelector(".a-channel").value, days_posted: card.querySelector(".a-days").value, resume_version: card.querySelector(".a-resume").value, story_used: card.querySelector(".a-story").value });
   }
   persist();
   render();
