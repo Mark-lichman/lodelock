@@ -4,6 +4,7 @@
 // See docs/design/database.md#enrichment.
 import { AUTOMATION, FOUNDER_TAGS, ROLES } from "../web/evidence.js";
 import { MODEL, ENRICH_SYSTEM, CANDIDATE_SCHEMA, enrichPrompt, ENRICH_STEP } from "../web/ai.js";
+import { usageOf } from "../web/costs.js";
 
 // The prompt, the schema and the reply check live in web/ai.js, which the browser also uses with the person's own key.
 export { MODEL, CANDIDATE_SCHEMA };
@@ -127,7 +128,7 @@ export function checkCandidates(candidates, pages) {
 }
 
 // Read the pages, ask Claude, check the quotes. Returns { status, candidates, dropped, pages } or { status, error }.
-export async function enrich(company, { fetchFn, client }) {
+export async function enrich(company, { fetchFn, client, onUsage }) {
   if (!company?.website) return { status: 400, error: "The company has no website to read." };
   const pages = await fetchPages(company.website, fetchFn);
   if (!pages.length) return { status: 422, error: "No pages could be read. The site may block robots or be down." };
@@ -137,6 +138,10 @@ export async function enrich(company, { fetchFn, client }) {
     res = await client.beta.messages.create(built.params);
   } catch (e) {
     return { status: e?.status === 429 ? 503 : 502, error: "The AI service had a problem. Try again later." };
+  }
+  const usage = usageOf(ENRICH_STEP.name, res);
+  if (usage && onUsage) {
+    try { await onUsage(usage); } catch { /* A lost usage row never fails enrichment. */ }
   }
   const { status, data } = ENRICH_STEP.check(res);
   if (status !== 200) return { status, error: data.error };

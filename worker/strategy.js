@@ -8,4 +8,4 @@ export const SYSTEM = PLAN_SYSTEM;
 export const prompt = planPrompt;
 
 // Returns { status, data }. index.js turns it into a Response.
-export const strategy = (client, b) => runStep(PLAN_STEP, b, (p) => client.beta.messages.create(p));
+export const strategy = (client, b, { onUsage } = {}) => runStep(PLAN_STEP, b, (p) => client.beta.messages.create(p), { onUsage });

@@ -4,6 +4,7 @@
 import { DRAFT_SCHEMA, LONG_SCHEMA, isDraft, isLongDraft } from "./strategy.js";
 import { READ_SCHEMA, cleanRead, stripContact } from "./profile.js";
 import { AUTOMATION, FOUNDER_TAGS, ROLES } from "./evidence.js";
+import { usageOf } from "./costs.js";
 
 export const MODEL = "claude-opus-5-5";
 // On a policy decline the API reroutes to a fallback model inside the same call.
@@ -278,11 +279,17 @@ export function ownKeyError(step, e) {
 }
 
 // Runs one step. Returns { status, data }, the shape the Worker sends and the pages read.
-export async function runStep(step, body, create, { onError = siteError } = {}) {
+// onUsage gets the token counts of every reply, even one the check rejects, because Anthropic bills it.
+export async function runStep(step, body, create, { onError = siteError, onUsage } = {}) {
   const built = step.build(body);
   if (!built.params) return built;
   try {
-    return step.check(await create(built.params), built);
+    const res = await create(built.params);
+    const usage = usageOf(step.name, res);
+    if (usage && onUsage) {
+      try { await onUsage(usage); } catch { /* A lost usage row never fails the step. */ }
+    }
+    return step.check(res, built);
   } catch (e) {
     return onError(step, e);
   }

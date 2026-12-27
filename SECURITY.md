@@ -28,5 +28,6 @@ How Lodelock treats keys:
 - **Your own key in the browser** stays in the tab (`sessionStorage`) unless you tick "Remember on this device" (`localStorage`). The browser sends it only to `api.anthropic.com`. "Forget my key" clears both.
 - **Your own copy** reads `ANTHROPIC_API_KEY` from `.dev.vars`, which git ignores.
 - **The site's key** lives in a Cloudflare secret. On jointlc.org, `SITE_KEY_AI=off` keeps it away from the resume read and the plan draft: those run on each person's own key. Once the search pass ships, it serves only pass holders, within each pass's caps.
+- **Cost counts.** Each AI call logs its step, its model and its token counts in the `ai_usage` table, on the site's key and on a person's own key alike. A row holds no text, no key, no address and no account. `GET /api/lodelock/v1/usage` shows the summary.
 - **Writer keys** for the registry are stored as SHA-256 hashes, never in plain text.
 - **Lodelock holds no card data.** The search pass is paid on the community's payment page.

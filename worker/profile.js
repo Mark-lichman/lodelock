@@ -6,4 +6,4 @@ import { MODEL, READ_SYSTEM, READ_STEP, runStep } from "../web/ai.js";
 export { MODEL };
 export const SYSTEM = READ_SYSTEM;
 
-export const readProfile = (client, body) => runStep(READ_STEP, body, (p) => client.beta.messages.create(p));
+export const readProfile = (client, body, { onUsage } = {}) => runStep(READ_STEP, body, (p) => client.beta.messages.create(p), { onUsage });

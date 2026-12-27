@@ -70,6 +70,15 @@ export async function checkKey(key, fetchFn = globalThis.fetch) {
   }
 }
 
+// Sends the token counts of one call to Lodelock, to measure what each step costs (open access phase 3).
+// The row holds the step, the model and four numbers: no key, no text and no account. Pages only, never in tests.
+export const USAGE_URL = "/api/lodelock/v1/usage";
+export function reportUsage(row, fetchFn = globalThis.fetch) {
+  if (typeof location === "undefined" || !row) return;
+  fetchFn(USAGE_URL, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(row), keepalive: true })
+    .catch(() => {});
+}
+
 // Runs a step from web/ai.js on the person's key. Returns { status, data }, like the Worker routes.
-export const runWithKey = (step, body, key, fetchFn = globalThis.fetch) =>
-  runStep(step, body, (p) => createMessage(key, p, fetchFn), { onError: ownKeyError });
+export const runWithKey = (step, body, key, fetchFn = globalThis.fetch, { onUsage = reportUsage } = {}) =>
+  runStep(step, body, (p) => createMessage(key, p, fetchFn), { onError: ownKeyError, onUsage: (row) => onUsage(row) });
