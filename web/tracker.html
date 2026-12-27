@@ -46,6 +46,9 @@
   a { color: var(--accent); }
   table { border-collapse: collapse; font-size: 14px; margin: 4px 0; }
   td, th { border: 1px solid var(--line); padding: 3px 8px; text-align: left; }
+  .works table { width: 100%; margin: 6px 0 12px; }
+  .works caption { text-align: left; font-weight: 600; font-size: 14px; padding-bottom: 4px; }
+  .row input.a-days { flex: 0 1 110px; }
 </style>
 <!-- lodelock:head: a host site such as jointlc.org replaces this line with its fonts and theme.css -->
 </head>
@@ -71,6 +74,11 @@
       <input type="file" id="scoutInput" accept=".txt,.csv,text/plain,text/csv" hidden>
     </div>
   </section>
+  <section class="card works" id="works" aria-labelledby="worksH">
+    <h2 id="worksH" tabindex="-1">What works for you</h2>
+    <p class="small muted" id="worksLine">Import job scout applications or record one on a plan. This panel then compares how each kind of application reaches an interview.</p>
+    <div id="worksBody"></div>
+  </section>
   <p id="empty" hidden>No plans yet. Open a company on the <a href="match.html">match page</a> and choose "Make a plan".</p>
   <div id="rows"></div>
   <p class="small muted">The calendar file has one all-day event per step still to do. Import it again after you push or finish a step: the events keep the same ids, so most calendars update them in place. The applied list uses job scout's <code>state/applied.csv</code> format, so job scout never sends those roles again.</p>
@@ -81,6 +89,7 @@ import { openRoleAlert } from "./tracker.js";
 import { trackerRows, markDone, skip, undo, pushWeek, setNotes, addApplied, appliedCsv, toIcs, trackerFile, readTracker, APPLIED_STATUSES } from "./tracker.js";
 import { KIND_LABELS } from "./attention.js";
 import { APPLIED_KEY, readScoutApplied } from "./applied.js";
+import { CHANNELS, CHANNEL_LABELS, FIXES_KEY, MIN_GROUP, whatWorks, rateText } from "./channels.js";
 
 const $ = (id) => document.getElementById(id);
 const parse = (s) => { try { return JSON.parse(s); } catch { return null; } };
@@ -118,9 +127,12 @@ function rowHtml(r) {
       <label class="small" for="notes-${esc(r.id)}"><b>Notes</b></label>
       <textarea id="notes-${esc(r.id)}" class="notes" maxlength="4000">${esc(p.notes)}</textarea>
       <h3>Applications</h3>
-      ${p.applied?.length ? `<table><thead><tr><th>Date</th><th>Role</th><th>Status</th></tr></thead><tbody>${p.applied.map((a) => `<tr><td>${esc(a.date)}</td><td>${safeUrl(a.url) ? `<a href="${esc(a.url)}" rel="noopener" target="_blank">${esc(a.title)}</a>` : esc(a.title)}</td><td>${esc(a.status)}</td></tr>`).join("")}</tbody></table>` : `<p class="small muted">None recorded.</p>`}
+      ${p.applied?.length ? `<table><thead><tr><th>Date</th><th>Role</th><th>Status</th><th>Channel</th></tr></thead><tbody>${p.applied.map((a) => `<tr><td>${esc(a.date)}</td><td>${safeUrl(a.url) ? `<a href="${esc(a.url)}" rel="noopener" target="_blank">${esc(a.title)}</a>` : esc(a.title)}</td><td>${esc(a.status)}</td><td>${esc(CHANNEL_LABELS[a.channel ?? "unknown"])}</td></tr>`).join("")}</tbody></table>` : `<p class="small muted">None recorded.</p>`}
       <div class="row"><input type="text" class="a-title" placeholder="Role title" aria-label="Role title" maxlength="200"><input type="url" class="a-url" placeholder="Posting link (optional)" aria-label="Posting link">
         <select class="a-status" aria-label="Status">${APPLIED_STATUSES.map((s) => `<option>${s}</option>`).join("")}</select>
+        <select class="a-channel" aria-label="How it reached the company">${channelOptions()}</select>
+        <input type="number" class="a-days" min="0" max="365" placeholder="Days posted" aria-label="Days the role had been posted when you applied">
+        <input type="text" class="a-resume" placeholder="Resume version (optional)" aria-label="Resume version" maxlength="60">
         <button class="btn ghost" type="button" data-act="apply">Record</button></div>
     </details>
   </section>`;
@@ -132,7 +144,48 @@ function render() {
   checkOpenRoles(rows);
   $("empty").hidden = rows.length > 0;
   for (const b of ["icsAll", "csv", "save"]) $(b).disabled = !rows.length;
+  worksRender();
 }
+
+const channelOptions = (pick = "unknown") => CHANNELS.map((c) => `<option value="${c}"${c === pick ? " selected" : ""}>${esc(CHANNEL_LABELS[c])}</option>`).join("");
+
+// The panel reads job scout's imported rows and every plan's own applications. A channel set by hand on an
+// imported row lives under its own key, so the next import keeps it.
+const loadFixes = () => parse(localStorage.getItem(FIXES_KEY) ?? "null") ?? {};
+function worksRows() {
+  const scout = parse(localStorage.getItem(APPLIED_KEY) ?? "null")?.rows ?? [];
+  const own = Object.values(plans).flatMap((p) => (p.applied ?? []).map((a) => ({ ...a, company: p.company?.name ?? "" })));
+  return [...scout, ...own];
+}
+const groupTable = (caption, groups) => `<table><caption>${esc(caption)}</caption>
+  <thead><tr><th scope="col">Group</th><th scope="col">Reached an interview</th></tr></thead>
+  <tbody>${groups.map((g) => `<tr><td>${esc(g.label)}</td><td>${esc(rateText(g))}</td></tr>`).join("")}</tbody></table>`;
+const FIX_ROWS = 60;
+function worksRender() {
+  const rows = worksRows();
+  if (!rows.length) { $("worksBody").innerHTML = ""; return; }
+  const w = whatWorks(rows, loadFixes());
+  $("worksLine").textContent = `${w.roles} applications at ${w.companies} companies. ${w.interviews} reached an interview. A rate shows once a group has ${MIN_GROUP} applications.`;
+  const fix = w.unknown.slice(0, FIX_ROWS);
+  $("worksBody").innerHTML = groupTable("By how it reached the company", w.channel)
+    + groupTable("By title level", w.level)
+    + groupTable("By the role's age when you applied", w.age)
+    + (fix.length ? `<details><summary>Set the channel for ${w.unknown.length} application${w.unknown.length > 1 ? "s" : ""} not recorded</summary>
+      <p class="small muted">Pick how each one reached the company. The choice stays in this browser, and the next import keeps it.${w.unknown.length > fix.length ? ` The first ${fix.length} show here.` : ""}</p>
+      <table><thead><tr><th scope="col">Date</th><th scope="col">Company and role</th><th scope="col">Channel</th></tr></thead><tbody>${fix.map((r) => `<tr><td>${esc(r.date)}</td><td>${esc(r.company)}: ${esc(r.title)}${r.interviewed ? " (reached an interview)" : ""}</td>
+        <td><select data-fix="${esc(r.key)}" aria-label="Channel for ${esc(r.company)}, ${esc(r.title)}">${channelOptions()}</select></td></tr>`).join("")}</tbody></table></details>` : "");
+}
+$("worksBody").addEventListener("change", (e) => {
+  const key = e.target.dataset?.fix;
+  if (!key) return;
+  const fixes = loadFixes();
+  fixes[key] = e.target.value;
+  try { localStorage.setItem(FIXES_KEY, JSON.stringify(fixes)); } catch {}
+  const open = !!document.querySelector("#worksBody details[open]");
+  worksRender();
+  if (open) document.querySelector("#worksBody details")?.setAttribute("open", "");
+  $("worksH").focus({ preventScroll: true });
+});
 
 // For each plan with an on_open step, ask the database for the company's open roles. A role that fits makes the
 // referral step due now. Offline, the cards show nothing extra.
@@ -163,7 +216,8 @@ $("rows").addEventListener("click", (e) => {
   if (act === "skip") plans[id] = skip(plans[id], tp);
   if (act === "undo") plans[id] = undo(plans[id], tp);
   if (act === "apply") {
-    plans[id] = addApplied(plans[id], { title: card.querySelector(".a-title").value, url: card.querySelector(".a-url").value, status: card.querySelector(".a-status").value });
+    plans[id] = addApplied(plans[id], { title: card.querySelector(".a-title").value, url: card.querySelector(".a-url").value, status: card.querySelector(".a-status").value,
+      channel: card.querySelector(".a-channel").value, days_posted: card.querySelector(".a-days").value, resume_version: card.querySelector(".a-resume").value });
   }
   persist();
   render();
@@ -213,8 +267,9 @@ $("scoutInput").onchange = async (e) => {
     $("err").textContent = "This browser refused to save the list."; $("err").hidden = false; return;
   }
   scoutRender();
+  worksRender();
 };
-$("scoutClear").onclick = () => { try { localStorage.removeItem(APPLIED_KEY); } catch {} scoutRender(); };
+$("scoutClear").onclick = () => { try { localStorage.removeItem(APPLIED_KEY); } catch {} scoutRender(); worksRender(); };
 
 scoutRender();
 render();

@@ -263,8 +263,23 @@
               "interview",
               "rejected",
               "offer",
-              "skipped"
+              "skipped",
+              "closed"
             ]
+          },
+          "channel": {
+            "enum": ["cold", "referral", "recruiter", "inbound", "manager", "unknown"],
+            "description": "How the application reached the company. See docs/tracker.md#what-works-for-you."
+          },
+          "days_posted": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 365,
+            "description": "How many days the role had been posted when the person applied."
+          },
+          "resume_version": {
+            "type": "string",
+            "maxLength": 60
           }
         }
       }
