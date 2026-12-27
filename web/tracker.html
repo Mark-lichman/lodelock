@@ -22,6 +22,8 @@
   h3 { font-size: 16px; margin: 14px 0 6px; }
   p { margin: 0 0 10px; }
   .muted { color: var(--muted); }
+  .follow { border-left: 4px solid #b26a00; padding: 8px 12px; margin: 12px 0; }
+  .follow-item { margin: 0 0 10px; }
   .open-alert .new { color: #1a7f37; font-weight: 600; }
   .open-alert ol.steps { margin: 4px 0 8px; }
   .open-alert { border-left: 4px solid var(--accent, #2a7); padding: 8px 12px; margin: 12px 0; }
@@ -89,6 +91,7 @@
 <script type="module">
 import { openRoleAlert } from "./tracker.js";
 import { openAlertHtml, recordAsk } from "./timing.js";
+import { followUps, markMessage, ANSWERED_KINDS } from "./followup.js";
 import { trackerRows, markDone, skip, undo, pushWeek, setNotes, addApplied, appliedCsv, toIcs, trackerFile, readTracker, APPLIED_STATUSES } from "./tracker.js";
 import { KIND_LABELS } from "./attention.js";
 import { APPLIED_KEY, readScoutApplied } from "./applied.js";
@@ -123,14 +126,15 @@ function rowHtml(r) {
         <button class="btn" type="button" data-act="done" data-tp="${esc(n.id)}">Mark done</button>
         <button class="btn ghost" type="button" data-act="push" data-tp="${esc(n.id)}">Push a week</button>
         <button class="btn ghost" type="button" data-act="skip" data-tp="${esc(n.id)}">Skip</button></div></div>` : `<p>Every step is done or skipped. <a href="plan.html?company=${encodeURIComponent(r.id)}">Open the plan</a> to make a new one.</p>`}
+    ${followHtml(p)}
     ${p.on_open ? `<div class="open-alert" data-open="${esc(r.id)}" hidden></div>` : ""}
-    ${r.done.length ? `<h3>Done</h3><ul class="done">${r.done.map((t) => `<li>${esc(KIND_LABELS[t.kind])}, ${esc(t.done_on)}${t.note ? `: ${esc(t.note)}` : ""} <button class="btn ghost" style="padding:0 8px;font-size:13px" type="button" data-act="undo" data-tp="${esc(t.id)}">Undo</button></li>`).join("")}</ul>` : ""}
+    ${r.done.length ? `<h3>Done</h3><ul class="done">${r.done.map((t) => `<li>${esc(KIND_LABELS[t.kind])}, ${esc(t.done_on)}${t.note ? `: ${esc(t.note)}` : ""} <button class="btn ghost" style="padding:0 8px;font-size:13px" type="button" data-act="undo" data-tp="${esc(t.id)}">Undo</button>${replyCell("touchpoint", t.id, ANSWERED_KINDS.has(t.kind) && t.draft_message, t.replied_on)}</li>`).join("")}</ul>` : ""}
     <div class="actions"><button class="btn ghost" type="button" data-act="ics">Add to calendar</button><a class="btn ghost" href="plan.html?company=${encodeURIComponent(r.id)}">Open the plan</a></div>
     <details><summary>Notes and applications${p.applied?.length ? ` (${p.applied.length} applied)` : ""}</summary>
       <label class="small" for="notes-${esc(r.id)}"><b>Notes</b></label>
       <textarea id="notes-${esc(r.id)}" class="notes" maxlength="4000">${esc(p.notes)}</textarea>
       <h3>Applications</h3>
-      ${p.applied?.length ? `<table><thead><tr><th>Date</th><th>Role</th><th>Status</th><th>Channel</th><th>Story</th></tr></thead><tbody>${p.applied.map((a) => `<tr><td>${esc(a.date)}</td><td>${safeUrl(a.url) ? `<a href="${esc(a.url)}" rel="noopener" target="_blank">${esc(a.title)}</a>` : esc(a.title)}</td><td>${esc(a.status)}</td><td>${esc(CHANNEL_LABELS[a.channel ?? "unknown"])}</td><td>${esc(a.story_used ?? "")}</td></tr>`).join("")}</tbody></table>` : `<p class="small muted">None recorded.</p>`}
+      ${p.applied?.length ? `<table><thead><tr><th>Date</th><th>Role</th><th>Status</th><th>Channel</th><th>Story</th><th>Reply</th></tr></thead><tbody>${p.applied.map((a, i) => `<tr><td>${esc(a.date)}</td><td>${safeUrl(a.url) ? `<a href="${esc(a.url)}" rel="noopener" target="_blank">${esc(a.title)}</a>` : esc(a.title)}</td><td>${esc(a.status)}</td><td>${esc(CHANNEL_LABELS[a.channel ?? "unknown"])}</td><td>${esc(a.story_used ?? "")}</td><td>${replyCell("application", i, a.status === "applied", a.first_reply_at)}</td></tr>`).join("")}</tbody></table>` : `<p class="small muted">None recorded.</p>`}
       <div class="row"><input type="text" class="a-title" placeholder="Role title" aria-label="Role title" maxlength="200"><input type="url" class="a-url" placeholder="Posting link (optional)" aria-label="Posting link">
         <select class="a-status" aria-label="Status">${APPLIED_STATUSES.map((s) => `<option>${s}</option>`).join("")}</select>
         <select class="a-channel" aria-label="How it reached the company">${channelOptions()}</select>
@@ -142,6 +146,19 @@ function rowHtml(r) {
     </details>
   </section>`;
 }
+
+// One follow-up per message, five business days after it went out with no reply. See web/followup.js.
+function followHtml(p) {
+  const due = followUps(p);
+  if (!due.length) return "";
+  return `<div class="follow"><p><b>Follow up once</b></p>${due.map((f) => `<div class="follow-item"><p>${esc(f.action)}</p><blockquote>${esc(f.draft_message)}</blockquote>
+    <button class="btn" type="button" data-act="followed" data-fkind="${f.kind}" data-ref="${esc(f.ref)}">I followed up</button>
+    <button class="btn ghost" type="button" data-act="replied" data-fkind="${f.kind}" data-ref="${esc(f.ref)}">They replied</button></div>`).join("")}
+    <p class="small muted">One follow-up only. After it, the tracker never asks again for that message.</p></div>`;
+}
+// The reply cell: the date of the first reply, or a button while the message waits.
+const replyCell = (kind, ref, open, on) => on ? ` <span class="small muted">replied ${esc(on)}</span>`
+  : open ? ` <button class="btn ghost" style="padding:0 8px;font-size:13px" type="button" data-act="replied" data-fkind="${kind}" data-ref="${esc(ref)}">They replied</button>` : "";
 
 function render() {
   const rows = trackerRows(plans);
@@ -170,14 +187,14 @@ function worksRows() {
   return [...scout, ...own];
 }
 const groupTable = (caption, groups) => `<table><caption>${esc(caption)}</caption>
-  <thead><tr><th scope="col">Group</th><th scope="col">Reached an interview</th></tr></thead>
-  <tbody>${groups.map((g) => `<tr><td>${esc(g.label)}</td><td>${esc(rateText(g))}</td></tr>`).join("")}</tbody></table>`;
+  <thead><tr><th scope="col">Group</th><th scope="col">Got a reply</th><th scope="col">Reached an interview</th></tr></thead>
+  <tbody>${groups.map((g) => `<tr><td>${esc(g.label)}</td><td>${esc(rateText({ ...g, interviews: g.replies, rate: g.rate == null ? null : g.replies / g.apps }))}</td><td>${esc(rateText(g))}</td></tr>`).join("")}</tbody></table>`;
 const FIX_ROWS = 60;
 function worksRender() {
   const rows = worksRows();
   if (!rows.length) { $("worksBody").innerHTML = ""; return; }
   const w = whatWorks(rows, loadFixes());
-  $("worksLine").textContent = `${w.roles} applications at ${w.companies} companies. ${w.interviews} reached an interview. A rate shows once a group has ${MIN_GROUP} applications.`;
+  $("worksLine").textContent = `${w.roles} applications at ${w.companies} companies. ${w.replies} got a reply and ${w.interviews} reached an interview. A rate shows once a group has ${MIN_GROUP} applications.`;
   const fix = w.unknown.slice(0, FIX_ROWS);
   $("worksBody").innerHTML = groupTable("By how it reached the company", w.channel)
     + groupTable("By title level", w.level)
@@ -228,6 +245,7 @@ $("rows").addEventListener("click", (e) => {
   if (act === "push") plans[id] = pushWeek(plans[id], tp);
   if (act === "skip") plans[id] = skip(plans[id], tp);
   if (act === "undo") plans[id] = undo(plans[id], tp);
+  if (act === "followed" || act === "replied") plans[id] = markMessage(plans[id], { kind: btn.dataset.fkind, ref: btn.dataset.ref, what: act });
   if (act === "asked") plans[id] = recordAsk(plans[id], { title: btn.dataset.title, url: btn.dataset.url });
   if (act === "apply") {
     plans[id] = addApplied(plans[id], { title: card.querySelector(".a-title").value, url: card.querySelector(".a-url").value, status: card.querySelector(".a-status").value,

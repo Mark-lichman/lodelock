@@ -214,6 +214,16 @@
             "type": "string",
             "maxLength": 1000
           },
+          "replied_on": {
+            "type": "string",
+            "format": "date",
+            "description": "When someone replied to the step's message."
+          },
+          "followed_up_on": {
+            "type": "string",
+            "format": "date",
+            "description": "When the person followed up on the step's message, once."
+          },
           "checks": {
             "type": "array",
             "maxItems": 10,
@@ -300,6 +310,26 @@
             "type": "string",
             "format": "date",
             "description": "When the person wrote to the hiring manager."
+          },
+          "first_reply_at": {
+            "type": "string",
+            "format": "date",
+            "description": "When the company first replied to the application. Ends its follow-up."
+          },
+          "followed_up_at": {
+            "type": "string",
+            "format": "date",
+            "description": "When the person followed up on the application. There is never a second follow-up."
+          },
+          "manager_replied_at": {
+            "type": "string",
+            "format": "date",
+            "description": "When the hiring manager replied."
+          },
+          "manager_followed_up_at": {
+            "type": "string",
+            "format": "date",
+            "description": "When the person followed up with the hiring manager, once."
           }
         }
       }
