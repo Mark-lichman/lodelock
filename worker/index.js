@@ -1,4 +1,4 @@
-// Lodelock Worker: serves web/, POST /api/lodelock/strategy, POST /api/lodelock/profile and the database API at /api/lodelock/v1/.
+// Lodelock Worker: serves web/, GET /api/lodelock/ai, POST /api/lodelock/strategy, POST /api/lodelock/profile and the database API at /api/lodelock/v1/.
 // The mission and the resume are sent to Claude and never stored or logged.
 // jointlc.org can mount handle() inside its own Worker instead of deploying this one.
 import Anthropic from "@anthropic-ai/sdk";
@@ -6,6 +6,7 @@ import { strategy } from "./strategy.js";
 import { readProfile } from "./profile.js";
 import { handleApi, runQueue } from "./api.js";
 import { checkBoards } from "./roles.js";
+import { siteAi } from "./site.js";
 
 const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { "Content-Type": "application/json" } });
 
@@ -13,9 +14,12 @@ export async function handle(req, env) {
   const url = new URL(req.url);
   const api = await handleApi(req, env, { client: () => new Anthropic({ apiKey: env.ANTHROPIC_API_KEY }), fetch: (u, o) => fetch(u, o) });
   if (api) return api;
+  // The pages ask this first, to pick the site key or the person's own key. It costs nothing.
+  if (url.pathname === "/api/lodelock/ai") return json({ site: siteAi(env) });
   const route = { "/api/lodelock/strategy": strategy, "/api/lodelock/profile": readProfile }[url.pathname];
   if (!route) return null;
   if (req.method !== "POST") return json({ error: "Use POST." }, 405);
+  if (!siteAi(env)) return json({ error: "This site runs AI steps on your own Anthropic key.", code: "own_key" }, 403);
 
   // Same origin only, so other sites cannot spend the API key.
   let originHost = "";

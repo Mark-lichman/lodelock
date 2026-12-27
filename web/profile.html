@@ -71,10 +71,12 @@
       <input type="file" id="resumeFile" accept=".txt,.md,text/plain,text/markdown" hidden>
     </div>
     <p class="small muted" style="margin-top:10px">"Read it here" uses word lists in your browser: free, and nothing is sent. "Read it with AI" sends the resume to Claude, without your name and contact lines, for one AI call. Lodelock stores none of it.</p>
+    <p id="keyBar"></p>
     <div id="aiBox" hidden>
       <p class="lbl">This is exactly what the AI read sends</p>
       <div class="preview" id="aiText"></div>
       <p class="removed" id="aiRemoved"></p>
+      <p class="small" id="aiVia"></p>
       <div class="actions"><button class="btn" type="button" id="aiSend">Send (one AI call)</button><button class="btn ghost" type="button" id="aiCancel">Cancel</button></div>
     </div>
     <p id="readMsg" aria-live="polite"></p>
@@ -139,6 +141,9 @@
 <script type="module">
 import { emptyProfile, localRead, applyRead, aiReadRequest, checkProfile, cleanRead, fromScoutProfileMd, toScoutProfileMd, toScoutConfig, inferWant,
   SKILL_LEVELS, FUNCTIONS, LEVELS, STAGES, SEARCH_MONTHS, SEARCH_KEY, searchMonths, TIME_QUESTION } from "./profile.js";
+import { READ_STEP } from "./ai.js";
+import { runWithKey } from "./anthropic.js";
+import { aiRoute, keyBar, siteSaysNo, afterKeyError } from "./ai-choice.js";
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -253,11 +258,23 @@ $("readLocal").onclick = () => {
   $("readMsg").innerHTML = `<span class="ok">Read in your browser: ${profile.skills.length} skills, ${profile.experience.years} years of work. Fix anything below.</span>`;
 };
 
-$("readAi").onclick = () => {
+// How the AI read runs: the person's own key, the site's key, or the free read. See web/ai-choice.js.
+const READ_AI = { what: "Claude reads your resume and fills your skills. The free read here works too, with fewer skills found.", cost: "$0.06" };
+let route = null;
+const drawKey = keyBar($("keyBar"), () => { route = null; $("aiBox").hidden = true; });
+
+$("readAi").onclick = async () => {
   const { resume, removed } = aiReadRequest($("resume").value);
   if (resume.length < 200) { $("readMsg").textContent = "Paste more of your resume first: the AI read needs a few lines of work history."; return; }
+  route = await aiRoute(READ_AI);
+  drawKey();
+  if (!route) return;
+  if (route.via === "free") { $("readLocal").click(); return; }
   $("aiText").textContent = resume;
   $("aiRemoved").textContent = removed.length ? `Removed first: ${removed.join(" · ")}` : "No name or contact lines found to remove. Check the text above before you send it.";
+  $("aiVia").textContent = route.via === "key"
+    ? `Sent from this browser to Anthropic on your key. About ${READ_AI.cost} on your Anthropic bill.`
+    : "Sent to Claude through this site's server, for one AI call.";
   $("aiBox").hidden = false;
   $("aiSend").focus();
 };
@@ -266,9 +283,17 @@ $("aiSend").onclick = async () => {
   $("aiSend").disabled = true;
   $("readMsg").textContent = "Reading with AI. This takes about 20 seconds.";
   try {
-    const r = await fetch("/api/lodelock/profile", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ resume: $("aiText").textContent }) });
-    const data = await r.json().catch(() => ({}));
-    const read = r.ok ? cleanRead(data.read) : null;
+    let ok, data;
+    if (route?.via === "key") {
+      const res = await runWithKey(READ_STEP, { resume: $("aiText").textContent }, route.key);
+      ok = res.status === 200; data = res.data;
+      if (!ok) { afterKeyError(data); drawKey(); }
+    } else {
+      const r = await fetch("/api/lodelock/profile", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ resume: $("aiText").textContent }) });
+      ok = r.ok; data = await r.json().catch(() => ({}));
+      if (data.code === "own_key") { siteSaysNo(); $("aiBox").hidden = true; data.error = "This site runs AI steps on your own key. Press \"Read it with AI\" again to add one."; }
+    }
+    const read = ok ? cleanRead(data.read) : null;
     if (!read) throw new Error(data.error || "The AI read did not work. Your profile still works with the local read.");
     profile = applyRead(collect(), read, "ai");
     draw();

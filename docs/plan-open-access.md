@@ -49,6 +49,8 @@ Status: done. SECURITY.md also says how each kind of key is kept. The README lis
 
 ### Phase 1: your key in the browser, for the resume read and the plan draft
 
+Status: built. `web/ai.js` holds both steps for the Worker and the browser. `web/anthropic.js` calls Anthropic with the person's key. `web/ai-choice.js` shows the chooser and the key box. The Worker answers `GET /api/lodelock/ai`, and `SITE_KEY_AI=off` turns the site key off for these two steps.
+
 - Move each prompt, schema and response check from `worker/profile.js` and `worker/strategy.js` into `web/`, so the Worker and the browser share one copy.
 - A "Your Anthropic key" box on the profile and plan pages. It keeps the key in this tab only (`sessionStorage`), unless the person ticks "Remember on this device".
 - The browser calls `api.anthropic.com` directly with the `anthropic-dangerous-direct-browser-access` header. The key never reaches a Lodelock server.
