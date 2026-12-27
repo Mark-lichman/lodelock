@@ -38,6 +38,16 @@ Every plan has two tracks. The fast track finds who you already know and asks fo
 
 No study measures informational interviews, or how long a contact takes to become a referral. The 90 days between asks is a design choice.
 
+## The hiring manager
+
+The plan page has a card for the hiring manager. "Find the hiring manager's title" reads up to three open role postings, the target role's first, and stops at the first "reports to" line ([fit.md](fit.md#the-hiring-managers-title)). The plan then keeps a `manager` step:
+
+- the title, such as "VP of Product", and the role it came from
+- a LinkedIn people search for that title at the company
+- a short note to the manager that cites the plan's best story and asks for 15 minutes before you apply
+
+The fact check runs on the note. With no title in any posting, or no open role, the step searches for the plan's target role and says so (`guessed`). The step never names a person. "Use the template" keeps it, and the referral asks.
+
 ## Stories
 
 The plan picks stories from the story bank in your profile ([profile.md](profile.md#your-top-stories)). `pickStories()` in `web/stories.js`:

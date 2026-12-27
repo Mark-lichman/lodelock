@@ -71,6 +71,8 @@
   h3 { font-size: 17px; margin: 18px 0 8px; }
   .roles { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
   .role { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; }
+  .role .new { color: var(--good, #1a7f37); font-weight: 600; font-size: 14px; }
+  .role .ask { margin: 6px 0 0; }
   .role .btn { font-size: 14px; padding: 6px 14px; margin-top: 8px; }
   .kw { margin-top: 10px; }
   .chips { list-style: none; padding: 0; margin: 4px 0 10px; display: flex; flex-wrap: wrap; gap: 6px; font-size: 14px; }
@@ -110,6 +112,7 @@
 <script type="module">
 import { companyPage, keywordHtml } from "./company.js";
 import { keywordMatch } from "./keywords.js";
+import { reportsTo, managerSearchUrl } from "./timing.js";
 import { ENRICH_STEP } from "./ai.js";
 import { runWithKey } from "./anthropic.js";
 import { aiRoute, keyBar, afterKeyError, passProblem } from "./ai-choice.js";
@@ -222,7 +225,31 @@ $("enrichSend").onclick = async () => {
 
 // The keyword check: fetch the posting text (only the role id is sent), then score it in this browser.
 const postings = new Map();
+async function readPosting(roleId) {
+  if (postings.has(roleId)) return postings.get(roleId);
+  const r = await fetch(`/api/lodelock/v1/roles/${encodeURIComponent(roleId)}/posting`);
+  const posting = await r.json();
+  if (!r.ok) throw new Error(posting.error || "Could not read the posting.");
+  postings.set(roleId, posting);
+  return posting;
+}
 $("page").addEventListener("click", async (e) => {
+  // The manager's title from the posting's "reports to" line. A title and a search link, never a name.
+  const mgr = e.target.closest(".mgr-btn");
+  if (mgr) {
+    const out = mgr.closest(".role").querySelector(".mgr-out");
+    out.textContent = "Reading the posting from the job board.";
+    let posting;
+    try { posting = await readPosting(mgr.dataset.role); } catch (err) { out.textContent = err.message || "Could not reach the job board. Try again later."; return; }
+    const title = reportsTo(posting.text);
+    out.replaceChildren();
+    const p = document.createElement("p"); p.className = "small";
+    if (!title) { p.textContent = "The posting does not say who the role reports to. The plan's target role is the next best search."; out.append(p); return; }
+    const a = document.createElement("a"); a.href = managerSearchUrl(company.name, title); a.target = "_blank"; a.rel = "noopener"; a.textContent = `Search: ${title} at ${company.name}`;
+    p.append(`Reports to the ${title}. `, a, ". Write once, with or after the referral ask.");
+    out.append(p);
+    return;
+  }
   const btn = e.target.closest(".kw-btn");
   if (btn) {
     const out = btn.closest(".role").querySelector(".kw-out");

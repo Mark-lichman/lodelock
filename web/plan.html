@@ -83,6 +83,11 @@
     <div class="card"><h2>Stories to tell</h2><p class="small">The stories from your profile whose tags match this company. Each draft note below cites one.</p><ul id="stories"></ul><p class="small" id="storiesNote"></p></div>
     <div class="card"><h2>Research list</h2><p class="small">Searches that find the team and its public work. Each opens in a new tab.</p><ul id="research"></ul></div>
     <div class="card" id="openCard" hidden><h2>When a role opens</h2><p id="openAction"></p><p class="small" id="openWhy"></p><blockquote id="openDraft"></blockquote><p class="small">The tracker shows this step as due when Lodelock sees a matching open role at the company. <a href="research.html#search">Why a referral matters</a></p></div>
+    <div class="card" id="mgrCard"><h2>The hiring manager</h2>
+      <p class="small">Many postings say who the role reports to. Lodelock reads that line from the posting and gives you the title and a search for it. It never names a person.</p>
+      <div id="mgrBody"></div>
+      <div class="actions"><button class="btn ghost" type="button" id="mgrFind">Find the hiring manager's title</button></div>
+      <p class="small" id="mgrMsg" aria-live="polite"></p></div>
     <div class="card"><h2 id="tpTitle">Touchpoints</h2><p class="small" id="tpNote"></p><p class="small"><a href="research.html#search">The research behind these steps</a></p><div id="touchpoints"></div>
       <p class="small">Each draft passed the fact check: a sentence with a number that is in neither your profile nor the sources is removed. Fill in the parts in angle brackets before you send.</p></div>
     <h2 style="margin:28px 0 12px">Your first 90 days</h2>
@@ -102,7 +107,8 @@ import { strategyRequest, isDraft } from "./strategy.js";
 import { PLAN_STEP, planPrompt } from "./ai.js";
 import { runWithKey } from "./anthropic.js";
 import { aiRoute, keyBar, siteSaysNo, afterKeyError, passProblem } from "./ai-choice.js";
-import { longPlan, applyAi, fullMarkdown, sourceText, PLAN2_FORMAT, KIND_LABELS } from "./attention.js";
+import { longPlan, applyAi, fullMarkdown, sourceText, factCheck, PLAN2_FORMAT, KIND_LABELS } from "./attention.js";
+import { reportsTo, managerStep, managerFallback, ageText } from "./timing.js";
 
 const $ = (id) => document.getElementById(id);
 const parse = (s) => { try { return JSON.parse(s); } catch { return null; } };
@@ -145,6 +151,7 @@ function render() {
   const bank = profile?.stories?.length ?? 0;
   $("storiesNote").textContent = !told.length ? "Your profile has no stories yet, so the notes use placeholders. Add four to eight in your profile, then press \"Use the template\"."
     : bank < 4 ? `Your profile has ${bank} ${bank === 1 ? "story" : "stories"}. Four to eight give each plan a better match.` : "";
+  drawManager();
   $("openCard").hidden = !plan.on_open;
   if (plan.on_open) {
     $("openAction").textContent = plan.on_open.action;
@@ -175,6 +182,44 @@ function render() {
   $("plan").hidden = false;
 }
 
+// The manager card: the title from the posting's "reports to" line, a search link and a note. Saved on the plan.
+function drawManager() {
+  const m = plan.manager;
+  const box = $("mgrBody");
+  box.replaceChildren();
+  if (!m) return;
+  box.append(el("p", m.guessed ? `No posting names a manager yet. Search for the ${m.title}.` : `${m.role_title} reports to the ${m.title}.`));
+  const p = el("p"); const a = el("a", `LinkedIn people search: ${m.title} at ${plan.company.name}`); a.href = m.search_url; a.target = "_blank"; a.rel = "noopener"; p.append(a); box.append(p);
+  if (m.draft_message) box.append(el("blockquote", m.draft_message));
+  if (m.story) box.append(el("p", `Story: ${m.story}`, "small"));
+  box.append(el("p", "Write once, after or with the referral ask. The tracker records that you wrote.", "small"));
+}
+$("mgrFind").onclick = async () => {
+  const btn = $("mgrFind");
+  const open = roles.filter((r) => !r.closed_at);
+  const ids = plan.target.role_ids ?? [];
+  const pool = [...open.filter((r) => ids.includes(r.id)), ...open.filter((r) => !ids.includes(r.id))].slice(0, 3);
+  if (!pool.length) { $("mgrMsg").textContent = "No open role to read. The search below uses the target role."; plan.manager = managerFallback(plan.company.name, plan.target); render(); return; }
+  btn.disabled = true; $("mgrMsg").textContent = "Reading the postings from the job board. Only the role id is sent.";
+  try {
+    for (const r of pool) {
+      let text = "";
+      try { const res = await fetch(`/api/lodelock/v1/roles/${encodeURIComponent(r.id)}/posting`); if (res.ok) text = (await res.json()).text ?? ""; } catch {}
+      const title = reportsTo(text);
+      if (!title) continue;
+      const step = managerStep({ company: plan.company.name, role: r, title, story: plan.stories?.[0] ?? null });
+      const sources = sourceText({ profile, mission, company, roles, target: plan.target });
+      plan.manager = { ...step, draft_message: factCheck(step.draft_message, sources).text };
+      $("mgrMsg").textContent = `Found in the posting for ${r.title} (${ageText(r) || "date unknown"}).`;
+      render();
+      return;
+    }
+    plan.manager = managerFallback(plan.company.name, plan.target);
+    $("mgrMsg").textContent = `The ${pool.length === 1 ? "posting names" : `${pool.length} postings name`} no manager. The search below uses the target role.`;
+    render();
+  } finally { btn.disabled = false; }
+};
+
 const fresh = () => longPlan({ mission, company, profile, search, roles, history, skills: $("skills").value });
 
 async function start() {
@@ -199,7 +244,7 @@ $("skills").oninput = (e) => { plan.skills = e.target.value; save(); };
 $("reset").onclick = () => {
   const started = plan.touchpoints?.some((t) => t.state !== "todo") || plan.applied?.length || plan.notes;
   if (started && !confirm("This makes a new plan and clears the steps you marked in the tracker. Your notes and applications stay. Go on?")) return;
-  plan = { ...fresh(), ...(plan.notes ? { notes: plan.notes } : {}), ...(plan.applied ? { applied: plan.applied } : {}) };
+  plan = { ...fresh(), ...(plan.notes ? { notes: plan.notes } : {}), ...(plan.applied ? { applied: plan.applied } : {}), ...(plan.referrals ? { referrals: plan.referrals } : {}), ...(plan.manager ? { manager: plan.manager } : {}) };
   $("aiErr").hidden = true; render();
 };
 // How the AI draft runs: the person's own key, the site's key, or the free template. See web/ai-choice.js.
