@@ -67,6 +67,8 @@ Status: built. The company page shows "Check with AI" when a record lacks the fo
 
 ### Phase 3: measure real costs
 
+Status: built. `web/costs.js` holds the prices, the summary and the cap rule. Every call logs one `ai_usage` row (migration 0008): the cron enrichment and the site key from the Worker, and a person's own key from the browser through `POST /v1/usage`. `GET /v1/usage` returns the median and 90th percentile per step and the caps they allow. `node scripts/costs.mjs <site>` prints them. The caps above stay estimates until real calls come in.
+
 - Log each paid call's `usage` token counts and model, with no text from the request or the reply.
 - Set the pass caps from the median and the 90th percentile cost of each step, so a full pass stays near $5 of cost.
 

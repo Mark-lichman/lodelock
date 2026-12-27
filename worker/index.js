@@ -1,5 +1,5 @@
 // Lodelock Worker: serves web/, GET /api/lodelock/ai, POST /api/lodelock/strategy, POST /api/lodelock/profile and the database API at /api/lodelock/v1/.
-// The mission and the resume are sent to Claude and never stored or logged.
+// The mission and the resume are sent to Claude and never stored or logged. Only token counts are logged (web/costs.js).
 // jointlc.org can mount handle() inside its own Worker instead of deploying this one.
 import Anthropic from "@anthropic-ai/sdk";
 import { strategy } from "./strategy.js";
@@ -7,6 +7,7 @@ import { readProfile } from "./profile.js";
 import { handleApi, runQueue } from "./api.js";
 import { checkBoards } from "./roles.js";
 import { siteAi } from "./site.js";
+import { logUsage } from "./db/store.js";
 
 const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { "Content-Type": "application/json" } });
 
@@ -34,7 +35,9 @@ export async function handle(req, env) {
 
   let body;
   try { body = await req.json(); } catch { return json({ error: "Bad request." }, 400); }
-  const { status, data } = await route(new Anthropic({ apiKey: env.ANTHROPIC_API_KEY }), body);
+  // Each call on the site key logs its token counts (no text) to measure costs. See web/costs.js.
+  const onUsage = env.DB ? (row) => logUsage(env.DB, row, { payer: "site" }) : undefined;
+  const { status, data } = await route(new Anthropic({ apiKey: env.ANTHROPIC_API_KEY }), body, { onUsage });
   return json(data, status);
 }
 

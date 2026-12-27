@@ -306,3 +306,15 @@ export async function countKeyCandidates(db, companyId) {
   const r = await db.prepare("SELECT COUNT(*) AS n FROM evidence WHERE company_id = ? AND substr(id, 1, 4) = 'key:' AND status = 'extracted'").bind(companyId).first();
   return r?.n ?? 0;
 }
+
+// One AI call's token counts (web/costs.js usageOf). No text, no key, no address.
+export async function logUsage(db, row, { payer, at = new Date().toISOString() }) {
+  await db.prepare("INSERT INTO ai_usage (at, step, payer, model, input, output, cache_read, cache_write) VALUES (?, ?, ?, ?, ?, ?, ?, ?)")
+    .bind(at, row.step, payer, row.model, row.input ?? 0, row.output ?? 0, row.cache_read ?? 0, row.cache_write ?? 0).run();
+}
+
+// Usage rows since `since` (an ISO time), newest first, at most `limit`.
+export async function listUsage(db, { since, limit = 5000 }) {
+  return (await db.prepare("SELECT at, step, payer, model, input, output, cache_read, cache_write FROM ai_usage WHERE at >= ? ORDER BY id DESC LIMIT ?")
+    .bind(since, limit).all()).results;
+}

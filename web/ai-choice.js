@@ -102,7 +102,7 @@ function choose(step) {
         input,
         el("p", { class: "small" }, el("a", { href: "https://console.anthropic.com/settings/keys", target: "_blank", rel: "noopener", textContent: "Get a key at console.anthropic.com" })),
         el("div", { class: "checks" }, el("label", {}, keep, " Remember on this device")),
-        el("p", { class: "small muted", textContent: "Your key goes from this browser to Anthropic only. Lodelock's server never sees it. Anthropic bills you for each call." }),
+        el("p", { class: "small muted", textContent: "Your key goes from this browser to Anthropic only. Lodelock's server never sees it. Anthropic bills you for each call. Lodelock counts the tokens each call used, never the text, to measure costs." }),
         err,
         el("div", { class: "actions" }, save, back),
       );

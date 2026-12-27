@@ -4,10 +4,11 @@
 import validateCompany from "./db/validate-company.js";
 import { getCompany, getMeta, listCompanies, dumpAll, putCompany, setStale, listChanges, getChange, listRoles,
   addCandidates, listCandidates, countSubmissions, roleHistory, listBoards, listGrowth, putGrowth, hiringMomentum,
-  savePages, getPages, countKeyCandidates } from "./db/store.js";
+  savePages, getPages, countKeyCandidates, logUsage, listUsage } from "./db/store.js";
 import { growthEventError } from "../web/growth.js";
 import { enrich, signalsFrom, fetchPages, checkCandidates } from "./enrich.js";
 import { ENRICH_MAX_CANDIDATES } from "../web/ai.js";
+import { usageError, summarize, passCaps } from "../web/costs.js";
 import { handleIntake } from "./intake.js";
 import { checkBoards, getPosting } from "./roles.js";
 import { SIGNALS } from "../web/mission.js";
@@ -55,7 +56,7 @@ const hostOf = (u) => { try { return new URL(u).host.replace(/^www\./, ""); } ca
 // Read the pages of one company, add new signals as extracted and keep the other quotes as candidates.
 // Returns { status, error } or { status: 200, pages, added, candidates, dropped }.
 export async function runEnrichment(db, doc, { writer, client, fetchFn }) {
-  const res = await enrich(doc, { fetchFn, client });
+  const res = await enrich(doc, { fetchFn, client, onUsage: (row) => logUsage(db, row, { payer: "site" }) });
   if (res.status !== 200) return res;
   const out = await applyCandidates(db, doc, res.candidates, { writer });
   return { status: 200, pages: res.pages, ...out, dropped: res.dropped };
@@ -83,6 +84,9 @@ async function applyCandidates(db, doc, candidates, { writer, prefix = "cand", r
 // Pages stay usable for the quote check for one day after the Worker reads them.
 const PAGE_LIFE_MS = 24 * 3600 * 1000;
 const MAX_KEY_CANDIDATES = 20;
+// GET /usage summarizes this many days of AI calls by default, and at most this many rows.
+const USAGE_DAYS = 90;
+const USAGE_ROWS = 5000;
 
 // The enrichment queue: companies that intake marked 'queued', oldest first. The cron trigger runs it.
 export async function runQueue(db, { client, fetchFn, limit = 5, now = new Date() }) {
@@ -157,6 +161,15 @@ export async function handleApi(req, env, deps = {}) {
       const limit = Number.parseInt(q.get("limit") || "1000", 10) || 1000;
       return read({ roles: await listRoles(db, { fn: q.get("function"), level: q.get("level"), open: q.get("open") === "1", since: dateParam(q.get("since")), limit }) });
     }
+    // GET /usage?days=N: what each AI step costs, from the token counts of the last N days (default 90), and the pass caps
+    // those costs allow. Counts only: the rows hold no text, key or address.
+    if (parts[0] === "usage" && parts.length === 1) {
+      const days = Math.max(1, Math.min(365, Number.parseInt(q.get("days") || String(USAGE_DAYS), 10) || USAGE_DAYS));
+      const rows = await listUsage(db, { since: new Date(Date.now() - days * 86400_000).toISOString(), limit: USAGE_ROWS });
+      const by = (payer) => summarize(rows.filter((r) => r.payer === payer));
+      const all = summarize(rows);
+      return read({ days, calls: rows.length, steps: all, site: by("site"), key: by("key"), pass: passCaps(all) });
+    }
     // GET /boards: every job board and its company. Boards are public pages, so this needs no key.
     if (parts[0] === "boards" && parts.length === 1) return read({ boards: await listBoards(db) });
     // GET /growth?since=YYYY-MM-DD: fund raises and contracts since the date (default 12 months), and the pace of
@@ -210,6 +223,19 @@ export async function handleApi(req, env, deps = {}) {
       signal, kind: own ? "company" : "secondary", url: link, title: "Submitted link", publisher: hostOf(link), quote: quote.trim(),
     }], { writer: "submission", prefix: "sub", reason: reasonOf(note) });
     return read({ ok: true, id: ids[0], review: "unreviewed" }, 201);
+  }
+
+  // POST /usage: the token counts of one call a person ran on their own key, sent by web/anthropic.js reportUsage.
+  // Counts only. The Worker stores no address with the row.
+  if (req.method === "POST" && parts[0] === "usage" && parts.length === 1) {
+    const ip = req.headers.get("CF-Connecting-IP") || "local";
+    if (env.SUBMIT_LIMIT && !(await env.SUBMIT_LIMIT.limit({ key: ip })).success) return read({ error: "Too many submissions. Wait a minute." }, 429);
+    const b = await body(req, 2000);
+    if (b.error) return b.error;
+    const problem = usageError(b.data);
+    if (problem) return read({ error: problem }, 400);
+    await logUsage(db, b.data, { payer: "key" });
+    return read({ ok: true }, 201);
   }
 
   // POST /companies/<id>/candidates: candidates that a person's own key found in the pages from GET .../pages.
