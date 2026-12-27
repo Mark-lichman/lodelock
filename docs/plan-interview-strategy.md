@@ -111,6 +111,8 @@ Status: built. `web/followup.js`: one follow-up step five business days after a 
 
 ### Phase 4: measure
 
+Status: the measuring is built. `web/measure.js` and the tracker's "Before and after the new steps" ([tracker.md](tracker.md#before-and-after-the-new-steps)) compare the old log with the new steps, judge each tactic, and mark the ones with no gain as optional once 30 applications are in. `test/measure.test.mjs` checks it on made-up logs. The comparison itself waits for 30 real applications under the new steps.
+
 - After 30 applications under the new steps, compare the panel with the old log.
 - Keep the tactics whose groups reach an interview more often. Mark the rest as optional in the plan.
 
