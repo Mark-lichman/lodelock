@@ -7,6 +7,11 @@ import { ROLE_LABELS } from "./evidence.js";
 const rx = (terms) => (terms?.length ? new RegExp(terms.map((t) => `(?:${t})`).join("|"), "i") : null);
 const escape = (s) => String(s).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const remoteable = (role) => role.remote === true || /\bremote\b/i.test(role.location ?? "");
+// A location that names only a country, such as "United States" with no city. Boards such as Workable list a
+// role open across the country this way and leave the remote flag empty. "Remote OK" counts it as open to you;
+// "Remote only" does not, because the posting never says remote.
+const COUNTRY_ONLY = /^\s*(united states( of america)?|usa|u\.?s\.?a?\.?|canada|united kingdom|uk)\s*$/i;
+const nationwide = (role) => role.remote !== false && (role.location ?? "").split(/\s*[;|]\s*/).some((p) => COUNTRY_ONLY.test(p));
 
 export const FIT_STATES = { fits: "Fits your titles", near: "Close to your titles", no: "Does not fit" };
 
@@ -24,7 +29,7 @@ export function roleFit(role, profile) {
   let placeOk;
   if (w.remote === "only") placeOk = remoteable(role);
   else if (!at) placeOk = true;
-  else placeOk = (w.remote !== "no" && remoteable(role)) || at.test(role.location ?? "");
+  else placeOk = (w.remote !== "no" && (remoteable(role) || nationwide(role))) || at.test(role.location ?? "");
   if (!placeOk) return { state: "no", why: w.remote === "only" ? "Not a remote role" : "Not in a place you picked", skills: [] };
 
   const floor = w.pay_floor ?? 0;

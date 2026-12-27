@@ -7,7 +7,7 @@ The match page and the company page show two scores side by side: governance (th
 `web/fit.js` rates each open role against the profile. The rules follow verified-job-scout's filters, in this order:
 
 1. **Title exclude.** A title with a word from your excluded titles does not fit.
-2. **Place.** "Remote only" keeps remote roles. "Remote OK" keeps remote roles and roles in a place you picked. "No remote" keeps roles in a place you picked. With no places picked, every place passes, as in job scout.
+2. **Place.** "Remote only" keeps remote roles. "Remote OK" keeps remote roles, roles in a place you picked, and roles listed for a whole country with no city, such as "United States". "No remote" keeps roles in a place you picked. With no places picked, every place passes, as in job scout.
 3. **Pay floor.** A role whose top pay is below your floor does not fit. A role with no pay listed passes.
 4. **Title.** A title that matches one of your titles **fits**. A title that misses, for your kind of work at one of your levels, is **close to your titles**.
 
@@ -166,7 +166,7 @@ The resume text comes from the profile if you kept it there. Otherwise the page 
 
 | Route | Returns |
 |---|---|
-| `GET /v1/roles?open=1&limit=` | Open roles across companies, up to 5,000, each with its board's `checked_at` |
+| `GET /v1/roles?open=1&limit=&offset=` | Open roles across companies in pages of up to 5,000, each with its board's `checked_at`. The match page reads every page |
 | `GET /v1/roles/history?since=YYYY-MM-DD` | Role counts by company, work and level since the date. Defaults to 12 months. |
 | `GET /v1/companies/<id>/roles?open=1&live=1` | One company's roles after a live board read, its 12-month history, and the boards read |
 | `GET /v1/growth?since=YYYY-MM-DD` | Fund raises and contracts since the date (default 12 months), and new roles by company: `last30` and `prior90` |

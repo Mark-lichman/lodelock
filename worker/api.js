@@ -2,7 +2,7 @@
 // Reads are public. Writes need a key: env.LODELOCK_KEYS is a JSON object that maps the SHA-256 hex of each key
 // to its writer, for example {"9f86...": "maintainer:Mark-lichman", "2c26...": "fetcher:weekly"}.
 import validateCompany from "./db/validate-company.js";
-import { getCompany, getMeta, listCompanies, dumpAll, putCompany, setStale, listChanges, getChange, listRoles,
+import { getCompany, getMeta, listCompanies, dumpAll, putCompany, setStale, listChanges, getChange, listRoles, ROLES_PAGE_MAX,
   addCandidates, listCandidates, countSubmissions, roleHistory, listBoards, listGrowth, putGrowth, hiringMomentum,
   savePages, getPages, countKeyCandidates, logUsage, listUsage } from "./db/store.js";
 import { growthEventError } from "../web/growth.js";
@@ -158,8 +158,11 @@ export async function handleApi(req, env, deps = {}) {
         200, { "Access-Control-Allow-Origin": "*", "Cache-Control": "no-store" });
     }
     if (parts[0] === "roles" && parts.length === 1) {
-      const limit = Number.parseInt(q.get("limit") || "1000", 10) || 1000;
-      return read({ roles: await listRoles(db, { fn: q.get("function"), level: q.get("level"), open: q.get("open") === "1", since: dateParam(q.get("since")), limit }) });
+      // Pages of at most ROLES_PAGE_MAX rows. next is the offset of the following page, or null after the last one.
+      const limit = Math.min(ROLES_PAGE_MAX, Number.parseInt(q.get("limit") || "1000", 10) || 1000);
+      const offset = Math.max(0, Number.parseInt(q.get("offset") || "0", 10) || 0);
+      const roles = await listRoles(db, { fn: q.get("function"), level: q.get("level"), open: q.get("open") === "1", since: dateParam(q.get("since")), limit, offset });
+      return read({ roles, next: roles.length === limit ? offset + limit : null });
     }
     // GET /usage?days=N: what each AI step costs, from the token counts of the last N days (default 90), and the pass caps
     // those costs allow. Counts only: the rows hold no text, key or address.
