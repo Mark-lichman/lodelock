@@ -55,8 +55,8 @@ const hostOf = (u) => { try { return new URL(u).host.replace(/^www\./, ""); } ca
 
 // Read the pages of one company, add new signals as extracted and keep the other quotes as candidates.
 // Returns { status, error } or { status: 200, pages, added, candidates, dropped }.
-export async function runEnrichment(db, doc, { writer, client, fetchFn }) {
-  const res = await enrich(doc, { fetchFn, client, onUsage: (row) => logUsage(db, row, { payer: "site" }) });
+export async function runEnrichment(db, doc, { writer, client, fetchFn, account = null }) {
+  const res = await enrich(doc, { fetchFn, client, onUsage: (row, ok) => logUsage(db, row, { payer: "site", account, ok }) });
   if (res.status !== 200) return res;
   const out = await applyCandidates(db, doc, res.candidates, { writer });
   return { status: 200, pages: res.pages, ...out, dropped: res.dropped };

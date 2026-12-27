@@ -112,7 +112,7 @@ import { companyPage, keywordHtml } from "./company.js";
 import { keywordMatch } from "./keywords.js";
 import { ENRICH_STEP } from "./ai.js";
 import { runWithKey } from "./anthropic.js";
-import { aiRoute, keyBar, afterKeyError } from "./ai-choice.js";
+import { aiRoute, keyBar, afterKeyError, passProblem } from "./ai-choice.js";
 
 const $ = (id) => document.getElementById(id);
 const parse = (s) => { try { return JSON.parse(s); } catch { return null; } };
@@ -157,13 +157,13 @@ async function start() {
 
 // Enrichment on the person's own key: the Worker reads the pages, Claude finds quotes, the Worker checks each quote
 // word for word before it keeps one. Shown only where the database API runs and a signal is missing.
-const ENRICH_AI = { what: "Claude reads this company's own pages for its founders' mission and its stance on AI and jobs. The free page still shows every signal on record.", cost: "$0.11", site: false };
+const ENRICH_AI = { what: "Claude reads this company's own pages for its founders' mission and its stance on AI and jobs. The free page still shows every signal on record.", cost: "$0.11", site: false, name: "enrich", unit: "company checks" };
 const MISSING = { founder_mission: "the founders' mission", automation_stance: "the stance on AI and jobs" };
 let route = null, pages = null, drawKey = () => {};
 function showEnrich(api) {
   const gaps = Object.keys(MISSING).filter((k) => !company.signals?.[k]);
   if (!api || !company.website || !gaps.length) return;
-  $("enrichWhy").textContent = `The record has no evidence yet for ${gaps.map((k) => MISSING[k]).join(" or ")}. One AI call on your own Anthropic key reads the company's own pages for it. Every quote must appear word for word on a page, or Lodelock drops it.`;
+  $("enrichWhy").textContent = `The record has no evidence yet for ${gaps.map((k) => MISSING[k]).join(" or ")}. One AI call, on your own Anthropic key or your search pass, reads the company's own pages for it. Every quote must appear word for word on a page, or Lodelock drops it.`;
   drawKey = keyBar($("keyBar"), () => { route = null; $("enrichPreview").hidden = true; });
   $("enrichBox").hidden = false;
 }
@@ -173,7 +173,7 @@ $("enrich").onclick = async () => {
   route = await aiRoute(ENRICH_AI);
   drawKey();
   if (!route) return;
-  if (route.via !== "key") return say("The company page above is the free version. It shows every signal on record.");
+  if (route.via !== "key" && route.via !== "pass") return say("The company page above is the free version. It shows every signal on record.");
   $("enrich").disabled = true; say("Reading the company's pages. This takes up to 30 seconds.");
   try {
     const r = await fetch(`/api/lodelock/v1/companies/${encodeURIComponent(company.id)}/pages`);
@@ -181,7 +181,9 @@ $("enrich").onclick = async () => {
     if (!r.ok) throw new Error(data.error || "Could not read the company's pages.");
     pages = data.pages;
     $("enrichPages").textContent = pages.map((p) => `${p.url}\n${p.title}, ${p.text.length.toLocaleString()} characters`).join("\n\n");
-    $("enrichVia").textContent = `Sent from this browser to Anthropic on your key. About ${ENRICH_AI.cost} on your Anthropic bill.`;
+    $("enrichVia").textContent = route.via === "pass"
+      ? "Lodelock's server reads these pages again and sends them to Claude on your search pass. It uses 1 of your company checks."
+      : `Sent from this browser to Anthropic on your key. About ${ENRICH_AI.cost} on your Anthropic bill.`;
     $("enrichPreview").hidden = false; say("");
     $("enrichSend").focus();
   } catch (e) { say(e.message, "err"); }
@@ -191,12 +193,18 @@ $("enrichCancel").onclick = () => { $("enrichPreview").hidden = true; };
 $("enrichSend").onclick = async () => {
   const btn = $("enrichSend"); btn.disabled = true; say("Claude is reading the pages. This takes about a minute.");
   try {
-    const res = await runWithKey(ENRICH_STEP, { company: { name: company.name, website: company.website }, pages }, route.key);
-    if (res.status !== 200) { afterKeyError(res.data); drawKey(); throw new Error(res.data.error); }
-    const r = await fetch(`/api/lodelock/v1/companies/${encodeURIComponent(company.id)}/candidates`, {
-      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ candidates: res.data.candidates }),
-    });
+    let r;
+    if (route.via === "pass") {
+      r = await fetch("/api/lodelock/enrich", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ company: company.id }) });
+    } else {
+      const res = await runWithKey(ENRICH_STEP, { company: { name: company.name, website: company.website }, pages }, route.key);
+      if (res.status !== 200) { afterKeyError(res.data); drawKey(); throw new Error(res.data.error); }
+      r = await fetch(`/api/lodelock/v1/companies/${encodeURIComponent(company.id)}/candidates`, {
+        method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ candidates: res.data.candidates }),
+      });
+    }
     const out = await r.json().catch(() => ({}));
+    if (passProblem(out)) { $("enrichPreview").hidden = true; route = null; }
     if (!r.ok) throw new Error(out.error || "Lodelock could not save the results.");
     $("enrichPreview").hidden = true;
     const n = (x) => `${x} quote${x === 1 ? "" : "s"}`;

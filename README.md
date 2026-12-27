@@ -34,7 +34,7 @@ The idea draws on Eric Ries's book *Incorruptible*. Lodelock also runs at jointl
 |---|---|---|---|
 | Run it yourself: clone this repository and add `ANTHROPIC_API_KEY` to `.dev.vars`, or run `npm run serve` and add your key in the page | Your own Anthropic bill, about $1.57 for a typical search | No | Works today |
 | Your own key on jointlc.org: the key stays in your browser and goes only to Anthropic | Your own Anthropic bill, about $1.57 for a typical search | Yes | Works today for the resume read and the plan draft |
-| Search pass on jointlc.org | $5 for 90 days, about 3 full searches | Yes | Planned |
+| Search pass on jointlc.org | $5 for 90 days, about 3 full searches | Yes | Built, off until the CRM is set up ([docs/search-pass.md](docs/search-pass.md)) |
 
 [docs/plan-open-access.md](docs/plan-open-access.md) has the plan and the costs. [docs/design/open-access.md](docs/design/open-access.md) has the screens.
 

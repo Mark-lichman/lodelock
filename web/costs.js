@@ -17,6 +17,11 @@ const DEFAULT_PRICE = PRICES["claude-opus-5-5"];
 // The pass: $5 for 90 days. A typical search is 1 resume read, 3 plan drafts and 10 enrichments.
 export const PASS_BUDGET = 5;
 export const SEARCH_MIX = { read: 1, plan: 3, enrich: 10 };
+// What one pass covers (phase 4). passCaps() and scripts/costs.mjs say when measured costs call for new numbers.
+export const PASS_DAYS = 90;
+export const PASS_CAPS = { read: 3, plan: 9, enrich: 30 };
+// How the pages name each step to a person.
+export const STEP_NAMES = { read: "resume reads", plan: "plan drafts", enrich: "company checks" };
 
 const count = (v) => (Number.isInteger(v) && v >= 0 && v <= 10_000_000 ? v : 0);
 

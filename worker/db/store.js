@@ -308,9 +308,21 @@ export async function countKeyCandidates(db, companyId) {
 }
 
 // One AI call's token counts (web/costs.js usageOf). No text, no key, no address.
-export async function logUsage(db, row, { payer, at = new Date().toISOString() }) {
-  await db.prepare("INSERT INTO ai_usage (at, step, payer, model, input, output, cache_read, cache_write) VALUES (?, ?, ?, ?, ?, ?, ?, ?)")
-    .bind(at, row.step, payer, row.model, row.input ?? 0, row.output ?? 0, row.cache_read ?? 0, row.cache_write ?? 0).run();
+// account: the pass holder's account id, so the call counts against the pass. ok false: the step rejected the reply.
+export async function logUsage(db, row, { payer, account = null, ok = true, at = new Date().toISOString() }) {
+  await db.prepare("INSERT INTO ai_usage (at, step, payer, model, input, output, cache_read, cache_write, account_id, ok) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)")
+    .bind(at, row.step, payer, row.model, row.input ?? 0, row.output ?? 0, row.cache_read ?? 0, row.cache_write ?? 0, account, ok ? 1 : 0).run();
+}
+
+// Calls that count against a pass: one account's used calls since an ISO time, per step.
+export async function passUsed(db, account, since) {
+  const rows = (await db.prepare("SELECT step, COUNT(*) AS n FROM ai_usage WHERE account_id = ? AND ok = 1 AND at >= ? GROUP BY step").bind(account, since).all()).results;
+  return Object.fromEntries(rows.map((r) => [r.step, r.n]));
+}
+
+// One account's calls, newest first: date and step only, for the account page.
+export async function accountUsage(db, account, limit = 100) {
+  return (await db.prepare("SELECT at, step, ok FROM ai_usage WHERE account_id = ? ORDER BY id DESC LIMIT ?").bind(account, limit).all()).results;
 }
 
 // Usage rows since `since` (an ISO time), newest first, at most `limit`.

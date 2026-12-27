@@ -10,6 +10,7 @@ import { READ_STEP, MODEL, runStep } from "../web/ai.js";
 import { runWithKey } from "../web/anthropic.js";
 import { readProfile } from "../worker/profile.js";
 import { handleApi } from "../worker/api.js";
+import { handleAi } from "../worker/ai-routes.js";
 import { putCompany, listUsage } from "../worker/db/store.js";
 
 const resume = readFileSync(new URL("./fixtures/resume.txt", import.meta.url), "utf8");
@@ -93,9 +94,14 @@ test("the site key logs each read with the payer, through the Worker route", asy
   const res = await readProfile(client, { resume }, { onUsage: (u) => seen.push(u) });
   assert.equal(res.status, 200);
   assert.equal(seen[0].step, "read");
-  const src = readFileSync(new URL("../worker/index.js", import.meta.url), "utf8");
-  assert.match(src, /logUsage\(env\.DB, row, \{ payer: "site" \}\)/);
-  assert.match(src, /await route\([^)]*\), body, \{ onUsage \}\)/);
+  const db = makeD1();
+  const env = { DB: db, ANTHROPIC_API_KEY: "k" };
+  const req = new Request("https://site.test/api/lodelock/profile", { method: "POST", headers: { Origin: "https://site.test" }, body: JSON.stringify({ resume }) });
+  const out = await handleAi(req, env, { client: () => client, fetch: async () => { throw new Error("no fetch"); } });
+  assert.equal(out.status, 200);
+  const rows = await listUsage(db, { since: "2000-01-01" });
+  assert.equal(rows.length, 1);
+  assert.equal(rows[0].payer, "site");
 });
 
 // --- API ---

@@ -143,7 +143,7 @@ import { emptyProfile, localRead, applyRead, aiReadRequest, checkProfile, cleanR
   SKILL_LEVELS, FUNCTIONS, LEVELS, STAGES, SEARCH_MONTHS, SEARCH_KEY, searchMonths, TIME_QUESTION } from "./profile.js";
 import { READ_STEP } from "./ai.js";
 import { runWithKey } from "./anthropic.js";
-import { aiRoute, keyBar, siteSaysNo, afterKeyError } from "./ai-choice.js";
+import { aiRoute, keyBar, siteSaysNo, afterKeyError, passProblem } from "./ai-choice.js";
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -259,7 +259,7 @@ $("readLocal").onclick = () => {
 };
 
 // How the AI read runs: the person's own key, the site's key, or the free read. See web/ai-choice.js.
-const READ_AI = { what: "Claude reads your resume and fills your skills. The free read here works too, with fewer skills found.", cost: "$0.06" };
+const READ_AI = { what: "Claude reads your resume and fills your skills. The free read here works too, with fewer skills found.", cost: "$0.06", name: "read", unit: "resume reads" };
 let route = null;
 const drawKey = keyBar($("keyBar"), () => { route = null; $("aiBox").hidden = true; });
 
@@ -274,6 +274,7 @@ $("readAi").onclick = async () => {
   $("aiRemoved").textContent = removed.length ? `Removed first: ${removed.join(" · ")}` : "No name or contact lines found to remove. Check the text above before you send it.";
   $("aiVia").textContent = route.via === "key"
     ? `Sent from this browser to Anthropic on your key. About ${READ_AI.cost} on your Anthropic bill.`
+    : route.via === "pass" ? "Sent to Claude through this site's server on your search pass. It uses 1 of your resume reads."
     : "Sent to Claude through this site's server, for one AI call.";
   $("aiBox").hidden = false;
   $("aiSend").focus();
@@ -292,6 +293,7 @@ $("aiSend").onclick = async () => {
       const r = await fetch("/api/lodelock/profile", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ resume: $("aiText").textContent }) });
       ok = r.ok; data = await r.json().catch(() => ({}));
       if (data.code === "own_key") { siteSaysNo(); $("aiBox").hidden = true; data.error = "This site runs AI steps on your own key. Press \"Read it with AI\" again to add one."; }
+      if (passProblem(data)) { $("aiBox").hidden = true; $("readLocal").click(); }
     }
     const read = ok ? cleanRead(data.read) : null;
     if (!read) throw new Error(data.error || "The AI read did not work. Your profile still works with the local read.");

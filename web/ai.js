@@ -285,11 +285,13 @@ export async function runStep(step, body, create, { onError = siteError, onUsage
   if (!built.params) return built;
   try {
     const res = await create(built.params);
+    const out = step.check(res, built);
     const usage = usageOf(step.name, res);
+    // The second argument says whether the step used the reply. A rejected reply does not count against a pass.
     if (usage && onUsage) {
-      try { await onUsage(usage); } catch { /* A lost usage row never fails the step. */ }
+      try { await onUsage(usage, out.status === 200); } catch { /* A lost usage row never fails the step. */ }
     }
-    return step.check(res, built);
+    return out;
   } catch (e) {
     return onError(step, e);
   }
