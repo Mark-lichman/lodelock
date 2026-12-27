@@ -22,7 +22,7 @@ test("applied.txt: rows, comments skipped, status words read", () => {
 
 test("applied.csv from the tracker export reads too", () => {
   const rows = readScoutApplied('date,company,title,url,status\r\n2026-12-01,"Acme, Inc.",PM,https://x.com/j,interview\r\n');
-  assert.deepEqual(rows, [{ date: "2026-12-01", company: "Acme, Inc.", title: "PM", url: "https://x.com/j", status: "interview" }]);
+  assert.deepEqual(rows, [{ date: "2026-12-01", company: "Acme, Inc.", title: "PM", url: "https://x.com/j", status: "interview", channel: "unknown", interviewed: true }]);
 });
 
 test("status words: offer and rejection settle it, skipped and not submitted are skipped", () => {

@@ -2,9 +2,10 @@
 // you already applied to. Reads job scout's applied.txt ("date | Company | Title | status | how found")
 // and state/applied.csv ("date,company,title,url,status"). See docs/tracker.md.
 import { APPLIED_STATUSES } from "./tracker.js";
+import { CHANNELS, scoutChannel, reachedInterview } from "./channels.js";
 
 export const APPLIED_KEY = "lodelock_applied";
-export const APPLIED_LABELS = { applied: "applied", interview: "interviewed", rejected: "rejected", offer: "offer", skipped: "skipped" };
+export const APPLIED_LABELS = { applied: "applied", interview: "interviewed", rejected: "rejected", offer: "offer", skipped: "skipped", closed: "closed with no hire" };
 
 const SUFFIX = /\b(the|inc|incorporated|llc|ltd|limited|corp|corporation|co|company|gmbh|plc|sa|ag|bv|pbc)\b/g;
 // The same rule as the database's company names (worker/intake.js), so "Acme, Inc." finds "Acme".
@@ -46,9 +47,13 @@ export function readScoutApplied(text) {
   for (const line of csv ? lines.slice(1) : lines) {
     const f = csv ? csvLine(line) : line.split("|").map((x) => x.trim());
     if (!/^\d{4}-\d{2}-\d{2}/.test(f[0] ?? "") || !f[1]) continue;
-    const [date, company, title = "", a, b] = f;
+    const [date, company, title = "", a, b, c] = f;
+    const status = csv ? b : a;
+    // applied.txt's fifth column says how the role was found. The tracker's CSV may carry a channel column.
+    const channel = csv ? (CHANNELS.includes(c) ? c : "unknown") : scoutChannel(b ?? "", a ?? "");
     rows.push({ date: date.slice(0, 10), company: company.slice(0, 200), title: title.slice(0, 200),
-      url: csv && /^https?:\/\//i.test(a ?? "") ? a.slice(0, 2000) : "", status: scoutStatus(csv ? b : a) });
+      url: csv && /^https?:\/\//i.test(a ?? "") ? a.slice(0, 2000) : "", status: scoutStatus(status),
+      channel, interviewed: reachedInterview(status ?? "") });
   }
   return rows;
 }

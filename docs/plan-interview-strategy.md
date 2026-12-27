@@ -4,17 +4,18 @@ Lodelock finds companies that protect their mission. This plan helps a person ge
 
 ## Why
 
-One job seeker's 2026 log, from job scout's `applied.txt`:
+One job seeker's 2026 log, from job scout's `applied.txt`, as the phase 0 panel counts it (one row per role):
 
-| Channel | Companies | With an interview |
+| Channel | Applications | Reached an interview |
 |---|---|---|
-| Cold application, found by the scout | 163 | 0 |
-| Cold application, own list | 50 | 1 |
-| Recruiter, inbound message or direct contact | 56 | 7 |
-| Other | 48 | 0 |
+| Cold application | 301 | 4 (1%) |
+| Recruiter | 4 | 1 |
+| The company wrote first | 1 | 1 |
+| Not recorded | 45 | 2 |
 
-- **The level was not the cause.** Every title level, from product manager to head of product, reached an interview 1% to 3% of the time.
-- **The channel was the cause.** Almost every interview came through a person.
+- **Cold applications almost never worked.** 4 of 301 reached an interview.
+- **The level was not the cause.** Every title level reached an interview 0% to 7% of the time, and no level stood out.
+- **The warm groups are too small to prove much.** 2 of 5 recruiter and inbound applications reached an interview. The log never recorded a referral or a hiring manager contact, so their rates are unknown. Phase 0 exists to record them.
 - **Outside data agrees.** Referred candidates reach an interview 40% of the time, cold applicants 3% ([Ashby referrals report](https://www.ashbyhq.com/talent-trends-report/reports/referrals?read=full)).
 - **One case:** a well-funded health AI company got two cold applications. One got a rejection, the other no reply. Later, the role closed with no visible hire, and the hiring manager took a larger job. The company's recent hires came from large, well-known employers. A cold application could not compete with that pattern, and no one inside knew the applicant.
 
@@ -75,10 +76,13 @@ Importing job scout's `applied.txt` fills `channel` from its "how found" column 
 
 ### Phase 0: the channel record
 
+Status: built. `web/channels.js` and the tracker's "What works for you" panel ([tracker.md](tracker.md#what-works-for-you)). Recorded applications carry `channel`, `days_posted` and `resume_version`, and the status `closed`. The referral, manager and follow-up dates arrive with phases 2 and 3, the steps that fill them.
+
+
 - Tracker fields: `channel`, `referral_asked_at`, `manager_contacted_at`, `manager_replied`, `first_reply_at`, `days_posted`, `resume_version`, `artifact`, `followed_up_at`, `outcome` (adds `closed_no_hire`).
 - Import: map job scout's "how found" column to `channel`.
 - The "What works for you" panel.
-- Done when the panel shows the table above from a real `applied.txt`.
+- Done when the panel shows the table above from a real `applied.txt`. It does.
 
 ### Phase 1: the story bank
 

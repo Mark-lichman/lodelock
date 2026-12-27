@@ -3,10 +3,11 @@
 // state/applied.csv, and a tracker file to move the plans to another browser. See docs/tracker.md.
 import { PLAN2_FORMAT, KIND_LABELS } from "./attention.js";
 import { roleFit } from "./fit.js";
+import { CHANNELS } from "./channels.js";
 
 export const TRACKER_FORMAT = "lodelock-tracker/1";
 export const APPLIED_FIELDS = ["date", "company", "title", "url", "status"];
-export const APPLIED_STATUSES = ["applied", "interview", "rejected", "offer", "skipped"];
+export const APPLIED_STATUSES = ["applied", "interview", "rejected", "offer", "skipped", "closed"];
 const DAY = 86400_000;
 const iso = (d) => new Date(d).toISOString().slice(0, 10);
 const addDays = (d, n) => iso(new Date(new Date(`${d}T00:00:00Z`).getTime() + n * DAY));
@@ -70,8 +71,15 @@ export function setNotes(plan, text) {
 }
 
 // Record an application. The applied list exports to job scout, so it never sends the role again.
-export function addApplied(plan, { title, url = "", status = "applied", on = new Date() }) {
-  const row = { date: iso(on), title: clip(title, 200), url: /^https?:\/\//i.test(url) ? clip(url, 2000) : "", status: APPLIED_STATUSES.includes(status) ? status : "applied" };
+// channel, days_posted and resume_version feed the "What works for you" panel (web/channels.js).
+export function addApplied(plan, { title, url = "", status = "applied", on = new Date(), channel = "unknown", days_posted = null, resume_version = "" }) {
+  const days = Number.parseInt(days_posted, 10);
+  const row = {
+    date: iso(on), title: clip(title, 200), url: /^https?:\/\//i.test(url) ? clip(url, 2000) : "", status: APPLIED_STATUSES.includes(status) ? status : "applied",
+    channel: CHANNELS.includes(channel) ? channel : "unknown",
+    ...(Number.isInteger(days) && days >= 0 && days <= 365 ? { days_posted: days } : {}),
+    ...(clip(resume_version, 60) ? { resume_version: clip(resume_version, 60) } : {}),
+  };
   if (!row.title) return plan;
   return { ...plan, applied: [...(plan.applied ?? []), row].slice(-100) };
 }

@@ -29,7 +29,25 @@ The tracker page, `web/tracker.html`, shows one row per company you have a plan 
 
 "Import job scout applications" reads job scout's `applied.txt` (`date | Company | Title | status | how found`) or `state/applied.csv`. The list stays in this browser as `lodelock_applied`, and each import replaces it. The match page then says "You applied to N roles here" on each company you applied to, and offers "Hide companies I applied to". It matches by company name, without legal endings such as "Inc.", and a name in brackets counts too. Job scout's free-text statuses become `offer`, `rejected`, `interview`, `skipped` (for skipped or not submitted) or `applied`. Skipped roles do not count as applications.
 
-Application statuses are `applied`, `interview`, `rejected`, `offer` and `skipped`. Job scout reads them with its own rules: `interview`, `rejected` and `skipped` hold their meaning there, and the rest count as pending.
+Application statuses are `applied`, `interview`, `rejected`, `offer`, `skipped` and `closed`. Job scout reads them with its own rules: `interview`, `rejected` and `skipped` hold their meaning there, and the rest count as pending.
+
+## What works for you
+
+The panel counts applications and the ones that reached an interview. It reads job scout's imported rows and every plan's own applications, and shows three tables:
+
+- **By how it reached the company:** cold application, referral, recruiter, the company wrote first, hiring manager direct, or not recorded.
+- **By title level:** from the role title, with the roles history's level rules.
+- **By the role's age when you applied:** first week, later, or not recorded.
+
+A rate shows only once a group has 10 applications. Below that, the table says "too few to compare".
+
+- **One role, one application.** Job scout adds a line to `applied.txt` for each status change. The panel joins the lines for one company and title into one application.
+- **Interviews.** A role counts as interviewed if any of its lines names an interview, a screen, an intro call or an offer, even if a rejection followed. A skipped role is not an application.
+- **Channel from job scout.** The `how found` column and the status text name it. A recruiter marketplace, a recruiter, an inbound message, a referral or a hiring manager wins over a job board, because the board only found the role. The scout, a sheet, a sweep, LinkedIn and job boards count as cold. "Gmail backfill" and "not scout" say where the row came from, not how, so they stay "not recorded".
+- **Fixing a channel.** "Set the channel" lists each application not recorded. A choice stays in this browser under `lodelock_channel_fixes`, and the next import keeps it.
+- **Recording on a plan.** "Record" on a plan now takes the channel, the days the role had been posted, and a resume version.
+
+The status `closed` means the role closed with no visible hire. See [plan-interview-strategy.md](plan-interview-strategy.md).
 
 ## Where it is stored
 
