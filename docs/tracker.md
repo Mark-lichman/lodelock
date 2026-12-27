@@ -69,6 +69,24 @@ A rate shows only once a group has 10 applications. Below that, the table says "
 
 The status `closed` means the role closed with no visible hire. See [plan-interview-strategy.md](plan-interview-strategy.md).
 
+## Before and after the new steps
+
+Below the panel, a second part compares the old log with the applications made under the new steps.
+
+- **The start date.** The new steps start on the first plan's date. Change it with the date box. The choice stays in this browser as `lodelock_new_steps_since`.
+- **The two periods.** Applications, replies and interviews before and after that date.
+- **Each tactic.** Within the new steps, applications with the tactic against those without it:
+
+| Tactic | Counts as "with it" |
+|---|---|
+| Ask for a referral first | channel "referral", or a recorded ask |
+| Write to the hiring manager | channel "hiring manager", or `manager_contacted_at` |
+| Apply in the first week | `days_posted` of 7 or less. Rows with no age count on neither side. |
+| Lead with a story | `story_used` |
+| Follow up once | a recorded follow-up |
+
+A tactic is "Keep" when its group reaches an interview more often, with replies breaking a tie, and "Optional for you" when it does not. Each side needs 10 applications first. After 30 applications under the new steps, an optional tactic shows "Optional for you" on the plan page (the stories, hiring manager and "When a role opens" cards) and in the tracker (the follow-up and open-role alerts). The steps stay, so the person decides. The code is `web/measure.js`.
+
 ## Where it is stored
 
 The plan file keeps the tracker state: each touchpoint's `state`, `done_on` and `note`, plus the plan's `notes` and `applied` list ([schema/plan.schema.json](../schema/plan.schema.json)). "Use the template" on the plan page asks before it clears the steps you marked. It keeps your notes and applications.

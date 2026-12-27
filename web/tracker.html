@@ -82,6 +82,7 @@
     <h2 id="worksH" tabindex="-1">What works for you</h2>
     <p class="small muted" id="worksLine">Import job scout applications or record one on a plan. This panel then compares how each kind of application reaches an interview.</p>
     <div id="worksBody"></div>
+    <div id="measure"></div>
   </section>
   <p id="empty" hidden>No plans yet. Open a company on the <a href="match.html">match page</a> and choose "Make a plan".</p>
   <div id="rows"></div>
@@ -92,6 +93,7 @@
 import { openRoleAlert } from "./tracker.js";
 import { openAlertHtml, recordAsk } from "./timing.js";
 import { followUps, markMessage, ANSWERED_KINDS } from "./followup.js";
+import { measure, share, SINCE_KEY, MIN_NEW, VERDICT_LABELS } from "./measure.js";
 import { trackerRows, markDone, skip, undo, pushWeek, setNotes, addApplied, appliedCsv, toIcs, trackerFile, readTracker, APPLIED_STATUSES } from "./tracker.js";
 import { KIND_LABELS } from "./attention.js";
 import { APPLIED_KEY, readScoutApplied } from "./applied.js";
@@ -151,7 +153,7 @@ function rowHtml(r) {
 function followHtml(p) {
   const due = followUps(p);
   if (!due.length) return "";
-  return `<div class="follow"><p><b>Follow up once</b></p>${due.map((f) => `<div class="follow-item"><p>${esc(f.action)}</p><blockquote>${esc(f.draft_message)}</blockquote>
+  return `<div class="follow"><p><b>Follow up once</b></p>${optNote("follow_up")}${due.map((f) => `<div class="follow-item"><p>${esc(f.action)}</p><blockquote>${esc(f.draft_message)}</blockquote>
     <button class="btn" type="button" data-act="followed" data-fkind="${f.kind}" data-ref="${esc(f.ref)}">I followed up</button>
     <button class="btn ghost" type="button" data-act="replied" data-fkind="${f.kind}" data-ref="${esc(f.ref)}">They replied</button></div>`).join("")}
     <p class="small muted">One follow-up only. After it, the tracker never asks again for that message.</p></div>`;
@@ -181,18 +183,41 @@ const channelOptions = (pick = "unknown") => CHANNELS.map((c) => `<option value=
 // The panel reads job scout's imported rows and every plan's own applications. A channel set by hand on an
 // imported row lives under its own key, so the next import keeps it.
 const loadFixes = () => parse(localStorage.getItem(FIXES_KEY) ?? "null") ?? {};
+const scoutRows = () => parse(localStorage.getItem(APPLIED_KEY) ?? "null")?.rows ?? [];
 function worksRows() {
-  const scout = parse(localStorage.getItem(APPLIED_KEY) ?? "null")?.rows ?? [];
   const own = Object.values(plans).flatMap((p) => (p.applied ?? []).map((a) => ({ ...a, company: p.company?.name ?? "" })));
-  return [...scout, ...own];
+  return [...scoutRows(), ...own];
 }
+// Phase 4: the old log against the new steps, and each tactic within the new steps. See web/measure.js.
+const report = () => measure({ scoutRows: scoutRows(), plans, fixes: loadFixes(), saved: localStorage.getItem(SINCE_KEY) });
+// A step the person's own record shows no gain from, after 30 applications under the new steps.
+const optNote = (id) => (report().optional.has(id) ? `<p class="small muted opt">Optional for you: after ${MIN_NEW} applications, your record shows no gain from this step.</p>` : "");
+function measureRender() {
+  const m = report();
+  const period = (label, g) => `<tr><td>${esc(label)}</td><td>${g.apps}</td><td>${esc(share(g.replies, g.apps))}</td><td>${esc(share(g.interviews, g.apps))}</td></tr>`;
+  $("measure").innerHTML = `<h3>Before and after the new steps</h3>
+    <p class="small"><label for="measureSince">The new steps started on</label> <input type="date" id="measureSince" value="${esc(m.since ?? "")}" style="width:auto">
+      <span class="muted">The first plan's date, unless you change it.</span></p>
+    <table><caption>Applications before and after that date</caption><thead><tr><th scope="col">Period</th><th scope="col">Applications</th><th scope="col">Got a reply</th><th scope="col">Reached an interview</th></tr></thead>
+      <tbody>${period("The old log", m.old)}${period("The new steps", m.now)}</tbody></table>
+    <p class="small">${m.ready ? `${m.now.apps} applications under the new steps. A tactic marked "Optional for you" shows as optional in your plans and the tracker.` : `${m.left} more application${m.left === 1 ? "" : "s"} under the new steps before Lodelock marks any tactic optional. Each tactic needs 10 applications with it and 10 without.`}</p>
+    <table><caption>Each tactic, within the new steps</caption><thead><tr><th scope="col">Tactic</th><th scope="col">With it: reached an interview</th><th scope="col">Without it</th><th scope="col">For you</th></tr></thead>
+      <tbody>${m.tactics.map((t) => `<tr><td>${esc(t.label)}</td><td>${esc(share(t.with.interviews, t.with.apps))}</td><td>${esc(share(t.without.interviews, t.without.apps))}</td><td>${esc(m.ready || t.verdict === "too_few" ? VERDICT_LABELS[t.verdict] : `${VERDICT_LABELS[t.verdict]} (not applied before ${MIN_NEW})`)}</td></tr>`).join("")}</tbody></table>`;
+}
+$("measure").addEventListener("change", (e) => {
+  if (e.target.id !== "measureSince") return;
+  try { e.target.value ? localStorage.setItem(SINCE_KEY, e.target.value) : localStorage.removeItem(SINCE_KEY); } catch {}
+  render();
+  $("measureSince").focus();
+});
 const groupTable = (caption, groups) => `<table><caption>${esc(caption)}</caption>
   <thead><tr><th scope="col">Group</th><th scope="col">Got a reply</th><th scope="col">Reached an interview</th></tr></thead>
   <tbody>${groups.map((g) => `<tr><td>${esc(g.label)}</td><td>${esc(rateText({ ...g, interviews: g.replies, rate: g.rate == null ? null : g.replies / g.apps }))}</td><td>${esc(rateText(g))}</td></tr>`).join("")}</tbody></table>`;
 const FIX_ROWS = 60;
 function worksRender() {
   const rows = worksRows();
-  if (!rows.length) { $("worksBody").innerHTML = ""; return; }
+  if (!rows.length) { $("worksBody").innerHTML = ""; $("measure").innerHTML = ""; return; }
+  measureRender();
   const w = whatWorks(rows, loadFixes());
   $("worksLine").textContent = `${w.roles} applications at ${w.companies} companies. ${w.replies} got a reply and ${w.interviews} reached an interview. A rate shows once a group has ${MIN_GROUP} applications.`;
   const fix = w.unknown.slice(0, FIX_ROWS);
@@ -228,7 +253,7 @@ async function checkOpenRoles(rows) {
     const hits = openRoleAlert(r.plan, roles, profileNow);
     const box = document.querySelector(`[data-open="${CSS.escape(r.id)}"]`);
     if (!box || !hits.length) continue;
-    box.innerHTML = openAlertHtml(r.plan, hits);
+    box.innerHTML = openAlertHtml(r.plan, hits) + optNote("referral");
     box.hidden = false;
   }
 }

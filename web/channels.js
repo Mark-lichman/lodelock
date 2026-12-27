@@ -55,6 +55,7 @@ export function mergeRoles(rows, fixes = {}) {
     if (r.days_posted != null && m.days_posted == null) m.days_posted = r.days_posted;
     if (r.resume_version && !m.resume_version) m.resume_version = r.resume_version;
     if (r.story_used && !m.story_used) m.story_used = r.story_used;
+    for (const k of ["referral_asked_at", "manager_contacted_at", "followed_up_at", "manager_followed_up_at"]) if (r[k] && !m[k]) m[k] = r[k];
     // A reply: one the person recorded, an interview, or a rejection or offer, which are answers too.
     m.replied ||= !!r.first_reply_at || !!r.interviewed || ["interview", "rejected", "offer"].includes(r.status);
     map.set(k, m);
