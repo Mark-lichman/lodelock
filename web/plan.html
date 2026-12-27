@@ -25,6 +25,7 @@
   li { margin: 4px 0; }
   .muted, .small { color: var(--muted); }
   .small { font-size: 14px; }
+  .preview { white-space: pre-wrap; background: #f1f2f4; border-radius: 10px; padding: 10px 12px; font-size: 14px; max-height: 260px; overflow: auto; margin: 0 0 10px; }
   .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; margin: 0 0 16px; }
   .btn { font: inherit; font-weight: 600; border-radius: 999px; padding: 11px 20px; cursor: pointer; border: 1.5px solid var(--accent); background: var(--accent); color: var(--on-accent); text-decoration: none; display: inline-block; }
   .btn.ghost { background: transparent; color: var(--accent); }
@@ -68,6 +69,13 @@
         <button class="btn ghost" type="button" id="reset">Use the template</button>
       </div>
       <p class="small" id="aiNote">The AI draft is one Claude call. It sends your mission's roles and own words, this note, your profile's skills, strengths and target titles, and the company's public evidence and roles. It never sends your resume, your rules or your pay floor. Lodelock stores none of it.</p>
+      <p id="keyBar"></p>
+      <div id="aiBox" hidden>
+        <p class="small"><strong>This is exactly what the AI draft sends</strong>, after Lodelock's own instructions to Claude.</p>
+        <div class="preview" id="aiText"></div>
+        <p class="small" id="aiVia"></p>
+        <div class="actions"><button class="btn" type="button" id="aiSend">Send (one AI call)</button><button class="btn ghost" type="button" id="aiCancel">Cancel</button></div>
+      </div>
       <p class="err" id="aiErr" hidden></p>
     </div>
 
@@ -90,6 +98,9 @@
 
 <script type="module">
 import { strategyRequest, isDraft } from "./strategy.js";
+import { PLAN_STEP, planPrompt } from "./ai.js";
+import { runWithKey } from "./anthropic.js";
+import { aiRoute, keyBar, siteSaysNo, afterKeyError } from "./ai-choice.js";
 import { longPlan, applyAi, fullMarkdown, sourceText, PLAN2_FORMAT, KIND_LABELS } from "./attention.js";
 
 const $ = (id) => document.getElementById(id);
@@ -179,24 +190,53 @@ $("reset").onclick = () => {
   plan = { ...fresh(), ...(plan.notes ? { notes: plan.notes } : {}), ...(plan.applied ? { applied: plan.applied } : {}) };
   $("aiErr").hidden = true; render();
 };
+// How the AI draft runs: the person's own key, the site's key, or the free template. See web/ai-choice.js.
+const PLAN_AI = { what: "Claude drafts this plan from your mission and the company's evidence. The template plan on this page is the free version.", cost: "$0.14" };
+let route = null, pending = null;
+const drawKey = keyBar($("keyBar"), () => { route = null; $("aiBox").hidden = true; });
+const showErr = (msg) => { $("aiErr").textContent = msg; $("aiErr").hidden = false; };
+
 $("draft").onclick = async () => {
-  const btn = $("draft"); btn.disabled = true; btn.textContent = "Drafting, about a minute...";
+  $("aiErr").hidden = true;
+  route = await aiRoute(PLAN_AI);
+  drawKey();
+  if (!route) return;
+  if (route.via === "free") return showErr("The template plan below is the free version. Press \"Use the template\" to make it again from your latest answers.");
+  pending = strategyRequest(mission, company, $("skills").value, { profile, target: plan.target, roles, months: plan.search_months });
+  $("aiText").textContent = planPrompt(pending);
+  $("aiVia").textContent = route.via === "key"
+    ? `Sent from this browser to Anthropic on your key. About ${PLAN_AI.cost} on your Anthropic bill.`
+    : "Sent to Claude through this site's server, for one AI call.";
+  $("aiBox").hidden = false;
+  $("aiSend").focus();
+};
+$("aiCancel").onclick = () => { $("aiBox").hidden = true; };
+$("aiSend").onclick = async () => {
+  const btn = $("aiSend"), draft = $("draft");
+  btn.disabled = true; draft.disabled = true; btn.textContent = "Drafting, about a minute...";
   $("aiErr").hidden = true;
   try {
-    const body = strategyRequest(mission, company, $("skills").value, { profile, target: plan.target, roles, months: plan.search_months });
-    const r = await fetch("/api/lodelock/strategy", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
-    const data = r.headers.get("Content-Type")?.includes("json") ? await r.json() : null;
-    if (r.status === 404 || !data) throw new Error("AI drafts are not available on this site. The template plan still works.");
-    if (!r.ok) throw new Error(data.error || "Something went wrong.");
+    let data;
+    if (route?.via === "key") {
+      const res = await runWithKey(PLAN_STEP, pending, route.key);
+      data = res.data;
+      if (res.status !== 200) { afterKeyError(data); drawKey(); throw new Error(data.error); }
+    } else {
+      const r = await fetch("/api/lodelock/strategy", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(pending) });
+      data = r.headers.get("Content-Type")?.includes("json") ? await r.json() : null;
+      if (data?.code === "own_key") { siteSaysNo(); throw new Error("This site runs AI steps on your own key. Press \"Draft with AI\" again to add one."); }
+      if (r.status === 404 || !data) throw new Error("AI drafts are not available on this site. The template plan still works.");
+      if (!r.ok) throw new Error(data.error || "Something went wrong.");
+    }
     if (!isDraft(data.draft)) throw new Error("The draft came back incomplete. Try again.");
     const sources = sourceText({ profile, mission, company, roles, target: plan.target });
     plan = applyAi({ ...plan, skills: $("skills").value, created: new Date().toISOString().slice(0, 10) }, { draft: data.draft, messages: data.messages }, sources);
+    $("aiBox").hidden = true;
     render();
   } catch (e) {
-    $("aiErr").textContent = e.message || "Could not reach the AI service.";
-    $("aiErr").hidden = false;
+    showErr(e.message || "Could not reach the AI service.");
   } finally {
-    btn.disabled = false; btn.textContent = "Draft with AI";
+    btn.disabled = false; draft.disabled = false; btn.textContent = "Send (one AI call)";
   }
 };
 $("download").onclick = () => {
