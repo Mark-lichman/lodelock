@@ -9,8 +9,9 @@ Include the steps to reproduce it and what an attacker gains. You will get a rep
 ## What counts
 
 - A way to write to the registry without a valid key.
-- A way to read a person's resume, profile or email from the server. Lodelock keeps these in the browser, so any server copy is a bug.
-- A way to spend the maintainer's Claude key without the member cookie, or past the rate limits.
+- A way to read a person's resume, profile or email from the server. Lodelock keeps these in the browser, so any server copy is a bug. The one planned exception: a member who ticks "Save my profile to my account".
+- A way to make a person's own Anthropic key reach a Lodelock server, or leave the browser for any host but `api.anthropic.com`.
+- A way to spend the maintainer's Claude key without the member cookie, without a search pass, past a pass's caps, or past the rate limits.
 - A way to make a check publish a quote that the source page does not contain.
 
 ## What does not count
@@ -21,3 +22,11 @@ Include the steps to reproduce it and what an attacker gains. You will get a rep
 ## Keys
 
 Never paste an API key into an issue, a pull request or a commit. If a key leaks, revoke it at its provider first, then tell us.
+
+How Lodelock treats keys:
+
+- **Your own key in the browser** stays in the tab (`sessionStorage`) unless you tick "Remember on this device" (`localStorage`). The browser sends it only to `api.anthropic.com`. "Forget my key" clears both.
+- **Your own copy** reads `ANTHROPIC_API_KEY` from `.dev.vars`, which git ignores.
+- **The site's key** lives in a Cloudflare secret. Today it serves signed-in members within rate limits. Once the search pass ships, it serves only pass holders, within each pass's caps.
+- **Writer keys** for the registry are stored as SHA-256 hashes, never in plain text.
+- **Lodelock holds no card data.** The search pass is paid on the community's payment page.

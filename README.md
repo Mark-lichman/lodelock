@@ -26,9 +26,17 @@ The idea draws on Eric Ries's book *Incorruptible*. Lodelock also runs at jointl
 |---|---|
 | Profile, mission, match, keyword check, tracker | Free, runs in your browser |
 | Registry and its free checks (B Corp, benefit corporation, state layoff notices) | Free |
-| AI steps: resume read, plan draft, company enrichment | Your own Claude key, or the maintainer's key at cost plus 50% (planned) |
+| AI steps: resume read, plan draft, company enrichment | Each has a free version. The AI version needs one of the three ways below. |
 
-[docs/plan-open-access.md](docs/plan-open-access.md) explains the key options and the prices.
+### Three ways to use the AI steps
+
+| Way | Cost to you | Email needed | Status |
+|---|---|---|---|
+| Run it yourself: clone this repository and add `ANTHROPIC_API_KEY` to `.dev.vars` | Your own Anthropic bill, about $1.57 for a typical search | No | Works today |
+| Your own key on jointlc.org: the key stays in your browser and goes only to Anthropic | Your own Anthropic bill, about $1.57 for a typical search | Yes | Planned |
+| Search pass on jointlc.org | $5 for 90 days, about 3 full searches | Yes | Planned |
+
+[docs/plan-open-access.md](docs/plan-open-access.md) has the plan and the costs. [docs/design/open-access.md](docs/design/open-access.md) has the screens.
 
 Your resume, profile, mission and plans stay in your browser. Two optional AI steps send text to Claude: the resume read (without your name and contact lines) and the plan draft. Each asks first, and Lodelock stores none of it.
 
