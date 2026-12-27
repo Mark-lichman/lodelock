@@ -149,6 +149,24 @@ Weights wait for about 200 signs of each kind. Then a fitted model (logistic reg
 
 If the company's `automation_stance` names a replaced role that matches your work, the card and the company page show a warning. Your work comes from your kinds of work and your titles: engineering matches software engineering and QA testing, design matches design, and a title such as "Technical Writer" matches writing. The warning says whether the company replaces its own staff or sells a product that replaces them. It never changes a score.
 
+## New this week
+
+A role first seen in the last 7 days is new. Applications in a role's first week reach an interview more often, so the match page marks these roles "New this week", and the company page shows "New this week, posted 2 days ago". Older roles show their age, such as "posted 40 days ago". The age comes from `first_seen`, the posting date the board gives. The code is `ageText()` and `isNew()` in `web/timing.js`. The tracker's "first week" group uses the same 7 days.
+
+## Ask first
+
+Each open role that fits you on the company page says "Ask first": ask someone you know at the company for a referral, then apply. It links to the plan, which has the referral note. The tracker's alert for an open role puts the same two steps in order ([tracker.md](tracker.md#ask-first)).
+
+## The hiring manager's title
+
+Each role that fits you also has a "Find the hiring manager's title" button. It reads the posting the same way as the keyword check (only the role id is sent) and finds the "reports to" line with `reportsTo()` in `web/timing.js`:
+
+- It reads "reports to", "report directly to", "reporting to" and a "Reports To:" heading.
+- It keeps the title only, such as "VP of Product" or "Director, Clinical Operations". A phrase with no title word, such as a person's name, is dropped, so "Jane Doe, our CTO" gives "CTO".
+- The page shows the title and a LinkedIn people search for it at the company. You run the search. No code fetches LinkedIn, and the page never names a person.
+
+When the posting names no manager, the page says so.
+
 ## Keyword check
 
 Each open role on the company page has a "Check my resume against this role" button.

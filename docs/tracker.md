@@ -25,6 +25,15 @@ The tracker page, `web/tracker.html`, shows one row per company you have a plan 
 | Download tracker file | `lodelock-tracker-<date>.json` | Every plan, as `lodelock-tracker/1`. Keep it as a copy, or import it in another browser. |
 | Import tracker file | | Reads a tracker file back. For a company in both, the newer plan wins. With the same date, the copy with more steps done wins. |
 
+## Ask first
+
+When a role that fits opens, the plan's card shows it, newest first, with its age. Each role has two steps in order:
+
+1. **Ask first.** Send the referral note to the person you know best there, then press "I asked". The plan keeps the date in `referrals`.
+2. **Then apply,** a day or two later, and name the person who referred you.
+
+"Record" on a plan copies the ask date to the application as `referral_asked_at` when the titles match. Its "I wrote to the hiring manager" box sets `manager_contacted_at` to the application date.
+
 ## Applications from job scout
 
 "Import job scout applications" reads job scout's `applied.txt` (`date | Company | Title | status | how found`) or `state/applied.csv`. The list stays in this browser as `lodelock_applied`, and each import replaces it. The match page then says "You applied to N roles here" on each company you applied to, and offers "Hide companies I applied to". It matches by company name, without legal endings such as "Inc.", and a name in brackets counts too. Job scout's free-text statuses become `offer`, `rejected`, `interview`, `skipped` (for skipped or not submitted) or `applied`. Skipped roles do not count as applications.

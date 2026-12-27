@@ -290,8 +290,49 @@
             "type": "string",
             "maxLength": 60,
             "description": "The title of the story the application led with."
+          },
+          "referral_asked_at": {
+            "type": "string",
+            "format": "date",
+            "description": "When the person asked for a referral to this role, from \"I asked\" in the tracker."
+          },
+          "manager_contacted_at": {
+            "type": "string",
+            "format": "date",
+            "description": "When the person wrote to the hiring manager."
           }
         }
+      }
+    },
+    "referrals": {
+      "type": "array",
+      "maxItems": 50,
+      "description": "Referral asks for open roles, recorded before the application. See docs/tracker.md#ask-first.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "asked_on"],
+        "properties": {
+          "title": { "type": "string", "minLength": 1, "maxLength": 200 },
+          "url": { "type": "string", "maxLength": 2000 },
+          "asked_on": { "type": "string", "format": "date" }
+        }
+      }
+    },
+    "manager": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "search_url"],
+      "description": "The hiring manager step: a title from the posting's \"reports to\" line and a search link. Never a name. See docs/strategy.md#the-hiring-manager.",
+      "properties": {
+        "title": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "role_title": { "type": "string", "maxLength": 200 },
+        "role_id": { "type": "string", "maxLength": 200 },
+        "search_url": { "type": "string", "format": "uri", "maxLength": 2000 },
+        "draft_message": { "type": "string", "maxLength": 1200 },
+        "story": { "type": "string", "maxLength": 60 },
+        "found_on": { "type": "string", "format": "date" },
+        "guessed": { "type": "boolean", "description": "True when no posting named a manager, so the search uses the target role." }
       }
     },
     "stories": {

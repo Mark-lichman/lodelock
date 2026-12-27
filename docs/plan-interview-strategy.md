@@ -94,6 +94,8 @@ Status: built. `web/stories.js`, part 4 of the profile page ([profile.md](profil
 
 ### Phase 2: timing and the hiring manager
 
+Status: built. `web/timing.js`: "New this week" and the role's age ([fit.md](fit.md#new-this-week)), "Ask first" on the company page and in the tracker ([tracker.md](tracker.md#ask-first)), and the manager's title from the posting's "reports to" line, with a search link and a note on the plan ([strategy.md](strategy.md#the-hiring-manager)). Applications record `referral_asked_at` and `manager_contacted_at`. `test/timing.test.mjs` checks the done rule on a test board. `manager_replied` arrives with the follow-up step in phase 3.
+
 - "New this week" on the match page and the company page.
 - "Ask first" on an open role, before "Apply".
 - The "reports to" line from the posting text the Worker already reads for the keyword check. The plan gets a search link and a note.

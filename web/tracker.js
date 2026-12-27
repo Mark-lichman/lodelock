@@ -4,6 +4,7 @@
 import { PLAN2_FORMAT, KIND_LABELS } from "./attention.js";
 import { roleFit } from "./fit.js";
 import { CHANNELS } from "./channels.js";
+import { askedOn, ageDays } from "./timing.js";
 
 export const TRACKER_FORMAT = "lodelock-tracker/1";
 export const APPLIED_FIELDS = ["date", "company", "title", "url", "status"];
@@ -35,7 +36,9 @@ export function openRoleAlert(plan, roles, profile) {
   const open = (roles ?? []).filter((r) => !r.closed_at);
   if (!profile) return open.filter((r) => (plan.target?.role_ids ?? []).includes(r.id));
   const rated = open.map((r) => ({ ...r, fit: roleFit(r, profile) }));
-  return [...rated.filter((r) => r.fit.state === "fits"), ...rated.filter((r) => r.fit.state === "near")];
+  // The newest roles first within each group: an application in the first week does best.
+  const fresh = (a, b) => (ageDays(a) ?? 999) - (ageDays(b) ?? 999);
+  return [...rated.filter((r) => r.fit.state === "fits").sort(fresh), ...rated.filter((r) => r.fit.state === "near").sort(fresh)];
 }
 
 const update = (plan, id, fn) => ({ ...plan, touchpoints: plan.touchpoints.map((t) => (t.id === id ? fn(t) : t)) });
@@ -72,7 +75,7 @@ export function setNotes(plan, text) {
 
 // Record an application. The applied list exports to job scout, so it never sends the role again.
 // channel, days_posted and resume_version feed the "What works for you" panel (web/channels.js).
-export function addApplied(plan, { title, url = "", status = "applied", on = new Date(), channel = "unknown", days_posted = null, resume_version = "", story_used = "" }) {
+export function addApplied(plan, { title, url = "", status = "applied", on = new Date(), channel = "unknown", days_posted = null, resume_version = "", story_used = "", manager_contacted = false }) {
   const days = Number.parseInt(days_posted, 10);
   const row = {
     date: iso(on), title: clip(title, 200), url: /^https?:\/\//i.test(url) ? clip(url, 2000) : "", status: APPLIED_STATUSES.includes(status) ? status : "applied",
@@ -80,6 +83,9 @@ export function addApplied(plan, { title, url = "", status = "applied", on = new
     ...(Number.isInteger(days) && days >= 0 && days <= 365 ? { days_posted: days } : {}),
     ...(clip(resume_version, 60) ? { resume_version: clip(resume_version, 60) } : {}),
     ...(clip(story_used, 60) ? { story_used: clip(story_used, 60) } : {}),
+    // The referral ask recorded with "I asked" in the open-role alert, for the same role title.
+    ...(askedOn(plan, title) ? { referral_asked_at: askedOn(plan, title) } : {}),
+    ...(manager_contacted ? { manager_contacted_at: iso(on) } : {}),
   };
   if (!row.title) return plan;
   return { ...plan, applied: [...(plan.applied ?? []), row].slice(-100) };

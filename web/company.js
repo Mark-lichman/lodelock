@@ -5,6 +5,7 @@ import { buildMission } from "./mission.js";
 import { DEPTH_LABELS, POSITION_LABELS, TAG_LABELS, ROLE_LABELS, FOUNDER_TAGS, positionOf } from "./evidence.js";
 import { companyHiring, hiringLine, workLikeYours, workLikeYoursText } from "./fit.js";
 import { FUNCTIONS, LEVELS } from "./roles.js";
+import { ageText, isNew } from "./timing.js";
 
 export const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 // Only http and https links become links.
@@ -138,14 +139,21 @@ function payText(r) {
   return "";
 }
 
-function roleItem(r, withFit) {
+// One open role: its age, the fit, the ask-first step, and two posting checks that send only the role id.
+function roleItem(r, withFit, ctx = {}) {
   const url = safeUrl(r.url);
-  const bits = [r.location, r.remote ? "remote" : "", payText(r), r.first_seen ? `posted ${r.first_seen}` : ""].filter(Boolean).map(esc).join(" · ");
+  const today = ctx.today ?? new Date();
+  const fresh = isNew(r, today);
+  const bits = [r.location, r.remote ? "remote" : "", payText(r), fresh ? "" : ageText(r, today)].filter(Boolean).map(esc).join(" · ");
+  const ask = `<p class="small ask">${ctx.id ? `<b>Ask first:</b> ask someone you know at the company for a referral, then apply. <a href="plan.html?company=${encodeURIComponent(ctx.id)}">The plan has the note</a>.` : "<b>Ask first:</b> ask someone you know at the company for a referral, then apply."}</p>`;
   const why = withFit && r.fit ? `<br><span class="small muted">${esc(r.fit.why)}${r.fit.skills?.length ? `, names ${esc(r.fit.skills.join(", "))}` : ""}</span>` : "";
   return `<li class="role" data-role="${esc(r.id)}">
     ${url ? `<a href="${esc(url)}" rel="noopener" target="_blank">${esc(r.title)}</a>` : esc(r.title)}
-    <span class="small muted">${bits}</span>${why}
-    <div><button type="button" class="btn ghost kw-btn" data-role="${esc(r.id)}">Check my resume against this role</button></div>
+    ${fresh ? `<span class="new">${esc(ageText(r, today))}</span> ` : ""}<span class="small muted">${bits}</span>${why}
+    ${withFit ? ask : ""}
+    <div><button type="button" class="btn ghost kw-btn" data-role="${esc(r.id)}">Check my resume against this role</button>
+      <button type="button" class="btn ghost mgr-btn" data-role="${esc(r.id)}">Find the hiring manager's title</button></div>
+    <div class="mgr-out" aria-live="polite"></div>
     <div class="kw-out" aria-live="polite"></div>
   </li>`;
 }
@@ -162,7 +170,7 @@ export function historyTable(history) {
 }
 
 // data: { roles, history } from GET /v1/companies/<id>/roles?open=1&live=1, { offline: true }, or null while it loads.
-export function rolesSection(data, profile) {
+export function rolesSection(data, profile, ctx = {}) {
   const head = `<section id="roles"><h2>Roles</h2>`;
   if (!data) return `${head}<p class="small muted">Loading roles from the job boards.</p></section>`;
   if (data.offline) return `${head}<p class="small muted">Hiring data is offline. Open roles and the roles history come from the Lodelock database, which this server does not reach.</p></section>`;
@@ -172,16 +180,16 @@ export function rolesSection(data, profile) {
   let lists;
   if (!profile) {
     lists = `<p class="small"><a href="profile.html">Add a profile</a> to see which roles fit you.</p>
-      ${open.length ? `<ul class="roles">${open.map((r) => roleItem(r, false)).join("")}</ul>` : `<p>No open role now.</p>`}`;
+      ${open.length ? `<ul class="roles">${open.map((r) => roleItem(r, false, ctx)).join("")}</ul>` : `<p>No open role now.</p>`}`;
   } else {
     const h = companyHiring(open, data.history ?? [], profile);
     const rest = open.length - h.fits.length - h.near.length;
     const others = open.filter((r) => !h.fits.some((x) => x.id === r.id) && !h.near.some((x) => x.id === r.id));
     lists = `<p class="big">${esc(hiringLine(h))}</p>
-      ${h.fits.length ? `<h3>Open roles that fit</h3><ul class="roles">${h.fits.map((r) => roleItem(r, true)).join("")}</ul>` : ""}
-      ${h.near.length ? `<h3>Close to your titles</h3><ul class="roles">${h.near.map((r) => roleItem(r, true)).join("")}</ul>` : ""}
+      ${h.fits.length ? `<h3>Open roles that fit</h3><ul class="roles">${h.fits.map((r) => roleItem(r, true, ctx)).join("")}</ul>` : ""}
+      ${h.near.length ? `<h3>Close to your titles</h3><ul class="roles">${h.near.map((r) => roleItem(r, true, ctx)).join("")}</ul>` : ""}
       ${!open.length ? `<p>No open role now. The plan is long term, so the company stays on your list.</p>` : ""}
-      ${rest ? `<details><summary>Other open roles (${rest})</summary><ul class="roles">${others.map((r) => roleItem(r, false)).join("")}</ul></details>` : ""}`;
+      ${rest ? `<details><summary>Other open roles (${rest})</summary><ul class="roles">${others.map((r) => roleItem(r, false, ctx)).join("")}</ul></details>` : ""}`;
   }
   return `${head}${note}${resumeBox}${lists}<h3>Hiring in the last 12 months</h3>${historyTable(data.history)}</section>`;
 }
@@ -221,6 +229,6 @@ export function companyPage(company, mission, today = new Date(), candidates = [
     ${founderSection(company, row("founder_mission"), mission)}
     ${governanceSection(company, m.rows, mission)}
     ${candidatesSection(candidates)}
-    ${rolesSection(roles, profile)}
+    ${rolesSection(roles, profile, { id: company.id, today })}
     <p class="actions">${mission ? `<a class="btn" href="plan.html?company=${encodeURIComponent(company.id)}">Make a plan</a>` : ""}<a class="btn ghost" href="match.html">Back to the list</a></p>`;
 }

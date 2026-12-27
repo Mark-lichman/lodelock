@@ -282,6 +282,11 @@ export function plan2ToMarkdown(plan) {
     out.push("");
   }
   out.push(`## Touchpoints over ${plural(plan.search_months, "month")}`, "");
+  if (plan.manager) {
+    const m = plan.manager;
+    out.push("### The hiring manager", "", m.guessed ? `No posting names a manager yet. Search for the ${m.title}.` : `${m.role_title} reports to the ${m.title}.`, "", `- [${m.title} at ${plan.company.name}](${m.search_url})`, "");
+    if (m.draft_message) out.push(`> ${m.draft_message}`, "");
+  }
   if (plan.on_open) out.push("### When a role opens", "", `- [ ] ${plan.on_open.action}`, "", `Why: ${plan.on_open.why}`, "", `> ${plan.on_open.draft_message}`, "");
   for (const t of plan.touchpoints) {
     out.push(`### ${KIND_LABELS[t.kind]}: ${t.window.start} to ${t.window.end}`, "", `- [ ] ${t.action}`, "", `Why: ${t.why}`, "");
