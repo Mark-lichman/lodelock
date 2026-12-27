@@ -18,10 +18,11 @@ export async function siteHasAi(fetchFn = globalThis.fetch) {
 export const siteSaysNo = () => { site = false; };
 
 // Returns { via: "key", key }, { via: "site" }, { via: "free" } or null when the person closes the dialog.
+// step.site false: the step has no site route (enrichment), so only the person's own key runs it.
 export async function aiRoute(step) {
   const key = getKey();
   if (key) return { via: "key", key };
-  if (await siteHasAi()) return { via: "site" };
+  if (step.site !== false && await siteHasAi()) return { via: "site" };
   return choose(step);
 }
 

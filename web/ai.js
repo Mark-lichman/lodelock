@@ -3,6 +3,7 @@
 // a function that sends the request: the SDK in the Worker, a direct fetch in the browser.
 import { DRAFT_SCHEMA, LONG_SCHEMA, isDraft, isLongDraft } from "./strategy.js";
 import { READ_SCHEMA, cleanRead, stripContact } from "./profile.js";
+import { AUTOMATION, FOUNDER_TAGS, ROLES } from "./evidence.js";
 
 export const MODEL = "claude-opus-5-5";
 // On a policy decline the API reroutes to a fallback model inside the same call.
@@ -155,6 +156,103 @@ export const PLAN_STEP = {
     }
     if (!isDraft(draft)) return reply({ error: "The draft came back incomplete. Try again." }, 502);
     return reply({ draft, model: res.model });
+  },
+};
+
+// ---------- Enrichment: a company's own pages -> candidate evidence ----------
+// The Worker reads the pages (GET /v1/companies/<id>/pages) and checks every quote word for word
+// (POST /v1/companies/<id>/candidates), so a key holder cannot add evidence that is not on the page.
+
+const AUTOMATION_TAGS = [...AUTOMATION.product.helps, ...AUTOMATION.product.replaces, ...AUTOMATION.product.none,
+  ...AUTOMATION.inside.helps, ...AUTOMATION.inside.replaces];
+
+export const CANDIDATE_SCHEMA = {
+  type: "object",
+  additionalProperties: false,
+  required: ["candidates"],
+  properties: {
+    candidates: {
+      type: "array",
+      items: {
+        type: "object",
+        additionalProperties: false,
+        required: ["signal", "tags", "kind", "speaker", "place", "roles_helped", "roles_replaced", "quote", "url"],
+        properties: {
+          signal: { enum: ["founder_mission", "automation_stance"] },
+          tags: { type: "array", items: { enum: [...FOUNDER_TAGS, ...AUTOMATION_TAGS] } },
+          kind: { enum: ["company", "leader"] },
+          speaker: { type: "string", description: "kind leader: the name and role as the page gives them. Otherwise empty." },
+          place: { enum: ["product", "inside", "none"], description: "automation_stance: product or inside. founder_mission: none." },
+          roles_helped: { type: "array", items: { enum: ROLES } },
+          roles_replaced: { type: "array", items: { enum: ROLES } },
+          quote: { type: "string", description: "Exact words copied from the page, 1 to 3 sentences." },
+          url: { type: "string", description: "The URL of the page the quote is on, as given in the page header." },
+        },
+      },
+    },
+  },
+};
+
+export const ENRICH_SYSTEM = `You read a company's own web pages and pull out evidence for two governance signals. A person uses the evidence to judge whether the company protects its mission and its workers.
+
+founder_mission: what the founders say the company exists to do.
+- states_purpose: a founder states why the company exists.
+- long_term_intent: a founder commits to a time scale of decades, or to staying independent.
+- people_commitment: a founder commits to how the company treats its people.
+- customer_funded: the company says customers fund it, not investors.
+- exit_focus: a founder talks about a sale, an IPO or an exit as a goal.
+- founder_values: a founder states personal values.
+- values_trace: the page ties those values to how the company works.
+- world_mission: a founder names a change in the world the company works toward.
+- bold_goal: a founder names a large, specific goal.
+- growth_culture: the company commits to its people's growth.
+
+automation_stance: whether the company uses AI to make work easier or to replace people.
+- place "product" is what the product does to its customers' workers: augments_workers, human_in_loop, replaces_roles, sells_headcount_cuts, no_worker_impact.
+- place "inside" is what the company does with its own staff: retrains_staff, ai_hiring_freeze, ai_layoffs, replaces_contractors, ai_first_policy.
+- Watch for words such as "replace", "AI employee", "digital worker", "headcount", "save hires", "instead of hiring", "AI-first".
+- roles_helped and roles_replaced name the kinds of work the quote says the product or policy helps or replaces.
+
+Rules:
+- Copy each quote exactly from the page text, 1 to 3 sentences. Never change, join or shorten words inside a quote.
+- Use kind "leader" only when the page names the person speaking. Put their name and role in speaker. Otherwise use kind "company" and an empty speaker.
+- Give only tags the quote itself supports. Leave a signal out when no quote supports it.
+- Marketing claims about a product count as product evidence. A job posting or a careers page counts as inside evidence.
+- Return at most 12 candidates. Return an empty list if nothing fits.`;
+
+export const ENRICH_MAX_CANDIDATES = 12;
+
+export function enrichPrompt(company, pages) {
+  return [
+    `COMPANY: ${company.name} (${company.website})`,
+    "",
+    ...pages.flatMap((p) => [`=== PAGE ${p.url}`, `Title: ${p.title}`, p.text, ""]),
+  ].join("\n");
+}
+
+export const ENRICH_STEP = {
+  name: "enrich",
+  fail: "The AI check of this company did not work. Try again later.",
+  build(b) {
+    const pages = Array.isArray(b?.pages) ? b.pages.filter((p) => p && typeof p.url === "string" && typeof p.text === "string") : [];
+    if (!b?.company?.name) return reply({ error: "Pick a company first." }, 400);
+    if (!pages.length) return reply({ error: "No pages could be read. The site may block robots or be down." }, 422);
+    return {
+      params: {
+        model: MODEL, max_tokens: 8000, ...FALLBACK,
+        output_config: { effort: "medium", format: { type: "json_schema", schema: CANDIDATE_SCHEMA } },
+        system: ENRICH_SYSTEM,
+        messages: [{ role: "user", content: enrichPrompt(b.company, pages) }],
+      },
+    };
+  },
+  check(res) {
+    if (res.stop_reason === "refusal") return reply({ error: "The AI service declined these pages." }, 422);
+    if (res.stop_reason === "max_tokens") return reply({ error: "The answer ran too long." }, 502);
+    let parsed;
+    try { parsed = JSON.parse(textOf(res)); } catch { return reply({ error: "The answer came back broken." }, 502); }
+    const candidates = Array.isArray(parsed?.candidates) ? parsed.candidates.slice(0, ENRICH_MAX_CANDIDATES) : [];
+    return reply({ candidates, model: res.model });
   },
 };
 

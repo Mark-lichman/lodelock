@@ -243,3 +243,70 @@ test("the company page escapes registry text and drops non-web links", async () 
   assert.match(html, /Nobody has checked this company for layoffs yet/);
   assert.match(html, /Light evidence|Partial evidence/);
 });
+
+// --- Open access phase 2: enrichment on a person's own key ---
+
+test("GET /companies/<id>/pages reads the pages once a day, within robots.txt", async () => {
+  const db = makeD1();
+  await putCompany(db, small, { writer: "import", at: AT });
+  const seen = [];
+  const res = await call(envFor(db), "companies/small-co/pages", {}, { fetch: fakeFetch(SITE, seen) });
+  assert.equal(res.status, 200);
+  assert.equal(res.headers.get("Access-Control-Allow-Origin"), "*");
+  const data = await res.json();
+  assert.deepEqual(data.pages.map((p) => p.url), ["https://small.example/", "https://small.example/about"]);
+  assert.ok(!seen.some((s) => s.url.endsWith("/careers")), "robots.txt blocks /careers");
+  const again = await call(envFor(db), "companies/small-co/pages", {}, { fetch: async () => { throw new Error("no second read"); } });
+  assert.deepEqual((await again.json()).pages, data.pages, "the second call uses the saved pages");
+  assert.equal((await call(envFor(db), "companies/nobody/pages", {}, { fetch: fakeFetch() })).status, 404);
+});
+
+test("POST /companies/<id>/candidates keeps only quotes found word for word in the saved pages", async () => {
+  const db = makeD1();
+  await putCompany(db, small, { writer: "import", at: AT });
+  assert.equal((await call(envFor(db), "companies/small-co/candidates", post({ candidates: CANDIDATES }))).status, 409, "pages must be read first");
+  await call(envFor(db), "companies/small-co/pages", {}, { fetch: fakeFetch() });
+  const res = await call(envFor(db), "companies/small-co/candidates", post({ candidates: CANDIDATES }));
+  assert.equal(res.status, 200);
+  const out = await res.json();
+  assert.deepEqual(out.added.sort(), ["automation_stance", "founder_mission"]);
+  assert.equal(out.dropped.length, 2);
+  const doc = await getCompany(db, "small-co");
+  assert.equal(doc.signals.founder_mission.status, "extracted");
+  assert.ok(validateCompany(doc), JSON.stringify(validateCompany.errors));
+  // A second run adds nothing to the record: the signals exist, so the quotes wait for a maintainer as "key:" rows.
+  const second = await (await call(envFor(db), "companies/small-co/candidates", post({ candidates: CANDIDATES }))).json();
+  assert.deepEqual(second.added, []);
+  assert.equal(second.candidates, 3);
+  const rows = await listCandidates(db, "small-co");
+  assert.ok(rows.every((r) => /^key:small-co:/.test(r.id) && /^key:[0-9a-f]{16}$/.test(r.added_by)));
+});
+
+test("POST /companies/<id>/candidates refuses too many, and a paraphrase changes nothing", async () => {
+  const db = makeD1();
+  await putCompany(db, small, { writer: "import", at: AT });
+  await call(envFor(db), "companies/small-co/pages", {}, { fetch: fakeFetch() });
+  assert.equal((await call(envFor(db), "companies/small-co/candidates", post({ candidates: Array(13).fill(CANDIDATES[0]) }))).status, 400);
+  assert.equal((await call(envFor(db), "companies/small-co/candidates", post({ candidates: "x" }))).status, 400);
+  const fake = await (await call(envFor(db), "companies/small-co/candidates", post({ candidates: [CANDIDATES[3]] }))).json();
+  assert.deepEqual(fake.added, []);
+  assert.equal(fake.dropped[0].why, "quote not found word for word");
+  assert.deepEqual((await getCompany(db, "small-co")).signals, {});
+  const limited = { ...envFor(db), SUBMIT_LIMIT: { limit: async () => ({ success: false }) } };
+  assert.equal((await call(limited, "companies/small-co/candidates", post({ candidates: [] }))).status, 429);
+});
+
+test("the site's enrichment and a person's key send the same request", async () => {
+  const { runWithKey } = await import("../web/anthropic.js");
+  const { ENRICH_STEP } = await import("../web/ai.js");
+  const pages = await fetchPages("https://small.example", fakeFetch());
+  await enrich(small, { fetchFn: fakeFetch(), client: reply(CANDIDATES) });
+  let sent;
+  const f = async (url, init) => { sent = { url, ...init, json: JSON.parse(init.body) }; return { ok: true, status: 200, json: async () => ({ stop_reason: "end_turn", model: "m", content: [{ type: "text", text: JSON.stringify({ candidates: CANDIDATES }) }] }) }; };
+  const res = await runWithKey(ENRICH_STEP, { company: small, pages }, "sk-ant-api03-" + "x".repeat(40), f);
+  assert.equal(res.status, 200);
+  assert.equal(res.data.candidates.length, CANDIDATES.length);
+  assert.equal(sent.url, "https://api.anthropic.com/v1/messages");
+  const { betas, ...rest } = reply.last;
+  assert.deepEqual(sent.json, rest);
+});

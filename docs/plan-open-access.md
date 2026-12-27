@@ -59,6 +59,8 @@ Status: built. `web/ai.js` holds both steps for the Worker and the browser. `web
 
 ### Phase 2: your key for enrichment
 
+Status: built. The company page shows "Check with AI" when a record lacks the founders' mission or the stance on AI and jobs. The Worker keeps the pages it read for one day in `page_reads`, and checks each quote against them. Quotes from a person's key go in as `key:` rows, at most 20 waiting per company.
+
 - The browser cannot read company sites itself, because browsers block cross-site reads. A new free route, `GET /v1/companies/<id>/pages`, returns the page text the Worker read, within `robots.txt`.
 - The browser sends those pages to Claude with the person's key.
 - It posts the candidates to `POST /v1/companies/<id>/candidates`. The Worker keeps only quotes it finds word for word in the pages it read, as enrichment does now. So a key holder cannot add evidence that is not on the page.

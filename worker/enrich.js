@@ -3,71 +3,17 @@
 // The fetch function and the Claude client are passed in, so tests run without the network or the SDK.
 // See docs/design/database.md#enrichment.
 import { AUTOMATION, FOUNDER_TAGS, ROLES } from "../web/evidence.js";
+import { MODEL, ENRICH_SYSTEM, CANDIDATE_SCHEMA, enrichPrompt, ENRICH_STEP } from "../web/ai.js";
 
-export const MODEL = "claude-opus-5-5";
-const FALLBACK = { betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" };
+// The prompt, the schema and the reply check live in web/ai.js, which the browser also uses with the person's own key.
+export { MODEL, CANDIDATE_SCHEMA };
+export const SYSTEM = ENRICH_SYSTEM;
+export const prompt = enrichPrompt;
 export const USER_AGENT = "lodelock-enrich (+https://github.com/Mark-lichman/lodelock)";
 export const PATHS = ["/", "/about", "/mission", "/values", "/careers", "/blog"];
 const PAGE_CHARS = 12_000;
 const TOTAL_CHARS = 40_000;
 const MIN_QUOTE = 20;
-
-const AUTOMATION_TAGS = [...AUTOMATION.product.helps, ...AUTOMATION.product.replaces, ...AUTOMATION.product.none,
-  ...AUTOMATION.inside.helps, ...AUTOMATION.inside.replaces];
-
-export const CANDIDATE_SCHEMA = {
-  type: "object",
-  additionalProperties: false,
-  required: ["candidates"],
-  properties: {
-    candidates: {
-      type: "array",
-      items: {
-        type: "object",
-        additionalProperties: false,
-        required: ["signal", "tags", "kind", "speaker", "place", "roles_helped", "roles_replaced", "quote", "url"],
-        properties: {
-          signal: { enum: ["founder_mission", "automation_stance"] },
-          tags: { type: "array", items: { enum: [...FOUNDER_TAGS, ...AUTOMATION_TAGS] } },
-          kind: { enum: ["company", "leader"] },
-          speaker: { type: "string", description: "kind leader: the name and role as the page gives them. Otherwise empty." },
-          place: { enum: ["product", "inside", "none"], description: "automation_stance: product or inside. founder_mission: none." },
-          roles_helped: { type: "array", items: { enum: ROLES } },
-          roles_replaced: { type: "array", items: { enum: ROLES } },
-          quote: { type: "string", description: "Exact words copied from the page, 1 to 3 sentences." },
-          url: { type: "string", description: "The URL of the page the quote is on, as given in the page header." },
-        },
-      },
-    },
-  },
-};
-
-export const SYSTEM = `You read a company's own web pages and pull out evidence for two governance signals. A person uses the evidence to judge whether the company protects its mission and its workers.
-
-founder_mission: what the founders say the company exists to do.
-- states_purpose: a founder states why the company exists.
-- long_term_intent: a founder commits to a time scale of decades, or to staying independent.
-- people_commitment: a founder commits to how the company treats its people.
-- customer_funded: the company says customers fund it, not investors.
-- exit_focus: a founder talks about a sale, an IPO or an exit as a goal.
-- founder_values: a founder states personal values.
-- values_trace: the page ties those values to how the company works.
-- world_mission: a founder names a change in the world the company works toward.
-- bold_goal: a founder names a large, specific goal.
-- growth_culture: the company commits to its people's growth.
-
-automation_stance: whether the company uses AI to make work easier or to replace people.
-- place "product" is what the product does to its customers' workers: augments_workers, human_in_loop, replaces_roles, sells_headcount_cuts, no_worker_impact.
-- place "inside" is what the company does with its own staff: retrains_staff, ai_hiring_freeze, ai_layoffs, replaces_contractors, ai_first_policy.
-- Watch for words such as "replace", "AI employee", "digital worker", "headcount", "save hires", "instead of hiring", "AI-first".
-- roles_helped and roles_replaced name the kinds of work the quote says the product or policy helps or replaces.
-
-Rules:
-- Copy each quote exactly from the page text, 1 to 3 sentences. Never change, join or shorten words inside a quote.
-- Use kind "leader" only when the page names the person speaking. Put their name and role in speaker. Otherwise use kind "company" and an empty speaker.
-- Give only tags the quote itself supports. Leave a signal out when no quote supports it.
-- Marketing claims about a product count as product evidence. A job posting or a careers page counts as inside evidence.
-- Return at most 12 candidates. Return an empty list if nothing fits.`;
 
 // Text of an HTML page: no scripts, styles or tags, entities decoded, whitespace collapsed.
 export function pageText(html) {
@@ -141,14 +87,6 @@ export async function fetchPages(website, fetchFn, { paths = PATHS } = {}) {
   return pages;
 }
 
-export function prompt(company, pages) {
-  return [
-    `COMPANY: ${company.name} (${company.website})`,
-    "",
-    ...pages.flatMap((p) => [`=== PAGE ${p.url}`, `Title: ${p.title}`, p.text, ""]),
-  ].join("\n");
-}
-
 const uniq = (a) => [...new Set(a)];
 
 // Keep the candidates whose quote is on the page they cite, with tags that fit their signal and place.
@@ -193,22 +131,16 @@ export async function enrich(company, { fetchFn, client }) {
   if (!company?.website) return { status: 400, error: "The company has no website to read." };
   const pages = await fetchPages(company.website, fetchFn);
   if (!pages.length) return { status: 422, error: "No pages could be read. The site may block robots or be down." };
+  const built = ENRICH_STEP.build({ company, pages });
   let res;
   try {
-    res = await client.beta.messages.create({
-      model: MODEL, max_tokens: 8000, ...FALLBACK,
-      output_config: { effort: "medium", format: { type: "json_schema", schema: CANDIDATE_SCHEMA } },
-      system: SYSTEM,
-      messages: [{ role: "user", content: prompt(company, pages) }],
-    });
+    res = await client.beta.messages.create(built.params);
   } catch (e) {
     return { status: e?.status === 429 ? 503 : 502, error: "The AI service had a problem. Try again later." };
   }
-  if (res.stop_reason === "refusal") return { status: 422, error: "The AI service declined these pages." };
-  if (res.stop_reason === "max_tokens") return { status: 502, error: "The answer ran too long." };
-  let parsed;
-  try { parsed = JSON.parse(res.content.find((c) => c.type === "text")?.text ?? ""); } catch { return { status: 502, error: "The answer came back broken." }; }
-  const { kept, dropped } = checkCandidates(parsed?.candidates, pages);
+  const { status, data } = ENRICH_STEP.check(res);
+  if (status !== 200) return { status, error: data.error };
+  const { kept, dropped } = checkCandidates(data.candidates, pages);
   return { status: 200, candidates: kept, dropped, pages: pages.map((p) => p.url) };
 }
 

@@ -3,9 +3,11 @@
 // to its writer, for example {"9f86...": "maintainer:Mark-lichman", "2c26...": "fetcher:weekly"}.
 import validateCompany from "./db/validate-company.js";
 import { getCompany, getMeta, listCompanies, dumpAll, putCompany, setStale, listChanges, getChange, listRoles,
-  addCandidates, listCandidates, countSubmissions, roleHistory, listBoards, listGrowth, putGrowth, hiringMomentum } from "./db/store.js";
+  addCandidates, listCandidates, countSubmissions, roleHistory, listBoards, listGrowth, putGrowth, hiringMomentum,
+  savePages, getPages, countKeyCandidates } from "./db/store.js";
 import { growthEventError } from "../web/growth.js";
-import { enrich, signalsFrom } from "./enrich.js";
+import { enrich, signalsFrom, fetchPages, checkCandidates } from "./enrich.js";
+import { ENRICH_MAX_CANDIDATES } from "../web/ai.js";
 import { handleIntake } from "./intake.js";
 import { checkBoards, getPosting } from "./roles.js";
 import { SIGNALS } from "../web/mission.js";
@@ -55,7 +57,14 @@ const hostOf = (u) => { try { return new URL(u).host.replace(/^www\./, ""); } ca
 export async function runEnrichment(db, doc, { writer, client, fetchFn }) {
   const res = await enrich(doc, { fetchFn, client });
   if (res.status !== 200) return res;
-  const added = signalsFrom(doc, res.candidates, { accessed: today() });
+  const out = await applyCandidates(db, doc, res.candidates, { writer });
+  return { status: 200, pages: res.pages, ...out, dropped: res.dropped };
+}
+
+// Checked candidates -> new extracted signals for the signals the record lacks, and candidate rows for the rest.
+// Used by the site's enrichment and by POST /companies/<id>/candidates from a person's own key.
+async function applyCandidates(db, doc, candidates, { writer, prefix = "cand", reason = "enrichment" }) {
+  const added = signalsFrom(doc, candidates, { accessed: today() });
   let addedKeys = Object.keys(added);
   if (addedKeys.length) {
     const next = { ...doc, signals: { ...doc.signals, ...added } };
@@ -63,13 +72,17 @@ export async function runEnrichment(db, doc, { writer, client, fetchFn }) {
     else addedKeys = [];
   }
   // Candidates for a signal the record already had wait for a maintainer.
-  const rest = res.candidates.filter((c) => !addedKeys.includes(c.signal));
+  const rest = candidates.filter((c) => !addedKeys.includes(c.signal));
   await addCandidates(db, doc.id, rest.map((c) => ({
     signal: c.signal, kind: c.kind, url: c.url, title: c.title, publisher: doc.name, speaker: c.speaker, quote: c.quote,
     tags: c.tags, roles_touched: c.place ? { place: c.place, helps: c.roles_helped, replaces: c.roles_replaced } : undefined,
-  })), { writer, reason: "enrichment" });
-  return { status: 200, pages: res.pages, added: addedKeys, candidates: rest.length, dropped: res.dropped };
+  })), { writer, prefix, reason });
+  return { added: addedKeys, candidates: rest.length };
 }
+
+// Pages stay usable for the quote check for one day after the Worker reads them.
+const PAGE_LIFE_MS = 24 * 3600 * 1000;
+const MAX_KEY_CANDIDATES = 20;
 
 // The enrichment queue: companies that intake marked 'queued', oldest first. The cron trigger runs it.
 export async function runQueue(db, { client, fetchFn, limit = 5, now = new Date() }) {
@@ -122,6 +135,23 @@ export async function handleApi(req, env, deps = {}) {
         history: await roleHistory(db, { company: parts[1], since: dateParam(q.get("since")) ?? yearBefore(new Date()) }),
         checked,
       });
+    }
+    // GET /companies/<id>/pages: the text of the company's own pages, read within robots.txt and kept for a day.
+    // A person's browser sends these pages to Claude on their own key. See docs/plan-open-access.md, phase 2.
+    if (parts[0] === "companies" && parts[2] === "pages" && parts.length === 3) {
+      const doc = await getCompany(db, parts[1]);
+      if (!doc) return read({ error: "No such company." }, 404);
+      if (!doc.website) return read({ error: "The company has no website to read." }, 400);
+      let pages = await getPages(db, doc.id, { since: new Date(Date.now() - PAGE_LIFE_MS).toISOString() });
+      if (!pages.length) {
+        if (!deps.fetch) return read({ error: "Page reads are not set up on this server." }, 503);
+        const at = new Date().toISOString();
+        pages = (await fetchPages(doc.website, deps.fetch)).map((p) => ({ ...p, read_at: at }));
+        if (!pages.length) return send({ error: "No pages could be read. The site may block robots or be down." }, 422, { "Access-Control-Allow-Origin": "*" });
+        await savePages(db, doc.id, pages, { at });
+      }
+      return send({ company: { id: doc.id, name: doc.name, website: doc.website }, pages: pages.map(({ url, title, text }) => ({ url, title, text })), read_at: pages[0].read_at },
+        200, { "Access-Control-Allow-Origin": "*", "Cache-Control": "no-store" });
     }
     if (parts[0] === "roles" && parts.length === 1) {
       const limit = Number.parseInt(q.get("limit") || "1000", 10) || 1000;
@@ -180,6 +210,28 @@ export async function handleApi(req, env, deps = {}) {
       signal, kind: own ? "company" : "secondary", url: link, title: "Submitted link", publisher: hostOf(link), quote: quote.trim(),
     }], { writer: "submission", prefix: "sub", reason: reasonOf(note) });
     return read({ ok: true, id: ids[0], review: "unreviewed" }, 201);
+  }
+
+  // POST /companies/<id>/candidates: candidates that a person's own key found in the pages from GET .../pages.
+  // No key is needed: the Worker keeps only quotes it finds word for word in the pages it read in the last day.
+  if (req.method === "POST" && parts[0] === "companies" && parts[2] === "candidates" && parts.length === 3) {
+    const ip = req.headers.get("CF-Connecting-IP") || "local";
+    if (env.SUBMIT_LIMIT && !(await env.SUBMIT_LIMIT.limit({ key: ip })).success) return read({ error: "Too many submissions. Wait a minute." }, 429);
+    const b = await body(req);
+    if (b.error) return b.error;
+    const list = b.data?.candidates;
+    if (!Array.isArray(list) || list.length > ENRICH_MAX_CANDIDATES) return read({ error: `Send 0 to ${ENRICH_MAX_CANDIDATES} candidates.` }, 400);
+    const doc = await getCompany(db, parts[1]);
+    if (!doc) return read({ error: "No such company." }, 404);
+    const pages = await getPages(db, doc.id, { since: new Date(Date.now() - PAGE_LIFE_MS).toISOString() });
+    if (!pages.length) return read({ error: "Read the company's pages first. Page reads last one day." }, 409);
+    const { kept, dropped } = checkCandidates(list, pages);
+    if (kept.length && (await countKeyCandidates(db, doc.id)) >= MAX_KEY_CANDIDATES) {
+      return read({ error: "This company has many candidates waiting. Try again after a review." }, 429);
+    }
+    const writer = `key:${(await sha256Hex(`lodelock-key:${ip}`)).slice(0, 16)}`;
+    const out = kept.length ? await applyCandidates(db, doc, kept, { writer, prefix: "key", reason: "enrichment on a person's own key" }) : { added: [], candidates: 0 };
+    return read({ ok: true, ...out, dropped }, 200);
   }
 
   // POST /companies/<id>/enrich: read the company's pages and add candidate evidence. Maintainer or enrich key.
