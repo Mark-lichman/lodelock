@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lodelock: your account and search pass</title>
+<meta name="description" content="Sign in with a link, see your search pass and choose how AI steps run.">
+<style>
+  :root {
+    --bg: #f6f7f9; --surface: #ffffff; --ink: #16202e; --muted: #4f5b6b; --line: rgba(22, 32, 46, .14);
+    --accent: #2a4fb0; --on-accent: #ffffff; --warn: #8a4b00; --fit: #1f6b4a; --fit-bg: #e3f3ea; --bad: #9b2c1f; --bad-bg: #fbe9e5;
+    --radius: 14px; --font: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 var(--font); }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 28px; }
+  .brand { font-weight: 700; color: inherit; text-decoration: none; }
+  h1 { font-size: 28px; line-height: 1.25; margin: 0 0 12px; }
+  h1:focus { outline: none; }
+  h2 { font-size: 20px; margin: 0 0 8px; }
+  p { margin: 0 0 10px; }
+  .muted { color: var(--muted); }
+  .small { font-size: 14px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; margin: 0 0 16px; }
+  .btn { font: inherit; font-size: 15px; font-weight: 600; border-radius: 999px; padding: 7px 14px; cursor: pointer; border: 1.5px solid var(--accent); background: var(--accent); color: var(--on-accent); text-decoration: none; display: inline-block; }
+  .btn.ghost { background: transparent; color: var(--accent); }
+  .btn:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+  input[type=email] { font: inherit; font-size: 15px; padding: 7px 10px; border: 1.5px solid var(--line); border-radius: 8px; width: min(100%, 360px); }
+  .ok { color: var(--fit); }
+  .err { color: var(--bad); }
+  a { color: var(--accent); }
+  table { border-collapse: collapse; font-size: 14px; margin: 4px 0; }
+  td, th { border: 1px solid var(--line); padding: 3px 8px; text-align: left; }
+  fieldset { border: 0; padding: 0; margin: 0; }
+  fieldset label { display: block; margin: 4px 0; }
+</style>
+<!-- lodelock:head: a host site such as jointlc.org replaces this line with its fonts and theme.css -->
+</head>
+<body>
+<main>
+  <header><a class="brand" href="./">Lodelock</a><span class="small"><a href="research.html">Research</a> · <a href="match.html">All companies</a></span></header>
+  <h1 tabindex="-1">Your account and search pass</h1>
+  <p id="msg" role="status"></p>
+
+  <section class="card" id="off" hidden>
+    <h2>No accounts on this site</h2>
+    <p>This copy of Lodelock has no search pass. AI steps run on your own Anthropic key, and every other step is free.</p>
+  </section>
+
+  <section class="card" id="signin" hidden>
+    <h2>Sign in</h2>
+    <p>Use the email you gave when you joined. We send a sign-in link that works once, for 30 minutes. There is no password.</p>
+    <form id="signinForm" class="actions">
+      <label for="email" class="small">Email</label>
+      <input type="email" id="email" autocomplete="email" required>
+      <button class="btn" type="submit" id="send">Send me a sign-in link</button>
+    </form>
+  </section>
+
+  <section class="card" id="account" hidden>
+    <h2>Your account</h2>
+    <p id="who"></p>
+    <div class="actions"><button class="btn ghost" type="button" id="signout">Sign out on this device</button></div>
+  </section>
+
+  <section class="card" id="pass" hidden>
+    <h2>Search pass</h2>
+    <div id="passBody"></div>
+  </section>
+
+  <section class="card" id="how" hidden>
+    <h2>How AI steps run</h2>
+    <fieldset id="choice">
+      <legend class="small muted">Used by every AI button on this site. Every step also has a free version.</legend>
+      <label><input type="radio" name="choice" value="key"> My own Anthropic key</label>
+      <label><input type="radio" name="choice" value="pass"> My search pass</label>
+      <label><input type="radio" name="choice" value="ask"> Ask me each time</label>
+    </fieldset>
+  </section>
+
+  <section class="card" id="usage" hidden>
+    <h2>Usage</h2>
+    <p class="small muted">One row for each AI call on your pass. Lodelock keeps the date, the step and the token counts, never the text.</p>
+    <div id="usageBody"></div>
+  </section>
+</main>
+
+<script type="module">
+import { aiChoice, setChoice, getKey } from "./anthropic.js";
+import { STEP_NAMES } from "./costs.js";
+
+const $ = (id) => document.getElementById(id);
+const say = (text, cls = "") => { $("msg").className = cls; $("msg").textContent = text; };
+const post = (path, body) => fetch(`/api/lodelock/account${path}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body ?? {}) });
+const params = new URLSearchParams(location.search);
+// Where to go back to after signing in: a page in this folder only.
+const next = /^[a-z-]+\.html(\?[^\s]*)?$/.test(params.get("next") || "") ? params.get("next") : null;
+const daysLeft = (until) => Math.ceil((Date.parse(`${until}T23:59:59Z`) - Date.now()) / 86400_000);
+
+const el = (tag, props = {}, ...kids) => {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) { if (k === "class") e.className = v; else e[k] = v; }
+  e.append(...kids.filter((k) => k != null));
+  return e;
+};
+
+function drawPass(me) {
+  const p = me.pass;
+  const buy = me.buy_url ? el("a", { class: "btn", href: me.buy_url, target: "_blank", rel: "noopener" }) : null;
+  const check = el("button", { class: "btn ghost", type: "button", textContent: "Check again" });
+  check.onclick = async () => {
+    check.disabled = true;
+    const r = await post("/refresh");
+    const out = await r.json().catch(() => ({}));
+    check.disabled = false;
+    if (!r.ok) return say(out.error || "Could not check your pass.", "err");
+    draw(out);
+    say(out.pass?.active ? "Your pass is on." : "No pass yet. A payment turns the pass on within a few minutes.", out.pass?.active ? "ok" : "");
+  };
+  const kids = [];
+  if (!p) {
+    if (buy) buy.textContent = "Get a search pass, $5 for 90 days";
+    kids.push(el("p", { textContent: "$5 for 90 days. It covers about 3 full searches on this site's key, with no key of your own. Payments above $5 fund passes for people who cannot pay." }));
+    kids.push(el("p", { class: "small muted", textContent: "Paid already? Your pass turns on within a few minutes. Press \"Check again\"." }));
+  } else if (!p.active) {
+    if (buy) buy.textContent = "Renew for $5";
+    kids.push(el("p", { textContent: `Your search pass ended on ${p.until}. AI steps now use the free versions.` }));
+  } else {
+    if (buy) buy.textContent = "Renew";
+    kids.push(el("p", { class: "ok", textContent: `Active until ${p.until}.` }));
+    kids.push(el("ul", {}, ...Object.entries(p.caps).map(([step, cap]) => el("li", { textContent: `${STEP_NAMES[step][0].toUpperCase()}${STEP_NAMES[step].slice(1)}: ${p.left[step]} of ${cap} left` }))));
+  }
+  const showBuy = buy && (!p || !p.active || daysLeft(p.until) <= 14);
+  kids.push(el("div", { class: "actions" }, showBuy ? buy : null, check));
+  $("passBody").replaceChildren(...kids);
+}
+
+function drawUsage(rows) {
+  if (!rows.length) return $("usageBody").replaceChildren(el("p", { class: "small", textContent: "No AI calls on your pass yet." }));
+  $("usageBody").replaceChildren(el("table", {},
+    el("tr", {}, el("th", { textContent: "Date" }), el("th", { textContent: "Step" }), el("th", { textContent: "Counted" })),
+    ...rows.map((u) => el("tr", {}, el("td", { textContent: u.at.slice(0, 10) }), el("td", { textContent: STEP_NAMES[u.step] ?? u.step }), el("td", { textContent: u.ok ? "Yes" : "No, the call failed" })))));
+}
+
+function draw(me) {
+  $("signin").hidden = me.signed_in;
+  for (const id of ["account", "pass", "usage"]) $(id).hidden = !me.signed_in;
+  $("how").hidden = false;
+  if (!me.signed_in) return;
+  $("who").textContent = `Signed in as ${me.email}.`;
+  drawPass(me);
+  drawUsage(me.usage ?? []);
+  if (next && me.pass?.active) $("msg").append(" ", el("a", { href: next, textContent: "Back to where you were" }));
+}
+
+function drawChoice() {
+  const now = aiChoice();
+  for (const r of document.querySelectorAll("input[name=choice]")) {
+    r.checked = r.value === now;
+    r.onchange = () => {
+      setChoice(r.value);
+      say(r.value === "key" && !getKey() ? "Saved. The next AI button asks for your key." : "Saved.", "ok");
+    };
+  }
+}
+
+async function load() {
+  // A sign-in link lands here with ?t=. Use it once, then drop it from the address bar.
+  const token = params.get("t");
+  if (token) {
+    history.replaceState(null, "", location.pathname + (next ? `?next=${encodeURIComponent(next)}` : ""));
+    const r = await post("/verify", { token });
+    const out = await r.json().catch(() => ({}));
+    if (r.ok) say("You are signed in.", "ok"); else say(out.error || "This sign-in link did not work. Send a new one.", "err");
+  }
+  const r = await fetch("/api/lodelock/account").catch(() => null);
+  if (!r || r.status === 404 || !r.headers.get("Content-Type")?.includes("json")) { $("off").hidden = false; $("how").hidden = true; return; }
+  draw(await r.json());
+  drawChoice();
+}
+
+$("signinForm").onsubmit = async (e) => {
+  e.preventDefault();
+  $("send").disabled = true;
+  const r = await post("/signin", { email: $("email").value.trim() });
+  const out = await r.json().catch(() => ({}));
+  $("send").disabled = false;
+  if (!r.ok) return say(out.error || "Could not send the link. Try again in a minute.", "err");
+  say(`If ${$("email").value.trim()} joined Lodelock, a sign-in link is on its way. It works once, for 30 minutes. Check your inbox and spam folder.`, "ok");
+};
+$("signout").onclick = async () => { await post("/signout"); location.reload(); };
+
+load();
+</script>
+</body>
+</html>

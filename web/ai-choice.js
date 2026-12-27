@@ -1,29 +1,41 @@
 // Picks how an AI step runs, and shows the chooser the first time a person needs one.
-// Order: the person's own key if saved, then the site's key if the site offers one, then the chooser.
+// Order: the person's own key if saved, then a search pass the person chose, then the site's key if the site
+// offers it to everyone, then the chooser.
 // The chooser follows docs/design/open-access.md, screens 1 and 2.
-import { getKey, saveKey, forgetKey, remembered, checkKey } from "./anthropic.js";
+import { getKey, saveKey, forgetKey, remembered, checkKey, aiChoice, setChoice } from "./anthropic.js";
 
-let site = null;
+export const ACCOUNT_PAGE = "account.html";
+let status = null;
 
-// Asks the Worker whether it runs AI steps on its own key. A static copy has no Worker, so the answer is no.
-export async function siteHasAi(fetchFn = globalThis.fetch) {
-  if (site !== null) return site;
+// Asks the Worker how it runs AI steps: { site, pass }. A static copy has no Worker, so the answer is no to both.
+export async function aiStatus(fetchFn = globalThis.fetch) {
+  if (status) return status;
   try {
     const r = await fetchFn("/api/lodelock/ai");
-    site = r.ok && r.headers.get("Content-Type")?.includes("json") ? (await r.json()).site === true : false;
-  } catch { site = false; }
-  return site;
+    status = r.ok && r.headers.get("Content-Type")?.includes("json") ? await r.json() : null;
+  } catch { status = null; }
+  status = { site: status?.site === true, pass: status?.pass ?? { enabled: false } };
+  return status;
 }
-// The Worker said no after all (it answered 403 own_key), so stop asking it.
-export const siteSaysNo = () => { site = false; };
+export const siteHasAi = async (fetchFn) => (await aiStatus(fetchFn)).site;
+// The Worker said no after all (it answered 403), so ask it again next time.
+export const siteSaysNo = () => { status = null; };
 
-// Returns { via: "key", key }, { via: "site" }, { via: "free" } or null when the person closes the dialog.
-// step.site false: the step has no site route (enrichment), so only the person's own key runs it.
+// Returns { via: "key", key }, { via: "pass" }, { via: "site" }, { via: "free" } or null when the person closes the dialog.
+// "pass" and "site" both post to the Worker's route. step.site false: only a pass or the person's own key runs it.
 export async function aiRoute(step) {
   const key = getKey();
   if (key) return { via: "key", key };
-  if (step.site !== false && await siteHasAi()) return { via: "site" };
-  return choose(step);
+  const { site, pass } = await aiStatus();
+  if (aiChoice() === "pass" && pass.active) return { via: "pass" };
+  if (step.site !== false && site) return { via: "site" };
+  return choose(step, pass);
+}
+
+// The message for a 403 from a site route, and whether the page should fall back to the free version.
+export function passProblem(data) {
+  if (["cap", "pass_ended", "no_pass"].includes(data?.code)) { siteSaysNo(); return true; }
+  return false;
 }
 
 const CSS = `
@@ -55,8 +67,21 @@ const el = (tag, props = {}, ...kids) => {
   return e;
 };
 
-// The chooser: own key, search pass (coming later) or run it yourself. "Not now" runs the free version.
-function choose(step) {
+// The search pass card's button: use the pass, buy one, or sign in first. Off until the site sets the pass up.
+function passAction(step, pass, done) {
+  if (!pass.enabled) return el("p", { class: "small muted", textContent: "Coming later." });
+  if (pass.active && (pass.left?.[step.name] ?? 0) > 0) {
+    const use = el("button", { type: "button", class: "btn", textContent: "Use my pass" });
+    use.onclick = () => { setChoice("pass"); done({ via: "pass" }); };
+    return use;
+  }
+  if (pass.active) return el("p", { class: "small", textContent: "You used all of this step in your pass. Renew it on your account page." });
+  const here = encodeURIComponent(location.pathname.split("/").pop() + location.search);
+  return el("a", { class: "btn", href: `${ACCOUNT_PAGE}?next=${here}`, textContent: pass.signed_in ? "Get a pass" : "Sign in to get a pass" });
+}
+
+// The chooser: own key, search pass or run it yourself. "Not now" runs the free version.
+function choose(step, pass = { enabled: false }) {
   addCss();
   return new Promise((resolve) => {
     const dlg = el("dialog", { class: "ai-dlg", "aria-labelledby": "ai-h" });
@@ -78,9 +103,11 @@ function choose(step) {
           el("p", { class: "small", textContent: `You pay Anthropic directly, about ${step.cost} for this step. Your key stays in this browser.` }),
           add),
         el("div", { class: "ai-card" },
-          el("h3", { textContent: "Get a search pass" }),
-          el("p", { class: "small", textContent: "$5 for 90 days. Covers about 3 full searches. No key needed." }),
-          el("p", { class: "small muted", textContent: "Coming later." })),
+          el("h3", { textContent: pass.active ? "Use your search pass" : "Get a search pass" }),
+          el("p", { class: "small", textContent: pass.active
+            ? `Active until ${pass.until}. ${pass.left?.[step.name] ?? 0} ${step.unit ?? "uses"} left for this step.`
+            : "$5 for 90 days. Covers about 3 full searches. No key needed." }),
+          passAction(step, pass, done)),
         el("div", { class: "ai-card" },
           el("h3", { textContent: "Run Lodelock yourself" }),
           el("p", { class: "small", textContent: "Clone the free code and use your own key on your own computer." }),

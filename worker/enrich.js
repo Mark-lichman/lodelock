@@ -139,11 +139,11 @@ export async function enrich(company, { fetchFn, client, onUsage }) {
   } catch (e) {
     return { status: e?.status === 429 ? 503 : 502, error: "The AI service had a problem. Try again later." };
   }
+  const { status, data } = ENRICH_STEP.check(res);
   const usage = usageOf(ENRICH_STEP.name, res);
   if (usage && onUsage) {
-    try { await onUsage(usage); } catch { /* A lost usage row never fails enrichment. */ }
+    try { await onUsage(usage, status === 200); } catch { /* A lost usage row never fails enrichment. */ }
   }
-  const { status, data } = ENRICH_STEP.check(res);
   if (status !== 200) return { status, error: data.error };
   const { kept, dropped } = checkCandidates(data.candidates, pages);
   return { status: 200, candidates: kept, dropped, pages: pages.map((p) => p.url) };

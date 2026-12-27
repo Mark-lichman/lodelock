@@ -14,7 +14,7 @@ Lodelock stays open source, and nobody's AI calls run on the maintainer's bill u
 |---|---|---|---|
 | Clone and run it | You | Your own Worker | Works today (`.dev.vars`) |
 | Your key in the browser | You | Anthropic only, from your browser | Phases 1 and 2 |
-| Search pass on jointlc.org | You, $5 for 90 days | Nowhere: the site's key | Phase 4, later |
+| Search pass on jointlc.org | You, $5 for 90 days | Nowhere: the site's key | Phase 4, built, off until the CRM is set up |
 
 Once phase 1 ships, the jointlc.org key serves only search pass holders. Members keep every free step.
 
@@ -72,7 +72,9 @@ Status: built. `web/costs.js` holds the prices, the summary and the cap rule. Ev
 - Log each paid call's `usage` token counts and model, with no text from the request or the reply.
 - Set the pass caps from the median and the 90th percentile cost of each step, so a full pass stays near $5 of cost.
 
-### Phase 4: the search pass (later)
+### Phase 4: the search pass
+
+Status: built, off until set up. `worker/pass.js` signs members in with a one-time link that the CRM emails, reads the pass from the CRM and checks the caps. `account.html` shows the pass and what is left. The chooser offers the pass, and enrichment runs on it through `POST /api/lodelock/enrich`. [search-pass.md](search-pass.md) has the settings and the CRM setup. The CRM answer is tested against a fake only.
 
 - A GoHighLevel product and payment page, $5 with $10 and $20 supporter options, charged through Stripe.
 - A CRM workflow on a successful payment tags the contact `lodelock-pass` and sets `lodelock_pass_until` to 90 days later.

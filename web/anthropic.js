@@ -27,8 +27,11 @@ export function forgetKey() {
   if (read("localStorage", CHOICE) === "key") drop("localStorage", CHOICE);
 }
 
-// How AI steps run: "key", "pass" or "ask". Phase 1 sets only "key".
+// How AI steps run: "key", "pass" or "ask".
 export const aiChoice = () => read("localStorage", CHOICE) || "ask";
+export function setChoice(choice) {
+  if (choice === "ask") drop("localStorage", CHOICE); else write("localStorage", CHOICE, choice);
+}
 
 // A key looks like sk-ant-... with no spaces. The real check is checkKey.
 export const looksLikeKey = (k) => /^sk-ant-[A-Za-z0-9_-]{20,}$/.test(String(k ?? "").trim());

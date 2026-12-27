@@ -8,6 +8,7 @@ import { createMessage, checkKey, runWithKey, saveKey, forgetKey, getKey, rememb
 import { readProfile } from "../worker/profile.js";
 import { strategy } from "../worker/strategy.js";
 import { siteAi } from "../worker/site.js";
+import { handleAi } from "../worker/ai-routes.js";
 import { strategyRequest } from "../web/strategy.js";
 
 const resume = readFileSync(new URL("./fixtures/resume.txt", import.meta.url), "utf8");
@@ -146,8 +147,13 @@ test("the site key serves AI steps only when it is set and not switched off", ()
   assert.equal(siteAi({ ANTHROPIC_API_KEY: "k", SITE_KEY_AI: "on" }), true);
 });
 
-test("the Worker answers own_key and the status route when the site key is off", () => {
-  const src = readFileSync(new URL("../worker/index.js", import.meta.url), "utf8");
-  assert.match(src, /"\/api\/lodelock\/ai"\) return json\(\{ site: siteAi\(env\) \}\)/);
-  assert.match(src, /if \(!siteAi\(env\)\) return json\([^)]*code: "own_key" \}, 403\)/);
+test("the Worker answers own_key and the status route when the site key is off", async () => {
+  const env = { ANTHROPIC_API_KEY: "k", SITE_KEY_AI: "off" };
+  const deps = { client: () => { throw new Error("no call"); }, fetch: async () => { throw new Error("no fetch"); } };
+  const ai = await handleAi(new Request("https://site.test/api/lodelock/ai"), env, deps);
+  assert.deepEqual(await ai.json(), { site: false, pass: { enabled: false } });
+  const post = new Request("https://site.test/api/lodelock/profile", { method: "POST", headers: { Origin: "https://site.test" }, body: "{}" });
+  const res = await handleAi(post, env, deps);
+  assert.equal(res.status, 403);
+  assert.equal((await res.json()).code, "own_key");
 });

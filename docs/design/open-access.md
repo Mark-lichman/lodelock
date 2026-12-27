@@ -63,7 +63,7 @@ A dialog titled "This step uses AI". It opens over the page the person is on.
 - One line on what the step does and its free fallback, for example "Claude reads your resume and fills your skills. The free read here works too, with fewer skills found."
 - Three cards, in this order:
   1. **Use your own Anthropic key.** "You pay Anthropic directly, about $0.06 for this step. Your key stays in this browser." Button: "Add my key".
-  2. **Get a search pass.** "$5 for 90 days. Covers about 3 full searches. No key needed." Button: "Get a pass", which opens the CRM's payment page with the member email filled in. Until phase 4 ships, this card shows "Coming later" and no button.
+  2. **Get a search pass.** "$5 for 90 days. Covers about 3 full searches. No key needed." Button: "Get a pass", which opens the account page. A signed-out member sees "Sign in to get a pass". A pass holder sees "Use your search pass" with what is left for the step. Where the pass is not set up, this card shows "Coming later" and no button.
   3. **Run Lodelock yourself.** "Clone the free code and use your own key on your own computer." Link: "How to run it".
 - Below the cards: "Not now, use the free version" closes the dialog and runs the free fallback.
 
