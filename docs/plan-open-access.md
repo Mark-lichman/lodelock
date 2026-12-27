@@ -41,6 +41,8 @@ Costs come from each call's input size and output cap on Claude Opus 5.5 ($4 per
 
 ### Phase 0: open source hygiene
 
+Status: done. SECURITY.md also says how each kind of key is kept. The README lists the three ways.
+
 - Add `SECURITY.md`: how to report a problem, and how Lodelock treats keys.
 - Add `CODE_OF_CONDUCT.md` (Contributor Covenant).
 - README: say which steps are free and which need a key.
