@@ -34,6 +34,16 @@ When a role that fits opens, the plan's card shows it, newest first, with its ag
 
 "Record" on a plan copies the ask date to the application as `referral_asked_at` when the titles match. Its "I wrote to the hiring manager" box sets `manager_contacted_at` to the application date.
 
+## Follow up once
+
+Five business days after a message with no reply, the plan's card shows one follow-up step, with a short note. The step counts these messages:
+
+- an application with the status "applied"
+- a note to the hiring manager (`manager_contacted_at`)
+- a done talk, share or ask step. An engage step is a public reply, so it gets none.
+
+The step says to follow up on a second channel: outside the application form for an application, or by email after LinkedIn and the other way round. "I followed up" or "They replied" ends it, and that message never shows a follow-up again. An interview, a rejection, an offer or a closed role ends it too. The dates are `followed_up_at`, `first_reply_at`, `manager_followed_up_at` and `manager_replied_at` on an application, and `followed_up_on` and `replied_on` on a step. "They replied" also sits in the applications table and the done list, for a reply that comes before the follow-up. The code is `web/followup.js`.
+
 ## Applications from job scout
 
 "Import job scout applications" reads job scout's `applied.txt` (`date | Company | Title | status | how found`) or `state/applied.csv`. The list stays in this browser as `lodelock_applied`, and each import replaces it. The match page then says "You applied to N roles here" on each company you applied to, and offers "Hide companies I applied to". It matches by company name, without legal endings such as "Inc.", and a name in brackets counts too. Job scout's free-text statuses become `offer`, `rejected`, `interview`, `skipped` (for skipped or not submitted) or `applied`. Skipped roles do not count as applications.
@@ -42,7 +52,7 @@ Application statuses are `applied`, `interview`, `rejected`, `offer`, `skipped` 
 
 ## What works for you
 
-The panel counts applications and the ones that reached an interview. It reads job scout's imported rows and every plan's own applications, and shows up to four tables:
+The panel counts applications, the ones that got a reply, and the ones that reached an interview. A reply is one you recorded, an interview, a rejection or an offer. It reads job scout's imported rows and every plan's own applications, and shows up to four tables:
 
 - **By how it reached the company:** cold application, referral, recruiter, the company wrote first, hiring manager direct, or not recorded.
 - **By title level:** from the role title, with the roles history's level rules.

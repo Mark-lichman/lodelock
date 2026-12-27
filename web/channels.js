@@ -55,6 +55,8 @@ export function mergeRoles(rows, fixes = {}) {
     if (r.days_posted != null && m.days_posted == null) m.days_posted = r.days_posted;
     if (r.resume_version && !m.resume_version) m.resume_version = r.resume_version;
     if (r.story_used && !m.story_used) m.story_used = r.story_used;
+    // A reply: one the person recorded, an interview, or a rejection or offer, which are answers too.
+    m.replied ||= !!r.first_reply_at || !!r.interviewed || ["interview", "rejected", "offer"].includes(r.status);
     map.set(k, m);
   }
   return [...map.values()].map((m) => {
@@ -67,13 +69,14 @@ export function mergeRoles(rows, fixes = {}) {
 }
 
 const group = (roles, keyOf, order, labels) => {
-  const by = new Map(order.map((k) => [k, { key: k, label: labels[k] ?? k, apps: 0, interviews: 0 }]));
+  const by = new Map(order.map((k) => [k, { key: k, label: labels[k] ?? k, apps: 0, interviews: 0, replies: 0 }]));
   for (const r of roles) {
     const k = keyOf(r);
-    if (!by.has(k)) by.set(k, { key: k, label: labels[k] ?? k, apps: 0, interviews: 0 });
+    if (!by.has(k)) by.set(k, { key: k, label: labels[k] ?? k, apps: 0, interviews: 0, replies: 0 });
     const g = by.get(k);
     g.apps++;
     if (r.interviewed) g.interviews++;
+    if (r.replied) g.replies++;
   }
   return [...by.values()].filter((g) => g.apps).map((g) => ({ ...g, rate: g.apps >= MIN_GROUP ? g.interviews / g.apps : null }));
 };
@@ -90,6 +93,7 @@ export function whatWorks(rows, fixes = {}) {
     roles: roles.length,
     companies: new Set(roles.map((r) => normName(r.company))).size,
     interviews: roles.filter((r) => r.interviewed).length,
+    replies: roles.filter((r) => r.replied).length,
     channel: group(roles, (r) => r.channel, CHANNELS, CHANNEL_LABELS),
     level: group(roles, (r) => classifyLevel(r.title), LEVEL_ORDER, LEVEL_LABELS),
     age: group(roles, (r) => (r.days_posted == null ? "unknown" : r.days_posted <= 7 ? "week" : "later"), ["week", "later", "unknown"], AGE_LABELS),

@@ -103,6 +103,8 @@ Status: built. `web/timing.js`: "New this week" and the role's age ([fit.md](fit
 
 ### Phase 3: follow-up and the stage check
 
+Status: built. `web/followup.js`: one follow-up step five business days after a message with no reply ([tracker.md](tracker.md#follow-up-once)), "They replied" buttons, a reply column in the "What works for you" panel, and the stage note on the match page ([fit.md](fit.md#the-stage-check)). The manager reply is a date, `manager_replied_at`. `test/followup.test.mjs` checks the done rule.
+
 - The follow-up step after five business days with no reply.
 - The stage warning on the match page, from the company's raises and the person's past scope.
 - Done when a test tracker row with no reply shows one follow-up, and never a second.
