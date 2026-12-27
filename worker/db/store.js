@@ -286,3 +286,23 @@ export function toSql(stmts) {
     return s.sql.replace(/\s+/g, " ").trim().replace(/\?/g, () => lit(s.params[i++])) + ";";
   }).join("\n") + "\n";
 }
+
+// Pages read from a company's own site, kept for a day so the quote check uses the same text the browser sent to Claude.
+export async function savePages(db, companyId, pages, { at = new Date().toISOString() } = {}) {
+  await run(db, [
+    { sql: "DELETE FROM page_reads WHERE company_id = ?", params: [companyId] },
+    ...pages.map((p) => ({ sql: "INSERT INTO page_reads (company_id, url, title, text, read_at) VALUES (?, ?, ?, ?, ?)", params: [companyId, p.url, p.title, p.text, at] })),
+  ]);
+}
+
+// The pages read since `since` (an ISO time), in the order they were saved.
+export async function getPages(db, companyId, { since }) {
+  const rows = (await db.prepare("SELECT url, title, text, read_at FROM page_reads WHERE company_id = ? AND read_at >= ? ORDER BY rowid").bind(companyId, since).all()).results;
+  return rows;
+}
+
+// Open candidates that people's own keys added for one company ("key:" rows not yet reviewed).
+export async function countKeyCandidates(db, companyId) {
+  const r = await db.prepare("SELECT COUNT(*) AS n FROM evidence WHERE company_id = ? AND substr(id, 1, 4) = 'key:' AND status = 'extracted'").bind(companyId).first();
+  return r?.n ?? 0;
+}
