@@ -54,6 +54,7 @@ export function mergeRoles(rows, fixes = {}) {
     m.statuses.push(r.status);
     if (r.days_posted != null && m.days_posted == null) m.days_posted = r.days_posted;
     if (r.resume_version && !m.resume_version) m.resume_version = r.resume_version;
+    if (r.story_used && !m.story_used) m.story_used = r.story_used;
     map.set(k, m);
   }
   return [...map.values()].map((m) => {
@@ -81,7 +82,7 @@ const LEVEL_ORDER = ["exec", "director", "staff", "lead", "senior", "mid", "juni
 const LEVEL_LABELS = { exec: "VP, chief or head", director: "Director or head of", staff: "Staff or principal", lead: "Lead or manager", senior: "Senior", mid: "Mid level", junior: "Junior" };
 const AGE_LABELS = { week: "First week", later: "Later", unknown: "Not recorded" };
 
-// The "What works for you" panel: applications and interviews by channel, by title level, and by the role's age.
+// The "What works for you" panel: applications and interviews by channel, by title level, by the role's age, and by story.
 // Skipped roles are not applications.
 export function whatWorks(rows, fixes = {}) {
   const roles = mergeRoles(rows, fixes).filter((r) => !r.skipped);
@@ -92,6 +93,8 @@ export function whatWorks(rows, fixes = {}) {
     channel: group(roles, (r) => r.channel, CHANNELS, CHANNEL_LABELS),
     level: group(roles, (r) => classifyLevel(r.title), LEVEL_ORDER, LEVEL_LABELS),
     age: group(roles, (r) => (r.days_posted == null ? "unknown" : r.days_posted <= 7 ? "week" : "later"), ["week", "later", "unknown"], AGE_LABELS),
+    // By the story the application led with. Shown once any application records one.
+    story: roles.some((r) => r.story_used) ? group(roles, (r) => r.story_used || "", [], { "": "No story recorded" }) : [],
     unknown: roles.filter((r) => r.channel === "unknown"),
   };
 }

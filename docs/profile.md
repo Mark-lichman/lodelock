@@ -26,6 +26,26 @@ Search length (1, 3, 6 or 12 months), target titles and titles to leave out, the
 
 Phase 5 uses the search length: a 1 or 3 month search counts mission weights of 1 and 2 for less.
 
+## Your top stories
+
+Part 4 of the profile page holds your story bank: the four to eight stories you tell in every interview. Each story has:
+
+| Field | What to write |
+|---|---|
+| Title | A short name, such as "Verification launch". Plans and the tracker name the story by it, so each title is different. |
+| What it proves | One sentence on what the story shows about you. |
+| Customer | Who the work served. |
+| Your decision | The choice you made, in your own words. |
+| The number | A real figure from the work, such as "checks went from 3 days to under 1 hour". The check asks for at least one digit. |
+| Result | What happened after. |
+| Tags | 1 to 8 skills and fields, such as `healthcare`, `payments`, `0-to-1`. |
+
+- **The check.** Every field is required, so every story names a customer, your own decision, a real number and a result. Below four stories, the page shows a note, not an error.
+- **How plans use them.** A plan picks the two or three stories whose tags appear in the company's evidence and open role titles, and each draft note cites one ([strategy.md](strategy.md#stories)).
+- **Privacy.** Stories stay in the profile in this browser and in the profile file you download. They leave the browser only in an AI plan draft, and only the two or three the plan picked. The plan page shows the exact text before you send it. The job scout export leaves them out.
+
+The code is `web/stories.js`. The schema is the `stories` part of [schema/profile.schema.json](../schema/profile.schema.json).
+
 ## Job scout files
 
 "Export for job scout" downloads two files for [verified-job-scout](https://github.com/Mark-lichman/verified-job-scout):

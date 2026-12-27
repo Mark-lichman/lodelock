@@ -33,11 +33,12 @@ Application statuses are `applied`, `interview`, `rejected`, `offer`, `skipped` 
 
 ## What works for you
 
-The panel counts applications and the ones that reached an interview. It reads job scout's imported rows and every plan's own applications, and shows three tables:
+The panel counts applications and the ones that reached an interview. It reads job scout's imported rows and every plan's own applications, and shows up to four tables:
 
 - **By how it reached the company:** cold application, referral, recruiter, the company wrote first, hiring manager direct, or not recorded.
 - **By title level:** from the role title, with the roles history's level rules.
 - **By the role's age when you applied:** first week, later, or not recorded.
+- **By the story you led with:** each story title, or not recorded. This table shows once any application records a story.
 
 A rate shows only once a group has 10 applications. Below that, the table says "too few to compare".
 
@@ -45,7 +46,7 @@ A rate shows only once a group has 10 applications. Below that, the table says "
 - **Interviews.** A role counts as interviewed if any of its lines names an interview, a screen, an intro call or an offer, even if a rejection followed. A skipped role is not an application.
 - **Channel from job scout.** The `how found` column and the status text name it. A recruiter marketplace, a recruiter, an inbound message, a referral or a hiring manager wins over a job board, because the board only found the role. The scout, a sheet, a sweep, LinkedIn and job boards count as cold. "Gmail backfill" and "not scout" say where the row came from, not how, so they stay "not recorded".
 - **Fixing a channel.** "Set the channel" lists each application not recorded. A choice stays in this browser under `lodelock_channel_fixes`, and the next import keeps it.
-- **Recording on a plan.** "Record" on a plan now takes the channel, the days the role had been posted, and a resume version.
+- **Recording on a plan.** "Record" on a plan now takes the channel, the days the role had been posted, a resume version, and the story you led with (`story_used`). The story menu lists the plan's stories first, then the rest of your story bank.
 
 The status `closed` means the role closed with no visible hire. See [plan-interview-strategy.md](plan-interview-strategy.md).
 

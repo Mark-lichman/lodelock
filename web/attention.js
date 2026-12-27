@@ -4,6 +4,7 @@
 import { templatePlan, planToMarkdown } from "./strategy.js";
 import { roleFit } from "./fit.js";
 import { searchMonths } from "./profile.js";
+import { pickStories, storySentence, citedStory } from "./stories.js";
 
 export const PLAN2_FORMAT = "lodelock-plan/2";
 export const KINDS = ["connect", "follow", "talk", "engage", "contribute", "publish", "share", "ask", "review"];
@@ -97,49 +98,64 @@ export const LADDERS = {
 };
 export const SPAN = { 1: 30, 3: 90, 6: 182, 12: 365 };
 
+// The kinds whose step has a draft note. Each note cites one story from the plan, in turn.
+const DRAFT_KINDS = new Set(["talk", "engage", "share", "ask"]);
+
 function stepText(kind, ctx, round) {
   const { role, team } = ctx.target;
   const project = ctx.project;
   const work = ctx.published ? `the write-up of ${project}` : "one piece of your past work that fits a problem they named";
+  // With a story, the note cites it in one sentence. Without one, a placeholder asks the person for it.
+  const s = ctx.story ? storySentence(ctx.story) : null;
   switch (kind) {
     case "connect": return { action: `Run the connections search in the research list. Write down everyone you already know at ${ctx.company}, and who could introduce you to the ${team} team.`, why: "A warm introduction beats a cold message, and most people already know someone two steps away." };
-    case "talk": return { action: `Ask one person you know at ${ctx.company}, or one they introduce you to, for a 20 minute talk about the ${team} team.`, why: "An early, small ask. It teaches you what the team needs and makes you known before a role opens.", draft_message: `I saw <one specific thing the team shipped or said>. Would you have 20 minutes in the next few weeks to tell me how the ${team} team works? I do similar work at <your past team>.` };
+    case "talk": return { action: `Ask one person you know at ${ctx.company}, or one they introduce you to, for a 20 minute talk about the ${team} team.`, why: "An early, small ask. It teaches you what the team needs and makes you known before a role opens.", draft_message: `I saw <one specific thing the team shipped or said>. Would you have 20 minutes in the next few weeks to tell me how the ${team} team works? ${s ? `I do similar work. ${s}` : "I do similar work at <your past team>."}` };
     case "review": return { action: "Review the plan. If no role fits yet, extend it to a longer search, or move to the next company on your list.", why: "A plan with an end date gets a decision instead of drifting." };
     case "follow": return { action: `Read the ${team} team's recent posts, talks and code. Note two problems they named in public.`, why: "You need a problem they said in public before you can help with it." };
     case "engage": return round > 1
-      ? { action: `Reply to a new post from the ${team} team with what you learned since you shared your work.`, why: "Stay in touch with something new, not a reminder.", draft_message: `Your post on <topic> lines up with what I found while building ${project}: <one finding>. Thought it might be useful.` }
-      : { action: `Reply to one post or talk from the ${team} team with a real point or question.`, why: "Show up with something useful before you ask for anything.", draft_message: "Your post on <topic> made me think about <one specific point>. Have you tried <idea>? I ran into the same problem at <your past team>." };
+      ? { action: `Reply to a new post from the ${team} team with what you learned since you shared your work.`, why: "Stay in touch with something new, not a reminder.", draft_message: `Your post on <topic> lines up with what I found while building ${project}: <one finding>.${s ? ` ${s}` : ""} Thought it might be useful.` }
+      : { action: `Reply to one post or talk from the ${team} team with a real point or question.`, why: "Show up with something useful before you ask for anything.", draft_message: `Your post on <topic> made me think about <one specific point>. Have you tried <idea>? ${s ? `I ran into the same problem. ${s}` : "I ran into the same problem at <your past team>."}` };
     case "contribute": return { action: `Open an issue or a small pull request on ${ctx.company}'s public code, if it has any. If not, answer a question in its community forum.`, why: "Work they can see says more than a line on a resume." };
     case "publish": return { action: `Finish the portfolio project (${project}) in two or three weeks, and write it up in one page.`, why: "One link that shows the work they hire for. Keep it small, so it never delays the next ask." };
     case "share": return { action: `Send ${work} to the ${role}.`, why: "It ties your work to a problem they named.", draft_message: ctx.published
-      ? `I built ${project} after reading your post on <topic>. It <what it does>. It takes two minutes to read: <link>.`
+      ? `I built ${project} after reading your post on <topic>. It <what it does>.${s ? ` ${s}` : ""} It takes two minutes to read: <link>.`
+      : s ? `Your post on <topic> matched work I did. ${s} Here is a short note on it: <link>.`
       : `Your post on <topic> matched work I did at <your past team>: <what you did and what changed>. Here is a short note on it: <link>.` };
     case "ask": return round > 1
-      ? { action: `Ask the ${role} for a referral to an open role, or for a talk about the team's next year.`, why: "One clear ask, at least 90 days after the last one.", draft_message: `The ${team} team has <open role> posted. Given ${project}, would you be open to referring me, or to a short talk about whether it fits?` }
-      : { action: `Ask the ${role} for a 20 minute talk about the team's next year, or a referral for an open role.`, why: "One clear ask, after you gave something first.", draft_message: `Would you have 20 minutes in the next few weeks to talk about where the ${team} team is going? I would like to learn whether my work fits.` };
+      ? { action: `Ask the ${role} for a referral to an open role, or for a talk about the team's next year.`, why: "One clear ask, at least 90 days after the last one.", draft_message: `The ${team} team has <open role> posted. Given ${project}, would you be open to referring me, or to a short talk about whether it fits?${s ? ` ${s}` : ""}` }
+      : { action: `Ask the ${role} for a 20 minute talk about the team's next year, or a referral for an open role.`, why: "One clear ask, after you gave something first.", draft_message: `Would you have 20 minutes in the next few weeks to talk about where the ${team} team is going? I would like to learn whether my work fits.${s ? ` ${s}` : ""}` };
     default: return { action: "", why: "" };
   }
 }
 
-// Dated touchpoints for one plan. ctx: { company, target, project }. start: the first day.
+// Dated touchpoints for one plan. ctx: { company, target, project, stories }. start: the first day.
+// The notes take the plan's stories in turn, so a short plan uses the best match first and a long one uses all.
 export function touchpoints(months, start, ctx) {
   const ladder = LADDERS[months] ?? LADDERS[DEFAULT_MONTHS];
+  const stories = ctx.stories ?? [];
   const seen = {};
+  let told = 0;
   const published = ladder.some(([k]) => k === "publish");
   return ladder.map(([kind, from, to], i) => {
     seen[kind] = (seen[kind] ?? 0) + 1;
-    const text = stepText(kind, { ...ctx, published }, seen[kind]);
-    return { id: `t${i + 1}`, kind, window: { start: iso(addDays(start, from)), end: iso(addDays(start, to)) }, ...text, state: "todo" };
+    const story = DRAFT_KINDS.has(kind) && stories.length ? stories[told++ % stories.length] : null;
+    const text = stepText(kind, { ...ctx, published, story }, seen[kind]);
+    return { id: `t${i + 1}`, kind, window: { start: iso(addDays(start, from)), end: iso(addDays(start, to)) }, ...text, ...(story ? { story: story.title } : {}), state: "todo" };
   });
 }
 
 // The step that waits for a role to open: ask a person you know for a referral within days, whatever the date.
+// Its note cites the best-matched story.
 export function onOpen(ctx) {
   const { role, team } = ctx.target;
+  const story = ctx.stories?.[0] ?? null;
   return {
     action: `When a role that fits you opens on the ${team} team, ask the person you know best at ${ctx.company} for a referral within three days. Then apply.`,
     why: "Roles like this fill in about 75 days, and referred people reach interviews far more often than cold applicants.",
-    draft_message: `The ${team} team just posted <role title>. It matches <one specific piece of your work>. Would you be open to referring me, or telling me who the ${role} is?`,
+    draft_message: story
+      ? `The ${team} team just posted <role title>. It matches work I did. ${storySentence(story)} Would you be open to referring me, or telling me who the ${role} is?`
+      : `The ${team} team just posted <role title>. It matches <one specific piece of your work>. Would you be open to referring me, or telling me who the ${role} is?`,
+    ...(story ? { story: story.title } : {}),
   };
 }
 
@@ -187,6 +203,7 @@ export function sourceText({ profile, mission, company, roles = [], target }) {
     Object.values(mission?.own_words ?? {}).join(" "), (mission?.roles ?? []).map((r) => `${r.title} ${r.problem} ${r.offer}`).join(" "),
     Object.values(company?.signals ?? {}).map((s) => `${s.value ?? ""} ${s.summary ?? ""}`).join(" "),
     roles.map((r) => r.title).join(" "), target?.why,
+    (p.stories ?? []).map((s) => [s.title, s.proves, s.customer, s.decision, s.number, s.result].join(" ")).join("\n"),
   ].filter((x) => x !== undefined && x !== null).join("\n");
 }
 
@@ -213,26 +230,38 @@ export function longPlan({ mission, company, profile = null, search = null, role
   const months = searchMonths(profile, search) ?? DEFAULT_MONTHS;
   const target = targetRole(company, roles, history, profile);
   const start = addDays(today, 1);
+  const stories = pickStories(profile?.stories, { company, roles, target });
   const plan = {
     format: PLAN2_FORMAT, created: iso(today), company: base.company, score: base.score, source: "template",
     search_months: months, skills: base.skills, draft: base.draft, target, research: researchList(company, target),
-    touchpoints: touchpoints(months, start, { company: company.name, target, project: base.draft.project.title }),
-    on_open: onOpen({ company: company.name, target }),
+    ...(stories.length ? { stories } : {}),
+    touchpoints: touchpoints(months, start, { company: company.name, target, project: base.draft.project.title, stories }),
+    on_open: onOpen({ company: company.name, target, stories }),
   };
   return checkPlan(plan, sourceText({ profile, mission, company, roles, target }));
 }
 
 // An AI draft replaces the 0.1 draft and the message texts. Dates, the target and the research list stay local.
-// The fact check runs again on the new messages.
+// ai.bridges adds a one-line bridge from each story to the company's work. A message that cites none of the plan's
+// stories gets its own story's sentence added, so every note still cites one. The fact check runs again.
 export function applyAi(plan, ai, sources) {
   const messages = ai.messages ?? {};
+  const stories = (plan.stories ?? []).map((s) => {
+    const b = (Array.isArray(ai.bridges) ? ai.bridges : []).find((x) => typeof x?.bridge === "string" && x.bridge.trim() && citedStory(x.title, [s]));
+    const { bridge, ...rest } = s;
+    return b ? { ...rest, bridge: clip(b.bridge, 300) } : rest;
+  });
   const seen = {};
   const next = {
-    ...plan, source: "ai", draft: ai.draft,
+    ...plan, source: "ai", draft: ai.draft, ...(stories.length ? { stories } : {}),
     touchpoints: plan.touchpoints.map((t) => {
       seen[t.kind] = (seen[t.kind] ?? 0) + 1;
       const msg = seen[t.kind] === 1 && typeof messages[t.kind] === "string" && messages[t.kind].trim() ? messages[t.kind] : null;
-      return msg ? { ...t, draft_message: msg } : t;
+      if (!msg) return t;
+      const own = stories.find((s) => s.title === t.story);
+      const named = citedStory(msg, stories);
+      if (named) return { ...t, draft_message: msg, story: named.title };
+      return { ...t, draft_message: own ? `${msg.trim()} ${storySentence(own)}` : msg };
     }),
   };
   return checkPlan(next, sources);
@@ -243,10 +272,20 @@ export { KIND_LABELS };
 
 export function plan2ToMarkdown(plan) {
   const out = [`## Target role: ${plan.target.role}`, "", plan.target.why, "", "## Research list", "",
-    ...plan.research.map((r) => `- [${r.label}](${r.url})`), "", `## Touchpoints over ${plural(plan.search_months, "month")}`, ""];
+    ...plan.research.map((r) => `- [${r.label}](${r.url})`), ""];
+  if (plan.stories?.length) {
+    out.push("## Stories to tell", "");
+    for (const s of plan.stories) {
+      out.push(`- **${s.title}.** ${s.proves}${s.matched?.length ? ` Fits: ${s.matched.join(", ")}.` : ""}`);
+      if (s.bridge) out.push(`  ${s.bridge}`);
+    }
+    out.push("");
+  }
+  out.push(`## Touchpoints over ${plural(plan.search_months, "month")}`, "");
   if (plan.on_open) out.push("### When a role opens", "", `- [ ] ${plan.on_open.action}`, "", `Why: ${plan.on_open.why}`, "", `> ${plan.on_open.draft_message}`, "");
   for (const t of plan.touchpoints) {
     out.push(`### ${KIND_LABELS[t.kind]}: ${t.window.start} to ${t.window.end}`, "", `- [ ] ${t.action}`, "", `Why: ${t.why}`, "");
+    if (t.story) out.push(`Story: ${t.story}`, "");
     if (t.draft_message) out.push(`> ${t.draft_message}`, "");
     if (t.checks?.length) out.push(...t.checks.map((c) => `- Fact check: ${c}`), "");
   }

@@ -78,13 +78,14 @@ Importing job scout's `applied.txt` fills `channel` from its "how found" column 
 
 Status: built. `web/channels.js` and the tracker's "What works for you" panel ([tracker.md](tracker.md#what-works-for-you)). Recorded applications carry `channel`, `days_posted` and `resume_version`, and the status `closed`. The referral, manager and follow-up dates arrive with phases 2 and 3, the steps that fill them.
 
-
 - Tracker fields: `channel`, `referral_asked_at`, `manager_contacted_at`, `manager_replied`, `first_reply_at`, `days_posted`, `resume_version`, `artifact`, `followed_up_at`, `outcome` (adds `closed_no_hire`).
 - Import: map job scout's "how found" column to `channel`.
 - The "What works for you" panel.
 - Done when the panel shows the table above from a real `applied.txt`. It does.
 
 ### Phase 1: the story bank
+
+Status: built. `web/stories.js`, part 4 of the profile page ([profile.md](profile.md#your-top-stories)) and the plan's "Stories to tell" ([strategy.md](strategy.md#stories)). Applications record `story_used`, and the "What works for you" panel counts by story. `test/stories.test.mjs` checks the done rule at every search length.
 
 - `stories` in `lodelock-profile/1`, with the field check.
 - The template plan picks stories by tag. The AI plan writes bridges.

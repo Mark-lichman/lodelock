@@ -72,13 +72,14 @@ export function setNotes(plan, text) {
 
 // Record an application. The applied list exports to job scout, so it never sends the role again.
 // channel, days_posted and resume_version feed the "What works for you" panel (web/channels.js).
-export function addApplied(plan, { title, url = "", status = "applied", on = new Date(), channel = "unknown", days_posted = null, resume_version = "" }) {
+export function addApplied(plan, { title, url = "", status = "applied", on = new Date(), channel = "unknown", days_posted = null, resume_version = "", story_used = "" }) {
   const days = Number.parseInt(days_posted, 10);
   const row = {
     date: iso(on), title: clip(title, 200), url: /^https?:\/\//i.test(url) ? clip(url, 2000) : "", status: APPLIED_STATUSES.includes(status) ? status : "applied",
     channel: CHANNELS.includes(channel) ? channel : "unknown",
     ...(Number.isInteger(days) && days >= 0 && days <= 365 ? { days_posted: days } : {}),
     ...(clip(resume_version, 60) ? { resume_version: clip(resume_version, 60) } : {}),
+    ...(clip(story_used, 60) ? { story_used: clip(story_used, 60) } : {}),
   };
   if (!row.title) return plan;
   return { ...plan, applied: [...(plan.applied ?? []), row].slice(-100) };

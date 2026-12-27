@@ -68,7 +68,7 @@
         <button class="btn" type="button" id="draft">Draft with AI</button>
         <button class="btn ghost" type="button" id="reset">Use the template</button>
       </div>
-      <p class="small" id="aiNote">The AI draft is one Claude call. It sends your mission's roles and own words, this note, your profile's skills, strengths and target titles, and the company's public evidence and roles. It never sends your resume, your rules or your pay floor. Lodelock stores none of it.</p>
+      <p class="small" id="aiNote">The AI draft is one Claude call. It sends your mission's roles and own words, this note, your profile's skills, strengths and target titles, the stories this plan picked, and the company's public evidence and roles. It never sends your resume, your rules or your pay floor. Lodelock stores none of it.</p>
       <p id="keyBar"></p>
       <div id="aiBox" hidden>
         <p class="small"><strong>This is exactly what the AI draft sends</strong>, after Lodelock's own instructions to Claude.</p>
@@ -80,6 +80,7 @@
     </div>
 
     <div class="card"><h2>Target role</h2><p class="big" id="targetRole"></p><p id="targetWhy"></p><p class="small">The plan names a role, never a person. Use the research list to find who holds it.</p></div>
+    <div class="card"><h2>Stories to tell</h2><p class="small">The stories from your profile whose tags match this company. Each draft note below cites one.</p><ul id="stories"></ul><p class="small" id="storiesNote"></p></div>
     <div class="card"><h2>Research list</h2><p class="small">Searches that find the team and its public work. Each opens in a new tab.</p><ul id="research"></ul></div>
     <div class="card" id="openCard" hidden><h2>When a role opens</h2><p id="openAction"></p><p class="small" id="openWhy"></p><blockquote id="openDraft"></blockquote><p class="small">The tracker shows this step as due when Lodelock sees a matching open role at the company. <a href="research.html#search">Why a referral matters</a></p></div>
     <div class="card"><h2 id="tpTitle">Touchpoints</h2><p class="small" id="tpNote"></p><p class="small"><a href="research.html#search">The research behind these steps</a></p><div id="touchpoints"></div>
@@ -134,6 +135,16 @@ function render() {
   }));
   $("tpTitle").textContent = `Touchpoints over ${plan.search_months} month${plan.search_months === 1 ? "" : "s"}`;
   $("tpNote").textContent = profile || search ? "The length comes from your answer to \"How long can you wait?\". Change it on the match page or in your profile, then press \"Use the template\"." : "You have not said how long you can wait, so the plan assumes 3 months.";
+  const told = plan.stories ?? [];
+  $("stories").replaceChildren(...told.map((s) => {
+    const li = el("li"); li.append(el("b", `${s.title}.`), ` ${s.proves.replace(/[.!?]*$/, ".")} `);
+    li.append(el("span", s.matched?.length ? `Fits: ${s.matched.join(", ")}.` : "No tag matched, so it fills in.", "small"));
+    if (s.bridge) li.append(el("p", s.bridge, "small"));
+    return li;
+  }));
+  const bank = profile?.stories?.length ?? 0;
+  $("storiesNote").textContent = !told.length ? "Your profile has no stories yet, so the notes use placeholders. Add four to eight in your profile, then press \"Use the template\"."
+    : bank < 4 ? `Your profile has ${bank} ${bank === 1 ? "story" : "stories"}. Four to eight give each plan a better match.` : "";
   $("openCard").hidden = !plan.on_open;
   if (plan.on_open) {
     $("openAction").textContent = plan.on_open.action;
@@ -145,6 +156,7 @@ function render() {
     const head = el("div", null, "tp-head"); head.append(el("span", KIND_LABELS[t.kind], "tag"), el("span", `${t.window.start} to ${t.window.end}`, "when"));
     box.append(head, el("p", t.action), el("p", `Why: ${t.why}`, "small"));
     if (t.draft_message) box.append(el("blockquote", t.draft_message));
+    if (t.story) box.append(el("p", `Story: ${t.story}`, "small"));
     if (t.checks?.length) box.append(el("p", `Fact check: ${t.checks.join(" ")}`, "checks"));
     return box;
   }));
@@ -202,7 +214,7 @@ $("draft").onclick = async () => {
   drawKey();
   if (!route) return;
   if (route.via === "free") return showErr("The template plan below is the free version. Press \"Use the template\" to make it again from your latest answers.");
-  pending = strategyRequest(mission, company, $("skills").value, { profile, target: plan.target, roles, months: plan.search_months });
+  pending = strategyRequest(mission, company, $("skills").value, { profile, target: plan.target, roles, months: plan.search_months, stories: plan.stories });
   $("aiText").textContent = planPrompt(pending);
   $("aiVia").textContent = route.via === "key"
     ? `Sent from this browser to Anthropic on your key. About ${PLAN_AI.cost} on your Anthropic bill.`
@@ -232,7 +244,7 @@ $("aiSend").onclick = async () => {
     }
     if (!isDraft(data.draft)) throw new Error("The draft came back incomplete. Try again.");
     const sources = sourceText({ profile, mission, company, roles, target: plan.target });
-    plan = applyAi({ ...plan, skills: $("skills").value, created: new Date().toISOString().slice(0, 10) }, { draft: data.draft, messages: data.messages }, sources);
+    plan = applyAi({ ...plan, skills: $("skills").value, created: new Date().toISOString().slice(0, 10) }, { draft: data.draft, messages: data.messages, bridges: data.bridges }, sources);
     $("aiBox").hidden = true;
     render();
   } catch (e) {

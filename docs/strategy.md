@@ -2,13 +2,14 @@
 
 The strategy step turns a mission, a profile and one company into a long plan. Its aim: one person inside the company knows your work before a role opens. The page is `web/plan.html`. Open it from "Make a plan" on any card on the match page or on a company page.
 
-The plan file is `lodelock-plan/2` ([schema/plan.schema.json](../schema/plan.schema.json)). It has six parts, in this order:
+The plan file is `lodelock-plan/2` ([schema/plan.schema.json](../schema/plan.schema.json)). It has these parts, in this order:
 
 1. **Target role.** One role to reach, such as "Engineering manager, Growth". The reason cites the roles history, for example "6 engineering roles seen in 12 months, 3 open now, 2 of the roles that fit you name the Growth team". A team is named only when at least two roles name it. With no roles history, the plan says so.
 2. **Research list.** Searches you run. The first finds your 1st and 2nd degree LinkedIn connections at the company. The rest find the team and its public work: the company's own site, talks, GitHub, podcasts, news, and a LinkedIn people search for the target role. Every link is a search. The plan never names a person, and no code fetches LinkedIn.
-3. **Touchpoints.** Dated steps over your profile's search length (3 months if you have not said). Each has a kind, a date window, an action, a reason, and for talk, engage, share and ask, a draft message.
-4. **When a role opens** (`on_open`). A referral request with no date. The tracker shows it as due as soon as the company has an open role that fits you.
-5. **The first 90 days:** skill gaps, a portfolio project, an outreach list, questions to ask and a week-by-week task list, as in 0.1.
+3. **Stories to tell.** The two or three stories from your profile that fit this company ([below](#stories)).
+4. **Touchpoints.** Dated steps over your profile's search length (3 months if you have not said). Each has a kind, a date window, an action, a reason, and for talk, engage, share and ask, a draft message.
+5. **When a role opens** (`on_open`). A referral request with no date. The tracker shows it as due as soon as the company has an open role that fits you.
+6. **The first 90 days:** skill gaps, a portfolio project, an outreach list, questions to ask and a week-by-week task list, as in 0.1.
 
 ## Touchpoints
 
@@ -37,6 +38,19 @@ Every plan has two tracks. The fast track finds who you already know and asks fo
 
 No study measures informational interviews, or how long a contact takes to become a referral. The 90 days between asks is a design choice.
 
+## Stories
+
+The plan picks stories from the story bank in your profile ([profile.md](profile.md#your-top-stories)). `pickStories()` in `web/stories.js`:
+
+1. Collects the company's text: its name, mission, every signal's value, summary and tags, the open role titles, and the target role and team.
+2. Counts each story's tags that appear there as whole words. A tag also matches its plural.
+3. Keeps up to three stories with at least one match, most matches first, profile order on a tie.
+4. Fills in from the first stories in the profile when fewer than two match, so a plan names two stories whenever you have two. A story that fills in shows "No tag matched".
+
+The plan stores a copy of each picked story under `stories`, with the tags that matched. Each draft note (talk, engage, share, ask and the referral request) cites one story in one sentence, by its title: "One example: Lesson engine, for two county colleges, where weekly users went from 400 to 2,100." The customer and title keep your own words, so write them as they read mid-sentence. The notes take the stories in turn, and the referral request uses the best match. The touchpoint records the title as `story`. Without stories, the notes keep placeholders such as `<your past team>`.
+
+The AI draft gets the picked stories, never the rest of the bank. It returns a `bridges` list: one sentence per story that ties it to the company's work. Its messages cite a story by title. A message that cites none gets its touchpoint's story sentence added, so every note still cites one. The fact check counts the stories as a source, so a story's own number stays in the note.
+
 ## The fact check
 
 Every draft message passes the fact check from verified-job-scout before the page shows it:
@@ -55,9 +69,9 @@ The page shows what the check removed or flagged under each message.
 | Code | `templatePlan()` in `web/strategy.js` | `worker/strategy.js`, called from the page |
 | Needs | Nothing, works offline | The Worker and an Anthropic API key |
 | Uses | The match result, the registry evidence, the profile and the roles history | The same, plus the person's skills note |
-| Sends data | No | Mission roles, own words and weights, the skills note, the profile's skills, strengths and target titles, the target role, the company's open role titles and its public evidence go to Claude. Never the resume text, the rules or the pay floor. |
+| Sends data | No | Mission roles, own words and weights, the skills note, the profile's skills, strengths and target titles, the two or three stories the plan picked, the target role, the company's open role titles and its public evidence go to Claude. Never the resume text, the rules or the pay floor. |
 
-The AI draft returns `LONG_SCHEMA` in `web/strategy.js`: the 0.1 draft plus four messages (talk, engage, share, ask). Each message names one specific detail about the team as a placeholder. The schema has no field for a person's name. The target role, the research list and the dates always come from the browser, so the AI cannot change what the plan cites. The page checks the draft with `isDraft()` and runs the fact check on the messages before it shows them. "Download the plan" saves a Markdown file with a checkbox per step and task.
+The AI draft returns `LONG_SCHEMA` in `web/strategy.js`: the 0.1 draft, four messages (talk, engage, share, ask) and one bridge per story. Each message names one specific detail about the team as a placeholder. The schema has no field for a person's name. The target role, the research list and the dates always come from the browser, so the AI cannot change what the plan cites. The page checks the draft with `isDraft()` and runs the fact check on the messages before it shows them. "Download the plan" saves a Markdown file with a checkbox per step and task.
 
 The template's questions come from signals that matter to the person (weight 2 or 3) and have weak, claimed, stale or missing evidence.
 
