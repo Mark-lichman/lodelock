@@ -78,6 +78,21 @@ test("the roles history route counts by company, function and level", async () =
   assert.deepEqual(await roleHistory(db, { since: "2026-06-01" }), [{ company_id: "acme", function: "engineering", level: "senior", n: 1 }, { company_id: "acme", function: "engineering", level: "staff", n: 1 }]);
   const open = await (await get(db, "roles?open=1&limit=5000")).json();
   assert.equal(open.roles.length, 2);
+  assert.equal(open.next, null, "one page holds them all");
+});
+
+test("the roles route pages with offset, so no open role is cut off", async () => {
+  const db = await seed();
+  const first = await (await get(db, "roles?open=1&limit=1")).json();
+  assert.equal(first.roles.length, 1);
+  assert.equal(first.next, 1);
+  const second = await (await get(db, "roles?open=1&limit=1&offset=1")).json();
+  assert.equal(second.roles.length, 1);
+  assert.notEqual(second.roles[0].id, first.roles[0].id);
+  const third = await (await get(db, `roles?open=1&limit=1&offset=${second.next}`)).json();
+  assert.deepEqual([third.roles.length, third.next], [0, null]);
+  const capped = await (await get(db, "roles?open=1&limit=99999")).json();
+  assert.equal(capped.roles.length, 2, "a limit over the page size is held to it");
 });
 
 test("the posting route reads the board, caches the text for 6 hours, and sends nothing but the role id", async () => {

@@ -252,8 +252,11 @@ export async function listBoards(db) {
   return (await db.prepare("SELECT company_id, ats, board, last_ok FROM boards ORDER BY company_id, ats, board").all()).results;
 }
 
+// The most roles one listRoles call returns. A caller that needs more pages through with offset.
+export const ROLES_PAGE_MAX = 5000;
+
 // Roles, newest first. Each row carries checked_at: when the Worker last read its board's live list.
-export async function listRoles(db, { company, fn, level, open, since, limit = 1000 } = {}) {
+export async function listRoles(db, { company, fn, level, open, since, limit = 1000, offset = 0 } = {}) {
   const where = [];
   const params = [];
   if (company) { where.push("r.company_id = ?"); params.push(company); }
@@ -263,9 +266,10 @@ export async function listRoles(db, { company, fn, level, open, since, limit = 1
   if (since) { where.push("r.last_seen >= ?"); params.push(since); }
   const sql = `SELECT r.*, b.checked_at FROM roles r
     LEFT JOIN boards b ON b.company_id = r.company_id AND substr(r.id, 1, length(b.ats) + length(b.board) + 2) = b.ats || ':' || lower(b.board) || ':'
-    ${where.length ? "WHERE " + where.join(" AND ") : ""} ORDER BY r.first_seen DESC, r.id LIMIT ?`;
-  const cap = Math.max(1, Math.min(5000, limit));
-  return (await db.prepare(sql).bind(...params, cap).all()).results.map((r) => ({ ...r, remote: r.remote === null ? null : r.remote === 1 }));
+    ${where.length ? "WHERE " + where.join(" AND ") : ""} ORDER BY r.first_seen DESC, r.id LIMIT ? OFFSET ?`;
+  const cap = Math.max(1, Math.min(ROLES_PAGE_MAX, limit));
+  const skip = Math.max(0, Math.floor(Number(offset) || 0));
+  return (await db.prepare(sql).bind(...params, cap, skip).all()).results.map((r) => ({ ...r, remote: r.remote === null ? null : r.remote === 1 }));
 }
 
 // Roles seen since a date, counted by company, function and level. The fit page reads it as the hiring history.

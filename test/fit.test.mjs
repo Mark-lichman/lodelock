@@ -39,6 +39,18 @@ test("a role fits on title, place and pay, the same rules as job scout", () => {
   assert.equal(roleFit(role(13, "Staff Engineer", { location: "Remote" }), office).state, "no");
 });
 
+test("a role listed for a whole country, with no city, is open to a remote-OK profile", () => {
+  const p = profile();
+  // Workable lists Faro's roles as "United States" and leaves the remote flag empty.
+  assert.equal(roleFit(role(20, "Staff Engineer", { location: "United States" }), p).state, "fits");
+  assert.equal(roleFit(role(21, "Staff Engineer", { location: "USA" }), p).state, "fits");
+  assert.equal(roleFit(role(22, "Staff Engineer", { location: "Chicago; United States" }), p).state, "fits", "one country-only part is enough");
+  assert.equal(roleFit(role(23, "Staff Engineer", { location: "San Diego, United States" }), p).state, "no", "a city is not the whole country");
+  assert.equal(roleFit(role(24, "Staff Engineer", { location: "United States", remote: false }), p).state, "no", "the board says on site");
+  assert.equal(roleFit(role(25, "Staff Engineer", { location: "United States" }), profile({ remote: "only", locations: [] })).state, "no", "remote only needs the word remote");
+  assert.equal(roleFit(role(26, "Staff Engineer", { location: "United States" }), profile({ remote: "no" })).state, "no");
+});
+
 test("hiring fit counts open roles that fit and similar roles this year", () => {
   const p = profile();
   const open = [role(1, "Senior Software Engineer"), role(2, "Senior Backend Developer"), role(3, "Account Executive", { function: "other", level: "mid" })];

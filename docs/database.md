@@ -27,7 +27,7 @@ Every route is `GET`, needs no key, sends `Access-Control-Allow-Origin: *`, and 
 | `/api/lodelock/v1/companies?depth=&review=&signal=&tag=` | Each company with its signals' status, value, tags and stale date |
 | `/api/lodelock/v1/companies/<id>` | `review`, `depth`, the full `company` record, and `candidates`: evidence waiting for review |
 | `/api/lodelock/v1/companies/<id>/roles?open=1&since=&live=1` | Roles for one company and its 12-month history. `live=1` reads its job boards first. See [fit.md](fit.md#live-roles). |
-| `/api/lodelock/v1/roles?function=&level=&open=1&since=&limit=` | Roles across companies, up to 5,000 |
+| `/api/lodelock/v1/roles?function=&level=&open=1&since=&limit=&offset=` | Roles across companies, newest first, in pages of up to 5,000. `next` is the offset of the following page, or null after the last one |
 | `/api/lodelock/v1/roles/history?since=` | Role counts by company, work and level |
 | `/api/lodelock/v1/boards` | Every job board (`ats`, `board`) with its `company_id` |
 | `/api/lodelock/v1/growth` | Fund raises, contracts and the pace of new roles. See [fit.md](fit.md#likely-to-hire-soon). |

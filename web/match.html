@@ -175,6 +175,18 @@ async function getJson(url) {
   if (!r.ok) throw new Error(r.status);
   return r.json();
 }
+// Every open role, a page at a time. One page holds at most 5,000, and the database holds more.
+const ROLE_PAGES = 40;
+async function allOpenRoles() {
+  const out = [];
+  let offset = 0;
+  for (let i = 0; i < ROLE_PAGES && offset != null; i++) {
+    const page = await getJson(`/api/lodelock/v1/roles?open=1&limit=5000&offset=${offset}`);
+    out.push(...(page.roles ?? []));
+    offset = page.next ?? null;
+  }
+  return out;
+}
 const group = (rows) => rows.reduce((m, r) => m.set(r.company_id, [...(m.get(r.company_id) ?? []), r]), new Map());
 
 async function start() {
@@ -189,10 +201,10 @@ async function start() {
   if (profile) {
     try {
       const [open, hist] = await Promise.all([
-        getJson("/api/lodelock/v1/roles?open=1&limit=5000"),
+        allOpenRoles(),
         getJson(`/api/lodelock/v1/roles/history?since=${yearAgo()}`),
       ]);
-      hiring = { open: group(open.roles ?? []), history: group(hist.history ?? []) };
+      hiring = { open: group(open), history: group(hist.history ?? []) };
     } catch { hiring = null; }
   }
   // The answer from the mission page or the profile. Not asked yet: 3 months, with the full match.
