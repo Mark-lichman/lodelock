@@ -14,22 +14,27 @@ Lodelock stays open source, and nobody's AI calls run on the maintainer's bill u
 |---|---|---|---|
 | Clone and run it | You | Your own Worker | Works today (`.dev.vars`) |
 | Your key in the browser | You | Anthropic only, from your browser | Phases 1 and 2 |
-| Credits on jointlc.org | You, at cost plus 50% | Nowhere: the site's key | Phase 4, later |
+| Search pass on jointlc.org | You, $5 for 90 days | Nowhere: the site's key | Phase 4, later |
 
-Once phase 1 ships, the jointlc.org key serves only paid credits. Members keep every free step.
+Once phase 1 ships, the jointlc.org key serves only search pass holders. Members keep every free step.
 
-## Estimated prices for credits
+The screens for all three ways are in [design/open-access.md](design/open-access.md).
 
-These come from each call's input size and output cap on Claude Opus 5.5 ($4 per million input tokens, $20 per million output tokens). Phase 3 measures the real numbers before any price goes live.
+## The search pass
 
-| Step | Tokens in, out (estimate) | Cost to run | Price at cost + 50% | Price with card fees |
-|---|---|---|---|---|
-| Resume read | 4,000 in, 2,000 out | $0.06 | $0.08 | $0.09 |
-| Plan draft | 6,000 in, 6,000 out | $0.14 | $0.22 | $0.24 |
-| Enrich one company | 12,000 in, 3,000 out | $0.11 | $0.16 | $0.18 |
+One product: **$5 for 90 days**, bought in the community CRM. It covers the AI steps up to a cap of about 3 full searches. No credits and no balances. [design/open-access.md](design/open-access.md#the-search-pass) has the caps and the screens.
 
-- "With card fees" adds the card processor's 2.9% plus $0.30 on a $5 credit pack, which is about 9% of the pack.
-- A typical search uses 1 resume read, 3 plan drafts and 10 enrichments: about $1.57 to run, $2.35 at cost plus 50%, and $2.58 with fees.
+Costs come from each call's input size and output cap on Claude Opus 5.5 ($4 per million input tokens, $20 per million output tokens). Phase 3 measures the real numbers before the pass goes on sale.
+
+| Step | Tokens in, out (estimate) | Cost to run | Cap in a pass |
+|---|---|---|---|
+| Resume read | 4,000 in, 2,000 out | $0.06 | 3 |
+| Plan draft | 6,000 in, 6,000 out | $0.14 | 9 |
+| Enrich one company | 12,000 in, 3,000 out | $0.11 | 30 |
+
+- A typical search uses 1 resume read, 3 plan drafts and 10 enrichments: about $1.57 to run.
+- Stripe keeps about $0.45 of each $5 pass. A typical buyer leaves $2 to $3. A buyer who uses every step costs about $0.20 more than the pass brings in.
+- Why a pass, not credits: one payment and two fields per member, against a ledger, per-call charges and refunds. People also dislike balances that expire.
 - Cloudflare's free plan covers the site itself. If traffic needs the $5 a month Workers plan, that cost goes into the price too.
 
 ## Phases
@@ -45,7 +50,7 @@ These come from each call's input size and output cap on Claude Opus 5.5 ($4 per
 - Move each prompt, schema and response check from `worker/profile.js` and `worker/strategy.js` into `web/`, so the Worker and the browser share one copy.
 - A "Your Anthropic key" box on the profile and plan pages. It keeps the key in this tab only (`sessionStorage`), unless the person ticks "Remember on this device".
 - The browser calls `api.anthropic.com` directly with the `anthropic-dangerous-direct-browser-access` header. The key never reaches a Lodelock server.
-- With no key and no credits, the AI buttons explain the choice: add a key, buy credits, or use the free template.
+- With no key and no pass, the AI buttons explain the choice: add a key, get a search pass, or use the free version.
 - jointlc.org stops serving AI calls on its own key.
 
 ### Phase 2: your key for enrichment
@@ -57,15 +62,18 @@ These come from each call's input size and output cap on Claude Opus 5.5 ($4 per
 ### Phase 3: measure real costs
 
 - Log each paid call's `usage` token counts and model, with no text from the request or the reply.
-- Set the credit prices from the median and the 90th percentile cost of each step.
+- Set the pass caps from the median and the 90th percentile cost of each step, so a full pass stays near $5 of cost.
 
-### Phase 4: credits (later)
+### Phase 4: the search pass (later)
 
-- Card payments through a processor such as Stripe, in $5 packs.
-- Credits belong to the member cookie's account. Each call deducts its measured price.
-- Needs a decision on the processor, refunds and tax before it starts.
+- A GoHighLevel product and payment page, $5 with $10 and $20 supporter options, charged through Stripe.
+- A CRM workflow on a successful payment tags the contact `lodelock-pass` and sets `lodelock_pass_until` to 90 days later.
+- At sign-in, the Worker reads that contact by email through the CRM API and keeps the date in D1. No webhook into the Worker, so no payment code in Lodelock.
+- The Worker counts AI steps per member in D1 and falls back to the free version at the cap or the end date.
+- Needs before it starts: the GoHighLevel plan with API access, the refund rule and sales tax.
+- Wave stays for the books, not for taking payments.
 
 ## Done when
 
-- A person runs every step without the maintainer's key: clone, own key in the browser, or credits.
+- A person runs every step without the maintainer's key: clone, own key in the browser, or a search pass.
 - The jointlc.org key serves only paid calls.
