@@ -11,12 +11,20 @@ import addFormats from "ajv-formats";
 import standaloneCode from "ajv/dist/standalone/index.js";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-export const TARGETS = { company: join(root, "worker", "db", "validate-company.js"), intake: join(root, "worker", "db", "validate-intake.js") };
+export const TARGETS = {
+  company: join(root, "worker", "db", "validate-company.js"),
+  intake: join(root, "worker", "db", "validate-intake.js"),
+  "saved-profile": join(root, "worker", "db", "validate-saved-profile.js"),
+};
+// Schemas another schema points at with $ref. The saved profile reuses the mission and the profile's want and search.
+const REFS = { "saved-profile": ["mission", "profile"] };
+const readSchema = (name) => JSON.parse(readFileSync(join(root, "schema", `${name}.schema.json`), "utf8"));
 
 export function buildValidator(name = "company") {
   const ajv = new Ajv2020({ allErrors: true, strict: true, code: { source: true, esm: true } });
   addFormats(ajv);
-  const validate = ajv.compile(JSON.parse(readFileSync(join(root, "schema", `${name}.schema.json`), "utf8")));
+  for (const ref of REFS[name] ?? []) ajv.addSchema(readSchema(ref));
+  const validate = ajv.compile(readSchema(name));
   // Ajv's ESM output still calls require() for its helpers. Turn each one into an import,
   // so the file loads in Node and bundles in the Worker.
   let code = standaloneCode(ajv, validate);

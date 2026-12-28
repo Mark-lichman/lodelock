@@ -21,9 +21,20 @@ Lodelock takes no payment, stores no card data and sends no email. The CRM does 
 | `POST /api/lodelock/account/verify` | `{ token }`: uses the link and sets the cookie |
 | `POST /api/lodelock/account/refresh` | "Check again": reads the CRM now |
 | `POST /api/lodelock/account/signout` | Clears the cookie |
+| `GET /api/lodelock/account/profile` | `{ saved }`: the saved profile, or null |
+| `POST /api/lodelock/account/profile` | `{ saved }`: keeps one saved profile per account, checked against `schema/saved-profile.schema.json` |
+| `POST /api/lodelock/account/profile/delete` | Deletes the saved profile at once |
 | `POST /api/lodelock/enrich` | `{ company }`: enrichment on the site key, for a pass holder only |
 
 `POST /api/lodelock/profile` and `/strategy` serve pass holders when `SITE_KEY_AI` is `off`. They answer 403 with `code` `own_key`, `no_pass`, `pass_ended` or `cap`, and the pages fall back to the free version.
+
+## The saved profile
+
+A signed-in member can turn on "Save my profile to my account" on `account.html`. It is off by default. The browser then sends the mission, what the person wants (titles, levels, places, pay floor) and how long they can search, a few seconds after each change. It never sends the resume text, summary, skills, experience, stories or narratives, and the Worker refuses a copy that holds any of them. The table is `saved_profiles` (migration `0010`), one row per account, deleted with the account.
+
+After a sign-in link on a device with no mission yet, `account.html` loads the saved copy by itself. On a device that has one, a button loads it, and the resume and stories there stay.
+
+Every page but `account.html` shows a pill in its header: "Sign in", or "Signed in" with the pass days left. A site with no accounts shows nothing.
 
 ## Settings
 

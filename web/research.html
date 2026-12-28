@@ -39,7 +39,7 @@
 </head>
 <body>
 <main>
-  <header><a class="brand" href="./">Lodelock</a><a class="small" href="match.html">All companies</a></header>
+  <header><a class="brand" href="./">Lodelock</a><span class="small"><span id="acctPill"></span><a href="match.html">All companies</a></span></header>
   <h1>The research behind Lodelock</h1>
   <p class="muted">Each choice below names the study or data behind it. Where no study exists, the page says the choice is ours. Most findings come from each paper's abstract or summary, not a full read. Found a better source? Open an issue at <a href="https://github.com/Mark-lichman/lodelock">github.com/Mark-lichman/lodelock</a>.</p>
   <nav class="toc small"><a href="#search">How long to search</a><a href="#soon">Likely to hire soon</a><a href="#governance">Governance</a></nav>
@@ -82,5 +82,6 @@
     <p class="small">Every company claim cites its own public source on the company page. See <a href="https://github.com/Mark-lichman/lodelock/blob/main/docs/evidence.md">how evidence is graded</a>.</p>
   </section>
 </main>
+<script type="module">import { pill } from "./account-sync.js"; pill(document.getElementById("acctPill"));</script>
 </body>
 </html>

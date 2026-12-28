@@ -9,6 +9,8 @@
 // contact's date, and the sign-in link goes to the console.
 import { PASS_CAPS, PASS_DAYS, STEP_NAMES } from "../web/costs.js";
 import { passUsed, accountUsage } from "./db/store.js";
+import validateSaved from "./db/validate-saved-profile.js";
+import { SAVED_MAX_BYTES } from "../web/saved.js";
 
 const COOKIE = "lodelock_account";
 const YEAR = 365 * 24 * 3600;
@@ -137,9 +139,36 @@ function sameOrigin(req, url) {
   try { return new URL(req.headers.get("Origin") || "").host === url.host; } catch { return false; }
 }
 
-async function readJson(req) {
-  if (Number(req.headers.get("Content-Length") || 0) > 4000) return null;
-  try { return await req.json(); } catch { return null; }
+async function readJson(req, max = 4000) {
+  if (Number(req.headers.get("Content-Length") || 0) > max) return null;
+  let text;
+  try { text = await req.text(); } catch { return null; }
+  if (new TextEncoder().encode(text).length > max) return null;
+  try { return JSON.parse(text); } catch { return null; }
+}
+
+// --- The saved profile (docs/plan-launch-jointlc.md, phase 1) ---
+
+async function getSaved(env, account) {
+  const row = await env.DB.prepare("SELECT body FROM saved_profiles WHERE account_id = ?").bind(account.id).first();
+  if (!row) return null;
+  try { return JSON.parse(row.body); } catch { return null; }
+}
+
+// POST /account/profile {saved}: checks the copy against schema/saved-profile.schema.json, then keeps one per account.
+async function putSaved(req, env, account) {
+  const b = await readJson(req, SAVED_MAX_BYTES + 200);
+  if (!b) return json({ error: `The saved profile is at most ${SAVED_MAX_BYTES / 1000} KB.` }, 413);
+  const saved = b.saved;
+  if (!validateSaved(saved)) {
+    const e = validateSaved.errors?.[0];
+    return json({ error: `This is not a saved profile: ${e?.instancePath || "the top"} ${e?.message ?? "is wrong"}.` }, 400);
+  }
+  const at = new Date().toISOString();
+  const body = JSON.stringify({ ...saved, saved_at: at });
+  await env.DB.prepare("INSERT INTO saved_profiles (account_id, body, saved_at) VALUES (?, ?, ?) ON CONFLICT(account_id) DO UPDATE SET body = excluded.body, saved_at = excluded.saved_at")
+    .bind(account.id, body, at).run();
+  return json({ ok: true, saved_at: at });
 }
 
 // POST /account/signin {email}: makes a one-time link and hands it to the CRM, which emails it.
@@ -214,6 +243,11 @@ export async function handleAccount(req, env, deps = { fetch: (u, o) => fetch(u,
     const account = await accountOf(req, env);
     return json(account ? await show(env, account) : { signed_in: false });
   }
+  if (req.method === "GET" && sub === "/profile") {
+    const account = await accountOf(req, env);
+    if (!account) return json({ error: "Sign in first." }, 401);
+    return json({ saved: await getSaved(env, account) });
+  }
   if (req.method !== "POST") return json({ error: "Use POST." }, 405);
   if (!sameOrigin(req, url)) return json({ error: "Not allowed." }, 403);
   const ip = req.headers.get("CF-Connecting-IP") || "local";
@@ -221,6 +255,13 @@ export async function handleAccount(req, env, deps = { fetch: (u, o) => fetch(u,
   if (sub === "/signin") return signin(req, env, url, deps);
   if (sub === "/verify") return verify(req, env, url, deps);
   if (sub === "/signout") return json({ ok: true }, 200, { "Set-Cookie": setCookie(url, "", 0) });
+  if (sub === "/profile" || sub === "/profile/delete") {
+    const account = await accountOf(req, env);
+    if (!account) return json({ error: "Sign in first." }, 401);
+    if (sub === "/profile") return putSaved(req, env, account);
+    await env.DB.prepare("DELETE FROM saved_profiles WHERE account_id = ?").bind(account.id).run();
+    return json({ ok: true, deleted: true });
+  }
   if (sub === "/refresh") {
     const account = await accountOf(req, env);
     if (!account) return json({ error: "Sign in first." }, 401);

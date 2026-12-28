@@ -48,7 +48,7 @@
 </head>
 <body>
 <main>
-  <header><a class="brand" href="./">Lodelock</a><span class="small"><a href="research.html">Research</a> · <a href="match.html">Back to the companies</a></span></header>
+  <header><a class="brand" href="./">Lodelock</a><span class="small"><span id="acctPill"></span><a href="research.html">Research</a> · <a href="match.html">Back to the companies</a></span></header>
 
   <section id="missing" hidden>
     <h1>Nothing to plan yet</h1>
@@ -342,5 +342,6 @@ $("download").onclick = () => {
 
 start();
 </script>
+<script type="module">import { pill } from "./account-sync.js"; pill(document.getElementById("acctPill"));</script>
 </body>
 </html>

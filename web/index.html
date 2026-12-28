@@ -51,7 +51,7 @@
 </head>
 <body>
 <main>
-  <header><span class="brand">Lodelock</span><span class="step" id="step" aria-live="polite"></span></header>
+  <header><span class="brand">Lodelock</span><span><span class="small" id="acctPill" data-sep="0"></span> <span class="step" id="step" aria-live="polite"></span></span></header>
 
   <!-- intro -->
   <section id="intro" hidden>
@@ -143,6 +143,7 @@
 <script type="module">
 import { QUESTIONS, readSitMap, toggle, isAnswered, buildMission, describe, DEMO_SIT } from "./mission.js";
 import { TIME_QUESTION, SEARCH_KEY, SEARCH_MONTHS, searchMonths, timeLabel } from "./profile.js";
+import { schedulePush } from "./account-sync.js";
 
 const $ = (id) => document.getElementById(id);
 const DRAFT = "lodelock_draft";
@@ -235,7 +236,7 @@ function setMonths(months) {
   D.months = months; save();
   safeSet(SEARCH_KEY, JSON.stringify({ months }));
   const p = savedProfile();
-  if (p) { p.search = { ...p.search, months }; safeSet("lodelock_profile", JSON.stringify(p)); }
+  if (p) { p.search = { ...p.search, months }; safeSet("lodelock_profile", JSON.stringify(p)); schedulePush(); }
 }
 function renderTime() {
   if (!SEARCH_MONTHS.includes(D.months)) D.months = searchMonths(savedProfile(), parse(safeGet(SEARCH_KEY)));
@@ -290,6 +291,7 @@ function currentMission() {
 function renderReview() {
   const m = currentMission();
   safeSet(SAVED, JSON.stringify(m));
+  schedulePush();
   const work = $("reviewWork");
   if (m.roles.length) {
     work.innerHTML = (m.persona ? `<p class="muted">${esc(m.persona)}</p>` : "") +
@@ -325,5 +327,6 @@ if (done && D.from) renderReview();
 else if (D.from && Object.keys(D.answers).length) renderAsk();
 else renderIntro();
 </script>
+<script type="module">import { pill } from "./account-sync.js"; pill(document.getElementById("acctPill"));</script>
 </body>
 </html>
