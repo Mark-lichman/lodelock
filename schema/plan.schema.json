@@ -93,6 +93,10 @@
             "type": "string"
           },
           "description": "Database role ids behind the why."
+        },
+        "picked_id": {
+          "type": "string",
+          "description": "The role the person picked on the match page. The plan aims at it, and the manager search reads its posting."
         }
       }
     },

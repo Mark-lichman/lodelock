@@ -100,3 +100,38 @@ test("the profile check takes the size of the top title's company, a whole numbe
   p.experience.top_title_size = 0.5;
   assert.deepEqual(checkProfile(p).map((e) => e.path), ["experience.top_title_size"]);
 });
+
+// Phase 0 of docs/plan-launch-jointlc.md: a plan made from one role aims at that role.
+test("a picked role sets the target and leads the narrative pick, and a closed or unknown role is ignored", () => {
+  const roles = [
+    { id: "p1", title: "Payments Engineering Manager", function: "engineering", closed_at: null },
+    ...ROLES,
+  ];
+  const plan = longPlan({ mission, company: duolingo, profile: profile(), roles, roleId: "p1", today: TODAY });
+  assert.equal(plan.target.picked_id, "p1");
+  assert.equal(plan.target.role, "Payments Engineering Manager");
+  assert.equal(plan.target.role_ids[0], "p1");
+  assert.match(plan.target.why, /^You picked this role on the match page\./);
+  assert.equal(plan.narrative.label, "Payments platform lead");
+  assert.deepEqual(plan.narrative.matched, ["payments"]);
+  assert.ok(validPlan(plan), JSON.stringify(validPlan.errors));
+  // The posting text counts as the role's own words.
+  const plain = [{ id: "x1", title: "Staff Engineer", function: "engineering", closed_at: null }, ...ROLES];
+  const t = { picked_id: "x1" };
+  assert.equal(pickNarrative(NARRATIVES, { company: duolingo, roles: plain, target: t, posting: "You will own our payments stack." }).label, "Payments platform lead");
+  for (const roleId of ["gone", "closed"]) {
+    const rs = [{ id: "closed", title: "Payments Lead", function: "engineering", closed_at: "2026-12-01" }, ...ROLES];
+    const p = longPlan({ mission, company: duolingo, profile: profile(), roles: rs, roleId, today: TODAY });
+    assert.equal(p.target.picked_id, undefined, roleId);
+    assert.equal(p.narrative.label, "Learning product leader", roleId);
+  }
+});
+
+test("the match page links each role to a plan for it, and the plan page reads only that role's posting", () => {
+  const match = readFileSync(new URL("../web/match.html", import.meta.url), "utf8");
+  assert.match(match, /plan\.html\?company=\$\{encodeURIComponent\(m\.id\)\}&role=\$\{encodeURIComponent\(r\.id\)\}">Plan for this role</);
+  const page = readFileSync(new URL("../web/plan.html", import.meta.url), "utf8");
+  assert.match(page, /const roleId = params\.get\("role"\)/);
+  assert.match(page, /const pool = picked \? \[picked\] :/);
+  assert.match(page, /longPlan\(\{[^}]*roleId/);
+});

@@ -34,7 +34,20 @@ export function teamOf(title) {
 
 // The role to reach at one company, from its roles and the person's profile. It cites the roles history.
 // roles: the company's roles (open and closed). history: [{ function, level, n }] for the last 12 months.
-export function targetRole(company, roles, history, profile) {
+// pickedId: the role the person chose on the match page. When it is open, the plan aims at that role and its posting.
+export function targetRole(company, roles, history, profile, pickedId = null) {
+  const base = guessTarget(company, roles, history, profile);
+  const picked = pickedId ? (roles ?? []).find((r) => r.id === pickedId && !r.closed_at && r.title) : null;
+  if (!picked) return base;
+  return {
+    role: clip(picked.title, 100), team: clip(teamOf(picked.title) ?? base.team, 100),
+    why: clip(`You picked this role on the match page. ${base.why}`, 300),
+    role_ids: [picked.id, ...(base.role_ids ?? []).filter((id) => id !== picked.id)].slice(0, 10),
+    picked_id: picked.id,
+  };
+}
+
+function guessTarget(company, roles, history, profile) {
   const fns = profile?.want?.functions?.length ? profile.want.functions : ["other"];
   const open = (roles ?? []).filter((r) => !r.closed_at);
   const rated = open.map((r) => ({ ...r, fit: profile ? roleFit(r, profile) : { state: "near" } }));
@@ -245,10 +258,11 @@ export function checkPlan(plan, sources) {
 
 // The whole long plan. roles and history come from the database API, or are empty when it is offline.
 // search: the saved answer to "How long can you wait?", used when there is no profile.
-export function longPlan({ mission, company, profile = null, search = null, roles = [], history = [], skills = "", today = new Date() }) {
+// roleId: the role picked on the match page, or null.
+export function longPlan({ mission, company, profile = null, search = null, roles = [], history = [], skills = "", roleId = null, today = new Date() }) {
   const base = templatePlan({ mission, company, skills, today });
   const months = searchMonths(profile, search) ?? DEFAULT_MONTHS;
-  const target = targetRole(company, roles, history, profile);
+  const target = targetRole(company, roles, history, profile, roleId);
   const start = addDays(today, 1);
   const stories = pickStories(profile?.stories, { company, roles, target });
   const narrative = pickNarrative(profile?.narratives, { company, roles, target });

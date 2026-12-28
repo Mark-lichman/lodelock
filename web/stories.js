@@ -128,12 +128,20 @@ export function checkNarratives(list) {
 }
 
 // The narrative for one company: most matched tags first, profile order on a tie. With no match, the first one.
+// When the person picked a role (ctx.target.picked_id), tags that match that role's title come first, and the
+// company's other roles only break a tie. ctx.posting, when given, is that role's posting text.
 export function pickNarrative(narratives, ctx) {
   const list = (Array.isArray(narratives) ? narratives : []).filter((n) => n && typeof n.label === "string" && n.label.trim());
   if (!list.length) return null;
-  const text = companyText(ctx ?? {});
-  const best = list.map((n, i) => ({ n, i, matched: (n.tags ?? []).filter((t) => tagHit(t, text)) }))
-    .sort((a, b) => b.matched.length - a.matched.length || a.i - b.i)[0];
+  const c = ctx ?? {};
+  const text = companyText(c);
+  const picked = c.target?.picked_id ? (c.roles ?? []).find((r) => r.id === c.target.picked_id) : null;
+  const roleText = picked ? norm([picked.title, picked.function, c.posting].filter(Boolean).join(" ")) : "";
+  const best = list.map((n, i) => {
+    const onRole = roleText ? (n.tags ?? []).filter((t) => tagHit(t, roleText)) : [];
+    const onCompany = (n.tags ?? []).filter((t) => tagHit(t, text));
+    return { n, i, onRole, onCompany, matched: onRole.length ? onRole : onCompany };
+  }).sort((a, b) => b.onRole.length - a.onRole.length || b.onCompany.length - a.onCompany.length || a.i - b.i)[0];
   return {
     label: clip(best.n.label, 60), pitch: clip(best.n.pitch, 200),
     ...(clip(best.n.resume_version, 60) ? { resume_version: clip(best.n.resume_version, 60) } : {}),

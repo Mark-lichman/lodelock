@@ -79,7 +79,7 @@
       <p class="err" id="aiErr" hidden></p>
     </div>
 
-    <div class="card"><h2>Target role</h2><p class="big" id="targetRole"></p><p id="targetWhy"></p><p class="small">The plan names a role, never a person. Use the research list to find who holds it.</p></div>
+    <div class="card"><h2>Target role</h2><p class="big" id="targetRole"></p><p id="targetWhy"></p><p class="small" id="roleNote" hidden></p><p class="small">The plan names a role, never a person. Use the research list to find who holds it.</p></div>
     <div class="card" id="leadCard" data-tactic="narrative" hidden><h2>Lead with</h2><p id="leadText"></p><p class="small" id="leadNote"></p></div>
     <div class="card" id="artCard" data-tactic="artifact" hidden><h2 id="artTitle"></h2><p class="small">A short plan has no time for a project. Send this one-page idea, or a 2 minute video that walks through it, in the share step.</p><ol id="artOutline"></ol></div>
     <div class="card" data-tactic="story"><h2>Stories to tell</h2><p class="small">The stories from your profile whose tags match this company. Each draft note below cites one.</p><ul id="stories"></ul><p class="small" id="storiesNote"></p></div>
@@ -111,6 +111,7 @@ import { runWithKey } from "./anthropic.js";
 import { aiRoute, keyBar, siteSaysNo, afterKeyError, passProblem } from "./ai-choice.js";
 import { longPlan, applyAi, fullMarkdown, sourceText, factCheck, PLAN2_FORMAT, KIND_LABELS } from "./attention.js";
 import { reportsTo, managerStep, managerFallback, ageText } from "./timing.js";
+import { pickNarrative } from "./stories.js";
 import { measure, SINCE_KEY, MIN_NEW } from "./measure.js";
 
 const $ = (id) => document.getElementById(id);
@@ -120,7 +121,10 @@ const set = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
 const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
 const list = (node, items) => { node.replaceChildren(...items.map((t) => el("li", t))); };
 
-const id = new URLSearchParams(location.search).get("company") || "";
+const params = new URLSearchParams(location.search);
+const id = params.get("company") || "";
+// The role the person picked on the match page. The plan aims at it, and the manager search reads its posting.
+const roleId = params.get("role") || null;
 const mission = parse(get("lodelock_mission"));
 const profileRaw = parse(get("lodelock_profile"));
 const profile = profileRaw?.format === "lodelock-profile/1" && profileRaw.want ? profileRaw : null;
@@ -139,6 +143,11 @@ function render() {
   $("skills").value = plan.skills || "";
   $("targetRole").textContent = plan.target.role;
   $("targetWhy").textContent = plan.target.why;
+  // A saved plan for another role keeps its tracker steps. The note says how to aim it at the picked role.
+  const pickedRole = roleId ? roles.find((r) => r.id === roleId) : null;
+  const other = pickedRole && plan.target.picked_id !== roleId;
+  $("roleNote").hidden = !other;
+  if (other) $("roleNote").textContent = `You picked ${pickedRole.title}, but this saved plan aims elsewhere. Press "Use the template" to aim it at ${pickedRole.title}.`;
   $("research").replaceChildren(...plan.research.map((r) => {
     const li = el("li"); const a = el("a", r.label); a.href = r.url; a.target = "_blank"; a.rel = "noopener"; li.append(a); return li;
   }));
@@ -215,13 +224,17 @@ $("mgrFind").onclick = async () => {
   const btn = $("mgrFind");
   const open = roles.filter((r) => !r.closed_at);
   const ids = plan.target.role_ids ?? [];
-  const pool = [...open.filter((r) => ids.includes(r.id)), ...open.filter((r) => !ids.includes(r.id))].slice(0, 3);
+  // With a picked role, read only its posting: another role's "reports to" line names the wrong manager.
+  const picked = open.find((r) => r.id === plan.target.picked_id);
+  const pool = picked ? [picked] : [...open.filter((r) => ids.includes(r.id)), ...open.filter((r) => !ids.includes(r.id))].slice(0, 3);
   if (!pool.length) { $("mgrMsg").textContent = "No open role to read. The search below uses the target role."; plan.manager = managerFallback(plan.company.name, plan.target); render(); return; }
   btn.disabled = true; $("mgrMsg").textContent = "Reading the postings from the job board. Only the role id is sent.";
   try {
     for (const r of pool) {
       let text = "";
       try { const res = await fetch(`/api/lodelock/v1/roles/${encodeURIComponent(r.id)}/posting`); if (res.ok) text = (await res.json()).text ?? ""; } catch {}
+      // The picked role's posting also sharpens the narrative pick.
+      if (r === picked && text) plan.narrative = pickNarrative(profile?.narratives, { company, roles, target: plan.target, posting: text }) ?? plan.narrative;
       const title = reportsTo(text);
       if (!title) continue;
       const step = managerStep({ company: plan.company.name, role: r, title, story: plan.stories?.[0] ?? null });
@@ -237,7 +250,7 @@ $("mgrFind").onclick = async () => {
   } finally { btn.disabled = false; }
 };
 
-const fresh = () => longPlan({ mission, company, profile, search, roles, history, skills: $("skills").value });
+const fresh = () => longPlan({ mission, company, profile, search, roles, history, roleId, skills: $("skills").value });
 
 async function start() {
   if (!mission || !mission.weights) return missing("The plan needs your mission first.");
@@ -252,15 +265,18 @@ async function start() {
     if (r.ok) { const data = await r.json(); roles = data.roles ?? []; history = data.history ?? []; }
   } catch {}
   const saved = plans[id];
-  plan = saved?.format === PLAN2_FORMAT && isDraft(saved.draft) && saved.touchpoints ? saved : fresh();
+  const usable = saved?.format === PLAN2_FORMAT && isDraft(saved.draft) && saved.touchpoints;
+  // A saved plan for another role that has no tracker work yet is remade for the picked role.
+  const remake = usable && roleId && saved.target?.picked_id !== roleId && !started(saved);
+  plan = usable && !remake ? saved : fresh();
   render();
   $("title").focus({ preventScroll: true });
 }
 
 $("skills").oninput = (e) => { plan.skills = e.target.value; save(); };
+function started(p) { return !!(p.touchpoints?.some((t) => t.state !== "todo") || p.applied?.length || p.notes); }
 $("reset").onclick = () => {
-  const started = plan.touchpoints?.some((t) => t.state !== "todo") || plan.applied?.length || plan.notes;
-  if (started && !confirm("This makes a new plan and clears the steps you marked in the tracker. Your notes and applications stay. Go on?")) return;
+  if (started(plan) && !confirm("This makes a new plan and clears the steps you marked in the tracker. Your notes and applications stay. Go on?")) return;
   plan = { ...fresh(), ...(plan.notes ? { notes: plan.notes } : {}), ...(plan.applied ? { applied: plan.applied } : {}), ...(plan.referrals ? { referrals: plan.referrals } : {}), ...(plan.manager ? { manager: plan.manager } : {}) };
   $("aiErr").hidden = true; render();
 };
