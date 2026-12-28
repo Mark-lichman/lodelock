@@ -174,7 +174,17 @@ The match page adds a note under a fitting role in two cases:
 - **A big step up.** The role is two levels above every recent title in your profile, or it is your first director, head-of or VP title. One level up is a normal move, and staff and lead count as one level.
 - **A senior role at a well-funded company.** The role is director, head-of or VP, and the company raised at least $50M in the last 12 months (SEC Form D, from the growth data). Such companies often hire people who held the title at a similar size.
 
-The note suggests asking about the scope first, or leading with a role one level down. It never changes a score or hides a role. The code is `stageNote()` in `web/followup.js`. Lodelock does not know the size of your past companies, so the second note asks you to judge it.
+**The size of your past company.** A title reads lower at a larger company. A chief product officer at 12 people often did the work of a lead or staff product manager. In the profile, enter about how many people worked where you held your top title:
+
+| People | Your top title counts as |
+|---|---|
+| Under 20 | two levels down: a chief or VP title counts as lead or staff |
+| 20 to 199 | one level down: a chief or VP title counts as director |
+| 200 or more, or blank | the title as it reads |
+
+The note then names the size: "This director or head of role is above the level your top title reads as (lead or manager), because you held it at a company of 12 people."
+
+The note suggests asking about the scope first, or leading with a role one level down. It never changes a score or hides a role. The code is `stageNote()` in `web/followup.js`.
 
 ## Keyword check
 

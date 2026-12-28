@@ -87,10 +87,32 @@ const RANK = { junior: 0, mid: 1, senior: 2, staff: 3, lead: 3, director: 4, exe
 const rank = (l) => RANK[l] ?? 1;
 
 // The highest level among the person's recent titles, or null with no titles.
-export function pastTop(profile) {
+export function titleTop(profile) {
   const titles = profile?.experience?.recent_titles ?? [];
   if (!titles.length) return null;
   return titles.map(classifyLevel).sort((a, b) => rank(b) - rank(a))[0];
+}
+
+// A title held at a small company reads lower at a larger one. A chief product officer at 12 people
+// often did the work of a lead or a staff product manager. Below SMALL_TEAM the title counts two levels down,
+// below MID_TEAM one level down. With no size, the title counts as it reads.
+export const SMALL_TEAM = 20;
+export const MID_TEAM = 200;
+const BY_RANK = ["junior", "mid", "senior", "lead", "director", "exec"];
+export function sizeSteps(size) {
+  if (!Number.isInteger(size) || size < 1) return 0;
+  return size < SMALL_TEAM ? 2 : size < MID_TEAM ? 1 : 0;
+}
+
+// The level the person's top title counts as, after the size of the company where they held it.
+export function pastTop(profile) {
+  const top = titleTop(profile);
+  if (top === null) return null;
+  const steps = sizeSteps(profile?.experience?.top_title_size);
+  if (!steps) return top;
+  const r = Math.max(0, rank(top) - steps);
+  // Staff and lead share a rank. A stepped-down title keeps the track it came from where it can.
+  return r === 3 && top === "staff" ? "staff" : BY_RANK[r];
 }
 
 // The largest raise in the company's growth events (SEC Form D, last 12 months), or null.
@@ -114,7 +136,10 @@ export function stageNote(role, profile, events = []) {
   const big = rank(level) >= rank("director") && raise && raise.amount >= BIG_RAISE;
   if (!above && !big) return null;
   const parts = [];
-  if (above) parts.push(`This ${LEVEL_WORDS[level]} role is above your recent titles (${LEVEL_WORDS[top]}).`);
+  const size = profile?.experience?.top_title_size;
+  if (above) parts.push(sizeSteps(size)
+    ? `This ${LEVEL_WORDS[level]} role is above the level your top title reads as (${LEVEL_WORDS[top]}), because you held it at a company of ${size} people.`
+    : `This ${LEVEL_WORDS[level]} role is above your recent titles (${LEVEL_WORDS[top]}).`);
   if (big) parts.push(`The company raised ${money(raise.amount)} on ${raise.date}. A company that size often hires someone who held the title at a similar size.`);
   parts.push(above ? "Ask about the scope before you apply, or lead with a role one level down." : "If you held the title at a smaller company, ask about the scope first, or lead with a role one level down.");
   return { level, past: top, ...(raise && big ? { raised: raise.amount, raised_on: raise.date } : {}), above, big: !!big, text: clip(parts.join(" "), 400) };

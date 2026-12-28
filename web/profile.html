@@ -98,6 +98,8 @@
     </div>
     <label for="recent">Recent titles <span class="hint">one per line, newest first, at most 5</span></label>
     <textarea id="recent"></textarea>
+    <label for="topSize">People at the company where you held your top title <span class="hint">optional, a rough count. A title at a small company reads lower at a large one.</span></label>
+    <input type="number" id="topSize" min="1" max="1000000" step="1">
     <label for="summary">Who you are <span class="hint">two or three plain sentences</span></label>
     <textarea id="summary" maxlength="1500"></textarea>
   </section>
@@ -267,6 +269,7 @@ function draw() {
   $("years").value = profile.experience.years;
   $("expDomains").value = (profile.experience.domains ?? []).join(", ");
   $("recent").value = profile.experience.recent_titles.join("\n");
+  $("topSize").value = profile.experience.top_title_size ?? "";
   $("summary").value = profile.summary;
   checks("months", SEARCH_MONTHS.map(String), [String(profile.search.months)], "radio");
   $("start").value = profile.search.start;
@@ -299,11 +302,12 @@ function collect() {
   const locations = commas("locations", 10); if (locations.length) want.locations = locations;
   const pay = Number.parseInt($("pay").value, 10); if (pay > 0) want.pay_floor = pay;
   const expDomains = commas("expDomains", 10);
+  const topSize = Math.min(1_000_000, Math.max(0, Math.round(Number($("topSize").value)) || 0));
   const p = {
     format: profile.format, created: new Date().toISOString().slice(0, 10), read_by: profile.read_by,
     summary: $("summary").value.trim().slice(0, 1500),
     skills: profile.skills.filter((s) => s.name.trim()).map((s) => ({ ...s, name: s.name.trim() })),
-    experience: { years: Math.max(0, Math.min(60, Number($("years").value) || 0)), recent_titles: lines("recent", 5), ...(expDomains.length ? { domains: expDomains } : {}) },
+    experience: { years: Math.max(0, Math.min(60, Number($("years").value) || 0)), recent_titles: lines("recent", 5), ...(expDomains.length ? { domains: expDomains } : {}), ...(topSize ? { top_title_size: topSize } : {}) },
     search: { months: Number(picked("months")[0] ?? 3), start: $("start").value || new Date().toISOString().slice(0, 10) },
     want, rules: lines("rules", 15), strengths: lines("strengths", 5),
   };

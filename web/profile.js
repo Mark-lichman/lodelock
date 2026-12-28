@@ -226,7 +226,8 @@ export function checkProfile(p) {
     if (!(typeof e.years === "number" && e.years >= 0 && e.years <= 60)) bad("experience.years", "Years of work must be 0 to 60.");
     if (!isStrList(e.recent_titles, 5, 100)) bad("experience.recent_titles", "Recent titles: at most 5, each at most 100 characters.");
     if (e.domains !== undefined && !isStrList(e.domains, 10, 60)) bad("experience.domains", "Domains: at most 10.");
-    for (const k of Object.keys(e)) if (!["years", "recent_titles", "domains"].includes(k)) bad(`experience.${k}`, `"${k}" is not an experience field.`);
+    if (e.top_title_size !== undefined && !(Number.isInteger(e.top_title_size) && e.top_title_size >= 1 && e.top_title_size <= 1_000_000)) bad("experience.top_title_size", "People at the company of your top title: a whole number from 1 to 1,000,000.");
+    for (const k of Object.keys(e)) if (!["years", "recent_titles", "domains", "top_title_size"].includes(k)) bad(`experience.${k}`, `"${k}" is not an experience field.`);
   }
   const s = p.search;
   if (!s || !SEARCH_MONTHS.includes(s.months)) bad("search.months", "Search length is 1, 3, 6 or 12 months.");

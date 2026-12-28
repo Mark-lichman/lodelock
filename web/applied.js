@@ -39,6 +39,24 @@ const csvLine = (line) => {
   return [...out, cur];
 };
 
+// The tactics an applied.txt line records, as bracket tags in any column after the title:
+// "[asked: 2026-12-28] [manager: 2026-12-29] [story: Verification launch] [resume: AI v2] [work: one_page] [posted: 3]".
+// A later line for the same role adds "[followed: 2027-01-05]" or "[replied: 2027-01-06]". See docs/tracker.md#tactic-tags.
+const DAY_TAGS = { asked: "referral_asked_at", manager: "manager_contacted_at", followed: "followed_up_at", replied: "first_reply_at", manager_followed: "manager_followed_up_at", manager_replied: "manager_replied_at" };
+const TEXT_TAGS = { story: ["story_used", 100], resume: ["resume_version", 60] };
+export const ARTIFACT_TAGS = ["one_page", "video", "project"];
+export function scoutTactics(text) {
+  const out = {};
+  for (const [, key, raw] of String(text ?? "").matchAll(/\[([a-z_]+):\s*([^\]]*)\]/gi)) {
+    const k = key.toLowerCase(), v = raw.trim();
+    if (DAY_TAGS[k] && /^\d{4}-\d{2}-\d{2}$/.test(v) && !Number.isNaN(Date.parse(v))) out[DAY_TAGS[k]] = v;
+    else if (TEXT_TAGS[k] && v) out[TEXT_TAGS[k][0]] = v.slice(0, TEXT_TAGS[k][1]);
+    else if (k === "work" && ARTIFACT_TAGS.includes(v)) out.artifact = v;
+    else if (k === "posted" && /^\d{1,3}$/.test(v)) out.days_posted = Number(v);
+  }
+  return out;
+}
+
 // Rows { date, company, title, url, status } from either job scout file. Lines that are not rows are skipped.
 export function readScoutApplied(text) {
   const lines = String(text).split(/\r?\n/).map((l) => l.trim()).filter((l) => l && !l.startsWith("#"));
@@ -53,7 +71,7 @@ export function readScoutApplied(text) {
     const channel = csv ? (CHANNELS.includes(c) ? c : "unknown") : scoutChannel(b ?? "", a ?? "");
     rows.push({ date: date.slice(0, 10), company: company.slice(0, 200), title: title.slice(0, 200),
       url: csv && /^https?:\/\//i.test(a ?? "") ? a.slice(0, 2000) : "", status: scoutStatus(status),
-      channel, interviewed: reachedInterview(status ?? "") });
+      channel, interviewed: reachedInterview(status ?? ""), ...scoutTactics(f.slice(3).join(" | ")) });
   }
   return rows;
 }
