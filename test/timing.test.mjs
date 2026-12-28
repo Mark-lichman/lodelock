@@ -79,6 +79,7 @@ test("the manager's title comes from the posting's reports-to line, never a pers
     ["The consultant will report to the Manager, Professional Services", "Manager, Professional Services"],
     ["This role reports to the Senior Manager, Professional Services, who also leads the project managers.", "Senior Manager, Professional Services"],
     ["This role reports to the Chief Product Officer and base compensation for this role may land between $200,000-$250,000", "Chief Product Officer"],
+    ["Reporting to the VP, Care Innovation, the Principal Product Manager, Network & Care Quality will shape how we deliver care.", "VP, Care Innovation"],
   ];
   for (const [text, want] of cases) assert.equal(reportsTo(text), want, text);
 });

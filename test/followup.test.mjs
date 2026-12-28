@@ -105,3 +105,21 @@ test("the stage check notes a big step up, and a senior role at a company with a
   // No titles: no step-up note.
   assert.equal(stageNote({ title: "VP Product", level: "exec" }, profile([])), null);
 });
+
+test("a top title held at a small company counts one or two levels down", () => {
+  const cpo = (size) => ({ experience: { years: 20, recent_titles: ["Chief Product Officer", "Head of Product"], ...(size ? { top_title_size: size } : {}) } });
+  assert.equal(pastTop(cpo()), "exec");
+  assert.equal(pastTop(cpo(500)), "exec");
+  assert.equal(pastTop(cpo(150)), "director");
+  assert.equal(pastTop(cpo(12)), "lead");
+  assert.equal(pastTop({ experience: { years: 9, recent_titles: ["Principal Product Manager"], top_title_size: 8 } }), "mid");
+  // Without the size, a chief product officer sees no note on a head of product role. With 12 people, the note names the size.
+  assert.equal(stageNote({ title: "Head of Product", level: "director" }, cpo()), null);
+  const note = stageNote({ title: "Head of Product", level: "director" }, cpo(12));
+  assert.equal(note.above, true);
+  assert.match(note.text, /^This director or head of role is above the level your top title reads as \(lead or manager\), because you held it at a company of 12 people\. Ask about the scope/);
+  // A senior or principal role stays quiet: it is one step or less.
+  assert.equal(stageNote({ title: "Principal Product Manager", level: "staff" }, cpo(12)), null);
+  assert.equal(stageNote({ title: "Head of Product", level: "director" }, cpo(150)), null);
+  assert.ok(stageNote({ title: "VP of Product", level: "exec" }, cpo(150)).above);
+});

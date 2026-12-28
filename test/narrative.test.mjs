@@ -91,3 +91,12 @@ test("the tracker records the resume version and the piece of work, and the pane
   assert.deepEqual(w.artifact.map((g) => [g.label, g.apps]), [["One-page idea", 1], ["None", 2]]);
   assert.deepEqual(whatWorks([row("A", {})]).artifact, []);
 });
+
+test("the profile check takes the size of the top title's company, a whole number", () => {
+  const p = profile();
+  p.experience.top_title_size = 12;
+  assert.deepEqual(checkProfile(p), []);
+  assert.ok(validProfile(p), JSON.stringify(validProfile.errors));
+  p.experience.top_title_size = 0.5;
+  assert.deepEqual(checkProfile(p).map((e) => e.path), ["experience.top_title_size"]);
+});

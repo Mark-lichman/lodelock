@@ -48,6 +48,23 @@ The step says to follow up on a second channel: outside the application form for
 
 "Import job scout applications" reads job scout's `applied.txt` (`date | Company | Title | status | how found`) or `state/applied.csv`. The list stays in this browser as `lodelock_applied`, and each import replaces it. The match page then says "You applied to N roles here" on each company you applied to, and offers "Hide companies I applied to". It matches by company name, without legal endings such as "Inc.", and a name in brackets counts too. Job scout's free-text statuses become `offer`, `rejected`, `interview`, `skipped` (for skipped or not submitted) or `applied`. Skipped roles do not count as applications.
 
+### Tactic tags
+
+An `applied.txt` line records its tactics as bracket tags after the title, most often in the "how found" column. "Before and after the new steps" then counts the line, even for a company with no plan:
+
+| Tag | Records |
+|---|---|
+| `[asked: 2026-12-28]` | the day you asked for a referral |
+| `[manager: 2026-12-29]` | the day you wrote to the hiring manager |
+| `[story: Verification launch]` | the story you led with |
+| `[resume: AI v2]` | the resume version |
+| `[work: one_page]` | the piece of work you sent: `one_page`, `video` or `project` |
+| `[posted: 3]` | the role's age in days when you applied |
+| `[followed: 2027-01-05]` | the day you followed up |
+| `[replied: 2027-01-06]` | the day they replied |
+
+A later line for the same role adds the follow-up and reply tags. A tag with a bad date or value is ignored.
+
 Application statuses are `applied`, `interview`, `rejected`, `offer`, `skipped` and `closed`. Job scout reads them with its own rules: `interview`, `rejected` and `skipped` hold their meaning there, and the rest count as pending.
 
 ## What works for you

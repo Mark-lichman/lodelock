@@ -44,18 +44,21 @@ const tidy = (s) => s.replace(/^\s*(?:one of\s+)?(?:the|our|a|an|your|their)\s+/
   .replace(/\b(Manager|Director|Lead|Leader|Officer|Partner)s$/i, "$1");
 const isTitle = (s) => s.length >= 2 && s.length <= 80 && TITLE_WORDS.test(s);
 // A team or area after a comma: a few words, each capitalized or a short joining word. "Professional Services".
+const ARTICLE = /^\s*(?:the|our|a|an|your|their|this)\s/i;
 const AREA = /^(?:[A-Z][\w&/-]*|of|and|&|for|the)(?:\s+(?:[A-Z][\w&/-]*|of|and|&|for|the)){0,3}$/;
 
 // The manager's title from a posting, such as "VP of Product". Null if the posting names none, or names only a person.
 // "Manager, Professional Services" stays whole. In "Jane Doe, our CTO" the name has no title word, so only "CTO" stays.
 export function reportsTo(text) {
   for (const m of String(text ?? "").matchAll(REPORTS)) {
-    const parts = m[1].replace(STOP, "").split(",").map(tidy).filter(Boolean);
+    const raw = m[1].replace(STOP, "").split(",").filter((p) => p.trim());
+    const parts = raw.map(tidy);
     const at = parts.findIndex(isTitle);
     if (at < 0) continue;
     let title = parts[at];
     // The area after the title joins it only when the title came first, so a name never joins.
-    if (at === 0) for (const p of parts.slice(1)) { if (!AREA.test(p) || !isTitle(`${title}, ${p}`)) break; title = `${title}, ${p}`; }
+    // A part that opens with "the" or "our" starts a new phrase: "the VP, Care Innovation, the Principal PM will" stops at "Care Innovation".
+    if (at === 0) for (const [j, p] of parts.slice(1).entries()) { if (ARTICLE.test(raw[j + 1]) || !AREA.test(p) || !isTitle(`${title}, ${p}`)) break; title = `${title}, ${p}`; }
     return title;
   }
   return null;

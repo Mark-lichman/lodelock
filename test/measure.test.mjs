@@ -80,3 +80,22 @@ test("shares show a rate only for a group of 10 or more", () => {
   assert.equal(share(1, 4), "1 of 4");
   assert.equal(share(0, 0), "none");
 });
+
+test("applied.txt tactic tags reach the measure step, and bad tags are ignored", async () => {
+  const { readScoutApplied, scoutTactics } = await import("../web/applied.js");
+  assert.deepEqual(scoutTactics("Exa scout [asked: 2026-12-28] [manager: 2026-12-29] [story: Verification launch] [resume: AI v2] [work: one_page] [posted: 3]"),
+    { referral_asked_at: "2026-12-28", manager_contacted_at: "2026-12-29", story_used: "Verification launch", resume_version: "AI v2", artifact: "one_page", days_posted: 3 });
+  assert.deepEqual(scoutTactics("[asked: soon] [work: poem] [posted: -2] [mood: good]"), {});
+  const text = [
+    "2026-12-28 | Acme Health | Director of Product | pending | scout [asked: 2026-12-27] [story: Verification launch] [posted: 2] | https://example.com/1",
+    "2027-01-05 | Acme Health | Director of Product | pending | follow-up [followed: 2027-01-05]",
+    "2027-01-07 | Acme Health | Director of Product | interview | [replied: 2027-01-07]",
+  ].join("\n");
+  const rows = readScoutApplied(text);
+  assert.equal(rows[0].url, "");
+  assert.equal(rows[0].referral_asked_at, "2026-12-27");
+  const m = measure({ scoutRows: rows, saved: "2026-12-28" });
+  assert.equal(m.now.apps, 1);
+  const t = Object.fromEntries(m.tactics.map((x) => [x.id, x.with.apps]));
+  assert.deepEqual([t.referral, t.story, t.first_week, t.follow_up, t.manager], [1, 1, 1, 1, 0]);
+});
