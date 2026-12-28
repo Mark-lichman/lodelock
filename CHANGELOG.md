@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.3.0 (the interview release)
+
+Open access on a person's own key or a search pass, signs that a company will hire soon, and the steps from an application to an interview. See docs/plan-open-access.md, docs/plan-interview-strategy.md and docs/plan-launch-jointlc.md.
+
+- **Own key:** the AI steps (resume read, plan draft, enrichment) run in the browser on the person's own Anthropic key. The site key serves the cron only when `SITE_KEY_AI` is `off`. See docs/plan-open-access.md.
+- **AI costs:** each AI call records its tokens and cost in `ai_usage`, and `web/costs.js` caps each step.
+- **Search pass:** a member signs in with a one-time email link, and the Worker reads the pass from the CRM contact: the tag `lodelock-pass` and a date field. See docs/search-pass.md.
+- **Likely to hire soon:** Form D raises, federal contracts, the pace of new roles and WARN notices from about 40 more states. Weak signs for doubted growth records. A recent layoff shows as a caution. See docs/fit.md#likely-to-hire-soon.
+- **Match page:** a Best fit sort, a "Not checked yet" list, companies you applied to, every open role read, and country-wide roles counted.
+- **Website check:** `scripts/check-websites.mjs` checks each company's website against its job board, and `GET /v1/boards` lists the boards.
+- **Channel record:** the tracker records how each application went in (referral, cold, recruiter), and a "What works for you" panel compares them.
+- **Story bank:** four to eight stories in the profile, each with a number. Each plan picks the stories whose tags match the company, and every draft note cites one.
+- **Timing and the hiring manager:** the plan reads the posting's "reports to" line and gives the manager's title and a search, never a name. Roles show their age.
+- **Follow-up and the stage check:** a dated follow-up after each application, and a note when a role is above the person's recent titles, or is a senior role at a company that just raised a large round.
+- **Measure the tactics:** after 30 applications, a step the person's record shows no gain from is marked optional.
+- **Narrative and a small piece of work:** the plan leads with the narrative whose tags fit, and a short plan sends a one-page idea.
+- **Plan for one role:** each fitting role on the match page links to a plan aimed at it. The manager search reads that role's posting, and the narrative pick ranks the role's own words first.
+- **Registry:** GitLab added, unreviewed. One-word WARN matches are claimed.
+
 ## 0.2.0 (the job search release)
 
 A profile, hiring fit, a long plan aimed at one role, and a tracker, on a public database the job scout feeds. See docs/plan-job-search.md and docs/launch.md.
