@@ -141,7 +141,8 @@ function rowHtml(r) {
         <select class="a-status" aria-label="Status">${APPLIED_STATUSES.map((s) => `<option>${s}</option>`).join("")}</select>
         <select class="a-channel" aria-label="How it reached the company">${channelOptions()}</select>
         <input type="number" class="a-days" min="0" max="365" placeholder="Days posted" aria-label="Days the role had been posted when you applied">
-        <input type="text" class="a-resume" placeholder="Resume version (optional)" aria-label="Resume version" maxlength="60">
+        <input type="text" class="a-resume" placeholder="Resume version (optional)" aria-label="Resume version" maxlength="60" value="${esc(p.narrative?.resume_version ?? "")}">
+        <select class="a-artifact" aria-label="The piece of work you sent"><option value="">No piece of work sent</option><option value="one_page">One-page idea</option><option value="video">Short video</option><option value="project">Project write-up</option></select>
         <select class="a-story" aria-label="The story you led with">${storyOptions(p)}</select>
         <label class="small"><input type="checkbox" class="a-manager"> I wrote to the hiring manager</label>
         <button class="btn ghost" type="button" data-act="apply">Record</button></div>
@@ -225,6 +226,8 @@ function worksRender() {
     + groupTable("By title level", w.level)
     + groupTable("By the role's age when you applied", w.age)
     + (w.story.length ? groupTable("By the story you led with", w.story) : "")
+    + (w.resume.length ? groupTable("By resume version", w.resume) : "")
+    + (w.artifact.length ? groupTable("By the piece of work you sent", w.artifact) : "")
     + (fix.length ? `<details><summary>Set the channel for ${w.unknown.length} application${w.unknown.length > 1 ? "s" : ""} not recorded</summary>
       <p class="small muted">Pick how each one reached the company. The choice stays in this browser, and the next import keeps it.${w.unknown.length > fix.length ? ` The first ${fix.length} show here.` : ""}</p>
       <table><thead><tr><th scope="col">Date</th><th scope="col">Company and role</th><th scope="col">Channel</th></tr></thead><tbody>${fix.map((r) => `<tr><td>${esc(r.date)}</td><td>${esc(r.company)}: ${esc(r.title)}${r.interviewed ? " (reached an interview)" : ""}</td>
@@ -274,7 +277,7 @@ $("rows").addEventListener("click", (e) => {
   if (act === "asked") plans[id] = recordAsk(plans[id], { title: btn.dataset.title, url: btn.dataset.url });
   if (act === "apply") {
     plans[id] = addApplied(plans[id], { title: card.querySelector(".a-title").value, url: card.querySelector(".a-url").value, status: card.querySelector(".a-status").value,
-      channel: card.querySelector(".a-channel").value, days_posted: card.querySelector(".a-days").value, resume_version: card.querySelector(".a-resume").value, story_used: card.querySelector(".a-story").value, manager_contacted: card.querySelector(".a-manager").checked });
+      channel: card.querySelector(".a-channel").value, days_posted: card.querySelector(".a-days").value, resume_version: card.querySelector(".a-resume").value, story_used: card.querySelector(".a-story").value, manager_contacted: card.querySelector(".a-manager").checked, artifact: card.querySelector(".a-artifact").value });
   }
   persist();
   render();

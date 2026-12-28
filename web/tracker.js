@@ -75,7 +75,7 @@ export function setNotes(plan, text) {
 
 // Record an application. The applied list exports to job scout, so it never sends the role again.
 // channel, days_posted and resume_version feed the "What works for you" panel (web/channels.js).
-export function addApplied(plan, { title, url = "", status = "applied", on = new Date(), channel = "unknown", days_posted = null, resume_version = "", story_used = "", manager_contacted = false }) {
+export function addApplied(plan, { title, url = "", status = "applied", on = new Date(), channel = "unknown", days_posted = null, resume_version = "", story_used = "", manager_contacted = false, artifact = "" }) {
   const days = Number.parseInt(days_posted, 10);
   const row = {
     date: iso(on), title: clip(title, 200), url: /^https?:\/\//i.test(url) ? clip(url, 2000) : "", status: APPLIED_STATUSES.includes(status) ? status : "applied",
@@ -86,6 +86,7 @@ export function addApplied(plan, { title, url = "", status = "applied", on = new
     // The referral ask recorded with "I asked" in the open-role alert, for the same role title.
     ...(askedOn(plan, title) ? { referral_asked_at: askedOn(plan, title) } : {}),
     ...(manager_contacted ? { manager_contacted_at: iso(on) } : {}),
+    ...(["one_page", "video", "project"].includes(artifact) ? { artifact } : {}),
   };
   if (!row.title) return plan;
   return { ...plan, applied: [...(plan.applied ?? []), row].slice(-100) };

@@ -99,3 +99,44 @@ export const cites = (text, story) => !!story?.title && norm(text).includes(norm
 
 // The story a note cites, from a plan's stories. Null if it cites none.
 export const citedStory = (text, stories) => (stories ?? []).find((s) => cites(text, s)) ?? null;
+
+// --- Narratives (tactic 5: lead with your strongest domain) ---
+// A narrative is the one line a person leads with, such as "Healthcare product leader", with the resume version
+// that tells it. The plan picks the narrative whose tags match the company best.
+export const NARRATIVE_MAX = 3;
+export const NARRATIVE_LIMITS = { label: 60, pitch: 200, resume_version: 60 };
+
+export function checkNarratives(list) {
+  const errs = [];
+  const bad = (path, message) => errs.push({ path, message });
+  if (!Array.isArray(list) || list.length > NARRATIVE_MAX) return [{ path: "narratives", message: `Narratives: at most ${NARRATIVE_MAX}.` }];
+  list.forEach((n, i) => {
+    const at = `narratives[${i}]`;
+    const name = typeof n?.label === "string" && n.label.trim() ? `"${n.label.trim()}"` : `Narrative ${i + 1}`;
+    if (!n || typeof n !== "object" || Array.isArray(n)) return bad(at, `${name} is not a narrative.`);
+    for (const f of ["label", "pitch"]) {
+      if (typeof n[f] !== "string" || !n[f].trim()) bad(`${at}.${f}`, `${name} needs ${f === "label" ? "a label" : "a one-line pitch"}.`);
+      else if (n[f].length > NARRATIVE_LIMITS[f]) bad(`${at}.${f}`, `${name}: the ${f} is longer than ${NARRATIVE_LIMITS[f]} characters.`);
+    }
+    if (n.resume_version !== undefined && (typeof n.resume_version !== "string" || n.resume_version.length > 60)) bad(`${at}.resume_version`, `${name}: the resume version is at most 60 characters.`);
+    if (!Array.isArray(n.tags) || !n.tags.length || n.tags.length > TAG_MAX || !n.tags.every((t) => typeof t === "string" && t.trim() && t.length <= TAG_LEN)) {
+      bad(`${at}.tags`, `${name} needs 1 to ${TAG_MAX} tags, each at most ${TAG_LEN} characters.`);
+    }
+    for (const k of Object.keys(n)) if (!["label", "pitch", "resume_version", "tags"].includes(k)) bad(`${at}.${k}`, `"${k}" is not a narrative field.`);
+  });
+  return errs;
+}
+
+// The narrative for one company: most matched tags first, profile order on a tie. With no match, the first one.
+export function pickNarrative(narratives, ctx) {
+  const list = (Array.isArray(narratives) ? narratives : []).filter((n) => n && typeof n.label === "string" && n.label.trim());
+  if (!list.length) return null;
+  const text = companyText(ctx ?? {});
+  const best = list.map((n, i) => ({ n, i, matched: (n.tags ?? []).filter((t) => tagHit(t, text)) }))
+    .sort((a, b) => b.matched.length - a.matched.length || a.i - b.i)[0];
+  return {
+    label: clip(best.n.label, 60), pitch: clip(best.n.pitch, 200),
+    ...(clip(best.n.resume_version, 60) ? { resume_version: clip(best.n.resume_version, 60) } : {}),
+    matched: best.matched.map((t) => clip(t, TAG_LEN)),
+  };
+}

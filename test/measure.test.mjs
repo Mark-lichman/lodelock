@@ -60,7 +60,7 @@ test("after 30, a tactic that brings more interviews is kept and one that brings
   assert.equal(by.first_week.verdict, "too_few", "the role's age was never recorded, so neither side has a group");
   assert.equal(by.manager.verdict, "too_few");
   assert.deepEqual([...m.optional], ["story"]);
-  assert.deepEqual(TACTICS.map((t) => t.id), ["referral", "manager", "first_week", "story", "follow_up"]);
+  assert.deepEqual(TACTICS.map((t) => t.id), ["referral", "manager", "first_week", "story", "follow_up", "artifact"]);
 });
 
 test("the plan's own applications carry their tactic dates through the merge", () => {

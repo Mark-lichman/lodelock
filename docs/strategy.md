@@ -61,6 +61,22 @@ The plan stores a copy of each picked story under `stories`, with the tags that 
 
 The AI draft gets the picked stories, never the rest of the bank. It returns a `bridges` list: one sentence per story that ties it to the company's work. Its messages cite a story by title. A message that cites none gets its touchpoint's story sentence added, so every note still cites one. The fact check counts the stories as a source, so a story's own number stays in the note.
 
+## Lead with
+
+The plan keeps the profile narrative that fits the company best ([profile.md](profile.md#your-narrative)) under `narrative`. `pickNarrative()` in `web/stories.js` counts each narrative's tags in the company's text, the same way stories match. The plan page shows a "Lead with" card with the label, the pitch and the resume version to send. The AI draft gets a "Lead with" line, so its notes open with the same pitch.
+
+## A small piece of work
+
+A plan of 1 or 3 months has no time to publish a project. Its share step sends a small piece of work instead: a one-page idea on a problem the company named, or a 2 minute video of it. The plan keeps it under `artifact`:
+
+1. The problem: one problem the team or its customers named in public, in their words.
+2. The idea: one change you would make, and who it helps.
+3. The test: how you would check it in 30 days, and the number that would move.
+4. Why you: the plan's best story, with its number.
+5. Keep it to one page, or a 2 minute screen recording.
+
+The share note links to it: "I wrote a one-page idea on it: <link>." A plan of 6 or 12 months keeps the published project and has no `artifact`. The tracker records what you sent with an application (`artifact`: one-page idea, video or project), and the panel counts replies and interviews by it.
+
 ## The fact check
 
 Every draft message passes the fact check from verified-job-scout before the page shows it:

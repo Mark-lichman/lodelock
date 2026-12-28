@@ -296,6 +296,10 @@
             "type": "string",
             "maxLength": 60
           },
+          "artifact": {
+            "enum": ["one_page", "video", "project"],
+            "description": "The piece of work sent with the application or the share step."
+          },
           "story_used": {
             "type": "string",
             "maxLength": 60,
@@ -332,6 +336,29 @@
             "description": "When the person followed up with the hiring manager, once."
           }
         }
+      }
+    },
+    "narrative": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label", "pitch", "matched"],
+      "description": "The profile's narrative that fits this company best. See docs/strategy.md#lead-with.",
+      "properties": {
+        "label": { "type": "string", "maxLength": 60 },
+        "pitch": { "type": "string", "maxLength": 200 },
+        "resume_version": { "type": "string", "maxLength": 60 },
+        "matched": { "type": "array", "maxItems": 8, "items": { "type": "string", "maxLength": 40 } }
+      }
+    },
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "title", "outline"],
+      "description": "A short plan's small piece of work: a one-page idea, or a 2 minute video of it. See docs/strategy.md#a-small-piece-of-work.",
+      "properties": {
+        "kind": { "enum": ["one_page", "video"] },
+        "title": { "type": "string", "maxLength": 120 },
+        "outline": { "type": "array", "minItems": 1, "maxItems": 8, "items": { "type": "string", "maxLength": 300 } }
       }
     },
     "referrals": {

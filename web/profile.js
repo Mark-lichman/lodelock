@@ -2,7 +2,7 @@
 // Pure functions, so the page and the tests share them. Nothing here calls the network.
 // See docs/profile.md.
 import { FUNCTIONS, LEVELS, classifyFunction, classifyLevel } from "./roles.js";
-import { checkStories } from "./stories.js";
+import { checkStories, checkNarratives } from "./stories.js";
 
 export const PROFILE_FORMAT = "lodelock-profile/1";
 export const SKILL_LEVELS = ["learning", "working", "strong", "expert"];
@@ -206,7 +206,7 @@ export function checkProfile(p) {
   const errs = [];
   const bad = (path, message) => errs.push({ path, message });
   if (!p || typeof p !== "object" || Array.isArray(p)) return [{ path: "", message: "This is not a profile file." }];
-  const allowed = ["format", "created", "read_by", "resume_text", "summary", "skills", "experience", "search", "want", "rules", "strengths", "stories"];
+  const allowed = ["format", "created", "read_by", "resume_text", "summary", "skills", "experience", "search", "want", "rules", "strengths", "stories", "narratives"];
   for (const k of Object.keys(p)) if (!allowed.includes(k)) bad(k, `"${k}" is not a profile field.`);
   if (p.format !== PROFILE_FORMAT) bad("format", `The format must be ${PROFILE_FORMAT}.`);
   if (typeof p.created !== "string" || !DATE.test(p.created)) bad("created", "The created date must look like 2027-01-04.");
@@ -250,6 +250,7 @@ export function checkProfile(p) {
   if (!isStrList(p.rules, 15, 200)) bad("rules", "Rules: at most 15, each at most 200 characters.");
   if (!isStrList(p.strengths, 5, 200)) bad("strengths", "Strengths: at most 5, each at most 200 characters.");
   if (p.stories !== undefined) errs.push(...checkStories(p.stories));
+  if (p.narratives !== undefined) errs.push(...checkNarratives(p.narratives));
   return errs;
 }
 

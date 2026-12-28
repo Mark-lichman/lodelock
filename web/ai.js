@@ -105,6 +105,7 @@ export function longPrompt(l) {
     `Titles they want: ${list(l.profile?.titles, 10, 80).join(", ") || "(none given)"}`,
     `Open roles at the company: ${list(l.roles, 15, 120).join("; ") || "(none known)"}`,
     ...storyLines(l.stories),
+    l.narrative?.label ? `Lead with: ${clip(l.narrative.label, 60)}. ${clip(l.narrative.pitch, 200)}` : "",
   ].filter((x) => x !== "").join("\n");
 }
 

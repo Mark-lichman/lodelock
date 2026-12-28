@@ -139,6 +139,13 @@
     <button class="btn ghost small" type="button" id="addStory">Add a story</button>
   </section>
 
+  <section class="card" aria-labelledby="h-narr">
+    <h2 id="h-narr">5. Your narrative</h2>
+    <p class="small muted">The one line you lead with, such as "Healthcare product leader", and the resume version that tells it. Add up to three. Each plan picks the one whose tags match the company.</p>
+    <div id="narratives"></div>
+    <button class="btn ghost small" type="button" id="addNarr">Add a narrative</button>
+  </section>
+
   <ul class="errs" id="errs" aria-live="polite"></ul>
   <div class="actions">
     <button class="btn" type="button" id="save">Save and continue</button>
@@ -152,7 +159,7 @@
 import { emptyProfile, localRead, applyRead, aiReadRequest, checkProfile, cleanRead, fromScoutProfileMd, toScoutProfileMd, toScoutConfig, inferWant,
   SKILL_LEVELS, FUNCTIONS, LEVELS, STAGES, SEARCH_MONTHS, SEARCH_KEY, searchMonths, TIME_QUESTION } from "./profile.js";
 import { READ_STEP } from "./ai.js";
-import { STORY_FIELDS, STORY_LIMITS, STORY_LABELS, STORY_MAX, storyHint } from "./stories.js";
+import { STORY_FIELDS, STORY_LIMITS, STORY_LABELS, STORY_MAX, storyHint, NARRATIVE_MAX } from "./stories.js";
 import { runWithKey } from "./anthropic.js";
 import { aiRoute, keyBar, siteSaysNo, afterKeyError, passProblem } from "./ai-choice.js";
 
@@ -223,8 +230,38 @@ const cleanStories = () => stories
   .map((s) => ({ ...Object.fromEntries(STORY_FIELDS.map((f) => [f, String(s[f] ?? "").trim()])), tags: (s.tags ?? []).map((t) => t.trim().slice(0, 40)).filter(Boolean).slice(0, 8) }))
   .filter((s) => STORY_FIELDS.some((f) => s[f]) || s.tags.length);
 
+// The narrative editor: label, pitch, resume version and tags.
+const NARR = [["label", "Label", 60, "Healthcare product leader"], ["pitch", "One-line pitch", 200, "I take regulated healthcare workflows from research to launch."], ["resume_version", "Resume version (optional)", 60, "Healthcare lead v2"], ["tags", "Tags, comma separated", 400, "healthcare, compliance"]];
+let narratives = [];
+function drawNarratives() {
+  $("narratives").innerHTML = narratives.map((n, i) => `<fieldset class="story"><legend>Narrative ${i + 1}</legend>
+    ${NARR.map(([f, label, max, hint]) => `<label for="nr-${i}-${f}">${esc(label)}</label><input type="text" id="nr-${i}-${f}" data-i="${i}" data-f="${f}" maxlength="${max}" placeholder="${esc(hint)}" value="${esc(f === "tags" ? (n.tags ?? []).join(", ") : n[f] ?? "")}">`).join("")}
+    <div class="actions"><button class="btn ghost small" type="button" data-rm-narr="${i}">Remove narrative ${i + 1}</button></div></fieldset>`).join("");
+  $("addNarr").disabled = narratives.length >= NARRATIVE_MAX;
+}
+$("narratives").addEventListener("input", (e) => {
+  const { i, f } = e.target.dataset;
+  if (i === undefined) return;
+  narratives[Number(i)][f] = f === "tags" ? e.target.value.split(",").map((t) => t.trim()).filter(Boolean) : e.target.value;
+});
+$("narratives").addEventListener("click", (e) => {
+  const i = e.target.dataset?.rmNarr;
+  if (i === undefined) return;
+  narratives.splice(Number(i), 1); drawNarratives(); $("addNarr").focus();
+});
+$("addNarr").onclick = () => {
+  if (narratives.length >= NARRATIVE_MAX) return;
+  narratives.push({ label: "", pitch: "", resume_version: "", tags: [] });
+  drawNarratives(); $(`nr-${narratives.length - 1}-label`).focus();
+};
+const cleanNarratives = () => narratives
+  .map((n) => ({ label: String(n.label ?? "").trim(), pitch: String(n.pitch ?? "").trim(), ...(String(n.resume_version ?? "").trim() ? { resume_version: n.resume_version.trim() } : {}), tags: (n.tags ?? []).map((t) => t.trim().slice(0, 40)).filter(Boolean).slice(0, 8) }))
+  .filter((n) => n.label || n.pitch || n.tags.length);
+
 function draw() {
   drawSkills();
+  narratives = (profile.narratives ?? []).map((n) => ({ ...n, tags: [...(n.tags ?? [])] }));
+  drawNarratives();
   stories = (profile.stories ?? []).map((s) => ({ ...s, tags: [...(s.tags ?? [])] }));
   drawStories();
   $("years").value = profile.experience.years;
@@ -271,6 +308,7 @@ function collect() {
     want, rules: lines("rules", 15), strengths: lines("strengths", 5),
   };
   const told = cleanStories(); if (told.length) p.stories = told;
+  const lead = cleanNarratives(); if (lead.length) p.narratives = lead;
   if ($("keepResume").checked && $("resume").value.trim()) p.resume_text = $("resume").value.slice(0, 40000);
   return p;
 }
@@ -368,6 +406,7 @@ $("importFile").onchange = async (e) => {
   // A job scout profile.md has no stories, so the stories on this page stay.
   const kept = cleanStories();
   profile = !p.stories && kept.length ? { ...p, stories: kept } : p;
+  if (!profile.narratives && cleanNarratives().length) profile = { ...profile, narratives: cleanNarratives() };
   draw();
   showErrors([]);
   $("readMsg").innerHTML = `<span class="ok">Imported ${esc(f.name)}. Check each part below.</span>`;
