@@ -46,6 +46,23 @@ Part 4 of the profile page holds your story bank: the four to eight stories you 
 
 The code is `web/stories.js`. The schema is the `stories` part of [schema/profile.schema.json](../schema/profile.schema.json).
 
+## Your narrative
+
+Part 5 of the profile page holds up to three narratives: the one line you lead with, such as "Healthcare product leader". Each narrative has:
+
+| Field | What to write |
+|---|---|
+| Label | A short name, such as "Healthcare product leader". |
+| Pitch | One or two sentences that open a note or a call. |
+| Resume version | Optional: the name of the resume that tells this narrative, such as "Healthcare v2". |
+| Tags | 1 to 8 fields, such as `healthcare`, `payments`. |
+
+- **How plans use them.** A plan picks the narrative whose tags appear most in the company's text, the first one on a tie or with no match. The plan page shows it in a "Lead with" card ([strategy.md](strategy.md#lead-with)).
+- **The tracker.** "Record" fills the resume version from the plan's narrative. The panel then counts replies and interviews by resume version.
+- **Privacy.** An AI plan draft gets the label and the pitch of the picked narrative only.
+
+The schema is the `narratives` part of [schema/profile.schema.json](../schema/profile.schema.json).
+
 ## Job scout files
 
 "Export for job scout" downloads two files for [verified-job-scout](https://github.com/Mark-lichman/verified-job-scout):

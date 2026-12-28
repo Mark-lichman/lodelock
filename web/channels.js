@@ -55,6 +55,7 @@ export function mergeRoles(rows, fixes = {}) {
     if (r.days_posted != null && m.days_posted == null) m.days_posted = r.days_posted;
     if (r.resume_version && !m.resume_version) m.resume_version = r.resume_version;
     if (r.story_used && !m.story_used) m.story_used = r.story_used;
+    if (r.artifact && !m.artifact) m.artifact = r.artifact;
     for (const k of ["referral_asked_at", "manager_contacted_at", "followed_up_at", "manager_followed_up_at"]) if (r[k] && !m[k]) m[k] = r[k];
     // A reply: one the person recorded, an interview, or a rejection or offer, which are answers too.
     m.replied ||= !!r.first_reply_at || !!r.interviewed || ["interview", "rejected", "offer"].includes(r.status);
@@ -99,6 +100,8 @@ export function whatWorks(rows, fixes = {}) {
     level: group(roles, (r) => classifyLevel(r.title), LEVEL_ORDER, LEVEL_LABELS),
     age: group(roles, (r) => (r.days_posted == null ? "unknown" : r.days_posted <= 7 ? "week" : "later"), ["week", "later", "unknown"], AGE_LABELS),
     // By the story the application led with. Shown once any application records one.
+    resume: roles.some((r) => r.resume_version) ? group(roles, (r) => r.resume_version || "", [], { "": "Not recorded" }) : [],
+    artifact: roles.some((r) => r.artifact) ? group(roles, (r) => r.artifact || "", [], { "": "None", one_page: "One-page idea", video: "Short video", project: "Project write-up" }) : [],
     story: roles.some((r) => r.story_used) ? group(roles, (r) => r.story_used || "", [], { "": "No story recorded" }) : [],
     unknown: roles.filter((r) => r.channel === "unknown"),
   };

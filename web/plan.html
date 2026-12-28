@@ -80,6 +80,8 @@
     </div>
 
     <div class="card"><h2>Target role</h2><p class="big" id="targetRole"></p><p id="targetWhy"></p><p class="small">The plan names a role, never a person. Use the research list to find who holds it.</p></div>
+    <div class="card" id="leadCard" data-tactic="narrative" hidden><h2>Lead with</h2><p id="leadText"></p><p class="small" id="leadNote"></p></div>
+    <div class="card" id="artCard" data-tactic="artifact" hidden><h2 id="artTitle"></h2><p class="small">A short plan has no time for a project. Send this one-page idea, or a 2 minute video that walks through it, in the share step.</p><ol id="artOutline"></ol></div>
     <div class="card" data-tactic="story"><h2>Stories to tell</h2><p class="small">The stories from your profile whose tags match this company. Each draft note below cites one.</p><ul id="stories"></ul><p class="small" id="storiesNote"></p></div>
     <div class="card"><h2>Research list</h2><p class="small">Searches that find the team and its public work. Each opens in a new tab.</p><ul id="research"></ul></div>
     <div class="card" id="openCard" data-tactic="referral" hidden><h2>When a role opens</h2><p id="openAction"></p><p class="small" id="openWhy"></p><blockquote id="openDraft"></blockquote><p class="small">The tracker shows this step as due when Lodelock sees a matching open role at the company. <a href="research.html#search">Why a referral matters</a></p></div>
@@ -142,6 +144,14 @@ function render() {
   }));
   $("tpTitle").textContent = `Touchpoints over ${plan.search_months} month${plan.search_months === 1 ? "" : "s"}`;
   $("tpNote").textContent = profile || search ? "The length comes from your answer to \"How long can you wait?\". Change it on the match page or in your profile, then press \"Use the template\"." : "You have not said how long you can wait, so the plan assumes 3 months.";
+  $("leadCard").hidden = !plan.narrative;
+  if (plan.narrative) {
+    const n = plan.narrative;
+    $("leadText").replaceChildren(el("b", `${n.label}.`), ` ${n.pitch}`);
+    $("leadNote").textContent = [n.resume_version ? `Send the resume version "${n.resume_version}".` : "", n.matched?.length ? `Fits: ${n.matched.join(", ")}.` : "No tag matched, so this is your first narrative."].filter(Boolean).join(" ");
+  }
+  $("artCard").hidden = !plan.artifact;
+  if (plan.artifact) { $("artTitle").textContent = plan.artifact.title; list($("artOutline"), plan.artifact.outline); }
   const told = plan.stories ?? [];
   $("stories").replaceChildren(...told.map((s) => {
     const li = el("li"); li.append(el("b", `${s.title}.`), ` ${s.proves.replace(/[.!?]*$/, ".")} `);
@@ -266,7 +276,7 @@ $("draft").onclick = async () => {
   drawKey();
   if (!route) return;
   if (route.via === "free") return showErr("The template plan below is the free version. Press \"Use the template\" to make it again from your latest answers.");
-  pending = strategyRequest(mission, company, $("skills").value, { profile, target: plan.target, roles, months: plan.search_months, stories: plan.stories });
+  pending = strategyRequest(mission, company, $("skills").value, { profile, target: plan.target, roles, months: plan.search_months, stories: plan.stories, narrative: plan.narrative });
   $("aiText").textContent = planPrompt(pending);
   $("aiVia").textContent = route.via === "key"
     ? `Sent from this browser to Anthropic on your key. About ${PLAN_AI.cost} on your Anthropic bill.`

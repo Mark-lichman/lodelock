@@ -247,6 +247,22 @@
         "maxLength": 200
       }
     },
+    "narratives": {
+      "type": "array",
+      "maxItems": 3,
+      "description": "The one line the person leads with, such as \"Healthcare product leader\", with the resume version that tells it. Plans pick one by tag. See docs/profile.md#your-narrative.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "pitch", "tags"],
+        "properties": {
+          "label": { "type": "string", "minLength": 1, "maxLength": 60 },
+          "pitch": { "type": "string", "minLength": 1, "maxLength": 200 },
+          "resume_version": { "type": "string", "maxLength": 60 },
+          "tags": { "type": "array", "minItems": 1, "maxItems": 8, "items": { "type": "string", "minLength": 1, "maxLength": 40 } }
+        }
+      }
+    },
     "stories": {
       "type": "array",
       "maxItems": 8,

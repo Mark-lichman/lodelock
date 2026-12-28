@@ -123,7 +123,7 @@ export function strategyRequest(mission, company, skills = "", extra = null) {
   };
 }
 
-function longRequest({ profile, target, roles = [], months, stories = [] }) {
+function longRequest({ profile, target, roles = [], months, stories = [], narrative = null }) {
   const p = profile ?? {};
   const told = (stories ?? []).slice(0, 3).map((s) => ({
     title: clip(s.title, 60), proves: clip(s.proves, 200), customer: clip(s.customer, 100),
@@ -139,6 +139,7 @@ function longRequest({ profile, target, roles = [], months, stories = [] }) {
     target: target ? { role: clip(target.role, 100), team: clip(target.team, 100), why: clip(target.why, 300) } : null,
     roles: roles.filter((r) => !r.closed_at).slice(0, 15).map((r) => clip(r.title, 120)),
     ...(told.length ? { stories: told } : {}),
+    ...(narrative?.label ? { narrative: { label: clip(narrative.label, 60), pitch: clip(narrative.pitch, 200) } } : {}),
   };
 }
 

@@ -4,7 +4,7 @@
 import { templatePlan, planToMarkdown } from "./strategy.js";
 import { roleFit } from "./fit.js";
 import { searchMonths } from "./profile.js";
-import { pickStories, storySentence, citedStory } from "./stories.js";
+import { pickStories, pickNarrative, storySentence, citedStory } from "./stories.js";
 
 export const PLAN2_FORMAT = "lodelock-plan/2";
 export const KINDS = ["connect", "follow", "talk", "engage", "contribute", "publish", "share", "ask", "review"];
@@ -101,10 +101,29 @@ export const SPAN = { 1: 30, 3: 90, 6: 182, 12: 365 };
 // The kinds whose step has a draft note. Each note cites one story from the plan, in turn.
 const DRAFT_KINDS = new Set(["talk", "engage", "share", "ask"]);
 
+// Tactic 6: a short plan sends a small piece of work in place of a project. A one-page idea, or a 2 minute video
+// that walks through it. Long plans keep the portfolio project.
+export const ARTIFACT_KINDS = ["one_page", "video", "project"];
+export const ARTIFACT_LABELS = { one_page: "One-page idea", video: "Short video", project: "Project write-up" };
+export function artifactIdea({ company, target, story = null }) {
+  const team = target?.team || "the team";
+  return {
+    kind: "one_page",
+    title: clip(`One-page idea for ${company}'s ${team} team`, 120),
+    outline: [
+      `The problem: one problem the ${team} team or its customers named in public, in their words.`,
+      "The idea: one change you would make, and who it helps.",
+      "The test: how you would check it in 30 days, and the number that would move.",
+      story ? `Why you: ${clip(story.title, 60)}, where ${clip(story.number, 200).replace(/[.!?]+$/, "").replace(/^[A-Z](?=[a-z])/, (c) => c.toLowerCase())}.` : "Why you: one past result that shows you did this before.",
+      "Keep it to one page, or a 2 minute screen recording that walks through it.",
+    ],
+  };
+}
+
 function stepText(kind, ctx, round) {
   const { role, team } = ctx.target;
   const project = ctx.project;
-  const work = ctx.published ? `the write-up of ${project}` : "one piece of your past work that fits a problem they named";
+  const work = ctx.published ? `the write-up of ${project}` : ctx.artifact ? `a one-page idea (or a 2 minute video) on a problem they named` : "one piece of your past work that fits a problem they named";
   // With a story, the note cites it in one sentence. Without one, a placeholder asks the person for it.
   const s = ctx.story ? storySentence(ctx.story) : null;
   switch (kind) {
@@ -119,6 +138,7 @@ function stepText(kind, ctx, round) {
     case "publish": return { action: `Finish the portfolio project (${project}) in two or three weeks, and write it up in one page.`, why: "One link that shows the work they hire for. Keep it small, so it never delays the next ask." };
     case "share": return { action: `Send ${work} to the ${role}.`, why: "It ties your work to a problem they named.", draft_message: ctx.published
       ? `I built ${project} after reading your post on <topic>. It <what it does>.${s ? ` ${s}` : ""} It takes two minutes to read: <link>.`
+      : ctx.artifact ? `Your post on <topic> made me think about <the problem>. I wrote a one-page idea on it: <link>.${s ? ` ${s}` : ""}`
       : s ? `Your post on <topic> matched work I did. ${s} Here is a short note on it: <link>.`
       : `Your post on <topic> matched work I did at <your past team>: <what you did and what changed>. Here is a short note on it: <link>.` };
     case "ask": return round > 1
@@ -139,7 +159,7 @@ export function touchpoints(months, start, ctx) {
   return ladder.map(([kind, from, to], i) => {
     seen[kind] = (seen[kind] ?? 0) + 1;
     const story = DRAFT_KINDS.has(kind) && stories.length ? stories[told++ % stories.length] : null;
-    const text = stepText(kind, { ...ctx, published, story }, seen[kind]);
+    const text = stepText(kind, { ...ctx, published, story, artifact: !published && !!ctx.artifact }, seen[kind]);
     return { id: `t${i + 1}`, kind, window: { start: iso(addDays(start, from)), end: iso(addDays(start, to)) }, ...text, ...(story ? { story: story.title } : {}), state: "todo" };
   });
 }
@@ -231,11 +251,16 @@ export function longPlan({ mission, company, profile = null, search = null, role
   const target = targetRole(company, roles, history, profile);
   const start = addDays(today, 1);
   const stories = pickStories(profile?.stories, { company, roles, target });
+  const narrative = pickNarrative(profile?.narratives, { company, roles, target });
+  // Short plans have no project step, so they send a one-page idea.
+  const artifact = LADDERS[months]?.some(([k]) => k === "publish") ? null : artifactIdea({ company: company.name, target, story: stories[0] ?? null });
   const plan = {
     format: PLAN2_FORMAT, created: iso(today), company: base.company, score: base.score, source: "template",
     search_months: months, skills: base.skills, draft: base.draft, target, research: researchList(company, target),
     ...(stories.length ? { stories } : {}),
-    touchpoints: touchpoints(months, start, { company: company.name, target, project: base.draft.project.title, stories }),
+    ...(narrative ? { narrative } : {}),
+    ...(artifact ? { artifact } : {}),
+    touchpoints: touchpoints(months, start, { company: company.name, target, project: base.draft.project.title, stories, artifact }),
     on_open: onOpen({ company: company.name, target, stories }),
   };
   return checkPlan(plan, sourceText({ profile, mission, company, roles, target }));
@@ -273,6 +298,8 @@ export { KIND_LABELS };
 export function plan2ToMarkdown(plan) {
   const out = [`## Target role: ${plan.target.role}`, "", plan.target.why, "", "## Research list", "",
     ...plan.research.map((r) => `- [${r.label}](${r.url})`), ""];
+  if (plan.narrative) out.push("## Lead with", "", `**${plan.narrative.label}.** ${plan.narrative.pitch}${plan.narrative.resume_version ? ` Resume: ${plan.narrative.resume_version}.` : ""}`, "");
+  if (plan.artifact) out.push(`## ${plan.artifact.title}`, "", ...plan.artifact.outline.map((l, i) => `${i + 1}. ${l}`), "");
   if (plan.stories?.length) {
     out.push("## Stories to tell", "");
     for (const s of plan.stories) {

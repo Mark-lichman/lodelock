@@ -18,6 +18,7 @@ export const TACTICS = [
   { id: "first_week", label: "Apply in the first week", has: (r) => (r.days_posted == null ? null : r.days_posted <= 7) },
   { id: "story", label: "Lead with a story", has: (r) => !!r.story_used },
   { id: "follow_up", label: "Follow up once", has: (r) => !!r.followed_up_at || !!r.manager_followed_up_at },
+  { id: "artifact", label: "Send a small piece of work", has: (r) => !!r.artifact },
 ];
 export const VERDICT_LABELS = { keep: "Keep: more interviews", optional: "Optional for you: no gain yet", too_few: "Too few to compare" };
 

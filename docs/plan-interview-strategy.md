@@ -116,6 +116,10 @@ Status: the measuring is built. `web/measure.js` and the tracker's "Before and a
 - After 30 applications under the new steps, compare the panel with the old log.
 - Keep the tactics whose groups reach an interview more often. Mark the rest as optional in the plan.
 
+### Tactics 5 and 6: narrative and a small piece of work
+
+Status: built. Part 5 of the profile page holds up to three narratives ([profile.md](profile.md#your-narrative)). The plan picks one by tag and shows it in a "Lead with" card ([strategy.md](strategy.md#lead-with)). Plans of 1 or 3 months send a one-page idea in the share step ([strategy.md](strategy.md#a-small-piece-of-work)). The tracker records `resume_version` and `artifact`, the panel counts by both, and the measure step judges the artifact. `test/narrative.test.mjs` checks it.
+
 ## Rules that do not change
 
 - Plans never name a person. The manager step gives a title and a search link.

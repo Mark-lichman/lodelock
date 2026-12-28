@@ -58,6 +58,8 @@ The panel counts applications, the ones that got a reply, and the ones that reac
 - **By title level:** from the role title, with the roles history's level rules.
 - **By the role's age when you applied:** first week, later, or not recorded.
 - **By the story you led with:** each story title, or not recorded. This table shows once any application records a story.
+- **By resume version:** each resume version, or not recorded. This table shows once any application records one.
+- **By the piece of work you sent:** one-page idea, video, project, or none. This table shows once any application records one.
 
 A rate shows only once a group has 10 applications. Below that, the table says "too few to compare".
 
@@ -65,7 +67,7 @@ A rate shows only once a group has 10 applications. Below that, the table says "
 - **Interviews.** A role counts as interviewed if any of its lines names an interview, a screen, an intro call or an offer, even if a rejection followed. A skipped role is not an application.
 - **Channel from job scout.** The `how found` column and the status text name it. A recruiter marketplace, a recruiter, an inbound message, a referral or a hiring manager wins over a job board, because the board only found the role. The scout, a sheet, a sweep, LinkedIn and job boards count as cold. "Gmail backfill" and "not scout" say where the row came from, not how, so they stay "not recorded".
 - **Fixing a channel.** "Set the channel" lists each application not recorded. A choice stays in this browser under `lodelock_channel_fixes`, and the next import keeps it.
-- **Recording on a plan.** "Record" on a plan now takes the channel, the days the role had been posted, a resume version, and the story you led with (`story_used`). The story menu lists the plan's stories first, then the rest of your story bank.
+- **Recording on a plan.** "Record" on a plan now takes the channel, the days the role had been posted, a resume version (filled from the plan's narrative), the story you led with (`story_used`), and the piece of work you sent (`artifact`). The story menu lists the plan's stories first, then the rest of your story bank.
 
 The status `closed` means the role closed with no visible hire. See [plan-interview-strategy.md](plan-interview-strategy.md).
 
@@ -84,6 +86,7 @@ Below the panel, a second part compares the old log with the applications made u
 | Apply in the first week | `days_posted` of 7 or less. Rows with no age count on neither side. |
 | Lead with a story | `story_used` |
 | Follow up once | a recorded follow-up |
+| Send a small piece of work | `artifact` |
 
 A tactic is "Keep" when its group reaches an interview more often, with replies breaking a tie, and "Optional for you" when it does not. Each side needs 10 applications first. After 30 applications under the new steps, an optional tactic shows "Optional for you" on the plan page (the stories, hiring manager and "When a role opens" cards) and in the tracker (the follow-up and open-role alerts). The steps stay, so the person decides. The code is `web/measure.js`.
 
