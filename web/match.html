@@ -274,12 +274,15 @@ function stageLine(r, m) {
   return s ? `<br><span class="small stage">${esc(s.text)}</span>` : "";
 }
 
-function hireHtml(m) {
+// out: the company fails a dealbreaker, so its roles get no plan link.
+function hireHtml(m, out) {
   if (!m.hiring) return "";
   const h = m.hiring;
   const top = [...h.fits, ...h.near].slice(0, 3);
+  // "Plan for this role" aims the plan at that role: its title, its posting's manager line and the narrative for it.
+  const planLink = (r) => !out && r.id ? ` · <a class="small" href="plan.html?company=${encodeURIComponent(m.id)}&role=${encodeURIComponent(r.id)}">Plan for this role</a>` : "";
   return `<div class="hire"><b>Hiring fit:</b> ${esc(hiringLine(h))}
-    ${top.length ? `<ul>${top.map((r) => `<li>${safeUrl(r.url) ? `<a href="${esc(r.url)}" rel="noopener" target="_blank">${esc(r.title)}</a>` : esc(r.title)}${r.location ? ` <span class="status">${esc(r.location)}</span>` : ""}${r.fit.state === "near" ? ` <span class="status">(close to your titles)</span>` : ""}${isNew(r) ? ` <span class="new">New this week</span>` : ""}${stageLine(r, m)}</li>`).join("")}</ul>` : ""}</div>`;
+    ${top.length ? `<ul>${top.map((r) => `<li>${safeUrl(r.url) ? `<a href="${esc(r.url)}" rel="noopener" target="_blank">${esc(r.title)}</a>` : esc(r.title)}${r.location ? ` <span class="status">${esc(r.location)}</span>` : ""}${r.fit.state === "near" ? ` <span class="status">(close to your titles)</span>` : ""}${isNew(r) ? ` <span class="new">New this week</span>` : ""}${planLink(r)}${stageLine(r, m)}</li>`).join("")}</ul>` : ""}</div>`;
 }
 
 function card(m, i, out) {
@@ -291,7 +294,7 @@ function card(m, i, out) {
   return `<li class="co">
     <div class="co-head"><span class="rank">${out ? "" : i + 1}</span><p class="co-name">${esc(m.name)}</p><span class="score" title="Governance score, -100 to 100">${signed(m.score)}</span></div>
     <p class="meta">${esc(m.country)} · <span class="depth d-${m.depth}">${DEPTH_LABELS[m.depth]}</span>${m.review === "unreviewed" ? ` <span class="unrev">Unreviewed</span>` : ""} · evidence for ${m.evidence} of ${m.rows.length} signals · reviewed ${esc(m.last_reviewed)}${m.in_incorruptible ? " · named in <i>Incorruptible</i>" : ""}</p>
-    ${hiring ? `<p class="two"><span><b>Governance</b> ${signed(m.score)}${full}</span></p>${hireHtml(m)}` : full ? `<p class="two">${full}</p>` : ""}
+    ${hiring ? `<p class="two"><span><b>Governance</b> ${signed(m.score)}${full}</span></p>${hireHtml(m, out)}` : full ? `<p class="two">${full}</p>` : ""}
     ${!out && m.score > 0 && needsYou(m.hiring) ? `<p class="best"><b>Best fit:</b> fits your mission and hires for your kinds of work.</p>` : ""}
     ${soonHtml(m)}
     ${m.applied ? `<p class="applied">${esc(m.applied)}</p>` : ""}
