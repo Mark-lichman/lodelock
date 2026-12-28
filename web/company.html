@@ -91,7 +91,7 @@
 </head>
 <body>
 <main>
-  <header><a class="brand" href="./">Lodelock</a><span class="small"><a href="research.html">Research</a> · <a href="match.html">All companies</a></span></header>
+  <header><a class="brand" href="./">Lodelock</a><span class="small"><span id="acctPill"></span><a href="research.html">Research</a> · <a href="match.html">All companies</a></span></header>
   <article id="page" hidden></article>
   <section class="card" id="enrichBox" hidden aria-labelledby="h-enrich">
     <h2 id="h-enrich">Check this company's own pages with AI</h2>
@@ -289,5 +289,6 @@ $("page").addEventListener("click", async (e) => {
 
 start();
 </script>
+<script type="module">import { pill } from "./account-sync.js"; pill(document.getElementById("acctPill"));</script>
 </body>
 </html>

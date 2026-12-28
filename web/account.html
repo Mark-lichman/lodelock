@@ -65,6 +65,18 @@
     <div class="actions"><button class="btn ghost" type="button" id="signout">Sign out on this device</button></div>
   </section>
 
+  <section class="card" id="saved" hidden>
+    <h2>Your saved profile</h2>
+    <p class="small">Save your mission, the titles and levels you want, your places, your pay floor and how long you can search to your account. Then a new device picks them up when you sign in.</p>
+    <p class="small muted">Your resume, summary, skills, stories and narratives never leave this browser.</p>
+    <label><input type="checkbox" id="saveOpt"> Save my profile to my account</label>
+    <p class="small" id="savedState" role="status"></p>
+    <div class="actions">
+      <button class="btn ghost" type="button" id="savedLoad" hidden>Load my saved profile into this browser</button>
+      <button class="btn ghost" type="button" id="savedDelete" hidden>Delete my saved profile</button>
+    </div>
+  </section>
+
   <section class="card" id="pass" hidden>
     <h2>Search pass</h2>
     <div id="passBody"></div>
@@ -90,6 +102,8 @@
 <script type="module">
 import { aiChoice, setChoice, getKey } from "./anthropic.js";
 import { STEP_NAMES } from "./costs.js";
+import { optedIn, setOpt, pushProfile } from "./account-sync.js";
+import { fromSaved, sameAsSaved } from "./saved.js";
 
 const $ = (id) => document.getElementById(id);
 const say = (text, cls = "") => { $("msg").className = cls; $("msg").textContent = text; };
@@ -144,9 +158,60 @@ function drawUsage(rows) {
     ...rows.map((u) => el("tr", {}, el("td", { textContent: u.at.slice(0, 10) }), el("td", { textContent: STEP_NAMES[u.step] ?? u.step }), el("td", { textContent: u.ok ? "Yes" : "No, the call failed" })))));
 }
 
+// --- The saved profile ---
+const local = (k) => { try { return JSON.parse(localStorage.getItem(k) ?? "null"); } catch { return null; } };
+let saved = null;
+
+function drawSaved(note = "") {
+  const mission = local("lodelock_mission"), profile = local("lodelock_profile");
+  $("saveOpt").checked = optedIn();
+  $("savedDelete").hidden = !saved;
+  $("savedLoad").hidden = !saved || sameAsSaved(saved, mission, profile);
+  const state = !saved ? "Nothing saved to your account."
+    : `Saved ${saved.saved_at.slice(0, 10)}${sameAsSaved(saved, mission, profile) ? ", the same as this browser." : ", different from this browser."}`;
+  $("savedState").textContent = [note, state, optedIn() ? "This browser saves each change to your mission and profile." : ""].filter(Boolean).join(" ");
+}
+
+// Puts the saved copy in this browser. The resume, stories and narratives here stay as they are.
+function loadSaved() {
+  const out = fromSaved(saved, local("lodelock_profile"));
+  if (!out) return;
+  try {
+    localStorage.setItem("lodelock_mission", JSON.stringify(out.mission));
+    if (out.profile) localStorage.setItem("lodelock_profile", JSON.stringify(out.profile));
+  } catch {}
+}
+
+async function readSaved() {
+  const r = await fetch("/api/lodelock/account/profile").catch(() => null);
+  saved = r?.ok ? (await r.json()).saved ?? null : null;
+}
+
+$("saveOpt").onchange = async () => {
+  const on = $("saveOpt").checked;
+  if (!on) { setOpt(false); return drawSaved(saved ? "Saving is off. Your saved copy stays until you delete it." : "Saving is off."); }
+  const res = await pushProfile({ force: true });
+  if (!res.ok) { $("saveOpt").checked = false; return drawSaved(res.error); }
+  setOpt(true);
+  await readSaved();
+  drawSaved("Saved.");
+};
+$("savedLoad").onclick = () => {
+  if (local("lodelock_mission") && !confirm("This replaces the mission, titles, places and pay floor in this browser with your saved copy. Your resume and stories stay. Go on?")) return;
+  loadSaved();
+  drawSaved("Loaded into this browser.");
+};
+$("savedDelete").onclick = async () => {
+  const r = await post("/profile/delete");
+  if (!r.ok) return drawSaved("Could not delete it. Try again in a minute.");
+  saved = null;
+  setOpt(false);
+  drawSaved("Deleted. Saving is off.");
+};
+
 function draw(me) {
   $("signin").hidden = me.signed_in;
-  for (const id of ["account", "pass", "usage"]) $(id).hidden = !me.signed_in;
+  for (const id of ["account", "saved", "pass", "usage"]) $(id).hidden = !me.signed_in;
   $("how").hidden = false;
   if (!me.signed_in) return;
   $("who").textContent = `Signed in as ${me.email}.`;
@@ -177,8 +242,14 @@ async function load() {
   }
   const r = await fetch("/api/lodelock/account").catch(() => null);
   if (!r || r.status === 404 || !r.headers.get("Content-Type")?.includes("json")) { $("off").hidden = false; $("how").hidden = true; return; }
-  draw(await r.json());
+  const me = await r.json();
+  draw(me);
   drawChoice();
+  if (!me.signed_in) return;
+  await readSaved();
+  // A new device: right after sign-in, with no mission here yet, the saved copy loads by itself.
+  if (token && saved && !local("lodelock_mission")) { loadSaved(); drawSaved("Your saved profile is loaded into this browser."); }
+  else drawSaved();
 }
 
 $("signinForm").onsubmit = async (e) => {

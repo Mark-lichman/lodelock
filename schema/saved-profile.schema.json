@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Mark-lichman/lodelock/schema/saved-profile.schema.json",
+  "title": "Lodelock saved profile",
+  "description": "What a signed-in person saves to their account: the mission, what they want and how long they can search. It never holds the resume text, the summary, skills, experience or stories. See docs/plan-launch-jointlc.md, phase 1.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format", "saved_at", "mission"],
+  "properties": {
+    "format": { "const": "lodelock-saved/1" },
+    "saved_at": { "type": "string", "format": "date-time" },
+    "mission": { "$ref": "https://github.com/Mark-lichman/lodelock/schema/mission.schema.json" },
+    "want": { "$ref": "https://github.com/Mark-lichman/lodelock/schema/profile.schema.json#/properties/want" },
+    "search": { "$ref": "https://github.com/Mark-lichman/lodelock/schema/profile.schema.json#/properties/search" }
+  }
+}

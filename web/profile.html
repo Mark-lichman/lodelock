@@ -58,7 +58,7 @@
 </head>
 <body>
 <main>
-  <header><a class="brand" href="./">Lodelock</a><span class="muted small">Step 1 of 3: profile</span></header>
+  <header><a class="brand" href="./">Lodelock</a><span class="small"><span id="acctPill"></span><span class="muted">Step 1 of 3: profile</span></span></header>
   <h1 tabindex="-1">Your profile</h1>
   <p class="muted">Paste your resume and say what work you want. The profile stays in this browser. Nothing leaves it unless you press a button that says so.</p>
 
@@ -161,6 +161,7 @@
 import { emptyProfile, localRead, applyRead, aiReadRequest, checkProfile, cleanRead, fromScoutProfileMd, toScoutProfileMd, toScoutConfig, inferWant,
   SKILL_LEVELS, FUNCTIONS, LEVELS, STAGES, SEARCH_MONTHS, SEARCH_KEY, searchMonths, TIME_QUESTION } from "./profile.js";
 import { READ_STEP } from "./ai.js";
+import { schedulePush } from "./account-sync.js";
 import { STORY_FIELDS, STORY_LIMITS, STORY_LABELS, STORY_MAX, storyHint, NARRATIVE_MAX } from "./stories.js";
 import { runWithKey } from "./anthropic.js";
 import { aiRoute, keyBar, siteSaysNo, afterKeyError, passProblem } from "./ai-choice.js";
@@ -326,6 +327,7 @@ function save() {
   profile = collect();
   if (!showErrors(checkProfile(profile))) return false;
   try { localStorage.setItem("lodelock_profile", JSON.stringify(profile)); localStorage.setItem(SEARCH_KEY, JSON.stringify({ months: profile.search.months })); } catch {}
+  schedulePush();
   return true;
 }
 
@@ -428,5 +430,6 @@ $("exportScout").onclick = () => {
 draw();
 $("readMsg").textContent = "";
 </script>
+<script type="module">import { pill } from "./account-sync.js"; pill(document.getElementById("acctPill"));</script>
 </body>
 </html>

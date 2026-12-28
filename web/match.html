@@ -86,7 +86,7 @@
 </head>
 <body>
 <main>
-  <header><a class="brand" href="./">Lodelock</a><span class="small"><span class="muted" id="count"></span> · <a href="research.html">Research</a></span></header>
+  <header><a class="brand" href="./">Lodelock</a><span class="small"><span id="acctPill"></span><span class="muted" id="count"></span> · <a href="research.html">Research</a></span></header>
 
   <section id="nomission" hidden>
     <h1>First, make your mission</h1>
@@ -147,6 +147,7 @@ import { matchAll, highlights, FIT_LABELS, DEALBREAKER_LABELS } from "./match.js
 import { DEPTH_LABELS } from "./evidence.js";
 import { sourceList } from "./company.js";
 import { SEARCH_KEY, searchMonths } from "./profile.js";
+import { schedulePush } from "./account-sync.js";
 import { growthIndex, soonSigns, layoffCaution, soonRank } from "./growth.js";
 import { isNew } from "./timing.js";
 import { stageNote } from "./followup.js";
@@ -234,6 +235,7 @@ $("fileInput").onchange = async (e) => {
   const m = parse(await file.text());
   if (!isMission(m)) { $("fileErr").textContent = "That file is not a Lodelock mission file."; $("fileErr").hidden = false; return; }
   save("lodelock_mission", m);
+  schedulePush();
   $("nomission").hidden = true;
   render(m);
 };
@@ -318,7 +320,7 @@ $("months").onchange = () => {
   const months = Number($("months").value);
   save(SEARCH_KEY, { months });
   chosen = months;
-  if (profile) { profile.search = { ...profile.search, months }; save("lodelock_profile", profile); }
+  if (profile) { profile.search = { ...profile.search, months }; save("lodelock_profile", profile); schedulePush(); }
   applyDefaults(months);
   if (current) render(current);
 };
@@ -398,5 +400,6 @@ function render(mission) {
 
 start();
 </script>
+<script type="module">import { pill } from "./account-sync.js"; pill(document.getElementById("acctPill"));</script>
 </body>
 </html>
