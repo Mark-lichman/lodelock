@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.4.0 (the launch release)
+
+Accounts that keep a profile across devices, requests for new companies and a daily email of new roles, for the launch on jointlc.org. See docs/plan-launch-jointlc.md.
+
+- **Saved profile:** a signed-in member saves the mission, what they want and the search length to the account, off by default. It never saves the resume, skills or stories. A new device loads the saved copy after sign-in. Delete removes it at once. See docs/search-pass.md.
+- **Header pill:** every page but the account page shows "Sign in", or "Signed in" with the pass days left.
+- **Request a company:** `POST /v1/intake/request` takes a name, a website and an optional job board. It checks the site and the employer rules, adds the company as unreviewed, runs the benefit corporation check and queues enrichment. A signed-in member can ask for an email when the company is scored.
+- **Daily email:** a member with a saved profile turns on an email of new open roles that fit. The cron scores them once a day at `DAILY_HOUR` with no Claude call, at most 15 roles and 3 per company, and posts one event per account to the CRM.
+- **Search pass setup:** the pass costs $5.46, so $5.00 is left after the Stripe fee. docs/search-pass.md holds the tag-based payment workflow, the pass end workflow and tests P1 to P7.
+- **Migrations:** `0010_saved_profiles.sql`, `0011_company_watches.sql` and `0012_daily_email.sql`.
+
 ## 0.3.0 (the interview release)
 
 Open access on a person's own key or a search pass, signs that a company will hire soon, and the steps from an application to an interview. See docs/plan-open-access.md, docs/plan-interview-strategy.md and docs/plan-launch-jointlc.md.
