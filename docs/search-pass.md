@@ -64,13 +64,38 @@ A local run sets `GHL_TOKEN`, `SIGNIN_WEBHOOK_URL`, `SCORED_WEBHOOK_URL`, `DAILY
 ## CRM setup
 
 1. **Custom field.** Add a contact field `lodelock_pass_until`, type date. Copy its id into `GHL_PASS_FIELD_ID`.
-2. **Product and payment page.** One product, "Lodelock search pass", at $5, with $10 and $20 supporter prices. Charge through Stripe. Let the page fill the email from `?email=`.
-3. **Payment workflow.** Trigger: payment received for the product. Actions: add the tag `lodelock-pass`, and set `lodelock_pass_until` to 90 days from today. If the date is still in the future, add 90 days to it instead, so a renewal does not cut days.
+2. **Product and payment page.** One product, "Lodelock search pass", at $5.46, so $5.00 is left after the Stripe fee (2.9% + $0.30). Charge through Stripe. The price holds the fee, so the page shows no fee line. Let the page fill the email from `?email=`. Set the page URL as `PASS_PAGE_URL`.
+3. **Payment workflow.** Trigger: payment received for the product. The CRM's If/else cannot compare a date with today, so the tag `lodelock-pass` marks a running pass.
+   - Tag on and a date set: add 90 days to `lodelock_pass_until`, so a renewal does not cut days.
+   - Otherwise: set `lodelock_pass_until` to today + 90 and add the tag.
+3b. **Pass end workflow.** Trigger: custom date reminder on `lodelock_pass_until`, one day after. Action: remove the tag `lodelock-pass`. The date stays on the contact.
 4. **Sign-in workflow.** Trigger: the inbound webhook at `SIGNIN_WEBHOOK_URL`. The Worker posts `{ event: "lodelock-signin", email, link, expires_minutes: 30, tags: ["lc-lodelock-signin"] }`. Send the email only to an existing contact with the `lc-intent-lodelock` tag, so the form cannot email strangers. The email holds the link and says it works once, for 30 minutes. Do not save the link on the contact.
 5. **Scored company workflow.** Trigger: the inbound webhook at `SCORED_WEBHOOK_URL`. The Worker posts `{ event: "lodelock-scored", email, company, link, tags: ["lc-lodelock-scored"] }` when a maintainer reviews a company that a member asked about. Send the email only to an existing contact with the `lc-intent-lodelock` tag. The email names the company and links to its page. See [database.md](database.md#intake).
 6. **Daily email opt-in workflow.** Trigger: the inbound webhook at `DAILY_OPT_WEBHOOK_URL`. The Worker posts `{ event: "lodelock-daily-on" or "lodelock-daily-off", email, tags: ["lodelock-daily"] }`. Branch on the event: add or remove the `lodelock-daily` tag on an existing contact with the `lc-intent-lodelock` tag.
 7. **Daily email workflow.** Trigger: the inbound webhook at `DAILY_WEBHOOK_URL`. The Worker posts `{ event: "lodelock-daily", email, subject, html, text, count, tags: ["lodelock-daily"] }`. Send `html` with `subject` only to a contact with the `lodelock-daily` tag who has not unsubscribed. The CRM adds the unsubscribe link. Each post runs a premium trigger, so it costs money per email.
 8. **Token.** Create a private integration with `contacts.readonly`. Before launch, check one contact by hand with `GET https://services.leadconnectorhq.com/contacts/search/duplicate?locationId=...&email=...` and the `Version: 2021-07-28` header. Lodelock expects `contact.tags` and `contact.customFields[{ id, value }]` in the answer. Tests use a fake CRM, so this answer is not yet checked against the live API.
+
+### Payment workflow tests
+
+Run these before the payment workflow goes live, and again after any change to it. They spend no money.
+
+- **Test page.** A copy of the payment page with Payment Mode set to Test. Stripe test mode takes the card `4242 4242 4242 4242`, any future date, any CVC.
+- **Test contacts.** Use `@example.com` addresses only. Delete them and the test page when the run ends.
+- **Today.** The CRM counts days in the account's time zone. An expected date may differ by one day from a UTC date.
+
+| # | Before the payment | Payment | After the payment |
+|---|---|---|---|
+| P1 | No contact for the email | Pass, test card | A contact exists with the tag `lodelock-pass`, and `lodelock_pass_until` is today + 90 |
+| P2 | Tag on, `lodelock_pass_until` is today + 30 | Pass, test card | `lodelock_pass_until` is today + 120, so the renewal keeps the 30 days left |
+| P3 | Tag off, `lodelock_pass_until` is today − 10 (an ended pass) | Pass, test card | The tag is back on, and `lodelock_pass_until` is today + 90, not today + 80 |
+| P4 | Contact with no tag and no date | Another product, test card | No `lodelock-pass` tag, and `lodelock_pass_until` stays empty |
+| P5 | Contact with no tag and no date | Pass, declined card `4000 0000 0000 0002` | No tag and no date, because no payment went through |
+| P6 | After P1, with the token set | None | The contact read in step 8 returns the tag, and `fieldDate` of the field value gives the same date as the contact page |
+| P7 | Tag on, `lodelock_pass_until` is today | None, wait one day | The pass end workflow removes the tag the next day, and the date stays |
+
+Each run checks the workflow's execution log too: one run per payment in P1 to P3, and none in P4 and P5.
+
+The reminder runs once a day. If a member pays on the day after the end, before the reminder runs, the renewal adds 90 days to the old date. That member gets 89 days, not 90.
 
 ## The daily job email
 
