@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.4.1
+## 0.4.1 (the price text fix)
 
 - **Pass price text:** the account page and the AI choice card show $5.46, the price on the payment page.
 
