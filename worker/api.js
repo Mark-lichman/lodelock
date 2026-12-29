@@ -9,7 +9,9 @@ import { growthEventError } from "../web/growth.js";
 import { enrich, signalsFrom, fetchPages, checkCandidates } from "./enrich.js";
 import { ENRICH_MAX_CANDIDATES } from "../web/ai.js";
 import { usageError, summarize, passCaps } from "../web/costs.js";
-import { handleIntake } from "./intake.js";
+import { handleIntake, handleRequest } from "./intake.js";
+import { accountOf } from "./pass.js";
+import { addWatch, notifyScored } from "./watch.js";
 import { checkBoards, getPosting } from "./roles.js";
 import { SIGNALS } from "../web/mission.js";
 
@@ -277,6 +279,24 @@ export async function handleApi(req, env, deps = {}) {
     return send({ ok: true, ...rest });
   }
 
+  // POST /intake/request: a person asks Lodelock to score a company: { name, website, board_url?, notify? }.
+  // notify adds a watch for a signed-in member, so the CRM emails them when a maintainer marks the company reviewed.
+  if (req.method === "POST" && parts[0] === "intake" && parts[1] === "request" && parts.length === 2) {
+    const ip = req.headers.get("CF-Connecting-IP") || "local";
+    const sender = `ip:${(await sha256Hex(`lodelock-intake:${ip}`)).slice(0, 16)}`;
+    if (env.INTAKE_LIMIT && !(await env.INTAKE_LIMIT.limit({ key: sender })).success) return send({ error: "Too many requests. Wait a minute." }, 429);
+    if (!deps.fetch) return send({ error: "Requests are not set up on this server." }, 503);
+    const b = await body(req, 2000);
+    if (b.error) return b.error;
+    const { status, data } = await handleRequest(db, b.data, { sender, fetchFn: deps.fetch });
+    if (b.data?.notify === true && data.company_id) {
+      const account = await accountOf(req, env);
+      data.watching = account ? await addWatch(db, account, data.company_id) : false;
+      if (!account) data.watch_note = "Sign in to get an email when it is scored.";
+    }
+    return send(data, status, { "Cache-Control": "no-store" });
+  }
+
   // POST /intake: companies, boards and roles from a sender such as verified-job-scout. A scout key raises the limits.
   if (req.method === "POST" && parts[0] === "intake" && parts.length === 1) {
     const writer = await writerFor(req, env);
@@ -305,7 +325,9 @@ export async function handleApi(req, env, deps = {}) {
       if (!company || company.id !== parts[1]) return send({ error: "The company id must match the path." }, 400);
       if (!validateCompany(company)) return send({ error: "The company fails the schema.", details: validateCompany.errors.slice(0, 20) }, 422);
       const { created } = await putCompany(db, company, { writer, reason: reasonOf(reason) });
-      return send({ ok: true, created }, created ? 201 : 200);
+      // A reviewed company tells each member who asked to hear about it. A failed post is tried again on the next PUT.
+      const notified = company.review === "reviewed" ? await notifyScored(env, company, { origin: url.origin, fetchFn: deps.fetch }) : undefined;
+      return send({ ok: true, created, ...(notified?.sent || notified?.failed || notified?.waiting ? { notified } : {}) }, created ? 201 : 200);
     }
 
     // PUT /companies/<id>/growth: a maintainer or fetcher adds growth signals from public records.

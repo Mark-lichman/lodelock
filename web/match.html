@@ -136,6 +136,11 @@
       <p class="muted small">Nobody has gathered governance evidence for these companies yet, so they have no score. They came from job boards. <span id="uncheckedSort"></span> Open a company page to see what is known.</p>
       <ul class="plain" id="unchecked"></ul>
     </details>
+    <details id="requestBox">
+      <summary><h2 style="display:inline">Don't see a company? Ask us to score it</h2></summary>
+      <p class="muted small">Give the company's website. Lodelock checks that it answers and runs the free checks now. A maintainer reviews it next.</p>
+      <div id="requestForm"></div>
+    </details>
     <p class="muted small" style="margin-top:28px">Governance and hiring fit are two scores. There is no blended score. Hiring fit counts open roles that fit your profile and roles like yours seen in the last 12 months. The registry is public and every claim cites its source. "Claimed" evidence counts half, because only secondary sources back it. "Light evidence" means no filing and none of the company's own words: press, founder posts or inferences only, so each signal counts at most a third to a half. The research behind the search length and the hiring signs is on <a href="research.html">the research page</a>. Found an error? Open an issue at <a href="https://github.com/Mark-lichman/lodelock">github.com/Mark-lichman/lodelock</a>.</p>
   </section>
 
@@ -143,6 +148,7 @@
 </main>
 
 <script type="module">
+import { requestForm } from "./request.js";
 import { matchAll, highlights, FIT_LABELS, DEALBREAKER_LABELS } from "./match.js";
 import { DEPTH_LABELS } from "./evidence.js";
 import { sourceList } from "./company.js";
@@ -398,6 +404,9 @@ function render(mission) {
   $("results").querySelector("h1").focus({ preventScroll: true });
 }
 
+
+// The request form draws when the person opens it, so the page makes no account call before then.
+$("requestBox").addEventListener("toggle", () => { if ($("requestBox").open && !$("requestForm").childElementCount) requestForm($("requestForm")); });
 start();
 </script>
 <script type="module">import { pill } from "./account-sync.js"; pill(document.getElementById("acctPill"));</script>

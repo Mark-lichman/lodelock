@@ -50,10 +50,12 @@ The pass stays off until every one of these is set.
 | `GHL_PASS_FIELD_ID` | var | The id of the `lodelock_pass_until` custom field |
 | `PASS_PAGE_URL` | var | The CRM payment page. The Worker adds `?email=` |
 | `ACCOUNT_PAGE` | var, optional | Where sign-in links land. Default `/lodelock/account.html` |
+| `SCORED_WEBHOOK_URL` | secret, optional | The CRM inbound webhook for "Email me when it is scored". Unset, the watches wait |
+| `COMPANY_PAGE` | var, optional | The company page that scored emails link to. Default `/lodelock/company.html` |
 
 On jointlc.org, `GHL_TOKEN` defaults to the site's own token. `LODELOCK_GHL_TOKEN` overrides it.
 
-A local run sets `GHL_TOKEN` and `SIGNIN_WEBHOOK_URL` to `off`. Then no CRM call happens, `LOCAL_PASS_UNTIL` stands in for every member's date, and the sign-in link prints in the `wrangler dev` console.
+A local run sets `GHL_TOKEN`, `SIGNIN_WEBHOOK_URL` and `SCORED_WEBHOOK_URL` to `off`. Then no CRM call happens, `LOCAL_PASS_UNTIL` stands in for every member's date, and the sign-in link prints in the `wrangler dev` console.
 
 ## CRM setup
 
@@ -61,10 +63,10 @@ A local run sets `GHL_TOKEN` and `SIGNIN_WEBHOOK_URL` to `off`. Then no CRM call
 2. **Product and payment page.** One product, "Lodelock search pass", at $5, with $10 and $20 supporter prices. Charge through Stripe. Let the page fill the email from `?email=`.
 3. **Payment workflow.** Trigger: payment received for the product. Actions: add the tag `lodelock-pass`, and set `lodelock_pass_until` to 90 days from today. If the date is still in the future, add 90 days to it instead, so a renewal does not cut days.
 4. **Sign-in workflow.** Trigger: the inbound webhook at `SIGNIN_WEBHOOK_URL`. The Worker posts `{ event: "lodelock-signin", email, link, expires_minutes: 30, tags: ["lc-lodelock-signin"] }`. Send the email only to an existing contact with the `lc-intent-lodelock` tag, so the form cannot email strangers. The email holds the link and says it works once, for 30 minutes. Do not save the link on the contact.
-5. **Token.** Create a private integration with `contacts.readonly`. Before launch, check one contact by hand with `GET https://services.leadconnectorhq.com/contacts/search/duplicate?locationId=...&email=...` and the `Version: 2021-07-28` header. Lodelock expects `contact.tags` and `contact.customFields[{ id, value }]` in the answer. Tests use a fake CRM, so this answer is not yet checked against the live API.
+5. **Scored company workflow.** Trigger: the inbound webhook at `SCORED_WEBHOOK_URL`. The Worker posts `{ event: "lodelock-scored", email, company, link, tags: ["lc-lodelock-scored"] }` when a maintainer reviews a company that a member asked about. Send the email only to an existing contact with the `lc-intent-lodelock` tag. The email names the company and links to its page. See [database.md](database.md#intake).
+6. **Token.** Create a private integration with `contacts.readonly`. Before launch, check one contact by hand with `GET https://services.leadconnectorhq.com/contacts/search/duplicate?locationId=...&email=...` and the `Version: 2021-07-28` header. Lodelock expects `contact.tags` and `contact.customFields[{ id, value }]` in the answer. Tests use a fake CRM, so this answer is not yet checked against the live API.
 
 ## Still open
 
 - The refund rule.
 - Sales tax on the pass. Some states tax digital services.
-- The header pill (design screen 5) and a profile saved to the account. Neither is built.

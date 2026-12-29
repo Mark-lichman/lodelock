@@ -107,6 +107,11 @@
     <p id="enrichMsg" aria-live="polite"></p>
   </section>
   <p class="err" id="loadErr" hidden></p>
+  <section class="card" id="requestBox" hidden aria-labelledby="h-request">
+    <h2 id="h-request">Ask Lodelock to score it</h2>
+    <p class="small">Give the company's website. Lodelock checks that it answers and runs the free checks now. A maintainer reviews it next.</p>
+    <div id="requestForm"></div>
+  </section>
 </main>
 
 <script type="module">
@@ -116,6 +121,7 @@ import { reportsTo, managerSearchUrl } from "./timing.js";
 import { ENRICH_STEP } from "./ai.js";
 import { runWithKey } from "./anthropic.js";
 import { aiRoute, keyBar, afterKeyError, passProblem } from "./ai-choice.js";
+import { requestForm } from "./request.js";
 
 const $ = (id) => document.getElementById(id);
 const parse = (s) => { try { return JSON.parse(s); } catch { return null; } };
@@ -138,7 +144,14 @@ async function start() {
     registry = await r.json();
   } catch { return fail("Could not load the company registry. Reload the page to try again."); }
   company = registry.companies.find((c) => c.id === id);
-  if (!company) return fail("That company is not in the registry.");
+  // A company someone asked for lives in the database until the next registry build.
+  const api = `/api/lodelock/v1/companies/${encodeURIComponent(id)}`;
+  if (!company) company = await fetch(api).then((r) => (r.ok ? r.json() : null)).then((d) => d?.company ?? null).catch(() => null);
+  if (!company) {
+    fail("That company is not in the registry.");
+    $("requestBox").hidden = false;
+    return requestForm($("requestForm"));
+  }
   mission = load("lodelock_mission");
   if (!isMission(mission)) mission = null;
   profile = load("lodelock_profile");
@@ -147,7 +160,6 @@ async function start() {
   draw();
   $("page").querySelector("h1").focus({ preventScroll: true });
   // Evidence waiting for review and the roles come from the database API, where it runs. The page works without it.
-  const api = `/api/lodelock/v1/companies/${encodeURIComponent(id)}`;
   const [meta, live] = await Promise.all([
     fetch(api).then((r) => (r.ok ? r.json() : null)).catch(() => null),
     fetch(`${api}/roles?open=1&live=1`).then((r) => (r.ok ? r.json() : null)).catch(() => null),
