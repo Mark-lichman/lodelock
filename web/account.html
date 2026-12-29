@@ -77,6 +77,14 @@
     </div>
   </section>
 
+  <section class="card" id="daily" hidden>
+    <h2>Daily job email</h2>
+    <p class="small">Once a day, up to 15 new open roles that fit your titles, places and pay floor, each with its company's mission score. It reads your saved profile on the server, with the free rules and no AI. A day with no new role sends nothing.</p>
+    <label><input type="checkbox" id="dailyOpt"> Email me new roles that fit</label>
+    <p class="small" id="dailyState" role="status"></p>
+    <p class="small muted">Rather keep everything on your own computer? <a href="https://github.com/Mark-lichman/verified-job-scout">Run the scout yourself instead</a>.</p>
+  </section>
+
   <section class="card" id="pass" hidden>
     <h2>Search pass</h2>
     <div id="passBody"></div>
@@ -195,6 +203,7 @@ $("saveOpt").onchange = async () => {
   setOpt(true);
   await readSaved();
   drawSaved("Saved.");
+  drawDaily();
 };
 $("savedLoad").onclick = () => {
   if (local("lodelock_mission") && !confirm("This replaces the mission, titles, places and pay floor in this browser with your saved copy. Your resume and stories stay. Go on?")) return;
@@ -203,20 +212,45 @@ $("savedLoad").onclick = () => {
 };
 $("savedDelete").onclick = async () => {
   const r = await post("/profile/delete");
-  if (!r.ok) return drawSaved("Could not delete it. Try again in a minute.");
+  const out = await r.json().catch(() => ({}));
+  if (!r.ok) return drawSaved(out.error || "Could not delete it. Try again in a minute.");
   saved = null;
   setOpt(false);
-  drawSaved("Deleted. Saving is off.");
+  if (out.daily_off) dailyState = { ...dailyState, on: false };
+  drawSaved(out.daily_off ? "Deleted. Saving and the daily email are off." : "Deleted. Saving is off.");
+  drawDaily();
+};
+
+// --- The daily job email ---
+let dailyState = { on: false, ready: false };
+function drawDaily(note = "") {
+  const box = $("dailyOpt");
+  box.checked = dailyState.on;
+  const needs = !dailyState.ready ? "The daily email is not set up on this site yet."
+    : !saved && !dailyState.on ? "Save your profile to your account first. The email reads it on the server."
+    : !dailyState.on && !saved?.want?.titles?.length ? "Add the titles you want on the profile page, then save again." : "";
+  box.disabled = !dailyState.ready || (!dailyState.on && !!needs);
+  const state = dailyState.on ? "On. The email comes from the community's address, and every email has an unsubscribe link." : "";
+  $("dailyState").textContent = [note, needs, state].filter(Boolean).join(" ");
+}
+$("dailyOpt").onchange = async () => {
+  const on = $("dailyOpt").checked;
+  $("dailyOpt").disabled = true;
+  const r = await post("/daily", { on });
+  const out = await r.json().catch(() => ({}));
+  if (r.ok) dailyState = out.daily;
+  drawDaily(r.ok ? (on ? "Turned on." : "Turned off.") : out.error || "Could not change it. Try again in a minute.");
 };
 
 function draw(me) {
   $("signin").hidden = me.signed_in;
-  for (const id of ["account", "saved", "pass", "usage"]) $(id).hidden = !me.signed_in;
+  for (const id of ["account", "saved", "daily", "pass", "usage"]) $(id).hidden = !me.signed_in;
   $("how").hidden = false;
   if (!me.signed_in) return;
   $("who").textContent = `Signed in as ${me.email}.`;
   drawPass(me);
   drawUsage(me.usage ?? []);
+  if (me.daily) dailyState = me.daily;
   if (next && me.pass?.active) $("msg").append(" ", el("a", { href: next, textContent: "Back to where you were" }));
 }
 
@@ -250,6 +284,7 @@ async function load() {
   // A new device: right after sign-in, with no mission here yet, the saved copy loads by itself.
   if (token && saved && !local("lodelock_mission")) { loadSaved(); drawSaved("Your saved profile is loaded into this browser."); }
   else drawSaved();
+  drawDaily();
 }
 
 $("signinForm").onsubmit = async (e) => {

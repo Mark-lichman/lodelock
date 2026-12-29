@@ -11,6 +11,7 @@ import { PASS_CAPS, PASS_DAYS, STEP_NAMES } from "../web/costs.js";
 import { passUsed, accountUsage } from "./db/store.js";
 import validateSaved from "./db/validate-saved-profile.js";
 import { SAVED_MAX_BYTES } from "../web/saved.js";
+import { postEvent, optEvent } from "./daily.js";
 
 const COOKIE = "lodelock_account";
 const YEAR = 365 * 24 * 3600;
@@ -60,7 +61,7 @@ export async function accountOf(req, env, now = Date.now()) {
   const [id, exp, sig] = raw.slice(COOKIE.length + 1).split(".");
   if (!/^[a-f0-9]{24}$/.test(id || "") || !/^\d+$/.test(exp || "") || !sig || Number(exp) * 1000 < now) return null;
   if (!same(sig, await sign(env.ACCOUNT_SECRET, `${id}.${exp}`))) return null;
-  return env.DB.prepare("SELECT id, email, pass_until, pass_checked_at FROM accounts WHERE id = ?").bind(id).first();
+  return env.DB.prepare("SELECT id, email, pass_until, pass_checked_at, daily_on FROM accounts WHERE id = ?").bind(id).first();
 }
 
 const setCookie = (url, value, maxAge) =>
@@ -171,6 +172,31 @@ async function putSaved(req, env, account) {
   return json({ ok: true, saved_at: at });
 }
 
+// --- The daily job email (docs/plan-launch-jointlc.md, phase 3) ---
+
+const dailyReady = (env) => !!(env.DAILY_WEBHOOK_URL && env.DAILY_OPT_WEBHOOK_URL && env.SITE_ORIGIN);
+
+// Turns the email on or off. The CRM workflow adds or removes the lodelock-daily tag, so the CRM changes first.
+async function setDaily(env, account, on, deps) {
+  if (!(await postEvent(env.DAILY_OPT_WEBHOOK_URL, optEvent(account.email, on), deps.fetch))) return false;
+  await env.DB.prepare("UPDATE accounts SET daily_on = ? WHERE id = ?").bind(on ? 1 : 0, account.id).run();
+  return true;
+}
+
+// POST /account/daily {on}: needs the saved profile with at least one title, since the email reads it on the server.
+async function daily(req, env, account, deps) {
+  if (!dailyReady(env)) return json({ error: "The daily email is not set up on this site yet." }, 503);
+  const b = await readJson(req);
+  if (typeof b?.on !== "boolean") return json({ error: "Send on: true or false." }, 400);
+  if (b.on) {
+    const saved = await getSaved(env, account);
+    if (!saved) return json({ error: "Save your profile to your account first. The email reads it on the server." }, 409);
+    if (!saved.want?.titles?.length) return json({ error: "Add the titles you want on the profile page first, then save again." }, 409);
+  }
+  if (!(await setDaily(env, account, b.on, deps))) return json({ error: "We could not reach the community CRM. Try again in a minute." }, 502);
+  return json({ ok: true, daily: { on: b.on, ready: true } });
+}
+
 // POST /account/signin {email}: makes a one-time link and hands it to the CRM, which emails it.
 // It answers the same whether or not the email has an account, so it does not tell who is a member.
 async function signin(req, env, url, deps) {
@@ -207,7 +233,7 @@ async function verify(req, env, url, deps) {
   const used = await env.DB.prepare("UPDATE signin_tokens SET used_at = ? WHERE hash = ? AND used_at IS NULL AND expires_at > ?").bind(now, hash, now).run();
   if (!(used?.meta?.changes ?? used?.changes)) return json({ error: "This sign-in link has expired or was used. Send a new one." }, 410);
   const { email } = await env.DB.prepare("SELECT email FROM signin_tokens WHERE hash = ?").bind(hash).first();
-  let account = await env.DB.prepare("SELECT id, email, pass_until, pass_checked_at FROM accounts WHERE email = ?").bind(email).first();
+  let account = await env.DB.prepare("SELECT id, email, pass_until, pass_checked_at, daily_on FROM accounts WHERE email = ?").bind(email).first();
   if (!account) {
     const id = hex(crypto.getRandomValues(new Uint8Array(12)));
     await env.DB.prepare("INSERT INTO accounts (id, email, created_at) VALUES (?, ?, ?)").bind(id, email, now).run();
@@ -221,7 +247,8 @@ async function verify(req, env, url, deps) {
 async function show(env, account) {
   const pass = await passState(env.DB, account);
   const usage = await accountUsage(env.DB, account.id);
-  return { signed_in: true, email: account.email, checked_at: account.pass_checked_at, pass, buy_url: buyUrl(env, account.email), usage };
+  return { signed_in: true, email: account.email, checked_at: account.pass_checked_at, pass, buy_url: buyUrl(env, account.email), usage,
+    daily: { on: account.daily_on === 1, ready: dailyReady(env) } };
 }
 
 // The CRM payment page with the member email filled in.
@@ -255,12 +282,21 @@ export async function handleAccount(req, env, deps = { fetch: (u, o) => fetch(u,
   if (sub === "/signin") return signin(req, env, url, deps);
   if (sub === "/verify") return verify(req, env, url, deps);
   if (sub === "/signout") return json({ ok: true }, 200, { "Set-Cookie": setCookie(url, "", 0) });
+  if (sub === "/daily") {
+    const account = await accountOf(req, env);
+    if (!account) return json({ error: "Sign in first." }, 401);
+    return daily(req, env, account, deps);
+  }
   if (sub === "/profile" || sub === "/profile/delete") {
     const account = await accountOf(req, env);
     if (!account) return json({ error: "Sign in first." }, 401);
     if (sub === "/profile") return putSaved(req, env, account);
+    // The daily email reads the saved profile, so deleting it turns the email off too.
+    if (account.daily_on === 1 && !(await setDaily(env, account, false, deps))) {
+      return json({ error: "We could not turn off your daily email in the community CRM, so the profile stays. Try again in a minute." }, 502);
+    }
     await env.DB.prepare("DELETE FROM saved_profiles WHERE account_id = ?").bind(account.id).run();
-    return json({ ok: true, deleted: true });
+    return json({ ok: true, deleted: true, daily_off: account.daily_on === 1 });
   }
   if (sub === "/refresh") {
     const account = await accountOf(req, env);
