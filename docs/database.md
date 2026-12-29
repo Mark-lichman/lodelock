@@ -85,6 +85,17 @@ A new company gets `review: unreviewed`, country `XX` (unknown) until a maintain
 
 **Roles.** Each role is stored by `<ats>:<board>:<job id>`, with a function (engineering, product, design, data, research, other) and a level read from its title. `first_seen` is the posting date or the first day a sender saw it, and `last_seen` moves on every send. When a keyed sender marks an item `complete`, open roles of that board missing from the list get `closed_at`. A role that comes back reopens. Without a key, the Worker keeps only the roles the board itself lists now, and closes nothing.
 
+**A person asks for a company.** `POST /api/lodelock/v1/intake/request` takes `{ "name", "website", "board_url" (optional), "notify" (optional) }` from the "Ask Lodelock to score it" form on the match page and on a company page that finds no company. It needs no key. In order, the Worker:
+
+1. Checks the input. The website must be the company's own, not a job board host. A board link must be Greenhouse, Ashby, Lever, Workable or SmartRecruiters.
+2. Refuses a job board, an aggregator or a staffing agency.
+3. Answers `known` with the company's id when a known board, the same website or the same name matches.
+4. Allows 5 new companies a day per IP (stored as a hash), inside the 50 a day for all intake.
+5. Checks that the website answers, and that a given board answers.
+6. Adds the company as `unreviewed`, runs the free benefit corporation check on its own pages (`worker/own-pages.js`, the same check as `scripts/free-checks.mjs`) and queues it for enrichment. The reply gives its place in the queue.
+
+With `notify: true`, a signed-in member watches the company while it is unreviewed, at most 20 at a time. When a maintainer `PUT`s the record with `review: reviewed`, the Worker posts one `lodelock-scored` event per watcher to `SCORED_WEBHOOK_URL`: `{ event, email, company, link, tags: ["lc-lodelock-scored"] }`. A CRM workflow emails it. A failed post is tried again on the next `PUT`. With no `SCORED_WEBHOOK_URL`, the watches wait. A local run sets it to `off`, and the Worker prints each event. The intake log keeps the company and the board, never the email.
+
 **The enrichment queue.** A cron trigger runs each hour at minute 17. It enriches at most `ENRICH_PER_RUN` queued companies (default 5, so at most 120 Claude calls a day), oldest first. A busy AI service leaves a company queued. Any other failure marks it `failed`, and a maintainer runs `POST /v1/companies/<id>/enrich` by hand.
 
 ## Set it up

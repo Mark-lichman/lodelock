@@ -2,7 +2,9 @@
 // Nothing about the person arrives here: the schema has no field for a profile, a score or an application.
 // The fetch function is passed in, so tests run without the network. See docs/database.md#intake.
 import validateIntake from "./db/validate-intake.js";
+import validateCompany from "./db/validate-company.js";
 import { putCompany } from "./db/store.js";
+import { readOwnPages, pbcSignal } from "./own-pages.js";
 
 export const LIMITS = { keyedPerHour: 60, anonPerHour: 20, newPerDay: 50 };
 const USER_AGENT = "lodelock-intake (+https://github.com/Mark-lichman/lodelock)";
@@ -156,6 +158,95 @@ async function freeId(db, name) {
 }
 
 const hourAgo = (now) => new Date(now.getTime() - 3600_000).toISOString();
+
+// --- A person asks Lodelock to score a company (docs/plan-launch-jointlc.md, phase 2) ---
+
+export const REQUESTS_PER_DAY = 5;
+const BOARD_LINKS = [
+  ["greenhouse", /^(?:boards|job-boards)\.greenhouse\.io$/i],
+  ["ashby", /^jobs\.ashbyhq\.com$/i],
+  ["lever", /^jobs\.lever\.co$/i],
+  ["workable", /^apply\.workable\.com$/i],
+  ["smartrecruiters", /^(?:jobs|careers)\.smartrecruiters\.com$/i],
+];
+
+// A job board link -> { ats, board }, or null for a host Lodelock cannot read.
+export function boardFromLink(link) {
+  let u;
+  try { u = new URL(link); } catch { return null; }
+  const hit = BOARD_LINKS.find(([, re]) => re.test(u.host));
+  const board = u.pathname.split("/").filter(Boolean)[0];
+  if (!hit || !board || !/^[\w.-]{1,120}$/.test(board)) return null;
+  return { ats: hit[0], board: decodeURIComponent(board) };
+}
+
+// What a request answers. state: accepted, known, rejected or limit. code names the reason for the page.
+const answer = (status, data) => ({ status, data });
+
+// body: { name, website, board_url? }. sender: "ip:<hash>". Runs the website check, the duplicate check and the
+// free benefit corporation check at once. Enrichment waits in the queue that the cron runs.
+export async function handleRequest(db, body, { sender, fetchFn, now = new Date() }) {
+  const name = clip(body?.name, 120);
+  const website = typeof body?.website === "string" ? body.website.trim() : "";
+  const boardUrl = typeof body?.board_url === "string" ? body.board_url.trim() : "";
+  if (!name) return answer(400, { error: "Give the company name.", code: "name" });
+  if (!isWeb(website) || website.length > 200 || !hostOf(website)) return answer(400, { error: "Give the company's website, starting with https://.", code: "website" });
+  if (ATS_HOSTS.test(hostOf(website)) || boardFromLink(website)) return answer(400, { error: "Give the company's own website. The job board link goes in the box below it.", code: "website" });
+  const board = boardUrl ? boardFromLink(boardUrl) : null;
+  if (boardUrl && !board) return answer(400, { error: "Lodelock reads Greenhouse, Ashby, Lever, Workable and SmartRecruiters boards. Leave the box empty for any other board.", code: "board" });
+
+  const today = now.toISOString().slice(0, 10);
+  const at = now.toISOString();
+  const origin = new URL(website).origin;
+  const company = { name, website: origin };
+  const log = (state, reason, companyId = null) => db.prepare("INSERT INTO intake (id, received_at, source, payload, state, reason, company_id, sender) VALUES (?, ?, 'request', ?, ?, ?, ?, ?)")
+    .bind(crypto.randomUUID(), at, JSON.stringify({ company, board }), state, reason, companyId, sender).run();
+
+  if (BLOCKLIST.test(name) || BLOCKLIST.test(hostOf(origin)) || (board && BLOCKLIST.test(board.board))) {
+    await log("rejected", "a job board, aggregator or staffing agency");
+    return answer(422, { state: "rejected", code: "not_employer", error: "Lodelock scores employers only. This looks like a job board or a staffing agency." });
+  }
+  const known = board && await db.prepare("SELECT company_id FROM boards WHERE ats = ? AND lower(board) = lower(?)").bind(board.ats, board.board).first();
+  const dup = known ? { id: known.company_id } : await findDuplicate(db, company);
+  if (dup) {
+    const row = await db.prepare("SELECT name, review FROM companies WHERE id = ?").bind(dup.id).first();
+    if (row && row.review !== "hidden") {
+      await log("merged", "already in the registry", dup.id);
+      return answer(200, { state: "known", company_id: dup.id, name: row.name, review: row.review });
+    }
+  }
+
+  const mine = await db.prepare("SELECT COUNT(*) AS n FROM intake WHERE sender = ? AND source = 'request' AND state = 'accepted' AND received_at >= ?").bind(sender, `${today}T00:00:00`).first();
+  if ((mine?.n ?? 0) >= REQUESTS_PER_DAY) return answer(429, { state: "limit", code: "limit", error: `You reached today's limit of ${REQUESTS_PER_DAY} requests. Try again tomorrow.` });
+  const day = await db.prepare("SELECT COUNT(*) AS n FROM intake WHERE state = 'accepted' AND received_at >= ?").bind(`${today}T00:00:00`).first();
+  if ((day?.n ?? 0) >= LIMITS.newPerDay) return answer(429, { state: "limit", code: "site_limit", error: "Lodelock took all the new companies it can check today. Try again tomorrow." });
+
+  if (!(await websiteAnswers(origin, fetchFn))) {
+    await log("rejected", "the website did not answer");
+    return answer(422, { state: "rejected", code: "no_answer", error: "That website did not answer. Check the address." });
+  }
+  if (board) {
+    const live = await liveJobIds(board.ats, board.board, fetchFn);
+    if (live.gone || live.error) {
+      await log("rejected", "the board did not answer");
+      return answer(422, { state: "rejected", code: "board_gone", error: "That job board did not answer. Check the link, or leave the box empty." });
+    }
+  }
+
+  const id = await freeId(db, name);
+  let doc = { id, name, country: "XX", website: origin, last_reviewed: today, review: "unreviewed", signals: {} };
+  const pages = await readOwnPages(origin, fetchFn, { userAgent: USER_AGENT });
+  const pbc = pbcSignal(doc, pages, today);
+  if (pbc && validateCompany({ ...doc, signals: { legal_purpose: pbc } })) doc = { ...doc, signals: { legal_purpose: pbc } };
+  await putCompany(db, doc, { writer: "request", at, reason: "a person asked Lodelock to score it", review: "unreviewed" });
+  await db.batch([
+    db.prepare("UPDATE companies SET enrich_state = 'queued' WHERE id = ?").bind(id),
+    ...(board ? [db.prepare("INSERT OR IGNORE INTO boards (company_id, ats, board, last_ok) VALUES (?, ?, ?, ?)").bind(id, board.ats, board.board, today)] : []),
+  ]);
+  await log("accepted", "new company, queued for enrichment", id);
+  const ahead = await db.prepare("SELECT COUNT(*) AS n FROM companies WHERE enrich_state = 'queued' AND review != 'hidden' AND (created_at < ? OR (created_at = ? AND id <= ?))").bind(at, at, id).first();
+  return answer(201, { state: "accepted", company_id: id, name, queue: ahead?.n ?? 1, checks: { website: true, pages: pages.length, legal_purpose: !!pbc } });
+}
 
 // sender: "scout:<name>" for a keyed sender, or "ip:<hash>". keyed: the sender showed a valid key.
 export async function handleIntake(db, body, { sender, keyed, fetchFn, now = new Date() }) {
