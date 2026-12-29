@@ -52,10 +52,14 @@ The pass stays off until every one of these is set.
 | `ACCOUNT_PAGE` | var, optional | Where sign-in links land. Default `/lodelock/account.html` |
 | `SCORED_WEBHOOK_URL` | secret, optional | The CRM inbound webhook for "Email me when it is scored". Unset, the watches wait |
 | `COMPANY_PAGE` | var, optional | The company page that scored emails link to. Default `/lodelock/company.html` |
+| `DAILY_WEBHOOK_URL` | secret, optional | The CRM inbound webhook that sends the daily job email. Unset, the email is off |
+| `DAILY_OPT_WEBHOOK_URL` | secret, optional | The CRM inbound webhook that adds or removes the `lodelock-daily` tag |
+| `SITE_ORIGIN` | var, optional | The site address for links in the daily email, such as `https://jointlc.org` |
+| `DAILY_HOUR` | var, optional | The hour (UTC) the daily email goes out. Default 13 |
 
 On jointlc.org, `GHL_TOKEN` defaults to the site's own token. `LODELOCK_GHL_TOKEN` overrides it.
 
-A local run sets `GHL_TOKEN`, `SIGNIN_WEBHOOK_URL` and `SCORED_WEBHOOK_URL` to `off`. Then no CRM call happens, `LOCAL_PASS_UNTIL` stands in for every member's date, and the sign-in link prints in the `wrangler dev` console.
+A local run sets `GHL_TOKEN`, `SIGNIN_WEBHOOK_URL`, `SCORED_WEBHOOK_URL`, `DAILY_WEBHOOK_URL` and `DAILY_OPT_WEBHOOK_URL` to `off`. Then no CRM call happens, `LOCAL_PASS_UNTIL` stands in for every member's date, and the sign-in link prints in the `wrangler dev` console.
 
 ## CRM setup
 
@@ -64,9 +68,24 @@ A local run sets `GHL_TOKEN`, `SIGNIN_WEBHOOK_URL` and `SCORED_WEBHOOK_URL` to `
 3. **Payment workflow.** Trigger: payment received for the product. Actions: add the tag `lodelock-pass`, and set `lodelock_pass_until` to 90 days from today. If the date is still in the future, add 90 days to it instead, so a renewal does not cut days.
 4. **Sign-in workflow.** Trigger: the inbound webhook at `SIGNIN_WEBHOOK_URL`. The Worker posts `{ event: "lodelock-signin", email, link, expires_minutes: 30, tags: ["lc-lodelock-signin"] }`. Send the email only to an existing contact with the `lc-intent-lodelock` tag, so the form cannot email strangers. The email holds the link and says it works once, for 30 minutes. Do not save the link on the contact.
 5. **Scored company workflow.** Trigger: the inbound webhook at `SCORED_WEBHOOK_URL`. The Worker posts `{ event: "lodelock-scored", email, company, link, tags: ["lc-lodelock-scored"] }` when a maintainer reviews a company that a member asked about. Send the email only to an existing contact with the `lc-intent-lodelock` tag. The email names the company and links to its page. See [database.md](database.md#intake).
-6. **Token.** Create a private integration with `contacts.readonly`. Before launch, check one contact by hand with `GET https://services.leadconnectorhq.com/contacts/search/duplicate?locationId=...&email=...` and the `Version: 2021-07-28` header. Lodelock expects `contact.tags` and `contact.customFields[{ id, value }]` in the answer. Tests use a fake CRM, so this answer is not yet checked against the live API.
+6. **Daily email opt-in workflow.** Trigger: the inbound webhook at `DAILY_OPT_WEBHOOK_URL`. The Worker posts `{ event: "lodelock-daily-on" or "lodelock-daily-off", email, tags: ["lodelock-daily"] }`. Branch on the event: add or remove the `lodelock-daily` tag on an existing contact with the `lc-intent-lodelock` tag.
+7. **Daily email workflow.** Trigger: the inbound webhook at `DAILY_WEBHOOK_URL`. The Worker posts `{ event: "lodelock-daily", email, subject, html, text, count, tags: ["lodelock-daily"] }`. Send `html` with `subject` only to a contact with the `lodelock-daily` tag who has not unsubscribed. The CRM adds the unsubscribe link. Each post runs a premium trigger, so it costs money per email.
+8. **Token.** Create a private integration with `contacts.readonly`. Before launch, check one contact by hand with `GET https://services.leadconnectorhq.com/contacts/search/duplicate?locationId=...&email=...` and the `Version: 2021-07-28` header. Lodelock expects `contact.tags` and `contact.customFields[{ id, value }]` in the answer. Tests use a fake CRM, so this answer is not yet checked against the live API.
+
+## The daily job email
+
+Built in phase 3 of [plan-launch-jointlc.md](plan-launch-jointlc.md). `worker/daily.js` holds it.
+
+1. **Turn it on.** On the account page, "Email me new roles that fit" needs the saved profile with at least one title. The Worker posts `lodelock-daily-on`, then sets `daily_on`. Turning it off, or deleting the saved profile, posts `lodelock-daily-off`.
+2. **Once a day.** On the hour `DAILY_HOUR`, the cron reads the open roles first seen in the last 14 days. For each account it scores the roles with `roleFit` from `web/fit.js` and each company with `matchCompany` from `web/match.js`. No Claude call.
+3. **What goes out.** Roles that fit or come close to the titles, at most 15. Title fits come first, then scored companies, then the higher mission score, then the newest role. One company fills at most 3 places. A company ruled out by a dealbreaker is left out. Each role links to its board and its company page.
+4. **Once per role.** `daily_sent` keeps each role an account got for 60 days. A day with no new role sends nothing. A failed post leaves the day open, so the next hour tries again.
+
+The email holds roles, companies and mission scores. It holds no resume, stories or answers.
 
 ## Still open
+
+- A contact who unsubscribes in the CRM keeps `daily_on`, so the Worker still posts the email and the trigger still costs money. The workflow drops the send.
 
 - The refund rule.
 - Sales tax on the pass. Some states tax digital services.
