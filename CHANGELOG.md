@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.1
+
+- **Pass price text:** the account page and the AI choice card show $5.46, the price on the payment page.
+
 ## 0.4.0 (the launch release)
 
 Accounts that keep a profile across devices, requests for new companies and a daily email of new roles, for the launch on jointlc.org. See docs/plan-launch-jointlc.md.
