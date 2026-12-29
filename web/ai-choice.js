@@ -106,7 +106,7 @@ function choose(step, pass = { enabled: false }) {
           el("h3", { textContent: pass.active ? "Use your search pass" : "Get a search pass" }),
           el("p", { class: "small", textContent: pass.active
             ? `Active until ${pass.until}. ${pass.left?.[step.name] ?? 0} ${step.unit ?? "uses"} left for this step.`
-            : "$5 for 90 days. Covers about 3 full searches. No key needed." }),
+            : "$5.46 for 90 days. Covers about 3 full searches. No key needed." }),
           passAction(step, pass, done)),
         el("div", { class: "ai-card" },
           el("h3", { textContent: "Run Lodelock yourself" }),

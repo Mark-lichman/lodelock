@@ -143,11 +143,11 @@ function drawPass(me) {
   };
   const kids = [];
   if (!p) {
-    if (buy) buy.textContent = "Get a search pass, $5 for 90 days";
-    kids.push(el("p", { textContent: "$5 for 90 days. It covers about 3 full searches on this site's key, with no key of your own. Payments above $5 fund passes for people who cannot pay." }));
+    if (buy) buy.textContent = "Get a search pass, $5.46 for 90 days";
+    kids.push(el("p", { textContent: "$5.46 for 90 days, card fee included. It covers about 3 full searches on this site's key, with no key of your own." }));
     kids.push(el("p", { class: "small muted", textContent: "Paid already? Your pass turns on within a few minutes. Press \"Check again\"." }));
   } else if (!p.active) {
-    if (buy) buy.textContent = "Renew for $5";
+    if (buy) buy.textContent = "Renew for $5.46";
     kids.push(el("p", { textContent: `Your search pass ended on ${p.until}. AI steps now use the free versions.` }));
   } else {
     if (buy) buy.textContent = "Renew";
