@@ -5,7 +5,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { handleApi, runQueue } from "./api.js";
 import { checkBoards } from "./roles.js";
 import { handleAi } from "./ai-routes.js";
-import { runDaily, DAILY_HOUR } from "./daily.js";
+import { runDaily, dailyDue } from "./daily.js";
 
 export async function handle(req, env) {
   const deps = { client: () => new Anthropic({ apiKey: env.ANTHROPIC_API_KEY }), fetch: (u, o) => fetch(u, o) };
@@ -18,8 +18,7 @@ export async function scheduled(env, now = new Date()) {
   if (!env.DB) return {};
   const fetchFn = (u, o) => fetch(u, o);
   // The daily job email runs once a day, on the hour DAILY_HOUR (UTC). It costs no AI call.
-  const hour = Number.parseInt(env.DAILY_HOUR ?? String(DAILY_HOUR), 10);
-  const daily = now.getUTCHours() === hour ? await runDaily(env, { fetchFn, now }) : null;
+  const daily = dailyDue(env, now) ? await runDaily(env, { fetchFn, now }) : null;
   const boardLimit = Math.max(0, Math.min(100, Number.parseInt(env.BOARD_CHECKS_PER_RUN ?? "20", 10) || 0));
   const boards = boardLimit ? await checkBoards(env.DB, { fetchFn, limit: boardLimit }) : [];
   if (!env.ANTHROPIC_API_KEY) return { boards, enriched: [], daily };

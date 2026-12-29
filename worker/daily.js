@@ -15,6 +15,8 @@ export const PER_COMPANY = 3;
 export const NEW_DAYS = 14;
 // The cron runs each hour. The email goes out on the hour DAILY_HOUR (UTC), 13 by default (5 or 6 a.m. Pacific).
 export const DAILY_HOUR = 13;
+// True on the hour the email goes out.
+export const dailyDue = (env, now = new Date()) => now.getUTCHours() === Number.parseInt(env.DAILY_HOUR ?? String(DAILY_HOUR), 10);
 const off = (v) => String(v ?? "").toLowerCase() === "off";
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[c]));
 const daysBefore = (today, n) => { const d = new Date(`${today}T00:00:00Z`); d.setUTCDate(d.getUTCDate() - n); return d.toISOString().slice(0, 10); };

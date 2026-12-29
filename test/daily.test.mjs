@@ -6,8 +6,7 @@ import { makeD1 } from "./helpers/d1.mjs";
 import { putCompany } from "../worker/db/store.js";
 import { handleAi } from "../worker/ai-routes.js";
 import { accountCookie } from "../worker/pass.js";
-import { dailyRoles, dailyEmail, dailyEvent, optEvent, runDaily, DAILY_MAX } from "../worker/daily.js";
-import { scheduled } from "../worker/index.js";
+import { dailyRoles, dailyEmail, dailyEvent, optEvent, runDaily, dailyDue, DAILY_MAX } from "../worker/daily.js";
 import { buildMission, readSitMap, DEMO_SIT } from "../web/mission.js";
 import { SAVED_FORMAT } from "../web/saved.js";
 
@@ -158,10 +157,11 @@ test("a failed post leaves the day open for the next hour, and the cron runs the
   assert.equal(fail.failed, 1);
   assert.equal((await s.db.prepare("SELECT COUNT(*) AS n FROM daily_sent").first()).n, 0);
 
-  const env = { ...s.env, DAILY_WEBHOOK_URL: "off", ANTHROPIC_API_KEY: undefined };
-  assert.equal((await scheduled(env, new Date("2026-12-28T12:05:00Z"))).daily, null);
-  const run = await scheduled(env, NOW);
-  assert.equal(run.daily.sent, 1);
+  assert.equal(dailyDue(s.env, new Date("2026-12-28T12:05:00Z")), false);
+  assert.equal(dailyDue(s.env, NOW), true);
+  assert.equal(dailyDue({ DAILY_HOUR: "7" }, new Date("2026-12-28T07:59:00Z")), true);
+  const run = await runDaily({ ...s.env, DAILY_WEBHOOK_URL: "off" }, { fetchFn: s.fetchFn, now: NOW });
+  assert.equal(run.sent, 1);
 });
 
 test("the account page has the daily email box", () => {
