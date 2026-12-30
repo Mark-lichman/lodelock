@@ -5784,6 +5784,266 @@
    }
   },
   {
+   "id": "posit",
+   "name": "Posit",
+   "country": "US",
+   "website": "https://posit.co",
+   "mission": "Creation of free and open source software for data science, scientific research, and technical communication.",
+   "in_incorruptible": false,
+   "last_reviewed": "2026-12-30",
+   "depth": "partial",
+   "signals": {
+    "legal_purpose": {
+     "status": "verified",
+     "value": "public benefit corporation",
+     "tags": [
+      "benefit_corp"
+     ],
+     "summary": "A Delaware public benefit corporation. Posit says it re-incorporated as a PBC in 2019 and it announced the change on 2020-01-29, when RStudio, Inc. became RStudio, PBC. It took the name Posit in 2022. Its 2026 benefit report gives the statement of public benefit as the creation of free and open source software for data science, scientific research, and technical communication, to enhance the production and consumption of knowledge by everyone regardless of economic means, and to facilitate collaboration and reproducible research. The report says the charter requires corporate decisions to balance the interests of the community, customers, employees and shareholders.",
+     "sources": [
+      {
+       "url": "https://posit.co/sites/default/files/file/2026-07/Posit-PBCReport2026.pdf",
+       "title": "Posit Benefit Corporation 2026 Annual Report",
+       "publisher": "Posit",
+       "kind": "company",
+       "quote": "As a Delaware Public Benefit Corporation"
+      },
+      {
+       "url": "https://posit.co/blog/rstudio-pbc/",
+       "title": "RStudio, PBC",
+       "publisher": "Posit",
+       "kind": "company",
+       "published": "2020-01-29",
+       "quote": "Today, we are thrilled to announce that RStudio has become a Public Benefit Corporation. RStudio, Inc. is now RStudio, PBC."
+      },
+      {
+       "url": "https://posit.co/blog/rstudio-is-becoming-posit/",
+       "title": "RStudio is becoming Posit",
+       "publisher": "Posit",
+       "kind": "company",
+       "published": "2022-07-27",
+       "quote": "we re-incorporated as a Public Benefit Corporation in 2019."
+      }
+     ]
+    },
+    "b_corp": {
+     "status": "verified",
+     "value": "certified B Corp",
+     "tags": [
+      "certified"
+     ],
+     "summary": "The 2026 benefit report says Posit (then RStudio) met the B Corp requirements in 2019 with a score of 86.1, and renewed in 2023 with a score of 92.5.",
+     "sources": [
+      {
+       "url": "https://posit.co/sites/default/files/file/2026-07/Posit-PBCReport2026.pdf",
+       "title": "Posit Benefit Corporation 2026 Annual Report",
+       "publisher": "Posit",
+       "kind": "company",
+       "quote": "from 86.1 to 92.5 with this renewal"
+      },
+      {
+       "url": "https://posit.co/about/",
+       "title": "About Posit",
+       "publisher": "Posit",
+       "kind": "company",
+       "quote": "As a Certified B Corp, we must meet the highest verified standards of social and environmental performance, transparency, and accountability."
+      }
+     ]
+    },
+    "ownership": {
+     "status": "verified",
+     "value": "private, founder and employee shareholders",
+     "tags": [
+      "founders",
+      "employees"
+     ],
+     "summary": "Posit is privately held. Its 2020 benefit report says it has a broad pool of shareholders, including many current and former employees, and that holders of more than 5% included founder J.J. Allaire and Tareef Kawaf, then President. InfoWorld reported in 2020 that the venture firm General Catalyst held a minority stake and that Posit was using its profits to buy those shares back. No newer source on the shareholder list was found.",
+     "sources": [
+      {
+       "url": "https://resources.rstudio.com/assets/img/RStudio-Benefit-Corporation-2020-Annual-Report.pdf",
+       "title": "RStudio Benefit Corporation 2020 Annual Report",
+       "publisher": "RStudio",
+       "kind": "company",
+       "quote": "than 5% include J.J. Allaire, CEO, and Tareef"
+      },
+      {
+       "url": "https://www.infoworld.com/article/3518390/rstudio-changes-structure-to-focus-on-public-benefit.html",
+       "title": "RStudio restructures to focus on ‘public benefit’",
+       "publisher": "InfoWorld",
+       "kind": "secondary",
+       "published": "2020-01-29",
+       "quote": "RStudio is privately held, and venture capital firm General Catalyst owns a minority stake in the company."
+      }
+     ]
+    },
+    "founder_control": {
+     "status": "verified",
+     "value": "founder is executive chair, CEO is not a founder",
+     "tags": [
+      "leads"
+     ],
+     "summary": "Founder J.J. Allaire signs the 2026 benefit report as Founder and Executive Chair, and Tareef Kawaf signs as President and CEO. Allaire was CEO when the company became a PBC in 2020. InfoWorld reported in 2020 that Allaire said his shares carry special voting rights to protect the company from a hostile takeover or unwanted sale. The terms are not public.",
+     "sources": [
+      {
+       "url": "https://posit.co/sites/default/files/file/2026-07/Posit-PBCReport2026.pdf",
+       "title": "Posit Benefit Corporation 2026 Annual Report",
+       "publisher": "Posit",
+       "kind": "company",
+       "quote": "Founder & Executive Chair, Posit PBC"
+      },
+      {
+       "url": "https://www.infoworld.com/article/3518390/rstudio-changes-structure-to-focus-on-public-benefit.html",
+       "title": "RStudio restructures to focus on ‘public benefit’",
+       "publisher": "InfoWorld",
+       "kind": "secondary",
+       "published": "2020-01-29",
+       "quote": "Allaire said his own shares in the company have special voting rights to protect the company from a hostile takeover or unwanted sale."
+      }
+     ]
+    },
+    "mission_guardian": {
+     "status": "claimed",
+     "value": "founder's special voting rights, terms not public",
+     "tags": [
+      "present"
+     ],
+     "summary": "InfoWorld reported in 2020 that Allaire's special voting rights were restructured to keep protecting the company even if he no longer runs it, and that he could not then give the details. DevClass reported that his 2020 keynote said the change ensures the company cannot lose its independence against its will. No trust, foundation or company document describing this power was found.",
+     "sources": [
+      {
+       "url": "https://www.infoworld.com/article/3518390/rstudio-changes-structure-to-focus-on-public-benefit.html",
+       "title": "RStudio restructures to focus on ‘public benefit’",
+       "publisher": "InfoWorld",
+       "kind": "secondary",
+       "published": "2020-01-29",
+       "quote": "Those rights have been restructured to continue such protection even if he’s no longer running the company"
+      },
+      {
+       "url": "https://www.devclass.com/ai-ml/2020/01/30/rstudio-reborn-as-a-public-benefit-corporation-commits-itself-to-open-source-not-shareholders/1630560",
+       "title": "RStudio reborn as a Public Benefit Corporation - commits itself to open source, not shareholders",
+       "publisher": "DevClass",
+       "kind": "secondary",
+       "published": "2020-01-30",
+       "quote": "ensures “that the company can’t lose its independence against its will”"
+      }
+     ],
+     "searched": [
+      "Posit Benefit Corporation 2026 Annual Report",
+      "RStudio Benefit Corporation 2020 Annual Report",
+      "posit.co About page and the 2020 and 2022 company blog posts"
+     ]
+    },
+    "governance_fortress": {
+     "status": "claimed",
+     "value": "founder voting rights against a sale, PBC duty",
+     "tags": [
+      "some"
+     ],
+     "summary": "Per InfoWorld, the founder's shares carry special voting rights meant to block a hostile takeover or unwanted sale. The PBC charter also lets the board weigh stakeholders and the public benefit, not only shareholders. The company is not listed, so no activist can buy shares on a market. The charter and bylaws were not read.",
+     "sources": [
+      {
+       "url": "https://www.infoworld.com/article/3518390/rstudio-changes-structure-to-focus-on-public-benefit.html",
+       "title": "RStudio restructures to focus on ‘public benefit’",
+       "publisher": "InfoWorld",
+       "kind": "secondary",
+       "published": "2020-01-29",
+       "quote": "Allaire said his own shares in the company have special voting rights to protect the company from a hostile takeover or unwanted sale."
+      }
+     ]
+    },
+    "market_pressure": {
+     "status": "verified",
+     "value": "private, says it intends to stay independent",
+     "tags": [
+      "low"
+     ],
+     "summary": "Not listed and reports no earnings. The 2026 benefit report says Posit intends to remain an independent company over the long term, and the About page says it seeks financial independence so it can put long-term success ahead of short-term profit. DevClass reported that the 2020 keynote said profits would buy stock back from shareholders, as opposed to selling the company or going public. A venture firm held a minority stake in 2020, per InfoWorld.",
+     "sources": [
+      {
+       "url": "https://posit.co/about/",
+       "title": "About Posit",
+       "publisher": "Posit",
+       "kind": "company",
+       "quote": "We strive for financial independence so that we can make decisions that prioritize the long-term success of our community, customers, and employees, not short-term profit."
+      },
+      {
+       "url": "https://posit.co/sites/default/files/file/2026-07/Posit-PBCReport2026.pdf",
+       "title": "Posit Benefit Corporation 2026 Annual Report",
+       "publisher": "Posit",
+       "kind": "company",
+       "quote": "intends to remain an"
+      },
+      {
+       "url": "https://www.devclass.com/ai-ml/2020/01/30/rstudio-reborn-as-a-public-benefit-corporation-commits-itself-to-open-source-not-shareholders/1630560",
+       "title": "RStudio reborn as a Public Benefit Corporation - commits itself to open source, not shareholders",
+       "publisher": "DevClass",
+       "kind": "secondary",
+       "published": "2020-01-30",
+       "quote": "“we plan to use these profits to purchase stock back from our shareholders over time (as opposed to selling the company or going public)”"
+      }
+     ]
+    },
+    "mission_drive": {
+     "status": "verified",
+     "value": "commercial products fund open-source software",
+     "tags": [
+      "present"
+     ],
+     "summary": "Posit sells commercial software and online services that help teams use open-source data science tools, and gives away the core tools as open source. The 2026 benefit report says about 35% of engineering went to open-source work as of December 2024, that Posit leads contributions to over 350 open-source projects, and that its commercial products are not required for those who cannot pay. Positron, its newer IDE, is under the source-available Elastic License 2.0.",
+     "sources": [
+      {
+       "url": "https://posit.co/sites/default/files/file/2026-07/Posit-PBCReport2026.pdf",
+       "title": "Posit Benefit Corporation 2026 Annual Report",
+       "publisher": "Posit",
+       "kind": "company",
+       "quote": "~35% of its engineering resources on"
+      },
+      {
+       "url": "https://posit.co/sites/default/files/file/2026-07/Posit-PBCReport2026.pdf",
+       "title": "Posit Benefit Corporation 2026 Annual Report",
+       "publisher": "Posit",
+       "kind": "company",
+       "quote": "Positron is licensed under the Elastic"
+      }
+     ]
+    },
+    "capital_allocation": {
+     "status": "verified",
+     "value": "funds open source and others' projects, buyback planned in 2020",
+     "tags": [
+      "reinvest"
+     ],
+     "summary": "The 2026 benefit report says Posit has given over $3.3M to open-source projects led by others, joined the Open Source Pledge in December 2024 (at least $2,000 per developer a year), and with its employees gave over $107k to over 220 nonprofits since 2020. In 2020 the company said it would use profits to buy back shares, and then give a substantial portion of profits to philanthropy, per DevClass. No pay ratio or financial statements are public.",
+     "sources": [
+      {
+       "url": "https://posit.co/sites/default/files/file/2026-07/Posit-PBCReport2026.pdf",
+       "title": "Posit Benefit Corporation 2026 Annual Report",
+       "publisher": "Posit",
+       "kind": "company",
+       "quote": "Posit has given over $3.3M to projects led"
+      },
+      {
+       "url": "https://www.devclass.com/ai-ml/2020/01/30/rstudio-reborn-as-a-public-benefit-corporation-commits-itself-to-open-source-not-shareholders/1630560",
+       "title": "RStudio reborn as a Public Benefit Corporation - commits itself to open source, not shareholders",
+       "publisher": "DevClass",
+       "kind": "secondary",
+       "published": "2020-01-30",
+       "quote": "“Once our shareholder commitments are met, we will dedicate a substantial portion of our profits to philanthropic causes that benefit open source software and open science, and will document these donations in our annual public benefit report.”"
+      }
+     ]
+    },
+    "layoffs": {
+     "status": "unknown",
+     "summary": "No reduction in force was found in company sources or press. Press reported the dismissal of one developer at the end of 2023. Lodelock does not record one person's dismissal as a layoff.",
+     "sources": [],
+     "events": [],
+     "searched": [
+      "Posit Benefit Corporation 2026 Annual Report",
+      "Web search for Posit and RStudio layoffs"
+     ]
+    }
+   }
+  },
+  {
    "id": "publix",
    "name": "Publix",
    "country": "US",
