@@ -184,7 +184,7 @@ test("the registry identifiers pass the schema", () => {
   const v = loadValidator();
   for (const e of loadCompanies()) assert.equal(v(e.company), true, `${e.company.id}: ${JSON.stringify(v.errors)}`);
   const ciks = loadCompanies().filter((e) => e.company.identifiers?.sec_cik).length;
-  assert.equal(ciks, 11);
+  assert.equal(ciks, 12);
 });
 
 test("the weekly workflow never uses a third-party action", () => {
