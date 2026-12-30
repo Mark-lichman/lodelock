@@ -662,6 +662,216 @@
    }
   },
   {
+   "id": "benevity",
+   "name": "Benevity",
+   "country": "CA",
+   "website": "https://benevity.com",
+   "in_incorruptible": false,
+   "last_reviewed": "2026-12-30",
+   "depth": "partial",
+   "signals": {
+    "legal_purpose": {
+     "status": "verified",
+     "value": "British Columbia benefit company",
+     "tags": [
+      "benefit_corp"
+     ],
+     "summary": "Benevity says it has been a benefit company in British Columbia since December 2022. Under the British Columbia Business Corporations Act, a benefit company commits in its articles to promote public benefits. Benevity describes its public benefit as helping companies support their communities through community investment, volunteering and donations, and says it measures progress against its own goals.",
+     "sources": [
+      {
+       "url": "https://benevity.com/annual-impact-report/2024",
+       "title": "Benevity 2024 Annual Impact Report",
+       "publisher": "Benevity",
+       "kind": "company",
+       "quote": "a benefit company in British Columbia since December 2022"
+      },
+      {
+       "url": "https://benevity.com/annual-impact-report/2025",
+       "title": "Benevity 2025 Annual Impact Report",
+       "publisher": "Benevity",
+       "kind": "company",
+       "quote": "As a benefit company, we’re committed to responsible and sustainable business practices while promoting public benefits."
+      }
+     ]
+    },
+    "b_corp": {
+     "status": "verified",
+     "value": "certified B Corp",
+     "tags": [
+      "certified"
+     ],
+     "summary": "Benevity's own pages say it is a certified B Corporation and has been a B Corp since 2011. Its 2025 impact report gives a B Corp score of 117.5. Its 2024 impact report said the next score would be available in 2027.",
+     "sources": [
+      {
+       "url": "https://benevity.com/annual-impact-report/2025",
+       "title": "Benevity 2025 Annual Impact Report",
+       "publisher": "Benevity",
+       "kind": "company",
+       "quote": "Our B Corp Score: 117.5"
+      },
+      {
+       "url": "https://benevity.com/press-releases/fast-company-most-innovative-companies-2026-benevity",
+       "title": "Benevity Named to Fast Company’s Most Innovative Companies of 2026",
+       "publisher": "Benevity",
+       "kind": "company",
+       "published": "2026-03-24",
+       "quote": "a certified B Corporation, is the global leader in enterprise social impact software"
+      }
+     ]
+    },
+    "ownership": {
+     "status": "verified",
+     "value": "private, private equity majority owner (Hg)",
+     "tags": [
+      "venture"
+     ],
+     "summary": "Hg, a private equity firm, became the majority investor in December 2020 through its Hg Saturn 2 Fund. Earlier investors General Atlantic and JMI Equity stayed on as significant investors alongside management. In February 2021 The Rise Fund and Generation Investment Management joined as minority investors. The Logic reported in January 2026 that Benevity had issued US$90.1 million in equity through stock options to 10 holders since September 2024.",
+     "sources": [
+      {
+       "url": "https://hgcapital.com/insights/two-world-leading-impact-and-sustainability-funds-invest-in-benevity",
+       "title": "Two World-Leading Impact and Sustainability Funds Invest in Benevity, Accelerating the Movement to Drive Corporate Purpose",
+       "publisher": "Hg",
+       "kind": "company",
+       "published": "2021-02-16",
+       "quote": "Hg, a leading global software investor, became a majority investor in Benevity in December 2020"
+      },
+      {
+       "url": "https://www.hgcapitaltrust.com/news-insights/news/2020/03-12-2020-131406240",
+       "title": "Benevity announces investment from Hg",
+       "publisher": "HgCapital Trust",
+       "kind": "company",
+       "published": "2020-12-03",
+       "quote": "Hg will lead the investment, which will be made from the Hg Saturn 2 Fund"
+      },
+      {
+       "url": "https://thelogic.co/news/exclusive/benevity-calgary-social-impact-raise-90-million/",
+       "title": "Social impact software firm Benevity issues US$90M in equity after leadership turnover",
+       "publisher": "The Logic",
+       "kind": "secondary",
+       "published": "2026-01-15",
+       "quote": "after U.K.-based Hg Capital bought a majority stake in the business"
+      }
+     ]
+    },
+    "founder_control": {
+     "status": "verified",
+     "value": "founder on the board, not CEO, no voting control",
+     "tags": [
+      "none"
+     ],
+     "summary": "Founder Bryan de Lottinville was CEO at the December 2020 Hg deal and was Executive Chairperson by February 2021. In September 2025 a Benevity release called him Founder and Board Member. Soraya Alexander became CEO on 2025-11-01, and the prior CEO, Christopher Maloof, became board chair. Hg holds the majority investment.",
+     "sources": [
+      {
+       "url": "https://finance.yahoo.com/news/benevity-names-soraya-alexander-chief-163500875.html",
+       "title": "Benevity Names Soraya Alexander as Chief Executive Officer",
+       "publisher": "Benevity, Inc. via ACCESS Newswire",
+       "kind": "company",
+       "published": "2025-09-15",
+       "quote": "said Benevity Founder and Board Member Bryan de Lottinville"
+      },
+      {
+       "url": "https://hgcapital.com/insights/two-world-leading-impact-and-sustainability-funds-invest-in-benevity",
+       "title": "Two World-Leading Impact and Sustainability Funds Invest in Benevity, Accelerating the Movement to Drive Corporate Purpose",
+       "publisher": "Hg",
+       "kind": "company",
+       "published": "2021-02-16",
+       "quote": "said Bryan de Lottinville, Benevity Founder and Executive Chairperson"
+      },
+      {
+       "url": "https://benevity.com/annual-impact-report/2025",
+       "title": "Benevity 2025 Annual Impact Report",
+       "publisher": "Benevity",
+       "kind": "company",
+       "quote": "In 2025 we appointed Soraya Alexander as our new Chief Executive Officer (CEO)"
+      }
+     ]
+    },
+    "mission_guardian": {
+     "status": "unknown",
+     "value": "not found",
+     "summary": "No trust, foundation, special share or named body with power over the mission was found. The benefit company duty sits with the board.",
+     "sources": [],
+     "searched": [
+      "Benevity 2024 and 2025 Annual Impact Reports, governance sections",
+      "Benevity about page",
+      "Hg and Benevity investment releases of 2020-12-03 and 2021-02-16",
+      "Benevity CEO release of 2025-09-15"
+     ]
+    },
+    "market_pressure": {
+     "status": "verified",
+     "value": "private, private equity majority owner",
+     "tags": [
+      "medium"
+     ],
+     "summary": "Benevity is private and does not report to public markets. Its majority investor since December 2020 is a private equity fund, Hg Saturn 2, with General Atlantic, JMI Equity, The Rise Fund and Generation as other investors. Benevity's 2025 impact report compares its ESG score with the average of the Hg portfolio.",
+     "sources": [
+      {
+       "url": "https://www.hgcapitaltrust.com/news-insights/news/2020/03-12-2020-131406240",
+       "title": "Benevity announces investment from Hg",
+       "publisher": "HgCapital Trust",
+       "kind": "company",
+       "published": "2020-12-03",
+       "quote": "in partnership with Benevity’s current investors, General Atlantic and JMI Equity, who will remain significant investors in the business, alongside the Benevity management team."
+      },
+      {
+       "url": "https://benevity.com/annual-impact-report/2025",
+       "title": "Benevity 2025 Annual Impact Report",
+       "publisher": "Benevity",
+       "kind": "company",
+       "quote": "landed Benevity in the top ranks of our investor portfolio based on ESG scores."
+      }
+     ]
+    },
+    "layoffs": {
+     "status": "claimed",
+     "summary": "Press reported a cut of 137 staff, 14% of the workforce, in January 2023. Then-CEO Kelly Schmitt said the company was overbuilt for market conditions. The Logic reported in January 2026 that Benevity had laid off dozens of staff before its 2025 CEO change, with no date or count.",
+     "sources": [
+      {
+       "url": "https://thelogic.co/news/exclusive/benevity-calgary-social-impact-raise-90-million/",
+       "title": "Social impact software firm Benevity issues US$90M in equity after leadership turnover",
+       "publisher": "The Logic",
+       "kind": "secondary",
+       "published": "2026-01-15",
+       "quote": "The offering comes after the social impact software firm laid off dozens of staff and replaced its CEO"
+      }
+     ],
+     "events": [
+      {
+       "date": "2023-01-18",
+       "count": 137,
+       "share": 0.14,
+       "summary": "Benevity said it would lay off 137 staff, 14% of the workforce, citing lower customer demand than anticipated.",
+       "status": "claimed",
+       "sources": [
+        {
+         "url": "https://www.cbc.ca/news/canada/calgary/benevity-kelly-schmitt-calgary-alberta-layoffs-1.6718145",
+         "title": "Calgary-based tech star Benevity says it will lay off 14% of its staff",
+         "publisher": "CBC News",
+         "kind": "secondary",
+         "published": "2023-01-18",
+         "quote": "The Calgary-based tech firm Benevity says it is laying off 137 staff members as it cites a lack of demand for its services relative to its team size."
+        },
+        {
+         "url": "https://betakit.com/benevity-cites-lower-than-expected-customer-demand-as-cause-for-14-percent-layoffs/",
+         "title": "Benevity cites lower than expected customer demand as cause for 14 percent layoffs",
+         "publisher": "BetaKit",
+         "kind": "secondary",
+         "published": "2023-01-19",
+         "quote": "Calgary-based Benevity has laid off 137 employees, or 14 percent of its team"
+        }
+       ]
+      }
+     ],
+     "searched": [
+      "Web search for Benevity layoffs",
+      "Benevity press releases listed in its sitemap",
+      "Benevity 2024 and 2025 Annual Impact Reports"
+     ]
+    }
+   }
+  },
+  {
    "id": "bosch",
    "name": "Bosch",
    "country": "DE",
