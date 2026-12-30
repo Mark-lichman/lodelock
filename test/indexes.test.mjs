@@ -11,14 +11,16 @@ const NOW = new Date("2026-12-26T10:00:00Z");
 const SCOUT = "scout-key-0123456789abcdef00000";
 const hash = (k) => createHash("sha256").update(k).digest("hex");
 
-// The D1 stand-in, with a list of every SQL text the code prepares.
+// The D1 stand-in, with every SQL text the code prepares and how many times.
 function recordingD1() {
   const db = makeD1();
   const sql = new Set();
+  const runs = new Map();
   const prepare = db.prepare;
-  db.prepare = (s) => { sql.add(s); return prepare(s); };
-  return { db, sql };
+  db.prepare = (s) => { sql.add(s); runs.set(s, (runs.get(s) ?? 0) + 1); return prepare(s); };
+  return { db, sql, runs };
 }
+const runsOf = (runs, re) => [...runs].filter(([s]) => re.test(s)).reduce((n, [, c]) => n + c, 0);
 
 // The tables that grow with each scout run. A full scan of one of them costs thousands of reads.
 const BIG = /SCAN (roles|intake|boards)\b/;
@@ -53,6 +55,43 @@ test("the scout intake reads no whole table of roles, intake rows or boards", as
   // The second send knows the board and closes role 102, so it runs the known-board and close queries too.
   assert.equal((await send([role(101)])).status, 200);
   assert.deepEqual(scans(db, sql), []);
+});
+
+test("one intake request reads the companies table once and counts its limits once", async () => {
+  const { db, runs } = recordingD1();
+  const env = { DB: db, LODELOCK_KEYS: JSON.stringify({ [hash(SCOUT)]: "scout:verified-job-scout" }) };
+  // Three new boards. Each website answers. The third has the same website as the first, so it merges.
+  const sites = { alpha: "https://alpha.example", beta: "https://beta.example", "alpha-eu": "https://alpha.example" };
+  const fetchFn = async (url) => {
+    const gh = /boards-api\.greenhouse\.io\/v1\/boards\/([^/]+)\/jobs/.exec(url);
+    if (gh) return sites[gh[1]] ? Response.json({ jobs: [{ id: 1 }] }) : new Response("{}", { status: 404 });
+    if (/^https:\/\/(alpha|beta)\.example/.test(url)) return new Response("<html>ok</html>", { status: 200, headers: { "Content-Type": "text/html" } });
+    return new Response("nope", { status: 404 });
+  };
+  const items = Object.entries(sites).map(([board, website]) => ({
+    company: { name: board === "beta" ? "Beta Works" : "Alpha Health", website }, board: { ats: "greenhouse", board },
+    roles: [{ job_id: "1", title: "Engineer", url: `https://boards.greenhouse.io/${board}/jobs/1` }], complete: true,
+  }));
+  const res = await handleApi(new Request("https://lodelock.test/api/lodelock/v1/intake", {
+    method: "POST", headers: { "Content-Type": "application/json", Authorization: `Bearer ${SCOUT}` },
+    body: JSON.stringify({ format: "lodelock-intake/1", sent_at: "2026-12-26T09:59:00Z", client: "test", items }),
+  }), env, { fetch: fetchFn, now: NOW });
+  const data = await res.json();
+  assert.deepEqual(data.results.map((r) => [r.board, r.state, r.reason.split(",")[0]]), [
+    ["greenhouse alpha", "accepted", "new company"],
+    ["greenhouse beta", "accepted", "new company"],
+    ["greenhouse alpha-eu", "merged", "same website"],
+  ]);
+  assert.equal(runsOf(runs, /FROM companies\s*$/), 1);
+  assert.equal(runsOf(runs, /FROM intake WHERE sender = \?/), 1);
+  assert.equal(runsOf(runs, /FROM intake WHERE state = 'accepted'/), 1);
+});
+
+test("the hourly rate limit reads only the sender's accepted rows", () => {
+  const db = makeD1();
+  const plan = db.raw.prepare("EXPLAIN QUERY PLAN SELECT COUNT(*) AS n FROM intake WHERE sender = ? AND state = 'accepted' AND received_at > ?")
+    .all("x", "x").map((r) => r.detail).join(" | ");
+  assert.match(plan, /intake_sender_state \(sender=\? AND state=\? AND received_at>\?\)/);
 });
 
 test("the hourly board check reads no whole table", async () => {
