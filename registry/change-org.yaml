@@ -1,0 +1,295 @@
+id: change-org
+name: Change.org
+legal_name: Change.org, PBC
+country: US
+headquarters: San Francisco, CA
+founded: 2007
+founders: [Ben Rattray]
+website: https://www.change.org
+mission_statement:
+  text: Our mission is to empower people everywhere to create the change they want to see.
+  sources:
+    - url: https://static.change.org/brand-pages/impact/reports/2020/2020_Impact+Report_Change_EN_final.pdf
+      title: Change.org Impact Report 2019
+      publisher: Change.org
+      accessed: 2026-12-30
+      kind: company
+      quote: Our mission is to empower people everywhere to create the change they want to see.
+last_reviewed: 2026-12-30
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags: [benefit_corp]
+    status: verified
+    summary: >-
+      Change.org, PBC is a Delaware corporation. Its impact reports say the entity was founded on
+      2006-09-08 and converted to a public benefit corporation on 2017-08-24. The charter's public
+      benefit purpose is fostering social impact by empowering people everywhere to create the
+      change they want to see.
+    sources:
+      - url: https://static.change.org/brand-pages/impact/reports/2020/2020_Impact+Report_Change_EN_final.pdf
+        title: Change.org Impact Report 2019
+        publisher: Change.org
+        accessed: 2026-12-30
+        kind: company
+        quote: >-
+          The Corporation shall have a specific public benefit purpose of fostering social impact by
+          empowering people everywhere to create the change they want to see.
+      - url: https://www.change.org/policies/terms-of-service
+        title: Terms of Service
+        publisher: Change.org
+        accessed: 2026-12-30
+        kind: company
+        quote: Change.org, PBC (“Change.org”) is a corporation registered in the state of Delaware, United States.
+      - url: https://help.change.org/getting-started/what-is-changeorg
+        title: What is Change.org
+        publisher: Change.org
+        accessed: 2026-12-30
+        kind: company
+        quote: >-
+          As a PBC, Change.org's mission and commitment to empowering people everywhere is legally
+          part of the company's corporate charter.
+    open_questions:
+      - Read the certificate of incorporation (Delaware file number 4215439) to confirm the purpose clause is unchanged since 2020.
+  b_corp:
+    value: certified B Corp as of the 2019 impact report, current status not confirmed
+    tags: [certified]
+    status: verified
+    summary: >-
+      The 2019 impact report, published in 2020, says Change.org is a certified B Corp, that it
+      completed its fourth recertification in 2017 with a score of 122 (up from 96.5 in 2015), and
+      that its next assessment would be reported in 2020. The current terms of service, help center,
+      about and business model pages do not mention B Corp status.
+    sources:
+      - url: https://static.change.org/brand-pages/impact/reports/2020/2020_Impact+Report_Change_EN_final.pdf
+        title: Change.org Impact Report 2019
+        publisher: Change.org
+        accessed: 2026-12-30
+        kind: company
+        quote: Alongside our status as a PBC, we are a Certified B
+    open_questions:
+      - Check the B Lab directory by hand to see whether the certification is current or has lapsed.
+  ownership:
+    value: wholly owned by the nonprofit Change.org Foundation
+    tags: [foundation]
+    status: verified
+    summary: >-
+      Since September 2021 Change.org, PBC has been a wholly owned subsidiary of the Change.org
+      Charitable Foundation, a 501(c)(3) nonprofit. More than 50 investors, led by Reid Hoffman,
+      donated their equity to the foundation, more than 90% of investor equity in total. The company
+      redeemed the remaining investor equity and retired employee-owned options. The terms of service
+      say the company is still making scheduled payments to employees and former stockholders as
+      part of the transition.
+    sources:
+      - url: https://www.change.org/policies/terms-of-service
+        title: Terms of Service
+        publisher: Change.org
+        accessed: 2026-12-30
+        kind: company
+        quote: Change.org, PBC is fully owned by The Change.org Charitable Foundation, a 501(c)(3) nonprofit organization.
+      - url: https://www.prnewswire.com/news-releases/changeorg-becomes-worlds-largest-nonprofit-owned-tech-platform-for-social-change-301381927.html
+        title: Change.org Becomes World's Largest Nonprofit-Owned Tech Platform for Social Change
+        publisher: Change.org
+        published: 2021-09-22
+        accessed: 2026-12-30
+        kind: company
+        quote: >-
+          Change.org will continue to operate as a Public Benefit Corporation wholly owned by the
+          nonprofit Change.org Foundation
+      - url: https://change-org.medium.com/change-org-is-now-100-nonprofit-owned-c2aeaf8d0c66
+        title: Change.org is Now 100% Nonprofit-Owned
+        publisher: Change.org
+        published: 2021-09-22
+        accessed: 2026-12-30
+        kind: company
+        quote: In total, more than 90% of investor equity is being donated.
+    open_questions:
+      - How large are the remaining scheduled payments to former stockholders, and when do they end?
+  founder_control:
+    value: founder chairs the owning foundation
+    tags: [leads]
+    status: verified
+    summary: >-
+      Founder Ben Rattray was CEO from 2007 until September 2021, when he became Executive Chair of
+      the Change.org Foundation board and Nick Allardice became CEO. A company release of 2026-10-05
+      calls Rattray founder and CEO. On 2026-10-23 the company named Steve Dziedzic President, to
+      lead growth and operations, and said Rattray would stay closely involved while leading the
+      foundation. Founders hold no equity control; the foundation owns all shares.
+    sources:
+      - url: https://change-org.medium.com/change-org-is-now-100-nonprofit-owned-c2aeaf8d0c66
+        title: Change.org is Now 100% Nonprofit-Owned
+        publisher: Change.org
+        published: 2021-09-22
+        accessed: 2026-12-30
+        kind: company
+        quote: Our founder, Ben Rattray, has led Change.org as CEO since the launch of the company in 2007.
+      - url: https://www.prnewswire.com/news-releases/changeorg-invests-100-million-to-give-people-a-more-powerful-voice-in-local-democracy-302898489.html
+        title: Change.org Invests $100 Million to Give People a More Powerful Voice in Local Democracy
+        publisher: Change.org
+        published: 2026-10-05
+        accessed: 2026-12-30
+        kind: company
+        quote: said Ben Rattray, founder and CEO of Change.org.
+      - url: https://www.prnewswire.com/news-releases/changeorg-names-steve-dziedzic-president-as-it-rebuilds-the-worlds-largest-petition-platform-302918251.html
+        title: Change.org Names Steve Dziedzic President as It Rebuilds the World's Largest Petition Platform
+        publisher: Change.org
+        published: 2026-10-23
+        accessed: 2026-12-30
+        kind: company
+        quote: >-
+          Founder Ben Rattray will remain closely involved with the platform while leading the
+          Change.org Foundation
+    open_questions:
+      - The company team page lists Steve Dziedzic as President and names no CEO. Does Rattray still hold the CEO title?
+      - The team page lists a co-founder by first name only. Add that co-founder from a company source that gives the full name.
+  mission_guardian:
+    value: nonprofit foundation board oversees the company
+    tags: [present]
+    status: verified
+    summary: >-
+      The Change.org Foundation, a 501(c)(3), owns the PBC and acts as its governing board. It also
+      runs Change.org Programs, its charitable work. The company team page says the executive team
+      is accountable to the foundation and members, not shareholders. The foundation's Form 990 for
+      2025, as shown by ProPublica, lists five directors: Benjamin Rattray, Anjali Sud, Anne
+      Raimondi, Lynn Taliento and Premal Shah.
+    sources:
+      - url: https://www.change.org/about/business-model
+        title: Business model
+        publisher: Change.org
+        accessed: 2026-12-30
+        kind: company
+        quote: >-
+          Change.org is a Public Benefit Corporation overseen by a nonprofit governing board — The
+          Change.org Foundation — which also oversees Change.org Programs, the charitable activities
+          of the Foundation.
+      - url: https://www.change.org/about/team
+        title: Meet Our Team
+        publisher: Change.org
+        accessed: 2026-12-30
+        kind: company
+        quote: A small team, accountable to our nonprofit foundation and our members — not shareholders.
+      - url: https://projects.propublica.org/nonprofits/organizations/475546698
+        title: Change Org Charitable Foundation Inc, Nonprofit Explorer
+        publisher: ProPublica
+        accessed: 2026-12-30
+        kind: secondary
+    open_questions:
+      - Read the foundation's bylaws or Form 990 Schedule R for how the foundation appoints the PBC board and whether the PBC can be sold.
+      - The 2021 post says the foundation board would add members. Is there a company page that lists the current foundation and PBC boards?
+  market_pressure:
+    value: private, nonprofit-owned, no outside shareholders
+    tags: [low]
+    status: verified
+    summary: >-
+      Not listed. The nonprofit foundation holds all shares, and the company says it has no
+      shareholders to answer to and takes no money from advertisers, governments or political
+      parties. Revenue comes from users who pay to promote petitions or become members.
+    sources:
+      - url: https://www.change.org/about
+        title: Learn More About The Change.org Mission
+        publisher: Change.org
+        accessed: 2026-12-30
+        kind: company
+        quote: >-
+          We don’t take money from advertisers, governments or political parties, and we have no
+          shareholders to answer to.
+      - url: https://www.change.org/policies/terms-of-service
+        title: Terms of Service
+        publisher: Change.org
+        accessed: 2026-12-30
+        kind: company
+        quote: As of September 2021, Change.org (PBC) is now a wholly owned corporate subsidiary of the Change.org Foundation (a nonprofit entity).
+  mission_drive:
+    value: user-funded, no advertising
+    tags: [present]
+    status: verified
+    summary: >-
+      Change.org earns money from users who chip in to promote specific petitions to a wider
+      audience and from monthly members who fund the platform. The 2021 announcement says it moved
+      from an ad-based model to user-contributed revenue and became self-sustaining from it by the
+      end of 2019.
+    sources:
+      - url: https://www.change.org/about/business-model
+        title: Business model
+        publisher: Change.org
+        accessed: 2026-12-30
+        kind: company
+        quote: There are two ways people like you support the work we do.
+      - url: https://change-org.medium.com/change-org-is-now-100-nonprofit-owned-c2aeaf8d0c66
+        title: Change.org is Now 100% Nonprofit-Owned
+        publisher: Change.org
+        published: 2021-09-22
+        accessed: 2026-12-30
+        kind: company
+        quote: by the end of 2019 we became financially self-sustaining from user-contributed revenue.
+  capital_allocation:
+    value: $100 million platform investment over three years
+    tags: [reinvest]
+    status: verified
+    summary: >-
+      On 2026-10-05 Change.org announced a $100 million investment over three years to rebuild its
+      platform with AI tools, funded by its more than 3 million yearly contributors. The terms of
+      service say the company does not exist to make a profit. No dividend or executive pay data
+      for the PBC was found.
+    sources:
+      - url: https://www.prnewswire.com/news-releases/changeorg-invests-100-million-to-give-people-a-more-powerful-voice-in-local-democracy-302898489.html
+        title: Change.org Invests $100 Million to Give People a More Powerful Voice in Local Democracy
+        publisher: Change.org
+        published: 2026-10-05
+        accessed: 2026-12-30
+        kind: company
+        quote: The investment is funded entirely by the more than 3 million people who contribute to Change.org each year.
+      - url: https://www.change.org/policies/terms-of-service
+        title: Terms of Service
+        publisher: Change.org
+        accessed: 2026-12-30
+        kind: company
+        quote: Unlike many companies, Change.org does not exist to make a profit — we exist to make an impact.
+    open_questions:
+      - The foundation's Form 990 Schedule J and Schedule R may show pay that the PBC reports for its leaders. Read them.
+  layoffs:
+    status: verified
+    summary: >-
+      Two cuts found. In 2016 press reported about 124 layoffs over the summer, including about 100
+      (30% of staff) on 2016-09-01, after a change in revenue model. In 2022 the CEO announced a 19%
+      cut of the global team. No cut since 2022 was found.
+    events:
+      - date: 2016-09-01
+        count: 100
+        share: 0.3
+        summary: >-
+          Yahoo Finance reported, from two employees, that Change.org laid off about 100 people (30%
+          of staff) across all departments, after an earlier cut of 58 people that summer, mostly in
+          business development and recruiting. It tied the cuts to a change in revenue model.
+        status: claimed
+        sources:
+          - url: https://finance.yahoo.com/news/change-org-lays-off-30-000000994.html
+            title: Change.org lays off 30% of its staff
+            publisher: Yahoo Finance
+            published: 2016-09-01
+            accessed: 2026-12-30
+            kind: secondary
+            quote: The layoffs affect roughly 100 employees across all departments.
+      - date: 2022-07-28
+        share: 0.19
+        summary: >-
+          CEO Nick Allardice announced a restructuring that cut the global team by 19%, across all
+          divisions and levels. Union staff in the US and Canada, represented by the CWA, would
+          bargain over the effects. Departing staff got 12 weeks of severance plus more by tenure.
+        status: verified
+        sources:
+          - url: https://change-org.medium.com/restructuring-change-org-for-the-future-1c83c1c5b704
+            title: Restructuring Change.org for the future
+            publisher: Change.org
+            published: 2022-07-28
+            accessed: 2026-12-30
+            kind: company
+            quote: As part of this announcement, we made the decision to reduce our global team by 19%.
+    searched:
+      - Web search for Change.org layoffs, 2016 to 2026
+      - Change.org Medium blog
+      - Change.org press releases on PR Newswire, 2021 and 2026
+    open_questions:
+      - Read Ben Rattray's 2016 blog post on the layoffs to confirm the 2016 counts from a company source.
+      - Glassdoor reviews mention more rounds of layoffs. Check for cuts after 2022.
+      - Run the WARN check for Change.org.
