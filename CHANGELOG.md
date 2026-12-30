@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.2 (the database reads fix)
+
+- **Fewer database reads:** the scout intake and the hourly board check read one board's roles by a key range on the primary key, not the whole roles table. One scout run of 553 boards now reads about 50,000 rows, down from about 10 million.
+- **Intake indexes:** migration 0013 adds `intake(state, received_at)` for the daily cap and `boards(ats, lower(board))` for the known board lookup. Apply it with `wrangler d1 migrations apply`.
+
 ## 0.4.1 (the price text fix)
 
 - **Pass price text:** the account page and the AI choice card show $5.46, the price on the payment page.
