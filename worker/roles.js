@@ -1,7 +1,7 @@
 // Live roles: the board check that closes roles a board no longer lists, and the posting text for the keyword check.
 // Both read the company's own job board through its public API, the same calls verified-job-scout makes.
 // The fetch function is passed in, so tests run without the network. See docs/fit.md.
-import { liveJobIds } from "./intake.js";
+import { liveJobIds, openRolesOfBoard } from "./intake.js";
 
 const USER_AGENT = "lodelock-roles (+https://github.com/Mark-lichman/lodelock)";
 export const BOARD_MAX_AGE_MS = 3600_000;
@@ -30,7 +30,7 @@ export async function checkBoards(db, { company = null, fetchFn, now = new Date(
   for (const b of boards) {
     const live = await liveJobIds(b.ats, b.board, fetchFn);
     const prefix = `${b.ats}:${b.board.toLowerCase()}:`;
-    const open = (await db.prepare("SELECT id FROM roles WHERE substr(id, 1, ?) = ? AND closed_at IS NULL").bind(prefix.length, prefix).all()).results;
+    const open = await openRolesOfBoard(db, b.ats, b.board);
     const stmts = [];
     let state = "ok";
     if (live.gone) state = "gone";
