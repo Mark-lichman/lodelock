@@ -1,0 +1,242 @@
+id: bluesky-social
+name: Bluesky Social
+legal_name: Bluesky Social PBC
+country: US
+founded: 2021
+founders: [Jay Graber]
+website: https://bsky.social
+mission_statement:
+  text: To develop and drive large-scale adoption of technologies for open and decentralized public conversation.
+  sources:
+    - url: https://bsky.social/about/blog/2-7-2022-overview
+      title: Announcing Bluesky PBLLC
+      publisher: Bluesky
+      accessed: 2026-12-30
+      kind: company
+      quote: Our mission is to develop and drive large-scale adoption of technologies for open and decentralized public conversation.
+last_reviewed: 2026-12-30
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags: [benefit_corp]
+    status: verified
+    summary: >-
+      Bluesky formed in late 2021 as a public benefit LLC with initial funding from Twitter. In 2023 it
+      converted to a public benefit C corporation and said its mission and board stayed the same. It
+      states its public benefit mission as developing and driving large-scale adoption of
+      technologies for open and decentralized public conversation. Twitter ended its service
+      agreement with Bluesky in late 2022.
+    sources:
+      - url: https://bsky.social/about/blog/7-05-2023-business-plan
+        title: Our Plan for a Sustainably Open Social Network
+        publisher: Bluesky
+        published: 2023-07-05
+        accessed: 2026-12-30
+        kind: company
+        quote: This summer, we converted from a public benefit LLC to a public benefit C Corp in order to gain more independence from the legacy of the past.
+      - url: https://bsky.social/about/blog/2-7-2022-overview
+        title: Announcing Bluesky PBLLC
+        publisher: Bluesky
+        accessed: 2026-12-30
+        kind: company
+        quote: We were formed in late 2021 with the initial funding provided by Twitter.
+      - url: https://bsky.social/about/faq
+        title: Company
+        publisher: Bluesky
+        accessed: 2026-12-30
+        kind: company
+        quote: Bluesky has been an independent company since its formation in 2021.
+    open_questions:
+      - Order the certificate of incorporation from the Delaware Division of Corporations to read the exact public benefit clause.
+  b_corp:
+    value: not found
+    status: unknown
+    summary: No Bluesky page or blog post read for this file mentions a B Corp certification.
+    searched:
+      - Bluesky company FAQ page
+      - Bluesky blog index and the funding, leadership and business plan posts
+    open_questions:
+      - Check the B Lab directory by hand.
+  ownership:
+    value: founder, team and venture investors
+    tags: [founders, employees, venture]
+    status: verified
+    summary: >-
+      Privately held. The company FAQ says Bluesky Social PBC is owned by Jay Graber and the Bluesky
+      team. It has also sold shares to investors in three rounds: an $8 million seed round led by Neo
+      (2023, with Automattic and Protocol Labs among others), a $15 million Series A led by Blockchain
+      Capital (2024), and a $100 million Series B led by Bain Capital Crypto, closed in April 2025 and
+      announced in March 2026. True Ventures, Alumni Ventures, Anthos Capital, Bloomberg Beta and the
+      Knight Foundation also invested. The split of shares between founder, staff and investors is not
+      public.
+    sources:
+      - url: https://bsky.social/about/faq
+        title: Company
+        publisher: Bluesky
+        accessed: 2026-12-30
+        kind: company
+        quote: It is owned by Jay Graber and the Bluesky team.
+      - url: https://bsky.social/about/blog/7-05-2023-business-plan
+        title: Our Plan for a Sustainably Open Social Network
+        publisher: Bluesky
+        published: 2023-07-05
+        accessed: 2026-12-30
+        kind: company
+        quote: We raised $8M in a seed round led by Neo
+      - url: https://bsky.social/about/blog/10-24-2024-series-a
+        title: Bluesky Announces Series A to Grow Network of 13M+ Users
+        publisher: Bluesky
+        published: 2024-10-24
+        accessed: 2026-12-30
+        kind: company
+        quote: We’re excited to announce that we’ve raised a $15 million Series A financing led by Blockchain Capital
+      - url: https://bsky.social/about/blog/03-19-2026-series-b
+        title: Bluesky's 2025 $100M Series B Lays Foundation for Open Social Web
+        publisher: Bluesky
+        published: 2026-03-19
+        accessed: 2026-12-30
+        kind: company
+        quote: In April 2025, Bluesky raised $100 million in Series B funding led by Bain Capital Crypto
+    open_questions:
+      - The FAQ ownership line does not name the investors. Who holds voting control after the Series B, and which share classes exist?
+  founder_control:
+    value: founder chairs the board, no longer CEO
+    tags: [leads]
+    status: verified
+    summary: >-
+      The company calls Jay Graber its founder. Twitter chose her in 2021 to lead the project, and she
+      was CEO until March 2026, when she became chief innovation officer. Toni Schneider, a partner at
+      investor True Ventures and the founding CEO of Automattic, became interim CEO and was named
+      permanent CEO in July 2026. He is not a founder. The July 2026 announcement names Graber as board
+      chair. Her share of the votes is not public.
+    sources:
+      - url: https://bsky.social/about/blog/03-09-2026-a-new-chapter-for-bluesky
+        title: A New Chapter for Bluesky
+        publisher: Bluesky
+        published: 2026-03-09
+        accessed: 2026-12-30
+        kind: company
+        quote: I've decided to step back as CEO and transition to a new role as Bluesky's Chief Innovation Officer.
+      - url: https://bsky.social/about/blog/07-10-2026-toni-schneider-ceo
+        title: Bluesky names Toni Schneider CEO
+        publisher: Bluesky
+        published: 2026-07-10
+        accessed: 2026-12-30
+        kind: company
+        quote: said Jay Graber, chief innovation officer and board chair at Bluesky.
+      - url: https://bsky.social/about/blog/03-19-2026-series-b
+        title: Bluesky's 2025 $100M Series B Lays Foundation for Open Social Web
+        publisher: Bluesky
+        published: 2026-03-19
+        accessed: 2026-12-30
+        kind: company
+        quote: This raise was led by Bluesky founder Jay Graber
+    open_questions:
+      - Does Jay Graber hold voting control, or do investor preferred shares carry separate votes or vetoes?
+  mission_guardian:
+    value: not found
+    status: unknown
+    summary: >-
+      No trust, foundation or special share with power over the mission was found. The board carries
+      the public benefit duty. Per the company FAQ it has four members, including a partner of Series A
+      lead Blockchain Capital, who joined in 2024. Jack Dorsey sat on the board at the 2022 launch and is
+      not on the FAQ's current list.
+    searched:
+      - Bluesky company FAQ page
+      - Announcing Bluesky PBLLC (2022)
+      - Bluesky Series A, Series B and board announcement posts
+  governance_fortress:
+    value: not found
+    status: unknown
+    summary: No charter or bylaw terms on takeovers or investor rights were found in public company sources.
+    searched:
+      - Bluesky company FAQ page
+      - Bluesky blog funding and leadership posts
+    open_questions:
+      - Do investors hold protective provisions or board seats under the Series A or Series B terms?
+  market_pressure:
+    value: private, venture investors
+    tags: [medium]
+    status: verified
+    summary: >-
+      No public listing, so no quarterly earnings calls. Bluesky has raised about $123 million in
+      three venture rounds, the latest a $100 million Series B led by Bain Capital Crypto. A partner of
+      Series A lead Blockchain Capital joined the board in 2024. The CEO since March 2026 is a partner
+      at True Ventures, an investor, and said he keeps that role. The company said the Series B lets it
+      build without compromising its mission and values.
+    sources:
+      - url: https://bsky.social/about/blog/10-24-2024-series-a
+        title: Bluesky Announces Series A to Grow Network of 13M+ Users
+        publisher: Bluesky
+        published: 2024-10-24
+        accessed: 2026-12-30
+        kind: company
+        quote: To ensure we and our users benefit fully from this expertise, partner Kinjal Shah will join our board.
+      - url: https://bsky.social/about/blog/03-09-2026-coming-off-the-bench-for-bluesky
+        title: Coming Off the Bench for Bluesky
+        publisher: Bluesky
+        published: 2026-03-09
+        accessed: 2026-12-30
+        kind: company
+        quote: While doing this work, I will remain active in my role as partner at True Ventures.
+      - url: https://bsky.social/about/blog/03-19-2026-series-b
+        title: Bluesky's 2025 $100M Series B Lays Foundation for Open Social Web
+        publisher: Bluesky
+        published: 2026-03-19
+        accessed: 2026-12-30
+        kind: company
+        quote: This new funding gives us the foundation upon which to build the future of the open social web without compromising our mission and values.
+  mission_drive:
+    value: open protocol with account portability, no ad-led model
+    tags: [present]
+    status: verified
+    summary: >-
+      Bluesky builds the open AT Protocol, which lets users move their account and data to another
+      server or app. The company says this means it has no data moat and that advertising could not be
+      its main business model. It earns money from paid services such as custom domains and planned
+      subscriptions, says the app will always be free, and says it will not uprank paying accounts or
+      add tokens or crypto trading. In 2025 it took a patent non-aggression pledge for software built on
+      its protocols.
+    sources:
+      - url: https://bsky.social/about/blog/7-05-2023-business-plan
+        title: Our Plan for a Sustainably Open Social Network
+        publisher: Bluesky
+        published: 2023-07-05
+        accessed: 2026-12-30
+        kind: company
+        quote: >-
+          We set out to build a protocol where users can own their data and always have the freedom to
+          leave, and this approach means that advertising couldn’t be our dominant business model.
+      - url: https://bsky.social/about/blog/10-24-2024-series-a
+        title: Bluesky Announces Series A to Grow Network of 13M+ Users
+        publisher: Bluesky
+        published: 2024-10-24
+        accessed: 2026-12-30
+        kind: company
+        quote: We won’t uprank accounts simply because they’re subscribing to a paid tier.
+      - url: https://bsky.social/about/blog/10-01-2025-patent-pledge
+        title: Bluesky's Patent Non-Aggression Pledge
+        publisher: Bluesky
+        published: 2025-10-01
+        accessed: 2026-12-30
+        kind: company
+        quote: Bluesky develops open protocols, and we want everybody to feel confident building on them.
+      - url: https://atproto.com/articles/atproto-ethos
+        title: Atproto Ethos
+        publisher: Bluesky Social PBC
+        accessed: 2026-12-30
+        kind: company
+        quote: always allowing for credible exit if that relationship turns sour.
+    open_questions:
+      - How much revenue do subscriptions and other paid services bring in?
+  layoffs:
+    status: unknown
+    events: []
+    summary: >-
+      No layoff was found in company sources or press. The company has said it is growing its team,
+      and in January 2026 said about half a dozen people work full time on app features.
+    searched:
+      - Bluesky blog index, 2022 to 2026
+      - Web search for Bluesky layoffs and staff cuts
+    open_questions:
+      - Run the WARN check for Bluesky Social PBC.
