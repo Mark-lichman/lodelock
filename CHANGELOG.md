@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.3 (the intake reads fix)
+
+- **Duplicate check:** an intake request reads the companies table once, not twice per board. A company the request adds still matches a later board in the same request.
+- **Limit counts:** the hourly and daily intake counts run once per request. Migration 0014 adds `intake(sender, state, received_at)`, so the hourly count reads only the sender's accepted rows. Apply it with `wrangler d1 migrations apply`.
+
 ## 0.4.2 (the database reads fix)
 
 - **Fewer database reads:** the scout intake and the hourly board check read one board's roles by a key range on the primary key, not the whole roles table. One scout run of 553 boards now reads about 50,000 rows, down from about 10 million.
