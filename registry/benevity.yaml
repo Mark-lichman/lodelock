@@ -1,0 +1,210 @@
+id: benevity
+name: Benevity
+legal_name: Benevity, Inc.
+country: CA
+headquarters: Calgary, AB
+founded: 2008
+founders: [Bryan de Lottinville]
+website: https://benevity.com
+last_reviewed: 2026-12-30
+signals:
+  legal_purpose:
+    value: British Columbia benefit company
+    tags: [benefit_corp]
+    status: verified
+    summary: >-
+      Benevity says it has been a benefit company in British Columbia since December 2022. Under
+      the British Columbia Business Corporations Act, a benefit company commits in its articles to
+      promote public benefits. Benevity describes its public benefit as helping companies support
+      their communities through community investment, volunteering and donations, and says it
+      measures progress against its own goals.
+    sources:
+      - url: https://benevity.com/annual-impact-report/2024
+        title: Benevity 2024 Annual Impact Report
+        publisher: Benevity
+        accessed: 2026-12-30
+        kind: company
+        quote: a benefit company in British Columbia since December 2022
+      - url: https://benevity.com/annual-impact-report/2025
+        title: Benevity 2025 Annual Impact Report
+        publisher: Benevity
+        accessed: 2026-12-30
+        kind: company
+        quote: As a benefit company, we’re committed to responsible and sustainable business practices while promoting public benefits.
+    open_questions:
+      - Read the benefit statement and benefit provision in the notice of articles in the BC Registry.
+      - The website terms name Alberta law. Confirm which Benevity entity is the British Columbia benefit company.
+  b_corp:
+    value: certified B Corp
+    tags: [certified]
+    status: verified
+    summary: >-
+      Benevity's own pages say it is a certified B Corporation and has been a B Corp since 2011.
+      Its 2025 impact report gives a B Corp score of 117.5. Its 2024 impact report said the next
+      score would be available in 2027.
+    sources:
+      - url: https://benevity.com/annual-impact-report/2025
+        title: Benevity 2025 Annual Impact Report
+        publisher: Benevity
+        accessed: 2026-12-30
+        kind: company
+        quote: "Our B Corp Score: 117.5"
+      - url: https://benevity.com/press-releases/fast-company-most-innovative-companies-2026-benevity
+        title: Benevity Named to Fast Company’s Most Innovative Companies of 2026
+        publisher: Benevity
+        published: 2026-03-24
+        accessed: 2026-12-30
+        kind: company
+        quote: a certified B Corporation, is the global leader in enterprise social impact software
+    open_questions:
+      - Check the B Lab directory by hand for the current certification and the year of the 117.5 score.
+  ownership:
+    value: private, private equity majority owner (Hg)
+    tags: [venture]
+    status: verified
+    summary: >-
+      Hg, a private equity firm, became the majority investor in December 2020 through its Hg
+      Saturn 2 Fund. Earlier investors General Atlantic and JMI Equity stayed on as significant
+      investors alongside management. In February 2021 The Rise Fund and Generation Investment
+      Management joined as minority investors. The Logic reported in January 2026 that Benevity had
+      issued US$90.1 million in equity through stock options to 10 holders since September 2024.
+    sources:
+      - url: https://hgcapital.com/insights/two-world-leading-impact-and-sustainability-funds-invest-in-benevity
+        title: Two World-Leading Impact and Sustainability Funds Invest in Benevity, Accelerating the Movement to Drive Corporate Purpose
+        publisher: Hg
+        published: 2021-02-16
+        accessed: 2026-12-30
+        kind: company
+        quote: Hg, a leading global software investor, became a majority investor in Benevity in December 2020
+      - url: https://www.hgcapitaltrust.com/news-insights/news/2020/03-12-2020-131406240
+        title: Benevity announces investment from Hg
+        publisher: HgCapital Trust
+        published: 2020-12-03
+        accessed: 2026-12-30
+        kind: company
+        quote: Hg will lead the investment, which will be made from the Hg Saturn 2 Fund
+      - url: https://thelogic.co/news/exclusive/benevity-calgary-social-impact-raise-90-million/
+        title: Social impact software firm Benevity issues US$90M in equity after leadership turnover
+        publisher: The Logic
+        published: 2026-01-15
+        accessed: 2026-12-30
+        kind: secondary
+        quote: after U.K.-based Hg Capital bought a majority stake in the business
+    open_questions:
+      - The February 2021 release was read on Hg's site, which reprints Benevity's release. Find the copy on a Benevity site.
+      - Does Hg still hold a majority after the 2024 to 2025 stock option issue? No source after 2021 gives the split.
+  founder_control:
+    value: founder on the board, not CEO, no voting control
+    tags: [none]
+    status: verified
+    summary: >-
+      Founder Bryan de Lottinville was CEO at the December 2020 Hg deal and was Executive
+      Chairperson by February 2021. In September 2025 a Benevity release called him Founder and
+      Board Member. Soraya Alexander became CEO on 2025-11-01, and the prior CEO, Christopher
+      Maloof, became board chair. Hg holds the majority investment.
+    sources:
+      - url: https://finance.yahoo.com/news/benevity-names-soraya-alexander-chief-163500875.html
+        title: Benevity Names Soraya Alexander as Chief Executive Officer
+        publisher: Benevity, Inc. via ACCESS Newswire
+        published: 2025-09-15
+        accessed: 2026-12-30
+        kind: company
+        quote: said Benevity Founder and Board Member Bryan de Lottinville
+      - url: https://hgcapital.com/insights/two-world-leading-impact-and-sustainability-funds-invest-in-benevity
+        title: Two World-Leading Impact and Sustainability Funds Invest in Benevity, Accelerating the Movement to Drive Corporate Purpose
+        publisher: Hg
+        published: 2021-02-16
+        accessed: 2026-12-30
+        kind: company
+        quote: said Bryan de Lottinville, Benevity Founder and Executive Chairperson
+      - url: https://benevity.com/annual-impact-report/2025
+        title: Benevity 2025 Annual Impact Report
+        publisher: Benevity
+        accessed: 2026-12-30
+        kind: company
+        quote: In 2025 we appointed Soraya Alexander as our new Chief Executive Officer (CEO)
+    open_questions:
+      - Is the founder still on the board at the end of 2026? No 2026 source names the board.
+  mission_guardian:
+    value: not found
+    status: unknown
+    summary: >-
+      No trust, foundation, special share or named body with power over the mission was found. The
+      benefit company duty sits with the board.
+    searched:
+      - Benevity 2024 and 2025 Annual Impact Reports, governance sections
+      - Benevity about page
+      - Hg and Benevity investment releases of 2020-12-03 and 2021-02-16
+      - Benevity CEO release of 2025-09-15
+    open_questions:
+      - Do the articles give any shareholder or body a veto over removing the benefit statement, beyond the special resolution the Act requires?
+  market_pressure:
+    value: private, private equity majority owner
+    tags: [medium]
+    status: verified
+    summary: >-
+      Benevity is private and does not report to public markets. Its majority investor since
+      December 2020 is a private equity fund, Hg Saturn 2, with General Atlantic, JMI Equity, The
+      Rise Fund and Generation as other investors. Benevity's 2025 impact report compares its ESG
+      score with the average of the Hg portfolio.
+    sources:
+      - url: https://www.hgcapitaltrust.com/news-insights/news/2020/03-12-2020-131406240
+        title: Benevity announces investment from Hg
+        publisher: HgCapital Trust
+        published: 2020-12-03
+        accessed: 2026-12-30
+        kind: company
+        quote: in partnership with Benevity’s current investors, General Atlantic and JMI Equity, who will remain significant investors in the business, alongside the Benevity management team.
+      - url: https://benevity.com/annual-impact-report/2025
+        title: Benevity 2025 Annual Impact Report
+        publisher: Benevity
+        accessed: 2026-12-30
+        kind: company
+        quote: landed Benevity in the top ranks of our investor portfolio based on ESG scores.
+    open_questions:
+      - Has Hg stated a holding period or exit plan for Benevity?
+  layoffs:
+    status: claimed
+    summary: >-
+      Press reported a cut of 137 staff, 14% of the workforce, in January 2023. Then-CEO Kelly
+      Schmitt said the company was overbuilt for market conditions. The Logic reported in January
+      2026 that Benevity had laid off dozens of staff before its 2025 CEO change, with no date or
+      count.
+    events:
+      - date: 2023-01-18
+        count: 137
+        share: 0.14
+        summary: >-
+          Benevity said it would lay off 137 staff, 14% of the workforce, citing lower customer demand
+          than anticipated.
+        status: claimed
+        sources:
+          - url: https://www.cbc.ca/news/canada/calgary/benevity-kelly-schmitt-calgary-alberta-layoffs-1.6718145
+            title: Calgary-based tech star Benevity says it will lay off 14% of its staff
+            publisher: CBC News
+            published: 2023-01-18
+            accessed: 2026-12-30
+            kind: secondary
+            quote: The Calgary-based tech firm Benevity says it is laying off 137 staff members as it cites a lack of demand for its services relative to its team size.
+          - url: https://betakit.com/benevity-cites-lower-than-expected-customer-demand-as-cause-for-14-percent-layoffs/
+            title: Benevity cites lower than expected customer demand as cause for 14 percent layoffs
+            publisher: BetaKit
+            published: 2023-01-19
+            accessed: 2026-12-30
+            kind: secondary
+            quote: Calgary-based Benevity has laid off 137 employees, or 14 percent of its team
+    sources:
+      - url: https://thelogic.co/news/exclusive/benevity-calgary-social-impact-raise-90-million/
+        title: Social impact software firm Benevity issues US$90M in equity after leadership turnover
+        publisher: The Logic
+        published: 2026-01-15
+        accessed: 2026-12-30
+        kind: secondary
+        quote: The offering comes after the social impact software firm laid off dozens of staff and replaced its CEO
+    searched:
+      - Web search for Benevity layoffs
+      - Benevity press releases listed in its sitemap
+      - Benevity 2024 and 2025 Annual Impact Reports
+    open_questions:
+      - When and how large were the later layoffs The Logic reports as dozens of staff?
+      - Run the WARN check for Benevity.
