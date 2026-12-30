@@ -872,6 +872,243 @@
    }
   },
   {
+   "id": "bluesky-social",
+   "name": "Bluesky Social",
+   "country": "US",
+   "website": "https://bsky.social",
+   "mission": "To develop and drive large-scale adoption of technologies for open and decentralized public conversation.",
+   "in_incorruptible": false,
+   "last_reviewed": "2026-12-30",
+   "depth": "partial",
+   "signals": {
+    "legal_purpose": {
+     "status": "verified",
+     "value": "public benefit corporation",
+     "tags": [
+      "benefit_corp"
+     ],
+     "summary": "Bluesky formed in late 2021 as a public benefit LLC with initial funding from Twitter. In 2023 it converted to a public benefit C corporation and said its mission and board stayed the same. It states its public benefit mission as developing and driving large-scale adoption of technologies for open and decentralized public conversation. Twitter ended its service agreement with Bluesky in late 2022.",
+     "sources": [
+      {
+       "url": "https://bsky.social/about/blog/7-05-2023-business-plan",
+       "title": "Our Plan for a Sustainably Open Social Network",
+       "publisher": "Bluesky",
+       "kind": "company",
+       "published": "2023-07-05",
+       "quote": "This summer, we converted from a public benefit LLC to a public benefit C Corp in order to gain more independence from the legacy of the past."
+      },
+      {
+       "url": "https://bsky.social/about/blog/2-7-2022-overview",
+       "title": "Announcing Bluesky PBLLC",
+       "publisher": "Bluesky",
+       "kind": "company",
+       "quote": "We were formed in late 2021 with the initial funding provided by Twitter."
+      },
+      {
+       "url": "https://bsky.social/about/faq",
+       "title": "Company",
+       "publisher": "Bluesky",
+       "kind": "company",
+       "quote": "Bluesky has been an independent company since its formation in 2021."
+      }
+     ]
+    },
+    "b_corp": {
+     "status": "unknown",
+     "value": "not found",
+     "summary": "No Bluesky page or blog post read for this file mentions a B Corp certification.",
+     "sources": [],
+     "searched": [
+      "Bluesky company FAQ page",
+      "Bluesky blog index and the funding, leadership and business plan posts"
+     ]
+    },
+    "ownership": {
+     "status": "verified",
+     "value": "founder, team and venture investors",
+     "tags": [
+      "founders",
+      "employees",
+      "venture"
+     ],
+     "summary": "Privately held. The company FAQ says Bluesky Social PBC is owned by Jay Graber and the Bluesky team. It has also sold shares to investors in three rounds: an $8 million seed round led by Neo (2023, with Automattic and Protocol Labs among others), a $15 million Series A led by Blockchain Capital (2024), and a $100 million Series B led by Bain Capital Crypto, closed in April 2025 and announced in March 2026. True Ventures, Alumni Ventures, Anthos Capital, Bloomberg Beta and the Knight Foundation also invested. The split of shares between founder, staff and investors is not public.",
+     "sources": [
+      {
+       "url": "https://bsky.social/about/faq",
+       "title": "Company",
+       "publisher": "Bluesky",
+       "kind": "company",
+       "quote": "It is owned by Jay Graber and the Bluesky team."
+      },
+      {
+       "url": "https://bsky.social/about/blog/7-05-2023-business-plan",
+       "title": "Our Plan for a Sustainably Open Social Network",
+       "publisher": "Bluesky",
+       "kind": "company",
+       "published": "2023-07-05",
+       "quote": "We raised $8M in a seed round led by Neo"
+      },
+      {
+       "url": "https://bsky.social/about/blog/10-24-2024-series-a",
+       "title": "Bluesky Announces Series A to Grow Network of 13M+ Users",
+       "publisher": "Bluesky",
+       "kind": "company",
+       "published": "2024-10-24",
+       "quote": "We’re excited to announce that we’ve raised a $15 million Series A financing led by Blockchain Capital"
+      },
+      {
+       "url": "https://bsky.social/about/blog/03-19-2026-series-b",
+       "title": "Bluesky's 2025 $100M Series B Lays Foundation for Open Social Web",
+       "publisher": "Bluesky",
+       "kind": "company",
+       "published": "2026-03-19",
+       "quote": "In April 2025, Bluesky raised $100 million in Series B funding led by Bain Capital Crypto"
+      }
+     ]
+    },
+    "founder_control": {
+     "status": "verified",
+     "value": "founder chairs the board, no longer CEO",
+     "tags": [
+      "leads"
+     ],
+     "summary": "The company calls Jay Graber its founder. Twitter chose her in 2021 to lead the project, and she was CEO until March 2026, when she became chief innovation officer. Toni Schneider, a partner at investor True Ventures and the founding CEO of Automattic, became interim CEO and was named permanent CEO in July 2026. He is not a founder. The July 2026 announcement names Graber as board chair. Her share of the votes is not public.",
+     "sources": [
+      {
+       "url": "https://bsky.social/about/blog/03-09-2026-a-new-chapter-for-bluesky",
+       "title": "A New Chapter for Bluesky",
+       "publisher": "Bluesky",
+       "kind": "company",
+       "published": "2026-03-09",
+       "quote": "I've decided to step back as CEO and transition to a new role as Bluesky's Chief Innovation Officer."
+      },
+      {
+       "url": "https://bsky.social/about/blog/07-10-2026-toni-schneider-ceo",
+       "title": "Bluesky names Toni Schneider CEO",
+       "publisher": "Bluesky",
+       "kind": "company",
+       "published": "2026-07-10",
+       "quote": "said Jay Graber, chief innovation officer and board chair at Bluesky."
+      },
+      {
+       "url": "https://bsky.social/about/blog/03-19-2026-series-b",
+       "title": "Bluesky's 2025 $100M Series B Lays Foundation for Open Social Web",
+       "publisher": "Bluesky",
+       "kind": "company",
+       "published": "2026-03-19",
+       "quote": "This raise was led by Bluesky founder Jay Graber"
+      }
+     ]
+    },
+    "mission_guardian": {
+     "status": "unknown",
+     "value": "not found",
+     "summary": "No trust, foundation or special share with power over the mission was found. The board carries the public benefit duty. Per the company FAQ it has four members, including a partner of Series A lead Blockchain Capital, who joined in 2024. Jack Dorsey sat on the board at the 2022 launch and is not on the FAQ's current list.",
+     "sources": [],
+     "searched": [
+      "Bluesky company FAQ page",
+      "Announcing Bluesky PBLLC (2022)",
+      "Bluesky Series A, Series B and board announcement posts"
+     ]
+    },
+    "governance_fortress": {
+     "status": "unknown",
+     "value": "not found",
+     "summary": "No charter or bylaw terms on takeovers or investor rights were found in public company sources.",
+     "sources": [],
+     "searched": [
+      "Bluesky company FAQ page",
+      "Bluesky blog funding and leadership posts"
+     ]
+    },
+    "market_pressure": {
+     "status": "verified",
+     "value": "private, venture investors",
+     "tags": [
+      "medium"
+     ],
+     "summary": "No public listing, so no quarterly earnings calls. Bluesky has raised about $123 million in three venture rounds, the latest a $100 million Series B led by Bain Capital Crypto. A partner of Series A lead Blockchain Capital joined the board in 2024. The CEO since March 2026 is a partner at True Ventures, an investor, and said he keeps that role. The company said the Series B lets it build without compromising its mission and values.",
+     "sources": [
+      {
+       "url": "https://bsky.social/about/blog/10-24-2024-series-a",
+       "title": "Bluesky Announces Series A to Grow Network of 13M+ Users",
+       "publisher": "Bluesky",
+       "kind": "company",
+       "published": "2024-10-24",
+       "quote": "To ensure we and our users benefit fully from this expertise, partner Kinjal Shah will join our board."
+      },
+      {
+       "url": "https://bsky.social/about/blog/03-09-2026-coming-off-the-bench-for-bluesky",
+       "title": "Coming Off the Bench for Bluesky",
+       "publisher": "Bluesky",
+       "kind": "company",
+       "published": "2026-03-09",
+       "quote": "While doing this work, I will remain active in my role as partner at True Ventures."
+      },
+      {
+       "url": "https://bsky.social/about/blog/03-19-2026-series-b",
+       "title": "Bluesky's 2025 $100M Series B Lays Foundation for Open Social Web",
+       "publisher": "Bluesky",
+       "kind": "company",
+       "published": "2026-03-19",
+       "quote": "This new funding gives us the foundation upon which to build the future of the open social web without compromising our mission and values."
+      }
+     ]
+    },
+    "mission_drive": {
+     "status": "verified",
+     "value": "open protocol with account portability, no ad-led model",
+     "tags": [
+      "present"
+     ],
+     "summary": "Bluesky builds the open AT Protocol, which lets users move their account and data to another server or app. The company says this means it has no data moat and that advertising could not be its main business model. It earns money from paid services such as custom domains and planned subscriptions, says the app will always be free, and says it will not uprank paying accounts or add tokens or crypto trading. In 2025 it took a patent non-aggression pledge for software built on its protocols.",
+     "sources": [
+      {
+       "url": "https://bsky.social/about/blog/7-05-2023-business-plan",
+       "title": "Our Plan for a Sustainably Open Social Network",
+       "publisher": "Bluesky",
+       "kind": "company",
+       "published": "2023-07-05",
+       "quote": "We set out to build a protocol where users can own their data and always have the freedom to leave, and this approach means that advertising couldn’t be our dominant business model."
+      },
+      {
+       "url": "https://bsky.social/about/blog/10-24-2024-series-a",
+       "title": "Bluesky Announces Series A to Grow Network of 13M+ Users",
+       "publisher": "Bluesky",
+       "kind": "company",
+       "published": "2024-10-24",
+       "quote": "We won’t uprank accounts simply because they’re subscribing to a paid tier."
+      },
+      {
+       "url": "https://bsky.social/about/blog/10-01-2025-patent-pledge",
+       "title": "Bluesky's Patent Non-Aggression Pledge",
+       "publisher": "Bluesky",
+       "kind": "company",
+       "published": "2025-10-01",
+       "quote": "Bluesky develops open protocols, and we want everybody to feel confident building on them."
+      },
+      {
+       "url": "https://atproto.com/articles/atproto-ethos",
+       "title": "Atproto Ethos",
+       "publisher": "Bluesky Social PBC",
+       "kind": "company",
+       "quote": "always allowing for credible exit if that relationship turns sour."
+      }
+     ]
+    },
+    "layoffs": {
+     "status": "unknown",
+     "summary": "No layoff was found in company sources or press. The company has said it is growing its team, and in January 2026 said about half a dozen people work full time on app features.",
+     "sources": [],
+     "events": [],
+     "searched": [
+      "Bluesky blog index, 2022 to 2026",
+      "Web search for Bluesky layoffs and staff cuts"
+     ]
+    }
+   }
+  },
+  {
    "id": "bosch",
    "name": "Bosch",
    "country": "DE",
@@ -2107,6 +2344,332 @@
    }
   },
   {
+   "id": "coursera",
+   "name": "Coursera",
+   "country": "US",
+   "website": "https://www.coursera.org",
+   "mission": "To provide universal access to world-class learning.",
+   "in_incorruptible": false,
+   "last_reviewed": "2026-12-30",
+   "depth": "partial",
+   "signals": {
+    "legal_purpose": {
+     "status": "verified",
+     "value": "public benefit corporation",
+     "tags": [
+      "benefit_corp"
+     ],
+     "summary": "A Delaware public benefit corporation since 2021-02-01. The purpose in its certificate of incorporation is to provide global access to flexible and affordable high-quality education that supports personal development, career advancement, and economic opportunity. Coursera combined with Udemy, Inc. on 2026-05-11. Udemy became a wholly owned subsidiary, and the combined company kept the Coursera name, the NYSE ticker COUR and its PBC status. The only charter change filed at the close raised the authorized common shares from 300 million to 600 million.",
+     "sources": [
+      {
+       "url": "https://s27.q4cdn.com/928340662/files/doc_financials/2025/ar/COURSERA_10K_2026.pdf",
+       "title": "Coursera 2025 Annual Report on Form 10-K",
+       "publisher": "Coursera",
+       "kind": "company",
+       "published": "2026-02-23",
+       "quote": "Our public benefit purpose, as stated in our certificate of incorporation, is \"to provide global access to flexible and affordable high-quality education that supports personal development, career advancement, and economic opportunity.\""
+      },
+      {
+       "url": "https://investor.coursera.com/news/news-details/2025/Coursera-to-Combine-with-Udemy-to-Empower-the-Global-Workforce-with-Skills-for-the-AI-Era/default.aspx",
+       "title": "Coursera to Combine with Udemy to Empower the Global Workforce with Skills for the AI Era",
+       "publisher": "Coursera",
+       "kind": "company",
+       "published": "2025-12-17",
+       "quote": "Coursera’s status as a Public Benefit Corporation (PBC) remains unchanged."
+      },
+      {
+       "url": "https://investor.coursera.com/news/news-details/2026/Coursera-Completes-Combination-with-Udemy-to-Build-the-Worlds-Most-Comprehensive-Skills-Platform/default.aspx",
+       "title": "Coursera Completes Combination with Udemy to Build the World’s Most Comprehensive Skills Platform",
+       "publisher": "Coursera",
+       "kind": "company",
+       "published": "2026-05-11",
+       "quote": "Coursera is a Delaware public benefit corporation and a B Corp."
+      },
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001651562/2b013edd-1283-44a0-bb0f-609a5963e029.pdf",
+       "title": "Coursera, Inc. Form 8-K, completion of the Udemy merger",
+       "publisher": "Coursera",
+       "kind": "company",
+       "published": "2026-05-11",
+       "quote": "to increase the number of authorized shares of Company Common Stock from 300,000,000 shares to 600,000,000 shares"
+      }
+     ]
+    },
+    "b_corp": {
+     "status": "verified",
+     "value": "certified B Corp",
+     "tags": [
+      "certified"
+     ],
+     "summary": "Coursera says it is certified as a B Corp through B Lab and last completed the three-yearly reassessment in 2025. Its press releases after the Udemy merger still call it a B Corp.",
+     "sources": [
+      {
+       "url": "https://s27.q4cdn.com/928340662/files/doc_financials/2025/ar/COURSERA_10K_2026.pdf",
+       "title": "Coursera 2025 Annual Report on Form 10-K",
+       "publisher": "Coursera",
+       "kind": "company",
+       "published": "2026-02-23",
+       "quote": "our B Corp certification, and we last completed such assessment in 2025."
+      },
+      {
+       "url": "https://investor.coursera.com/news/news-details/2026/Coursera-Adopts-Limited-Duration-Stockholder-Rights-Plan/default.aspx",
+       "title": "Coursera Adopts Limited-Duration Stockholder Rights Plan",
+       "publisher": "Coursera",
+       "kind": "company",
+       "published": "2026-11-09",
+       "quote": "Coursera is a Delaware public benefit corporation and a B Corp."
+      }
+     ]
+    },
+    "ownership": {
+     "status": "verified",
+     "value": "public company, one share class",
+     "tags": [
+      "public"
+     ],
+     "summary": "Common stock trades on the NYSE (COUR). There is one class of common stock and no preferred stock is outstanding. In the Udemy merger each Udemy share became 0.800 Coursera shares, and former Udemy holders own about 41% of the combined company. There were 253.3 million shares outstanding on 2026-10-29. Before the merger, the 2026 proxy statement listed Vanguard, Baillie Gifford, New Enterprise Associates, Caledonia, BlackRock and Pale Fire Capital as holders of more than 5%. In November 2026 Coursera said one stockholder had built a stake of about 14.7%.",
+     "sources": [
+      {
+       "url": "https://investor.coursera.com/news/news-details/2026/Coursera-Completes-Combination-with-Udemy-to-Build-the-Worlds-Most-Comprehensive-Skills-Platform/default.aspx",
+       "title": "Coursera Completes Combination with Udemy to Build the World’s Most Comprehensive Skills Platform",
+       "publisher": "Coursera",
+       "kind": "company",
+       "published": "2026-05-11",
+       "quote": "Former Coursera stockholders own approximately 59% and former Udemy stockholders own approximately 41% of the combined company, on a fully diluted basis."
+      },
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001651562/21c82f8c-252a-4b33-a1ee-22f214db68da.pdf",
+       "title": "Coursera, Inc. Form 10-Q for the quarter ended September 30, 2026",
+       "publisher": "Coursera",
+       "kind": "company",
+       "published": "2026-11-05",
+       "quote": "As of October 29, 2026, the registrant had 253.3 million shares of common stock, $0.00001 par value per share, outstanding."
+      },
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001651562/1fa87745-20e9-4c20-986f-e531a2db5d96.pdf",
+       "title": "Coursera, Inc. 2026 Proxy Statement",
+       "publisher": "Coursera",
+       "kind": "company",
+       "published": "2026-05-11",
+       "quote": "The Vanguard Group, Inc.(14)"
+      }
+     ]
+    },
+    "founder_control": {
+     "status": "verified",
+     "value": "co-founder chairs the board, no voting control",
+     "tags": [
+      "leads"
+     ],
+     "summary": "Co-founder Andrew Ng was co-CEO until 2014 and has chaired the board since then. Stockholders re-elected him as a Class II director in June 2026, for a term to the 2029 annual meeting. The CEO, Greg Hart, is not a founder. There is one class of common stock, so no founder holds extra votes. In July 2026 Coursera paid $100 million for about one third of LearnVector, a new company Ng founded and leads.",
+     "sources": [
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001651562/1fa87745-20e9-4c20-986f-e531a2db5d96.pdf",
+       "title": "Coursera, Inc. 2026 Proxy Statement",
+       "publisher": "Coursera",
+       "kind": "company",
+       "published": "2026-05-11",
+       "quote": "Andrew Y. Ng is one of our co-founders and served as Co-CEO until 2014."
+      },
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001651562/c185ffd1-c441-4f55-9afc-23929339f8ec.pdf",
+       "title": "Coursera, Inc. Form 8-K, 2026 annual meeting results",
+       "publisher": "Coursera",
+       "kind": "company",
+       "published": "2026-06-11",
+       "quote": "The following nominees were elected to serve as Class II directors on Coursera's Board of Directors until Coursera's 2029 annual meeting of stockholders"
+      },
+      {
+       "url": "https://investor.coursera.com/news/news-details/2026/Coursera-Makes-100-Million-Strategic-Investment-in-LearnVector-a-New-AI-Native-Learning-Company-Founded-by-Andrew-Ng/default.aspx",
+       "title": "Coursera Makes $100 Million Strategic Investment in LearnVector, a New AI-Native Learning Company Founded by Andrew Ng",
+       "publisher": "Coursera",
+       "kind": "company",
+       "published": "2026-07-28",
+       "quote": "Coursera’s $100 million strategic investment currently represents a one-third ownership interest in LearnVector on a fully diluted basis."
+      }
+     ]
+    },
+    "mission_guardian": {
+     "status": "unknown",
+     "value": "not found",
+     "summary": "No trust, foundation or special share holds power over the mission. The board carries the public benefit duty, and its nominating and corporate governance committee oversees the company's obligations as a public benefit corporation.",
+     "sources": [],
+     "searched": [
+      "Coursera 2025 Annual Report on Form 10-K",
+      "Coursera 2026 Proxy Statement, governance and committee sections",
+      "Coursera Form 8-K of 2026-05-11 on the Udemy merger close"
+     ]
+    },
+    "governance_fortress": {
+     "status": "verified",
+     "value": "classified board, rights plan to November 2027",
+     "tags": [
+      "strong"
+     ],
+     "summary": "The board has three classes with staggered three-year terms, and directors can be removed only for cause. Stockholders cannot act by written consent or call special meetings, and need 66 2/3% of the shares to amend the bylaws and some charter terms. The board may issue blank check preferred stock. On 2026-11-09 the board adopted a one-year stockholder rights plan with a 15% trigger, after one stockholder built a stake of about 14.7%. The rights expire on 2027-11-07. The 10-K also says PBC status may make Coursera a less attractive takeover target.",
+     "sources": [
+      {
+       "url": "https://s27.q4cdn.com/928340662/files/doc_financials/2025/ar/COURSERA_10K_2026.pdf",
+       "title": "Coursera 2025 Annual Report on Form 10-K",
+       "publisher": "Coursera",
+       "kind": "company",
+       "published": "2026-02-23",
+       "quote": "establish that our Board is divided into three classes, with each class serving three-year staggered terms;"
+      },
+      {
+       "url": "https://investor.coursera.com/news/news-details/2026/Coursera-Adopts-Limited-Duration-Stockholder-Rights-Plan/default.aspx",
+       "title": "Coursera Adopts Limited-Duration Stockholder Rights Plan",
+       "publisher": "Coursera",
+       "kind": "company",
+       "published": "2026-11-09",
+       "quote": "The rights will expire on November 7, 2027, though the Board may consider whether to terminate the rights plan earlier if circumstances warrant."
+      }
+     ]
+    },
+    "market_pressure": {
+     "status": "verified",
+     "value": "public, NYSE-listed, one holder near 15%",
+     "tags": [
+      "high"
+     ],
+     "summary": "Listed on the NYSE since its IPO on 2021-03-31 and reports quarterly. In 2025 the say-on-pay vote got 60.5% support. In November 2026 the board adopted a rights plan after one stockholder built a stake of about 14.7% in a few days. The company did not name the holder in its release.",
+     "sources": [
+      {
+       "url": "https://investor.coursera.com/news/news-details/2026/Coursera-Adopts-Limited-Duration-Stockholder-Rights-Plan/default.aspx",
+       "title": "Coursera Adopts Limited-Duration Stockholder Rights Plan",
+       "publisher": "Coursera",
+       "kind": "company",
+       "published": "2026-11-09",
+       "quote": "The Rights Plan was adopted in response to the accumulation of the Company’s common stock in recent days by a stockholder that, according to its most recent public filings, currently owns approximately 14.7% of the Company’s common stock."
+      },
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001651562/1fa87745-20e9-4c20-986f-e531a2db5d96.pdf",
+       "title": "Coursera, Inc. 2026 Proxy Statement",
+       "publisher": "Coursera",
+       "kind": "company",
+       "published": "2026-05-11",
+       "quote": "At our 2025 annual meeting of stockholders, our Say-on-Pay vote received the support of 60.5% of the votes cast."
+      }
+     ]
+    },
+    "layoffs": {
+     "status": "verified",
+     "summary": "Coursera filed or announced four workforce reductions since 2022, two of them under Form 8-K Item 2.05 after the Udemy merger. It also restructured its Enterprise sales force in January 2024. It had 1,307 full-time employees on 2025-12-31, before the merger. Its July and November 2026 filings say more cuts may follow from merger synergy work.",
+     "sources": [],
+     "events": [
+      {
+       "date": "2022-11-09",
+       "summary": "Coursera enacted a plan to reduce its global workforce and recorded $10.1 million in restructuring charges in 2022. The annual report gives no headcount.",
+       "status": "verified",
+       "sources": [
+        {
+         "url": "https://s27.q4cdn.com/928340662/files/doc_financials/2022/ar/9e02c435-441f-4cb4-870f-b6eb2565890f.pdf",
+         "title": "Coursera 2022 Annual Report on Form 10-K",
+         "publisher": "Coursera",
+         "kind": "company",
+         "quote": "on November 9, 2022, we enacted a plan to reduce our global workforce"
+        }
+       ]
+      },
+      {
+       "date": "2024-10-24",
+       "share": 0.09,
+       "summary": "With its third quarter 2024 results, Coursera said it planned to cut about 10% of its global workforce. The 2025 annual report says the cut came to about 9%.",
+       "status": "verified",
+       "sources": [
+        {
+         "url": "https://s27.q4cdn.com/928340662/files/doc_financials/2024/q3/COUR_Earnings-Release_Q3-2024.pdf",
+         "title": "Coursera Reports Third Quarter 2024 Financial Results",
+         "publisher": "Coursera",
+         "kind": "company",
+         "published": "2024-10-24",
+         "quote": "we plan to reduce our global workforce by approximately 10%"
+        },
+        {
+         "url": "https://s27.q4cdn.com/928340662/files/doc_financials/2025/ar/COURSERA_10K_2026.pdf",
+         "title": "Coursera 2025 Annual Report on Form 10-K",
+         "publisher": "Coursera",
+         "kind": "company",
+         "published": "2026-02-23",
+         "quote": "This initiative resulted in a reduction of our global workforce by approximately 9%"
+        }
+       ]
+      },
+      {
+       "date": "2026-07-06",
+       "summary": "After the Udemy merger, Coursera committed to a workforce reduction plan with estimated costs of $8 million to $11 million, filed under Form 8-K Item 2.05. The filing gives no headcount. The third quarter 10-Q reports $12.9 million in charges for it.",
+       "status": "verified",
+       "sources": [
+        {
+         "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001651562/b96d9752-6bd0-48dd-b3f1-35f618a31bef.pdf",
+         "title": "Coursera, Inc. Form 8-K, Item 2.05",
+         "publisher": "Coursera",
+         "kind": "company",
+         "published": "2026-07-06",
+         "quote": "on July 6, 2026, the Company committed to a workforce reduction plan"
+        }
+       ]
+      },
+      {
+       "date": "2026-11-09",
+       "share": 0.1,
+       "summary": "A second post-merger plan, filed under Form 8-K Item 2.05, to cut about 10% of the global workforce at an estimated cost of $14 million to $17 million, mostly in the fourth quarter of 2026 and the first half of 2027.",
+       "status": "verified",
+       "sources": [
+        {
+         "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001651562/7d3b437a-812d-4e3d-a21d-3ee6a8feedde.pdf",
+         "title": "Coursera, Inc. Form 8-K, Item 2.05",
+         "publisher": "Coursera",
+         "kind": "company",
+         "published": "2026-11-10",
+         "quote": "The workforce reduction plan is expected to result in the termination of approximately 10% of the Company's global workforce."
+        }
+       ]
+      }
+     ],
+     "searched": [
+      "Coursera Form 8-K filings from December 2025 to December 2026 on investor.coursera.com",
+      "Coursera 2022 and 2025 annual reports on Form 10-K",
+      "Coursera Form 10-Q for the third quarter of 2026"
+     ]
+    },
+    "capital_allocation": {
+     "status": "verified",
+     "value": "$500 million buyback after the merger, CEO pay ratio 283 to 1",
+     "tags": [
+      "returns"
+     ],
+     "summary": "Coursera pays no dividend. It bought back $95 million of stock under a 2023 program. After the Udemy merger the board approved a $500 million repurchase program on 2026-05-15. By 2026-09-30 Coursera had bought 34.6 million shares for $191.9 million, and 7.1 million more for $33.6 million by 2026-11-04. In July 2026 it also invested $100 million in LearnVector. The CEO's annualized 2025 pay was $39,493,241 against $139,401 for the median employee, a ratio of 283.3 to 1. The proxy says new-hire equity for the CEO, who joined in February 2025, drove most of that pay.",
+     "sources": [
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001651562/21c82f8c-252a-4b33-a1ee-22f214db68da.pdf",
+       "title": "Coursera, Inc. Form 10-Q for the quarter ended September 30, 2026",
+       "publisher": "Coursera",
+       "kind": "company",
+       "published": "2026-11-05",
+       "quote": "During the nine months ended September 30, 2026, we repurchased an aggregate of 34.6 million shares of our common stock for $191.9 million"
+      },
+      {
+       "url": "https://investor.coursera.com/news/news-details/2026/Coursera-Announces-500-Million-Share-Repurchase-Program/default.aspx",
+       "title": "Coursera Announces $500 Million Share Repurchase Program",
+       "publisher": "Coursera",
+       "kind": "company",
+       "published": "2026-05-18",
+       "quote": "authorized to repurchase up to $500 million of the Company’s common stock"
+      },
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001651562/1fa87745-20e9-4c20-986f-e531a2db5d96.pdf",
+       "title": "Coursera, Inc. 2026 Proxy Statement",
+       "publisher": "Coursera",
+       "kind": "company",
+       "published": "2026-05-11",
+       "quote": "the ratio of our CEO's annualized total compensation for 2025 to the annual total compensation of our median employee for 2025 was 283.3 to 1"
+      }
+     ]
+    }
+   }
+  },
+  {
    "id": "devoted-health",
    "name": "Devoted Health",
    "country": "US",
@@ -2596,6 +3159,264 @@
      "sources": [],
      "searched": [
       "Web search for Etsy with FTC, attorney general, regulator, fine and settlement"
+     ]
+    }
+   }
+  },
+  {
+   "id": "fairphone",
+   "name": "Fairphone",
+   "country": "NL",
+   "website": "https://www.fairphone.com",
+   "mission": "FairPhone's mission is to motivate the consumer electronics industry to act more responsibly by demonstrating that a different, fairer way of doing business is not only possible, but profitable.",
+   "in_incorruptible": false,
+   "last_reviewed": "2026-12-30",
+   "depth": "partial",
+   "signals": {
+    "legal_purpose": {
+     "status": "unknown",
+     "value": "not found",
+     "summary": "FairPhone B.V. is a Dutch private limited company. The Netherlands has no benefit corporation form. The annual reports call the company a social enterprise and state its mission, but the only articles of association text they print, articles 29 and 30, covers reserves and distributions and places annual profit at the disposal of the general meeting. No source read shows a purpose clause in the articles.",
+     "sources": [],
+     "searched": [
+      "FairPhone B.V. Annual Report 2024, including the statutory provision on appropriation of result",
+      "FairPhone B.V. Annual Report 2025, including the statutory provision on appropriation of result",
+      "AFM key information documents for the 2023 and 2026 crowdfunder offerings",
+      "Fairphone Impact Report 2025, ethics and governance section"
+     ]
+    },
+    "b_corp": {
+     "status": "verified",
+     "value": "certified B Corp since 2015",
+     "tags": [
+      "certified"
+     ],
+     "summary": "Fairphone says it was first certified in April 2015 and completed its third recertification in 2025 with a score of 136.8, 14.4 points above its 2021 assessment.",
+     "sources": [
+      {
+       "url": "https://www.fairphone.com/wp-content/uploads/2026/04/Fairphone-Impact_Report-2025.pdf",
+       "title": "Fairphone Impact Report 2025",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "quote": "Fairphone first received official B Corp certification in April 2015"
+      },
+      {
+       "url": "https://www.fairphone.com/resources/pdf/Fairphone%20-%20Annual%20report%202025%20-%20was%20signed%20version.pdf",
+       "title": "FairPhone B.V. Annual Report 2025",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2026-06-04",
+       "quote": "In 2025, FairPhone completed its third B Corp recertification with its strongest score to date"
+      }
+     ]
+    },
+    "ownership": {
+     "status": "verified",
+     "value": "private, held by impact investors, crowd investors and staff",
+     "tags": [
+      "venture"
+     ],
+     "summary": "FairPhone B.V. is privately held and not listed. In January 2023 a consortium of impact investors invested 49 million euros: new shareholders Invest-NL and the ABN AMRO Sustainable Impact Fund, and existing shareholders Quadia (Regenero Impact Fund), DALHAP, DOEN Participaties and PDENH. Part of that money bought out some earlier holders, including PYMWYMIC and over 1,000 crowdfunders. Individual investors hold depositary receipts through Stichting Administratiekantoor Crowdfunders FairPhone (the STAK), a foundation set up in 2018 that only holds Fairphone shares and issues receipts for them. Staff hold options over depositary receipts with no voting rights, and staff invested 537,000 euros through an Employee Investment Plan in 2025. Since 2024 the company has been financed largely by convertible loans from existing shareholders. No source read gives each holder's percentage.",
+     "sources": [
+      {
+       "url": "https://www.fairphone.com/wp-content/uploads/2023/01/Impact-investor-consortium-invests-E49-million-in-Fairphone.pdf",
+       "title": "Impact investor consortium invests 49 million in Fairphone",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2023-01-31",
+       "quote": "An international consortium of impact investors led by new shareholders Invest-NL, the ABN AMRO Sustainable Impact Fund and existing shareholder Quadia with its Regenero Impact Fund, joined forces with other existing shareholders DALHAP, DOEN Participaties and PDENH"
+      },
+      {
+       "url": "https://www.fairphone.com/resources/pdf/20260810%20AFM%20IM%20-%20FairPhone%20-%20%28English%29%20%281%29.pdf",
+       "title": "Key information about the investment, Convertible Debt Instrument from FairPhone B.V.",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2026-08-10",
+       "quote": "The STAK currently has no activities other than holding shares in Fairphone and issuing depositary receipts representing those shares."
+      },
+      {
+       "url": "https://www.fairphone.com/wp-content/uploads/2018/07/Press-release-crowdfunding-campaign.pdf",
+       "title": "Fairphone to raise 1 million by offering shares to community",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2018-07-18",
+       "quote": "today the social enterprise Fairphone launched its first"
+      }
+     ]
+    },
+    "founder_control": {
+     "status": "verified",
+     "value": "founder on the supervisory board, not in management",
+     "tags": [
+      "none"
+     ],
+     "summary": "Founder Bas van Abel was CEO in 2018 and now sits on the six-member supervisory board, where he also represents Fairphone in PR activities. Raymond van Eck has been CEO since August 2024, with CFO Oscar Visser as the second managing director. No source read shows founders holding voting control.",
+     "sources": [
+      {
+       "url": "https://www.fairphone.com/resources/pdf/Fairphone%20-%20Annual%20report%202025%20-%20was%20signed%20version.pdf",
+       "title": "FairPhone B.V. Annual Report 2025",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2026-06-04",
+       "quote": "Bas van Abel, founder of FairPhone, is a member of the SB"
+      },
+      {
+       "url": "https://www.fairphone.com/wp-content/uploads/2025/11/Fairphone_BV_-_Annual-report-2024-fully-signed-ryq3tdbpptg8mp4hr439b3cu6e.pdf",
+       "title": "FairPhone B.V. Annual Report 2024",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2025-06-20",
+       "quote": "He left the company on August 31st, 2024 and was replaced by Raymond van Eck, in service since August 12th, 2024."
+      },
+      {
+       "url": "https://www.fairphone.com/wp-content/uploads/2018/07/Press-release-crowdfunding-campaign.pdf",
+       "title": "Fairphone to raise 1 million by offering shares to community",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2018-07-18",
+       "quote": "Bas van Abel, CEO of Fairphone"
+      }
+     ]
+    },
+    "mission_guardian": {
+     "status": "verified",
+     "value": "supervisory board with a stated mission role, no special powers found",
+     "tags": [
+      "weak"
+     ],
+     "summary": "Fairphone has a two-tier board. The company says the non-executive supervisory board protects the interests of the company and its social mission and monitors performance toward the mission. In 2025 the board grew to six members and set up an Impact and ESG committee and an Audit and Risk committee. Main investors have an observer seat on the supervisory board. No source read shows a foundation, golden share or other body with special rights over the mission. The STAK foundation that holds crowd investors' shares has no stated mission role.",
+     "sources": [
+      {
+       "url": "https://www.fairphone.com/wp-content/uploads/2025/11/Fairphone_BV_-_Annual-report-2024-fully-signed-ryq3tdbpptg8mp4hr439b3cu6e.pdf",
+       "title": "FairPhone B.V. Annual Report 2024",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2025-06-20",
+       "quote": "The non-executive Supervisory Board (SB) plays an important role in protecting the interests of the company and its social mission."
+      },
+      {
+       "url": "https://www.fairphone.com/wp-content/uploads/2026/04/Fairphone-Impact_Report-2025.pdf",
+       "title": "Fairphone Impact Report 2025",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "quote": "specialized committees--Impact & ESG and Audit & Risk--to provide dedicated, expert-led oversight of our"
+      }
+     ]
+    },
+    "mission_drive": {
+     "status": "verified",
+     "value": "sells phones and audio products built around its fairness and longevity goals",
+     "tags": [
+      "present"
+     ],
+     "summary": "Fairphone earns its revenue from smartphones, audio products, spare parts and accessories. It describes these as designed for repair and long life, with fair and recycled materials and supplier programs such as living wage bonuses. Its 2024 annual report says this mission-driven approach justifies a slightly higher cost base.",
+     "sources": [
+      {
+       "url": "https://www.fairphone.com/resources/pdf/20260810%20AFM%20IM%20-%20FairPhone%20-%20%28English%29%20%281%29.pdf",
+       "title": "Key information about the investment, Convertible Debt Instrument from FairPhone B.V.",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2026-08-10",
+       "quote": "Fairphone is using commercial strategies to maximize social and environmental impact at every stage of"
+      },
+      {
+       "url": "https://www.fairphone.com/wp-content/uploads/2025/11/Fairphone_BV_-_Annual-report-2024-fully-signed-ryq3tdbpptg8mp4hr439b3cu6e.pdf",
+       "title": "FairPhone B.V. Annual Report 2024",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2025-06-20",
+       "quote": "Fairphone's unique selling proposition lies in its commitment to social and environmental responsibility."
+      }
+     ]
+    },
+    "market_pressure": {
+     "status": "verified",
+     "value": "private, impact investors and shareholder loans",
+     "tags": [
+      "medium"
+     ],
+     "summary": "No public listing, so no quarterly earnings calls. The shareholders are mostly impact investors. The company has relied on its shareholders for loans: convertible loans from 2024 at 12% interest, a 2026 convertible loan at 13.5%, and a shareholder loan from DALHAP. On 2026-06-30 equity was negative at about 222,000 euros, an equity to debt ratio of 1 to 99. Net losses were 4.9 million euros in 2024 and 2.1 million euros in 2025.",
+     "sources": [
+      {
+       "url": "https://www.fairphone.com/resources/pdf/20260810%20AFM%20IM%20-%20FairPhone%20-%20%28English%29%20%281%29.pdf",
+       "title": "Key information about the investment, Convertible Debt Instrument from FairPhone B.V.",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2026-08-10",
+       "quote": "The equity/debt ratio is 1/99."
+      },
+      {
+       "url": "https://www.fairphone.com/resources/pdf/Fairphone%20-%20Annual%20report%202025%20-%20was%20signed%20version.pdf",
+       "title": "FairPhone B.V. Annual Report 2025",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2026-06-04",
+       "quote": "The Company recorded a net loss of 2,109,756 for the year."
+      }
+     ]
+    },
+    "layoffs": {
+     "status": "verified",
+     "summary": "One reduction found, in 2024. The 2025 Impact Report lists no significant change in headcount for 2023 and growth for 2025, and the 2025 annual report gives 13 exits in 2025 against an average headcount of 129.",
+     "sources": [],
+     "events": [
+      {
+       "date": "2024-12-31",
+       "count": 25,
+       "share": 0.16,
+       "summary": "Fairphone says 25 roles were made redundant during 2024 because of financial difficulties, and the organisation was restructured. Share is computed against the 154 employees the company reported for 2023. Date is the end of that period.",
+       "status": "verified",
+       "sources": [
+        {
+         "url": "https://www.fairphone.com/wp-content/uploads/2026/04/Fairphone-Impact_Report-2025.pdf",
+         "title": "Fairphone Impact Report 2025",
+         "publisher": "Fairphone",
+         "kind": "company",
+         "quote": "Due to financial difficulties, 25 employee roles were made redundant and the organisation was restructured over the year of 2024"
+        },
+        {
+         "url": "https://www.fairphone.com/wp-content/uploads/2025/11/Fairphone_BV_-_Annual-report-2024-fully-signed-ryq3tdbpptg8mp4hr439b3cu6e.pdf",
+         "title": "FairPhone B.V. Annual Report 2024",
+         "publisher": "Fairphone",
+         "kind": "company",
+         "published": "2025-06-20",
+         "quote": "In 2024, the company underwent a strategic workforce adjustment to align its staff with revised activity levels."
+        }
+       ]
+      }
+     ]
+    },
+    "capital_allocation": {
+     "status": "verified",
+     "value": "no dividends paid, dividends capped at 25% of free cash",
+     "tags": [
+      "reinvest"
+     ],
+     "summary": "Fairphone has never paid a dividend. Its 2023 offering document to crowd investors says any future annual dividend may not exceed 25% of free cash, the cumulative annual net cash from operations. Results are added to retained earnings. Total pay for the two managing directors was 458,708 euros in 2025. The Impact Report data table gives a ratio of highest to median total pay of 3.35 to 1 in its 2025 column and 2.6 to 1 in its 2023 column.",
+     "sources": [
+      {
+       "url": "https://www.fairphone.com/resources/pdf/AFM-information-document-English.pdf",
+       "title": "Key information about the investment, depositary receipts of shares from Stichting Administratiekantoor Crowdfunders FairPhone",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2023-02-07",
+       "quote": "FairPhone has not paid dividends in the past."
+      },
+      {
+       "url": "https://www.fairphone.com/resources/pdf/Fairphone%20-%20Annual%20report%202025%20-%20was%20signed%20version.pdf",
+       "title": "FairPhone B.V. Annual Report 2025",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2026-06-04",
+       "quote": "the directors' remuneration amounted to 458,708"
+      },
+      {
+       "url": "https://www.fairphone.com/wp-content/uploads/2026/04/Fairphone-Impact_Report-2025.pdf",
+       "title": "Fairphone Impact Report 2025",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "quote": "Ratio of the annual total compensation for the highest paid individual, to the median annual total compensation for all employees"
+      }
      ]
     }
    }
