@@ -2927,6 +2927,264 @@
    }
   },
   {
+   "id": "fairphone",
+   "name": "Fairphone",
+   "country": "NL",
+   "website": "https://www.fairphone.com",
+   "mission": "FairPhone's mission is to motivate the consumer electronics industry to act more responsibly by demonstrating that a different, fairer way of doing business is not only possible, but profitable.",
+   "in_incorruptible": false,
+   "last_reviewed": "2026-12-30",
+   "depth": "partial",
+   "signals": {
+    "legal_purpose": {
+     "status": "unknown",
+     "value": "not found",
+     "summary": "FairPhone B.V. is a Dutch private limited company. The Netherlands has no benefit corporation form. The annual reports call the company a social enterprise and state its mission, but the only articles of association text they print, articles 29 and 30, covers reserves and distributions and places annual profit at the disposal of the general meeting. No source read shows a purpose clause in the articles.",
+     "sources": [],
+     "searched": [
+      "FairPhone B.V. Annual Report 2024, including the statutory provision on appropriation of result",
+      "FairPhone B.V. Annual Report 2025, including the statutory provision on appropriation of result",
+      "AFM key information documents for the 2023 and 2026 crowdfunder offerings",
+      "Fairphone Impact Report 2025, ethics and governance section"
+     ]
+    },
+    "b_corp": {
+     "status": "verified",
+     "value": "certified B Corp since 2015",
+     "tags": [
+      "certified"
+     ],
+     "summary": "Fairphone says it was first certified in April 2015 and completed its third recertification in 2025 with a score of 136.8, 14.4 points above its 2021 assessment.",
+     "sources": [
+      {
+       "url": "https://www.fairphone.com/wp-content/uploads/2026/04/Fairphone-Impact_Report-2025.pdf",
+       "title": "Fairphone Impact Report 2025",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "quote": "Fairphone first received official B Corp certification in April 2015"
+      },
+      {
+       "url": "https://www.fairphone.com/resources/pdf/Fairphone%20-%20Annual%20report%202025%20-%20was%20signed%20version.pdf",
+       "title": "FairPhone B.V. Annual Report 2025",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2026-06-04",
+       "quote": "In 2025, FairPhone completed its third B Corp recertification with its strongest score to date"
+      }
+     ]
+    },
+    "ownership": {
+     "status": "verified",
+     "value": "private, held by impact investors, crowd investors and staff",
+     "tags": [
+      "venture"
+     ],
+     "summary": "FairPhone B.V. is privately held and not listed. In January 2023 a consortium of impact investors invested 49 million euros: new shareholders Invest-NL and the ABN AMRO Sustainable Impact Fund, and existing shareholders Quadia (Regenero Impact Fund), DALHAP, DOEN Participaties and PDENH. Part of that money bought out some earlier holders, including PYMWYMIC and over 1,000 crowdfunders. Individual investors hold depositary receipts through Stichting Administratiekantoor Crowdfunders FairPhone (the STAK), a foundation set up in 2018 that only holds Fairphone shares and issues receipts for them. Staff hold options over depositary receipts with no voting rights, and staff invested 537,000 euros through an Employee Investment Plan in 2025. Since 2024 the company has been financed largely by convertible loans from existing shareholders. No source read gives each holder's percentage.",
+     "sources": [
+      {
+       "url": "https://www.fairphone.com/wp-content/uploads/2023/01/Impact-investor-consortium-invests-E49-million-in-Fairphone.pdf",
+       "title": "Impact investor consortium invests 49 million in Fairphone",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2023-01-31",
+       "quote": "An international consortium of impact investors led by new shareholders Invest-NL, the ABN AMRO Sustainable Impact Fund and existing shareholder Quadia with its Regenero Impact Fund, joined forces with other existing shareholders DALHAP, DOEN Participaties and PDENH"
+      },
+      {
+       "url": "https://www.fairphone.com/resources/pdf/20260810%20AFM%20IM%20-%20FairPhone%20-%20%28English%29%20%281%29.pdf",
+       "title": "Key information about the investment, Convertible Debt Instrument from FairPhone B.V.",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2026-08-10",
+       "quote": "The STAK currently has no activities other than holding shares in Fairphone and issuing depositary receipts representing those shares."
+      },
+      {
+       "url": "https://www.fairphone.com/wp-content/uploads/2018/07/Press-release-crowdfunding-campaign.pdf",
+       "title": "Fairphone to raise 1 million by offering shares to community",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2018-07-18",
+       "quote": "today the social enterprise Fairphone launched its first"
+      }
+     ]
+    },
+    "founder_control": {
+     "status": "verified",
+     "value": "founder on the supervisory board, not in management",
+     "tags": [
+      "none"
+     ],
+     "summary": "Founder Bas van Abel was CEO in 2018 and now sits on the six-member supervisory board, where he also represents Fairphone in PR activities. Raymond van Eck has been CEO since August 2024, with CFO Oscar Visser as the second managing director. No source read shows founders holding voting control.",
+     "sources": [
+      {
+       "url": "https://www.fairphone.com/resources/pdf/Fairphone%20-%20Annual%20report%202025%20-%20was%20signed%20version.pdf",
+       "title": "FairPhone B.V. Annual Report 2025",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2026-06-04",
+       "quote": "Bas van Abel, founder of FairPhone, is a member of the SB"
+      },
+      {
+       "url": "https://www.fairphone.com/wp-content/uploads/2025/11/Fairphone_BV_-_Annual-report-2024-fully-signed-ryq3tdbpptg8mp4hr439b3cu6e.pdf",
+       "title": "FairPhone B.V. Annual Report 2024",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2025-06-20",
+       "quote": "He left the company on August 31st, 2024 and was replaced by Raymond van Eck, in service since August 12th, 2024."
+      },
+      {
+       "url": "https://www.fairphone.com/wp-content/uploads/2018/07/Press-release-crowdfunding-campaign.pdf",
+       "title": "Fairphone to raise 1 million by offering shares to community",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2018-07-18",
+       "quote": "Bas van Abel, CEO of Fairphone"
+      }
+     ]
+    },
+    "mission_guardian": {
+     "status": "verified",
+     "value": "supervisory board with a stated mission role, no special powers found",
+     "tags": [
+      "weak"
+     ],
+     "summary": "Fairphone has a two-tier board. The company says the non-executive supervisory board protects the interests of the company and its social mission and monitors performance toward the mission. In 2025 the board grew to six members and set up an Impact and ESG committee and an Audit and Risk committee. Main investors have an observer seat on the supervisory board. No source read shows a foundation, golden share or other body with special rights over the mission. The STAK foundation that holds crowd investors' shares has no stated mission role.",
+     "sources": [
+      {
+       "url": "https://www.fairphone.com/wp-content/uploads/2025/11/Fairphone_BV_-_Annual-report-2024-fully-signed-ryq3tdbpptg8mp4hr439b3cu6e.pdf",
+       "title": "FairPhone B.V. Annual Report 2024",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2025-06-20",
+       "quote": "The non-executive Supervisory Board (SB) plays an important role in protecting the interests of the company and its social mission."
+      },
+      {
+       "url": "https://www.fairphone.com/wp-content/uploads/2026/04/Fairphone-Impact_Report-2025.pdf",
+       "title": "Fairphone Impact Report 2025",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "quote": "specialized committees--Impact & ESG and Audit & Risk--to provide dedicated, expert-led oversight of our"
+      }
+     ]
+    },
+    "mission_drive": {
+     "status": "verified",
+     "value": "sells phones and audio products built around its fairness and longevity goals",
+     "tags": [
+      "present"
+     ],
+     "summary": "Fairphone earns its revenue from smartphones, audio products, spare parts and accessories. It describes these as designed for repair and long life, with fair and recycled materials and supplier programs such as living wage bonuses. Its 2024 annual report says this mission-driven approach justifies a slightly higher cost base.",
+     "sources": [
+      {
+       "url": "https://www.fairphone.com/resources/pdf/20260810%20AFM%20IM%20-%20FairPhone%20-%20%28English%29%20%281%29.pdf",
+       "title": "Key information about the investment, Convertible Debt Instrument from FairPhone B.V.",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2026-08-10",
+       "quote": "Fairphone is using commercial strategies to maximize social and environmental impact at every stage of"
+      },
+      {
+       "url": "https://www.fairphone.com/wp-content/uploads/2025/11/Fairphone_BV_-_Annual-report-2024-fully-signed-ryq3tdbpptg8mp4hr439b3cu6e.pdf",
+       "title": "FairPhone B.V. Annual Report 2024",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2025-06-20",
+       "quote": "Fairphone's unique selling proposition lies in its commitment to social and environmental responsibility."
+      }
+     ]
+    },
+    "market_pressure": {
+     "status": "verified",
+     "value": "private, impact investors and shareholder loans",
+     "tags": [
+      "medium"
+     ],
+     "summary": "No public listing, so no quarterly earnings calls. The shareholders are mostly impact investors. The company has relied on its shareholders for loans: convertible loans from 2024 at 12% interest, a 2026 convertible loan at 13.5%, and a shareholder loan from DALHAP. On 2026-06-30 equity was negative at about 222,000 euros, an equity to debt ratio of 1 to 99. Net losses were 4.9 million euros in 2024 and 2.1 million euros in 2025.",
+     "sources": [
+      {
+       "url": "https://www.fairphone.com/resources/pdf/20260810%20AFM%20IM%20-%20FairPhone%20-%20%28English%29%20%281%29.pdf",
+       "title": "Key information about the investment, Convertible Debt Instrument from FairPhone B.V.",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2026-08-10",
+       "quote": "The equity/debt ratio is 1/99."
+      },
+      {
+       "url": "https://www.fairphone.com/resources/pdf/Fairphone%20-%20Annual%20report%202025%20-%20was%20signed%20version.pdf",
+       "title": "FairPhone B.V. Annual Report 2025",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2026-06-04",
+       "quote": "The Company recorded a net loss of 2,109,756 for the year."
+      }
+     ]
+    },
+    "layoffs": {
+     "status": "verified",
+     "summary": "One reduction found, in 2024. The 2025 Impact Report lists no significant change in headcount for 2023 and growth for 2025, and the 2025 annual report gives 13 exits in 2025 against an average headcount of 129.",
+     "sources": [],
+     "events": [
+      {
+       "date": "2024-12-31",
+       "count": 25,
+       "share": 0.16,
+       "summary": "Fairphone says 25 roles were made redundant during 2024 because of financial difficulties, and the organisation was restructured. Share is computed against the 154 employees the company reported for 2023. Date is the end of that period.",
+       "status": "verified",
+       "sources": [
+        {
+         "url": "https://www.fairphone.com/wp-content/uploads/2026/04/Fairphone-Impact_Report-2025.pdf",
+         "title": "Fairphone Impact Report 2025",
+         "publisher": "Fairphone",
+         "kind": "company",
+         "quote": "Due to financial difficulties, 25 employee roles were made redundant and the organisation was restructured over the year of 2024"
+        },
+        {
+         "url": "https://www.fairphone.com/wp-content/uploads/2025/11/Fairphone_BV_-_Annual-report-2024-fully-signed-ryq3tdbpptg8mp4hr439b3cu6e.pdf",
+         "title": "FairPhone B.V. Annual Report 2024",
+         "publisher": "Fairphone",
+         "kind": "company",
+         "published": "2025-06-20",
+         "quote": "In 2024, the company underwent a strategic workforce adjustment to align its staff with revised activity levels."
+        }
+       ]
+      }
+     ]
+    },
+    "capital_allocation": {
+     "status": "verified",
+     "value": "no dividends paid, dividends capped at 25% of free cash",
+     "tags": [
+      "reinvest"
+     ],
+     "summary": "Fairphone has never paid a dividend. Its 2023 offering document to crowd investors says any future annual dividend may not exceed 25% of free cash, the cumulative annual net cash from operations. Results are added to retained earnings. Total pay for the two managing directors was 458,708 euros in 2025. The Impact Report data table gives a ratio of highest to median total pay of 3.35 to 1 in its 2025 column and 2.6 to 1 in its 2023 column.",
+     "sources": [
+      {
+       "url": "https://www.fairphone.com/resources/pdf/AFM-information-document-English.pdf",
+       "title": "Key information about the investment, depositary receipts of shares from Stichting Administratiekantoor Crowdfunders FairPhone",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2023-02-07",
+       "quote": "FairPhone has not paid dividends in the past."
+      },
+      {
+       "url": "https://www.fairphone.com/resources/pdf/Fairphone%20-%20Annual%20report%202025%20-%20was%20signed%20version.pdf",
+       "title": "FairPhone B.V. Annual Report 2025",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "published": "2026-06-04",
+       "quote": "the directors' remuneration amounted to 458,708"
+      },
+      {
+       "url": "https://www.fairphone.com/wp-content/uploads/2026/04/Fairphone-Impact_Report-2025.pdf",
+       "title": "Fairphone Impact Report 2025",
+       "publisher": "Fairphone",
+       "kind": "company",
+       "quote": "Ratio of the annual total compensation for the highest paid individual, to the median annual total compensation for all employees"
+      }
+     ]
+    }
+   }
+  },
+  {
    "id": "gitlab",
    "name": "GitLab",
    "country": "US",
