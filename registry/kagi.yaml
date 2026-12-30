@@ -1,0 +1,211 @@
+id: kagi
+name: Kagi
+legal_name: Kagi Inc.
+country: US
+headquarters: Palo Alto, CA
+founded: 2018
+founders: [Vladimir Prelovac]
+website: https://kagi.com
+mission_statement:
+  text: >-
+    To humanize the web, making it more accessible, and centered around your needs.
+  sources:
+    - url: https://help.kagi.com/kagi/company/
+      title: About
+      publisher: Kagi
+      accessed: 2026-12-30
+      kind: company
+      quote: Our mission is to humanize the web, making it more accessible, and centered around your needs.
+last_reviewed: 2026-12-30
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags: [benefit_corp]
+    status: verified
+    summary: >-
+      Kagi says it became a Delaware public benefit corporation in early 2024. Its 2024-05-30 blog
+      post gives the public benefit statement entered into the charter: Kagi is committed to
+      creating a more human-centric and sustainable web that benefits individuals, communities, and
+      society as a whole, with a transparent business model that aligns the incentives of everyone
+      involved. The post says the structure lets directors balance the interests of all
+      stakeholders with the public benefit, not only shareholder value.
+    sources:
+      - url: https://blog.kagi.com/what-is-next-for-kagi
+        title: What's next for Kagi?
+        publisher: Kagi
+        published: 2024-05-30
+        accessed: 2026-12-30
+        kind: company
+        quote: Kagi transitioned to a Delaware Public Benefit Corporation (PBC), marking a significant milestone in our journey.
+      - url: https://help.kagi.com/kagi/company/
+        title: About
+        publisher: Kagi
+        accessed: 2026-12-30
+        kind: company
+        quote: In early 2024, Kagi became a Public Benefit Corporation.
+    open_questions:
+      - Read the Delaware certificate of incorporation to confirm the public benefit clause word for word and the date of the conversion.
+      - Find out whether Kagi publishes a public benefit report.
+  b_corp:
+    value: not found
+    status: unknown
+    summary: >-
+      No Kagi page read for this file names a B Corp certification.
+    searched:
+      - help.kagi.com company, history and jobs pages
+      - blog.kagi.com posts on the PBC conversion and the funding rounds
+    open_questions:
+      - Check the B Lab directory by hand.
+  ownership:
+    value: private; founder, employees, advisors and 93 user investors
+    tags: [founders, employees]
+    status: verified
+    summary: >-
+      Kagi is privately held. The founder funded it from 2018 to 2023 with about $3M. In 2023 it
+      raised $670K in a SAFE note round from 42 accredited investors, most of them Kagi users, and
+      a second round closed in 2024. Kagi says 93 of its members invested across the two rounds,
+      about $2.5M in all, and that the rest of the company is owned by the founder, employees and
+      advisors. No ownership percentages are public.
+    sources:
+      - url: https://blog.kagi.com/what-is-next-for-kagi
+        title: What's next for Kagi?
+        publisher: Kagi
+        published: 2024-05-30
+        accessed: 2026-12-30
+        kind: company
+        quote: The rest of the company remains owned by the founder, employees, and advisors, ensuring that those who are directly involved in building and sustaining Kagi have a significant stake in its success.
+      - url: https://help.kagi.com/kagi/company/
+        title: About
+        publisher: Kagi
+        accessed: 2026-12-30
+        kind: company
+        quote: Kagi was bootstrapped from 2018 to 2023 with ~$3M from the founder.
+      - url: https://blog.kagi.com/safe-round
+        title: Kagi raises $670K
+        publisher: Kagi
+        published: 2023-06-28
+        accessed: 2026-12-30
+        kind: company
+        quote: Kagi has successfully raised $670K in a SAFE note investment round, marking our first external fundraise to date.
+    open_questions:
+      - Kagi's pages do not say what share of the company the founder holds. Find a source on the founder's stake and voting power.
+      - A funding database lists a venture firm among the 2023 investors. Kagi's own pages name no venture investor. Check whether any venture firm holds a stake.
+  founder_control:
+    value: founder is CEO, voting control not disclosed
+    tags: [leads]
+    status: verified
+    summary: >-
+      Vladimir Prelovac founded Kagi in 2018 and is its CEO, per the company's own pages. He funded
+      the company alone until 2023. Whether he holds voting control is not public.
+    sources:
+      - url: https://help.kagi.com/kagi/company/
+        title: About
+        publisher: Kagi
+        accessed: 2026-12-30
+        kind: company
+        quote: Kagi (pronounced kah-gee) was founded in 2018 by Vladimir Prelovac in Palo Alto, CA.
+      - url: https://blog.kagi.com/first-three-years
+        title: "Kagi status update: First three years"
+        publisher: Kagi
+        published: 2025-06-02
+        accessed: 2026-12-30
+        kind: company
+        quote: For example, I (Vlad, Kagi CEO) still actively maintain a few Kagi projects as a developer
+    open_questions:
+      - Find a source on whether the founder holds a majority of the votes.
+  mission_guardian:
+    value: not found
+    status: unknown
+    summary: >-
+      No trust, foundation, special share or outside body with power over the mission was found.
+      The board carries the public benefit duty under the PBC charter.
+    searched:
+      - help.kagi.com company, history and jobs pages
+      - blog.kagi.com posts on the PBC conversion and the funding rounds
+  market_pressure:
+    value: private, profitable, funded by users
+    tags: [low]
+    status: verified
+    summary: >-
+      Not listed. Kagi reported in 2024 that it had reached profitability and in 2025 that it had
+      been break-even profitable for a year. Its outside money came from user investors in two
+      SAFE rounds. In 2024 it said it had no immediate plans to raise more; in 2025 it said it may
+      raise again.
+    sources:
+      - url: https://blog.kagi.com/what-is-next-for-kagi
+        title: What's next for Kagi?
+        publisher: Kagi
+        published: 2024-05-30
+        accessed: 2026-12-30
+        kind: company
+        quote: While we have no immediate plans to raise additional funding, if you are interested to be notified about any future fundraising, get in touch.
+      - url: https://blog.kagi.com/first-three-years
+        title: "Kagi status update: First three years"
+        publisher: Kagi
+        published: 2025-06-02
+        accessed: 2026-12-30
+        kind: company
+        quote: We are happy to report that we have been break-even profitable since this time last year.
+  mission_drive:
+    value: user-paid subscriptions, no ads
+    tags: [present]
+    status: verified
+    summary: >-
+      Kagi Search is a paid search engine with a free trial plan. Kagi says its products carry no
+      ads or trackers and that users, not advertisers, are its customers. The Orion browser is
+      free with an optional paid plan.
+    sources:
+      - url: https://help.kagi.com/kagi/why-kagi/noads.html
+        title: Say No to Ads
+        publisher: Kagi
+        accessed: 2026-12-30
+        kind: company
+        quote: Kagi is a paid search engine (that is how we make money) and has a free plan that allows you to try it before buying.
+      - url: https://help.kagi.com/kagi/why-kagi/why-pay-for-search.html
+        title: Why Pay for Search
+        publisher: Kagi
+        accessed: 2026-12-30
+        kind: company
+        quote: "Direct alignment: You pay us, we work for YOU"
+      - url: https://blog.kagi.com/what-is-next-for-kagi
+        title: What's next for Kagi?
+        publisher: Kagi
+        published: 2024-05-30
+        accessed: 2026-12-30
+        kind: company
+        quote: With Kagi, for the first time in history of search engines, you are the customer and everything is built around you and your needs alone.
+  capital_allocation:
+    value: profits and raised funds go to hiring, R&D and the search index
+    tags: [reinvest]
+    status: verified
+    summary: >-
+      Kagi says profitability lets it reinvest in the business, and that capital from its user
+      investors goes to hiring, R&D and expanding its search index. No dividend, buyback or pay ratio
+      is public.
+    sources:
+      - url: https://blog.kagi.com/what-is-next-for-kagi
+        title: What's next for Kagi?
+        publisher: Kagi
+        published: 2024-05-30
+        accessed: 2026-12-30
+        kind: company
+        quote: Becoming profitable allows us to reinvest in the business, further enhancing our offerings and ensuring that we can continue to provide a top-notch search experience.
+  layoffs:
+    status: unknown
+    events: []
+    summary: >-
+      No layoff was found in Kagi's pages or in a web search. Kagi's history page shows headcount
+      rising each year, from about 15 in 2022 to 50 in 2026.
+    sources:
+      - url: https://help.kagi.com/kagi/company/history.html
+        title: History
+        publisher: Kagi
+        accessed: 2026-12-30
+        kind: company
+        quote: Team size reaches 50
+    searched:
+      - help.kagi.com history page
+      - blog.kagi.com post list
+      - Web search for Kagi layoffs
+    open_questions:
+      - Run the WARN check for Kagi.
