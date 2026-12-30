@@ -662,6 +662,216 @@
    }
   },
   {
+   "id": "benevity",
+   "name": "Benevity",
+   "country": "CA",
+   "website": "https://benevity.com",
+   "in_incorruptible": false,
+   "last_reviewed": "2026-12-30",
+   "depth": "partial",
+   "signals": {
+    "legal_purpose": {
+     "status": "verified",
+     "value": "British Columbia benefit company",
+     "tags": [
+      "benefit_corp"
+     ],
+     "summary": "Benevity says it has been a benefit company in British Columbia since December 2022. Under the British Columbia Business Corporations Act, a benefit company commits in its articles to promote public benefits. Benevity describes its public benefit as helping companies support their communities through community investment, volunteering and donations, and says it measures progress against its own goals.",
+     "sources": [
+      {
+       "url": "https://benevity.com/annual-impact-report/2024",
+       "title": "Benevity 2024 Annual Impact Report",
+       "publisher": "Benevity",
+       "kind": "company",
+       "quote": "a benefit company in British Columbia since December 2022"
+      },
+      {
+       "url": "https://benevity.com/annual-impact-report/2025",
+       "title": "Benevity 2025 Annual Impact Report",
+       "publisher": "Benevity",
+       "kind": "company",
+       "quote": "As a benefit company, we’re committed to responsible and sustainable business practices while promoting public benefits."
+      }
+     ]
+    },
+    "b_corp": {
+     "status": "verified",
+     "value": "certified B Corp",
+     "tags": [
+      "certified"
+     ],
+     "summary": "Benevity's own pages say it is a certified B Corporation and has been a B Corp since 2011. Its 2025 impact report gives a B Corp score of 117.5. Its 2024 impact report said the next score would be available in 2027.",
+     "sources": [
+      {
+       "url": "https://benevity.com/annual-impact-report/2025",
+       "title": "Benevity 2025 Annual Impact Report",
+       "publisher": "Benevity",
+       "kind": "company",
+       "quote": "Our B Corp Score: 117.5"
+      },
+      {
+       "url": "https://benevity.com/press-releases/fast-company-most-innovative-companies-2026-benevity",
+       "title": "Benevity Named to Fast Company’s Most Innovative Companies of 2026",
+       "publisher": "Benevity",
+       "kind": "company",
+       "published": "2026-03-24",
+       "quote": "a certified B Corporation, is the global leader in enterprise social impact software"
+      }
+     ]
+    },
+    "ownership": {
+     "status": "verified",
+     "value": "private, private equity majority owner (Hg)",
+     "tags": [
+      "venture"
+     ],
+     "summary": "Hg, a private equity firm, became the majority investor in December 2020 through its Hg Saturn 2 Fund. Earlier investors General Atlantic and JMI Equity stayed on as significant investors alongside management. In February 2021 The Rise Fund and Generation Investment Management joined as minority investors. The Logic reported in January 2026 that Benevity had issued US$90.1 million in equity through stock options to 10 holders since September 2024.",
+     "sources": [
+      {
+       "url": "https://hgcapital.com/insights/two-world-leading-impact-and-sustainability-funds-invest-in-benevity",
+       "title": "Two World-Leading Impact and Sustainability Funds Invest in Benevity, Accelerating the Movement to Drive Corporate Purpose",
+       "publisher": "Hg",
+       "kind": "company",
+       "published": "2021-02-16",
+       "quote": "Hg, a leading global software investor, became a majority investor in Benevity in December 2020"
+      },
+      {
+       "url": "https://www.hgcapitaltrust.com/news-insights/news/2020/03-12-2020-131406240",
+       "title": "Benevity announces investment from Hg",
+       "publisher": "HgCapital Trust",
+       "kind": "company",
+       "published": "2020-12-03",
+       "quote": "Hg will lead the investment, which will be made from the Hg Saturn 2 Fund"
+      },
+      {
+       "url": "https://thelogic.co/news/exclusive/benevity-calgary-social-impact-raise-90-million/",
+       "title": "Social impact software firm Benevity issues US$90M in equity after leadership turnover",
+       "publisher": "The Logic",
+       "kind": "secondary",
+       "published": "2026-01-15",
+       "quote": "after U.K.-based Hg Capital bought a majority stake in the business"
+      }
+     ]
+    },
+    "founder_control": {
+     "status": "verified",
+     "value": "founder on the board, not CEO, no voting control",
+     "tags": [
+      "none"
+     ],
+     "summary": "Founder Bryan de Lottinville was CEO at the December 2020 Hg deal and was Executive Chairperson by February 2021. In September 2025 a Benevity release called him Founder and Board Member. Soraya Alexander became CEO on 2025-11-01, and the prior CEO, Christopher Maloof, became board chair. Hg holds the majority investment.",
+     "sources": [
+      {
+       "url": "https://finance.yahoo.com/news/benevity-names-soraya-alexander-chief-163500875.html",
+       "title": "Benevity Names Soraya Alexander as Chief Executive Officer",
+       "publisher": "Benevity, Inc. via ACCESS Newswire",
+       "kind": "company",
+       "published": "2025-09-15",
+       "quote": "said Benevity Founder and Board Member Bryan de Lottinville"
+      },
+      {
+       "url": "https://hgcapital.com/insights/two-world-leading-impact-and-sustainability-funds-invest-in-benevity",
+       "title": "Two World-Leading Impact and Sustainability Funds Invest in Benevity, Accelerating the Movement to Drive Corporate Purpose",
+       "publisher": "Hg",
+       "kind": "company",
+       "published": "2021-02-16",
+       "quote": "said Bryan de Lottinville, Benevity Founder and Executive Chairperson"
+      },
+      {
+       "url": "https://benevity.com/annual-impact-report/2025",
+       "title": "Benevity 2025 Annual Impact Report",
+       "publisher": "Benevity",
+       "kind": "company",
+       "quote": "In 2025 we appointed Soraya Alexander as our new Chief Executive Officer (CEO)"
+      }
+     ]
+    },
+    "mission_guardian": {
+     "status": "unknown",
+     "value": "not found",
+     "summary": "No trust, foundation, special share or named body with power over the mission was found. The benefit company duty sits with the board.",
+     "sources": [],
+     "searched": [
+      "Benevity 2024 and 2025 Annual Impact Reports, governance sections",
+      "Benevity about page",
+      "Hg and Benevity investment releases of 2020-12-03 and 2021-02-16",
+      "Benevity CEO release of 2025-09-15"
+     ]
+    },
+    "market_pressure": {
+     "status": "verified",
+     "value": "private, private equity majority owner",
+     "tags": [
+      "medium"
+     ],
+     "summary": "Benevity is private and does not report to public markets. Its majority investor since December 2020 is a private equity fund, Hg Saturn 2, with General Atlantic, JMI Equity, The Rise Fund and Generation as other investors. Benevity's 2025 impact report compares its ESG score with the average of the Hg portfolio.",
+     "sources": [
+      {
+       "url": "https://www.hgcapitaltrust.com/news-insights/news/2020/03-12-2020-131406240",
+       "title": "Benevity announces investment from Hg",
+       "publisher": "HgCapital Trust",
+       "kind": "company",
+       "published": "2020-12-03",
+       "quote": "in partnership with Benevity’s current investors, General Atlantic and JMI Equity, who will remain significant investors in the business, alongside the Benevity management team."
+      },
+      {
+       "url": "https://benevity.com/annual-impact-report/2025",
+       "title": "Benevity 2025 Annual Impact Report",
+       "publisher": "Benevity",
+       "kind": "company",
+       "quote": "landed Benevity in the top ranks of our investor portfolio based on ESG scores."
+      }
+     ]
+    },
+    "layoffs": {
+     "status": "claimed",
+     "summary": "Press reported a cut of 137 staff, 14% of the workforce, in January 2023. Then-CEO Kelly Schmitt said the company was overbuilt for market conditions. The Logic reported in January 2026 that Benevity had laid off dozens of staff before its 2025 CEO change, with no date or count.",
+     "sources": [
+      {
+       "url": "https://thelogic.co/news/exclusive/benevity-calgary-social-impact-raise-90-million/",
+       "title": "Social impact software firm Benevity issues US$90M in equity after leadership turnover",
+       "publisher": "The Logic",
+       "kind": "secondary",
+       "published": "2026-01-15",
+       "quote": "The offering comes after the social impact software firm laid off dozens of staff and replaced its CEO"
+      }
+     ],
+     "events": [
+      {
+       "date": "2023-01-18",
+       "count": 137,
+       "share": 0.14,
+       "summary": "Benevity said it would lay off 137 staff, 14% of the workforce, citing lower customer demand than anticipated.",
+       "status": "claimed",
+       "sources": [
+        {
+         "url": "https://www.cbc.ca/news/canada/calgary/benevity-kelly-schmitt-calgary-alberta-layoffs-1.6718145",
+         "title": "Calgary-based tech star Benevity says it will lay off 14% of its staff",
+         "publisher": "CBC News",
+         "kind": "secondary",
+         "published": "2023-01-18",
+         "quote": "The Calgary-based tech firm Benevity says it is laying off 137 staff members as it cites a lack of demand for its services relative to its team size."
+        },
+        {
+         "url": "https://betakit.com/benevity-cites-lower-than-expected-customer-demand-as-cause-for-14-percent-layoffs/",
+         "title": "Benevity cites lower than expected customer demand as cause for 14 percent layoffs",
+         "publisher": "BetaKit",
+         "kind": "secondary",
+         "published": "2023-01-19",
+         "quote": "Calgary-based Benevity has laid off 137 employees, or 14 percent of its team"
+        }
+       ]
+      }
+     ],
+     "searched": [
+      "Web search for Benevity layoffs",
+      "Benevity press releases listed in its sitemap",
+      "Benevity 2024 and 2025 Annual Impact Reports"
+     ]
+    }
+   }
+  },
+  {
    "id": "bosch",
    "name": "Bosch",
    "country": "DE",
@@ -1141,6 +1351,282 @@
      "searched": [
       "Web search of bcorporation.net for Carlsberg",
       "B Lab Find a B Corp directory (search did not filter by name in an automated browser)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "change-org",
+   "name": "Change.org",
+   "country": "US",
+   "website": "https://www.change.org",
+   "mission": "Our mission is to empower people everywhere to create the change they want to see.",
+   "in_incorruptible": false,
+   "last_reviewed": "2026-12-30",
+   "depth": "partial",
+   "signals": {
+    "legal_purpose": {
+     "status": "verified",
+     "value": "public benefit corporation",
+     "tags": [
+      "benefit_corp"
+     ],
+     "summary": "Change.org, PBC is a Delaware corporation. Its impact reports say the entity was founded on 2006-09-08 and converted to a public benefit corporation on 2017-08-24. The charter's public benefit purpose is fostering social impact by empowering people everywhere to create the change they want to see.",
+     "sources": [
+      {
+       "url": "https://static.change.org/brand-pages/impact/reports/2020/2020_Impact+Report_Change_EN_final.pdf",
+       "title": "Change.org Impact Report 2019",
+       "publisher": "Change.org",
+       "kind": "company",
+       "quote": "The Corporation shall have a specific public benefit purpose of fostering social impact by empowering people everywhere to create the change they want to see."
+      },
+      {
+       "url": "https://www.change.org/policies/terms-of-service",
+       "title": "Terms of Service",
+       "publisher": "Change.org",
+       "kind": "company",
+       "quote": "Change.org, PBC (“Change.org”) is a corporation registered in the state of Delaware, United States."
+      },
+      {
+       "url": "https://help.change.org/getting-started/what-is-changeorg",
+       "title": "What is Change.org",
+       "publisher": "Change.org",
+       "kind": "company",
+       "quote": "As a PBC, Change.org's mission and commitment to empowering people everywhere is legally part of the company's corporate charter."
+      }
+     ]
+    },
+    "b_corp": {
+     "status": "verified",
+     "value": "certified B Corp as of the 2019 impact report, current status not confirmed",
+     "tags": [
+      "certified"
+     ],
+     "summary": "The 2019 impact report, published in 2020, says Change.org is a certified B Corp, that it completed its fourth recertification in 2017 with a score of 122 (up from 96.5 in 2015), and that its next assessment would be reported in 2020. The current terms of service, help center, about and business model pages do not mention B Corp status.",
+     "sources": [
+      {
+       "url": "https://static.change.org/brand-pages/impact/reports/2020/2020_Impact+Report_Change_EN_final.pdf",
+       "title": "Change.org Impact Report 2019",
+       "publisher": "Change.org",
+       "kind": "company",
+       "quote": "Alongside our status as a PBC, we are a Certified B"
+      }
+     ]
+    },
+    "ownership": {
+     "status": "verified",
+     "value": "wholly owned by the nonprofit Change.org Foundation",
+     "tags": [
+      "foundation"
+     ],
+     "summary": "Since September 2021 Change.org, PBC has been a wholly owned subsidiary of the Change.org Charitable Foundation, a 501(c)(3) nonprofit. More than 50 investors, led by Reid Hoffman, donated their equity to the foundation, more than 90% of investor equity in total. The company redeemed the remaining investor equity and retired employee-owned options. The terms of service say the company is still making scheduled payments to employees and former stockholders as part of the transition.",
+     "sources": [
+      {
+       "url": "https://www.change.org/policies/terms-of-service",
+       "title": "Terms of Service",
+       "publisher": "Change.org",
+       "kind": "company",
+       "quote": "Change.org, PBC is fully owned by The Change.org Charitable Foundation, a 501(c)(3) nonprofit organization."
+      },
+      {
+       "url": "https://www.prnewswire.com/news-releases/changeorg-becomes-worlds-largest-nonprofit-owned-tech-platform-for-social-change-301381927.html",
+       "title": "Change.org Becomes World's Largest Nonprofit-Owned Tech Platform for Social Change",
+       "publisher": "Change.org",
+       "kind": "company",
+       "published": "2021-09-22",
+       "quote": "Change.org will continue to operate as a Public Benefit Corporation wholly owned by the nonprofit Change.org Foundation"
+      },
+      {
+       "url": "https://change-org.medium.com/change-org-is-now-100-nonprofit-owned-c2aeaf8d0c66",
+       "title": "Change.org is Now 100% Nonprofit-Owned",
+       "publisher": "Change.org",
+       "kind": "company",
+       "published": "2021-09-22",
+       "quote": "In total, more than 90% of investor equity is being donated."
+      }
+     ]
+    },
+    "founder_control": {
+     "status": "verified",
+     "value": "founder chairs the owning foundation",
+     "tags": [
+      "leads"
+     ],
+     "summary": "Founder Ben Rattray was CEO from 2007 until September 2021, when he became Executive Chair of the Change.org Foundation board and Nick Allardice became CEO. A company release of 2026-10-05 calls Rattray founder and CEO. On 2026-10-23 the company named Steve Dziedzic President, to lead growth and operations, and said Rattray would stay closely involved while leading the foundation. Founders hold no equity control; the foundation owns all shares.",
+     "sources": [
+      {
+       "url": "https://change-org.medium.com/change-org-is-now-100-nonprofit-owned-c2aeaf8d0c66",
+       "title": "Change.org is Now 100% Nonprofit-Owned",
+       "publisher": "Change.org",
+       "kind": "company",
+       "published": "2021-09-22",
+       "quote": "Our founder, Ben Rattray, has led Change.org as CEO since the launch of the company in 2007."
+      },
+      {
+       "url": "https://www.prnewswire.com/news-releases/changeorg-invests-100-million-to-give-people-a-more-powerful-voice-in-local-democracy-302898489.html",
+       "title": "Change.org Invests $100 Million to Give People a More Powerful Voice in Local Democracy",
+       "publisher": "Change.org",
+       "kind": "company",
+       "published": "2026-10-05",
+       "quote": "said Ben Rattray, founder and CEO of Change.org."
+      },
+      {
+       "url": "https://www.prnewswire.com/news-releases/changeorg-names-steve-dziedzic-president-as-it-rebuilds-the-worlds-largest-petition-platform-302918251.html",
+       "title": "Change.org Names Steve Dziedzic President as It Rebuilds the World's Largest Petition Platform",
+       "publisher": "Change.org",
+       "kind": "company",
+       "published": "2026-10-23",
+       "quote": "Founder Ben Rattray will remain closely involved with the platform while leading the Change.org Foundation"
+      }
+     ]
+    },
+    "mission_guardian": {
+     "status": "verified",
+     "value": "nonprofit foundation board oversees the company",
+     "tags": [
+      "present"
+     ],
+     "summary": "The Change.org Foundation, a 501(c)(3), owns the PBC and acts as its governing board. It also runs Change.org Programs, its charitable work. The company team page says the executive team is accountable to the foundation and members, not shareholders. The foundation's Form 990 for 2025, as shown by ProPublica, lists five directors, the founder among them.",
+     "sources": [
+      {
+       "url": "https://www.change.org/about/business-model",
+       "title": "Business model",
+       "publisher": "Change.org",
+       "kind": "company",
+       "quote": "Change.org is a Public Benefit Corporation overseen by a nonprofit governing board — The Change.org Foundation — which also oversees Change.org Programs, the charitable activities of the Foundation."
+      },
+      {
+       "url": "https://www.change.org/about/team",
+       "title": "Meet Our Team",
+       "publisher": "Change.org",
+       "kind": "company",
+       "quote": "A small team, accountable to our nonprofit foundation and our members — not shareholders."
+      },
+      {
+       "url": "https://projects.propublica.org/nonprofits/organizations/475546698",
+       "title": "Change Org Charitable Foundation Inc, Nonprofit Explorer",
+       "publisher": "ProPublica",
+       "kind": "secondary"
+      }
+     ]
+    },
+    "market_pressure": {
+     "status": "verified",
+     "value": "private, nonprofit-owned, no outside shareholders",
+     "tags": [
+      "low"
+     ],
+     "summary": "Not listed. The nonprofit foundation holds all shares, and the company says it has no shareholders to answer to and takes no money from advertisers, governments or political parties. Revenue comes from users who pay to promote petitions or become members.",
+     "sources": [
+      {
+       "url": "https://www.change.org/about",
+       "title": "Learn More About The Change.org Mission",
+       "publisher": "Change.org",
+       "kind": "company",
+       "quote": "We don’t take money from advertisers, governments or political parties, and we have no shareholders to answer to."
+      },
+      {
+       "url": "https://www.change.org/policies/terms-of-service",
+       "title": "Terms of Service",
+       "publisher": "Change.org",
+       "kind": "company",
+       "quote": "As of September 2021, Change.org (PBC) is now a wholly owned corporate subsidiary of the Change.org Foundation (a nonprofit entity)."
+      }
+     ]
+    },
+    "mission_drive": {
+     "status": "verified",
+     "value": "user-funded, no advertising",
+     "tags": [
+      "present"
+     ],
+     "summary": "Change.org earns money from users who chip in to promote specific petitions to a wider audience and from monthly members who fund the platform. The 2021 announcement says it moved from an ad-based model to user-contributed revenue and became self-sustaining from it by the end of 2019.",
+     "sources": [
+      {
+       "url": "https://www.change.org/about/business-model",
+       "title": "Business model",
+       "publisher": "Change.org",
+       "kind": "company",
+       "quote": "There are two ways people like you support the work we do."
+      },
+      {
+       "url": "https://change-org.medium.com/change-org-is-now-100-nonprofit-owned-c2aeaf8d0c66",
+       "title": "Change.org is Now 100% Nonprofit-Owned",
+       "publisher": "Change.org",
+       "kind": "company",
+       "published": "2021-09-22",
+       "quote": "by the end of 2019 we became financially self-sustaining from user-contributed revenue."
+      }
+     ]
+    },
+    "capital_allocation": {
+     "status": "verified",
+     "value": "$100 million platform investment over three years",
+     "tags": [
+      "reinvest"
+     ],
+     "summary": "On 2026-10-05 Change.org announced a $100 million investment over three years to rebuild its platform with AI tools, funded by its more than 3 million yearly contributors. The terms of service say the company does not exist to make a profit. No dividend or executive pay data for the PBC was found.",
+     "sources": [
+      {
+       "url": "https://www.prnewswire.com/news-releases/changeorg-invests-100-million-to-give-people-a-more-powerful-voice-in-local-democracy-302898489.html",
+       "title": "Change.org Invests $100 Million to Give People a More Powerful Voice in Local Democracy",
+       "publisher": "Change.org",
+       "kind": "company",
+       "published": "2026-10-05",
+       "quote": "The investment is funded entirely by the more than 3 million people who contribute to Change.org each year."
+      },
+      {
+       "url": "https://www.change.org/policies/terms-of-service",
+       "title": "Terms of Service",
+       "publisher": "Change.org",
+       "kind": "company",
+       "quote": "Unlike many companies, Change.org does not exist to make a profit — we exist to make an impact."
+      }
+     ]
+    },
+    "layoffs": {
+     "status": "verified",
+     "summary": "Two cuts found. In 2016 press reported about 124 layoffs over the summer, including about 100 (30% of staff) on 2016-09-01, after a change in revenue model. In 2022 the CEO announced a 19% cut of the global team. No cut since 2022 was found.",
+     "sources": [],
+     "events": [
+      {
+       "date": "2016-09-01",
+       "count": 100,
+       "share": 0.3,
+       "summary": "Yahoo Finance reported, from two employees, that Change.org laid off about 100 people (30% of staff) across all departments, after an earlier cut of 58 people that summer, mostly in business development and recruiting. It tied the cuts to a change in revenue model.",
+       "status": "claimed",
+       "sources": [
+        {
+         "url": "https://finance.yahoo.com/news/change-org-lays-off-30-000000994.html",
+         "title": "Change.org lays off 30% of its staff",
+         "publisher": "Yahoo Finance",
+         "kind": "secondary",
+         "published": "2016-09-01",
+         "quote": "The layoffs affect roughly 100 employees across all departments."
+        }
+       ]
+      },
+      {
+       "date": "2022-07-28",
+       "share": 0.19,
+       "summary": "CEO Nick Allardice announced a restructuring that cut the global team by 19%, across all divisions and levels. Union staff in the US and Canada, represented by the CWA, would bargain over the effects. Departing staff got 12 weeks of severance plus more by tenure.",
+       "status": "verified",
+       "sources": [
+        {
+         "url": "https://change-org.medium.com/restructuring-change-org-for-the-future-1c83c1c5b704",
+         "title": "Restructuring Change.org for the future",
+         "publisher": "Change.org",
+         "kind": "company",
+         "published": "2022-07-28",
+         "quote": "As part of this announcement, we made the decision to reduce our global team by 19%."
+        }
+       ]
+      }
+     ],
+     "searched": [
+      "Web search for Change.org layoffs, 2016 to 2026",
+      "Change.org Medium blog",
+      "Change.org press releases on PR Newswire, 2021 and 2026"
      ]
     }
    }
@@ -5001,6 +5487,297 @@
        "publisher": "Patagonia",
        "kind": "company",
        "quote": "Our tests confirm a range of 17–45 UPF instead of 50+, averaging 34 UPF."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "planet-labs",
+   "name": "Planet Labs",
+   "country": "US",
+   "website": "https://www.planet.com",
+   "mission": "Planet's mission is to use space to help life on Earth, by imaging the world every day and making global change visible, accessible, and actionable.",
+   "in_incorruptible": false,
+   "last_reviewed": "2026-12-30",
+   "depth": "full",
+   "signals": {
+    "legal_purpose": {
+     "status": "verified",
+     "value": "public benefit corporation",
+     "tags": [
+      "benefit_corp"
+     ],
+     "summary": "A Delaware public benefit corporation. The 2026 proxy statement quotes the public benefit purpose as \"to accelerate humanity toward a more sustainable, secure, and prosperous world, by illuminating the most important forms of environmental and social change.\" The 10-K for fiscal 2026 and the company's impact page give a shorter form that ends \"by illuminating environmental and social change.\" Directors must balance stockholders' pecuniary interests, the interests of those materially affected by the company's conduct, and the public benefit. A merger into a company without the same public benefit terms needs two thirds of the voting power.",
+     "sources": [
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/643a438e-e8cc-4969-bb6c-36beb52d4c5c.pdf",
+       "title": "Planet Labs PBC 2026 proxy statement (DEF 14A)",
+       "publisher": "Planet Labs PBC",
+       "kind": "primary",
+       "published": "2026-05-27",
+       "quote": "to accelerate humanity toward a more sustainable, secure, and prosperous world, by illuminating the most important forms of environmental and social change."
+      },
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/ff959b4c-eb00-4913-aa2f-e6da8b96d31c.pdf",
+       "title": "Planet Labs PBC Form 10-K for the fiscal year ended January 31, 2026",
+       "publisher": "Planet Labs PBC",
+       "kind": "primary",
+       "published": "2026-03-23",
+       "quote": "To serve these goals, we operate as a Delaware public benefit corporation."
+      }
+     ]
+    },
+    "b_corp": {
+     "status": "unknown",
+     "value": "not found",
+     "summary": "Neither the 10-K for fiscal 2026, the 2026 proxy statement nor the company's impact page names a B Corp certification.",
+     "sources": [],
+     "searched": [
+      "Planet Labs PBC Form 10-K for the fiscal year ended January 31, 2026",
+      "Planet Labs PBC 2026 proxy statement",
+      "planet.com/impact page",
+      "Planet 2025 Impact Report PDF (downloaded, but it holds no extractable text)"
+     ]
+    },
+    "ownership": {
+     "status": "verified",
+     "value": "public company, founders hold the high-vote shares",
+     "tags": [
+      "founders",
+      "public"
+     ],
+     "summary": "Class A common stock trades on the NYSE (PL). Co-founders William Marshall and Robert Schingler, Jr. hold all of the Class B common stock, which carries 20 votes per share. On 2026-03-17 there were 322,655,231 Class A shares and 23,493,796 Class B shares outstanding. The 2026 proxy lists Google LLC (about 10.6% of Class A) and BlackRock (about 4.7% of Class A) among the largest holders.",
+     "sources": [
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/ff959b4c-eb00-4913-aa2f-e6da8b96d31c.pdf",
+       "title": "Planet Labs PBC Form 10-K for the fiscal year ended January 31, 2026",
+       "publisher": "Planet Labs PBC",
+       "kind": "primary",
+       "published": "2026-03-23",
+       "quote": "The registrant had 322,655,231 outstanding shares of Class A common stock and 23,493,796 outstanding shares of Class B common stock, as of March 17, 2026."
+      },
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/643a438e-e8cc-4969-bb6c-36beb52d4c5c.pdf",
+       "title": "Planet Labs PBC 2026 proxy statement (DEF 14A)",
+       "publisher": "Planet Labs PBC",
+       "kind": "primary",
+       "published": "2026-05-27"
+      }
+     ]
+    },
+    "founder_control": {
+     "status": "verified",
+     "value": "founders hold voting control and lead",
+     "tags": [
+      "control",
+      "leads"
+     ],
+     "summary": "Co-founder William Marshall is chairperson and CEO. Co-founder Robert Schingler, Jr. is a director and Chief Strategy Officer. Each holds half of the Class B stock, and together they hold about 62% of the voting power. Class B stock converts to Class A on the earlier of the tenth anniversary of the business combination that closed on 2021-12-07, six months after a founder stops serving the company, a transfer outside permitted holders, or a founder's death or incapacity.",
+     "sources": [
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/ff959b4c-eb00-4913-aa2f-e6da8b96d31c.pdf",
+       "title": "Planet Labs PBC Form 10-K for the fiscal year ended January 31, 2026",
+       "publisher": "Planet Labs PBC",
+       "kind": "primary",
+       "published": "2026-03-23",
+       "quote": "the Planet Founders hold over approximately 62% of the voting power of our capital stock"
+      },
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/643a438e-e8cc-4969-bb6c-36beb52d4c5c.pdf",
+       "title": "Planet Labs PBC 2026 proxy statement (DEF 14A)",
+       "publisher": "Planet Labs PBC",
+       "kind": "primary",
+       "published": "2026-05-27",
+       "quote": "Chairperson, Co-Founder and Chief Executive Officer"
+      }
+     ]
+    },
+    "mission_guardian": {
+     "status": "verified",
+     "value": "no dedicated body, founder high-vote shares until a sunset",
+     "tags": [
+      "weak"
+     ],
+     "summary": "No trust, foundation or special body holds power over the mission. The 2026 proxy says the dual class structure strengthens the founders' ability to focus on the public benefit purpose without the risk of hostile takeovers. That founder control ends at the Class B sunset, no later than the tenth anniversary of the 2021-12-07 business combination.",
+     "sources": [
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/643a438e-e8cc-4969-bb6c-36beb52d4c5c.pdf",
+       "title": "Planet Labs PBC 2026 proxy statement (DEF 14A)",
+       "publisher": "Planet Labs PBC",
+       "kind": "primary",
+       "published": "2026-05-27",
+       "quote": "Planet maintains a dual class share structure that Planet feels strengthens our founders' ability to focus on our public benefit purpose"
+      },
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/ff959b4c-eb00-4913-aa2f-e6da8b96d31c.pdf",
+       "title": "Planet Labs PBC Form 10-K for the fiscal year ended January 31, 2026",
+       "publisher": "Planet Labs PBC",
+       "kind": "primary",
+       "published": "2026-03-23",
+       "quote": "The \"Sunset Date\" refers to the earlier of (a) the 10-year anniversary of the"
+      }
+     ],
+     "searched": [
+      "Planet Labs PBC 2026 proxy statement, governance sections",
+      "Planet Labs PBC Form 10-K for fiscal 2026, risk factors and stockholders' equity note"
+     ]
+    },
+    "governance_fortress": {
+     "status": "verified",
+     "value": "dual class, classified board, PBC merger vote",
+     "tags": [
+      "strong"
+     ],
+     "summary": "Founders hold about 62% of the votes through 20-vote Class B shares. The board has three classes with staggered three-year terms. The 10-K also lists blank check preferred stock, limits on calling special meetings, advance notice rules and the PBC status as provisions that could make a takeover harder. A merger into a company without the same public benefit terms needs two thirds of the voting power.",
+     "sources": [
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/643a438e-e8cc-4969-bb6c-36beb52d4c5c.pdf",
+       "title": "Planet Labs PBC 2026 proxy statement (DEF 14A)",
+       "publisher": "Planet Labs PBC",
+       "kind": "primary",
+       "published": "2026-05-27",
+       "quote": "Our board of directors is currently divided into three classes with staggered, three-year terms."
+      },
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/ff959b4c-eb00-4913-aa2f-e6da8b96d31c.pdf",
+       "title": "Planet Labs PBC Form 10-K for the fiscal year ended January 31, 2026",
+       "publisher": "Planet Labs PBC",
+       "kind": "primary",
+       "published": "2026-03-23",
+       "quote": "a multi-class common stock structure with 20 votes per share of our Class B common stock"
+      }
+     ]
+    },
+    "mission_drive": {
+     "status": "verified",
+     "value": "company says its business model is aligned with its public benefit purpose",
+     "tags": [
+      "present"
+     ],
+     "summary": "Planet sells licenses to satellite data and analytics, mostly by subscription, and builds satellites for large customers. The 10-K says the business model is aligned with the mission and public benefit purpose. Revenue for fiscal 2026 was $307.7 million; most of the year's growth came from the defense and intelligence vertical.",
+     "sources": [
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/ff959b4c-eb00-4913-aa2f-e6da8b96d31c.pdf",
+       "title": "Planet Labs PBC Form 10-K for the fiscal year ended January 31, 2026",
+       "publisher": "Planet Labs PBC",
+       "kind": "primary",
+       "published": "2026-03-23",
+       "quote": "Our business model is aligned with our mission and public benefit purpose"
+      },
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/ff959b4c-eb00-4913-aa2f-e6da8b96d31c.pdf",
+       "title": "Planet Labs PBC Form 10-K for the fiscal year ended January 31, 2026",
+       "publisher": "Planet Labs PBC",
+       "kind": "primary",
+       "published": "2026-03-23",
+       "quote": "The increase in revenue was primarily driven by a $64.0 million increase in the defense and intelligence vertical."
+      }
+     ]
+    },
+    "market_pressure": {
+     "status": "verified",
+     "value": "public on NYSE, founders hold voting control",
+     "tags": [
+      "medium"
+     ],
+     "summary": "Class A shares and warrants trade on the NYSE as PL and PL WS, and the company reports quarterly. Founder voting control limits what outside investors can force. The 10-K says PBC status may make the company a less attractive target for activists or hedge funds.",
+     "sources": [
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/ff959b4c-eb00-4913-aa2f-e6da8b96d31c.pdf",
+       "title": "Planet Labs PBC Form 10-K for the fiscal year ended January 31, 2026",
+       "publisher": "Planet Labs PBC",
+       "kind": "primary",
+       "published": "2026-03-23",
+       "quote": "Our Class A common stock and warrants are listed on the New York Stock Exchange"
+      }
+     ]
+    },
+    "layoffs": {
+     "status": "verified",
+     "summary": "Two cuts, each disclosed in an 8-K under Item 2.05 and in the 10-K. No restructuring charges were recognized in fiscal 2026. Planet had about 1,000 employees on 2026-01-31.",
+     "sources": [
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/ff959b4c-eb00-4913-aa2f-e6da8b96d31c.pdf",
+       "title": "Planet Labs PBC Form 10-K for the fiscal year ended January 31, 2026",
+       "publisher": "Planet Labs PBC",
+       "kind": "primary",
+       "published": "2026-03-23",
+       "quote": "There were no restructuring charges recognized during the fiscal year ended January 31, 2026."
+      }
+     ],
+     "events": [
+      {
+       "date": "2023-07-27",
+       "count": 117,
+       "share": 0.1,
+       "summary": "The company committed to cut about 117 employees, about 10% of its headcount, to focus on high priority growth opportunities and operational efficiency.",
+       "status": "verified",
+       "sources": [
+        {
+         "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/5572db5d-8858-440f-a50d-3a80b90dde36.pdf",
+         "title": "Planet Labs PBC Form 8-K, Item 2.05",
+         "publisher": "Planet Labs PBC",
+         "kind": "primary",
+         "published": "2023-08-01",
+         "quote": "On July 27, 2023, Planet Labs PBC (the \"Company\") committed to a plan to reduce its global headcount by approximately 117 employees"
+        }
+       ]
+      },
+      {
+       "date": "2024-06-24",
+       "count": 180,
+       "share": 0.17,
+       "summary": "The company committed to cut about 180 employees, about 17% of its headcount, to align resources with the market opportunity and improve operational efficiency.",
+       "status": "verified",
+       "sources": [
+        {
+         "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/5cdbc8ac-ef8c-426c-9236-20c4ee76e051.pdf",
+         "title": "Planet Labs PBC Form 8-K, Item 2.05",
+         "publisher": "Planet Labs PBC",
+         "kind": "primary",
+         "published": "2024-06-26",
+         "quote": "On June 24, 2024, Planet Labs PBC (the \"Company\") committed to a plan to reduce its global headcount by approximately 180 employees"
+        }
+       ]
+      }
+     ],
+     "searched": [
+      "Planet Labs PBC 8-K filings 2023 to 2026 listed on investors.planet.com",
+      "Planet Labs PBC Form 10-K for fiscal 2026, restructuring note",
+      "Planet Labs PBC Form 10-Q for the quarter ended 2026-10-31"
+     ]
+    },
+    "capital_allocation": {
+     "status": "verified",
+     "value": "no buyback or dividend, raises capital, no pay ratio found",
+     "tags": [
+      "reinvest"
+     ],
+     "summary": "Planet has never paid a cash dividend and no share repurchase program was found. It issued $460.0 million of 0.50% convertible notes due 2030 on 2025-09-12, and on 2026-06-05 it set up an at-the-market program to sell up to $1,500.0 million of Class A stock. The 2026 proxy summary compensation table lists the CEO's fiscal 2026 total pay as $4,626,138. No CEO pay ratio was found in the 2026 proxy.",
+     "sources": [
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/ff959b4c-eb00-4913-aa2f-e6da8b96d31c.pdf",
+       "title": "Planet Labs PBC Form 10-K for the fiscal year ended January 31, 2026",
+       "publisher": "Planet Labs PBC",
+       "kind": "primary",
+       "published": "2026-03-23",
+       "quote": "We have never declared or paid any cash dividends on our capital stock."
+      },
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/cd337bf8-d5cc-4d0c-b6c9-4b6def499d47.pdf",
+       "title": "Planet Labs PBC Form 10-Q for the quarter ended October 31, 2026",
+       "publisher": "Planet Labs PBC",
+       "kind": "primary",
+       "published": "2026-12-10",
+       "quote": "having an aggregate offering price of up to $1,500.0 million"
+      },
+      {
+       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/643a438e-e8cc-4969-bb6c-36beb52d4c5c.pdf",
+       "title": "Planet Labs PBC 2026 proxy statement (DEF 14A)",
+       "publisher": "Planet Labs PBC",
+       "kind": "primary",
+       "published": "2026-05-27"
       }
      ]
     }

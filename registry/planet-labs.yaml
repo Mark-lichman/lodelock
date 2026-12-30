@@ -1,0 +1,308 @@
+id: planet-labs
+name: Planet Labs
+legal_name: Planet Labs PBC
+country: US
+headquarters: San Francisco, CA
+founded: 2010
+founders: [William Marshall, Robert Schingler, Jr.]
+website: https://www.planet.com
+mission_statement:
+  text: >-
+    Planet's mission is to use space to help life on Earth, by imaging the world every day and
+    making global change visible, accessible, and actionable.
+  sources:
+    - url: https://www.planet.com/impact/
+      title: Impact at Planet
+      publisher: Planet Labs PBC
+      accessed: 2026-12-30
+      kind: company
+      quote: >-
+        Planet's mission is to use space to help life on Earth, by imaging the world every day and
+        making global change visible, accessible, and actionable.
+identifiers:
+  sec_cik: "1836833"
+last_reviewed: 2026-12-30
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags: [benefit_corp]
+    status: verified
+    summary: >-
+      A Delaware public benefit corporation. The 2026 proxy statement quotes the public benefit
+      purpose as "to accelerate humanity toward a more sustainable, secure, and prosperous world,
+      by illuminating the most important forms of environmental and social change." The 10-K for
+      fiscal 2026 and the company's impact page give a shorter form that ends "by illuminating
+      environmental and social change." Directors must balance stockholders' pecuniary interests,
+      the interests of those materially affected by the company's conduct, and the public benefit.
+      A merger into a company without the same public benefit terms needs two thirds of the
+      voting power.
+    sources:
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/643a438e-e8cc-4969-bb6c-36beb52d4c5c.pdf
+        title: Planet Labs PBC 2026 proxy statement (DEF 14A)
+        publisher: Planet Labs PBC
+        published: 2026-05-27
+        accessed: 2026-12-30
+        kind: primary
+        quote: >-
+          to accelerate humanity toward a more sustainable, secure, and prosperous world, by
+          illuminating the most important forms of environmental and social change.
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/ff959b4c-eb00-4913-aa2f-e6da8b96d31c.pdf
+        title: Planet Labs PBC Form 10-K for the fiscal year ended January 31, 2026
+        publisher: Planet Labs PBC
+        published: 2026-03-23
+        accessed: 2026-12-30
+        kind: primary
+        quote: To serve these goals, we operate as a Delaware public benefit corporation.
+    open_questions:
+      - Read the certificate of incorporation to confirm which wording of the public benefit purpose it holds.
+  b_corp:
+    value: not found
+    status: unknown
+    summary: >-
+      Neither the 10-K for fiscal 2026, the 2026 proxy statement nor the company's impact page
+      names a B Corp certification.
+    searched:
+      - Planet Labs PBC Form 10-K for the fiscal year ended January 31, 2026
+      - Planet Labs PBC 2026 proxy statement
+      - planet.com/impact page
+      - Planet 2025 Impact Report PDF (downloaded, but it holds no extractable text)
+    open_questions:
+      - Check the B Lab directory by hand.
+  ownership:
+    value: public company, founders hold the high-vote shares
+    tags: [founders, public]
+    status: verified
+    summary: >-
+      Class A common stock trades on the NYSE (PL). Co-founders William Marshall and Robert
+      Schingler, Jr. hold all of the Class B common stock, which carries 20 votes per share. On
+      2026-03-17 there were 322,655,231 Class A shares and 23,493,796 Class B shares outstanding.
+      The 2026 proxy lists Google LLC (about 10.6% of Class A) and BlackRock (about 4.7% of
+      Class A) among the largest holders.
+    sources:
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/ff959b4c-eb00-4913-aa2f-e6da8b96d31c.pdf
+        title: Planet Labs PBC Form 10-K for the fiscal year ended January 31, 2026
+        publisher: Planet Labs PBC
+        published: 2026-03-23
+        accessed: 2026-12-30
+        kind: primary
+        quote: >-
+          The registrant had 322,655,231 outstanding shares of Class A common stock and 23,493,796
+          outstanding shares of Class B common stock, as of March 17, 2026.
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/643a438e-e8cc-4969-bb6c-36beb52d4c5c.pdf
+        title: Planet Labs PBC 2026 proxy statement (DEF 14A)
+        publisher: Planet Labs PBC
+        published: 2026-05-27
+        accessed: 2026-12-30
+        kind: primary
+    open_questions:
+      - The ownership table in the proxy PDF has shifted columns. Check the Google LLC and BlackRock figures against the filing itself.
+  founder_control:
+    value: founders hold voting control and lead
+    tags: [control, leads]
+    status: verified
+    summary: >-
+      Co-founder William Marshall is chairperson and CEO. Co-founder Robert Schingler, Jr. is a
+      director and Chief Strategy Officer. Each holds half of the Class B stock, and together they
+      hold about 62% of the voting power. Class B stock converts to Class A on the earlier of the
+      tenth anniversary of the business combination that closed on 2021-12-07, six months after a
+      founder stops serving the company, a transfer outside permitted holders, or a founder's death
+      or incapacity.
+    sources:
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/ff959b4c-eb00-4913-aa2f-e6da8b96d31c.pdf
+        title: Planet Labs PBC Form 10-K for the fiscal year ended January 31, 2026
+        publisher: Planet Labs PBC
+        published: 2026-03-23
+        accessed: 2026-12-30
+        kind: primary
+        quote: >-
+          the Planet Founders hold over approximately 62% of the voting power of our capital stock
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/643a438e-e8cc-4969-bb6c-36beb52d4c5c.pdf
+        title: Planet Labs PBC 2026 proxy statement (DEF 14A)
+        publisher: Planet Labs PBC
+        published: 2026-05-27
+        accessed: 2026-12-30
+        kind: primary
+        quote: Chairperson, Co-Founder and Chief Executive Officer
+  mission_guardian:
+    value: no dedicated body, founder high-vote shares until a sunset
+    tags: [weak]
+    status: verified
+    summary: >-
+      No trust, foundation or special body holds power over the mission. The 2026 proxy says the
+      dual class structure strengthens the founders' ability to focus on the public benefit
+      purpose without the risk of hostile takeovers. That founder control ends at the Class B
+      sunset, no later than the tenth anniversary of the 2021-12-07 business combination.
+    sources:
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/643a438e-e8cc-4969-bb6c-36beb52d4c5c.pdf
+        title: Planet Labs PBC 2026 proxy statement (DEF 14A)
+        publisher: Planet Labs PBC
+        published: 2026-05-27
+        accessed: 2026-12-30
+        kind: primary
+        quote: >-
+          Planet maintains a dual class share structure that Planet feels strengthens our founders'
+          ability to focus on our public benefit purpose
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/ff959b4c-eb00-4913-aa2f-e6da8b96d31c.pdf
+        title: Planet Labs PBC Form 10-K for the fiscal year ended January 31, 2026
+        publisher: Planet Labs PBC
+        published: 2026-03-23
+        accessed: 2026-12-30
+        kind: primary
+        quote: The "Sunset Date" refers to the earlier of (a) the 10-year anniversary of the
+    searched:
+      - Planet Labs PBC 2026 proxy statement, governance sections
+      - Planet Labs PBC Form 10-K for fiscal 2026, risk factors and stockholders' equity note
+  governance_fortress:
+    value: dual class, classified board, PBC merger vote
+    tags: [strong]
+    status: verified
+    summary: >-
+      Founders hold about 62% of the votes through 20-vote Class B shares. The board has three
+      classes with staggered three-year terms. The 10-K also lists blank check preferred stock,
+      limits on calling special meetings, advance notice rules and the PBC status as provisions
+      that could make a takeover harder. A merger into a company without the same public benefit
+      terms needs two thirds of the voting power.
+    sources:
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/643a438e-e8cc-4969-bb6c-36beb52d4c5c.pdf
+        title: Planet Labs PBC 2026 proxy statement (DEF 14A)
+        publisher: Planet Labs PBC
+        published: 2026-05-27
+        accessed: 2026-12-30
+        kind: primary
+        quote: Our board of directors is currently divided into three classes with staggered, three-year terms.
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/ff959b4c-eb00-4913-aa2f-e6da8b96d31c.pdf
+        title: Planet Labs PBC Form 10-K for the fiscal year ended January 31, 2026
+        publisher: Planet Labs PBC
+        published: 2026-03-23
+        accessed: 2026-12-30
+        kind: primary
+        quote: a multi-class common stock structure with 20 votes per share of our Class B common stock
+  mission_drive:
+    value: company says its business model is aligned with its public benefit purpose
+    tags: [present]
+    status: verified
+    summary: >-
+      Planet sells licenses to satellite data and analytics, mostly by subscription, and builds
+      satellites for large customers. The 10-K says the business model is aligned with the mission
+      and public benefit purpose. Revenue for fiscal 2026 was $307.7 million; most of the year's
+      growth came from the defense and intelligence vertical.
+    sources:
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/ff959b4c-eb00-4913-aa2f-e6da8b96d31c.pdf
+        title: Planet Labs PBC Form 10-K for the fiscal year ended January 31, 2026
+        publisher: Planet Labs PBC
+        published: 2026-03-23
+        accessed: 2026-12-30
+        kind: primary
+        quote: Our business model is aligned with our mission and public benefit purpose
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/ff959b4c-eb00-4913-aa2f-e6da8b96d31c.pdf
+        title: Planet Labs PBC Form 10-K for the fiscal year ended January 31, 2026
+        publisher: Planet Labs PBC
+        published: 2026-03-23
+        accessed: 2026-12-30
+        kind: primary
+        quote: The increase in revenue was primarily driven by a $64.0 million increase in the defense and intelligence vertical.
+  market_pressure:
+    value: public on NYSE, founders hold voting control
+    tags: [medium]
+    status: verified
+    summary: >-
+      Class A shares and warrants trade on the NYSE as PL and PL WS, and the company reports
+      quarterly. Founder voting control limits what outside investors can force. The 10-K says PBC
+      status may make the company a less attractive target for activists or hedge funds.
+    sources:
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/ff959b4c-eb00-4913-aa2f-e6da8b96d31c.pdf
+        title: Planet Labs PBC Form 10-K for the fiscal year ended January 31, 2026
+        publisher: Planet Labs PBC
+        published: 2026-03-23
+        accessed: 2026-12-30
+        kind: primary
+        quote: Our Class A common stock and warrants are listed on the New York Stock Exchange
+  layoffs:
+    status: verified
+    summary: >-
+      Two cuts, each disclosed in an 8-K under Item 2.05 and in the 10-K. No restructuring charges
+      were recognized in fiscal 2026. Planet had about 1,000 employees on 2026-01-31.
+    events:
+      - date: 2023-07-27
+        count: 117
+        share: 0.1
+        summary: >-
+          The company committed to cut about 117 employees, about 10% of its headcount, to focus on
+          high priority growth opportunities and operational efficiency.
+        status: verified
+        sources:
+          - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/5572db5d-8858-440f-a50d-3a80b90dde36.pdf
+            title: Planet Labs PBC Form 8-K, Item 2.05
+            publisher: Planet Labs PBC
+            published: 2023-08-01
+            accessed: 2026-12-30
+            kind: primary
+            quote: >-
+              On July 27, 2023, Planet Labs PBC (the "Company") committed to a plan to reduce its
+              global headcount by approximately 117 employees
+      - date: 2024-06-24
+        count: 180
+        share: 0.17
+        summary: >-
+          The company committed to cut about 180 employees, about 17% of its headcount, to align
+          resources with the market opportunity and improve operational efficiency.
+        status: verified
+        sources:
+          - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/5cdbc8ac-ef8c-426c-9236-20c4ee76e051.pdf
+            title: Planet Labs PBC Form 8-K, Item 2.05
+            publisher: Planet Labs PBC
+            published: 2024-06-26
+            accessed: 2026-12-30
+            kind: primary
+            quote: >-
+              On June 24, 2024, Planet Labs PBC (the "Company") committed to a plan to reduce its
+              global headcount by approximately 180 employees
+    sources:
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/ff959b4c-eb00-4913-aa2f-e6da8b96d31c.pdf
+        title: Planet Labs PBC Form 10-K for the fiscal year ended January 31, 2026
+        publisher: Planet Labs PBC
+        published: 2026-03-23
+        accessed: 2026-12-30
+        kind: primary
+        quote: There were no restructuring charges recognized during the fiscal year ended January 31, 2026.
+    searched:
+      - Planet Labs PBC 8-K filings 2023 to 2026 listed on investors.planet.com
+      - Planet Labs PBC Form 10-K for fiscal 2026, restructuring note
+      - Planet Labs PBC Form 10-Q for the quarter ended 2026-10-31
+    open_questions:
+      - Run the WARN check for Planet Labs.
+      - Check 8-K filings before 2023 for earlier cuts.
+  capital_allocation:
+    value: no buyback or dividend, raises capital, no pay ratio found
+    tags: [reinvest]
+    status: verified
+    summary: >-
+      Planet has never paid a cash dividend and no share repurchase program was found. It issued
+      $460.0 million of 0.50% convertible notes due 2030 on 2025-09-12, and on 2026-06-05 it set up
+      an at-the-market program to sell up to $1,500.0 million of Class A stock. The 2026 proxy
+      summary compensation table lists the CEO's fiscal 2026 total pay as $4,626,138. No CEO pay
+      ratio was found in the 2026 proxy.
+    sources:
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/ff959b4c-eb00-4913-aa2f-e6da8b96d31c.pdf
+        title: Planet Labs PBC Form 10-K for the fiscal year ended January 31, 2026
+        publisher: Planet Labs PBC
+        published: 2026-03-23
+        accessed: 2026-12-30
+        kind: primary
+        quote: We have never declared or paid any cash dividends on our capital stock.
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/cd337bf8-d5cc-4d0c-b6c9-4b6def499d47.pdf
+        title: Planet Labs PBC Form 10-Q for the quarter ended October 31, 2026
+        publisher: Planet Labs PBC
+        published: 2026-12-10
+        accessed: 2026-12-30
+        kind: primary
+        quote: having an aggregate offering price of up to $1,500.0 million
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001836833/643a438e-e8cc-4969-bb6c-36beb52d4c5c.pdf
+        title: Planet Labs PBC 2026 proxy statement (DEF 14A)
+        publisher: Planet Labs PBC
+        published: 2026-05-27
+        accessed: 2026-12-30
+        kind: primary
+    open_questions:
+      - The summary compensation table in the proxy PDF has shifted columns. Confirm the CEO total against the filing itself.
+      - Find out why the 2026 proxy has no CEO pay ratio disclosure.
