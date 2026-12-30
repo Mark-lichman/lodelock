@@ -74,7 +74,6 @@ Every row is a lead to check. Nothing here is verified until a company file cite
 | HDR | Employee-owned engineering firm |
 | Kiewit | Employee-owned |
 | Fastmail | Bought back by its staff |
-| Mondragon | Federation of worker cooperatives, Spain |
 
 ### Owned by a foundation or a trust, outside the US
 
@@ -99,7 +98,7 @@ These do not protect the mission by structure. They answer a different question:
 | SAS Institute | Private, founder-held |
 | 37signals | Private, founder-held |
 
-That is 46 candidates. With the 32 files today, the seed reaches 78.
+That is 45 candidates, after phase 0 dropped Mondragon. With the 32 files today, the seed reaches 77.
 
 ## How each file is made
 
@@ -113,13 +112,73 @@ That is 46 candidates. With the 32 files today, the seed reaches 78.
 
 ## Phases
 
-Each phase is one pull request. After the merge, the maintainer loads the files with `node scripts/import-registry.mjs` and checks the database read and write counts the next day.
+Each company file is its own pull request. After each merge, the maintainer loads the files with `node scripts/import-registry.mjs` and checks the database read and write counts the next day.
 
 ### Phase 0: boards and order
 
 - For each candidate, find the careers page and the board type. Record it in a table in this plan.
 - Drop a candidate that hires no technical staff.
 - Put candidates with a readable board first in each phase.
+
+Status: done, 2026-12-30. A phase is a group of pull requests, one for each company file. The check read each board's public API and each careers page. "Tech roles" counts open titles with words such as engineer, data, product, designer or research. It is a rough count from titles, not a review of each posting.
+
+| Company | Phase | Board | Readable | Open roles | Tech roles |
+|---|---|---|---|---|---|
+| Veeva Systems | 1 | Lever `veeva` | yes | 869 | 264 |
+| Planet Labs | 1 | Greenhouse `planetlabs` | yes | 115 | 59 |
+| Benevity | 1 | Ashby `benevity` | yes | 25 | 8 |
+| Change.org | 1 | Ashby `change` | yes | 5 | 1 |
+| Posit | 1 | Greenhouse `rstudio` | yes | 3 | 1 |
+| Coursera | 1 | Greenhouse, board name not found | not yet | | |
+| Fairphone | 1 | Workable `fairphone` | yes | 0 | 0 |
+| Bluesky Social | 1 | Gem | no | | |
+| Kagi | 1 | Own page | no | | |
+| Amalgamated Bank | 1 | Own page | no | | |
+| Sendle | 1 | Careers page not found | no | | |
+| Proton | 2 | Greenhouse `proton` | yes | 44 | 39 |
+| Allen Institute for AI | 2 | Greenhouse `thealleninstitute` | yes | 21 | 14 |
+| Wikimedia Foundation | 2 | Greenhouse `wikimedia` | yes | 17 | 7 |
+| Code for America | 2 | Greenhouse `codeforamerica` | yes | 7 | 5 |
+| Khan Academy | 2 | Greenhouse `khanacademy` | yes | 5 | 2 |
+| ProPublica | 2 | Greenhouse `propublica` | yes | 7 | 0 |
+| Ghost | 2 | Homerun | no | | |
+| MITRE | 2 | Workday | no | | |
+| Battelle | 2 | Phenom | no | | |
+| SRI International | 2 | Careers page did not answer | no | | |
+| Internet Security Research Group | 2 | Own page | no | | |
+| The Tor Project | 2 | Own page | no | | |
+| Internet Archive | 2 | Own page | no | | |
+| The Linux Foundation | 2 | Own page | no | | |
+| Northwestern Mutual | 3 | SmartRecruiters `northwesternmutual` | yes | 69 | 35 |
+| Fastmail | 3 | Workable `fastmail-1` | yes | not counted | |
+| USAA | 3 | Workday | no | | |
+| Navy Federal Credit Union | 3 | Oracle | no | | |
+| HDR | 3 | Taleo | no | | |
+| State Farm | 3 | Careers page did not answer | no | | |
+| Burns & McDonnell | 3 | Not found | no | | |
+| Black & Veatch | 3 | Not found | no | | |
+| Kiewit | 3 | Not found | no | | |
+| Raspberry Pi | 4 | Workable, board name not found | not yet | | |
+| ZF Friedrichshafen | 4 | SuccessFactors | no | | |
+| Ecosia | 4 | Careers page did not answer | no | | |
+| Tata Consultancy Services | 4 | Own page | no | | |
+| Bertelsmann | 4 | Not found | no | | |
+| Schott | 4 | Not found | no | | |
+| Danfoss | 4 | Careers page refused the check | no | | |
+| Demant | 4 | Careers page not found | no | | |
+| Epic Systems | 5 | Avature | no | | |
+| SAS Institute | 5 | iCIMS | no | | |
+| 37signals | 5 | Own page | no | | |
+
+What the check found:
+
+- 15 candidates have a readable board, and 12 of them list technical roles now.
+- Four early matches named a different company with the same board name: Greenhouse `tcs`, Greenhouse `sas`, Greenhouse and Ashby `ghost`, and Ashby `archive`. Each company file must name its board by hand.
+- Workable slowed the check after many misses, so the Fastmail count and the Raspberry Pi and Coursera board names wait for a second pass.
+- Mondragon is dropped. It is a federation of cooperatives, not one employer, and its careers page is gone. The seed now has 45 candidates.
+- No candidate is dropped for a lack of technical staff. ProPublica lists no technical role today, so it goes last in phase 2.
+- Most employers in phases 3 to 5 use Workday, Taleo, Oracle or another closed system. Their files still add governance evidence, but the match page shows them with no roles.
+
 
 ### Phase 1: public benefit corporations and B Corps (11 companies)
 
@@ -129,7 +188,7 @@ Public companies come first, because their filings give primary sources.
 
 Most of these publish their form 990 (a nonprofit's annual tax return), which gives ownership and pay from a primary source.
 
-### Phase 3: owned by members or employees (10 companies)
+### Phase 3: owned by members or employees (9 companies)
 
 The ownership source is the company's own page, a state insurance filing or an ESOP disclosure (a plan that gives employees shares).
 
@@ -145,7 +204,7 @@ Annual reports give the owner and the voting split. `layoffs` stays `unknown` wh
 
 ## Time and cost
 
-- No AI fees. Database writes for 46 companies are a few thousand, far under the free limit.
+- No AI fees. Database writes for 45 companies are a few thousand, far under the free limit.
 - The cost is research time. The Devoted Health trial is the only measure so far. Phase 1 measures the time per file, and the plan updates the later phases from it.
 - Research help in a Claude Code session uses web search, not the Lodelock API key. A maintainer still checks every quote before the merge.
 
