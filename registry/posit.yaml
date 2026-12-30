@@ -265,25 +265,11 @@ signals:
         kind: secondary
         quote: “Once our shareholder commitments are met, we will dedicate a substantial portion of our profits to philanthropic causes that benefit open source software and open science, and will document these donations in our annual public benefit report.”
   layoffs:
-    status: claimed
+    status: unknown
+    events: []
     summary: >-
-      One known layoff, of a single long-time open-source developer at the end of 2023, reported
-      by InfoWorld. No wider reduction was found in press or company sources.
-    events:
-      - date: 2023-12-31
-        count: 1
-        summary: >-
-          InfoWorld reported that Posit laid off a full-time open-source developer of ten years at
-          the end of December 2023, as the company focused on tools that work across R and Python.
-        status: claimed
-        sources:
-          - url: https://www.infoworld.com/article/2335751/posit-lays-off-r-markdown-knitr-creator-yihui-xie.html
-            title: Posit lays off R Markdown, knitr creator Yihui Xie
-            publisher: InfoWorld
-            published: 2024-01-05
-            accessed: 2026-12-30
-            kind: secondary
-            quote: has been laid off from Posit, where he worked as a full-time software developer
+      No reduction in force was found in company sources or press. Press reported the dismissal of
+      one developer at the end of 2023. Lodelock does not record one person's dismissal as a layoff.
     searched:
       - Posit Benefit Corporation 2026 Annual Report
       - Web search for Posit and RStudio layoffs
