@@ -1,0 +1,362 @@
+id: coursera
+name: Coursera
+legal_name: Coursera, Inc.
+country: US
+headquarters: Mountain View, CA
+founded: 2012
+founders: [Andrew Ng, Daphne Koller]
+website: https://www.coursera.org
+mission_statement:
+  text: To provide universal access to world-class learning.
+  sources:
+    - url: https://investor.coursera.com/overview/default.aspx
+      title: Coursera, Inc. Investor Relations overview
+      publisher: Coursera
+      accessed: 2026-12-30
+      kind: company
+      quote: >-
+        Coursera was launched in 2012 by Andrew Ng and Daphne Koller with a mission to provide
+        universal access to world-class learning.
+identifiers:
+  sec_cik: "1651562"
+last_reviewed: 2026-12-30
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags: [benefit_corp]
+    status: verified
+    summary: >-
+      A Delaware public benefit corporation since 2021-02-01. The purpose in its certificate of
+      incorporation is to provide global access to flexible and affordable high-quality education
+      that supports personal development, career advancement, and economic opportunity. Coursera
+      combined with Udemy, Inc. on 2026-05-11. Udemy became a wholly owned subsidiary, and the
+      combined company kept the Coursera name, the NYSE ticker COUR and its PBC status. The only
+      charter change filed at the close raised the authorized common shares from 300 million to
+      600 million.
+    sources:
+      - url: https://s27.q4cdn.com/928340662/files/doc_financials/2025/ar/COURSERA_10K_2026.pdf
+        title: Coursera 2025 Annual Report on Form 10-K
+        publisher: Coursera
+        published: 2026-02-23
+        accessed: 2026-12-30
+        kind: company
+        quote: >-
+          Our public benefit purpose, as stated in our certificate of incorporation, is "to provide
+          global access to flexible and affordable high-quality education that supports personal
+          development, career advancement, and economic opportunity."
+      - url: https://investor.coursera.com/news/news-details/2025/Coursera-to-Combine-with-Udemy-to-Empower-the-Global-Workforce-with-Skills-for-the-AI-Era/default.aspx
+        title: Coursera to Combine with Udemy to Empower the Global Workforce with Skills for the AI Era
+        publisher: Coursera
+        published: 2025-12-17
+        accessed: 2026-12-30
+        kind: company
+        quote: Coursera’s status as a Public Benefit Corporation (PBC) remains unchanged.
+      - url: https://investor.coursera.com/news/news-details/2026/Coursera-Completes-Combination-with-Udemy-to-Build-the-Worlds-Most-Comprehensive-Skills-Platform/default.aspx
+        title: Coursera Completes Combination with Udemy to Build the World’s Most Comprehensive Skills Platform
+        publisher: Coursera
+        published: 2026-05-11
+        accessed: 2026-12-30
+        kind: company
+        quote: Coursera is a Delaware public benefit corporation and a B Corp.
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001651562/2b013edd-1283-44a0-bb0f-609a5963e029.pdf
+        title: Coursera, Inc. Form 8-K, completion of the Udemy merger
+        publisher: Coursera
+        published: 2026-05-11
+        accessed: 2026-12-30
+        kind: company
+        quote: >-
+          to increase the number of authorized shares of Company Common Stock from 300,000,000
+          shares to 600,000,000 shares
+    open_questions:
+      - Read the amended and restated certificate of incorporation to confirm the purpose clause word for word.
+      - Find Coursera's most recent biennial public benefit report.
+  b_corp:
+    value: certified B Corp
+    tags: [certified]
+    status: verified
+    summary: >-
+      Coursera says it is certified as a B Corp through B Lab and last completed the three-yearly
+      reassessment in 2025. Its press releases after the Udemy merger still call it a B Corp.
+    sources:
+      - url: https://s27.q4cdn.com/928340662/files/doc_financials/2025/ar/COURSERA_10K_2026.pdf
+        title: Coursera 2025 Annual Report on Form 10-K
+        publisher: Coursera
+        published: 2026-02-23
+        accessed: 2026-12-30
+        kind: company
+        quote: our B Corp certification, and we last completed such assessment in 2025.
+      - url: https://investor.coursera.com/news/news-details/2026/Coursera-Adopts-Limited-Duration-Stockholder-Rights-Plan/default.aspx
+        title: Coursera Adopts Limited-Duration Stockholder Rights Plan
+        publisher: Coursera
+        published: 2026-11-09
+        accessed: 2026-12-30
+        kind: company
+        quote: Coursera is a Delaware public benefit corporation and a B Corp.
+    open_questions:
+      - Check the B Lab directory by hand for the current score and whether the certification covers the Udemy business.
+  ownership:
+    value: public company, one share class
+    tags: [public]
+    status: verified
+    summary: >-
+      Common stock trades on the NYSE (COUR). There is one class of common stock and no preferred
+      stock is outstanding. In the Udemy merger each Udemy share became 0.800 Coursera shares, and
+      former Udemy holders own about 41% of the combined company. There were 253.3 million shares
+      outstanding on 2026-10-29. Before the merger, the 2026 proxy statement listed Vanguard,
+      Baillie Gifford, New Enterprise Associates, Caledonia, BlackRock and Pale Fire Capital as
+      holders of more than 5%. In November 2026 Coursera said one stockholder had built a stake of
+      about 14.7%.
+    sources:
+      - url: https://investor.coursera.com/news/news-details/2026/Coursera-Completes-Combination-with-Udemy-to-Build-the-Worlds-Most-Comprehensive-Skills-Platform/default.aspx
+        title: Coursera Completes Combination with Udemy to Build the World’s Most Comprehensive Skills Platform
+        publisher: Coursera
+        published: 2026-05-11
+        accessed: 2026-12-30
+        kind: company
+        quote: >-
+          Former Coursera stockholders own approximately 59% and former Udemy stockholders own
+          approximately 41% of the combined company, on a fully diluted basis.
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001651562/21c82f8c-252a-4b33-a1ee-22f214db68da.pdf
+        title: Coursera, Inc. Form 10-Q for the quarter ended September 30, 2026
+        publisher: Coursera
+        published: 2026-11-05
+        accessed: 2026-12-30
+        kind: company
+        quote: >-
+          As of October 29, 2026, the registrant had 253.3 million shares of common stock, $0.00001
+          par value per share, outstanding.
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001651562/1fa87745-20e9-4c20-986f-e531a2db5d96.pdf
+        title: Coursera, Inc. 2026 Proxy Statement
+        publisher: Coursera
+        published: 2026-05-11
+        accessed: 2026-12-30
+        kind: company
+        quote: The Vanguard Group, Inc.(14)
+    open_questions:
+      - The ownership table in the proxy PDF has shifted columns, and it predates the merger. Check current holdings against the 2027 proxy statement.
+  founder_control:
+    value: co-founder chairs the board, no voting control
+    tags: [leads]
+    status: verified
+    summary: >-
+      Co-founder Andrew Ng was co-CEO until 2014 and has chaired the board since then.
+      Stockholders re-elected him as a Class II director in June 2026, for a term to the 2029
+      annual meeting. The CEO, Greg Hart, is not a founder. There is one class of common stock, so
+      no founder holds extra votes. In July 2026 Coursera paid $100 million for about one third of
+      LearnVector, a new company Ng founded and leads.
+    sources:
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001651562/1fa87745-20e9-4c20-986f-e531a2db5d96.pdf
+        title: Coursera, Inc. 2026 Proxy Statement
+        publisher: Coursera
+        published: 2026-05-11
+        accessed: 2026-12-30
+        kind: company
+        quote: Andrew Y. Ng is one of our co-founders and served as Co-CEO until 2014.
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001651562/c185ffd1-c441-4f55-9afc-23929339f8ec.pdf
+        title: Coursera, Inc. Form 8-K, 2026 annual meeting results
+        publisher: Coursera
+        published: 2026-06-11
+        accessed: 2026-12-30
+        kind: company
+        quote: >-
+          The following nominees were elected to serve as Class II directors on Coursera's Board of
+          Directors until Coursera's 2029 annual meeting of stockholders
+      - url: https://investor.coursera.com/news/news-details/2026/Coursera-Makes-100-Million-Strategic-Investment-in-LearnVector-a-New-AI-Native-Learning-Company-Founded-by-Andrew-Ng/default.aspx
+        title: Coursera Makes $100 Million Strategic Investment in LearnVector, a New AI-Native Learning Company Founded by Andrew Ng
+        publisher: Coursera
+        published: 2026-07-28
+        accessed: 2026-12-30
+        kind: company
+        quote: >-
+          Coursera’s $100 million strategic investment currently represents a one-third ownership
+          interest in LearnVector on a fully diluted basis.
+  mission_guardian:
+    value: not found
+    status: unknown
+    summary: >-
+      No trust, foundation or special share holds power over the mission. The board carries the
+      public benefit duty, and its nominating and corporate governance committee oversees the
+      company's obligations as a public benefit corporation.
+    searched:
+      - Coursera 2025 Annual Report on Form 10-K
+      - Coursera 2026 Proxy Statement, governance and committee sections
+      - Coursera Form 8-K of 2026-05-11 on the Udemy merger close
+  governance_fortress:
+    value: classified board, rights plan to November 2027
+    tags: [strong]
+    status: verified
+    summary: >-
+      The board has three classes with staggered three-year terms, and directors can be removed
+      only for cause. Stockholders cannot act by written consent or call special meetings, and need
+      66 2/3% of the shares to amend the bylaws and some charter terms. The board may issue blank
+      check preferred stock. On 2026-11-09 the board adopted a one-year stockholder rights plan
+      with a 15% trigger, after one stockholder built a stake of about 14.7%. The rights expire on
+      2027-11-07. The 10-K also says PBC status may make Coursera a less attractive takeover
+      target.
+    sources:
+      - url: https://s27.q4cdn.com/928340662/files/doc_financials/2025/ar/COURSERA_10K_2026.pdf
+        title: Coursera 2025 Annual Report on Form 10-K
+        publisher: Coursera
+        published: 2026-02-23
+        accessed: 2026-12-30
+        kind: company
+        quote: establish that our Board is divided into three classes, with each class serving three-year staggered terms;
+      - url: https://investor.coursera.com/news/news-details/2026/Coursera-Adopts-Limited-Duration-Stockholder-Rights-Plan/default.aspx
+        title: Coursera Adopts Limited-Duration Stockholder Rights Plan
+        publisher: Coursera
+        published: 2026-11-09
+        accessed: 2026-12-30
+        kind: company
+        quote: >-
+          The rights will expire on November 7, 2027, though the Board may consider whether to
+          terminate the rights plan earlier if circumstances warrant.
+    open_questions:
+      - Read the rights agreement filed with the Form 8-K of 2026-11-09 for its full terms.
+  market_pressure:
+    value: public, NYSE-listed, one holder near 15%
+    tags: [high]
+    status: verified
+    summary: >-
+      Listed on the NYSE since its IPO on 2021-03-31 and reports quarterly. In 2025 the say-on-pay
+      vote got 60.5% support. In November 2026 the board adopted a rights plan after one
+      stockholder built a stake of about 14.7% in a few days. The company did not name the holder
+      in its release.
+    sources:
+      - url: https://investor.coursera.com/news/news-details/2026/Coursera-Adopts-Limited-Duration-Stockholder-Rights-Plan/default.aspx
+        title: Coursera Adopts Limited-Duration Stockholder Rights Plan
+        publisher: Coursera
+        published: 2026-11-09
+        accessed: 2026-12-30
+        kind: company
+        quote: >-
+          The Rights Plan was adopted in response to the accumulation of the Company’s common stock
+          in recent days by a stockholder that, according to its most recent public filings,
+          currently owns approximately 14.7% of the Company’s common stock.
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001651562/1fa87745-20e9-4c20-986f-e531a2db5d96.pdf
+        title: Coursera, Inc. 2026 Proxy Statement
+        publisher: Coursera
+        published: 2026-05-11
+        accessed: 2026-12-30
+        kind: company
+        quote: At our 2025 annual meeting of stockholders, our Say-on-Pay vote received the support of 60.5% of the votes cast.
+    open_questions:
+      - Which stockholder holds about 14.7%? Check its Schedule 13D or 13G.
+  layoffs:
+    status: verified
+    summary: >-
+      Coursera filed or announced four workforce reductions since 2022, two of them under Form 8-K
+      Item 2.05 after the Udemy merger. It also restructured its Enterprise sales force in January
+      2024. It had 1,307 full-time employees on 2025-12-31, before the merger. Its July and
+      November 2026 filings say more cuts may follow from merger synergy work.
+    events:
+      - date: 2022-11-09
+        summary: >-
+          Coursera enacted a plan to reduce its global workforce and recorded $10.1 million in
+          restructuring charges in 2022. The annual report gives no headcount.
+        status: verified
+        sources:
+          - url: https://s27.q4cdn.com/928340662/files/doc_financials/2022/ar/9e02c435-441f-4cb4-870f-b6eb2565890f.pdf
+            title: Coursera 2022 Annual Report on Form 10-K
+            publisher: Coursera
+            accessed: 2026-12-30
+            kind: company
+            quote: on November 9, 2022, we enacted a plan to reduce our global workforce
+      - date: 2024-10-24
+        share: 0.09
+        summary: >-
+          With its third quarter 2024 results, Coursera said it planned to cut about 10% of its
+          global workforce. The 2025 annual report says the cut came to about 9%.
+        status: verified
+        sources:
+          - url: https://s27.q4cdn.com/928340662/files/doc_financials/2024/q3/COUR_Earnings-Release_Q3-2024.pdf
+            title: Coursera Reports Third Quarter 2024 Financial Results
+            publisher: Coursera
+            published: 2024-10-24
+            accessed: 2026-12-30
+            kind: company
+            quote: we plan to reduce our global workforce by approximately 10%
+          - url: https://s27.q4cdn.com/928340662/files/doc_financials/2025/ar/COURSERA_10K_2026.pdf
+            title: Coursera 2025 Annual Report on Form 10-K
+            publisher: Coursera
+            published: 2026-02-23
+            accessed: 2026-12-30
+            kind: company
+            quote: This initiative resulted in a reduction of our global workforce by approximately 9%
+      - date: 2026-07-06
+        summary: >-
+          After the Udemy merger, Coursera committed to a workforce reduction plan with estimated
+          costs of $8 million to $11 million, filed under Form 8-K Item 2.05. The filing gives no
+          headcount. The third quarter 10-Q reports $12.9 million in charges for it.
+        status: verified
+        sources:
+          - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001651562/b96d9752-6bd0-48dd-b3f1-35f618a31bef.pdf
+            title: Coursera, Inc. Form 8-K, Item 2.05
+            publisher: Coursera
+            published: 2026-07-06
+            accessed: 2026-12-30
+            kind: company
+            quote: on July 6, 2026, the Company committed to a workforce reduction plan
+      - date: 2026-11-09
+        share: 0.10
+        summary: >-
+          A second post-merger plan, filed under Form 8-K Item 2.05, to cut about 10% of the global
+          workforce at an estimated cost of $14 million to $17 million, mostly in the fourth quarter
+          of 2026 and the first half of 2027.
+        status: verified
+        sources:
+          - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001651562/7d3b437a-812d-4e3d-a21d-3ee6a8feedde.pdf
+            title: Coursera, Inc. Form 8-K, Item 2.05
+            publisher: Coursera
+            published: 2026-11-10
+            accessed: 2026-12-30
+            kind: company
+            quote: >-
+              The workforce reduction plan is expected to result in the termination of approximately
+              10% of the Company's global workforce.
+    searched:
+      - Coursera Form 8-K filings from December 2025 to December 2026 on investor.coursera.com
+      - Coursera 2022 and 2025 annual reports on Form 10-K
+      - Coursera Form 10-Q for the third quarter of 2026
+    open_questions:
+      - Run the WARN check for Coursera and Udemy.
+      - Check 8-K filings before December 2025 for any other Item 2.05 filing.
+  capital_allocation:
+    value: $500 million buyback after the merger, CEO pay ratio 283 to 1
+    tags: [returns]
+    status: verified
+    summary: >-
+      Coursera pays no dividend. It bought back $95 million of stock under a 2023 program. After
+      the Udemy merger the board approved a $500 million repurchase program on 2026-05-15. By
+      2026-09-30 Coursera had bought 34.6 million shares for $191.9 million, and 7.1 million more
+      for $33.6 million by 2026-11-04. In July 2026 it also invested $100 million in LearnVector.
+      The CEO's annualized 2025 pay was $39,493,241 against $139,401 for the median employee, a
+      ratio of 283.3 to 1. The proxy says new-hire equity for the CEO, who joined in February 2025,
+      drove most of that pay.
+    sources:
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001651562/21c82f8c-252a-4b33-a1ee-22f214db68da.pdf
+        title: Coursera, Inc. Form 10-Q for the quarter ended September 30, 2026
+        publisher: Coursera
+        published: 2026-11-05
+        accessed: 2026-12-30
+        kind: company
+        quote: >-
+          During the nine months ended September 30, 2026, we repurchased an aggregate of 34.6
+          million shares of our common stock for $191.9 million
+      - url: https://investor.coursera.com/news/news-details/2026/Coursera-Announces-500-Million-Share-Repurchase-Program/default.aspx
+        title: Coursera Announces $500 Million Share Repurchase Program
+        publisher: Coursera
+        published: 2026-05-18
+        accessed: 2026-12-30
+        kind: company
+        quote: authorized to repurchase up to $500 million of the Company’s common stock
+      - url: https://d18rn0p25nwr6d.cloudfront.net/CIK-0001651562/1fa87745-20e9-4c20-986f-e531a2db5d96.pdf
+        title: Coursera, Inc. 2026 Proxy Statement
+        publisher: Coursera
+        published: 2026-05-11
+        accessed: 2026-12-30
+        kind: company
+        quote: >-
+          the ratio of our CEO's annualized total compensation for 2025 to the annual total
+          compensation of our median employee for 2025 was 283.3 to 1
+    open_questions:
+      - Check the 2027 proxy statement for the 2026 pay ratio, without the CEO's new-hire grant.
