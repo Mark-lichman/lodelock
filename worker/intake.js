@@ -139,19 +139,27 @@ async function mergeRoles(db, ats, board, companyId, rows, { close, today }) {
   return { open: rows.length, closed };
 }
 
-async function findDuplicate(db, company) {
+// The companies the duplicate check compares against. A request reads the table once, not twice per item,
+// because D1 bills each row read. The match runs in JavaScript (hostOf, normName), so no index helps.
+export async function companyIndex(db) {
+  const index = { byHost: new Map(), byName: new Map() };
+  for (const r of (await db.prepare("SELECT id, name, website FROM companies").all()).results) addToIndex(index, r);
+  return index;
+}
+
+// The first company with a host or a name keeps it, as the table order did before.
+function addToIndex(index, { id, name, website }) {
+  const host = hostOf(website);
+  if (host && !index.byHost.has(host)) index.byHost.set(host, id);
+  const key = normName(name);
+  if (key.length >= 3 && !index.byName.has(key)) index.byName.set(key, id);
+}
+
+function findDuplicate(index, company) {
   const host = hostOf(company.website);
-  if (host) {
-    const rows = (await db.prepare("SELECT id, website FROM companies WHERE website IS NOT NULL").all()).results;
-    const hit = rows.find((r) => hostOf(r.website) === host);
-    if (hit) return { id: hit.id, why: "same website" };
-  }
+  if (host && index.byHost.has(host)) return { id: index.byHost.get(host), why: "same website" };
   const want = normName(company.name);
-  if (want.length >= 3) {
-    const rows = (await db.prepare("SELECT id, name FROM companies").all()).results;
-    const hit = rows.find((r) => normName(r.name) === want);
-    if (hit) return { id: hit.id, why: "same name" };
-  }
+  if (want.length >= 3 && index.byName.has(want)) return { id: index.byName.get(want), why: "same name" };
   return null;
 }
 
@@ -214,7 +222,7 @@ export async function handleRequest(db, body, { sender, fetchFn, now = new Date(
     return answer(422, { state: "rejected", code: "not_employer", error: "Lodelock scores employers only. This looks like a job board or a staffing agency." });
   }
   const known = board && await db.prepare("SELECT company_id FROM boards WHERE ats = ? AND lower(board) = lower(?)").bind(board.ats, board.board).first();
-  const dup = known ? { id: known.company_id } : await findDuplicate(db, company);
+  const dup = known ? { id: known.company_id } : findDuplicate(await companyIndex(db), company);
   if (dup) {
     const row = await db.prepare("SELECT name, review FROM companies WHERE id = ?").bind(dup.id).first();
     if (row && row.review !== "hidden") {
@@ -263,6 +271,14 @@ export async function handleIntake(db, body, { sender, keyed, fetchFn, now = new
   const writer = keyed ? sender : "intake";
   const results = [];
   const log = [];
+  // Read once per request, on the first item that needs them. The intake log rows land at the end
+  // of the request, so the counts add this request's accepted items as `pending`.
+  let index = null;
+  let counts = null;
+  const getCounts = async () => counts ??= {
+    recent: (await db.prepare("SELECT COUNT(*) AS n FROM intake WHERE sender = ? AND state = 'accepted' AND received_at > ?").bind(sender, hourAgo(now)).first())?.n ?? 0,
+    day: (await db.prepare("SELECT COUNT(*) AS n FROM intake WHERE state = 'accepted' AND received_at >= ?").bind(`${today}T00:00:00`).first())?.n ?? 0,
+  };
 
   for (const item of body.items) {
     const ats = item.board.ats;
@@ -308,7 +324,8 @@ export async function handleIntake(db, body, { sender, keyed, fetchFn, now = new
       if (g && !BLOCKLIST.test(hostOf(g)) && !ATS_HOSTS.test(hostOf(g))) { company.website = g; guessed = true; }
     }
 
-    const dup = await findDuplicate(db, company);
+    index ??= await companyIndex(db);
+    const dup = findDuplicate(index, company);
     if (dup) {
       await db.prepare("INSERT OR IGNORE INTO boards (company_id, ats, board, last_ok) VALUES (?, ?, ?, ?)").bind(dup.id, ats, board, today).run();
       const roles = await mergeRoles(db, ats, board, dup.id, pick(dup.id), { close, today });
@@ -317,17 +334,17 @@ export async function handleIntake(db, body, { sender, keyed, fetchFn, now = new
     }
 
     const limit = keyed ? LIMITS.keyedPerHour : LIMITS.anonPerHour;
-    const recent = await db.prepare("SELECT COUNT(*) AS n FROM intake WHERE sender = ? AND state = 'accepted' AND received_at > ?").bind(sender, hourAgo(now)).first();
+    const { recent, day } = await getCounts();
     const pending = results.filter((r) => r.state === "accepted").length;
-    if ((recent?.n ?? 0) + pending >= limit) { done("rejected", `rate limit: ${limit} new companies an hour`); continue; }
-    const day = await db.prepare("SELECT COUNT(*) AS n FROM intake WHERE state = 'accepted' AND received_at >= ?").bind(`${today}T00:00:00`).first();
-    if ((day?.n ?? 0) + pending >= LIMITS.newPerDay) { done("rejected", `daily cap: ${LIMITS.newPerDay} new companies a day`); continue; }
+    if (recent + pending >= limit) { done("rejected", `rate limit: ${limit} new companies an hour`); continue; }
+    if (day + pending >= LIMITS.newPerDay) { done("rejected", `daily cap: ${LIMITS.newPerDay} new companies a day`); continue; }
 
     const id = await freeId(db, company.name);
     const origin = company.website ? new URL(company.website).origin : undefined;
     // XX is the ISO code for "unknown": a maintainer sets the country on review.
     const doc = { id, name: company.name, country: company.country ?? "XX", ...(origin ? { website: origin } : {}), last_reviewed: today, review: "unreviewed", signals: {} };
     await putCompany(db, doc, { writer, at, reason: `intake from ${ats} ${board}`, review: "unreviewed" });
+    addToIndex(index, { id, name: company.name, website: origin });
     await db.batch([
       db.prepare("UPDATE companies SET enrich_state = ? WHERE id = ?").bind(origin ? "queued" : null, id),
       db.prepare("INSERT OR IGNORE INTO boards (company_id, ats, board, last_ok) VALUES (?, ?, ?, ?)").bind(id, ats, board, today),
