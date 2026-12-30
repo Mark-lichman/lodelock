@@ -1,0 +1,181 @@
+id: veeva-systems
+name: Veeva Systems
+legal_name: Veeva Systems Inc.
+country: US
+headquarters: Pleasanton, CA
+founded: 2007
+founders: [Peter Gassner, Matt Wallach]
+website: https://www.veeva.com
+mission_statement:
+  text: >-
+    To provide products and services that are intended to help make the industries we serve more
+    productive and to create high-quality employment opportunities in the communities in which we
+    operate.
+  sources:
+    - url: https://www.veeva.com/pbc/
+      title: A Public Benefit Corporation
+      publisher: Veeva Systems
+      accessed: 2026-12-30
+      kind: company
+      quote: >-
+        Our public benefit purpose is as follows: To provide products and services that are intended
+        to help make the industries we serve more productive and to create high-quality employment
+        opportunities in the communities in which we operate.
+identifiers:
+  sec_cik: "1393052"
+last_reviewed: 2026-12-30
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags: [benefit_corp]
+    status: verified
+    summary: >-
+      A Delaware public benefit corporation since 2021-02-01. Shareholders approved the conversion
+      on 2021-01-13. The public benefit purpose is in the certificate of incorporation and changes
+      only by a shareholder vote. Directors must balance shareholders' financial interests, the
+      interests of others affected by the company's conduct, and the public benefit purpose.
+    sources:
+      - url: https://ir.veeva.com/news/news-details/2021/Veeva-Becomes-First-Public-Company-to-Convert-to-a-Public-Benefit-Corporation/default.aspx
+        title: Veeva Becomes First Public Company to Convert to a Public Benefit Corporation
+        publisher: Veeva Systems
+        published: 2021-01-13
+        accessed: 2026-12-30
+        kind: company
+        quote: >-
+          With today’s shareholder approval, Veeva will become a public benefit corporation on Feb. 1,
+          2021, making it the first publicly traded company and largest-ever to convert to a PBC.
+      - url: https://www.veeva.com/pbc/
+        title: A Public Benefit Corporation
+        publisher: Veeva Systems
+        accessed: 2026-12-30
+        kind: company
+        quote: >-
+          we also pursue a public benefit purpose that is listed in our certificate of incorporation,
+          can only be changed by shareholder vote
+    open_questions:
+      - Read the certificate of incorporation on EDGAR to confirm the purpose clause word for word.
+  b_corp:
+    value: not found
+    status: unknown
+    summary: >-
+      Neither the 2026 PBC report nor the 2026 annual report names a B Corp certification.
+    searched:
+      - Veeva 2026 Public Benefit Corporation Report
+      - Veeva 2026 Annual Report and Proxy Statement
+      - B Lab directory page at the slug veeva-systems (not found)
+    open_questions:
+      - Search the B Lab directory by hand. B Lab blocks automated reads.
+  ownership:
+    value: public company, one share class
+    tags: [public]
+    status: verified
+    summary: >-
+      Common stock trades on the NYSE (VEEV). Class B stock converted to the single class of common
+      stock in 2023. As of 2026-03-31 the largest holders were founder and CEO Peter Gassner (9.4%,
+      with options) and BlackRock (5.7%). Directors and officers held 10.6% together.
+    sources:
+      - url: https://s206.q4cdn.com/200001835/files/doc_financials/2025/ar/Veeva-2026-Annual-Report-and-Proxy-Statement.pdf
+        title: Veeva 2026 Annual Report and Proxy Statement
+        publisher: Veeva Systems
+        accessed: 2026-12-30
+        kind: company
+        quote: In 2023, we automatically converted to a single class of common stock.
+    open_questions:
+      - The ownership table in the PDF has shifted columns. Check the holdings against the DEF 14A on EDGAR.
+  founder_control:
+    value: founder leads, no voting control
+    tags: [leads]
+    status: verified
+    summary: >-
+      Co-founder Peter Gassner has been CEO since 2007. He held 9.4% of the common stock and of the
+      voting power, with options, on 2026-03-31. The other co-founder, Matt Wallach, sits on the
+      board and left management more than six years ago.
+    sources:
+      - url: https://s206.q4cdn.com/200001835/files/doc_financials/2025/ar/Veeva-2026-Annual-Report-and-Proxy-Statement.pdf
+        title: Veeva 2026 Annual Report and Proxy Statement
+        publisher: Veeva Systems
+        accessed: 2026-12-30
+        kind: company
+        quote: Deep knowledge of Veeva as co-founder and Chief Executive Officer
+  mission_guardian:
+    value: not found
+    status: unknown
+    summary: >-
+      No trust, foundation or special share holds power over the mission. The board itself carries
+      the public benefit duty, and the board sets the PBC objectives.
+    searched:
+      - Veeva 2026 Public Benefit Corporation Report
+      - Veeva 2026 Annual Report and Proxy Statement, governance and takeover sections
+  governance_fortress:
+    value: few defenses, board declassified in 2021
+    tags: [some]
+    status: verified
+    summary: >-
+      The board was declassified in 2021, shareholders can call special meetings, and proxy access
+      exists. Defenses that remain: directors are removed only by a two-thirds vote, some charter
+      terms need a supermajority to amend, shareholders cannot act by written consent, the board may
+      issue blank check preferred stock, and the PBC duty lets the board weigh more than short-term
+      share value in a sale.
+    sources:
+      - url: https://s206.q4cdn.com/200001835/files/doc_financials/2025/ar/Veeva-2026-Annual-Report-and-Proxy-Statement.pdf
+        title: Veeva 2026 Annual Report and Proxy Statement
+        publisher: Veeva Systems
+        accessed: 2026-12-30
+        kind: company
+        quote: provide that directors may only be removed with the approval of 66-2/3% of our stockholders;
+  market_pressure:
+    value: public, NYSE-listed
+    tags: [high]
+    status: verified
+    summary: >-
+      Listed on the NYSE and reports quarterly. The board met holders of about 30% of the shares in
+      2025, and in the same year started a $2 billion share repurchase program, in part after those
+      talks.
+    sources:
+      - url: https://s206.q4cdn.com/200001835/files/doc_financials/2025/ar/Veeva-2026-Annual-Report-and-Proxy-Statement.pdf
+        title: Veeva 2026 Annual Report and Proxy Statement
+        publisher: Veeva Systems
+        accessed: 2026-12-30
+        kind: company
+        quote: We initiated a $2 billion share repurchase program to return capital to shareholders.
+  layoffs:
+    status: verified
+    events: []
+    summary: >-
+      Veeva says it grew without significant layoffs. It had 7,928 employees on 2026-01-31, 637
+      more than a year before. No WARN notice check has run yet.
+    sources:
+      - url: https://www.veeva.com/wp-content/uploads/2026/05/2026-PBC-Report.pdf
+        title: 2026 Public Benefit Corporation Report
+        publisher: Veeva Systems
+        accessed: 2026-12-30
+        kind: company
+        quote: grow steadily without the need for significant layoffs historically.
+    searched:
+      - Veeva 2026 Public Benefit Corporation Report
+      - Veeva 2026 Annual Report and Proxy Statement
+    open_questions:
+      - Run the WARN check for Veeva Systems.
+  capital_allocation:
+    value: first buyback in fiscal 2026, CEO pay ratio 3.4 to 1
+    tags: [balanced]
+    status: verified
+    summary: >-
+      Veeva pays no dividend. In fiscal 2026 it started a $2 billion, two-year repurchase program
+      and bought back 801,735 shares for about $180 million, against $1,415 million of operating
+      cash flow. The CEO's fiscal 2026 total pay was $470,833 against $140,473 for the median
+      employee, a ratio of about 3.4 to 1. Executive pay is mostly equity, with no exclusive perks or
+      subjective bonuses.
+    sources:
+      - url: https://s206.q4cdn.com/200001835/files/doc_financials/2025/ar/Veeva-2026-Annual-Report-and-Proxy-Statement.pdf
+        title: Veeva 2026 Annual Report and Proxy Statement
+        publisher: Veeva Systems
+        accessed: 2026-12-30
+        kind: company
+        quote: Accordingly, the resulting ratio of the two amounts is approximately 3.4:1.
+      - url: https://www.veeva.com/wp-content/uploads/2026/05/2026-PBC-Report.pdf
+        title: 2026 Public Benefit Corporation Report
+        publisher: Veeva Systems
+        accessed: 2026-12-30
+        kind: company
+        quote: exclusive perks, subjective bonuses, or a contractual right to accelerated vesting for executives on
