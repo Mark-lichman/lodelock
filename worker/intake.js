@@ -112,6 +112,14 @@ export function roleRow(ats, board, role, companyId, today) {
   };
 }
 
+// The open roles of one board. Role ids start with "<ats>:<board>:", so a key range on the primary key
+// reads only this board's roles. A substr() match made SQLite read every role, which used up D1's daily reads.
+export async function openRolesOfBoard(db, ats, board) {
+  const prefix = `${ats}:${board.toLowerCase()}:`;
+  const end = `${prefix.slice(0, -1)};`; // ";" sorts right after ":"
+  return (await db.prepare("SELECT id FROM roles WHERE id >= ? AND id < ? AND closed_at IS NULL").bind(prefix, end).all()).results;
+}
+
 // Insert or refresh roles, and close the open roles of this board that the list no longer has.
 async function mergeRoles(db, ats, board, companyId, rows, { close, today }) {
   const stmts = rows.map((r) => db.prepare(`INSERT INTO roles (id, company_id, title, function, level, location, remote, pay_min, pay_max, url, first_seen, last_seen, closed_at)
@@ -122,8 +130,7 @@ async function mergeRoles(db, ats, board, companyId, rows, { close, today }) {
     .bind(r.id, r.company_id, r.title, r.function, r.level, r.location, r.remote, r.pay_min, r.pay_max, r.url, r.first_seen, r.last_seen));
   let closed = 0;
   if (close) {
-    const prefix = `${ats}:${board.toLowerCase()}:`;
-    const open = (await db.prepare("SELECT id FROM roles WHERE substr(id, 1, ?) = ? AND closed_at IS NULL").bind(prefix.length, prefix).all()).results;
+    const open = await openRolesOfBoard(db, ats, board);
     const seen = new Set(rows.map((r) => r.id));
     for (const { id } of open) if (!seen.has(id)) { stmts.push(db.prepare("UPDATE roles SET closed_at = ? WHERE id = ?").bind(today, id)); closed++; }
   }
