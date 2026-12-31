@@ -77,5 +77,4 @@ Follow [evidence.md](evidence.md#5-a-maintainer-reviews-it): `node scripts/revie
 
 ## Known gaps
 
-- The match page reads `registry.json`, which the nightly copy builds. A company from the scout reaches the match page after its review, the nightly copy, and a jointlc.org build that pins the new release.
 - Workday and iCIMS boards have no public job list, so their roles are never checked live.

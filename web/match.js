@@ -214,8 +214,11 @@ export function dealbreakersFor(company, rows, mission, today) {
     hits.push({ id: "activist_on_board", reason: company.signals.market_pressure.value });
   }
   if (wanted.includes("too_little_public")) {
-    const known = rows.filter((r) => r.confidence > 0 && CORE.includes(r.key)).length;
-    if (known < CORE.length / 2) hits.push({ id: "too_little_public", reason: `Evidence for ${known} of ${CORE.length} governance signals` });
+    // Only a signal someone looked for and did not find counts. A signal nobody has checked says nothing about the company.
+    const core = rows.filter((r) => r.signal && CORE.includes(r.key));
+    const known = core.filter((r) => r.confidence > 0).length;
+    const missing = core.length - known;
+    if (missing >= CORE.length / 2) hits.push({ id: "too_little_public", reason: `No public evidence found for ${missing} of ${CORE.length} governance signals` });
   }
   return hits;
 }

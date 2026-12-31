@@ -34,6 +34,7 @@ Every route is `GET`, needs no key, sends `Access-Control-Allow-Origin: *`, and 
 | `/api/lodelock/v1/roles/<id>/posting` | The posting text from the job board, kept 6 hours, for the keyword check |
 | `/api/lodelock/v1/changes?after=<seq>` | The change log, 500 rows a page |
 | `/api/lodelock/v1/changes/<seq>` | One change, with the record before and after |
+| `/api/lodelock/v1/registry` | Every record for the match page, with no quotes, titles or summaries. The Worker keeps the answer for an hour. |
 | `/api/lodelock/v1/dump` | Every record, as `lodelock-dump/1`, under CC BY 4.0 |
 
 ## Write API
@@ -132,7 +133,7 @@ To rebuild a database from a release: `node scripts/import-registry.mjs --dump=c
 ## Limits
 
 - Layoff event sources live inside the `signals.events` column, not in `evidence` rows.
-- The match page still reads `web/registry.json`. The nightly job builds it from the dump, so it matches the database within a day.
+- The match page shows a change up to two hours after its review: the Worker and the browser each keep the list for up to an hour. If the API does not answer, the page reads `web/registry.json`, which the nightly job builds from the dump.
 - jointlc.org mounts the database routes from 0.2.0. See [launch.md](launch.md) for its bindings.
 - Boards and roles live only in the database. The nightly dump and the YAML files hold company records, not roles.
 - Intake writes one `intake` row per item, not a `changes` row per role.

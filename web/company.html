@@ -122,6 +122,7 @@ import { ENRICH_STEP } from "./ai.js";
 import { runWithKey } from "./anthropic.js";
 import { aiRoute, keyBar, afterKeyError, passProblem } from "./ai-choice.js";
 import { requestForm } from "./request.js";
+import { loadCompany } from "./registry.js";
 
 const $ = (id) => document.getElementById(id);
 const parse = (s) => { try { return JSON.parse(s); } catch { return null; } };
@@ -137,16 +138,9 @@ const draw = () => { $("page").innerHTML = companyPage(company, mission, new Dat
 async function start() {
   const id = new URLSearchParams(location.search).get("id");
   if (!id) return fail("No company picked. Go back to the list and open a company.");
-  let registry;
-  try {
-    const r = await fetch("./registry.json");
-    if (!r.ok) throw new Error(r.status);
-    registry = await r.json();
-  } catch { return fail("Could not load the company registry. Reload the page to try again."); }
-  company = registry.companies.find((c) => c.id === id);
-  // A company someone asked for lives in the database until the next registry build.
-  const api = `/api/lodelock/v1/companies/${encodeURIComponent(id)}`;
-  if (!company) company = await fetch(api).then((r) => (r.ok ? r.json() : null)).then((d) => d?.company ?? null).catch(() => null);
+  let read;
+  try { read = await loadCompany(id); } catch { return fail("Could not load the company registry. Reload the page to try again."); }
+  company = read?.company;
   if (!company) {
     fail("That company is not in the registry.");
     $("requestBox").hidden = false;
@@ -159,15 +153,12 @@ async function start() {
   document.title = `Lodelock: ${company.name}`;
   draw();
   $("page").querySelector("h1").focus({ preventScroll: true });
-  // Evidence waiting for review and the roles come from the database API, where it runs. The page works without it.
-  const [meta, live] = await Promise.all([
-    fetch(api).then((r) => (r.ok ? r.json() : null)).catch(() => null),
-    fetch(`${api}/roles?open=1&live=1`).then((r) => (r.ok ? r.json() : null)).catch(() => null),
-  ]);
-  candidates = meta?.candidates ?? [];
+  // The roles come from the database API, where it runs. The page works without it.
+  candidates = read.candidates;
+  const live = await fetch(`/api/lodelock/v1/companies/${encodeURIComponent(id)}/roles?open=1&live=1`).then((r) => (r.ok ? r.json() : null)).catch(() => null);
   roles = live ?? { offline: true };
   draw();
-  showEnrich(!!meta);
+  showEnrich(read.live);
 }
 
 // Enrichment on the person's own key: the Worker reads the pages, Claude finds quotes, the Worker checks each quote

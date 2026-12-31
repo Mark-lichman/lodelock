@@ -15,6 +15,7 @@ import { addWatch, notifyScored } from "./watch.js";
 import { checkBoards, getPosting } from "./roles.js";
 import { SIGNALS } from "../web/mission.js";
 import { VIA } from "../web/upstream.js";
+import { slimRegistry } from "../web/registry.js";
 
 export const API_PREFIX = "/api/lodelock/v1/";
 const MAX_BODY = 256_000;
@@ -29,6 +30,19 @@ const send = (data, status = 200, extra = {}) => new Response(JSON.stringify(dat
 });
 // Reads carry an open CORS header, so other sites and tools can use the public data.
 const read = (data, status = 200) => send(data, status, { "Access-Control-Allow-Origin": "*", "Cache-Control": "public, max-age=60" });
+
+// GET /registry reads every record, so the Worker keeps its answer at the edge for an hour. That bounds the database
+// reads and the CPU time, whatever the traffic. A review shows on the match page within that hour.
+const REGISTRY_SECONDS = 3600;
+async function cachedRegistry(url, db) {
+  const cache = globalThis.caches?.default;
+  const key = new Request(new URL(`${API_PREFIX}registry`, url.origin));
+  const hit = cache ? await cache.match(key).catch(() => null) : null;
+  if (hit) return hit;
+  const res = send(slimRegistry(await dumpAll(db)), 200, { "Access-Control-Allow-Origin": "*", "Cache-Control": `public, max-age=${REGISTRY_SECONDS}` });
+  if (cache) await cache.put(key, res.clone()).catch(() => {});
+  return res;
+}
 
 async function sha256Hex(text) {
   const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
@@ -204,6 +218,8 @@ export async function handleApi(req, env, deps = {}) {
       const change = await getChange(db, Number.parseInt(parts[1], 10) || 0);
       return change ? read({ change }) : read({ error: "No such change." }, 404);
     }
+    // GET /registry: every company for the match page, with no quotes or summaries. See web/registry.js.
+    if (parts[0] === "registry" && parts.length === 1) return cachedRegistry(url, db);
     if (parts[0] === "dump" && parts.length === 1) {
       return read({ format: "lodelock-dump/1", license: "CC-BY-4.0", generated: new Date().toISOString(), companies: await dumpAll(db) });
     }

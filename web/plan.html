@@ -109,6 +109,7 @@ import { strategyRequest, isDraft } from "./strategy.js";
 import { PLAN_STEP, planPrompt } from "./ai.js";
 import { runWithKey } from "./anthropic.js";
 import { aiRoute, keyBar, siteSaysNo, afterKeyError, passProblem } from "./ai-choice.js";
+import { loadCompany } from "./registry.js";
 import { longPlan, applyAi, fullMarkdown, sourceText, factCheck, PLAN2_FORMAT, KIND_LABELS } from "./attention.js";
 import { reportsTo, managerStep, managerFallback, ageText } from "./timing.js";
 import { pickNarrative } from "./stories.js";
@@ -254,10 +255,9 @@ const fresh = () => longPlan({ mission, company, profile, search, roles, history
 
 async function start() {
   if (!mission || !mission.weights) return missing("The plan needs your mission first.");
-  let registry;
-  try { const r = await fetch("./registry.json"); if (!r.ok) throw 0; registry = await r.json(); }
+  if (!id) return missing("Pick a company on the match page, then choose \"Make a plan\".");
+  try { company = (await loadCompany(id))?.company; }
   catch { return missing("Could not load the company registry. Reload the page to try again."); }
-  company = registry.companies.find((c) => c.id === id);
   if (!company) return missing("Pick a company on the match page, then choose \"Make a plan\".");
   // The roles and their history come from the database API. Without it the target role says the history is missing.
   try {
