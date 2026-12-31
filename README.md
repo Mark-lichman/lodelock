@@ -34,16 +34,44 @@ The idea draws on Eric Ries's book *Incorruptible*. Lodelock also runs at jointl
 |---|---|---|---|
 | Run it yourself: clone this repository and add `ANTHROPIC_API_KEY` to `.dev.vars`, or run `npm run serve` and add your key in the page | Your own Anthropic bill, about $1.57 for a typical search | No | Works today |
 | Your own key on jointlc.org: the key stays in your browser and goes only to Anthropic | Your own Anthropic bill, about $1.57 for a typical search | Yes | Works today for the resume read and the plan draft |
-| Search pass on jointlc.org | $5 for 90 days, about 3 full searches | Yes | Built, off until the CRM is set up ([docs/search-pass.md](docs/search-pass.md)) |
+| Search pass on jointlc.org | $5.46 for 90 days, about 3 full searches | Yes | Works today ([docs/search-pass.md](docs/search-pass.md)) |
 
 [docs/plan-open-access.md](docs/plan-open-access.md) has the plan and the costs. [docs/design/open-access.md](docs/design/open-access.md) has the screens.
 
 Your resume, profile, mission and plans stay in your browser. Two optional AI steps send text to Claude: the resume read (without your name and contact lines) and the plan draft. Each asks first, and Lodelock stores none of it.
 
+## Where the data comes from
+
+Lodelock compares public facts about companies with private facts about you. The public facts go in one shared registry. Your facts stay in your browser.
+
+```mermaid
+flowchart LR
+  subgraph public["Public sources"]
+    own["Company websites"]
+    records["Public records:<br/>SEC, WARN notices, B Lab,<br/>state registries"]
+    boards["Job boards"]
+    people["Anyone, with a link<br/>and an exact quote"]
+  end
+  db[("Shared registry<br/>every claim cited")]
+  subgraph browser["Your browser"]
+    you["Your resume, mission<br/>and plans"]
+    pages["Match, plan, track"]
+  end
+  own --> db
+  records --> db
+  boards --> db
+  people --> db
+  db --> pages
+  you --> pages
+```
+
+[docs/data-sources.md](docs/data-sources.md) lists every source, how Lodelock reads it, and how a web page becomes a verified claim.
+
 ## How it works
 
 | Part | Docs |
 |---|---|
+| Every data source, with diagrams | [data-sources.md](docs/data-sources.md) |
 | The registry: every claim cited | [signals.md](docs/signals.md), [seed-list.md](docs/seed-list.md) |
 | How evidence grows, from the scout to a review | [evidence.md](docs/evidence.md) |
 | The public database and its API | [database.md](docs/database.md) |

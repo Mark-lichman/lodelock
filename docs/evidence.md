@@ -1,6 +1,6 @@
 # How evidence grows
 
-This page follows one company from its first sighting to a reviewed record. The rules for each signal are in [signals.md](signals.md). The tables and routes are in [database.md](database.md).
+This page follows one company from its first sighting to a reviewed record. The rules for each signal are in [signals.md](signals.md). The tables and routes are in [database.md](database.md). A map of every source is in [data-sources.md](data-sources.md).
 
 ## 1. The scout sees a company
 
