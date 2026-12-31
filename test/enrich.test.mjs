@@ -231,6 +231,27 @@ test("the company page puts layoff history first, then people and automation", a
   assert.match(html, /<span class="badge b-against">/);
 });
 
+test("a company with no confirmed country links the blocked registries and the correction form", async () => {
+  const { companyPage } = await import("../web/company.js");
+  const { BLOCKED_REGISTRIES } = await import("../web/registries.js");
+  const today = new Date("2026-12-25");
+  const company = { id: "acme-health", name: "Acme & Co", country: "XX", last_reviewed: "2026-12-01", review: "unreviewed", signals: {} };
+  const html = companyPage(company, null, today);
+  assert.match(html, /<a href="#country-check">Country not confirmed<\/a>/);
+  assert.match(html, /<section class="warn-box" id="country-check">/);
+  assert.match(html, /Headquarters not confirmed/);
+  for (const r of BLOCKED_REGISTRIES) assert.ok(html.includes(`href="${r.url}"`), r.state);
+  const form = /href="(https:\/\/github\.com\/Mark-lichman\/lodelock\/issues\/new\?[^"]+)"/.exec(html)[1].replace(/&amp;/g, "&");
+  const q = new URL(form).searchParams;
+  assert.equal(q.get("template"), "correction.yml");
+  assert.equal(q.get("company"), "acme-health");
+  assert.equal(q.get("title"), "Correction: Acme & Co, headquarters country");
+  // A known country shows as before, with no warning.
+  const known = companyPage({ ...company, country: "US" }, null, today);
+  assert.doesNotMatch(known, /country-check/);
+  assert.match(known, /<p class="meta">US · /);
+});
+
 test("the company page escapes registry text and drops non-web links", async () => {
   const { companyPage } = await import("../web/company.js");
   const evil = { id: "x", name: "<img src=x onerror=alert(1)>", country: "US", last_reviewed: "2026-12-01", signals: {

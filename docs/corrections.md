@@ -8,6 +8,15 @@ A wrong claim can harm a real company and mislead a job seeker. Anyone can ask f
 - **Or open a pull request** that changes the company file. Follow [CONTRIBUTING.md](../CONTRIBUTING.md). Once the database is live, a maintainer applies the merged change to it, and the nightly copy confirms it.
 - **Or email** the maintainer listed on the GitHub profile, if you cannot post in public. The maintainer opens the issue for you without your name.
 
+## Check a headquarters
+
+A company added by the scout has the country `XX` until someone confirms where it is based. Its page shows "Headquarters not confirmed".
+
+- **Open registries:** the review scripts read the open records of New York, Colorado, Oregon and Texas. The list is in `web/registries.js`.
+- **Blocked registries:** California and Delaware block automated reads. Lodelock never gets around a block, so a person checks them by hand. The company page links both searches.
+- **Your part:** if you find the company, send a correction with "Headquarters country" and a link to the record. The page's link fills in the form.
+- **The maintainer's part:** read the record, set the country with a PUT, then approve the company with `node scripts/review.mjs approve`.
+
 ## What happens next
 
 1. A maintainer replies within 7 days.

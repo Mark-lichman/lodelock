@@ -6,6 +6,7 @@ import { DEPTH_LABELS, POSITION_LABELS, TAG_LABELS, ROLE_LABELS, FOUNDER_TAGS, p
 import { companyHiring, hiringLine, workLikeYours, workLikeYoursText } from "./fit.js";
 import { FUNCTIONS, LEVELS } from "./roles.js";
 import { ageText, isNew } from "./timing.js";
+import { OPEN_REGISTRIES, BLOCKED_REGISTRIES, countryCorrectionUrl } from "./registries.js";
 
 export const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 // Only http and https links become links.
@@ -207,6 +208,19 @@ export function keywordHtml(r) {
   </div>`;
 }
 
+// A warning when nobody has confirmed where the company is based (country XX). It names the registries
+// Lodelock's checks read, links the ones that block automated reads, and links the correction form.
+export function countrySection(company) {
+  if (company.country !== "XX") return "";
+  const open = OPEN_REGISTRIES.map((r) => r.name.replace(/ (Department|Secretary) of State$/, "")).join(", ");
+  return `<section class="warn-box" id="country-check">
+    <p><b>Headquarters not confirmed.</b> No registry record confirms where this company is based yet. Lodelock's checks read only the open records of ${esc(open)}.</p>
+    <p>${BLOCKED_REGISTRIES.map((r) => esc(r.state)).join(" and ")} block automated reads, so a person has to check them by hand:</p>
+    <ul>${BLOCKED_REGISTRIES.map((r) => `<li><a href="${esc(r.url)}" rel="noopener" target="_blank">${esc(r.name)}</a></li>`).join("")}</ul>
+    <p>If you find the company, <a href="${esc(countryCorrectionUrl(company))}" rel="noopener" target="_blank">send a correction</a> with a link to the record. A maintainer checks it and adds it to the registry.</p>
+  </section>`;
+}
+
 // The whole page body for one company. mission may be null: then the page shows evidence without fits.
 // extra.roles: the roles data for rolesSection(). extra.profile: the person's saved profile, or null.
 export function companyPage(company, mission, today = new Date(), candidates = [], { roles = null, profile = null } = {}) {
@@ -214,7 +228,7 @@ export function companyPage(company, mission, today = new Date(), candidates = [
   const row = (key) => m.rows.find((r) => r.key === key);
   const site = safeUrl(company.website);
   const meta = [
-    esc(company.country),
+    company.country === "XX" ? `<a href="#country-check">Country not confirmed</a>` : esc(company.country),
     site ? `<a href="${esc(site)}" rel="noopener" target="_blank">${esc(new URL(site).host)}</a>` : "",
     `<span class="depth d-${m.depth}">${DEPTH_LABELS[m.depth]}</span>`,
     m.review === "unreviewed" ? `<span class="badge b-concern">Unreviewed</span>` : "",
@@ -224,6 +238,7 @@ export function companyPage(company, mission, today = new Date(), candidates = [
     <p class="meta">${meta}</p>
     ${company.mission ? `<p class="muted">Stated mission: ${esc(company.mission)}</p>` : ""}
     ${mission ? "" : `<p class="small"><a href="./">Make your mission</a> to see how each signal fits you.</p>`}
+    ${countrySection(company)}
     ${layoffSection(company, row("layoffs"), mission, today)}
     ${automationSection(company, row("automation_stance"), mission, workLikeYours(company, profile))}
     ${founderSection(company, row("founder_mission"), mission)}
