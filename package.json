@@ -15,7 +15,8 @@
     "test": "node --test test/*.test.mjs",
     "serve": "node scripts/build-registry.mjs && node scripts/serve.mjs",
     "seed": "node scripts/import-registry.mjs",
-    "validator": "node scripts/build-validator.mjs"
+    "validator": "node scripts/build-validator.mjs",
+    "contribute": "node scripts/contribute.mjs"
   },
   "dependencies": {
     "ajv": "8.20.0",

@@ -47,7 +47,7 @@ Writes need `Authorization: Bearer <key>`.
 | `POST /api/lodelock/v1/companies/<id>/enrich` | Maintainer or enrich | `{}` |
 | `POST /api/lodelock/v1/evidence` | None. 5 a minute per IP, 20 waiting per company | `{ "company": "<id>", "signal": "<key>", "url": "https://...", "quote": "exact words", "note": "optional" }` |
 
-**Submissions.** `POST /evidence` stores the link and quote as an `extracted` row with an id that starts `sub:`. A link on the company's own site counts as `company`, any other as `secondary`. It never changes the record or the score. It shows on the company page under "Waiting for review".
+**Submissions.** `POST /evidence` stores the link and quote as an `extracted` row with an id that starts `sub:`. A link on the company's own site counts as `company`, any other as `secondary`. It never changes the record or the score. It shows on the company page under "Waiting for review". An optional `via` (`web`, `agent`, `script` or `fork`, default `web`) records where the submission came from, in the writer, such as `submission:agent`. It grants nothing.
 
 **Enrichment.** `POST /enrich` reads the company's home, about, mission, values, careers and blog pages, on its own host only, following `robots.txt`, with the User-Agent `lodelock-enrich`. It sends the page text to Claude (`claude-opus-5-5`, structured output) and asks for founder mission and automation stance quotes. A quote survives only if it is on its page word for word. For a signal the record lacks, the job adds it as `extracted`. For a signal the record has, the quotes wait as `cand:` rows for a maintainer. One run is one Claude call, about 10,000 tokens in and 1,500 out. The route needs `ANTHROPIC_API_KEY`. Phase 3 adds the queue that runs it for new companies.
 

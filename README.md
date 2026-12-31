@@ -18,7 +18,7 @@ The idea draws on Eric Ries's book *Incorruptible*. Lodelock also runs at jointl
 
 - **Online:** [jointlc.org/lodelock/](https://jointlc.org/lodelock/), for members of The Learning Collective (free, with an email).
 - **On your machine:** `npm ci`, then `npm run serve`, then open http://localhost:5190/. Add `?demo=sit` for a sample mission.
-- **Your own copy:** fork this repository. The code is MIT and the data is CC BY 4.0.
+- **Your own copy:** fork this repository. The code is MIT and the data is CC BY 4.0. Every copy adds to [one shared registry](CONTRIBUTING.md#one-registry) with `npm run contribute`.
 
 ### What is free
 

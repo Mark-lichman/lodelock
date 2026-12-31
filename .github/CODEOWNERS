@@ -1,0 +1,7 @@
+# Who reviews each part. A pull request from a fork needs this review before it merges.
+# Registry data, its schema and the Worker that serves it.
+/registry/   @Mark-lichman
+/schema/     @Mark-lichman
+/worker/     @Mark-lichman
+/.github/    @Mark-lichman
+/web/upstream.js @Mark-lichman
