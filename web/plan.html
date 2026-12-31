@@ -267,7 +267,9 @@ async function start() {
   const saved = plans[id];
   const usable = saved?.format === PLAN2_FORMAT && isDraft(saved.draft) && saved.touchpoints;
   // A saved plan for another role that has no tracker work yet is remade for the picked role.
-  const remake = usable && roleId && saved.target?.picked_id !== roleId && !started(saved);
+  // So is an old template plan that names no real team: its sentences read "the The team you want team".
+  const oldText = saved?.source !== "ai" && saved?.target?.team === "The team you want";
+  const remake = usable && !started(saved) && (oldText || (roleId && saved.target?.picked_id !== roleId));
   plan = usable && !remake ? saved : fresh();
   render();
   $("title").focus({ preventScroll: true });
