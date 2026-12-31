@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.4 (the dump reads fix)
+
+- **Dump route:** the dump reads every record in three queries, not three per company. With over 500 companies, it passed the free plan limit of 50 queries per request and returned 500.
+- **Daily email:** the email reads the records of companies with new roles in three queries per 90 companies.
+- **Tech seed:** 10 new registry files from phase 1 of the tech seed plan (docs/plan-tech-seed.md): Veeva Systems, Planet Labs, Benevity, Change.org, Posit, Coursera, Fairphone, Bluesky Social, Kagi and Amalgamated Bank.
+- **SEC count test:** the test now checks for at least 12 companies with an SEC number, not an exact count.
+
 ## 0.4.3 (the intake reads fix)
 
 - **Duplicate check:** an intake request reads the companies table once, not twice per board. A company the request adds still matches a later board in the same request.
