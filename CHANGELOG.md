@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.0 (the one registry release)
+
+- **One shared registry:** every copy of Lodelock, a fork, a clone or an agent, sends registry data to the shared registry. `web/upstream.js` holds the shared repo and API addresses.
+- **`npm run contribute`:** sends a quote to the shared API with no key, or prints a filled-in upstream issue form for a new company or a correction. `--dry-run` sends nothing.
+- **Submission source:** `POST /v1/evidence` takes an optional `via` (`web`, `agent`, `script` or `fork`, default `web`). The Worker stores it in the writer, such as `submission:agent`. It grants nothing. No migration.
+- **Agent guide:** `AGENTS.md` tells agents where to send data and the rules they follow. CONTRIBUTING has a new "One registry" section.
+- **Code owners:** `.github/CODEOWNERS` names the reviewer for the registry, the schema, the Worker and the workflows.
+
 ## 0.4.5 (the registry links release)
 
 - **Headquarters check:** a company with an unknown country (`XX`) shows "Headquarters not confirmed" on its page. The warning names the open registries the review checks read, and links the California and Delaware searches, which block automated reads.
