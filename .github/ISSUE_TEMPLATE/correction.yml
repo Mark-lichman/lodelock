@@ -29,6 +29,7 @@ body:
         - director_oath
         - founder_mission
         - automation_stance
+        - Headquarters country
         - Other or not sure
     validations:
       required: true
