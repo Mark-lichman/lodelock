@@ -40,3 +40,11 @@ test("the changelog names the package version", () => {
   const { version } = JSON.parse(read("package.json"));
   assert.match(read("CHANGELOG.md"), new RegExp(`^## ${version.replace(/\./g, "\\.")} `, "m"));
 });
+
+test("no page claims that nothing is ever sent: a host can count visits, and account saving sends changes", () => {
+  for (const f of ["index.html", "profile.html"]) {
+    const html = readFileSync(new URL(`../web/${f}`, import.meta.url), "utf8");
+    assert.doesNotMatch(html, /sends nothing anywhere|Nothing leaves it/i, f);
+    assert.match(html, /unless you save (them|it) to your account or send (them|it) in an AI step/, f);
+  }
+});
