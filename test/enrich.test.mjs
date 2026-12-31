@@ -6,9 +6,10 @@ import { readFileSync } from "node:fs";
 import { makeD1 } from "./helpers/d1.mjs";
 import { putCompany, getCompany, listCandidates } from "../worker/db/store.js";
 import { handleApi } from "../worker/api.js";
-import { pageText, disallowed, fetchPages, checkCandidates, enrich, signalsFrom, normalize, CANDIDATE_SCHEMA, USER_AGENT } from "../worker/enrich.js";
+import { pageText, fetchPages, checkCandidates, enrich, signalsFrom, normalize, CANDIDATE_SCHEMA, USER_AGENT } from "../worker/enrich.js";
 import { FOUNDER_TAGS, ROLES } from "../web/evidence.js";
 import validateCompany from "../worker/db/validate-company.js";
+import { readOwnPages } from "../worker/own-pages.js";
 
 const schema = JSON.parse(readFileSync(new URL("../schema/company.schema.json", import.meta.url), "utf8"));
 const AT = "2026-12-25T00:00:00.000Z";
@@ -68,9 +69,15 @@ test("page text drops scripts and tags and decodes entities", () => {
   assert.doesNotMatch(pageText(SITE["https://small.example/"]), /replace everyone/);
 });
 
-test("robots.txt rules for every robot are followed", () => {
-  assert.deepEqual(disallowed("User-agent: Googlebot\nDisallow: /a\n\nUser-agent: *\nDisallow: /b\nDisallow:\n"), ["/b"]);
-  assert.deepEqual(disallowed("User-agent: lodelock-enrich\nDisallow: /\n"), ["/"]);
+test("a wildcard rule in robots.txt blocks only the pages it names", async () => {
+  const robots = "User-agent: *\nDisallow: /*.pdf$\nDisallow: */cart/\nDisallow: /*?\nDisallow: /careers\n";
+  const site = { ...SITE, "https://small.example/robots.txt": robots };
+  const read = ["https://small.example/", "https://small.example/about"];
+  assert.deepEqual((await fetchPages("https://small.example", fakeFetch(site))).map((p) => p.url), read);
+  assert.deepEqual((await readOwnPages("https://small.example", fakeFetch(site), { userAgent: USER_AGENT })).map((p) => p.url), read);
+  const shut = { ...SITE, "https://small.example/robots.txt": "User-agent: *\nDisallow: /*\n" };
+  assert.deepEqual(await fetchPages("https://small.example", fakeFetch(shut)), []);
+  assert.deepEqual(await readOwnPages("https://small.example", fakeFetch(shut), { userAgent: USER_AGENT }), []);
 });
 
 test("the job reads only allowed pages on the company's own host, with an honest User-Agent", async () => {
