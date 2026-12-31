@@ -17,7 +17,7 @@ Read it from left to right. Public sources feed one database. The pages compare 
 ```mermaid
 flowchart LR
   subgraph public["Public sources"]
-    names["<b>Company names</b><br/>job scout, requests,<br/>Wikidata, seed list"]
+    names["<b>Company names</b><br/>job scout, requests,<br/>Wikidata, job board list,<br/>seed list"]
     own["<b>Company websites</b><br/>about, mission, legal,<br/>careers pages"]
     records["<b>Public records</b><br/>SEC, WARN notices, B Lab,<br/>state registries, USAspending"]
     boards["<b>Job boards</b><br/>Greenhouse, Ashby, Lever,<br/>Workable, SmartRecruiters"]
@@ -86,6 +86,7 @@ A name alone proves nothing. Each of these sources only says that a company exis
 | The "Ask Lodelock to score it" form | Companies a job seeker asks for |
 | [`npm run contribute`](../AGENTS.md) and issue forms | Companies from contributors and their agents |
 | [Wikidata](https://www.wikidata.org) (CC0) | Cooperatives, credit unions and other companies with a distinct owner, added in batches by a maintainer |
+| [A public list of job boards](https://github.com/kalil0321/ats-scrapers) (CC0 data) | Companies that hire through a public job board, added in batches by a maintainer |
 | [The seed list](seed-list.md) | The first companies, many of them named in *Incorruptible* |
 
 ## Sources about jobs
