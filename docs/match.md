@@ -41,7 +41,7 @@ A dealbreaker moves a company to the "ruled out" list and says why:
 | Cut 10% or more of its staff in the last 3 years | Any scored layoff event in the last 3 years with a share of 0.10 or more |
 | Paid a regulator penalty in the last 3 years | `customer_outcomes` has the `penalty` tag and a source published in the last 3 years |
 | Has an activist investor on its board | `market_pressure` has the `activist_on_board` tag |
-| Publishes too little to check | Evidence for fewer than 6 of the first 12 signals |
+| Publishes too little to check | Someone looked for the first 12 signals and found no evidence for 6 or more. A signal nobody has checked yet does not count. |
 
 ## Evidence depth and the company page
 

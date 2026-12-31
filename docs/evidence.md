@@ -108,7 +108,7 @@ Before approving, the maintainer:
 
 ## 6. The public copy
 
-The nightly job copies the database to `registry/*.yaml` in git and publishes the dump under CC BY 4.0. The match page reads `web/registry.json`, built from those files, so a reviewed company reaches the match page with the next nightly copy and site build.
+The nightly job copies the database to `registry/*.yaml` in git and publishes the dump under CC BY 4.0. The match page reads the live database, so a reviewed company shows there within two hours. A copy of Lodelock with no database reads `web/registry.json`, built from those files.
 
 ## People in the evidence
 

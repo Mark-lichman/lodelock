@@ -106,7 +106,9 @@ test("a short search counts mission weights of 1 and 2 for less, and never weigh
   assert.equal(matchCompany(company, strict, TODAY, { factor: 0.5 }).score, matchCompany(company, strict, TODAY).score);
   // Dealbreakers never drop.
   const deal = { ...m, dealbreakers: ["too_little_public"] };
-  assert.equal(matchAll(deal, { companies: [company] }, TODAY, { factor: 0.5 }).ruledOut.length, 1);
+  const silent = Object.fromEntries(["legal_purpose", "ownership", "mission_guardian", "founder_control", "governance_fortress", "mission_drive"].map((k) => [k, { status: "unknown" }]));
+  const quiet = { ...company, signals: { ...silent, ...company.signals } };
+  assert.equal(matchAll(deal, { companies: [quiet] }, TODAY, { factor: 0.5 }).ruledOut.length, 1);
   assert.equal(loweredCount(m, 1), 1);
   assert.equal(loweredCount(m, 6), 0);
   assert.deepEqual([1, 3, 6, 12].map(searchFactor), [0.5, 0.75, 1, 1]);

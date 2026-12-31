@@ -48,6 +48,11 @@
   .hl .b::before { content: "\2212 "; color: var(--bad); font-weight: 700; }
   .hl .x::before { content: "\00d7 "; color: var(--bad); font-weight: 700; }
   details { margin-top: 10px; }
+  .find { margin-bottom: 12px; }
+  .find input { font: inherit; width: 100%; max-width: 420px; display: block; padding: 8px 12px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); }
+  .more { margin: 18px 0; }
+  .more .small { margin-left: 10px; }
+  .co:focus { outline: none; }
   summary { cursor: pointer; color: var(--accent); font-weight: 600; }
   summary:focus-visible, .btn:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
   .sig { border-top: 1px solid var(--line); padding: 12px 0 4px; }
@@ -88,9 +93,11 @@
 <main>
   <header><a class="brand" href="./">Lodelock</a><span class="small"><span id="acctPill"></span><span class="muted" id="count"></span> · <a href="research.html">Research</a></span></header>
 
+  <p class="muted" id="loading" role="status" hidden>Loading the companies...</p>
+
   <section id="nomission" hidden>
     <h1>First, make your mission</h1>
-    <p>The match needs your answers to the ten mission questions.</p>
+    <p>The match needs your answers to the mission questions.</p>
     <div class="actions">
       <a class="btn" href="./">Make my mission</a>
       <button class="btn ghost" type="button" id="openFile">Open a mission file</button>
@@ -106,6 +113,7 @@
       <a class="btn ghost" href="./">Change my answers</a>
     </div>
     <div class="bar" id="bar">
+      <div class="find"><label for="find">Find a company</label> <input type="search" id="find" autocomplete="off" placeholder="Name or website"></div>
       <p class="banner" id="noProfile" hidden><a href="profile.html">Add a profile</a> to see hiring fit: which open roles fit you, and how much each company hired for work like yours this year.</p>
       <p class="small muted" id="offline" hidden>Hiring data is offline. The ranking below uses governance only.</p>
       <div class="row">
@@ -125,16 +133,19 @@
         </span>
       </div>
     </div>
-    <p class="banner" id="allHidden" hidden></p>
+    <p class="banner" id="allHidden" role="status" hidden></p>
     <ol class="list" id="ranked"></ol>
+    <p class="more" id="rankedMore" hidden></p>
     <div id="outBox" hidden>
       <h2>Ruled out by your dealbreakers</h2>
       <ol class="list" id="ruledOut"></ol>
+      <p class="more" id="ruledOutMore" hidden></p>
     </div>
     <details id="uncheckedBox" hidden>
       <summary><h2 style="display:inline" id="uncheckedHead">Not checked yet</h2></summary>
       <p class="muted small">Nobody has gathered governance evidence for these companies yet, so they have no score. They came from job boards. <span id="uncheckedSort"></span> Open a company page to see what is known.</p>
       <ul class="plain" id="unchecked"></ul>
+      <p class="more" id="uncheckedMore" hidden></p>
     </details>
     <details id="requestBox">
       <summary><h2 style="display:inline">Don't see a company? Ask us to score it</h2></summary>
@@ -149,7 +160,8 @@
 
 <script type="module">
 import { requestForm } from "./request.js";
-import { matchAll, highlights, FIT_LABELS, DEALBREAKER_LABELS } from "./match.js";
+import { matchAll, matchCompany, highlights, FIT_LABELS, DEALBREAKER_LABELS } from "./match.js";
+import { loadRegistry, loadCompany, nameMatches } from "./registry.js";
 import { DEPTH_LABELS } from "./evidence.js";
 import { sourceList } from "./company.js";
 import { SEARCH_KEY, searchMonths } from "./profile.js";
@@ -200,12 +212,33 @@ async function allOpenRoles() {
 }
 const group = (rows) => rows.reduce((m, r) => m.set(r.company_id, [...(m.get(r.company_id) ?? []), r]), new Map());
 
-async function start() {
-  try { registry = await getJson("./registry.json"); } catch {
+function start() {
+  const mission = load("lodelock_mission");
+  if (isMission(mission)) open(mission); else $("nomission").hidden = false;
+}
+
+// Load the companies once, then rank them against the mission.
+async function open(mission) {
+  if (registry) return render(mission);
+  $("loading").hidden = false;
+  try { await loadAll(); render(mission); } catch {
     $("loadErr").textContent = "Could not load the company registry. Reload the page to try again.";
     $("loadErr").hidden = false;
-    return;
-  }
+  } finally { $("loading").hidden = true; }
+}
+
+async function loadAll() {
+  const [companies] = await Promise.all([loadRegistry(), loadHiring()]);
+  registry = companies;
+  // The answer from the mission page or the profile. Not asked yet: 3 months, with the full match.
+  chosen = searchMonths(profile, load(SEARCH_KEY));
+  const months = chosen ?? 3;
+  $("months").value = String(months);
+  applyDefaults(months);
+}
+
+// The growth signals and, with a profile, the roles. The page works without them.
+async function loadHiring() {
   try { growth = growthIndex(await getJson("/api/lodelock/v1/growth")); } catch { growth = null; }
   profile = load("lodelock_profile");
   if (!isProfile(profile)) profile = null;
@@ -218,13 +251,6 @@ async function start() {
       hiring = { open: group(open), history: group(hist.history ?? []) };
     } catch { hiring = null; }
   }
-  // The answer from the mission page or the profile. Not asked yet: 3 months, with the full match.
-  chosen = searchMonths(profile, load(SEARCH_KEY));
-  const months = chosen ?? 3;
-  $("months").value = String(months);
-  applyDefaults(months);
-  const mission = load("lodelock_mission");
-  if (isMission(mission)) render(mission); else $("nomission").hidden = false;
 }
 
 function applyDefaults(months) {
@@ -243,7 +269,7 @@ $("fileInput").onchange = async (e) => {
   save("lodelock_mission", m);
   schedulePush();
   $("nomission").hidden = true;
-  render(m);
+  open(m);
 };
 
 function rowHtml(r) {
@@ -299,7 +325,7 @@ function card(m, i, out) {
     ? m.dealbreakers.map((d) => `<li class="x">${esc(DEALBREAKER_LABELS[d.id])}: ${esc(d.reason)}</li>`).join("")
     : good.map((r) => `<li class="g">${esc(r.reason)}</li>`).join("") + bad.map((r) => `<li class="b">${esc(r.reason)}</li>`).join("");
   const full = m.fullScore !== m.score ? ` <span class="status">(${signed(m.fullScore)} at full weights)</span>` : "";
-  return `<li class="co">
+  return `<li class="co" tabindex="-1" data-id="${esc(m.id)}">
     <div class="co-head"><span class="rank">${out ? "" : i + 1}</span><p class="co-name">${esc(m.name)}</p><span class="score" title="Governance score, -100 to 100">${signed(m.score)}</span></div>
     <p class="meta">${esc(m.country)} · <span class="depth d-${m.depth}">${DEPTH_LABELS[m.depth]}</span>${m.review === "unreviewed" ? ` <span class="unrev">Unreviewed</span>` : ""} · evidence for ${m.evidence} of ${m.rows.length} signals · reviewed ${esc(m.last_reviewed)}${m.in_incorruptible ? " · named in <i>Incorruptible</i>" : ""}</p>
     ${hiring ? `<p class="two"><span><b>Governance</b> ${signed(m.score)}${full}</span></p>${hireHtml(m, out)}` : full ? `<p class="two">${full}</p>` : ""}
@@ -308,7 +334,7 @@ function card(m, i, out) {
     ${m.applied ? `<p class="applied">${esc(m.applied)}</p>` : ""}
     ${m.warn ? `<p class="warn-box">${esc(m.warn)} It does not change the score.</p>` : ""}
     ${lines ? `<ul class="hl">${lines}</ul>` : ""}
-    <details><summary>See the evidence</summary>${m.rows.map(rowHtml).join("")}</details>
+    <details class="ev-box"><summary>See the evidence</summary><div></div></details>
     <p style="margin:12px 0 0"><a href="company.html?id=${encodeURIComponent(m.id)}">Open the company page</a>${out ? "" : ` · <a href="plan.html?company=${encodeURIComponent(m.id)}">Make a plan</a>`}</p>
   </li>`;
 }
@@ -318,43 +344,106 @@ const BOXES = { hideLight: "lodelock_hide_light", hideUnrev: "lodelock_hide_unre
 let current = null;
 for (const [id, key] of Object.entries(BOXES)) {
   $(id).checked = load(key) === 1;
-  $(id).onchange = () => { save(key, $(id).checked ? "1" : "0"); if (current) render(current); };
+  $(id).onchange = () => { save(key, $(id).checked ? "1" : "0"); draw(); };
 }
-$("openOnly").onchange = () => current && render(current);
-$("sort").onchange = () => { $("bestNote").hidden = $("sort").value !== "best"; if (current) render(current); };
+$("openOnly").onchange = () => draw();
+$("sort").onchange = () => { $("bestNote").hidden = $("sort").value !== "best"; draw(); };
+let typing = null;
+$("find").oninput = () => { clearTimeout(typing); typing = setTimeout(draw, 150); };
 $("months").onchange = () => {
   const months = Number($("months").value);
   save(SEARCH_KEY, { months });
   chosen = months;
   if (profile) { profile.search = { ...profile.search, months }; save("lodelock_profile", profile); schedulePush(); }
   applyDefaults(months);
-  if (current) render(current);
+  if (current) { score(); draw(); }
 };
 
 const remoteable = (r) => r.remote === true || /\bremote\b/i.test(r.location ?? "");
 
+// The search length factor for the chosen months. No choice: every signal at full weight.
+const factorNow = () => (chosen ? searchFactor(Number($("months").value)) : 1);
+
 function render(mission) {
   current = mission;
-  const months = Number($("months").value);
-  const factor = chosen ? searchFactor(months) : 1;
-  const all = matchAll(mission, registry, new Date(), { factor });
+  score();
+  draw();
+  $("results").hidden = false;
+  $("results").querySelector("h1").focus({ preventScroll: true });
+}
+
+// Match every company once per mission and search length. draw() then filters and sorts the result.
+let all = null;
+function score() {
+  const byId = new Map(registry.companies.map((c) => [c.id, c]));
+  all = matchAll(current, registry, new Date(), { factor: factorNow() });
   for (const m of [...all.ranked, ...all.ruledOut]) {
-    const company = registry.companies.find((c) => c.id === m.id);
+    const company = byId.get(m.id);
     if (profile) m.warn = workLikeYoursText(workLikeYours(company, profile));
     if (hiring) m.hiring = companyHiring(hiring.open.get(m.id) ?? [], hiring.history.get(m.id) ?? [], profile);
   }
   for (const m of [...all.ranked, ...all.ruledOut, ...all.unchecked]) {
     m.applied = appliedLine(appliedAt(applied, m.name));
     m.soon = growth ? soonSigns(growth.get(m.id)) : [];
-    m.caution = layoffCaution(registry.companies.find((c) => c.id === m.id)?.signals?.layoffs);
+    m.caution = layoffCaution(byId.get(m.id)?.signals?.layoffs);
     m.soonRank = soonRank(m.soon, m.caution);
   }
-  const soonOnly = !!growth && $("soonOnly").checked;
-  for (const m of all.unchecked) {
-    m.website = registry.companies.find((c) => c.id === m.id)?.website;
-    if (hiring) m.hiring = companyHiring(hiring.open.get(m.id) ?? [], hiring.history.get(m.id) ?? [], profile);
+  for (const m of all.unchecked) if (hiring) m.hiring = companyHiring(hiring.open.get(m.id) ?? [], hiring.history.get(m.id) ?? [], profile);
+}
+
+// The page draws a list PAGE companies at a time: thousands of open cards make a phone slow.
+const PAGE = 25;
+const lists = {
+  ranked: { rows: [], shown: 0, html: (m, i) => card(m, i, false) },
+  ruledOut: { rows: [], shown: 0, html: (m, i) => card(m, i, true) },
+  unchecked: { rows: [], shown: 0, html: uncheckedRow },
+};
+function fill(id, rows) {
+  Object.assign(lists[id], { rows, shown: 0 });
+  $(id).replaceChildren();
+  more(id);
+}
+function more(id, focus = false) {
+  const list = lists[id], from = list.shown;
+  list.shown = Math.min(from + PAGE, list.rows.length);
+  $(id).insertAdjacentHTML("beforeend", list.rows.slice(from, list.shown).map((m, i) => list.html(m, from + i)).join(""));
+  const left = list.rows.length - list.shown;
+  $(`${id}More`).hidden = !left;
+  if (left) {
+    $(`${id}More`).innerHTML = `<button class="btn ghost" type="button">Show ${Math.min(PAGE, left)} more</button> <span class="small muted">${list.shown} of ${list.rows.length} shown</span>`;
+    $(`${id}More`).querySelector("button").onclick = () => more(id, true);
   }
+  // The button moved down, so the keyboard goes to the first new row.
+  if (focus) { const row = $(id).children[from]; row.tabIndex = -1; row.focus({ preventScroll: true }); }
+}
+
+// The list holds no quotes, so a card reads its company's evidence when the person opens it.
+document.addEventListener("toggle", async (e) => {
+  const box = e.target;
+  if (!box.matches?.(".ev-box") || !box.open || box.dataset.state) return;
+  const id = box.closest("[data-id]").dataset.id;
+  const body = box.querySelector("div");
+  box.dataset.state = "loading";
+  body.innerHTML = `<p class="small muted" role="status">Loading the evidence...</p>`;
+  try {
+    const company = registry.slim ? (await loadCompany(id))?.company : registry.companies.find((c) => c.id === id);
+    if (!company) throw new Error("no company");
+    body.innerHTML = matchCompany(company, current, new Date(), { factor: factorNow() }).rows.map(rowHtml).join("");
+    box.dataset.state = "done";
+  } catch {
+    delete box.dataset.state;
+    body.innerHTML = `<p class="small">Could not load the evidence. Close this and open it again.</p>`;
+  }
+}, true);
+
+function draw() {
+  if (!all) return;
+  const months = Number($("months").value);
+  const query = $("find").value.trim();
+  const soonOnly = !!growth && $("soonOnly").checked;
+  const found = (m) => nameMatches(m, query);
   const keep = (m) => {
+    if (!found(m)) return false;
     if ($("hideLight").checked && LIGHT.includes(m.depth)) return false;
     if ($("hideUnrev").checked && m.review === "unreviewed") return false;
     if ($("hideApplied").checked && m.applied) return false;
@@ -367,7 +456,7 @@ function render(mission) {
   if (hiring && $("sort").value === "best") ranked.sort(bestFitOrder);
   if (hiring && $("sort").value === "hiring") ranked.sort((a, b) => b.hiring.rank - a.hiring.rank || b.score - a.score || a.name.localeCompare(b.name));
   const ruledOut = all.ruledOut.filter(keep);
-  const hidden = all.ranked.length + all.ruledOut.length - ranked.length - ruledOut.length;
+  const hidden = [...all.ranked, ...all.ruledOut].filter(found).length - ranked.length - ruledOut.length;
 
   $("noProfile").hidden = !!profile;
   $("hideAppliedBox").hidden = !applied.size;
@@ -376,32 +465,35 @@ function render(mission) {
   $("hireControls").hidden = !profile;
   $("sort").disabled = !hiring;
   $("hireFilters").hidden = !hiring;
-  const lowered = chosen ? loweredCount(mission, months) : 0;
+  const lowered = chosen ? loweredCount(current, months) : 0;
   $("shortBanner").hidden = !lowered;
   if (lowered) $("shortBanner").textContent = `Your ${months} month search counts ${lowered} mission signal${lowered === 1 ? "" : "s"} at ${searchFactor(months) === 0.5 ? "half" : "three-quarter"} weight. Signals you marked "matters a lot" and your dealbreakers keep full weight. Choose a longer wait to see the full match.`;
 
-  $("ranked").innerHTML = ranked.map((m, i) => card(m, i, false)).join("");
-  // Every company hidden by a filter: say which one, so the page is never blank without a reason.
-  $("allHidden").hidden = !(hidden && !ranked.length);
-  if (hidden && !ranked.length) {
-    const why = $("openOnly").checked && hiring ? 'No company has an open role that fits your profile yet. Untick "Open roles that fit only"' : "Your filters hide every company. Untick a filter";
-    $("allHidden").textContent = `${why} to see all ${hidden}.`;
-  }
-  $("ruledOut").innerHTML = ruledOut.map((m, i) => card(m, i, true)).join("");
+  fill("ranked", ranked);
+  // No company to show: say why, so the page is never blank without a reason.
+  const inSearch = [...all.ranked, ...all.ruledOut, ...all.unchecked].filter(found).length;
+  const blank = !ranked.length && (query ? !ruledOut.length : hidden > 0);
+  $("allHidden").hidden = !blank;
+  if (blank) $("allHidden").textContent = query && !inSearch
+    ? `No company in the registry matches "${query}". You can ask us to score it at the end of this page.`
+    : query && all.unchecked.some(found) ? `"${query}" matches a company that nobody has checked yet. It is in the list below.`
+    : $("openOnly").checked && hiring ? `No company has an open role that fits your profile yet. Untick "Open roles that fit only" to see all ${hidden}.`
+    : `Your filters hide every company. Untick a filter to see all ${hidden}.`;
+  fill("ruledOut", ruledOut);
   $("outBox").hidden = !ruledOut.length;
   // Only the hiring filters apply here: every unchecked company is unreviewed and has no evidence.
-  const unchecked = all.unchecked.filter((m) => !($("hideApplied").checked && m.applied) && !(soonOnly && !soonForYou(m))).filter((m) => !m.hiring
+  const unchecked = all.unchecked.filter(found).filter((m) => !($("hideApplied").checked && m.applied) && !(soonOnly && !soonForYou(m))).filter((m) => !m.hiring
     || ((!$("openOnly").checked || m.hiring.fits.length + m.hiring.near.length) && (!$("remoteOnly").checked || [...m.hiring.fits, ...m.hiring.near].some(remoteable))));
   const soonFirst = (a, b) => b.soonRank - a.soonRank;
   if (hiring) unchecked.sort((a, b) => soonFirst(a, b) || b.hiring.rank - a.hiring.rank || a.name.localeCompare(b.name));
   else unchecked.sort((a, b) => soonFirst(a, b) || a.name.localeCompare(b.name));
-  $("unchecked").innerHTML = unchecked.map(uncheckedRow).join("");
+  fill("unchecked", unchecked);
   $("uncheckedHead").textContent = `Not checked yet (${unchecked.length})`;
   $("uncheckedSort").textContent = hiring ? "Best hiring fit first." : "Add a profile to sort them by hiring fit.";
   $("uncheckedBox").hidden = !unchecked.length;
   $("count").textContent = `${ranked.length} ranked${ruledOut.length ? `, ${ruledOut.length} ruled out` : ""}${hidden ? `, ${hidden} hidden` : ""}${unchecked.length ? `, ${unchecked.length} not checked yet` : ""}`;
-  $("results").hidden = false;
-  $("results").querySelector("h1").focus({ preventScroll: true });
+  // A search opens the list that holds the only results.
+  if (query) $("uncheckedBox").open = !ranked.length && !ruledOut.length && unchecked.length > 0;
 }
 
 
