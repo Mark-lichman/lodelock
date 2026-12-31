@@ -18,6 +18,10 @@ const iso = (d) => new Date(d).toISOString().slice(0, 10);
 const addDays = (d, n) => new Date(new Date(d).getTime() + n * DAY);
 const clip = (v, max) => String(v ?? "").replace(/\s+/g, " ").trim().slice(0, max);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
+// The team inside a sentence. No known team: plain words in a step, a placeholder to fill in a draft message.
+const teamText = (team) => (team ? `the ${team} team` : "the team you want to join");
+const teamDraft = (team) => `the ${team || "<team name>"} team`;
+const roleText = (role) => (role === MANAGER.other ? "hiring manager" : role);
 
 const MANAGER = { engineering: "Engineering manager", product: "Product lead", design: "Design manager", data: "Data and analytics manager", research: "Research lead", other: "Hiring manager" };
 const WORK = { engineering: "engineering", product: "product", design: "design", data: "data", research: "research", other: "" };
@@ -73,7 +77,7 @@ function guessTarget(company, roles, history, profile) {
   if (team && teamIds.length) parts.push(`${teamIds.length} of the roles that fit you name the ${team} team`);
   const why = parts.length ? `${parts.join(", ")}.` : `No roles history yet: Lodelock has not seen ${company.name}'s job board. Reach the person who hires for ${WORK[fn] || "your kind of"} work.`;
   const ids = (teamIds.length ? teamIds : pool.map((r) => r.id)).slice(0, 10);
-  return { role: clip(role, 100), team: clip(team ?? (WORK[fn] ? `${WORK[fn][0].toUpperCase()}${WORK[fn].slice(1)}` : "The team you want"), 100), why: clip(why, 300), ...(ids.length ? { role_ids: ids } : {}) };
+  return { role: clip(role, 100), team: clip(team ?? (WORK[fn] ? `${WORK[fn][0].toUpperCase()}${WORK[fn].slice(1)}` : ""), 100), why: clip(why, 300), ...(ids.length ? { role_ids: ids } : {}) };
 }
 
 const q = encodeURIComponent;
@@ -84,13 +88,14 @@ export function researchList(company, target) {
   const name = company.name;
   const team = target.team;
   const host = hostOf(company.website);
+  const words = (...parts) => parts.filter(Boolean).join(" ");
   const out = [];
   // People you already know there come first: a warm path is the cheapest one (Rajkumar et al., Science 2022).
   out.push({ kind: "connections", label: `Your 1st and 2nd degree connections at ${name}`, url: `https://www.linkedin.com/search/results/people/?keywords=${q(name)}&network=${q('["F","S"]')}` });
-  if (host) out.push({ kind: "blog", label: `${name}'s own posts about ${team}`, url: `https://www.google.com/search?q=${q(`site:${host} ${team}`)}` });
-  out.push({ kind: "talks", label: `Talks by ${name}'s ${team} team`, url: `https://www.youtube.com/results?search_query=${q(`${name} ${team} talk`)}` });
+  if (host) out.push({ kind: "blog", label: `${name}'s own posts about ${team || "its work"}`, url: `https://www.google.com/search?q=${q(words(`site:${host}`, team || "blog"))}` });
+  out.push({ kind: "talks", label: team ? `Talks by ${name}'s ${team} team` : `Talks by ${name} staff`, url: `https://www.youtube.com/results?search_query=${q(words(name, team, "talk"))}` });
   out.push({ kind: "github", label: `${name} on GitHub`, url: `https://github.com/search?q=${q(name)}&type=users` });
-  out.push({ kind: "podcast", label: `Podcasts with ${name} staff`, url: `https://www.google.com/search?q=${q(`${name} ${team} podcast episode`)}` });
+  out.push({ kind: "podcast", label: `Podcasts with ${name} staff`, url: `https://www.google.com/search?q=${q(words(name, team, "podcast episode"))}` });
   out.push({ kind: "news", label: `Recent news about ${name}`, url: `https://news.google.com/search?q=${q(name)}` });
   out.push({ kind: "people_search", label: `LinkedIn people search: ${target.role} at ${name}`, url: `https://www.linkedin.com/search/results/people/?keywords=${q(`${name} ${target.role}`)}` });
   return out;
@@ -119,12 +124,12 @@ const DRAFT_KINDS = new Set(["talk", "engage", "share", "ask"]);
 export const ARTIFACT_KINDS = ["one_page", "video", "project"];
 export const ARTIFACT_LABELS = { one_page: "One-page idea", video: "Short video", project: "Project write-up" };
 export function artifactIdea({ company, target, story = null }) {
-  const team = target?.team || "the team";
+  const team = target?.team;
   return {
     kind: "one_page",
-    title: clip(`One-page idea for ${company}'s ${team} team`, 120),
+    title: clip(team ? `One-page idea for ${company}'s ${team} team` : `One-page idea for ${company}`, 120),
     outline: [
-      `The problem: one problem the ${team} team or its customers named in public, in their words.`,
+      `The problem: one problem ${team ? `the ${team} team` : company} or its customers named in public, in their words.`,
       "The idea: one change you would make, and who it helps.",
       "The test: how you would check it in 30 days, and the number that would move.",
       story ? `Why you: ${clip(story.title, 60)}, where ${clip(story.number, 200).replace(/[.!?]+$/, "").replace(/^[A-Z](?=[a-z])/, (c) => c.toLowerCase())}.` : "Why you: one past result that shows you did this before.",
@@ -134,29 +139,31 @@ export function artifactIdea({ company, target, story = null }) {
 }
 
 function stepText(kind, ctx, round) {
-  const { role, team } = ctx.target;
-  const project = ctx.project;
-  const work = ctx.published ? `the write-up of ${project}` : ctx.artifact ? `a one-page idea (or a 2 minute video) on a problem they named` : "one piece of your past work that fits a problem they named";
+  const role = roleText(ctx.target.role);
+  const team = teamText(ctx.target.team), draftTeam = teamDraft(ctx.target.team);
+  // The person names the project once they pick it, so a draft message holds a placeholder until then.
+  const project = ctx.project || "<your project>";
+  const work = ctx.published ? `the write-up of ${ctx.project || "your portfolio project"}` : ctx.artifact ? `a one-page idea (or a 2 minute video) on a problem they named` : "one piece of your past work that fits a problem they named";
   // With a story, the note cites it in one sentence. Without one, a placeholder asks the person for it.
   const s = ctx.story ? storySentence(ctx.story) : null;
   switch (kind) {
-    case "connect": return { action: `Run the connections search in the research list. Write down everyone you already know at ${ctx.company}, and who could introduce you to the ${team} team.`, why: "A warm introduction beats a cold message, and most people already know someone two steps away." };
-    case "talk": return { action: `Ask one person you know at ${ctx.company}, or one they introduce you to, for a 20 minute talk about the ${team} team.`, why: "An early, small ask. It teaches you what the team needs and makes you known before a role opens.", draft_message: `I saw <one specific thing the team shipped or said>. Would you have 20 minutes in the next few weeks to tell me how the ${team} team works? ${s ? `I do similar work. ${s}` : "I do similar work at <your past team>."}` };
+    case "connect": return { action: `Run the connections search in the research list. Write down everyone you already know at ${ctx.company}, and who could introduce you to ${team}.`, why: "A warm introduction beats a cold message, and most people already know someone two steps away." };
+    case "talk": return { action: `Ask one person you know at ${ctx.company}, or one they introduce you to, for a 20 minute talk about ${team}.`, why: "An early, small ask. It teaches you what the team needs and makes you known before a role opens.", draft_message: `I saw <one specific thing the team shipped or said>. Would you have 20 minutes in the next few weeks to tell me how ${draftTeam} works? ${s ? `I do similar work. ${s}` : "I do similar work at <your past team>."}` };
     case "review": return { action: "Review the plan. If no role fits yet, extend it to a longer search, or move to the next company on your list.", why: "A plan with an end date gets a decision instead of drifting." };
-    case "follow": return { action: `Read the ${team} team's recent posts, talks and code. Note two problems they named in public.`, why: "You need a problem they said in public before you can help with it." };
+    case "follow": return { action: `Read recent posts, talks and code from ${team}. Note two problems they named in public.`, why: "You need a problem they said in public before you can help with it." };
     case "engage": return round > 1
-      ? { action: `Reply to a new post from the ${team} team with what you learned since you shared your work.`, why: "Stay in touch with something new, not a reminder.", draft_message: `Your post on <topic> lines up with what I found while building ${project}: <one finding>.${s ? ` ${s}` : ""} Thought it might be useful.` }
-      : { action: `Reply to one post or talk from the ${team} team with a real point or question.`, why: "Show up with something useful before you ask for anything.", draft_message: `Your post on <topic> made me think about <one specific point>. Have you tried <idea>? ${s ? `I ran into the same problem. ${s}` : "I ran into the same problem at <your past team>."}` };
+      ? { action: `Reply to a new post from ${team} with what you learned since you shared your work.`, why: "Stay in touch with something new, not a reminder.", draft_message: `Your post on <topic> lines up with what I found while building ${project}: <one finding>.${s ? ` ${s}` : ""} Thought it might be useful.` }
+      : { action: `Reply to one post or talk from ${team} with a real point or question.`, why: "Show up with something useful before you ask for anything.", draft_message: `Your post on <topic> made me think about <one specific point>. Have you tried <idea>? ${s ? `I ran into the same problem. ${s}` : "I ran into the same problem at <your past team>."}` };
     case "contribute": return { action: `Open an issue or a small pull request on ${ctx.company}'s public code, if it has any. If not, answer a question in its community forum.`, why: "Work they can see says more than a line on a resume." };
-    case "publish": return { action: `Finish the portfolio project (${project}) in two or three weeks, and write it up in one page.`, why: "One link that shows the work they hire for. Keep it small, so it never delays the next ask." };
+    case "publish": return { action: `Finish the portfolio project${ctx.project ? ` (${ctx.project})` : ""} in two or three weeks, and write it up in one page.`, why: "One link that shows the work they hire for. Keep it small, so it never delays the next ask." };
     case "share": return { action: `Send ${work} to the ${role}.`, why: "It ties your work to a problem they named.", draft_message: ctx.published
       ? `I built ${project} after reading your post on <topic>. It <what it does>.${s ? ` ${s}` : ""} It takes two minutes to read: <link>.`
       : ctx.artifact ? `Your post on <topic> made me think about <the problem>. I wrote a one-page idea on it: <link>.${s ? ` ${s}` : ""}`
       : s ? `Your post on <topic> matched work I did. ${s} Here is a short note on it: <link>.`
       : `Your post on <topic> matched work I did at <your past team>: <what you did and what changed>. Here is a short note on it: <link>.` };
     case "ask": return round > 1
-      ? { action: `Ask the ${role} for a referral to an open role, or for a talk about the team's next year.`, why: "One clear ask, at least 90 days after the last one.", draft_message: `The ${team} team has <open role> posted. Given ${project}, would you be open to referring me, or to a short talk about whether it fits?${s ? ` ${s}` : ""}` }
-      : { action: `Ask the ${role} for a 20 minute talk about the team's next year, or a referral for an open role.`, why: "One clear ask, after you gave something first.", draft_message: `Would you have 20 minutes in the next few weeks to talk about where the ${team} team is going? I would like to learn whether my work fits.${s ? ` ${s}` : ""}` };
+      ? { action: `Ask the ${role} for a referral to an open role, or for a talk about the team's next year.`, why: "One clear ask, at least 90 days after the last one.", draft_message: `${draftTeam.replace("the", "The")} has <open role> posted. Given ${project}, would you be open to referring me, or to a short talk about whether it fits?${s ? ` ${s}` : ""}` }
+      : { action: `Ask the ${role} for a 20 minute talk about the team's next year, or a referral for an open role.`, why: "One clear ask, after you gave something first.", draft_message: `Would you have 20 minutes in the next few weeks to talk about where ${draftTeam} is going? I would like to learn whether my work fits.${s ? ` ${s}` : ""}` };
     default: return { action: "", why: "" };
   }
 }
@@ -180,14 +187,15 @@ export function touchpoints(months, start, ctx) {
 // The step that waits for a role to open: ask a person you know for a referral within days, whatever the date.
 // Its note cites the best-matched story.
 export function onOpen(ctx) {
-  const { role, team } = ctx.target;
+  const role = roleText(ctx.target.role);
+  const team = teamText(ctx.target.team), draftTeam = teamDraft(ctx.target.team).replace("the", "The");
   const story = ctx.stories?.[0] ?? null;
   return {
-    action: `When a role that fits you opens on the ${team} team, ask the person you know best at ${ctx.company} for a referral within three days. Then apply.`,
+    action: `When a role that fits you opens on ${team}, ask the person you know best at ${ctx.company} for a referral within three days. Then apply.`,
     why: "Roles like this fill in about 75 days, and referred people reach interviews far more often than cold applicants.",
     draft_message: story
-      ? `The ${team} team just posted <role title>. It matches work I did. ${storySentence(story)} Would you be open to referring me, or telling me who the ${role} is?`
-      : `The ${team} team just posted <role title>. It matches <one specific piece of your work>. Would you be open to referring me, or telling me who the ${role} is?`,
+      ? `${draftTeam} just posted <role title>. It matches work I did. ${storySentence(story)} Would you be open to referring me, or telling me who the ${role} is?`
+      : `${draftTeam} just posted <role title>. It matches <one specific piece of your work>. Would you be open to referring me, or telling me who the ${role} is?`,
     ...(story ? { story: story.title } : {}),
   };
 }
@@ -274,7 +282,7 @@ export function longPlan({ mission, company, profile = null, search = null, role
     ...(stories.length ? { stories } : {}),
     ...(narrative ? { narrative } : {}),
     ...(artifact ? { artifact } : {}),
-    touchpoints: touchpoints(months, start, { company: company.name, target, project: base.draft.project.title, stories, artifact }),
+    touchpoints: touchpoints(months, start, { company: company.name, target, stories, artifact }),
     on_open: onOpen({ company: company.name, target, stories }),
   };
   return checkPlan(plan, sourceText({ profile, mission, company, roles, target }));

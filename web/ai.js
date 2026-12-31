@@ -99,7 +99,7 @@ export function longPrompt(l) {
     "",
     "LONG PLAN",
     `Search length: ${[1, 3, 6, 12].includes(l.search_months) ? l.search_months : 3} months`,
-    t.role ? `Target role: ${clip(t.role, 100)}, team: ${clip(t.team, 100)}. ${clip(t.why, 300)}` : "",
+    t.role ? `Target role: ${clip(t.role, 100)}, team: ${clip(t.team, 100) || "not known"}. ${clip(t.why, 300)}` : "",
     `Their skills: ${list(l.profile?.skills, 30, 60).join(", ") || "(none given)"}`,
     `Their strengths: ${list(l.profile?.strengths, 5, 200).join("; ") || "(none given)"}`,
     `Titles they want: ${list(l.profile?.titles, 10, 80).join(", ") || "(none given)"}`,

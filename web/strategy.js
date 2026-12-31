@@ -148,8 +148,11 @@ const WEAK = new Set(["none", "concern", "against"]);
 // Offline plan from the evidence alone. No AI, no network.
 export function templatePlan({ mission, company, skills = "", today = new Date() }) {
   const match = matchCompany(company, mission, today);
-  // Own words are a sentence: drop its end mark, because the plan puts the work inside other sentences.
-  const work = (mission.roles?.[0]?.title || mission.own_words?.work || "the work you want").trim().replace(/[.!?]+$/, "");
+  // A role title fits inside a sentence. The person's own words are a sentence of their own, so the plan quotes them once.
+  const role = mission.roles?.[0]?.title?.trim().replace(/[.!?]+$/, "");
+  const own = mission.own_words?.work?.trim().replace(/[.!?]+$/, "");
+  const work = role || own || "the work you want";
+  const shows = role ? `that applies ${role} to` : own ? `that shows the work you described ("${own}") on` : "that shows the work you want to do, on";
   const important = match.rows.filter((r) => r.weight >= 2);
   const toCheck = important.filter((r) => WEAK.has(r.fit) || r.signal?.status !== "verified" || r.signal?.stale_since).slice(0, 4);
   const careers = company.website ? `${company.website.replace(/\/$/, "")}` : `${company.name}'s website`;
@@ -157,7 +160,7 @@ export function templatePlan({ mission, company, skills = "", today = new Date()
     ? toCheck.map((r) => `${r.label}: ${r.fit === "none" ? "Nobody has checked this. What is the real answer?" : `the registry says "${r.reason}". Is that still true, and how does it affect your team?`}`)
     : ["Which decisions does the board make that affect your team's work?", "When did the company last cut costs, and how did it decide?"];
   const draft = {
-    summary: `${company.name} scores ${match.score > 0 ? "+" : ""}${match.score} against your mission, with evidence for ${match.evidence} of 12 signals. ` +
+    summary: `${company.name} scores ${match.score > 0 ? "+" : ""}${match.score} against your mission, with evidence for ${match.evidence} of ${match.rows.length} signals. ` +
       (toCheck.length ? `Check ${toCheck.map((r) => r.label.toLowerCase()).join(", ")} before you commit.` : "The signals that matter most to you have verified evidence."),
     skill_gaps: [
       { skill: "Fit with the open roles", why: `${company.name}'s job posts name the skills it hires for.`, how: `Read three current posts on ${careers}, list each skill you lack, and pick the one that shows up most.` },
@@ -165,8 +168,8 @@ export function templatePlan({ mission, company, skills = "", today = new Date()
     ],
     project: {
       title: `Proof of work: ${work}`.slice(0, 80),
-      what: `Build something small and public that applies ${work} to a problem ${company.name}'s customers have. Keep it to two or three weeks, so it never delays an ask.`,
-      serves_you: `It is practice at ${work}, the work your mission names.`,
+      what: `Build something small and public ${shows} a problem ${company.name}'s customers have. Keep it to two or three weeks, so it never delays an ask.`,
+      serves_you: role ? `It is practice at ${role}, the work your mission names.` : "It is practice at the work your mission names.",
       serves_them: `It shows ${company.name} you understand its customers before you ask for anything.`,
       steps: [
         "Pick one customer problem from the company's own reports or reviews.",
@@ -178,7 +181,7 @@ export function templatePlan({ mission, company, skills = "", today = new Date()
     },
     outreach: [
       { who: `People you already know at ${company.name}`, why: "A warm introduction is the fastest path in, and referred people reach interviews far more often.", how: "Run the connections search in the research list, and ask the closest one for a 20 minute talk." },
-      { who: `People who do ${work} at ${company.name}`, why: "They know what the job is like and which skills matter.", how: "Find them on LinkedIn or the company blog, and ask one specific question about their work." },
+      { who: role ? `People who do ${role} at ${company.name}` : `People at ${company.name} who do the work you want`, why: "They know what the job is like and which skills matter.", how: "Find them on LinkedIn or the company blog, and ask one specific question about their work." },
       { who: "Former employees", why: "They can speak freely about how the company treats staff in hard years.", how: "Search LinkedIn for past titles at the company and ask for 15 minutes." },
       { who: "The hiring manager for the role you want", why: "They decide, and a project that fits their customers stands out.", how: "Send the case study with two sentences on why you built it." },
     ],

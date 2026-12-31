@@ -163,3 +163,22 @@ test("the AI request sends skills, strengths, titles and roles, never the resume
   const bad = { beta: { messages: { create: async () => ({ stop_reason: "end_turn", content: [{ type: "text", text: JSON.stringify({ draft: plan.draft }) }] }) } } };
   assert.equal((await strategy(bad, body)).status, 502);
 });
+
+test("a plan with no known team and the person's own words reads as whole sentences", () => {
+  const own = buildMission({ own: { work: "Build data tools that clinic staff trust." }, answers: { hard_year: ["keep_everyone"] }, today: TODAY });
+  for (const months of [1, 3, 6, 12]) {
+    const plan = longPlan({ mission: own, company: duolingo, search: { months }, today: TODAY });
+    assert.ok(validPlan(plan), JSON.stringify(validPlan.errors));
+    assert.equal(plan.search_months, months);
+    assert.equal(plan.target.team, "");
+    const text = fullMarkdown(plan);
+    assert.doesNotMatch(text, /the the |the team you want team|the {2}team|undefined|applies Build|practice at Build|who do Build|building Proof of work|Given Proof of work/i);
+    assert.doesNotMatch(text, /the Hiring manager/);
+    assert.match(text, /the work you described \("Build data tools that clinic staff trust"\) on a problem/);
+    assert.match(text, /evidence for \d+ of 14 signals/);
+    for (const t of plan.touchpoints) if (t.draft_message) assert.doesNotMatch(t.draft_message, /the team you want to join/, "a message to a person holds a placeholder, not a note to self");
+  }
+  const labels = researchList(duolingo, { role: "Hiring manager", team: "" }).map((r) => r.label);
+  assert.ok(labels.includes("Duolingo's own posts about its work"));
+  assert.ok(labels.includes("Talks by Duolingo staff"));
+});
