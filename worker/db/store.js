@@ -84,6 +84,11 @@ export async function getCompany(db, id, { includeHidden = false } = {}) {
   const sigs = (await db.prepare("SELECT * FROM signals WHERE company_id = ? ORDER BY ord").bind(id).all()).results;
   // Record rows only: rows added outside a record write (submissions, enrichment of a reviewed signal) are not in it.
   const ev = (await db.prepare("SELECT * FROM evidence WHERE company_id = ? AND substr(id, 1, ?) = ? ORDER BY signal, ord").bind(id, id.length + 1, `${id}:`).all()).results;
+  return assemble(c, sigs, ev);
+}
+
+// Pure: one company's rows joined into its record. sigs in ord order, ev in signal and ord order.
+function assemble(c, sigs, ev) {
   const signals = {};
   for (const s of sigs) {
     const sources = ev.filter((e) => e.signal === s.signal).map((e) => ordered({ ...e, derived_from: pj(e.derived_from) }, SOURCE));
@@ -132,12 +137,40 @@ export async function listCompanies(db, { depth, review, signal, tag } = {}) {
   return list;
 }
 
+// A Worker request on the free plan sends at most 50 queries, so a read of many records never sends queries
+// per company. IDS_PER_QUERY keeps each IN list under D1's limit of 100 bound values.
+const IDS_PER_QUERY = 90;
+
+// Records for many companies in three queries per 90 ids, sorted by id. Leaves out hidden and unknown ids.
+// With no ids, every company that is not hidden, in three queries.
+export async function getCompanies(db, ids) {
+  if (ids && ids.length > IDS_PER_QUERY) {
+    const out = [];
+    for (let i = 0; i < ids.length; i += IDS_PER_QUERY) out.push(...await getCompanies(db, ids.slice(i, i + IDS_PER_QUERY)));
+    return out.sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+  }
+  if (ids && !ids.length) return [];
+  const inList = ids ? `IN (${ids.map(() => "?").join(", ")})` : "";
+  const params = ids ?? [];
+  const rows = async (sql) => (await db.prepare(sql).bind(...params).all()).results;
+  const cs = await rows(`SELECT * FROM companies WHERE ${ids ? `id ${inList} AND ` : ""}review != 'hidden' ORDER BY id`);
+  const sigs = await rows(`SELECT * FROM signals${ids ? ` WHERE company_id ${inList}` : ""} ORDER BY company_id, ord`);
+  // Record rows only, as in getCompany.
+  const ev = await rows(`SELECT * FROM evidence WHERE ${ids ? `company_id ${inList} AND ` : ""}substr(id, 1, length(company_id) + 1) = company_id || ':'
+    ORDER BY company_id, signal, ord`);
+  const group = (list) => {
+    const m = new Map();
+    for (const r of list) (m.get(r.company_id) ?? m.set(r.company_id, []).get(r.company_id)).push(r);
+    return m;
+  };
+  const sigsBy = group(sigs);
+  const evBy = group(ev);
+  return cs.map((c) => assemble(c, sigsBy.get(c.id) ?? [], evBy.get(c.id) ?? []));
+}
+
 // Every company record that is not hidden, sorted by id. The nightly dump publishes this.
 export async function dumpAll(db) {
-  const ids = (await db.prepare("SELECT id FROM companies WHERE review != 'hidden' ORDER BY id").all()).results.map((r) => r.id);
-  const companies = [];
-  for (const id of ids) companies.push(await getCompany(db, id));
-  return companies;
+  return getCompanies(db);
 }
 
 // Set or clear one signal's stale date. Used by the weekly fetchers.
