@@ -81,6 +81,18 @@ test("WARN: a one-word name match is claimed, with a question for a reviewer", (
   valid({ layoffs: s });
 });
 
+test("WARN: a notice with a layoff date in the future waits until that date", () => {
+  const src = { url: "https://github.com/biglocalnews/x.csv", title: "WARN", publisher: "Big Local News, Stanford University" };
+  const rows = blnRows([
+    ["postal_code", "company", "location", "notice_date", "effective_date", "jobs", "is_closure", "is_amendment"],
+    ["NJ", "Acme Health", "Plainsboro", "", TODAY, "108", "", "False"],
+    ["NJ", "Acme Health", "Plainsboro", "", "2027-02-17", "215", "", "False"],
+  ], src);
+  assert.deepEqual(warnSignal(base, rows, TODAY, ["BLN"]).events.map((e) => e.count), [108]);
+  assert.equal(warnSignal(base, rows.slice(1), TODAY, ["BLN"]), null, "only a future notice: no signal");
+  assert.equal(warnSignal(base, rows, "2027-02-17", ["BLN"]).events.length, 2, "added on the date");
+});
+
 test("WARN notices join a layoff history the record has, once", () => {
   const src = { url: "https://twc/x.xlsx", title: "WARN", publisher: "Texas Workforce Commission" };
   const rows = txRows([["NOTICE_DATE", "JOB_SITE_NAME", "TOTAL_LAYOFF_NUMBER", "LayOff_Date", "CITY_NAME"],
