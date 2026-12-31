@@ -5,6 +5,7 @@
 import { AUTOMATION, FOUNDER_TAGS, ROLES } from "../web/evidence.js";
 import { MODEL, ENRICH_SYSTEM, CANDIDATE_SCHEMA, enrichPrompt, ENRICH_STEP } from "../web/ai.js";
 import { usageOf } from "../web/costs.js";
+import { robotsRules, robotsAllow } from "./robots.js";
 
 // The prompt, the schema and the reply check live in web/ai.js, which the browser also uses with the person's own key.
 export { MODEL, CANDIDATE_SCHEMA };
@@ -32,31 +33,6 @@ export function pageText(html) {
 // For the quote check: one space for any whitespace, straight quotes, lower case.
 export const normalize = (t) => String(t).replace(/[‘’]/g, "'").replace(/[“”]/g, "\"").replace(/\s+/g, " ").trim().toLowerCase();
 
-// The Disallow rules for "User-agent: *" in a robots.txt file.
-export function disallowed(robots) {
-  const rules = [];
-  let applies = false;
-  let inGroup = false;
-  for (const raw of String(robots).split(/\r?\n/)) {
-    const line = raw.replace(/#.*/, "").trim();
-    const m = /^([a-z-]+)\s*:\s*(.*)$/i.exec(line);
-    if (!m) continue;
-    const field = m[1].toLowerCase();
-    const value = m[2].trim();
-    if (field === "user-agent") {
-      if (!inGroup) applies = false;
-      inGroup = true;
-      if (value === "*" || /lodelock/i.test(value)) applies = true;
-    } else {
-      inGroup = false;
-      if (field === "disallow" && applies && value) rules.push(value);
-    }
-  }
-  return rules;
-}
-
-const blocked = (path, rules) => rules.some((r) => path.startsWith(r.replace(/\*.*$/, "")));
-
 // Fetch the company's own pages. Returns [{ url, title, text }]. Same host only, robots.txt respected.
 export async function fetchPages(website, fetchFn, { paths = PATHS } = {}) {
   const base = new URL(website);
@@ -65,12 +41,12 @@ export async function fetchPages(website, fetchFn, { paths = PATHS } = {}) {
   let rules = [];
   try {
     const r = await get(new URL("/robots.txt", base).href);
-    if (r.ok) rules = disallowed(await r.text());
+    if (r.ok) rules = robotsRules(await r.text());
   } catch { /* no robots.txt: no rules */ }
   const pages = [];
   let total = 0;
   for (const p of paths) {
-    if (blocked(p, rules) || total >= TOTAL_CHARS) continue;
+    if (!robotsAllow(p, rules) || total >= TOTAL_CHARS) continue;
     const url = new URL(p, base).href;
     try {
       const res = await get(url);

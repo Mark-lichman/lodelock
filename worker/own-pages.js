@@ -1,6 +1,7 @@
 // The benefit corporation check from a company's own pages: a free word match, no AI call.
 // scripts/free-checks.mjs runs it for the whole registry. The Worker runs it at once for a requested company.
-import { pageText, normalize, disallowed, PATHS } from "./enrich.js";
+import { pageText, normalize, PATHS } from "./enrich.js";
+import { robotsRules, robotsAllow } from "./robots.js";
 
 export const PBC_PATHS = [...PATHS, "/about-us", "/company", "/legal", "/terms"];
 const PBC = /\b(public benefit corporation|benefit corporation|PBC)\b/;
@@ -32,10 +33,10 @@ export async function readOwnPages(website, fetchFn, { paths = PBC_PATHS, userAg
   if (base.protocol !== "https:") return [];
   const get = (u) => fetchFn(u, { headers: { "User-Agent": userAgent, Accept: "text/html" }, redirect: "follow" });
   let rules = [];
-  try { const r = await get(new URL("/robots.txt", base).href); if (r.ok) rules = disallowed(await r.text()); } catch {}
+  try { const r = await get(new URL("/robots.txt", base).href); if (r.ok) rules = robotsRules(await r.text()); } catch {}
   const pages = [];
   for (const p of paths) {
-    if (rules.some((r) => p.startsWith(r.replace(/\*.*$/, "")))) continue;
+    if (!robotsAllow(p, rules)) continue;
     try {
       const res = await get(new URL(p, base).href);
       if (!res.ok || !/text\/html/.test(res.headers.get("Content-Type") || "")) continue;
