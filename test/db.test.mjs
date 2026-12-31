@@ -6,7 +6,7 @@ import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 import { parse } from "yaml";
 import { makeD1 } from "./helpers/d1.mjs";
-import { putCompany, getCompany, dumpAll, depthOf, setStale, listCompanies } from "../worker/db/store.js";
+import { putCompany, getCompany, getCompanies, dumpAll, depthOf, setStale, listCompanies } from "../worker/db/store.js";
 import { handleApi } from "../worker/api.js";
 import { buildRegistry, loadDocs } from "../scripts/build-registry.mjs";
 import { buildValidator } from "../scripts/build-validator.mjs";
@@ -47,6 +47,38 @@ test("a fresh database rebuilds from the dump", async () => {
   const fresh = makeD1();
   fresh.raw.exec(seedSql(docsFromDump(JSON.stringify(dump)), { at: AT }));
   assert.deepStrictEqual(await dumpAll(fresh), dump.companies);
+});
+
+test("the dump and a read of many records send a few queries, not queries per company", async () => {
+  const db = await loaded();
+  let queries = 0;
+  const counted = { ...db, prepare: (sql) => { queries++; return db.prepare(sql); } };
+  const ids = docs.map((d) => d.id);
+  const expected = await Promise.all([...ids].sort().map((id) => getCompany(db, id)));
+  assert.deepStrictEqual(await dumpAll(counted), expected);
+  assert.equal(queries, 3);
+  queries = 0;
+  const some = [ids[2], ids[0], "no-such-company"];
+  assert.deepStrictEqual(await getCompanies(counted, some), expected.filter((c) => some.includes(c.id)));
+  assert.equal(queries, 3);
+  queries = 0;
+  // 200 ids: three groups of at most 90, so nine queries. Unknown ids are left out.
+  const many = [...ids, ...Array.from({ length: 200 - ids.length }, (_, i) => `missing-${i}`)];
+  assert.deepStrictEqual(await getCompanies(counted, many), expected);
+  assert.equal(queries, 9);
+  assert.deepStrictEqual(await getCompanies(counted, []), []);
+});
+
+test("the dump leaves out hidden companies and rows added outside a record write", async () => {
+  const db = await loaded();
+  const [first, second] = docs;
+  db.raw.prepare("UPDATE companies SET review = 'hidden' WHERE id = ?").run(first.id);
+  const key = Object.keys(second.signals)[0];
+  db.raw.prepare(`INSERT INTO evidence (id, company_id, signal, ord, kind, url, title, publisher, accessed, added_by, status)
+    VALUES ('submission-1', ?, ?, 0, 'secondary', 'https://example.com', 'x', 'x', '2026-12-30', 'tester', 'claimed')`).run(second.id, key);
+  const dump = await dumpAll(db);
+  assert.equal(dump.some((c) => c.id === first.id), false);
+  assert.deepStrictEqual(dump.find((c) => c.id === second.id), second);
 });
 
 test("depth: filings make a company full, company words only make it partial", async () => {

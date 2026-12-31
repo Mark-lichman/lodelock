@@ -7,7 +7,7 @@
 import { roleFit, searchFactor } from "../web/fit.js";
 import { matchCompany } from "../web/match.js";
 import { DEPTH_LABELS } from "../web/evidence.js";
-import { getCompany } from "./db/store.js";
+import { getCompanies } from "./db/store.js";
 
 export const DAILY_MAX = 15;
 export const PER_COMPANY = 3;
@@ -95,9 +95,8 @@ export async function runDaily(env, { fetchFn, now = new Date() }) {
   if (!accounts.length) return out;
   const roles = (await db.prepare("SELECT * FROM roles WHERE closed_at IS NULL AND first_seen >= ? ORDER BY first_seen DESC, id LIMIT 5000")
     .bind(daysBefore(today, NEW_DAYS)).all()).results.map((r) => ({ ...r, remote: r.remote === null ? null : r.remote === 1 }));
-  // Only the companies with a new role. getCompany leaves out hidden ones.
-  const companies = [];
-  for (const id of new Set(roles.map((r) => r.company_id))) { const c = await getCompany(db, id); if (c) companies.push(c); }
+  // Only the companies with a new role, in a few queries. getCompanies leaves out hidden ones.
+  const companies = await getCompanies(db, [...new Set(roles.map((r) => r.company_id))]);
   const origin = env.SITE_ORIGIN.replace(/\/+$/, "");
   const links = {
     company: (id) => `${origin}${env.COMPANY_PAGE || "/lodelock/company.html"}?id=${encodeURIComponent(id)}`,
