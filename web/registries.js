@@ -15,7 +15,9 @@ export const BLOCKED_REGISTRIES = [
   { state: "Delaware", name: "Delaware Division of Corporations, entity search", url: "https://icis.corp.delaware.gov/ecorp/entitysearch/namesearch.aspx" },
 ];
 
-export const REPO = "https://github.com/Mark-lichman/lodelock";
+import { REPO } from "./upstream.js";
+
+export { REPO };
 
 // A link to the correction form, filled in for a company's headquarters.
 export function countryCorrectionUrl(company) {

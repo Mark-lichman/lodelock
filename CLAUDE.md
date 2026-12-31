@@ -4,6 +4,8 @@ A public registry of companies whose governance protects their mission, plus a w
 
 @CONTRIBUTING.md
 
+Before you add registry data, read [AGENTS.md](AGENTS.md). Every copy sends data to the one shared registry with `npm run contribute`.
+
 ## Checks
 
 Run all four before you commit. CI (`.github/workflows/validate.yml`) runs the same four.

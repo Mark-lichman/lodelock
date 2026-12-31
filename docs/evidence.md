@@ -63,7 +63,7 @@ LODELOCK_API=https://jointlc.org/api/lodelock/v1/ node scripts/check-websites.mj
 
 ## 3. Anyone adds a link
 
-`POST /v1/evidence` takes a link and the exact words from anyone, such as a founder essay or a public post. It waits as a `sub:` row, unreviewed, and counts toward no score. A link on the company's own site counts as the company's words. Any other site counts as press. At most 20 submissions wait per company.
+`POST /v1/evidence` takes a link and the exact words from anyone, such as a founder essay or a public post. It waits as a `sub:` row, unreviewed, and counts toward no score. A link on the company's own site counts as the company's words. Any other site counts as press. At most 20 submissions wait per company. From any copy of Lodelock, `npm run contribute` sends a submission to the shared registry. See [AGENTS.md](../AGENTS.md).
 
 ## 4. How much each piece counts
 

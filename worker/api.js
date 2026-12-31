@@ -14,6 +14,7 @@ import { accountOf } from "./pass.js";
 import { addWatch, notifyScored } from "./watch.js";
 import { checkBoards, getPosting } from "./roles.js";
 import { SIGNALS } from "../web/mission.js";
+import { VIA } from "../web/upstream.js";
 
 export const API_PREFIX = "/api/lodelock/v1/";
 const MAX_BODY = 256_000;
@@ -215,8 +216,9 @@ export async function handleApi(req, env, deps = {}) {
     if (env.SUBMIT_LIMIT && !(await env.SUBMIT_LIMIT.limit({ key: ip })).success) return read({ error: "Too many submissions. Wait a minute." }, 429);
     const b = await body(req);
     if (b.error) return b.error;
-    const { company: id, signal, url: link, quote, note } = b.data ?? {};
+    const { company: id, signal, url: link, quote, note, via = "web" } = b.data ?? {};
     if (!SIGNALS.includes(signal)) return read({ error: "Pick a signal from the list." }, 400);
+    if (!VIA.includes(via)) return read({ error: `Set via to one of: ${VIA.join(", ")}.` }, 400);
     if (typeof link !== "string" || !/^https:\/\/[^\s]{4,2000}$/.test(link) || !hostOf(link)) return read({ error: "Give an https link." }, 400);
     if (typeof quote !== "string" || quote.trim().length < 10 || quote.length > 1000) return read({ error: "Give the exact words, 10 to 1000 characters." }, 400);
     const company = typeof id === "string" ? await getCompany(db, id) : null;
@@ -226,7 +228,7 @@ export async function handleApi(req, env, deps = {}) {
     const own = company.website && (hostOf(link) === hostOf(company.website) || hostOf(link).endsWith(`.${hostOf(company.website)}`));
     const { ids } = await addCandidates(db, id, [{
       signal, kind: own ? "company" : "secondary", url: link, title: "Submitted link", publisher: hostOf(link), quote: quote.trim(),
-    }], { writer: "submission", prefix: "sub", reason: reasonOf(note) });
+    }], { writer: `submission:${via}`, prefix: "sub", reason: reasonOf(note) });
     return read({ ok: true, id: ids[0], review: "unreviewed" }, 201);
   }
 

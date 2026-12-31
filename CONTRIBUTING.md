@@ -14,6 +14,16 @@ Thank you for helping. The registry is only as good as its sources, so most help
 
 Issues labeled `good first issue` are small and have a clear source to read.
 
+## One registry
+
+Lodelock has one company registry, and every copy adds to it. If you fork or clone this repository, send registry data back to the shared registry, not to a copy of your own. Split copies drift apart, and each one loses the review trail. A fork that hosts its own site still sends its registry data upstream.
+
+- `npm run contribute` sends a quote, a new company or a correction to the shared registry from any copy. It needs no key. Run it with no words to see the commands.
+- The shared addresses live in `web/upstream.js`.
+- If you use an AI agent, it reads [AGENTS.md](AGENTS.md) for the same rules.
+
+Every public submission waits for a maintainer review. No submission changes a score before that review.
+
 ## Set up
 
 You need Node 20 or later.

@@ -151,10 +151,12 @@ test("POST /evidence stores a submission outside the record, as unreviewed", asy
   const [row] = await listCandidates(db, "small-co");
   assert.equal(row.kind, "company", "a link on the company's own site counts as its own words");
   assert.equal(row.status, "extracted");
-  assert.equal(row.added_by, "submission");
+  assert.equal(row.added_by, "submission:web", "a submission with no via counts as the web form");
   assert.match(row.id, /^sub:small-co:/);
-  await call(envFor(db), "evidence", post({ company: "small-co", signal: "layoffs", url: "https://news.example/story", quote: "Small Co cut two jobs in March." }));
-  assert.equal((await listCandidates(db, "small-co")).find((r) => r.signal === "layoffs").kind, "secondary");
+  await call(envFor(db), "evidence", post({ company: "small-co", signal: "layoffs", url: "https://news.example/story", quote: "Small Co cut two jobs in March.", via: "agent" }));
+  const layoff = (await listCandidates(db, "small-co")).find((r) => r.signal === "layoffs");
+  assert.equal(layoff.kind, "secondary");
+  assert.equal(layoff.added_by, "submission:agent", "the writer records where the submission came from");
   assert.deepEqual((await getCompany(db, "small-co")).signals, {}, "the record does not change");
   const got = await (await call(envFor(db), "companies/small-co")).json();
   assert.equal(got.candidates.length, 2);
@@ -169,6 +171,7 @@ test("POST /evidence refuses bad input", async () => {
   assert.equal((await call(envFor(db), "evidence", post({ ...good, url: "javascript:alert(1)" }))).status, 400);
   assert.equal((await call(envFor(db), "evidence", post({ ...good, quote: "short" }))).status, 400);
   assert.equal((await call(envFor(db), "evidence", post({ ...good, company: "nobody" }))).status, 404);
+  assert.equal((await call(envFor(db), "evidence", post({ ...good, via: "maintainer" }))).status, 400, "via grants nothing and takes only the listed values");
   const limited = { ...envFor(db), SUBMIT_LIMIT: { limit: async () => ({ success: false }) } };
   assert.equal((await call(limited, "evidence", post(good))).status, 429);
 });
