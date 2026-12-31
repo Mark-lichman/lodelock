@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.6.0 (the live registry release)
+
+- **Live registry on the match page:** the match page, the company page and the plan read every company from the database, not the file packed with the release. A new route, `GET /v1/registry`, returns the list without quotes, and the Worker keeps it for an hour. If the API does not answer, the pages read `web/registry.json`.
+- **Company search:** "Find a company" on the match page searches the whole list by name or website. The page shows 25 companies at a time and loads a company's evidence when a person opens it.
+- **Dealbreaker change:** "Publishes too little to check" counts only signals that someone looked for and did not find. Before, it also ruled out companies checked only in part. A tool that copies this score, such as verified-job-scout, needs the same change.
+- **Plan wording:** a plan with no known team reads as whole sentences, quotes the person's own words once, and counts evidence out of all 14 signals. An old template plan with the broken text is made again when it opens, unless the person has started it.
+- **Privacy text:** the start page and the profile page say when answers leave the browser. They no longer say that nothing is ever sent.
+- **robots.txt:** the Worker and the free checks read wildcard rules (`*` and `$`) correctly.
+- **Nightly copy:** a layoff date in the future no longer stops the nightly job, and its tests work with a large registry.
+- **Data sources:** docs/data-sources.md shows where every fact comes from, with diagrams.
+
 ## 0.5.0 (the one registry release)
 
 - **One shared registry:** every copy of Lodelock, a fork, a clone or an agent, sends registry data to the shared registry. `web/upstream.js` holds the shared repo and API addresses.
