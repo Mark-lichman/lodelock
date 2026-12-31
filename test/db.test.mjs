@@ -62,10 +62,10 @@ test("the dump and a read of many records send a few queries, not queries per co
   assert.deepStrictEqual(await getCompanies(counted, some), expected.filter((c) => some.includes(c.id)));
   assert.equal(queries, 3);
   queries = 0;
-  // 200 ids: three groups of at most 90, so nine queries. Unknown ids are left out.
-  const many = [...ids, ...Array.from({ length: 200 - ids.length }, (_, i) => `missing-${i}`)];
+  // At least 200 ids, in groups of at most 90 with three queries each. Unknown ids are left out.
+  const many = [...ids, ...Array.from({ length: Math.max(0, 200 - ids.length) }, (_, i) => `missing-${i}`)];
   assert.deepStrictEqual(await getCompanies(counted, many), expected);
-  assert.equal(queries, 9);
+  assert.equal(queries, 3 * Math.ceil(many.length / 90));
   assert.deepStrictEqual(await getCompanies(counted, []), []);
 });
 
@@ -93,12 +93,15 @@ test("the change log grows on every write and refuses edits", async () => {
   const db = await loaded();
   const count = async () => (await db.prepare("SELECT COUNT(*) AS n FROM changes").first()).n;
   assert.equal(await count(), docs.length);
-  const key = Object.keys(docs[0].signals).find((k) => !docs[0].signals[k].stale_since);
-  assert.deepEqual(await setStale(db, docs[0].id, key, "2026-12-25", { writer: "fetcher:weekly", at: AT }), { status: 200, changed: true });
-  assert.equal((await getCompany(db, docs[0].id)).signals[key].stale_since, "2026-12-25");
-  assert.deepEqual(await setStale(db, docs[0].id, key, "2026-12-25", { writer: "fetcher:weekly", at: AT }), { status: 200, changed: false });
-  await setStale(db, docs[0].id, key, null, { writer: "fetcher:weekly", at: AT });
-  assert.deepStrictEqual(await getCompany(db, docs[0].id), docs[0]);
+  // A company from a fresh intake has no signals yet, so take the first record with one.
+  const fresh = (d) => Object.keys(d.signals).find((k) => !d.signals[k].stale_since);
+  const doc = docs.find(fresh);
+  const key = fresh(doc);
+  assert.deepEqual(await setStale(db, doc.id, key, "2026-12-25", { writer: "fetcher:weekly", at: AT }), { status: 200, changed: true });
+  assert.equal((await getCompany(db, doc.id)).signals[key].stale_since, "2026-12-25");
+  assert.deepEqual(await setStale(db, doc.id, key, "2026-12-25", { writer: "fetcher:weekly", at: AT }), { status: 200, changed: false });
+  await setStale(db, doc.id, key, null, { writer: "fetcher:weekly", at: AT });
+  assert.deepStrictEqual(await getCompany(db, doc.id), doc);
   assert.equal(await count(), docs.length + 2);
   assert.throws(() => db.raw.exec("UPDATE changes SET writer = 'x'"), /append-only/);
   assert.throws(() => db.raw.exec("DELETE FROM changes"), /append-only/);
@@ -138,7 +141,7 @@ test("API reads: list with filters, one company, 404, dump, open CORS", async ()
   assert.equal(dump.format, "lodelock-dump/1");
   assert.equal(dump.companies.length, docs.length);
   assert.deepEqual((await (await call(env, "companies/patagonia/roles")).json()).roles, []);
-  assert.equal((await (await call(env, "changes")).json()).changes.length, docs.length);
+  assert.equal((await (await call(env, "changes")).json()).changes.length, Math.min(500, docs.length), "at most 500 changes a page");
   assert.equal((await call({}, "companies")).status, 503);
   assert.equal(await handleApi(new Request("https://lodelock.test/other"), env), null);
 });

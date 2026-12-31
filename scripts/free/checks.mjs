@@ -136,10 +136,12 @@ export function blnRows(rows, source, skip = []) {
 
 // A layoffs signal from the WARN rows that name this company exactly, or null.
 // Only a company with at least one notice gets a signal: no notice in two states is not proof of no layoffs.
+// A notice names a layoff date that is often weeks ahead. The registry holds no future date, so such a notice
+// waits until a run on or after that date.
 export function warnSignal(company, rows, today, searched) {
   const key = normName(company.name);
   if (key.length < 3) return null;
-  const hits = rows.filter((r) => r.key === key && r.date);
+  const hits = rows.filter((r) => r.key === key && r.date && r.date <= today);
   if (!hits.length) return null;
   // A one-word name such as "Trellis" often belongs to another company, so its match stays claimed until a reviewer checks it.
   const oneWord = !key.includes(" ");

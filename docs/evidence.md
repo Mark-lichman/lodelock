@@ -34,6 +34,7 @@ The hourly cron takes up to `ENRICH_PER_RUN` queued companies. For each one, it 
 - Notices older than 10 years are left out, because an old notice often names a different company that once used the name.
 - Big Local News leaves out amended notices, so each notice counts once.
 - A company with a layoff history already gets each new WARN notice added to it, so the company page lists every notice. The record keeps its own status, and its summary gains one sentence on the notices added. A notice with the same date and source is never added twice.
+- A notice with a layoff date in the future waits. The first run on or after that date adds it.
 - A layoff in the last 90 days also shows as a caution on the match page. See [fit.md](fit.md#likely-to-hire-soon).
 - The B Lab site allows search and reference use and bans AI training. The check stores a link and one sentence, and sends nothing to a model.
 - B Lab blocks automated reads. Save https://www.bcorporation.net/sitemap.xml in a browser, then pass `--bcorp-sitemap=<file>`.

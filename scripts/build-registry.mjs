@@ -22,8 +22,10 @@ const pickSource = (s) => ({
 });
 const pickPlace = (p) => ({ tags: p.tags ?? [], ...(p.helps ? { helps: p.helps } : {}), ...(p.replaces ? { replaces: p.replaces } : {}) });
 
+// Sorted by id, as the database sorts them. File names sort differently: "assured-health.yaml" is before "assured.yaml".
 export function loadDocs(dir = join(root, "registry")) {
-  return readdirSync(dir).filter((f) => f.endsWith(".yaml")).sort().map((f) => parse(readFileSync(join(dir, f), "utf8")));
+  return readdirSync(dir).filter((f) => f.endsWith(".yaml")).map((f) => parse(readFileSync(join(dir, f), "utf8")))
+    .sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
 }
 
 // The match page's registry.json, from company records (YAML files or the database dump).
