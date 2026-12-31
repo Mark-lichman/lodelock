@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.5 (the registry links release)
+
+- **Headquarters check:** a company with an unknown country (`XX`) shows "Headquarters not confirmed" on its page. The warning names the open registries the review checks read, and links the California and Delaware searches, which block automated reads.
+- **Correction link:** the warning links the correction form, filled in for the company. The form has a new "Headquarters country" choice, and docs/corrections.md explains the steps.
+
 ## 0.4.4 (the dump reads fix)
 
 - **Dump route:** the dump reads every record in three queries, not three per company. With over 500 companies, it passed the free plan limit of 50 queries per request and returned 500.
