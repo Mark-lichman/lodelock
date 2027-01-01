@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.1 (the cheaper reads release)
+
+- **Pace of new roles:** `GET /v1/growth` finds reposts in one pass over the roles. On the live database, rows read fell from 671,948 to 87,264, with the same counts.
+- **Role list pages:** `GET /v1/roles` takes `after`, a cursor from the answer before, so a page reads about as many rows as it returns. `offset` and `next` still work.
+- **Edge cache:** the Worker keeps the match page's list of open roles for three hours, and the growth signals and role counts for a day. A company page still reads its own job board live. No migration.
+
 ## 0.6.0 (the live registry release)
 
 - **Live registry on the match page:** the match page, the company page and the plan read every company from the database, not the file packed with the release. A new route, `GET /v1/registry`, returns the list without quotes, and the Worker keeps it for an hour. If the API does not answer, the pages read `web/registry.json`.
