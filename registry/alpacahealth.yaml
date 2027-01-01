@@ -1,0 +1,30 @@
+id: alpacahealth
+name: Alpacahealth
+country: XX
+website: https://www.alpacahealth.io
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The mission page says the company helps clinicians run independent ABA practices and works
+      toward a future where families and clinicians, not corporations, control care. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.alpacahealth.io/mission
+        title: "Alpaca Health&#x27;s Mission: Powering ABA Clinics with Tech"
+        publisher: Alpacahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Alpaca Health helps BCBAs run independent practices on their own terms and connects families
+          with local providers for timely, high-quality ABA therapy.
+      - url: https://www.alpacahealth.io/mission
+        title: "Alpaca Health&#x27;s Mission: Powering ABA Clinics with Tech"
+        publisher: Alpacahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re Building a Future Where Families and Clinicians Are in Control.

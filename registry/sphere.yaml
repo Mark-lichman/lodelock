@@ -1,0 +1,21 @@
+id: sphere
+name: Sphere
+country: US
+website: https://getsphere.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that it exists to remove compliance as a barrier to global commerce.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.getsphere.com/about-us
+        title: About Sphere | Making Tax Law Machine-Readable | Sphere
+        publisher: Sphere
+        accessed: 2026-12-31
+        kind: company
+        quote: "Sphere exists to dissolve the last barrier between a company and global commerce:
+          compliance."

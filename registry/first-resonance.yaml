@@ -1,0 +1,21 @@
+id: first-resonance
+name: First Resonance
+country: US
+website: https://www.firstresonance.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to support the builders of new hardware. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.firstresonance.io/about
+        title: About First Resonance - Software to Power 21st Century Hardware Production
+        publisher: First Resonance
+        accessed: 2026-12-31
+        kind: company
+        quote: FIRST RESONANCE IS ON A MISSION TO SUPERCHARGE THE VISIONARY BUILDERS OF THE HARDWARE THAT IS
+          SHAPING OUR FUTURE.

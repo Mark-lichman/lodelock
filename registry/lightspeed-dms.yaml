@@ -1,0 +1,37 @@
+id: lightspeed-dms
+name: Lightspeed DMS
+country: US
+website: https://www.lightspeeddms.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: backed by Brookfield
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company has been independent since 2023, backed by Brookfield.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.lightspeeddms.com/about/
+        title: About Us | Lightspeed Dealership Management Systems
+        publisher: Lightspeed DMS
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2023, Lightspeed entered a new era as an independent company under LightspeedDMS LLC,
+          backed by Brookfield.
+  market_pressure:
+    value: investor backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company names an outside investor behind it. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.lightspeeddms.com/about/
+        title: About Us | Lightspeed Dealership Management Systems
+        publisher: Lightspeed DMS
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2023, Lightspeed entered a new era as an independent company under LightspeedDMS LLC,
+          backed by Brookfield.

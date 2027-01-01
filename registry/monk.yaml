@@ -1,0 +1,35 @@
+id: monk
+name: Monk
+country: US
+website: https://monk.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - sells_headcount_cuts
+    status: verified
+    summary: The home page says the product lets customers grow without scaling headcount. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://monk.com/
+        title: Accounts Receivable Automation | Get Paid Fast
+        publisher: Monk
+        accessed: 2026-12-31
+        kind: company
+        quote: Monk gets you paid fast and reduces strain on your team so you can focus on growing your
+          business without scaling headcount.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - growth_culture
+    status: verified
+    summary: The careers page says one of its goals is to help employees start their own companies.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://monk.com/careers/
+        title: Careers | Monk
+        publisher: Monk
+        accessed: 2026-12-31
+        kind: company
+        quote: One of our personal goals is to help you start a company.

@@ -1,0 +1,37 @@
+id: centivo
+name: Centivo
+country: US
+website: https://centivo.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+      - growth_culture
+      - people_commitment
+    status: verified
+    summary: The home page says healthcare in America is not working and it is time for a change. The
+      careers page describes a culture that encourages growth and says team members can earn bonuses
+      and equity. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://centivo.com/
+        title: Self-Funded Health Plans for Employers | Centivo
+        publisher: Centivo
+        accessed: 2026-12-31
+        kind: company
+        quote: Healthcare in America isn’t working. It’s time for a change.
+      - url: https://centivo.com/working-at-centivo/
+        title: Careers at Centivo | Join Our Team
+        publisher: Centivo
+        accessed: 2026-12-31
+        kind: company
+        quote: At Centivo, you’ll find a platform to build on the skills you have now and a culture that
+          encourages growth through new experiences.
+      - url: https://centivo.com/working-at-centivo/
+        title: Careers at Centivo | Join Our Team
+        publisher: Centivo
+        accessed: 2026-12-31
+        kind: company
+        quote: Team Members also have the opportunity to earn bonuses and equity, so they can share in our
+          company’s success.

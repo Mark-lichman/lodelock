@@ -1,0 +1,52 @@
+id: fehr-and-peers
+name: Fehr & Peers
+country: US
+website: https://fehrandpeers.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The company says it is employee-owned. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.fehrandpeers.com/careers/
+        title: Careers - Fehr & Peers
+        publisher: Fehr & Peers
+        accessed: 2027-01-01
+        kind: company
+        quote: As an employee-owned company, we take a long-term view of our work, our people, and shared
+          success.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is employee-owned. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.fehrandpeers.com/careers/
+        title: Careers - Fehr & Peers
+        publisher: Fehr & Peers
+        accessed: 2027-01-01
+        kind: company
+        quote: As an employee-owned company, we take a long-term view of our work, our people, and shared
+          success.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that its mission is to empower employees to develop transportation
+      solutions that improve communities. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.fehrandpeers.com/about/
+        title: About - Fehr & Peers
+        publisher: Fehr & Peers
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to empower every employee to develop effective and innovative transportation
+          solutions that improve communities.

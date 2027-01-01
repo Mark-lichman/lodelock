@@ -1,0 +1,36 @@
+id: octus
+name: Octus
+country: US
+website: https://octus.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists the founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://octus.com/company/about-us/
+        title: "About us: the leading voice in credit intelligence, data and workflow | Octus"
+        publisher: Octus
+        accessed: 2026-12-31
+        kind: company
+        quote: "Founder & CEO Kent set out with a visionary goal: to transform how the world understands and
+          leverages credit data."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states the company's mission since 2013. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://octus.com/
+        title: The Essential Credit Platform | Octus
+        publisher: Octus
+        accessed: 2026-12-31
+        kind: company
+        quote: Since 2013, our mission is to make Octus subscribers the smartest people in the room on all
+          things credit.

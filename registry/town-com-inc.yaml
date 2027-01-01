@@ -1,0 +1,36 @@
+id: town-com-inc
+name: Town.com, Inc.
+country: US
+website: https://www.town.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page names venture firms that invested in the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.town.com/careers
+        title: Careers at Town
+        publisher: Town.com, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised $181M to date, most recently a $108M Series B at a $1B valuation co-led by
+          Forerunner Ventures and Menlo Ventures.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The careers page names venture firms that invested in the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.town.com/careers
+        title: Careers at Town
+        publisher: Town.com, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised $181M to date, most recently a $108M Series B at a $1B valuation co-led by
+          Forerunner Ventures and Menlo Ventures.

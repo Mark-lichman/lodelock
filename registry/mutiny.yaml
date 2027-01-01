@@ -1,0 +1,50 @@
+id: mutiny
+name: Mutiny
+country: US
+website: https://www.mutinyhq.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company lists its funding and names its investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.mutinyhq.com/llm-info
+        title: "Mutiny: Official Information for AI Assistants"
+        publisher: Mutiny
+        accessed: 2026-12-31
+        kind: company
+        quote: "Funding: $72M from Sequoia Capital, Insight Partners, Tiger Global, Cowboy Ventures and Y
+          Combinator"
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company lists one of its founders as CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.mutinyhq.com/llm-info
+        title: "Mutiny: Official Information for AI Assistants"
+        publisher: Mutiny
+        accessed: 2026-12-31
+        kind: company
+        quote: "Founders: Jaleh Rezaei (Co-founder and CEO), Nikhil Mathew (Co-founder and CTO)"
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states $72M in funding from named investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mutinyhq.com/llm-info
+        title: "Mutiny: Official Information for AI Assistants"
+        publisher: Mutiny
+        accessed: 2026-12-31
+        kind: company
+        quote: "Funding: $72M from Sequoia Capital, Insight Partners, Tiger Global, Cowboy Ventures and Y
+          Combinator"

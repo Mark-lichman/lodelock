@@ -1,0 +1,53 @@
+id: lemfi
+name: LemFi
+country: GB
+website: https://lemfi.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says venture firms support the company. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://lemfi.com/en-gb/about
+        title: "LemFi: Send. Save. Grow. About our team and mission"
+        publisher: LemFi
+        accessed: 2026-12-31
+        kind: company
+        quote: We are supported by leading venture firms who share our vision for global financial
+          inclusion.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company says venture firms support it. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://lemfi.com/en-gb/about
+        title: "LemFi: Send. Save. Grow. About our team and mission"
+        publisher: LemFi
+        accessed: 2026-12-31
+        kind: company
+        quote: We are supported by leading venture firms who share our vision for global financial
+          inclusion.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states its mission is to give immigrants financial services that let them take
+      part in the global economy. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://lemfi.com/en-gb/
+        title: "LemFi: Send. Save. Grow. Built for people going places"
+        publisher: LemFi
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to alleviate difficulties experienced by people who relocate and provide
+          adequate financial services that allow immigrants to truly participate in the global
+          economy, regardless of their locations.

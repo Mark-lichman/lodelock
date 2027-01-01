@@ -1,0 +1,21 @@
+id: sentilink
+name: SentiLink
+country: US
+website: https://www.sentilink.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the founders started the company to solve synthetic fraud. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.sentilink.com/careers
+        title: Careers | SentiLink
+        publisher: SentiLink
+        accessed: 2026-12-31
+        kind: company
+        quote: They started SentiLink in 2017 to solve synthetic fraud, with backing from Affirm founder Max
+          Levchin.

@@ -1,0 +1,21 @@
+id: tecovas
+name: Tecovas
+country: US
+website: https://tecovas.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The story page says the founder set out to build a brand that would bring the magic of the
+      West back to life. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tecovas.com/blog/our-story
+        title: "Our Story: Western Goods for New Frontiers | Tecovas"
+        publisher: Tecovas
+        accessed: 2026-12-31
+        kind: company
+        quote: With a dream and a trunk full of boots, he set out to build a brand that would bring the
+          magic of the West back to life — in a fresh and modern way.

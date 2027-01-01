@@ -1,0 +1,22 @@
+id: i6-group
+name: i6 Group
+country: GB
+website: https://www.i6.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The sustainability page states a mission to help the industry cut carbon and fuel use.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://i6.io/sustainability
+        title: Creating the data capabilities today for the sustainability needs of tomorrow
+        publisher: i6 Group
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to empower the industry with the tools to minimise carbon footprints, optimise
+          fuel usage, and contribute to a greener planet.

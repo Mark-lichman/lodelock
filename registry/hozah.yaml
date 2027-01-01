@@ -1,0 +1,38 @@
+id: hozah
+name: Hozah
+country: GB
+website: https://hozah.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://hozah.com/about-us/
+        title: About us - Hozah
+        publisher: Hozah
+        accessed: 2026-12-31
+        kind: company
+        quote: David co‑founded Hozah in 2017 with a mission to modernise car-park operations through a
+          fully connected, AI-driven ecosystem. As CEO, he drives the company’s growth & product
+          strategy, creating seamless & fair parking experiences for drivers while enabling smarter
+          outcomes for operators.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was co-founded with a mission to modernise car-park
+      operations. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hozah.com/about-us/
+        title: About us - Hozah
+        publisher: Hozah
+        accessed: 2026-12-31
+        kind: company
+        quote: David co‑founded Hozah in 2017 with a mission to modernise car-park operations through a
+          fully connected, AI-driven ecosystem.

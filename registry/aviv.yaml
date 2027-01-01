@@ -1,0 +1,38 @@
+id: aviv
+name: AVIV
+country: DE
+website: https://www.aviv-group.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: backed by the investors KKR and CPP Investments
+    tags:
+      - venture
+    status: verified
+    summary: The home page says the company is backed by the global investors KKR and CPP Investments.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.aviv-group.com/
+        title: Home
+        publisher: AVIV
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by leading global investors KKR and CPP Investments, AVIV is one of the world's
+          largest digital real estate tech companies, present across our key markets in France,
+          Belgium and Germany.
+  market_pressure:
+    value: private equity and institutional investor backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says outside investors back it. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.aviv-group.com/
+        title: Home
+        publisher: AVIV
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by leading global investors KKR and CPP Investments, AVIV is one of the world's
+          largest digital real estate tech companies, present across our key markets in France,
+          Belgium and Germany.

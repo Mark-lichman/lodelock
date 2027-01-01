@@ -1,0 +1,35 @@
+id: remote-people
+name: Remote People
+country: US
+website: https://remotepeople.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company says a co-founder is its CEO. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://remotepeople.com/about/
+        title: About RemotePeople | Employer of Record and Global Recruitment
+        publisher: Remote People
+        accessed: 2027-01-01
+        kind: company
+        quote: Antoine Boquen is our co-founder and CEO.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its founders aimed to help businesses hire and pay talent abroad without
+      opening local entities. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://remotepeople.com/about/
+        title: About RemotePeople | Employer of Record and Global Recruitment
+        publisher: Remote People
+        accessed: 2027-01-01
+        kind: company
+        quote: Their aim was to help businesses recruit, employ, and pay talent abroad without first opening
+          a legal entity in every hiring country.

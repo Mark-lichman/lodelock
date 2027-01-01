@@ -1,0 +1,21 @@
+id: pennylane-sas
+name: Pennylane SAS
+country: FR
+website: https://www.pennylane.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page carries a statement signed by a person named as CEO and co-founder.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pennylane.com/fr/careers
+        title: Careers | Pennylane
+        publisher: Pennylane SAS
+        accessed: 2026-12-31
+        kind: company
+        quote: If you are curious, humble, and want to have a positive and mesurable impact on the activity
+          of thousands of entrepreneurs, join us! Arthur Waller, CEO and co-founder

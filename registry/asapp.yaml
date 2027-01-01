@@ -1,0 +1,80 @@
+id: asapp
+name: ASAPP
+country: US
+website: https://asapp.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page lists investors who are also board members, with their venture firms.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.asapp.com/company
+        title: Company | ASAPP
+        publisher: ASAPP
+        accessed: 2027-01-01
+        kind: company
+        quote: Investor and Board Member; Chairman, Kleiner Perkins
+      - url: https://www.asapp.com/company
+        title: Company | ASAPP
+        publisher: ASAPP
+        accessed: 2027-01-01
+        kind: company
+        quote: Investor and Board Member; Partner, Greylock
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company page lists investors from venture firms on its board. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.asapp.com/company
+        title: Company | ASAPP
+        publisher: ASAPP
+        accessed: 2027-01-01
+        kind: company
+        quote: Investor and Board Member; Chairman, Kleiner Perkins
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - customer_support
+    status: verified
+    summary: The company says its platform works with customer service agents and its AI consults a
+      human expert when judgment is needed. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.asapp.com/
+        title: "ASAPP: AI Agents for Enterprise Contact Centers"
+        publisher: ASAPP
+        accessed: 2027-01-01
+        kind: company
+        quote: CXP works with your agents, not against them. Help your agents focus on what only humans do
+          best.
+      - url: https://www.asapp.com/customer-experience-platform/human-in-the-loop
+        title: "HILA™ workflow: human-AI collaboration for AI-led service | ASAPP"
+        publisher: ASAPP
+        accessed: 2027-01-01
+        kind: company
+        quote: GenerativeAgent® consults an expert behind the scenes when it needs human judgment, then
+          keeps resolving without the handoff.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to elevate human performance through generative AI. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.asapp.com/
+        title: "ASAPP: AI Agents for Enterprise Contact Centers"
+        publisher: ASAPP
+        accessed: 2027-01-01
+        kind: company
+        quote: ASAPP's mission is to elevate human performance through the power of generative AI.

@@ -1,0 +1,35 @@
+id: ketch
+name: Ketch
+country: US
+website: https://ketch.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about timeline says the company was founded by its CEO and CTO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ketch.com/about
+        title: About Ketch — the Ketch privacy company
+        publisher: Ketch
+        accessed: 2026-12-31
+        kind: company
+        quote: 2020 . Founded by CEO Tom Chavez and CTO Vivek Vaidya; changed name from Switchbit to Ketch.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the vision the company was founded with. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ketch.com/about
+        title: About Ketch — the Ketch privacy company
+        publisher: Ketch
+        accessed: 2026-12-31
+        kind: company
+        quote: Ketch was founded in 2020 with vision of a world where data dignity prevails and all
+          stakeholders responsibly harvest the gains of a data-driven economy.

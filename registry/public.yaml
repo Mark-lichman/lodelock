@@ -1,0 +1,52 @@
+id: public
+name: Public
+country: US
+website: https://public.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page names investors including Accel and Tiger Global. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://public.com/careers
+        title: Careers at Public.com | Browse Openings
+        publisher: Public
+        accessed: 2026-12-31
+        kind: company
+        quote: Our investors include Accel, Tiger Global, as well as Will Smith (Dreamers VC), Maria
+          Sharapova, Tony Hawk, The Chainsmokers’ Mantis VC; NFL star J.J. Watt, NYU Stern professor
+          Scott Galloway, business executive Dick Parsons, and Shari Redstone’s Advancit Capital.
+  market_pressure:
+    value: investor backed
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture investors. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://public.com/careers
+        title: Careers at Public.com | Browse Openings
+        publisher: Public
+        accessed: 2026-12-31
+        kind: company
+        quote: Our investors include Accel, Tiger Global, as well as Will Smith (Dreamers VC), Maria
+          Sharapova, Tony Hawk, The Chainsmokers’ Mantis VC; NFL star J.J. Watt, NYU Stern professor
+          Scott Galloway, business executive Dick Parsons, and Shari Redstone’s Advancit Capital.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of giving people every opportunity to grow their wealth.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://public.com/
+        title: Stocks, Bonds, Crypto & Options AI Investing App - Public.com
+        publisher: Public
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to give people every opportunity to grow their wealth.

@@ -1,0 +1,23 @@
+id: wizz
+name: Wizz
+country: FR
+website: https://wizzapp.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: A company news post names the speaker as CEO and founder of the company. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://wizzapp.com/news/blog/wizz-joins-tech-coalition-as-one-of-only-three-european-members-of-the-leading-child-safety-alliance
+        title: Wizz Joins the Tech Coalition for Safety
+        publisher: Wizz
+        speaker: Thomas Donninger, CEO and Founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: Joining the Tech Coalition reflects our belief that child safety is a shared responsibility,"
+          said Thomas Donninger , CEO and Founder of Wizz .

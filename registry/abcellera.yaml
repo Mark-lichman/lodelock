@@ -1,0 +1,35 @@
+id: abcellera
+name: AbCellera
+country: CA
+website: https://abcellera.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page describes a leader as the founding CEO of the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.abcellera.com/about
+        title: About AbCellera
+        publisher: AbCellera
+        accessed: 2026-12-31
+        kind: company
+        quote: Carl is the founding CEO of AbCellera.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a vision of building a company that can repeatedly deliver new
+      medicines. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.abcellera.com/about
+        title: About AbCellera
+        publisher: AbCellera
+        accessed: 2026-12-31
+        kind: company
+        quote: Our vision is to build a company that can repeatedly beat the odds to deliver these
+          medicines.

@@ -1,0 +1,37 @@
+id: alembic
+name: Alembic
+country: US
+website: https://alembic.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The company's page cites its Series B round led by Prysm and Accenture. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://alembic.com/company
+        title: About Alembic Technologies | Pioneering Causal AI companies
+        publisher: Alembic
+        accessed: 2026-12-31
+        kind: company
+        quote: Alembic, which offers AI-powered data analytics for marketers, raised a $145M Series B led by
+          Prysm and Accenture at a $645M valuation
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company has raised venture funding rounds. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://alembic.com/company
+        title: About Alembic Technologies | Pioneering Causal AI companies
+        publisher: Alembic
+        accessed: 2026-12-31
+        kind: company
+        quote: Alembic, which offers AI-powered data analytics for marketers, raised a $145M Series B led by
+          Prysm and Accenture at a $645M valuation

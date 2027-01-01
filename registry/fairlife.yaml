@@ -1,0 +1,20 @@
+id: fairlife
+name: fairlife
+country: US
+website: https://fairlife.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: wholly owned by The Coca-Cola Company
+    tags:
+      - parent
+    status: verified
+    summary: The home page says fairlife is a wholly owned subsidiary of The Coca-Cola Company. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://fairlife.com/
+        title: fairlife Ultra-Filtered Milk and Protein Shakes | Lactose-Free Milk
+        publisher: fairlife
+        accessed: 2026-12-31
+        kind: company
+        quote: fairlife is a wholly owned subsidiary of The Coca-Cola Company

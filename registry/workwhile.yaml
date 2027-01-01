@@ -1,0 +1,28 @@
+id: workwhile
+name: WorkWhile
+country: US
+website: https://workwhile.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help hourly workers earn a better living. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.workwhile.ai/teams
+        title: WorkWhile | Redefining How America Works
+        publisher: WorkWhile
+        accessed: 2026-12-31
+        kind: company
+        quote: We are on a mission to help workers earn a better living and live better lives
+      - url: https://www.workwhile.ai/about-us
+        title: WorkWhile | Building the Future of Hourly Work with AI
+        publisher: WorkWhile
+        accessed: 2026-12-31
+        kind: company
+        quote: So we decided to build WorkWhile with a worker-first mentality to help the 83 million
+          Americans working hourly jobs and to provide them with more meaningful and flexible
+          opportunities.

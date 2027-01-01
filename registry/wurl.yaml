@@ -1,0 +1,20 @@
+id: wurl
+name: Wurl
+country: US
+website: https://www.wurl.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: subsidiary of AppLovin
+    tags:
+      - parent
+    status: verified
+    summary: The company says it is the streaming TV subsidiary of AppLovin. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.wurl.com/about-wurl/
+        title: About Wurl | Powering the future of streaming TV
+        publisher: Wurl
+        accessed: 2027-01-01
+        kind: company
+        quote: Wurl is the streaming TV subsidiary of AppLovin (NASDAQ:APP).

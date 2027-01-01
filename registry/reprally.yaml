@@ -1,0 +1,21 @@
+id: reprally
+name: RepRally
+country: US
+website: https://www.reprally.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to remove barriers in wholesale distribution and widen access
+      to products. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.reprally.com/about-us
+        title: RepRally - About Us
+        publisher: RepRally
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to eliminate the barriers associated with traditional wholesale distribution
+          and broaden consumer access to high-quality products.

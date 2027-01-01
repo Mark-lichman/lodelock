@@ -1,0 +1,24 @@
+id: apify-technologies-s-r-o
+name: Apify Technologies s.r.o.
+country: CZ
+website: https://apify.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page states a mission to help people get more value from the web and to keep the
+      web open as a public good. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://apify.com/about
+        title: About · Apify
+        publisher: Apify Technologies s.r.o.
+        accessed: 2026-12-31
+        kind: company
+        quote: We're helping people get more value from the web, letting them automate mundane tasks and
+          spend their time on things that matter. We strive to keep the web open as a public good
+          and a basic right for everyone, regardless of the way you want to use it, as its creators
+          intended.

@@ -1,0 +1,21 @@
+id: extrahop
+name: ExtraHop
+country: US
+website: https://extrahop.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company's mission of revealing cyber risk. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.extrahop.com/about
+        title: About ExtraHop — ExtraHop
+        publisher: ExtraHop
+        accessed: 2026-12-31
+        kind: company
+        quote: ExtraHop is on a mission to reveal cyber risk and build business resilience by exposing
+          threats organizations can’t see.

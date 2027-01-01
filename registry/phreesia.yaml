@@ -1,0 +1,53 @@
+id: phreesia
+name: Phreesia
+country: US
+website: https://www.phreesia.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on NYSE
+    tags:
+      - public
+    status: verified
+    summary: The story page says the company is publicly traded on the NYSE. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.phreesia.com/our-story/
+        title: "Our Story: 21+ Years Defining Patient Check-In | Phreesia"
+        publisher: Phreesia
+        accessed: 2026-12-31
+        kind: company
+        quote: "Phreesia is publicly traded (NYSE: PHR) , with the financial discipline to keep building
+          when the cycle turns."
+  market_pressure:
+    value: listed on a stock exchange
+    tags:
+      - high
+    status: verified
+    summary: The story page says the company's shares trade on the NYSE. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.phreesia.com/our-story/
+        title: "Our Story: 21+ Years Defining Patient Check-In | Phreesia"
+        publisher: Phreesia
+        accessed: 2026-12-31
+        kind: company
+        quote: "Phreesia is publicly traded (NYSE: PHR) , with the financial discipline to keep building
+          when the cycle turns."
+  automation_stance:
+    product:
+      tags:
+        - replaces_roles
+      replaces:
+        - call_center
+    status: verified
+    summary: The homepage describes an AI phone agent that handles inbound and outbound calls without
+      adding staff. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.phreesia.com/
+        title: Patient Intake Software That Grows Revenue | Phreesia
+        publisher: Phreesia
+        accessed: 2026-12-31
+        kind: company
+        quote: Your AI phone agent that handles inbound calls and runs outbound ones (appointments,
+          payments, refills, recall, collections) without adding staff.

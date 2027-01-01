@@ -1,0 +1,35 @@
+id: culture-amp
+name: Culture Amp
+country: AU
+website: https://cultureamp.com
+last_reviewed: 2026-12-31
+signals:
+  b_corp:
+    value: Certified B Corp
+    tags:
+      - certified
+    status: verified
+    summary: The company says it is a Certified B Corp. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.cultureamp.com/company/careers
+        title: Careers | Culture Amp
+        publisher: Culture Amp
+        accessed: 2026-12-31
+        kind: company
+        quote: As a Certified B Corp, we're dedicated to using business as a force for good.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help customers succeed and create a better world of work.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cultureamp.com/company/careers
+        title: Careers | Culture Amp
+        publisher: Culture Amp
+        accessed: 2026-12-31
+        kind: company
+        quote: We're on a mission to help our customers succeed by unlocking the power of their people,
+          ultimately creating a better world of work for everyone.

@@ -1,0 +1,37 @@
+id: inductive-automation-llc
+name: Inductive Automation LLC
+country: US
+website: https://inductiveautomation.com
+last_reviewed: 2026-12-31
+signals:
+  market_pressure:
+    value: independently owned and self-funded
+    tags:
+      - low
+    status: verified
+    summary: The company says it is independently owned and self-funded. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://inductiveautomation.com/about/
+        title: About Inductive Automation
+        publisher: Inductive Automation LLC
+        accessed: 2026-12-31
+        kind: company
+        quote: Independently Owned Self-Funded & Community-Driven
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to create industrial software that removes technological and
+      economic obstacles for customers. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://inductiveautomation.com/about/careers/
+        title: Careers - Inductive Automation
+        publisher: Inductive Automation LLC
+        accessed: 2026-12-31
+        kind: company
+        quote: "Inductive Automation® has a simple mission: to create industrial software that empowers our
+          customers to swiftly turn great ideas into reality by removing all technological and
+          economic obstacles."

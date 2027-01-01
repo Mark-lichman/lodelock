@@ -1,0 +1,37 @@
+id: cinder
+name: Cinder
+country: US
+website: https://www.cinder.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: A company blog post identifies a co-founder as CEO. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://cinder.ai/resources/blog/hiring-cinder-recruiting
+        title: "Scaling a team with purpose: Why I joined Cinder"
+        publisher: Cinder
+        accessed: 2026-12-31
+        kind: company
+        quote: My final interview was a ninety-minute walk along the Williamsburg waterfront with Glen,
+          Cinder's co-founder and CEO.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The company says its platform provides human-in-the-loop review across AI agents. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cinder.ai/
+        title: Cinder | AI safety infrastructure
+        publisher: Cinder
+        accessed: 2026-12-31
+        kind: company
+        quote: You get unified case management, human-in-the-loop review, policy versioning, audit logs, and
+          analytics across every agent, without rebuilding the workflow infrastructure around them
+          every time you want to launch a new agent.

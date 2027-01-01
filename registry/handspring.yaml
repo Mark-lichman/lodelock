@@ -1,0 +1,69 @@
+id: handspring
+name: Handspring
+country: US
+website: https://www.handspringhealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed (Series A)
+    tags:
+      - venture
+    status: extracted
+    summary: The blog lists a company announcement of a $12M Series A. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.handspringhealth.com/blog
+        title: Blog - Handspring Health - Therapy For Children &amp; Young Adults
+        publisher: Handspring
+        accessed: 2026-12-31
+        kind: company
+        quote: "Handspring Health: Announcing our $12M Series A"
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The blog lists a company announcement of a $12M Series A round. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.handspringhealth.com/blog
+        title: Blog - Handspring Health - Therapy For Children &amp; Young Adults
+        publisher: Handspring
+        accessed: 2026-12-31
+        kind: company
+        quote: "Handspring Health: Announcing our $12M Series A"
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+      - growth_culture
+    status: verified
+    summary: The about page carries a co-founder's statement of why the company was built and names the
+      world it aims to create; the home page says every provider spends 15% of weekly time on
+      consultation and training. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.handspringhealth.com/about
+        title: About - Handspring Health - Therapy For Children &amp; Young Adults
+        publisher: Handspring
+        speaker: Sahil Choudhry, Co-founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: It's too hard to know where to find help or who to trust. Handspring was built to change that
+          — providing consistently high-quality care, rooted in evidence, that families can count on
+          to make a real difference.
+      - url: https://www.handspringhealth.com/about
+        title: About - Handspring Health - Therapy For Children &amp; Young Adults
+        publisher: Handspring
+        accessed: 2026-12-31
+        kind: company
+        quote: We aim to create a world where children, teens, young adults, and parents are empowered to
+          lead resilient, fulfilling lives.
+      - url: https://www.handspringhealth.com/
+        title: Handspring Health - Therapy for Children &amp; Young Adults
+        publisher: Handspring
+        accessed: 2026-12-31
+        kind: company
+        quote: Every provider spends 15% of their weekly time in expert-led consultations, clinical case
+          review, and ongoing training, ensuring that they’re always equipped to deliver the highest
+          quality care.

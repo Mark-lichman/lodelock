@@ -1,0 +1,76 @@
+id: nuna
+name: Nuna
+country: US
+website: https://www.nuna.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+      - values_trace
+      - people_commitment
+    status: verified
+    summary: The about page says the founder named the company in honor of her brother and states a goal
+      of affordable, accessible healthcare for everyone. The careers page quotes the CEO on that
+      aim, lists a value that guides every decision, and says investing in employees is essential.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nuna.com/about-us/
+        title: About - Nuna
+        publisher: Nuna
+        accessed: 2026-12-31
+        kind: company
+        quote: She founded Nuna–which means “big sister”–in honor of Kimong, and the caregivers who support
+          their own Kimongs.
+      - url: https://www.nuna.com/about-us/
+        title: About - Nuna
+        publisher: Nuna
+        accessed: 2026-12-31
+        kind: company
+        quote: Make high quality healthcare affordable and accessible for everyone
+      - url: https://www.nuna.com/careers/
+        title: Careers - Nuna
+        publisher: Nuna
+        speaker: Jini Kim, CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: You don’t have to have experience in health care—you just have to want to fix it, and it’s
+          our priority to grow a diverse team of smart, mission-driven people who are passionate
+          about making healthcare more accessible and affordable to all.
+      - url: https://www.nuna.com/careers/
+        title: Careers - Nuna
+        publisher: Nuna
+        accessed: 2026-12-31
+        kind: company
+        quote: "Every decision should be guided by one principle: will this help Kimong?"
+      - url: https://www.nuna.com/careers/
+        title: Careers - Nuna
+        publisher: Nuna
+        accessed: 2026-12-31
+        kind: company
+        quote: Investing in our employees is essential to thriving together.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The home page says the app's AI coach gives day-to-day wellness guidance, and that the
+      company's clinical team checks the app's interactions behind the scenes. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nuna.com/
+        title: Home - Nuna
+        publisher: Nuna
+        accessed: 2026-12-31
+        kind: company
+        quote: Nuna’s AI coach provides personalized, day-to-day wellness guidance and safely tracks your
+          health trends.
+      - url: https://www.nuna.com/
+        title: Home - Nuna
+        publisher: Nuna
+        accessed: 2026-12-31
+        kind: company
+        quote: Behind the scenes, Nuna’s Clinical Team will check in on your interactions to ensure the app
+          is following medical best practices that fit your unique needs.

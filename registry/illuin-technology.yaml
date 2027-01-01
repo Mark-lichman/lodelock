@@ -1,0 +1,51 @@
+id: illuin-technology
+name: ILLUIN Technology
+country: FR
+website: https://www.illuin.tech
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: private equity investment
+    tags:
+      - venture
+    status: verified
+    summary: The company says an investment firm invested more than 25 million euros in 2025. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.illuin.tech/about-us
+        title: "About ILLUIN: Building a European Enterprise AI Leader"
+        publisher: ILLUIN Technology
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2025, Seven2 invested more than €25 million in ILLUIN to accelerate technology development
+          and European expansion.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the company's CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.illuin.tech/about-us
+        title: "About ILLUIN: Building a European Enterprise AI Leader"
+        publisher: ILLUIN Technology
+        accessed: 2026-12-31
+        kind: company
+        quote: Robert Vesoul, co-founder and CEO of ILLUIN, discusses Seven2’s €25M+ investment and its role
+          in accelerating the company’s growth.
+  market_pressure:
+    value: private equity backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says an investment firm has invested in it. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.illuin.tech/about-us
+        title: "About ILLUIN: Building a European Enterprise AI Leader"
+        publisher: ILLUIN Technology
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2025, Seven2 invested more than €25 million in ILLUIN to accelerate technology development
+          and European expansion.

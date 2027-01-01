@@ -1,0 +1,48 @@
+id: assorthealth
+name: Assorthealth
+country: XX
+website: https://www.assorthealth.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - call_center
+    status: verified
+    summary: The home page says its AI voice agents answer calls and schedule patients to reduce front
+      office workload, and that it keeps the front-office team focused on higher-value work. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.assorthealth.com/
+        title: AI Voice Agent for Healthcare | 400M+ Patient Interactions
+        publisher: Assorthealth
+        accessed: 2026-12-31
+        kind: company
+        quote: See how Assort's AI voice agents answer every call, schedule patients accurately, and reduce
+          the workload on your front office.
+      - url: https://www.assorthealth.com/
+        title: AI Voice Agent for Healthcare | 400M+ Patient Interactions
+        publisher: Assorthealth
+        accessed: 2026-12-31
+        kind: company
+        quote: See how Assort helps manage routine patient requests, automate follow-up tasks, and keep your
+          front-office team focused on higher-value work.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company believes every patient should have a personal guide through
+      the healthcare system and is building an AI agent platform for that. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.assorthealth.com/about-us
+        title: About Us
+        publisher: Assorthealth
+        accessed: 2026-12-31
+        kind: company
+        quote: "We believe every patient should have a personal guide through the healthcare system: one
+          that knows them, understands how care works, and helps them take the next step."

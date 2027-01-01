@@ -1,0 +1,23 @@
+id: pattern-data
+name: Pattern Data
+country: US
+website: https://patterndata.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - paralegal
+    status: verified
+    summary: The company says its system lets legal teams spend less time organizing cases and more time
+      advancing them. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://patterndata.ai/
+        title: Mass Tort Litigation Software | Pattern Data
+        publisher: Pattern Data
+        accessed: 2026-12-31
+        kind: company
+        quote: See how Pattern connects review, reporting, and settlement in one system — so your team
+          spends less time organizing cases and more time advancing them.

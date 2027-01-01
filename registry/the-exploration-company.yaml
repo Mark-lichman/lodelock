@@ -1,0 +1,21 @@
+id: the-exploration-company
+name: The Exploration Company
+country: DE
+website: https://www.exploration.space
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to build spacecraft so that everyone can take part peacefully
+      in the human future. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.exploration.space/about
+        title: About | The Exploration Company
+        publisher: The Exploration Company
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to build spacecraft for humanity, enabling everyone to participate peacefully
+          in the building of our human future.

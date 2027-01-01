@@ -1,0 +1,51 @@
+id: monaco
+name: Monaco
+country: US
+website: https://monaco.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page says it raised funding including a Series B led by Benchmark. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.monaco.com/company
+        title: Company – Monaco, the AI revenue platform
+        publisher: Monaco
+        accessed: 2026-12-31
+        kind: company
+        quote: Monaco has raised more than $85 million, including a $50 million Series B led by Benchmark in
+          May 2026, with participation from Founders Fund and Human Capital.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company page says venture firms invested in it. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.monaco.com/company
+        title: Company – Monaco, the AI revenue platform
+        publisher: Monaco
+        accessed: 2026-12-31
+        kind: company
+        quote: Monaco has raised more than $85 million, including a $50 million Series B led by Benchmark in
+          May 2026, with participation from Founders Fund and Human Capital.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says it built its system after seeing companies struggle to find and win
+      customers. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.monaco.com/company
+        title: Company – Monaco, the AI revenue platform
+        publisher: Monaco
+        accessed: 2026-12-31
+        kind: company
+        quote: After decades of watching great companies struggle to find and win customers, we built the
+          system to make it true.

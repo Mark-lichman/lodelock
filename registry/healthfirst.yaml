@@ -1,0 +1,22 @@
+id: healthfirst
+name: Healthfirst
+country: XX
+website: https://healthfirst.org
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company is purpose-built to meet the needs of New Yorkers. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://healthfirst.org/about-us
+        title: "About Us: Our Mission | Healthfirst"
+        publisher: Healthfirst
+        accessed: 2026-12-31
+        kind: company
+        quote: Healthfirst is purpose-built to meet the needs of New Yorkers and our work is grounded in
+          understanding what our members and communities need to thrive.

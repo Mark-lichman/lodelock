@@ -1,0 +1,39 @@
+id: cooper-ai
+name: Cooper AI
+country: US
+website: https://www.askcooper.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The about page says the AI coworker takes on busywork and gives people time for work only
+      they can do. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.askcooper.ai/about
+        title: About Cooper — AI for Insurance Professionals
+        publisher: Cooper AI
+        accessed: 2026-12-31
+        kind: company
+        quote: "So we built Cooper to take it on: a coworker that does the real work, learns how each shop
+          runs, and gives people their time back for the parts only they can do."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says why the company built its product. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.askcooper.ai/about
+        title: About Cooper — AI for Insurance Professionals
+        publisher: Cooper AI
+        accessed: 2026-12-31
+        kind: company
+        quote: "The busywork around it is just friction, and friction is a solvable problem. So we built
+          Cooper to take it on: a coworker that does the real work, learns how each shop runs, and
+          gives people their time back for the parts only they can do."

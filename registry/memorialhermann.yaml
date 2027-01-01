@@ -1,0 +1,22 @@
+id: memorialhermann
+name: Memorialhermann
+country: US
+website: https://memorialhermann.org
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - long_term_intent
+    status: verified
+    summary: The careers page says the health of the community will be at the center of its work now and
+      for generations to come. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://memorialhermann.org/careers
+        title: Careers | Memorial Hermann
+        publisher: Memorialhermann
+        accessed: 2026-12-31
+        kind: company
+        quote: Now and for generations to come, the health of our community will be at the center of what we
+          do – charting a better future for all.

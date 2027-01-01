@@ -1,0 +1,21 @@
+id: meticulous
+name: Meticulous
+country: GB
+website: https://www.meticulous.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to accelerate software development for every company.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.meticulous.ai/about-us
+        title: About Us
+        publisher: Meticulous
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to radically accelerate the pace of software development for every company in
+          the world.

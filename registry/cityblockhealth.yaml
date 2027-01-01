@@ -1,0 +1,20 @@
+id: cityblockhealth
+name: Cityblockhealth
+country: US
+website: https://www.cityblock.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page invites readers to support the company's mission to improve the health of
+      marginalized communities. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cityblock.com/
+        title: Cityblock | Home
+        publisher: Cityblockhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Support Cityblock’s mission to radically improve the health of marginalized communities.

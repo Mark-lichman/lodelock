@@ -1,0 +1,21 @@
+id: altimate-ai
+name: Altimate.ai
+country: US
+website: https://www.altimate.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it is set on building autonomous agents that can be trusted with
+      production data. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://altimate.ai/company
+        title: "About Altimate AI: Founders, Team and Investors"
+        publisher: Altimate.ai
+        accessed: 2026-12-31
+        kind: company
+        quote: "Altimate AI has a specific obsession: to build autonomous agents that can be trusted with
+          production data."

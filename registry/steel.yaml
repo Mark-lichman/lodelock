@@ -1,0 +1,34 @@
+id: steel
+name: Steel
+country: CA
+website: https://steel.dev
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the company's CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://steel.dev/about
+        title: About Steel | Browser Infrastructure for AI Agents
+        publisher: Steel
+        accessed: 2026-12-31
+        kind: company
+        quote: Steel was co-founded by Hussien Hussien, its CEO, and Nasr Mohamed, its CTO.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to build tools that help AGI serve humanity. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://steel.dev/about
+        title: About Steel | Browser Infrastructure for AI Agents
+        publisher: Steel
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to build the tools that help AGI serve humanity.

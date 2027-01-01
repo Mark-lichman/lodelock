@@ -1,0 +1,20 @@
+id: quinn-evans
+name: Quinn Evans
+country: US
+website: https://www.quinnevans.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The firm says its mission is to create places that give back. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.quinnevans.com/careers
+        title: Join an award-winning, purpose-driven architecture firm.
+        publisher: Quinn Evans
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to create places that give back.

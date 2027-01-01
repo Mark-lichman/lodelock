@@ -1,0 +1,35 @@
+id: unblocked
+name: Unblocked
+country: CA
+website: https://getunblocked.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company is backed by investors, under a venture capital heading.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://getunblocked.com/about/
+        title: About Unblocked — The Context Layer for AI Agents
+        publisher: Unblocked
+        accessed: 2026-12-31
+        kind: company
+        quote: We're Proudly Backed by Industry Leading Investors Venture Capital
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company says venture investors back it. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://getunblocked.com/about/
+        title: About Unblocked — The Context Layer for AI Agents
+        publisher: Unblocked
+        accessed: 2026-12-31
+        kind: company
+        quote: We're Proudly Backed by Industry Leading Investors Venture Capital

@@ -1,0 +1,21 @@
+id: globusmedical
+name: Globusmedical
+country: US
+website: https://www.globusmedical.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page describes the company as dedicated to solving unmet clinical needs. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.globusmedical.com/about/
+        title: About Us and Our Medical Devices | Globus Medical
+        publisher: Globusmedical
+        accessed: 2026-12-31
+        kind: company
+        quote: Globus Medical is a leading global musculoskeletal technology company dedicated to solving
+          unmet clinical needs and changing lives.

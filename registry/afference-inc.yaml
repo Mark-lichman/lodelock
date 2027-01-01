@@ -1,0 +1,20 @@
+id: afference-inc
+name: Afference Inc
+country: US
+website: https://www.afference.io
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page says the company is led by a co-founder who is CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.afference.io/careers
+        title: Careers | Afference
+        publisher: Afference Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: Led by Jacob Segil, PhD Co-founder & CEO

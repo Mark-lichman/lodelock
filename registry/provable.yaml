@@ -1,0 +1,20 @@
+id: provable
+name: Provable
+country: US
+website: https://provable.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to redefine trust and privacy in the digital world.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://provable.com/
+        title: Provable
+        publisher: Provable
+        accessed: 2026-12-31
+        kind: company
+        quote: At Provable , our mission is to redefine trust and privacy in the digital world.

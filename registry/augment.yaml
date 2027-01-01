@@ -1,0 +1,37 @@
+id: augment
+name: Augment
+country: US
+website: https://www.goaugment.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The site says the AI assistant handles routine logistics work so operators can focus on
+      service and scale. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.goaugment.com/
+        title: Augment | The AI Teammate for Logistics & Supply Chain
+        publisher: Augment
+        accessed: 2026-12-31
+        kind: company
+        quote: Augie handles the daily grind of logistics and distribution so your operators can focus on
+          service and scale.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that its mission is to make supply chain better. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.goaugment.com/about
+        title: About Augment | The Team Building AI for Supply Chain
+        publisher: Augment
+        accessed: 2026-12-31
+        kind: company
+        quote: "At Augment, our mission is simple: we want to make supply chain better."

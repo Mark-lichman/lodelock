@@ -1,0 +1,20 @@
+id: spellbook
+name: Spellbook
+country: CA
+website: https://spellbook.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - sells_headcount_cuts
+    status: verified
+    summary: The home page promotes scaling legal judgement without scaling headcount. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://spellbook.com/
+        title: AI Contract Review & Management | Spellbook
+        publisher: Spellbook
+        accessed: 2026-12-31
+        kind: company
+        quote: Scale legal judgement without scaling headcount

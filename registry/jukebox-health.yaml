@@ -1,0 +1,71 @@
+id: jukebox-health
+name: Jukebox Health
+country: US
+website: https://www.jukeboxhealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company closed a Series A and is backed by investors. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.jukeboxhealth.com/careers
+        title: Jukebox Health | Careers
+        publisher: Jukebox Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Series A Closed January 2025
+      - url: https://www.jukeboxhealth.com/careers
+        title: Jukebox Health | Careers
+        publisher: Jukebox Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Supported by investors with deep experience in healthcare and the home.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company closed a Series A round from outside investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.jukeboxhealth.com/careers
+        title: Jukebox Health | Careers
+        publisher: Jukebox Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Series A Closed January 2025
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the mission of helping people live safer, healthier and more
+      independent lives at home. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.jukeboxhealth.com/about-us
+        title: Jukebox Health | About Us
+        publisher: Jukebox Health
+        accessed: 2026-12-31
+        kind: company
+        quote: To empower eve r yone to live safer, healthier, and more independent lives at home.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The FAQ says its AI supports clinicians and care managers while people make all care
+      decisions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.jukeboxhealth.com/
+        title: Jukebox Health | Helping People Live Independently At Home
+        publisher: Jukebox Health
+        accessed: 2026-12-31
+        kind: company
+        quote: AI supports our clinicians and care managers, but people always make care decisions.

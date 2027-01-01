@@ -1,0 +1,53 @@
+id: pivot-energy
+name: Pivot Energy
+country: US
+website: https://pivotenergy.net
+last_reviewed: 2027-01-01
+signals:
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The company says it is a Certified B Corporation. Checked against the company's page, read
+      in full on 2027-01-01.
+    sources:
+      - url: https://www.pivotenergy.net/about-us
+        title: About Us | Pivot Energy
+        publisher: Pivot Energy
+        accessed: 2027-01-01
+        kind: company
+        quote: Pivot Energy is a Certified B Corporation, operating with an Environmental, Social,
+          Governance (ESG) framework.
+  ownership:
+    value: private equity owned
+    tags:
+      - venture
+    status: verified
+    summary: The about page says a private equity firm was brought in as the company's new owner in
+      2021. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.pivotenergy.net/about-us
+        title: About Us | Pivot Energy
+        publisher: Pivot Energy
+        accessed: 2027-01-01
+        kind: company
+        quote: In 2021, he drove a process to bring in blue-chip Private Equity firm, ECP, as its new owner,
+          enabling renewed pursuit of Pivot's mission of making distributed generation a key part of
+          the fight against anthropogenic climate change.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company's owner is a private equity firm. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://www.pivotenergy.net/about-us
+        title: About Us | Pivot Energy
+        publisher: Pivot Energy
+        accessed: 2027-01-01
+        kind: company
+        quote: In 2021, he drove a process to bring in blue-chip Private Equity firm, ECP, as its new owner,
+          enabling renewed pursuit of Pivot's mission of making distributed generation a key part of
+          the fight against anthropogenic climate change.

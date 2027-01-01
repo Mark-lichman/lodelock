@@ -1,0 +1,51 @@
+id: neo4j
+name: Neo4j
+country: US
+website: https://neo4j.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company timeline names investors in its funding rounds, including a Series F led by
+      Eurazeo. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://neo4j.com/company/
+        title: Graph database company | Leaders in graph technology | Neo4j
+        publisher: Neo4j
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised $390M Series F led by Eurazeo with GV, Inovia Capital, and existing investors; it is
+          the largest investment in database history
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company has raised venture funding from named investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://neo4j.com/company/
+        title: Graph database company | Leaders in graph technology | Neo4j
+        publisher: Neo4j
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised $390M Series F led by Eurazeo with GV, Inovia Capital, and existing investors; it is
+          the largest investment in database history
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states a mission to help the world make sense of data. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://neo4j.com/company/
+        title: Graph database company | Leaders in graph technology | Neo4j
+        publisher: Neo4j
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re driven by our mission to help the world make sense of data — celebrating intellectual
+          honesty, positive intent, and commitment to our users.

@@ -1,0 +1,29 @@
+id: eleos
+name: Eleos
+country: XX
+website: https://eleosai.org
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - long_term_intent
+    status: verified
+    summary: The about page states the organization's mission and says it declines funding from
+      companies it may evaluate in order to stay independent. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://eleosai.org/about/
+        title: About | Eleos AI Research
+        publisher: Eleos
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to understand and address the potential moral status of AI systems.
+      - url: https://eleosai.org/about/
+        title: About | Eleos AI Research
+        publisher: Eleos
+        accessed: 2026-12-31
+        kind: company
+        quote: To stay independent, we don't accept funding from companies whose work we may evaluate.

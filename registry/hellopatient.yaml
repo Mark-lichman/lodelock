@@ -1,0 +1,81 @@
+id: hellopatient
+name: Hellopatient
+country: US
+website: https://www.hellopatient.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company raised a Series A led by a venture firm. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hellopatient.com/about
+        title: "About Us: AI Agents for Patient Operations | Hello Patient"
+        publisher: Hellopatient
+        accessed: 2026-12-31
+        kind: company
+        quote: $22.5M Series A, led by Scale Venture Partners
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page says the company is funded by a venture-led Series A. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hellopatient.com/about
+        title: "About Us: AI Agents for Patient Operations | Hello Patient"
+        publisher: Hellopatient
+        accessed: 2026-12-31
+        kind: company
+        quote: $22.5M Series A, led by Scale Venture Partners
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the founding team started the company in 2024 and states its mission of
+      handling the work around care so care teams can focus on patients. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hellopatient.com/about
+        title: "About Us: AI Agents for Patient Operations | Hello Patient"
+        publisher: Hellopatient
+        accessed: 2026-12-31
+        kind: company
+        quote: "In 2024 we started Hello Patient to build the system we wished we’d had: AI agents that work
+          within the tools you already use."
+      - url: https://www.hellopatient.com/about
+        title: "About Us: AI Agents for Patient Operations | Hello Patient"
+        publisher: Hellopatient
+        accessed: 2026-12-31
+        kind: company
+        quote: We handle the work around care, so care teams can focus on patients.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - call_center
+    status: verified
+    summary: The home page says its AI agents work alongside staff on scheduling, outreach, referrals
+      and billing calls, and that customers set what goes to a person. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hellopatient.com/
+        title: AI Agents for Healthcare Groups | Hello Patient
+        publisher: Hellopatient
+        accessed: 2026-12-31
+        kind: company
+        quote: AI agents that work alongside your team, day and night, handling scheduling, outreach,
+          referrals, and billing.
+      - url: https://www.hellopatient.com/
+        title: AI Agents for Healthcare Groups | Hello Patient
+        publisher: Hellopatient
+        accessed: 2026-12-31
+        kind: company
+        quote: You set the rules for what the agents handle and what goes to a person.

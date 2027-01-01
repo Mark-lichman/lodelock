@@ -1,0 +1,25 @@
+id: arup-group
+name: Arup Group
+country: XX
+website: https://www.arup.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The careers page quotes the founder describing an organisation where every member is
+      treated as a human being whose happiness is the concern of all. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.arup.com/careers/
+        title: Careers - Arup
+        publisher: Arup Group
+        speaker: Sir Ove Arup, Founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: We are an organisation which is humane and friendly despite being large and efficient. Where
+          every member is treated not only as a link in a chain of command, or as a wheel in a
+          bureaucratic machine, but as a human being whose happiness is the concern of all.

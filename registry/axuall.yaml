@@ -1,0 +1,24 @@
+id: axuall
+name: Axuall
+country: US
+website: https://axuall.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says its Confirm product cuts paperwork and manual verification for
+      clinicians and credentialing teams. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://axuall.com/
+        title: Axuall
+        publisher: Axuall
+        accessed: 2026-12-31
+        kind: company
+        quote: Confirm reduces paperwork and manual verification while creating a faster, simpler experience
+          for both clinicians and your credentialing teams.

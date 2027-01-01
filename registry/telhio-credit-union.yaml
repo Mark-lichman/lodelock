@@ -1,0 +1,66 @@
+id: telhio-credit-union
+name: Telhio Credit Union
+country: US
+website: https://www.telhio.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned credit union
+    tags:
+      - cooperative
+    status: verified
+    summary: The join page says the credit union's members are its owners. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.telhio.org/join
+        title: Become a Telhio Member | Telhio Credit Union
+        publisher: Telhio Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Because we are a credit union, our members are our owners, so you can count on trust and
+          transparency at every turn, from Central to Southwestern Ohio.
+  legal_purpose:
+    value: not-for-profit financial cooperative
+    tags:
+      - nonprofit
+    status: verified
+    summary: The about page says the credit union is a not-for-profit financial institution cooperative.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.telhio.org/about-telhio
+        title: About Telhio Credit Union, Serving Ohio Since 1934 | Telhio Credit Union
+        publisher: Telhio Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a not-for-profit, full-service financial institution cooperative, meaning our members
+          are owners and can expect to receive high-quality financial services to meet all of their
+          needs.
+  market_pressure:
+    value: low (member-owned)
+    tags:
+      - low
+    status: verified
+    summary: The credit union says its members are its owners. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.telhio.org/join
+        title: Become a Telhio Member | Telhio Credit Union
+        publisher: Telhio Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Because we are a credit union, our members are our owners, so you can count on trust and
+          transparency at every turn, from Central to Southwestern Ohio.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the mission is to serve members' financial needs to create a stronger
+      community. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.telhio.org/careers
+        title: "Careers: Build a Growing Career, Not Just a Job | Telhio Credit Union"
+        publisher: Telhio Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to serve our members' financial needs to create a stronger community.

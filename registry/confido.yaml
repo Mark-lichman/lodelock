@@ -1,0 +1,75 @@
+id: confido
+name: Confido
+country: XX
+website: https://www.confidotech.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The blog says a venture firm led a $55 million Series B, bringing total funding to $77M;
+      the careers page says it is backed by Footwork and Y Combinator. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.confidotech.com/blog
+        title: CPG Finance, Accounting and Operations Blog | Confido
+        publisher: Confido
+        accessed: 2026-12-31
+        kind: company
+        quote: Insight Partners leads Confido’s $55 million Series B, alongside Footwork, Trenches Capital,
+          Watchfire, Barrel Ventures, and Y Combinator, bringing total funding to $77M.
+      - url: https://www.confidotech.com/careers
+        title: "Careers at Confido: Open Roles in AI for CPG Brands"
+        publisher: Confido
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Footwork and Y Combinator, we're helping 200+ leading brands operate faster,
+          smarter, and with far less manual work.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The blog reports a venture-led Series B and $77M in total funding. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.confidotech.com/blog
+        title: CPG Finance, Accounting and Operations Blog | Confido
+        publisher: Confido
+        accessed: 2026-12-31
+        kind: company
+        quote: Insight Partners leads Confido’s $55 million Series B, alongside Footwork, Trenches Capital,
+          Watchfire, Barrel Ventures, and Y Combinator, bringing total funding to $77M.
+  automation_stance:
+    product:
+      tags:
+        - replaces_roles
+        - sells_headcount_cuts
+      replaces:
+        - bookkeeping
+    status: verified
+    summary: The careers page says the company builds AI agents that replace manual back-office work.
+      The home page cites a customer result of $300K in headcount costs saved and says overhead does
+      not grow with volume. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.confidotech.com/careers
+        title: "Careers at Confido: Open Roles in AI for CPG Brands"
+        publisher: Confido
+        accessed: 2026-12-31
+        kind: company
+        quote: We're building AI agents that replace this manual work with a single intelligent platform.
+      - url: https://www.confidotech.com/
+        title: Confido | AI Infrastructure for CPG Brands
+        publisher: Confido
+        accessed: 2026-12-31
+        kind: company
+        quote: $300K in headcount costs saved.
+      - url: https://www.confidotech.com/
+        title: Confido | AI Infrastructure for CPG Brands
+        publisher: Confido
+        accessed: 2026-12-31
+        kind: company
+        quote: Confido eats the busywork, so when retail volume climbs, overhead doesn't.

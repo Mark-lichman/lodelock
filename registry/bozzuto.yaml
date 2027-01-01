@@ -1,0 +1,36 @@
+id: bozzuto
+name: Bozzuto
+country: US
+website: https://bozzuto.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: family-owned
+    tags:
+      - family
+    status: verified
+    summary: The company says it is a family-owned, multigenerational business. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.bozzuto.com/about-us
+        title: About The Bozzuto Group | Real Estate Company | Bozzuto
+        publisher: Bozzuto
+        accessed: 2027-01-01
+        kind: company
+        quote: Bozzuto is a diversified real estate community with a footprint that stretches across the
+          nation — but, at our heart, we’re a family-owned, multigenerational business.
+  founder_control:
+    value: led by its original partners
+    tags:
+      - leads
+    status: verified
+    summary: The company says it continues to be led by its original partners alongside other
+      executives. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.bozzuto.com/about-us/leadership
+        title: The Bozzuto Group Leadership | Bozzuto
+        publisher: Bozzuto
+        accessed: 2027-01-01
+        kind: company
+        quote: Founded in 1988, Bozzuto continues to be led by its original partners alongside a talented
+          group of executives who are among the most respected in their industries.

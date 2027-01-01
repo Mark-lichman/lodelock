@@ -1,0 +1,22 @@
+id: afero
+name: Afero
+country: US
+website: https://afero.io
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as CEO of the company. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://afero.io/html/home/about-afero.html
+        title: About Afero
+        publisher: Afero
+        accessed: 2027-01-01
+        kind: company
+        quote: "CEO & Co-Founder Joe is an experienced Silicon Valley entrepreneur who founded Afero to
+          re-think the way Internet of Things products and solutions are developed: by hiding
+          complexity, Afero lets developers and users focus on their data."

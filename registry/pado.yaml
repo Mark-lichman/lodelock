@@ -1,0 +1,23 @@
+id: pado
+name: PADO
+country: US
+website: https://pado.co
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to help enterprises, particularly data centers, reach
+      energy independence and operational resiliency through software. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://pado.co/about
+        title: About Us | PADO AI Orchestration - Our Mission & Team
+        publisher: PADO
+        accessed: 2027-01-01
+        kind: company
+        quote: Empower commercial enterprises, particularly data centers, to achieve energy independence and
+          greater operational resiliency through intelligent software solutions that maximize
+          profitability and drive long-term sustainability.

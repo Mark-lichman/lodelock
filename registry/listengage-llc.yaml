@@ -1,0 +1,51 @@
+id: listengage-llc
+name: ListEngage, LLC
+country: XX
+website: https://www.listengage.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The company says it is backed by Salesforce Ventures. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.listengage.com/
+        title: ListEngage
+        publisher: ListEngage, LLC
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a Salesforce Ventures-backed, Summit status, Marketing Cloud Full Stack Partner.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The company page identifies its founder as CEO. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://www.listengage.com/who-we-are/
+        title: Who We Are | ListEngage
+        publisher: ListEngage, LLC
+        accessed: 2026-12-31
+        kind: company
+        quote: Working in computer science and software development, Founder and CEO Altaf Shaikh became
+          obsessed with the idea of using new digital technology to better reach and develop
+          relationships with consumers.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company says a venture investor backs it. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://www.listengage.com/
+        title: ListEngage
+        publisher: ListEngage, LLC
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a Salesforce Ventures-backed, Summit status, Marketing Cloud Full Stack Partner.

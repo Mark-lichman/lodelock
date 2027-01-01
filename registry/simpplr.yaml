@@ -1,0 +1,83 @@
+id: simpplr
+name: Simpplr
+country: US
+website: https://simpplr.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company raised funding from named venture firms. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.simpplr.com/about/
+        title: About us - Simpplr
+        publisher: Simpplr
+        accessed: 2026-12-31
+        kind: company
+        quote: Simpplr has raised more than $131 million in multiple rounds of funding from Norwest Venture
+          Partners, Sapphire Ventures, Tola Capital, Salesforce Ventures, and Still Venture Capital.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the chief executive is a founder. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.simpplr.com/about/
+        title: About us - Simpplr
+        publisher: Simpplr
+        accessed: 2026-12-31
+        kind: company
+        quote: In our founder-CEO and the whole leadership team, you will see the expertise and energy to
+          make this happen.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company says it raised funding from venture firms. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.simpplr.com/about/
+        title: About us - Simpplr
+        publisher: Simpplr
+        accessed: 2026-12-31
+        kind: company
+        quote: Simpplr has raised more than $131 million in multiple rounds of funding from Norwest Venture
+          Partners, Sapphire Ventures, Tola Capital, Salesforce Ventures, and Still Venture Capital.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says AI agents help employees get everyday work done faster and are managed
+      by the company's teams. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.simpplr.com/
+        title: "Simpplr: #1 AI Intranet & EX Agents Platform for employee work"
+        publisher: Simpplr
+        accessed: 2026-12-31
+        kind: company
+        quote: Help employees get everyday work done faster with specialized AI agents your teams can
+          tailor, manage, and continuously improve.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to transform work for people across the world with an
+      employee experience platform. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.simpplr.com/careers/
+        title: Simpplr Careers - Fulfilling & Meaningful Jobs - Apply Today
+        publisher: Simpplr
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to transform work for billions of people across the world with the most
+          comprehensive employee experience platform.

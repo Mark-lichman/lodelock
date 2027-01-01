@@ -1,0 +1,32 @@
+id: akido
+name: Akido
+country: XX
+website: https://akidolabs.ai
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The home page says its product helps SRE and platform teams diagnose incidents and proposes
+      remediations that need approval. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://akidolabs.ai/
+        title: Akido Labs
+        publisher: Akido
+        accessed: 2026-12-31
+        kind: company
+        quote: Akido turns logs, metrics, traces, deploys, and runbooks into a searchable, reasoning-capable
+          layer so SRE and platform teams can diagnose issues quickly and automate safely.
+      - url: https://akidolabs.ai/
+        title: Akido Labs
+        publisher: Akido
+        accessed: 2026-12-31
+        kind: company
+        quote: Propose remediations (rollback, scale, config change) with approvals.

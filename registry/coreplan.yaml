@@ -1,0 +1,35 @@
+id: coreplan
+name: CorePlan
+country: AU
+website: https://www.coreplan.io
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company secured follow-on funding from an investment firm. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.coreplan.io/about
+        title: About CorePlan | Not your typical mining tech team
+        publisher: CorePlan
+        accessed: 2026-12-31
+        kind: company
+        quote: CorePlan secures $5M in follow-on funding from EVP to scale drilling program operations
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company states it has taken follow-on funding from an investment firm. Found by Claude
+      on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.coreplan.io/about
+        title: About CorePlan | Not your typical mining tech team
+        publisher: CorePlan
+        accessed: 2026-12-31
+        kind: company
+        quote: CorePlan secures $5M in follow-on funding from EVP to scale drilling program operations

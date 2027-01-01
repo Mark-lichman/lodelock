@@ -1,0 +1,21 @@
+id: ravenna
+name: Ravenna
+country: US
+website: https://ravenna.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to help teams deliver faster, smarter and more human
+      support. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ravenna.ai/about-us
+        title: About Ravenna | AI-Native Support Infrastructure
+        publisher: Ravenna
+        accessed: 2026-12-31
+        kind: company
+        quote: At Ravenna, our mission is to help teams deliver support that is faster, smarter, and more
+          human.

@@ -1,0 +1,22 @@
+id: halter
+name: Halter
+country: NZ
+website: https://www.halterhq.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The founders' story on the about page says the company began from a wish to help the
+      farming industry change for the better. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.halterhq.com/about
+        title: About Halter | Built on a New Zealand Dairy Farm
+        publisher: Halter
+        accessed: 2026-12-31
+        kind: company
+        quote: “Farmers are the backbone of our country, and I was determined to help the industry make
+          change for the better.

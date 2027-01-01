@@ -1,0 +1,21 @@
+id: dataleap
+name: Dataleap
+country: US
+website: https://dataleap.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company started because people who know how work should be done
+      usually cannot automate it. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://dataleap.ai/about
+        title: Dataleap | About us
+        publisher: Dataleap
+        accessed: 2026-12-31
+        kind: company
+        quote: We started Dataleap because of one thing we kept running into. The person who knows exactly
+          how a piece of work should be done is almost never the person who can automate it .

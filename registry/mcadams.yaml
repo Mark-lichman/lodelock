@@ -1,0 +1,23 @@
+id: mcadams
+name: McAdams
+country: US
+website: https://mcadamsco.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it has been driven by a mission to bring thoughtfulness to its work,
+      advance clients toward their vision and improve the communities it serves. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://mcadamsco.com/about/about-us
+        title: About Us | McAdams
+        publisher: McAdams
+        accessed: 2026-12-31
+        kind: company
+        quote: Since opening our doors in 1979, we’ve been driven by a mission to bring thoughtfulness to
+          every detail—advancing our clients toward their vision while improving the communities we
+          serve.

@@ -1,0 +1,22 @@
+id: claris-health
+name: Claris Health
+country: US
+website: https://www.clarishealth.org
+last_reviewed: 2027-01-01
+signals:
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The company says it is a Los Angeles based nonprofit and healthcare provider. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.clarishealth.org/
+        title: Claris Health | Free Pregnancy Services in Los Angeles
+        publisher: Claris Health
+        accessed: 2027-01-01
+        kind: company
+        quote: Claris Health is a Los Angeles based nonprofit and healthcare provider dedicated to equipping
+          and caring for individuals and their families before, during, and after pregnancy and
+          sexual-health choices.

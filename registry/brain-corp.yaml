@@ -1,0 +1,74 @@
+id: brain-corp
+name: Brain Corp
+country: US
+website: https://braincorp.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company's about page names investors that provided its funding, including venture
+      funds. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.braincorp.com/about
+        title: "About Brain Corp: Robotics, AI, and data-driven autonomy for autonomous machines and
+          industrial automation"
+        publisher: Brain Corp
+        accessed: 2027-01-01
+        kind: company
+        quote: During his tenure, Pinn was instrumental in leading Brain Corp’s transformation from a
+          robotics hardware company to a software as a service (SaaS) provider. He played a pivotal
+          role in securing over $100 million in funding from prominent investors such as the
+          SoftBank Vision Fund, Qualcomm Ventures, Hercules Capital, ClearBridge Investments, and
+          Satwik Ventures.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company names investment funds among its funders. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.braincorp.com/about
+        title: "About Brain Corp: Robotics, AI, and data-driven autonomy for autonomous machines and
+          industrial automation"
+        publisher: Brain Corp
+        accessed: 2027-01-01
+        kind: company
+        quote: He played a pivotal role in securing over $100 million in funding from prominent investors
+          such as the SoftBank Vision Fund, Qualcomm Ventures, Hercules Capital, ClearBridge
+          Investments, and Satwik Ventures.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The company says it helps workers unlock their abilities alongside intelligent machines.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.braincorp.com/careers
+        title: "Brain Corp: Join our team in robotics and AI careers"
+        publisher: Brain Corp
+        accessed: 2027-01-01
+        kind: company
+        quote: Named a top workplace by the San Diego Union Tribune and USA Today, we make life-changing
+          impacts through innovation, helping workers globally unlock their abilities in
+          orchestration with intelligent machines.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make the real world work better through automation. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.braincorp.com/about
+        title: "About Brain Corp: Robotics, AI, and data-driven autonomy for autonomous machines and
+          industrial automation"
+        publisher: Brain Corp
+        accessed: 2027-01-01
+        kind: company
+        quote: Based in San Diego, we are on a mission to make the real world work better by enabling
+          partners to accelerate their automation vision and deploy enterprise-grade robots, today.

@@ -1,0 +1,38 @@
+id: leap
+name: Leap
+country: US
+website: https://leaphealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - growth_culture
+    status: verified
+    summary: The pages say the company was founded to remove cost and difficulty from infusion therapy,
+      and that it reimburses professional development. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.leaphealth.com/about
+        title: About us — On the right side of healthcare | Leap Health
+        publisher: Leap
+        accessed: 2026-12-31
+        kind: company
+        quote: "Leap was founded to solve a problem hiding in plain sight: patients who depend on
+          life-sustaining infusion therapies are forced to navigate a system that makes care harder
+          and more expensive than it needs to be."
+      - url: https://www.leaphealth.com/about
+        title: About us — On the right side of healthcare | Leap Health
+        publisher: Leap
+        accessed: 2026-12-31
+        kind: company
+        quote: To make life-changing treatments accessible without unnecessary cost or complexity.
+      - url: https://www.leaphealth.com/careers
+        title: Health careers and open roles | Leap Health
+        publisher: Leap
+        accessed: 2026-12-31
+        kind: company
+        quote: After your first anniversary, Leap provides up to a $1,000 annual professional development
+          reimbursement to support your growth.

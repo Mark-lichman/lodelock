@@ -1,0 +1,52 @@
+id: diagrid
+name: Diagrid
+country: US
+website: https://www.diagrid.io
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company launched with money from named venture firms. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.diagrid.io/about
+        title: About Us | Diagrid
+        publisher: Diagrid
+        accessed: 2026-12-31
+        kind: company
+        quote: Diagrid launches with $24.2M from Amplify Partners and Norwest Venture Partners, along with
+          Dapr Ops Dashboard, its managed Dapr service for Kubernetes.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company reports funding from venture firms. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.diagrid.io/about
+        title: About Us | Diagrid
+        publisher: Diagrid
+        accessed: 2026-12-31
+        kind: company
+        quote: Diagrid launches with $24.2M from Amplify Partners and Norwest Venture Partners, along with
+          Dapr Ops Dashboard, its managed Dapr service for Kubernetes.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make durable execution affordable and available to every
+      team. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.diagrid.io/about
+        title: About Us | Diagrid
+        publisher: Diagrid
+        accessed: 2026-12-31
+        kind: company
+        quote: With durable execution, work picks up where it stopped instead of starting over or failing
+          silently. Our mission is to make that affordable and available everywhere, so every team
+          can use it.

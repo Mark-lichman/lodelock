@@ -1,0 +1,21 @@
+id: designing-justice-designing-spaces
+name: Designing Justice + Designing Spaces
+country: US
+website: https://designingjustice.org
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: 501(c)(3) nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The home page says the organization is a California registered 501(c)(3) organization.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://designingjustice.org/
+        title: Home - Designing Justice + Designing Spaces
+        publisher: Designing Justice + Designing Spaces
+        accessed: 2026-12-31
+        kind: company
+        quote: Designing Justice + Designing Spaces is a California registered tax-exempt 501(c)(3)
+          organization.

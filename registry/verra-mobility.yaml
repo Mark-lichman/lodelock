@@ -1,0 +1,50 @@
+id: verra-mobility
+name: Verra Mobility
+country: US
+website: https://verramobility.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: extracted
+    summary: The company says it is listed on Nasdaq under the symbol VRRM. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.verramobility.com/history/
+        title: Verra Mobility History & Growth
+        publisher: Verra Mobility
+        accessed: 2027-01-01
+        kind: company
+        quote: Listed on NASDAQ under the symbol VRRM, marking Verra Mobility’s transition to a publicly
+          traded company.
+  market_pressure:
+    value: listed on Nasdaq
+    tags:
+      - high
+    status: extracted
+    summary: The company's shares are listed on a stock exchange. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.verramobility.com/history/
+        title: Verra Mobility History & Growth
+        publisher: Verra Mobility
+        accessed: 2027-01-01
+        kind: company
+        quote: Listed on NASDAQ under the symbol VRRM, marking Verra Mobility’s transition to a publicly
+          traded company.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its purpose is to enrich lives by making mobility safer and easier.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.verramobility.com/about/purpose/
+        title: Purpose | Verra Mobility
+        publisher: Verra Mobility
+        accessed: 2027-01-01
+        kind: company
+        quote: Our purpose is to enrich lives by making mobility safer and easier .

@@ -1,0 +1,29 @@
+id: medsien
+name: Medsien
+country: US
+website: https://medsien.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The founders state the company was founded to build technology for healthcare and make an
+      impact in people's lives. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://medsien.com/company
+        title: About - Medsien
+        publisher: Medsien
+        accessed: 2026-12-31
+        kind: company
+        quote: We founded Medsien to build the most advanced technology for the industry that needs it most,
+          because, above all, we want to make a real impact in people’s lives, today and for the
+          rest of their days.
+      - url: https://medsien.com/company
+        title: About - Medsien
+        publisher: Medsien
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission at Medsien is to enable medical providers with unparalleled technology solutions
+          that can power up their practices.

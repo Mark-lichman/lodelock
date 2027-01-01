@@ -1,0 +1,20 @@
+id: primetherapeutics
+name: Primetherapeutics
+country: US
+website: https://www.primetherapeutics.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company is reimagining pharmacy solutions to provide the care it
+      wants for its loved ones. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.primetherapeutics.com/about-us
+        title: About Prime Therapeutics | Pharmacy Benefit Management - Prime Therapeutics - Portal
+        publisher: Primetherapeutics
+        accessed: 2026-12-31
+        kind: company
+        quote: We are reimagining pharmacy solutions to provide the care we want for our loved ones.

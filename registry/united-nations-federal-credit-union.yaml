@@ -1,0 +1,35 @@
+id: united-nations-federal-credit-union
+name: United Nations Federal Credit Union
+country: US
+website: https://www.unfcu.org
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The member benefits page says the credit union is a not-for-profit financial cooperative.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.unfcu.org/member-benefits/
+        title: Member Benefits | UNFCU
+        publisher: United Nations Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a not-for-profit financial cooperative.
+  capital_allocation:
+    value: reinvests all profits
+    tags:
+      - reinvest
+    status: verified
+    summary: The page states that all profits are reinvested into operations. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.unfcu.org/member-benefits/
+        title: Member Benefits | UNFCU
+        publisher: United Nations Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: This allows us to reinvest all profits back into our operations to best serve the UN
+          community.

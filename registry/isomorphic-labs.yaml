@@ -1,0 +1,54 @@
+id: isomorphic-labs
+name: Isomorphic Labs
+country: GB
+website: https://www.isomorphiclabs.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The home page says the company's founder started it in 2021, and both the home and team
+      pages list that founder as Founder and CEO. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://www.isomorphiclabs.com/
+        title: Reimagining Drug Discovery Process with AI - Isomorphic Labs
+        publisher: Isomorphic Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: That breakthrough inspired Sir Demis Hassabis to found Iso in 2021.
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+      - bold_goal
+    status: verified
+    summary: The home page quotes the founder and CEO on improving human health through AI and names a
+      goal to solve all disease and a world where disease no longer has the final say. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.isomorphiclabs.com/
+        title: Reimagining Drug Discovery Process with AI - Isomorphic Labs
+        publisher: Isomorphic Labs
+        speaker: Sir Demis Hassabis, Founder and CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: I believe there is no more important application for AI than helping to improve human health.
+          But success isn’t just coming up with one medicine. We’re building towards a systematic
+          way to discover and design medicines across many different diseases, and ultimately change
+          what it is possible to treat.
+      - url: https://www.isomorphiclabs.com/
+        title: Reimagining Drug Discovery Process with AI - Isomorphic Labs
+        publisher: Isomorphic Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: Building the technology to solve all disease
+      - url: https://www.isomorphiclabs.com/
+        title: Reimagining Drug Discovery Process with AI - Isomorphic Labs
+        publisher: Isomorphic Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: Towards a world where disease no longer has the final say.

@@ -1,0 +1,34 @@
+id: the-better-money-company
+name: The Better Money Company
+country: US
+website: https://bettermoney.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page names investors that back the company. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://bettermoney.com/
+        title: The Better Money Company
+        publisher: The Better Money Company
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by a16zcrypto, BoxGroup, Sunflower Capital, and leading fintech angels.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The home page says investors back the company. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://bettermoney.com/
+        title: The Better Money Company
+        publisher: The Better Money Company
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by a16zcrypto, BoxGroup, Sunflower Capital, and leading fintech angels.

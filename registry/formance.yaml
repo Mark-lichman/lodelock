@@ -1,0 +1,36 @@
+id: formance
+name: Formance
+country: US
+website: https://www.formance.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page describes a co-founder of the company as its CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.formance.com/about
+        title: Open Infrastructure for the Financial Internet | Formance
+        publisher: Formance
+        accessed: 2026-12-31
+        kind: company
+        quote: Co-Founder, CEO Anne-Sybille is a co-founder of Formance, where she currently oversees its
+          go-to-market and operational functions.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to turn money movement into infrastructure that teams can
+      read, test and own. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.formance.com/about
+        title: Open Infrastructure for the Financial Internet | Formance
+        publisher: Formance
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to turn money movement into infrastructure you can read, test, and own,
+          instead of a bespoke system each team rebuilds and quietly distrusts.

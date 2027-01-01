@@ -1,0 +1,38 @@
+id: eplus-technology-inc
+name: ePlus Technology, inc.
+country: US
+website: https://eplus.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: A company press release gives its Nasdaq ticker. Checked against the company's page, read
+      in full on 2027-01-01.
+    sources:
+      - url: https://www.eplus.com/who-we-are/investor-relations/press-releases/2026/12/eplus-announces-headquarters-relocation-within-herndon-virginia
+        title: ePlus Announces Headquarters Relocation within Herndon, Virginia
+        publisher: ePlus Technology, inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: "HERNDON, VA – December 01, 2026 – ePlus inc. (NASDAQ NGS: PLUS – news ) a leading integrator
+          of technology services and solutions, today announced that it has relocated its corporate
+          headquarters to a new, state-of-the-art facility in Herndon, Virginia."
+  market_pressure:
+    value: listed on Nasdaq
+    tags:
+      - high
+    status: verified
+    summary: The company's shares are listed on Nasdaq. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://www.eplus.com/who-we-are/investor-relations/press-releases/2026/12/eplus-announces-headquarters-relocation-within-herndon-virginia
+        title: ePlus Announces Headquarters Relocation within Herndon, Virginia
+        publisher: ePlus Technology, inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: "HERNDON, VA – December 01, 2026 – ePlus inc. (NASDAQ NGS: PLUS – news ) a leading integrator
+          of technology services and solutions, today announced that it has relocated its corporate
+          headquarters to a new, state-of-the-art facility in Herndon, Virginia."

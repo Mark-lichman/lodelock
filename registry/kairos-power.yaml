@@ -1,0 +1,22 @@
+id: kairos-power
+name: Kairos Power
+country: US
+website: https://www.kairospower.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states a mission to enable the world's clean energy transition. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.kairospower.com/mission
+        title: Mission | Kairos Power
+        publisher: Kairos Power
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to enable the world's clean energy transition to improve people's quality of
+          life while protecting the environment.

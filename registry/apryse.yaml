@@ -1,0 +1,38 @@
+id: apryse
+name: Apryse
+country: US
+website: https://apryse.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: private equity backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page says two private equity firms have invested in it. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://apryse.com/company
+        title: Apryse | Formerly known as PDFTron
+        publisher: Apryse
+        accessed: 2027-01-01
+        kind: company
+        quote: Apryse benefits from software industry expertise, best practices, and investment capital from
+          two of the world’s most successful private equity firms, Thoma Bravo and Silversmith
+          Capital Partners.
+  market_pressure:
+    value: private equity backed
+    tags:
+      - medium
+    status: verified
+    summary: The company reports private equity investment. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://apryse.com/company
+        title: Apryse | Formerly known as PDFTron
+        publisher: Apryse
+        accessed: 2027-01-01
+        kind: company
+        quote: Apryse benefits from software industry expertise, best practices, and investment capital from
+          two of the world’s most successful private equity firms, Thoma Bravo and Silversmith
+          Capital Partners.

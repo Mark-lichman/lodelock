@@ -1,0 +1,49 @@
+id: whop
+name: Whop
+country: US
+website: https://whop.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The site announces a Series D round led by Sequoia. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://whop.com/network/
+        title: Whop | Where the Internet Does Business
+        publisher: Whop
+        accessed: 2026-12-31
+        kind: company
+        quote: Whop announces $200M Series D led by Sequoia, pushing valuation to $5.1B.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The site says a venture firm led the company's latest funding round. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://whop.com/network/
+        title: Whop | Where the Internet Does Business
+        publisher: Whop
+        accessed: 2026-12-31
+        kind: company
+        quote: Whop announces $200M Series D led by Sequoia, pushing valuation to $5.1B.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The home page states a mission to deliver everyone a sustainable income. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://whop.com/
+        title: Whop. Create or run businesses with AI
+        publisher: Whop
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to deliver everyone a sustainable income.

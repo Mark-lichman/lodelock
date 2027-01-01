@@ -1,0 +1,41 @@
+id: better-health
+name: Better Health
+country: US
+website: https://joinbetter.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page identifies a founder as CEO of the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://joinbetter.com/pages/about-us
+        title: About Us — Better Health, Ostomy, Urology, Diabetes, Incontinence | Better Health is a Modern
+          Medical Supplier focused on delivering Diabetes, Incontinence, Urology, Ostomy, & Wound
+          Care supplies. Shop the latest CGMs, catheters, ostomy bags, and more from all the leading
+          brands.
+        publisher: Better Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Naama Stauber Breckler Better Health Founder & CEO
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to modernize the medical supplies industry. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://joinbetter.com/pages/about-us
+        title: About Us — Better Health, Ostomy, Urology, Diabetes, Incontinence | Better Health is a Modern
+          Medical Supplier focused on delivering Diabetes, Incontinence, Urology, Ostomy, & Wound
+          Care supplies. Shop the latest CGMs, catheters, ostomy bags, and more from all the leading
+          brands.
+        publisher: Better Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Better Health has a simple mission We strive to digitize and modernize the antiquated medical
+          supplies industry.

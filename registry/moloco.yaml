@@ -1,0 +1,52 @@
+id: moloco
+name: Moloco
+country: US
+website: https://moloco.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company reports a Series C financing round led by Tiger Global. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.moloco.com/company/newsroom
+        title: Newsroom | Moloco
+        publisher: Moloco
+        accessed: 2027-01-01
+        kind: company
+        quote: Moloco closes $150 million Series C financing led by Tiger Global to bring transparent
+          machine learning algorithms to all
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company reports venture financing from a named investor. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.moloco.com/company/newsroom
+        title: Newsroom | Moloco
+        publisher: Moloco
+        accessed: 2027-01-01
+        kind: company
+        quote: Moloco closes $150 million Series C financing led by Tiger Global to bring transparent
+          machine learning algorithms to all
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it began from a shared mission to build an advertising AI engine for the
+      open internet. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.moloco.com/company/about
+        title: About Moloco | AI Advertising for the Open Internet
+        publisher: Moloco
+        accessed: 2027-01-01
+        kind: company
+        quote: "Founded in 2013 by machine learning engineers who had built AI advertising systems inside
+          the world's largest technology companies, Moloco (short for Machine Learning Company)
+          began from a shared mission: to build that same engine for the open internet."

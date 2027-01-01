@@ -1,0 +1,69 @@
+id: decodahealth
+name: Decodahealth
+country: US
+website: https://decodahealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed (Y Combinator seed)
+    tags:
+      - venture
+    status: verified
+    summary: The blog says the company raised a $4.5M seed round led by Y Combinator. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://decodahealth.com/blog
+        title: Decoda Health Blog | Practice Management Insights
+        publisher: Decodahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Decoda Health raised a $4.5M seed round led by Y Combinator to build the AI-native operating
+          system for the next generation of clinical care.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The blog says the company raised a seed round led by Y Combinator. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://decodahealth.com/blog
+        title: Decoda Health Blog | Practice Management Insights
+        publisher: Decodahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Decoda Health raised a $4.5M seed round led by Y Combinator to build the AI-native operating
+          system for the next generation of clinical care.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - customer_support
+        - clinical_documentation
+    status: verified
+    summary: The FAQ says the AI front desk answers when staff cannot and can hand calls to a person,
+      and that AI-drafted notes stay drafts until a provider signs them. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://decodahealth.com/
+        title: Decoda | Redefining the EMR for Modern Elective Care
+        publisher: Decodahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: It answers when your team can’t pick up, and it can pass the call to a person. Your staff see
+          every conversation and what changed on the calendar.
+      - url: https://decodahealth.com/
+        title: Decoda | Redefining the EMR for Modern Elective Care
+        publisher: Decodahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Notes stay drafts until a provider reviews and signs them. Changes from Ask Decoda wait until
+          someone approves them.
+      - url: https://decodahealth.com/
+        title: Decoda | Redefining the EMR for Modern Elective Care
+        publisher: Decodahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Decoda listens while you treat and drafts the note in your own template.

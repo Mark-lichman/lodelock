@@ -1,0 +1,22 @@
+id: ivo-inc
+name: Ivo Inc.
+country: US
+website: https://www.ivo.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was built to solve manual, fragmented contract workflows and transform
+      contracting work. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ivo.ai/about-us
+        title: About Us | Ivo
+        publisher: Ivo Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Ivo was founded by an attorney who saw firsthand how manual, fragmented contract workflows
+          slow down business, introduce risk, and drain legal teams. To solve these challenges, a
+          team of lawyers, technologists, and operators built Ivo to transform contracting work.

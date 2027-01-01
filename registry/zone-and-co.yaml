@@ -1,0 +1,50 @@
+id: zone-and-co
+name: Zone & Co
+country: US
+website: https://zoneandco.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: private equity-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it is fully backed by Insight Partners, a private equity firm. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.zoneandco.com/company
+        title: About Zone & Co | Building the Future of Finance Tech
+        publisher: Zone & Co
+        accessed: 2027-01-01
+        kind: company
+        quote: Zone is 100% backed by Insight Partners, one of the world’s top private equity firms in SaaS
+          and FinTech innovation and built on a decade-long partnership with Oracle NetSuite.
+  market_pressure:
+    value: private equity-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says a private equity firm backs it. Checked against the company's page, read
+      in full on 2027-01-01.
+    sources:
+      - url: https://www.zoneandco.com/company
+        title: About Zone & Co | Building the Future of Finance Tech
+        publisher: Zone & Co
+        accessed: 2027-01-01
+        kind: company
+        quote: Zone is 100% backed by Insight Partners, one of the world’s top private equity firms in SaaS
+          and FinTech innovation and built on a decade-long partnership with Oracle NetSuite.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The company says its AI removes manual keying while finance staff keep the judgment.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.zoneandco.com/
+        title: Zone & Co | NetSuite Apps for Automated Financial Operations
+        publisher: Zone & Co
+        accessed: 2027-01-01
+        kind: company
+        quote: AI removes the keying. Finance keeps the judgement.

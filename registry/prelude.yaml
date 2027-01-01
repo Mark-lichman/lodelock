@@ -1,0 +1,49 @@
+id: prelude
+name: Prelude
+country: FR
+website: https://www.prelude.so
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says a Series A was led by 20VC with other investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://prelude.so/careers
+        title: Careers at Prelude | Open Roles
+        publisher: Prelude
+        accessed: 2026-12-31
+        kind: company
+        quote: Series A led by 20VC, with Singular, Seedcamp, Deel, and FDJ United Ventures.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states it raised a Series A from venture investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://prelude.so/careers
+        title: Careers at Prelude | Open Roles
+        publisher: Prelude
+        accessed: 2026-12-31
+        kind: company
+        quote: Series A led by 20VC, with Singular, Seedcamp, Deel, and FDJ United Ventures.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was started to fix the difficulty of authentication. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://prelude.so/careers
+        title: Careers at Prelude | Open Roles
+        publisher: Prelude
+        accessed: 2026-12-31
+        kind: company
+        quote: Authentication was a nightmare for us and for our friends in other companies - we started
+          Prelude to fix it.

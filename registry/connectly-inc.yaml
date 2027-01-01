@@ -1,0 +1,34 @@
+id: connectly-inc
+name: Connectly Inc
+country: US
+website: https://www.connectly.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page says it is backed by named investors including venture firms. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.connectly.ai/en/company
+        title: About us | Connectly
+        publisher: Connectly Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Unusual Ventures · Alibaba · Volpe Capital
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states that venture investors back it. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.connectly.ai/en/company
+        title: About us | Connectly
+        publisher: Connectly Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Unusual Ventures · Alibaba · Volpe Capital

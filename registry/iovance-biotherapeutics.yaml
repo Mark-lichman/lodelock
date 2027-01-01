@@ -1,0 +1,21 @@
+id: iovance-biotherapeutics
+name: Iovance Biotherapeutics
+country: US
+website: https://iovance.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company's purpose is to deliver personalized cell therapies to
+      patients in need. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.iovance.com/about-iovance-biotherapeutics/
+        title: About Us – Iovance Biotherapeutics
+        publisher: Iovance Biotherapeutics
+        accessed: 2026-12-31
+        kind: company
+        quote: Our passion and purpose are to deliver personalized cell therapies to patients in need as
+          quickly and efficiently as possible.

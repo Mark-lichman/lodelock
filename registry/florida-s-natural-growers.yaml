@@ -1,0 +1,66 @@
+id: florida-s-natural-growers
+name: Florida's Natural Growers
+country: US
+website: https://www.floridasnatural.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: farmer-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The careers page says the company is a farmer-owned cooperative. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.floridasnatural.com/careers
+        title: Careers | Florida&#039;s Natural
+        publisher: Florida's Natural Growers
+        accessed: 2026-12-31
+        kind: company
+        quote: As a farmer-owned cooperative, taking care of people is personal.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The careers page says the company is a farmer-owned cooperative. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.floridasnatural.com/careers
+        title: Careers | Florida&#039;s Natural
+        publisher: Florida's Natural Growers
+        accessed: 2026-12-31
+        kind: company
+        quote: As a farmer-owned cooperative, taking care of people is personal.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - long_term_intent
+      - people_commitment
+    status: verified
+    summary: The company states the goal it was founded with, says its farmers intend to continue for
+      another 90 or more years, and says taking care of people is personal. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.floridasnatural.com/our-story
+        title: Our Story | Florida&#039;s Natural
+        publisher: Florida's Natural Growers
+        accessed: 2026-12-31
+        kind: company
+        quote: We founded our cooperative with one goal – to bring the very best citrus products to homes
+          across America.
+      - url: https://www.floridasnatural.com/our-story
+        title: Our Story | Florida&#039;s Natural
+        publisher: Florida's Natural Growers
+        accessed: 2026-12-31
+        kind: company
+        quote: Our farmers have every intention of growing, sharing and cultivating that goodness for
+          another 90+ years.
+      - url: https://www.floridasnatural.com/careers
+        title: Careers | Florida&#039;s Natural
+        publisher: Florida's Natural Growers
+        accessed: 2026-12-31
+        kind: company
+        quote: As a farmer-owned cooperative, taking care of people is personal. We have a collection of
+          benefits designed to help you flourish inside and outside of work.

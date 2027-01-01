@@ -1,0 +1,54 @@
+id: avidxchange-inc
+name: AvidXchange, Inc.
+country: US
+website: https://www.avidxchange.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: a co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The leadership page says a co-founder is CEO and board chairman. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.avidxchange.com/about/leadership/
+        title: Executive Leadership Team & Board Members | AvidXchange
+        publisher: AvidXchange, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Michael Praeger is AvidXchange’s Chief Executive Officer, Co-Founder, and Board Chairman.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - bookkeeping
+    status: verified
+    summary: The company states its AI-powered accounts payable software reduces manual work so people
+      can focus on higher-value decisions. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.avidxchange.com/about/
+        title: About AvidXchange | AP Automation Company
+        publisher: AvidXchange, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, we’re helping finance teams move beyond automation with AI-powered accounts payable
+          software that reduces manual work, strengthens financial controls, and improves payment
+          performance, so people can focus on higher-value decisions.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its founding mission was to transform how mid-market businesses receive,
+      manage and pay bills. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.avidxchange.com/about/
+        title: About AvidXchange | AP Automation Company
+        publisher: AvidXchange, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: "When AvidXchange was founded in 2000, our mission was simple: transform the way mid-market
+          businesses receive, manage, and pay their bills."

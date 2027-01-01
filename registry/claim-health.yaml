@@ -1,0 +1,49 @@
+id: claim-health
+name: Claim Health
+country: US
+website: https://www.claimhealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page lists venture firms and an accelerator under the investors that back the
+      company. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.claimhealth.com/
+        title: Claim Health
+        publisher: Claim Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by world-class investors Y Combinator
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The home page lists venture firms and an accelerator under the investors that back the
+      company. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.claimhealth.com/
+        title: Claim Health
+        publisher: Claim Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by world-class investors Y Combinator
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was built because getting patients the care they need
+      should not be so hard. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.claimhealth.com/about-us
+        title: Claim Health | About Us
+        publisher: Claim Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We don't think it should be this hard to get a patient the care they need. That's why we
+          built Claim Health.

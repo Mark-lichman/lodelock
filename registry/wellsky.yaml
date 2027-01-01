@@ -1,0 +1,81 @@
+id: wellsky
+name: Wellsky
+country: US
+website: https://wellsky.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: private equity-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The history page says the company became private through an acquisition and later gained
+      new investment from investment firms. Found by Claude on the company's own pages. Not yet read
+      by a maintainer.
+    sources:
+      - url: https://wellsky.com/about-us/history/
+        title: History - WellSky
+        publisher: Wellsky
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2012, we became a private company as a result of the Thoma Bravo acquisition.
+      - url: https://wellsky.com/about-us/history/
+        title: History - WellSky
+        publisher: Wellsky
+        accessed: 2026-12-31
+        kind: company
+        quote: Gained new investment from Leonard Green & Partners and TPG.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The history page says the company is private and has gained investment from investment
+      firms. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://wellsky.com/about-us/history/
+        title: History - WellSky
+        publisher: Wellsky
+        accessed: 2026-12-31
+        kind: company
+        quote: Gained new investment from Leonard Green & Partners and TPG.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states its mission and says it is committed to a world where need does not
+      hinder anyone's health. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://wellsky.com/about-us/
+        title: About Us - WellSky
+        publisher: Wellsky
+        accessed: 2026-12-31
+        kind: company
+        quote: At WellSky ® , our mission is to support high quality providers, community organizations, and
+          payers with superior solutions that improve outcomes through efficiency, intelligence, and
+          connection.
+      - url: https://wellsky.com/
+        title: Welcome to WellSky® Creating smarter solutions for whole person care
+        publisher: Wellsky
+        accessed: 2026-12-31
+        kind: company
+        quote: WellSky ® is committed to building a world where no one’s health is hindered by need.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The company says its AI reduces documentation time and gives clinicians more time with
+      patients. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://wellsky.com/
+        title: Welcome to WellSky® Creating smarter solutions for whole person care
+        publisher: Wellsky
+        accessed: 2026-12-31
+        kind: company
+        quote: Explore how SkySense™ helps reduce documentation time, streamline workflows, and give
+          clinicians more time with patients.

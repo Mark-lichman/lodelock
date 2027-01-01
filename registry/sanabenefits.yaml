@@ -1,0 +1,39 @@
+id: sanabenefits
+name: Sanabenefits
+country: US
+website: https://www.sanabenefits.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: mission to make healthcare affordable; states a commitment on how employees are treated
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The careers page states a mission to make quality healthcare understandable, accessible and
+      affordable, and a culture that treats every employee like an owner. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.sanabenefits.com/careers/
+        title: Careers | Sana Benefits
+        publisher: Sanabenefits
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2017, we recognized the flaws in the American healthcare system and took action to address
+          them by founding Sana with a mission to make quality healthcare understandable,
+          accessible, and affordable.
+      - url: https://www.sanabenefits.com/careers/
+        title: Careers | Sana Benefits
+        publisher: Sanabenefits
+        accessed: 2026-12-31
+        kind: company
+        quote: Our culture transcends typical perks like ping pong tables; instead, we focus on
+          transparency, respect, and empowerment, treating every employee like an owner and avoiding
+          micromanagement.
+      - url: https://www.sanabenefits.com/careers/
+        title: Careers | Sana Benefits
+        publisher: Sanabenefits
+        accessed: 2026-12-31
+        kind: company
+        quote: We view failures as opportunities to grow as individuals and as a company.

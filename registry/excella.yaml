@@ -1,0 +1,36 @@
+id: excella
+name: Excella
+country: US
+website: https://excella.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The awards page names a co-founder as the company's Chief Executive Officer. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.excella.com/about-excella/awards
+        title: Awards | Recognize Our Exceptional Experts & Company Honors | Excella
+        publisher: Excella
+        accessed: 2026-12-31
+        kind: company
+        quote: Burton White, Co-founder and Chief Executive Officer, has been named a winner of the 2024
+          WashingtonExec Chief Officer Awards, Chief Executive Officer category.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to empower organizations to realize their future through
+      technology. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.excella.com/about-excella
+        title: About Excella | Let Your Bold Ideas Become Reality
+        publisher: Excella
+        accessed: 2026-12-31
+        kind: company
+        quote: Excella was founded in 2002 to empower organizations to realize their future through
+          technology.

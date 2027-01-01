@@ -1,0 +1,50 @@
+id: citizens-equity-first-credit-union
+name: Citizens Equity First Credit Union
+country: US
+website: https://www.cefcu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by its members
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says there are no outside investors and that members who borrow and save are the
+      owners. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cefcu.com/personal/learn/membership-benefits.html
+        title: CEFCU Membership Benefits — Unlocking Financial Advantages - CEFCU
+        publisher: Citizens Equity First Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Have no outside investors Those who borrow and save with us are the owners.
+  market_pressure:
+    value: low, no outside investors
+    tags:
+      - low
+    status: verified
+    summary: The site says the credit union has no outside investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cefcu.com/personal/learn/membership-benefits.html
+        title: CEFCU Membership Benefits — Unlocking Financial Advantages - CEFCU
+        publisher: Citizens Equity First Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Have no outside investors Those who borrow and save with us are the owners.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The careers page says the credit union is committed to employees through development,
+      education and benefits. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cefcu.com/careers.html
+        title: CEFCU Careers — Service and Support Positions, Internships - CEFCU
+        publisher: Citizens Equity First Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As an employer, CEFCU is committed to our employees through professional growth and
+          development, on-going educational opportunities, and great benefits.

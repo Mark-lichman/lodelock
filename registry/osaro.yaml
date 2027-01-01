@@ -1,0 +1,71 @@
+id: osaro
+name: Osaro
+country: US
+website: https://www.osaro.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The home page names the company's CEO and Founder in a 2017 timeline entry, and the about
+      page lists the same person as CEO and co-founder. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://www.osaro.com/
+        title: OSARO® | Revolutionizing Warehouse Automation
+        publisher: Osaro
+        accessed: 2026-12-31
+        kind: company
+        quote: OSARO CEO and Founder Derik Pridmore talks about industrial robotics and deep reinforcement
+          learning at O'Reilly 2017 Artificial Intelligence conference in San Francisco.
+  founder_mission:
+    value: states a founding vision
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company began with a vision to bring adaptable AI-powered robotics
+      into the real world. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.osaro.com/about
+        title: OSARO | About Us
+        publisher: Osaro
+        accessed: 2026-12-31
+        kind: company
+        quote: "OSARO began with a vision: to bring adaptable, AI-powered robotics into the real world."
+      - url: https://www.osaro.com/about
+        title: OSARO | About Us
+        publisher: Osaro
+        accessed: 2026-12-31
+        kind: company
+        quote: Our longevity reflects disciplined execution, deep technical expertise, and a company built
+          for staying power — not short-term hype.
+  automation_stance:
+    product:
+      tags:
+        - replaces_roles
+        - augments_workers
+      helps:
+        - warehouse
+      replaces:
+        - warehouse
+    status: verified
+    summary: A datasheet description calls its robotic kitting system a direct replacement for manual
+      kitting stations. A case study description says a customer used the robots to increase
+      capacity and elevate its workforce. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.osaro.com/media
+        title: OSARO® | News &amp; Media
+        publisher: Osaro
+        accessed: 2026-12-31
+        kind: company
+        quote: Utilize machine learning and provide a direct replacement for manial kitting stations.
+      - url: https://www.osaro.com/media
+        title: OSARO® | News &amp; Media
+        publisher: Osaro
+        accessed: 2026-12-31
+        kind: company
+        quote: How a print-on-demand leader used its first move into robotics to increase capacity, elevate
+          its workforce, and keep scaling.

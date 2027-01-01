@@ -1,0 +1,50 @@
+id: otter-ai
+name: Otter.ai
+country: US
+website: https://otter.ai
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: A press release headline says the company raised a Series B led by an investment firm.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://otter.ai/press
+        title: "Otter.ai Press: Latest News and Announcements | Otter.ai"
+        publisher: Otter.ai
+        accessed: 2027-01-01
+        kind: company
+        quote: Otter.ai raises $50 million Series B led by Spectrum Equity to address over a billion users
+          of online meetings
+  market_pressure:
+    value: medium, investor backed
+    tags:
+      - medium
+    status: verified
+    summary: The press page says an investment firm led the company's Series B. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://otter.ai/press
+        title: "Otter.ai Press: Latest News and Announcements | Otter.ai"
+        publisher: Otter.ai
+        accessed: 2027-01-01
+        kind: company
+        quote: Otter.ai raises $50 million Series B led by Spectrum Equity to address over a billion users
+          of online meetings
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to create tools that free people to do their best work.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://otter.ai/careers
+        title: Otter.ai Careers - Join the AI Revolution!
+        publisher: Otter.ai
+        accessed: 2027-01-01
+        kind: company
+        quote: Join us on our mission to create smarter tools that free people up to do their best work.

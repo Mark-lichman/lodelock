@@ -1,0 +1,34 @@
+id: bosch-rexroth
+name: Bosch Rexroth
+country: DE
+website: https://www.boschrexroth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: wholly owned subsidiary of Bosch
+    tags:
+      - parent
+    status: verified
+    summary: The culture page says the company is a 100 percent subsidiary within Bosch. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.boschrexroth.com/en/dc/company/purpose-and-culture/
+        title: Purpose and Culture
+        publisher: Bosch Rexroth
+        accessed: 2026-12-31
+        kind: company
+        quote: As a 100 percent subsidiary, we are part of the Bosch family.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that its purpose is to move industries to make the planet a better
+      place. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.boschrexroth.com/en/dc/company/purpose-and-culture/
+        title: Purpose and Culture
+        publisher: Bosch Rexroth
+        accessed: 2026-12-31
+        kind: company
+        quote: We move industries to make our planet a better place. That’s our purpose.

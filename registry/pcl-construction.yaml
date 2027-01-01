@@ -1,0 +1,37 @@
+id: pcl-construction
+name: PCL Construction
+country: XX
+website: https://www.pcl.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: 100 percent employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The home page says the company is 100 percent employee-owned. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pcl.com/us/en
+        title: PCL Construction
+        publisher: PCL Construction
+        accessed: 2026-12-31
+        kind: company
+        quote: As a company that is 100 percent employee-owned, we collaborate and innovate to help our
+          partners thrive.
+  market_pressure:
+    value: low, employee-owned
+    tags:
+      - low
+    status: verified
+    summary: The home page says the company is fully employee-owned. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.pcl.com/us/en
+        title: PCL Construction
+        publisher: PCL Construction
+        accessed: 2026-12-31
+        kind: company
+        quote: As a company that is 100 percent employee-owned, we collaborate and innovate to help our
+          partners thrive.

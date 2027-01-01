@@ -1,0 +1,35 @@
+id: zero-to-three
+name: ZERO TO THREE
+country: US
+website: https://zerotothree.org
+last_reviewed: 2027-01-01
+signals:
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The organization says it is a nonprofit that relies on grants and donations. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.zerotothree.org/about/mission-vision/
+        title: "Mission & Vision: Our Commitment to Early Childhood"
+        publisher: ZERO TO THREE
+        accessed: 2027-01-01
+        kind: company
+        quote: As a nonprofit early childhood-focused organization, ZERO TO THREE relies on grants and
+          donations to continue our invaluable work.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The organization states its mission is to ensure all babies have a strong start in life.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.zerotothree.org/about/mission-vision/
+        title: "Mission & Vision: Our Commitment to Early Childhood"
+        publisher: ZERO TO THREE
+        accessed: 2027-01-01
+        kind: company
+        quote: ZERO TO THREE's mission is to ensure all babies have a strong start in life.

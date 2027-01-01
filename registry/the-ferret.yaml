@@ -1,0 +1,36 @@
+id: the-ferret
+name: The Ferret
+country: GB
+website: https://www.theferret.scot
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned co-operative
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says The Ferret is a journalism co-operative owned by its members, not by
+      billionaires or corporations. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.theferret.scot/about/
+        title: About us
+        publisher: The Ferret
+        accessed: 2026-12-31
+        kind: company
+        quote: The Ferret is an independent, investigative journalism co-operative based in Scotland and
+          owned by its members, not by billionaires or corporations.
+  market_pressure:
+    value: owned by its members
+    tags:
+      - low
+    status: verified
+    summary: The about page says the company is owned by its members rather than by billionaires or
+      corporations. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.theferret.scot/about/
+        title: About us
+        publisher: The Ferret
+        accessed: 2026-12-31
+        kind: company
+        quote: The Ferret is an independent, investigative journalism co-operative based in Scotland and
+          owned by its members, not by billionaires or corporations.

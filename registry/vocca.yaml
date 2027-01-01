@@ -1,0 +1,63 @@
+id: vocca
+name: Vocca
+country: FR
+website: https://www.vocca.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says a venture firm led the company's Series A round. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://vocca.com/en/about
+        title: About Vocca | The AI platform transforming access to care
+        publisher: Vocca
+        accessed: 2026-12-31
+        kind: company
+        quote: In October 2026, Vocca raises a $20M Series A led by Norrsken VC.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page says the company raised a venture-led round. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://vocca.com/en/about
+        title: About Vocca | The AI platform transforming access to care
+        publisher: Vocca
+        accessed: 2026-12-31
+        kind: company
+        quote: In October 2026, Vocca raises a $20M Series A led by Norrsken VC.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The home page says the product answers and books patient calls, leaving staff the
+      situations that need a human. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://vocca.com/en
+        title: Voice AI for Healthcare | Vocca, the AI Agent for Patient Calls
+        publisher: Vocca
+        accessed: 2026-12-31
+        kind: company
+        quote: It also places outbound calls for reminders and follow-ups, so your team only handles the
+          situations that need a human.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a mission to give healthcare teams their time back. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://vocca.com/en
+        title: Voice AI for Healthcare | Vocca, the AI Agent for Patient Calls
+        publisher: Vocca
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission: give healthcare teams their time back."

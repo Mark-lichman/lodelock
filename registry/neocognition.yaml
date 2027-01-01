@@ -1,0 +1,57 @@
+id: neocognition
+name: NeoCognition
+country: US
+website: https://neocognition.io
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page thanks Cambium Capital, Walden Catalyst Ventures and Vista Equity Partners,
+      among others, for their support. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://neocognition.io/
+        title: NeoCognition
+        publisher: NeoCognition
+        accessed: 2026-12-31
+        kind: company
+        quote: We are grateful for the support by Cambium Capital, Walden Catalyst Ventures, Vista Equity
+          Partners and individuals including Lip-Bu Tan, Ion Stoica, Dawn Song, Luke Zettlemoyer,
+          Ruslan Salakhutdinov, and others.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture and equity firms that support it. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://neocognition.io/
+        title: NeoCognition
+        publisher: NeoCognition
+        accessed: 2026-12-31
+        kind: company
+        quote: We are grateful for the support by Cambium Capital, Walden Catalyst Ventures, Vista Equity
+          Partners and individuals including Lip-Bu Tan, Ion Stoica, Dawn Song, Luke Zettlemoyer,
+          Ruslan Salakhutdinov, and others.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says the agents are meant to make human expertise more abundant rather than
+      replace it. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://neocognition.io/
+        title: NeoCognition
+        publisher: NeoCognition
+        accessed: 2026-12-31
+        kind: company
+        quote: "Their purpose is not to replace human expertise, but to make it more abundant: to put
+          frontier-grade capability in far more hands, raise the baseline of what any person or
+          organization can do, and unlock what people are able to create."

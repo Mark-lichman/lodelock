@@ -1,0 +1,52 @@
+id: westat
+name: Westat
+country: US
+website: https://www.westat.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The About page says Westat is an employee-owned firm. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.westat.com/about-westat/
+        title: About Westat - Westat
+        publisher: Westat
+        accessed: 2026-12-31
+        kind: company
+        quote: As an employee-owned firm, we are highly motivated to produce outstanding work and maintain
+          exceptional client relationships.
+  market_pressure:
+    value: low, employee-owned
+    tags:
+      - low
+    status: verified
+    summary: The page says the firm is employee-owned, so no outside investors are named as owners.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.westat.com/about-westat/
+        title: About Westat - Westat
+        publisher: Westat
+        accessed: 2026-12-31
+        kind: company
+        quote: As an employee-owned firm, we are highly motivated to produce outstanding work and maintain
+          exceptional client relationships.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The About page states the company mission. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.westat.com/about-westat/
+        title: About Westat - Westat
+        publisher: Westat
+        accessed: 2026-12-31
+        kind: company
+        quote: We improve lives by delivering exceptional data-driven research and technical assistance,
+          fostering insights and solutions to advance health, education, and social and economic
+          opportunity.

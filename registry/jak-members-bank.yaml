@@ -1,0 +1,37 @@
+id: jak-members-bank
+name: JAK Members Bank
+country: XX
+website: https://www.jak.se
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: owned by its members
+    tags:
+      - cooperative
+    status: verified
+    summary: The page says the bank is owned by its members, with one vote per member. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.jak.se/
+        title: JAK Medlemsbank
+        publisher: JAK Members Bank
+        accessed: 2026-12-31
+        kind: company
+        quote: Banken ägs av sina medlemmar och finns till för sina medlemmar. En medlem, en röst och ingen
+          kan köpa sig mer inflytande.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The page says the bank is owned by its members and that no one can buy more influence.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.jak.se/
+        title: JAK Medlemsbank
+        publisher: JAK Members Bank
+        accessed: 2026-12-31
+        kind: company
+        quote: Banken ägs av sina medlemmar och finns till för sina medlemmar. En medlem, en röst och ingen
+          kan köpa sig mer inflytande.

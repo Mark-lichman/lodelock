@@ -1,0 +1,36 @@
+id: elroy-air
+name: Elroy Air
+country: US
+website: https://elroyair.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: A company press release gives its Nasdaq listing. Checked against the company's page, read
+      in full on 2027-01-01.
+    sources:
+      - url: https://elroyair.com/company/news/press-releases/elroy-air-and-inflection-point-complete-business-combination/
+        title: Elroy Air and Inflection Point Acquisition Corp. VII Complete Business Combination
+        publisher: Elroy Air
+        accessed: 2027-01-01
+        kind: company
+        quote: "Elroy Air, Inc. (Nasdaq: ELRY) is a U.S.-based technology developer of autonomous
+          heavy-cargo drones for commercial, rapid response and defense logistics."
+  market_pressure:
+    value: listed on Nasdaq
+    tags:
+      - high
+    status: verified
+    summary: The company is listed on Nasdaq. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://elroyair.com/company/news/press-releases/elroy-air-and-inflection-point-complete-business-combination/
+        title: Elroy Air and Inflection Point Acquisition Corp. VII Complete Business Combination
+        publisher: Elroy Air
+        accessed: 2027-01-01
+        kind: company
+        quote: "Elroy Air, Inc. (Nasdaq: ELRY) is a U.S.-based technology developer of autonomous
+          heavy-cargo drones for commercial, rapid response and defense logistics."

@@ -1,0 +1,24 @@
+id: ujet
+name: UJET
+country: US
+website: https://ujet.cx
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - call_center
+    status: verified
+    summary: The company describes technology that uses AI to augment human conversations and help
+      contact center agents. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://ujet.cx/glossary
+        title: Glossary | UJET
+        publisher: UJET
+        accessed: 2027-01-01
+        kind: company
+        quote: UJET technology that augments human conversations with artificial intelligence.
+          Conversational AI technology helps the agent deliver the best possible customer
+          experience.

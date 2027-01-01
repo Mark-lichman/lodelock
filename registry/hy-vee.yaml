@@ -1,0 +1,41 @@
+id: hy-vee
+name: Hy-Vee
+country: XX
+website: https://www.hy-vee.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The careers page says the company has an employee-ownership structure and that everyone
+      working there has a stake. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hy-vee.com/corporate/careers/
+        title: Careers | Hy-Vee
+        publisher: Hy-Vee
+        accessed: 2026-12-31
+        kind: company
+        quote: From courtesy clerks to corporate executives, everyone at Hy-Vee has a stake in our company's
+          growth. Our employee-ownership structure means that when you become part of Hy-Vee, you
+          have the chance to contribute to our future and improve every aspect of the customer
+          experience.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The careers page says the company has an employee-ownership structure. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hy-vee.com/corporate/careers/
+        title: Careers | Hy-Vee
+        publisher: Hy-Vee
+        accessed: 2026-12-31
+        kind: company
+        quote: From courtesy clerks to corporate executives, everyone at Hy-Vee has a stake in our company's
+          growth. Our employee-ownership structure means that when you become part of Hy-Vee, you
+          have the chance to contribute to our future and improve every aspect of the customer
+          experience.

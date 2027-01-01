@@ -1,0 +1,54 @@
+id: labcorp
+name: Labcorp
+country: XX
+website: https://www.labcorp.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  layoffs:
+    status: claimed
+    summary: 2 WARN notices name Labcorp. Matched by the exact company name, so check that each notice
+      is this company.
+    events:
+      - date: 2024-02-02
+        count: 239
+        summary: WARN notice for Labcorp, Somerset, NJ.
+        status: claimed
+        sources:
+          - url: https://github.com/biglocalnews/warn-github-flow/blob/transformer/data/warn-transformer/processed/consolidated.csv
+            title: WARN notices from state records (NJ)
+            publisher: Big Local News, Stanford University
+            accessed: 2026-12-31
+            kind: primary
+      - date: 2024-11-22
+        count: 65
+        summary: WARN notice for Labcorp, MELBOURNE, FL, filed 2024-09-16.
+        status: claimed
+        sources:
+          - url: https://github.com/biglocalnews/warn-github-flow/blob/transformer/data/warn-transformer/processed/consolidated.csv
+            title: WARN notices from state records (FL)
+            publisher: Big Local News, Stanford University
+            accessed: 2026-12-31
+            kind: primary
+    searched:
+      - California EDD WARN report, July 2026 to date
+      - Texas Workforce Commission WARN listings, 2024 to 2026
+      - Big Local News WARN notices from about 40 other states and DC
+    open_questions:
+      - The company name is one word, so the notice is likely another company with that name. Check
+        the place and the date.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company works to advance health and improve lives. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.labcorp.com/about
+        title: "About Labcorp: Global life sciences and healthcare | Labcorp"
+        publisher: Labcorp
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a company of scientists, technologists, and innovators working tirelessly to advance
+          health and improve lives for people at every stage of their health journey.

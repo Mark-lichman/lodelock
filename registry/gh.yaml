@@ -1,0 +1,28 @@
+id: gh
+name: Gh
+country: US
+website: https://guardanthealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The careers page states the mission and says the company supports each employee's learning
+      and growth. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://guardanthealth.com/careers/
+        title: Careers at Guardant Health
+        publisher: Gh
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to conquer cancer with data and empower the healthcare community to help
+          preserve the promise of every human life.
+      - url: https://guardanthealth.com/careers/
+        title: Careers at Guardant Health
+        publisher: Gh
+        accessed: 2026-12-31
+        kind: company
+        quote: We foster a culture of growth, where we support each employee’s eagerness to learn and grow.

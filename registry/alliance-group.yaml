@@ -1,0 +1,53 @@
+id: alliance-group
+name: Alliance Group
+country: NZ
+website: https://www.alliance.co.nz
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: 100 per cent farmer-owned co-operative
+    tags:
+      - cooperative
+    status: verified
+    summary: A company press release describes Alliance Group as New Zealand's only 100 per cent
+      farmer-owned red meat co-operative. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.alliance.co.nz/governance-change-at-alliance-group/
+        title: Governance Change At Alliance Group | Alliance Group NZ
+        publisher: Alliance Group
+        accessed: 2026-12-31
+        kind: company
+        quote: Alliance Group, New Zealand’s only 100 per cent farmer-owned red meat co-operative, has today
+          announced a new chair for the company.
+  market_pressure:
+    value: low, farmer-owned co-operative
+    tags:
+      - low
+    status: verified
+    summary: The company says it is 100 per cent farmer-owned and a co-operative, with no outside
+      investors named. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.alliance.co.nz/governance-change-at-alliance-group/
+        title: Governance Change At Alliance Group | Alliance Group NZ
+        publisher: Alliance Group
+        accessed: 2026-12-31
+        kind: company
+        quote: Alliance Group, New Zealand’s only 100 per cent farmer-owned red meat co-operative, has today
+          announced a new chair for the company.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The Why Alliance text on the About page states that the company exists to create prosperity
+      for its farmers. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.alliance.co.nz/about-us/
+        title: NZ Free-Range Grass-Fed Meat | Alliance Group NZ
+        publisher: Alliance Group
+        accessed: 2026-12-31
+        kind: company
+        quote: We partner with farmers to produce the world’s finest red meat. We exist to create prosperity
+          for our farmers by taking the results of their expertise and hard work to deliver healthy,
+          natural food products to consumers all over the world.

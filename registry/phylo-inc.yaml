@@ -1,0 +1,22 @@
+id: phylo-inc
+name: Phylo, Inc.
+country: US
+website: https://phylo.bio
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company is dedicated to accelerating discoveries for biomedical
+      scientists through agentic intelligence. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://phylo.bio/about
+        title: About Us | Phylo
+        publisher: Phylo, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Phylo is an applied research lab dedicated to studying agentic intelligence to accelerate
+          discoveries for every biomedical scientist.

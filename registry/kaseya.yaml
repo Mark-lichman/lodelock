@@ -1,0 +1,37 @@
+id: kaseya
+name: Kaseya
+country: US
+website: https://kaseya.com
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - sells_headcount_cuts
+    status: verified
+    summary: The company says its AI agents expand the customer team's capacity so it can serve more
+      without adding headcount. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.kaseya.com/platform/intelligence/
+        title: Kaseya Intelligence | AI Automation for MSPs and IT Teams
+        publisher: Kaseya
+        accessed: 2027-01-01
+        kind: company
+        quote: When both humans and AI agents have API access, autonomous operations can expand your team's
+          capacity. You can serve more without adding headcount.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to simplify IT and cybersecurity management. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.kaseya.com/company/
+        title: About Kaseya | Get to Know Our Company, People, and Platform
+        publisher: Kaseya
+        accessed: 2027-01-01
+        kind: company
+        quote: At Kaseya, our mission is to empower you to simplify and transform IT and cybersecurity
+          management with innovative platform solutions.

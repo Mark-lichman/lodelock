@@ -1,0 +1,39 @@
+id: ibotta
+name: Ibotta
+country: XX
+website: https://ibotta.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: listed on NYSE
+    tags:
+      - public
+    status: extracted
+    summary: The careers page gives the company's New York Stock Exchange ticker. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://ibotta.com/work-with-us/careers
+        title: Careers - Ibotta
+        publisher: Ibotta
+        accessed: 2026-12-31
+        kind: company
+        quote: "Ibotta (NYSE: IBTA) is the leading provider of digital promotions for CPG brands, reaching
+          over 200 million consumers through a network of publishers called the Ibotta Performance
+          Network (IPN)."
+  market_pressure:
+    value: listed on NYSE
+    tags:
+      - high
+    status: extracted
+    summary: The company's shares are listed on the New York Stock Exchange. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://ibotta.com/work-with-us/careers
+        title: Careers - Ibotta
+        publisher: Ibotta
+        accessed: 2026-12-31
+        kind: company
+        quote: "Ibotta (NYSE: IBTA) is the leading provider of digital promotions for CPG brands, reaching
+          over 200 million consumers through a network of publishers called the Ibotta Performance
+          Network (IPN)."

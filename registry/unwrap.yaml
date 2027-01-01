@@ -1,0 +1,37 @@
+id: unwrap
+name: Unwrap
+country: US
+website: https://www.unwrap.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The careers page says the product helps teams spend less time sorting feedback and more
+      time building. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.unwrap.ai/careers
+        title: Careers – Unwrap
+        publisher: Unwrap
+        accessed: 2026-12-31
+        kind: company
+        quote: They built Unwrap to help teams spend less time sorting feedback and more time building what
+          customers need.
+  founder_mission:
+    value: fill the world with products people love
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to fill the world with products people love. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.unwrap.ai/about-us
+        title: About Us – Unwrap
+        publisher: Unwrap
+        accessed: 2026-12-31
+        kind: company
+        quote: Meet the team on a mission to fill the world with products people love.

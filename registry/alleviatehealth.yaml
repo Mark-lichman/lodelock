@@ -1,0 +1,32 @@
+id: alleviatehealth
+name: Alleviatehealth
+country: XX
+website: https://alleviatehealth.care
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page describes human-in-the-loop AI workflows for clinical trial recruiting teams,
+      with recruiters able to step in at any point. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://alleviatehealth.care/
+        title: Alleviate Health
+        publisher: Alleviatehealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Human-in-the-loop AI workflows to help your team to make more powerful connections with
+          participants while saving thousands of hours.
+      - url: https://alleviatehealth.care/
+        title: Alleviate Health
+        publisher: Alleviatehealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Built with a familiar look for recruiters to jump in at any point.

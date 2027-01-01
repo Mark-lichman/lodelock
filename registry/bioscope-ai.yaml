@@ -1,0 +1,50 @@
+id: bioscope-ai
+name: Bioscope AI
+country: US
+website: https://www.bioscope.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: founder-funded
+    tags:
+      - founders
+    status: verified
+    summary: The about page says the founder funds the company and it has taken no venture capital or
+      other outside investment. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://bioscope.ai/about-us
+        title: AI-Driven Precision Medicine | Bioscope.ai
+        publisher: Bioscope AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Don is self-funding the Bioscope.ai initiative, so the company has taken no venture capital
+          or other outside investment.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder currently serves as CEO. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://bioscope.ai/about-us
+        title: AI-Driven Precision Medicine | Bioscope.ai
+        publisher: Bioscope AI
+        accessed: 2026-12-31
+        kind: company
+        quote: He founded Bioscope.AI in 2025 where he currently serves as CEO.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company states it has no outside investment. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://bioscope.ai/about-us
+        title: AI-Driven Precision Medicine | Bioscope.ai
+        publisher: Bioscope AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Don is self-funding the Bioscope.ai initiative, so the company has taken no venture capital
+          or other outside investment.

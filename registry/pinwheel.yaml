@@ -1,0 +1,49 @@
+id: pinwheel
+name: Pinwheel
+country: US
+website: https://www.pinwheelapi.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it has raised funding from investors including Coatue and GGV. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pinwheelapi.com/about
+        title: About | Industry-Leading Direct Deposit Switching | Pinwheel
+        publisher: Pinwheel
+        accessed: 2026-12-31
+        kind: company
+        quote: $77M+ in funding from leading investors like Coatue, GGV and more
+  market_pressure:
+    value: investor backed
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture investors. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.pinwheelapi.com/about
+        title: About | Industry-Leading Direct Deposit Switching | Pinwheel
+        publisher: Pinwheel
+        accessed: 2026-12-31
+        kind: company
+        quote: Raises $50M in Series B from investors like GGV, American Express, Indeed and others.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of helping financial institutions win and keep customers.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pinwheelapi.com/about
+        title: About | Industry-Leading Direct Deposit Switching | Pinwheel
+        publisher: Pinwheel
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help financial institutions win and keep customers by delivering flawless
+          customer experiences.

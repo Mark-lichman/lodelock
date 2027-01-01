@@ -1,0 +1,21 @@
+id: witness-ai
+name: Witness AI
+country: US
+website: https://witness.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to help enterprises use AI safely. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://witness.ai/careers/
+        title: AI Careers | Build the Future of Secure AI | WitnessAI
+        publisher: Witness AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Join WitnessAI on our mission to help enterprises innovate with AI—safely, securely, and
+          responsibly.

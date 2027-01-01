@@ -1,0 +1,117 @@
+id: infinitus
+name: Infinitus
+country: US
+website: https://www.infinitus.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page links press coverage saying a venture firm backs the company, and lists
+      venture partners among its board members. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.infinitus.ai/company/about-us/
+        title: About us &#8211; Infinitus
+        publisher: Infinitus
+        accessed: 2026-12-31
+        kind: company
+        quote: Andreessen Horowitz backs Infinitus to bring AI to medical calls
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page links press coverage saying a venture firm backs the company. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.infinitus.ai/company/about-us/
+        title: About us &#8211; Infinitus
+        publisher: Infinitus
+        accessed: 2026-12-31
+        kind: company
+        quote: Andreessen Horowitz backs Infinitus to bring AI to medical calls
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page names the company's CEO as a co-founder. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.infinitus.ai/careers/
+        title: Explore Healthcare AI Careers at Infinitus | Infinitus
+        publisher: Infinitus
+        accessed: 2026-12-31
+        kind: company
+        quote: Written by our CEO and Co-founder Ankit Jain, To Infinitus &#038; beyond is ultimately about
+          what it means to build around a problem rather than a technology, and to measure the
+          opportunity ahead in decades, not product cycles.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page says the company was built for the coordination layer between patients and
+      care, and that it is building the coordination layer the healthcare system has always needed
+      and never had. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.infinitus.ai/company/about-us/
+        title: About us &#8211; Infinitus
+        publisher: Infinitus
+        accessed: 2026-12-31
+        kind: company
+        quote: "Infinitus was built specifically for that layer: the calls, the follow-ups, the
+          authorizations, the check-ins that determine whether a patient starts therapy and stays on
+          it."
+      - url: https://www.infinitus.ai/company/about-us/
+        title: About us &#8211; Infinitus
+        publisher: Infinitus
+        accessed: 2026-12-31
+        kind: company
+        quote: We are building the coordination layer that the healthcare system has always needed and never
+          had.
+      - url: https://www.infinitus.ai/careers/
+        title: Explore Healthcare AI Careers at Infinitus | Infinitus
+        publisher: Infinitus
+        accessed: 2026-12-31
+        kind: company
+        quote: Written by our CEO and Co-founder Ankit Jain, To Infinitus &#038; beyond is ultimately about
+          what it means to build around a problem rather than a technology, and to measure the
+          opportunity ahead in decades, not product cycles.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - call_center
+    status: verified
+    summary: The about page says its AI agents take over coordination calls so case managers and
+      caregivers can spend their time on patients, and a blog post says a benchmark measures when
+      the AI brings in a person. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.infinitus.ai/company/about-us/
+        title: About us &#8211; Infinitus
+        publisher: Infinitus
+        accessed: 2026-12-31
+        kind: company
+        quote: Caregivers shouldn’t be making calls that a machine can make. Case managers shouldn’t be
+          managing hold queues instead of patients.
+      - url: https://www.infinitus.ai/company/about-us/
+        title: About us &#8211; Infinitus
+        publisher: Infinitus
+        accessed: 2026-12-31
+        kind: company
+        quote: Infinitus handles that work so the people who trained for years to care for patients can
+          actually do it.
+      - url: https://www.infinitus.ai/blog/
+        title: Infinitus Blog | Product And Healthcare AI News | Infinitus
+        publisher: Infinitus
+        accessed: 2026-12-31
+        kind: company
+        quote: The Clinical Severity Classification benchmark measures how well AI recognizes clinical need,
+          and when it brings in a person.

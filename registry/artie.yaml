@@ -1,0 +1,36 @@
+id: artie
+name: Artie
+country: US
+website: https://artie.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company raised a $12M Series A led by an investment firm. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.artie.com/about
+        title: "About Artie: Building Real-Time Replication for AI at Scale"
+        publisher: Artie
+        accessed: 2026-12-31
+        kind: company
+        quote: We raised a $12M Series A led by Dalton Caldwell at Standard Capital, and now any team can
+          get started without talking to us first.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states it raised a Series A round from an investment firm. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.artie.com/about
+        title: "About Artie: Building Real-Time Replication for AI at Scale"
+        publisher: Artie
+        accessed: 2026-12-31
+        kind: company
+        quote: We raised a $12M Series A led by Dalton Caldwell at Standard Capital, and now any team can
+          get started without talking to us first.

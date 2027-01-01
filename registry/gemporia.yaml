@@ -1,0 +1,61 @@
+id: gemporia
+name: Gemporia
+country: GB
+website: https://www.gemporia.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: 75% held in trust for employees, 25% by founders
+    tags:
+      - employees
+      - founders
+    status: verified
+    summary: The about page says that, as of December 2017, trusts for team members own 75% of the
+      business and the founders own 25%. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.gemporia.com/en-gb/about-us/
+        title: About Us | Gemporia
+        publisher: Gemporia
+        accessed: 2026-12-31
+        kind: company
+        quote: As of December 2017, 75% of the business is owned by trusts for the benefit of our wonderful
+          team members, with the remaining 25% being owned by our founders.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The about page says the business is owned by employee trusts and its founders. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gemporia.com/en-gb/about-us/
+        title: About Us | Gemporia
+        publisher: Gemporia
+        accessed: 2026-12-31
+        kind: company
+        quote: As of December 2017, 75% of the business is owned by trusts for the benefit of our wonderful
+          team members, with the remaining 25% being owned by our founders.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The about page states why the company exists and says it cherishes team members and helps
+      them grow. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gemporia.com/en-gb/about-us/
+        title: About Us | Gemporia
+        publisher: Gemporia
+        accessed: 2026-12-31
+        kind: company
+        quote: We're here to help people tell their story so that they can enrich the lives of themselves
+          and others.
+      - url: https://www.gemporia.com/en-gb/about-us/
+        title: About Us | Gemporia
+        publisher: Gemporia
+        accessed: 2026-12-31
+        kind: company
+        quote: We cherish our fellow team-members and help them grow.

@@ -1,0 +1,38 @@
+id: saildrone
+name: Saildrone
+country: US
+website: https://saildrone.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names the investors that back the company. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.saildrone.com/about
+        title: About Saildrone | Autonomous Maritime Intelligence
+        publisher: Saildrone
+        accessed: 2027-01-01
+        kind: company
+        quote: The company is headquartered in Alameda, CA, and backed by BOND, XN, Standard Investments,
+          Emerson Collective, Crowley Maritime Corporation, Capricorn’s Technology Impact Fund, Lux
+          Capital, Social Capital, Tribe Capital, The Schmidt Family Foundation, and Exor Seeds.
+  market_pressure:
+    value: "medium: venture-backed"
+    tags:
+      - medium
+    status: verified
+    summary: The about page says investment firms back the company. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.saildrone.com/about
+        title: About Saildrone | Autonomous Maritime Intelligence
+        publisher: Saildrone
+        accessed: 2027-01-01
+        kind: company
+        quote: The company is headquartered in Alameda, CA, and backed by BOND, XN, Standard Investments,
+          Emerson Collective, Crowley Maritime Corporation, Capricorn’s Technology Impact Fund, Lux
+          Capital, Social Capital, Tribe Capital, The Schmidt Family Foundation, and Exor Seeds.

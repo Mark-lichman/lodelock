@@ -1,0 +1,20 @@
+id: powerhouse-arts
+name: Powerhouse Arts
+country: US
+website: https://powerhousearts.org
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The site says the organization is a 501(c)(3) nonprofit. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://powerhousearts.org/
+        title: Powerhouse Arts | Historic Brooklyn Arts Facility & Fabrication Hub
+        publisher: Powerhouse Arts
+        accessed: 2026-12-31
+        kind: company
+        quote: Powerhouse Arts is a 501(c)(3) nonprofit organization.

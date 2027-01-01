@@ -1,0 +1,22 @@
+id: truelogic
+name: Truelogic
+country: XX
+website: https://www.truelogic.io
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: extracted
+    summary: "The company states why it exists: to redefine partnership and show that great teams can
+      work from anywhere. Found by Claude on the company's own pages. Not yet read by a maintainer."
+    sources:
+      - url: https://www.truelogic.io/about-us
+        title: Accelerate Growth With LATAM Tech Talent | Build Partnerships | Truelogic
+        publisher: Truelogic
+        accessed: 2026-12-31
+        kind: company
+        quote: Truelogic exists because we set out to redefine partnership and prove that great teams can
+          accelerate the future from anywhere.

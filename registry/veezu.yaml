@@ -1,0 +1,21 @@
+id: veezu
+name: Veezu
+country: GB
+website: https://www.veezu.co.uk
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The history page says the company was founded with a vision to change private hire. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.veezu.co.uk/history
+        title: The History of Veezu – Veezu's Timeline
+        publisher: Veezu
+        accessed: 2026-12-31
+        kind: company
+        quote: Serial entrepreneurs Nathan Bowles and Paul Ragan founded Veezu in 2013, with a vision to
+          revolutionise private hire with innovation and customer-focused mobility.

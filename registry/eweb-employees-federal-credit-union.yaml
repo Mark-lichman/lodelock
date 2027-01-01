@@ -1,0 +1,54 @@
+id: eweb-employees-federal-credit-union
+name: EWEB Employees Federal Credit Union
+country: US
+website: https://www.myewebcu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned credit union
+    tags:
+      - cooperative
+    status: verified
+    summary: The company says it is a member-owned and directed financial cooperative. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.myewebcu.org/
+        title: EWEB Employees Federal Credit Union | Eugene, Oregon
+        publisher: EWEB Employees Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: EWEB Employees Federal Credit Union, as a member-owned and directed financial cooperative, is
+          dedicated to serving the present and future success of our members, through sound
+          stewardship as well as member education on financial matters.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company is owned by its members. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.myewebcu.org/
+        title: EWEB Employees Federal Credit Union | Eugene, Oregon
+        publisher: EWEB Employees Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: EWEB Employees Federal Credit Union, as a member-owned and directed financial cooperative, is
+          dedicated to serving the present and future success of our members, through sound
+          stewardship as well as member education on financial matters.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the credit union is dedicated to members' success through stewardship
+      and financial education. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.myewebcu.org/
+        title: EWEB Employees Federal Credit Union | Eugene, Oregon
+        publisher: EWEB Employees Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: EWEB Employees Federal Credit Union, as a member-owned and directed financial cooperative, is
+          dedicated to serving the present and future success of our members, through sound
+          stewardship as well as member education on financial matters.

@@ -1,0 +1,74 @@
+id: new-horizons-credit-union
+name: New Horizons Credit Union
+country: US
+website: https://www.newhcu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The history page says the credit union is a member-owned financial cooperative. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.newhcu.org/about-us/our-history
+        title: New Horizons Credit Union History
+        publisher: New Horizons Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a member-owned, not-for-profit financial cooperative, governed by a member-elected
+          Board of Directors.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The history page says the credit union is not-for-profit. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.newhcu.org/about-us/our-history
+        title: New Horizons Credit Union History
+        publisher: New Horizons Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a member-owned, not-for-profit financial cooperative, governed by a member-elected
+          Board of Directors.
+  market_pressure:
+    value: low, owned by members
+    tags:
+      - low
+    status: verified
+    summary: The history page says the credit union is member-owned and has no stockholders. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.newhcu.org/about-us/our-history
+        title: New Horizons Credit Union History
+        publisher: New Horizons Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a member-owned, not-for-profit financial cooperative, governed by a member-elected
+          Board of Directors.
+      - url: https://www.newhcu.org/about-us/our-history
+        title: New Horizons Credit Union History
+        publisher: New Horizons Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Since we do not have any stockholders, earnings not set aside for reserves are returned to
+          our members in the form of better rates on loans, higher dividends on savings, and new
+          services.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The history page states a mission of financial education, secure operation and service to
+      members. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.newhcu.org/about-us/our-history
+        title: New Horizons Credit Union History
+        publisher: New Horizons Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: To financially EDUCATE, OPERATE securely, and PROVIDE excellent service to better our
+          members' lives.

@@ -1,0 +1,22 @@
+id: antares
+name: Antares
+country: US
+website: https://antaresindustries.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: A co-founder and CEO says the company is being built so that people can grow there for a
+      decade or more. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.antaresindustries.com/careers
+        title: Careers — Antares
+        publisher: Antares
+        speaker: Jordan Bramble, CEO & Co-Founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: We care about impact, we go where the work is, and we’re building a company where people can
+          grow for a decade or more while pushing the frontier of energy on Earth and in space.

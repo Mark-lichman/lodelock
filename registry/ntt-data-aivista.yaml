@@ -1,0 +1,20 @@
+id: ntt-data-aivista
+name: NTT DATA AIVista
+country: US
+website: https://nttdata-aivista.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: subsidiary of NTT DATA
+    tags:
+      - parent
+    status: verified
+    summary: The company page says it is a wholly owned subsidiary of NTT DATA. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://nttdata-aivista.com/company
+        title: Company | NTT DATA AIVista
+        publisher: NTT DATA AIVista
+        accessed: 2026-12-31
+        kind: company
+        quote: Headquartered in Silicon Valley, we are a wholly owned subsidiary of NTT DATA.

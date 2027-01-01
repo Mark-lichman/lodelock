@@ -1,0 +1,20 @@
+id: nanopath
+name: Nanopath
+country: US
+website: https://nanopath.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a vision to develop diagnostic technologies that equitably improve human
+      health. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://nanopath.com/
+        title: Nanopath - Diagnostics for Women
+        publisher: Nanopath
+        accessed: 2026-12-31
+        kind: company
+        quote: Our vision is to develop novel diagnostic technologies to equitably improve human health.

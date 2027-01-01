@@ -1,0 +1,52 @@
+id: yubico-inc
+name: Yubico Inc.
+country: SE
+website: https://yubico.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: listed on Nasdaq Stockholm
+    tags:
+      - public
+    status: extracted
+    summary: The company says it went public on the main Nasdaq Stockholm market. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.yubico.com/why-yubico/yubico-innovation-history/
+        title: Yubico Company Timeline | Yubico
+        publisher: Yubico Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: Yubico officially went public on the main Nasdaq Stockholm market, solidifying its position
+          as a global leader in the cybersecurity industry.
+  market_pressure:
+    value: listed on a stock exchange
+    tags:
+      - high
+    status: extracted
+    summary: The company's shares are listed on Nasdaq Stockholm. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.yubico.com/why-yubico/yubico-innovation-history/
+        title: Yubico Company Timeline | Yubico
+        publisher: Yubico Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: Yubico officially went public on the main Nasdaq Stockholm market, solidifying its position
+          as a global leader in the cybersecurity industry.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company says it is committed to solving the problem of passwords and making the
+      internet safer for all. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.yubico.com/careers/
+        title: Careers | Yubico
+        publisher: Yubico Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: Together, we’re committed to developing new technologies to solve one of the internet’s
+          biggest problems (passwords!) and make it a safer place for all.

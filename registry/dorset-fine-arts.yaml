@@ -1,0 +1,38 @@
+id: dorset-fine-arts
+name: Dorset Fine Arts
+country: CA
+website: https://www.dorsetfinearts.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: marketing division of a co-operative
+    tags:
+      - parent
+    status: verified
+    summary: The page states that Dorset Fine Arts was established as the wholesale marketing division
+      of the West Baffin Eskimo Co-operative. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.dorsetfinearts.com/
+        title: DORSET FINE ARTS
+        publisher: Dorset Fine Arts
+        accessed: 2026-12-31
+        kind: company
+        quote: Dorset Fine Arts was established in Toronto in 1978 as the wholesale marketing division of
+          the West Baffin Eskimo Co-operative.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The page states that the business was established to develop and serve the market for Inuit
+      fine art made by the co-operative's artist members. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.dorsetfinearts.com/
+        title: DORSET FINE ARTS
+        publisher: Dorset Fine Arts
+        accessed: 2026-12-31
+        kind: company
+        quote: Dorset Fine Arts was established to develop and serve the market for Inuit fine art produced
+          by the artist members of the Co-operative.

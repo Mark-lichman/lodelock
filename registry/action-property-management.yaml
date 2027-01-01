@@ -1,0 +1,21 @@
+id: action-property-management
+name: Action Property Management
+country: US
+website: https://www.actionlife.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The history page states a mission about the HOA experience. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.actionlife.com/history
+        title: HOA Management Since 1984 | Action Property Management
+        publisher: Action Property Management
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to reimagine the HOA experience and help people love their community
+          association.

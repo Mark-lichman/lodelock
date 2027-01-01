@@ -1,0 +1,40 @@
+id: atomic-machines
+name: Atomic Machines
+country: US
+website: https://atomicmachines.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page names its founder as CEO. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://www.atomicmachines.com/company
+        title: Company — Atomic Machines
+        publisher: Atomic Machines
+        accessed: 2027-01-01
+        kind: company
+        quote: Jeff Holden, Founder & CEO Atomic Machines was born from two insights.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it exists to advance humanity's command of matter. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.atomicmachines.com/
+        title: Atomic Machines — The Matter Compiler™
+        publisher: Atomic Machines
+        accessed: 2027-01-01
+        kind: company
+        quote: Atomic Machines exists to relentlessly advance humanity’s command of matter.
+      - url: https://www.atomicmachines.com/company
+        title: Company — Atomic Machines
+        publisher: Atomic Machines
+        accessed: 2027-01-01
+        kind: company
+        quote: "Our mission: to achieve on-demand universal command of matter."

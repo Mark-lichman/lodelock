@@ -1,0 +1,48 @@
+id: funding-circle
+name: Funding Circle
+country: GB
+website: https://www.fundingcircle.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on the London Stock Exchange
+    tags:
+      - public
+    status: verified
+    summary: The company says it is listed on the London Stock Exchange. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fundingcircle.com/uk/about-us/
+        title: About Us | Business Finance That Backs You | Funding Circle
+        publisher: Funding Circle
+        accessed: 2026-12-31
+        kind: company
+        quote: We're listed on the London Stock Exchange too.
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: verified
+    summary: The company says it is listed on the London Stock Exchange. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fundingcircle.com/uk/about-us/
+        title: About Us | Business Finance That Backs You | Funding Circle
+        publisher: Funding Circle
+        accessed: 2026-12-31
+        kind: company
+        quote: We're listed on the London Stock Exchange too.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to give small businesses the funding they need. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fundingcircle.com/uk/about-us/
+        title: About Us | Business Finance That Backs You | Funding Circle
+        publisher: Funding Circle
+        accessed: 2026-12-31
+        kind: company
+        quote: Funding Circle was founded in 2010 to give small businesses the funding they need to thrive.

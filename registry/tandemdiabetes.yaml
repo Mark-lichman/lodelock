@@ -1,0 +1,22 @@
+id: tandemdiabetes
+name: Tandemdiabetes
+country: US
+website: https://www.tandemdiabetes.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: extracted
+    summary: The about page describes what the company aims to create for people living with diabetes.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.tandemdiabetes.com/about-us
+        title: About Us | Tandem Diabetes Care
+        publisher: Tandemdiabetes
+        accessed: 2026-12-31
+        kind: company
+        quote: Tandem Diabetes Care creates new possibilities for people living with diabetes, their loved
+          ones, and their healthcare providers through a positively different experience.

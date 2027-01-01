@@ -1,0 +1,22 @@
+id: v7
+name: V7
+country: GB
+website: https://www.v7labs.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to bring human knowledge into computers to solve crucial tasks
+      and give people longer, happier lives. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.v7labs.com/about-v7
+        title: About V7 | Revolutionizing AI with Human Expertise
+        publisher: V7
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to bring human knowledge into computers to solve the world’s most crucial
+          tasks, and give us longer, happier lives.

@@ -1,0 +1,21 @@
+id: credible
+name: Credible
+country: US
+website: https://credible.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to simplify financial decisions through technology. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.credible.com/about
+        title: About Us | Credible
+        publisher: Credible
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to simplify financial decisions through technology that makes comparison
+          simple, transparent, and immediate.

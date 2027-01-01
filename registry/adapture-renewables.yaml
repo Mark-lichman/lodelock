@@ -1,0 +1,56 @@
+id: adapture-renewables
+name: Adapture Renewables
+country: US
+website: https://adapturerenewables.com
+last_reviewed: 2026-12-31
+signals:
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The company says it is a Certified B Corporation. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://adapturerenewables.com/
+        title: Adapture Renewables | Driving solar projects from origination to long-term operation
+        publisher: Adapture Renewables
+        accessed: 2026-12-31
+        kind: company
+        quote: Adapture Renewables is a Certified B Corporation™, reinforcing our commitment to
+          sustainability, integrity, and long-term community impact as we develop and operate
+          high-quality renewable energy projects.
+  ownership:
+    value: majority owned by KIRKBI, a family holding company
+    tags:
+      - parent
+      - family
+    status: verified
+    summary: The company says it is majority owned by KIRKBI Invest A/S, part of the Kirk Kristiansen
+      family's private holding and investment company. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://adapturerenewables.com/about
+        title: About Us - Adapture Renewables
+        publisher: Adapture Renewables
+        accessed: 2026-12-31
+        kind: company
+        quote: Incorporated in 2011 and formerly known as Enerparc Inc., Adapture Renewables is majority
+          owned by KIRKBI Invest A/S, which is wholly-owned by KIRKBI A/S, the private holding and
+          investment company of the Kirk Kristiansen family founded to build a sustainable future
+          for the LEGO® brand through generations.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states a mission to accelerate the global transition to clean energy. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://adapturerenewables.com/
+        title: Adapture Renewables | Driving solar projects from origination to long-term operation
+        publisher: Adapture Renewables
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to accelerate the global transition to clean energy

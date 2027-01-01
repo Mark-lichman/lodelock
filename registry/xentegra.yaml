@@ -1,0 +1,21 @@
+id: xentegra
+name: XenTegra
+country: US
+website: https://xentegra.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company identifies its founder as CEO. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://xentegra.com/about-us/
+        title: About Us - XenTegra
+        publisher: XenTegra
+        accessed: 2027-01-01
+        kind: company
+        quote: CEO and Founder Andy Whiteside founded XenTegra in 2012, bringing over a decade of experience
+          in IT to the company.

@@ -1,0 +1,21 @@
+id: ultraviolet-cyber
+name: UltraViolet Cyber
+country: US
+website: https://www.uvcyber.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to enable secure, resilient operations for customers.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.uvcyber.com/about
+        title: Our Story, Our Promise | UltraViolet Cyber
+        publisher: UltraViolet Cyber
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to enable secure, resilient operations so our customers can serve, innovate,
+          and lead with confidence.

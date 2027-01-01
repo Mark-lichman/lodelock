@@ -1,0 +1,54 @@
+id: neuron-7
+name: Neuron 7
+country: US
+website: https://neuron7.ai
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names investors, including the lead investor of a Series B round. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.neuron7.ai/about-us
+        title: About Neuron7.ai
+        publisher: Neuron 7
+        accessed: 2027-01-01
+        kind: company
+        quote: Neuron7 raised $44M in Series B funding led by Smith Point Capital, founded by former
+          Salesforce Co-CEO Keith Block, reinforcing the vision for an AI-powered intelligence layer
+          purpose-built for service.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page says the company raised a Series B led by a named investor. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.neuron7.ai/about-us
+        title: About Neuron7.ai
+        publisher: Neuron 7
+        accessed: 2027-01-01
+        kind: company
+        quote: Neuron7 raised $44M in Series B funding led by Smith Point Capital, founded by former
+          Salesforce Co-CEO Keith Block, reinforcing the vision for an AI-powered intelligence layer
+          purpose-built for service.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the founders started the company to keep service expertise from being
+      lost and to make it scalable. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.neuron7.ai/about-us
+        title: About Neuron7.ai
+        publisher: Neuron 7
+        accessed: 2027-01-01
+        kind: company
+        quote: "Co-founders Niken Patel and Vinay Saini started Neuron7 after seeing a fundamental problem:
+          critical service expertise lived in people’s heads and disappeared when they left. The
+          mission began with making expertise scalable."

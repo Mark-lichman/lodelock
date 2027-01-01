@@ -1,0 +1,21 @@
+id: chargepoint
+name: ChargePoint
+country: US
+website: https://chargepoint.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The sustainability page states a mission of enabling movement of people and goods on
+      electricity. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.chargepoint.com/about/sustainability
+        title: EV Charging Emissions Reporting and Impact | ChargePoint
+        publisher: ChargePoint
+        accessed: 2026-12-31
+        kind: company
+        quote: "After more than a decade, our mission remains the same: to create technology that will
+          enable the movement of all people and goods on electricity."

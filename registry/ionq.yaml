@@ -1,0 +1,64 @@
+id: ionq
+name: IonQ
+country: US
+website: https://ionq.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on NYSE
+    tags:
+      - public
+    status: verified
+    summary: A company news release states that its shares are listed on the New York Stock Exchange.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ionq.com/news/ionq-signs-historic-agreement-with-toyota-tsusho-corporation-to-advance
+        title: IonQ | IonQ Signs Historic Agreement with Toyota Tsusho Corporation to Advance Quantum
+          Computing Opportunities in Japan
+        publisher: IonQ
+        accessed: 2026-12-31
+        kind: company
+        quote: "IonQ, Inc. (NYSE: IONQ), a leader in the quantum computing and networking industries, today
+          announced a pivotal flagship distributor partnership with Toyota Tsusho Corporation
+          (Toyota Tsusho) to accelerate quantum computing in Japan."
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: verified
+    summary: The company is listed on the New York Stock Exchange. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://ionq.com/news/ionq-signs-historic-agreement-with-toyota-tsusho-corporation-to-advance
+        title: IonQ | IonQ Signs Historic Agreement with Toyota Tsusho Corporation to Advance Quantum
+          Computing Opportunities in Japan
+        publisher: IonQ
+        accessed: 2026-12-31
+        kind: company
+        quote: "IonQ, Inc. (NYSE: IONQ), a leader in the quantum computing and networking industries, today
+          announced a pivotal flagship distributor partnership with Toyota Tsusho Corporation
+          (Toyota Tsusho) to accelerate quantum computing in Japan."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The company states its mission is to solve problems beyond the reach of classical systems
+      and names a goal of 2 million qubits by 2030. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://ionq.com/company
+        title: IonQ | About
+        publisher: IonQ
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to solve problems that are beyond the reach of classical systems.
+      - url: https://ionq.com/company
+        title: IonQ | About
+        publisher: IonQ
+        accessed: 2026-12-31
+        kind: company
+        quote: We are accelerating our technology and commercial roadmap toward world’s most powerful
+          quantum computers with 2 million qubits by 2030 to accelerate innovation in drug
+          discovery, materials science, financial modeling, logistics, cybersecurity, and defense.

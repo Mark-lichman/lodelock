@@ -1,0 +1,38 @@
+id: viant-technology
+name: Viant Technology
+country: US
+website: https://viantinc.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: A company release gives the company's Nasdaq listing. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.viantinc.com/company/
+        title: Programmatic Advertising Technology Leader | Viant
+        publisher: Viant Technology
+        accessed: 2027-01-01
+        kind: company
+        quote: "IRVINE, Calif., Nov. 9, 2026 — Viant Technology Inc. (NASDAQ: DSP), a leader in AI-powered
+          programmatic advertising, today reported financial results for its third quarter ended
+          September 30, 2026."
+  market_pressure:
+    value: listed company
+    tags:
+      - high
+    status: verified
+    summary: The company's shares are listed on Nasdaq. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://www.viantinc.com/company/
+        title: Programmatic Advertising Technology Leader | Viant
+        publisher: Viant Technology
+        accessed: 2027-01-01
+        kind: company
+        quote: "IRVINE, Calif., Nov. 9, 2026 — Viant Technology Inc. (NASDAQ: DSP), a leader in AI-powered
+          programmatic advertising, today reported financial results for its third quarter ended
+          September 30, 2026."

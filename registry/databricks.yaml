@@ -1,0 +1,22 @@
+id: databricks
+name: Databricks
+country: US
+website: https://databricks.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to simplify and democratize data and AI. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.databricks.com/company/about-us
+        title: "About Databricks: The data and AI company | Databricks"
+        publisher: Databricks
+        accessed: 2026-12-31
+        kind: company
+        quote: Headquartered in San Francisco, with offices around the world, Databricks is on a mission to
+          simplify and democratize data and AI, helping data and AI teams solve the world’s toughest
+          problems.

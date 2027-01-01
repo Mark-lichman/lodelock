@@ -1,0 +1,48 @@
+id: perry-weather
+name: Perry Weather
+country: US
+website: https://perryweather.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says Arthur Ventures led the company's Series B round. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://perryweather.com/about-us/
+        title: About Perry Weather
+        publisher: Perry Weather
+        accessed: 2026-12-31
+        kind: company
+        quote: $15M Series B led by Arthur Ventures
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is backed by a venture investor. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://perryweather.com/about-us/
+        title: About Perry Weather
+        publisher: Perry Weather
+        accessed: 2026-12-31
+        kind: company
+        quote: $15M Series B led by Arthur Ventures
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to simplify weather safety. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://perryweather.com/about-us/
+        title: About Perry Weather
+        publisher: Perry Weather
+        accessed: 2026-12-31
+        kind: company
+        quote: Perry Weather is on a mission to simplify weather safety.

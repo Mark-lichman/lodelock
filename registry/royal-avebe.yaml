@@ -1,0 +1,37 @@
+id: royal-avebe
+name: Royal Avebe
+country: XX
+website: https://www.avebe.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: cooperative
+    tags:
+      - cooperative
+    status: extracted
+    summary: The home page says Royal Avebe is a cooperative. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.avebe.com/
+        title: Royal Avebe | Innovation by nature since 1919
+        publisher: Royal Avebe
+        accessed: 2026-12-31
+        kind: company
+        quote: As a cooperative with over a century of expertise, we develop high value ingredients for
+          food, feed and industrial applications.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: extracted
+    summary: The page describes the company as a cooperative. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.avebe.com/
+        title: Royal Avebe | Innovation by nature since 1919
+        publisher: Royal Avebe
+        accessed: 2026-12-31
+        kind: company
+        quote: As a cooperative with over a century of expertise, we develop high value ingredients for
+          food, feed and industrial applications.

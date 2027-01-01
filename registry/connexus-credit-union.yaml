@@ -1,0 +1,66 @@
+id: connexus-credit-union
+name: Connexus Credit Union
+country: US
+website: https://www.connexuscu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by its members
+    tags:
+      - cooperative
+    status: verified
+    summary: The credit union says it is owned by its members, not by individuals or shareholders.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.connexuscu.org/about/about-us
+        title: About Us - Connexus Credit Union
+        publisher: Connexus Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Being a credit union means we are a not-for-profit organization that’s owned by our
+          members—not a group of individuals or shareholders.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The credit union says it is a not-for-profit organization. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.connexuscu.org/about/about-us
+        title: About Us - Connexus Credit Union
+        publisher: Connexus Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Being a credit union means we are a not-for-profit organization that’s owned by our
+          members—not a group of individuals or shareholders.
+  market_pressure:
+    value: owned by its members
+    tags:
+      - low
+    status: verified
+    summary: The credit union says it is owned by its members and not by shareholders. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.connexuscu.org/about/about-us
+        title: About Us - Connexus Credit Union
+        publisher: Connexus Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Being a credit union means we are a not-for-profit organization that’s owned by our
+          members—not a group of individuals or shareholders.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The careers page states that the credit union keeps designing new ways to put its people
+      first. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.connexuscu.org/careers
+        title: Careers - Connexus Credit Union
+        publisher: Connexus Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Connexus Credit Union embraces that change and is continually designing new ways to put our
+          people first.

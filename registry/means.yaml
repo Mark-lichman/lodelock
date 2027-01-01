@@ -1,0 +1,49 @@
+id: means
+name: Means
+country: XX
+website: https://means.tv
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: worker-cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The home page describes the service as worker-owned and a worker-cooperative. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://means.tv/
+        title: Means TV | Independent Films, Documentaries &amp; Series
+        publisher: Means
+        accessed: 2026-12-31
+        kind: company
+        quote: We're a worker-cooperative, where creators share profits.
+  mission_drive:
+    value: no ads, subscriber-funded
+    tags:
+      - present
+    status: verified
+    summary: The home page says the service carries no ads, sponsors or product placements. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://means.tv/
+        title: Means TV | Independent Films, Documentaries &amp; Series
+        publisher: Means
+        accessed: 2026-12-31
+        kind: company
+        quote: No ads, no sponsors, no product placements, ever.
+  market_pressure:
+    value: no venture capital
+    tags:
+      - low
+    status: verified
+    summary: The home page says the service takes no venture capital and is democratically operated.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://means.tv/
+        title: Means TV | Independent Films, Documentaries &amp; Series
+        publisher: Means
+        accessed: 2026-12-31
+        kind: company
+        quote: No venture capital, democratically operated.

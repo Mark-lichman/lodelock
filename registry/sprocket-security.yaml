@@ -1,0 +1,51 @@
+id: sprocket-security
+name: Sprocket Security
+country: US
+website: https://sprocketsecurity.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page refers to the company's CEO and founder. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.sprocketsecurity.com/company/about
+        title: Sprocket Security | About
+        publisher: Sprocket Security
+        accessed: 2027-01-01
+        kind: company
+        quote: You'll also hear from our CEO and Founder, Casey Cammilleri, on Sprocket's mission
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The company says AI agents run discovery and exploitation and its human testers handle the
+      rest. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.sprocketsecurity.com/
+        title: Sprocket Security | Expert-Driven Continuous Penetration Testing Platform
+        publisher: Sprocket Security
+        accessed: 2027-01-01
+        kind: company
+        quote: Our AI agent fleet runs discovery, recon, and exploitation under a published safety
+          framework. Sprocket Security’s expert penetration testers close out the rest, from a
+          routine check to a zero-day.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The founder's note says the mission was to help secure as many companies as possible
+      through penetration testing. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.sprocketsecurity.com/company/about
+        title: Sprocket Security | About
+        publisher: Sprocket Security
+        accessed: 2027-01-01
+        kind: company
+        quote: "The mission was to help secure as many companies as possible by using the best way of doing
+          so: penetration testing."

@@ -1,0 +1,52 @@
+id: triodos-bank
+name: Triodos Bank
+country: NL
+website: https://www.triodos.com
+last_reviewed: 2026-12-31
+signals:
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The site's news says Triodos Bank has been recertified under B Lab's revised standards.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.triodos.com/en
+        title: /en
+        publisher: Triodos Bank
+        accessed: 2026-12-31
+        kind: company
+        quote: Triodos Bank has successfully achieved recertification under B Lab's revised standards, the
+          most significant overhaul of the B Corp certification to date.
+  mission_drive:
+    value: lends only for positive change
+    tags:
+      - present
+    status: verified
+    summary: The company says it lends money only to organisations working to bring about positive
+      change. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.triodos.com/en/about-us
+        title: About us
+        publisher: Triodos Bank
+        accessed: 2026-12-31
+        kind: company
+        quote: Triodos Bank lends money only to organisations working to bring about positive and lasting
+          change.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states that its mission is to make money work for positive social,
+      environmental and cultural change. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.triodos.com/en/governance
+        title: Governance
+        publisher: Triodos Bank
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make money work for positive social, environmental and cultural change.

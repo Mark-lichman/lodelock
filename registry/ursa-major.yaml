@@ -1,0 +1,21 @@
+id: ursa-major
+name: Ursa Major
+country: US
+website: https://ursamajor.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded on the conviction that America needed better,
+      faster propulsion. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://ursamajor.com/about/
+        title: About Us - Ursa Major
+        publisher: Ursa Major
+        accessed: 2027-01-01
+        kind: company
+        quote: "Ursa Major was born from a simple but urgent conviction: America needed better, faster
+          propulsion, and it wasn’t going to come from the legacy industrial base."

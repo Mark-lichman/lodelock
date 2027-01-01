@@ -1,0 +1,62 @@
+id: xealth
+name: Xealth
+country: XX
+website: https://www.xealth.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  ownership:
+    value: owned by Samsung (parent company)
+    tags:
+      - parent
+    status: verified
+    summary: The company page says Xealth became a Samsung company in 2025. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.xealth.com/company/
+        title: Company - Xealth
+        publisher: Xealth
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2025, Xealth became a Samsung company, opening a new chapter in that mission.
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The blog page describes the company's CEO as a Xealth co-founder. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.xealth.com/blog/
+        title: Xealth Blog - Xealth
+        publisher: Xealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Xealth co-founder and CEO Mike McSherry explains why the next phase of digital health depends
+          on separating
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company page states a belief that technology should make care more connected and
+      measurable, and says the company is working toward a more connected model of health. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.xealth.com/company/
+        title: Company - Xealth
+        publisher: Xealth
+        accessed: 2026-12-31
+        kind: company
+        quote: "Along the way, we’ve remained focused on a simple belief: Technology creates the most value
+          when it makes care more connected, accessible, and actionable, and its outcomes more
+          measurable."
+      - url: https://www.xealth.com/company/
+        title: Company - Xealth
+        publisher: Xealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Together, we’re working toward a more connected model of health—one that brings the clinical
+          and consumer worlds closer together and creates new possibilities for continuous,
+          personalized care wherever life happens.

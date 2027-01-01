@@ -1,0 +1,49 @@
+id: everops
+name: EverOps
+country: US
+website: https://www.everops.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: investor-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the CEO joined in 2022 as lead investor through an investment firm.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.everops.com/company/about
+        title: About EverOps
+        publisher: EverOps
+        accessed: 2026-12-31
+        kind: company
+        quote: Stephen joined EverOps in 2022 as CEO and lead investor through Blue Ono Capital.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company has an outside investment firm as lead investor. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.everops.com/company/about
+        title: About EverOps
+        publisher: EverOps
+        accessed: 2026-12-31
+        kind: company
+        quote: Stephen joined EverOps in 2022 as CEO and lead investor through Blue Ono Capital.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it started because its founders were frustrated with the options for
+      outside help. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.everops.com/company/about
+        title: About EverOps
+        publisher: EverOps
+        accessed: 2026-12-31
+        kind: company
+        quote: EverOps started in 2012 when a group of engineering leaders got frustrated with their options
+          for getting outside help.

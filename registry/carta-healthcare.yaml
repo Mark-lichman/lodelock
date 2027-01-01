@@ -1,0 +1,84 @@
+id: carta-healthcare
+name: Carta Healthcare
+country: US
+website: https://carta.healthcare
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The story page says the company is backed by investors and has raised Series B1 funding.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.carta.healthcare/our-story/
+        title: Our Story | Carta Healthcare
+        publisher: Carta Healthcare
+        accessed: 2026-12-31
+        kind: company
+        quote: Momentum includes 2X revenue growth, new health system partnerships, six industry awards, and
+          Series B1 funding as demand for Hybrid Intelligence accelerates.
+      - url: https://www.carta.healthcare/our-story/
+        title: Our Story | Carta Healthcare
+        publisher: Carta Healthcare
+        accessed: 2026-12-31
+        kind: company
+        quote: Carta Healthcare is backed by leading investors who believe in transforming healthcare.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company says it has raised Series B1 funding. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.carta.healthcare/our-story/
+        title: Our Story | Carta Healthcare
+        publisher: Carta Healthcare
+        accessed: 2026-12-31
+        kind: company
+        quote: Momentum includes 2X revenue growth, new health system partnerships, six industry awards, and
+          Series B1 funding as demand for Hybrid Intelligence accelerates.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The story page states a mission to improve healthcare by unlocking clinical data. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.carta.healthcare/our-story/
+        title: Our Story | Carta Healthcare
+        publisher: Carta Healthcare
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to ignite healthcare improvement by unlocking the power of clinical data.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - data_entry
+    status: verified
+    summary: The company says its AI reduces the burden of manual data abstraction and works with expert
+      abstractors who ensure the results. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.carta.healthcare/careers/
+        title: Careers | Carta Healthcare
+        publisher: Carta Healthcare
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission is to reduce the burden of manual data abstraction, so clinical teams can focus
+          on what matters most: delivering exceptional patient care."
+      - url: https://www.carta.healthcare/
+        title: Healthcare AI Platform for Clinical Data | Carta Healthcare
+        publisher: Carta Healthcare
+        accessed: 2026-12-31
+        kind: company
+        quote: Our healthcare AI platform boosts efficiency and reduces costs, but it’s our 300+ expert
+          abstractors with 200+ years of clinical experience that ensure superior results for
+          hospitals and health systems.

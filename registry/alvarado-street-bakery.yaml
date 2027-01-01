@@ -1,0 +1,57 @@
+id: alvarado-street-bakery
+name: Alvarado Street Bakery
+country: US
+website: https://www.alvaradostreetbakery.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned cooperative
+    tags:
+      - employees
+      - cooperative
+    status: verified
+    summary: The site says the employees own the business and calls it an employee-owned cooperative.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.alvaradostreetbakery.com/
+        title: Alvarado Street Bakery | Organic Sprouted Grain Breads & Bagels
+        publisher: Alvarado Street Bakery
+        accessed: 2026-12-31
+        kind: company
+        quote: Our employees not only bake and package our bread to you – they also own the business.
+      - url: https://www.alvaradostreetbakery.com/pages/sustainability
+        title: Sustainability - Solar-Powered & Environmentally Conscious | Alvarado Street Bakery
+        publisher: Alvarado Street Bakery
+        accessed: 2026-12-31
+        kind: company
+        quote: As an employee-owned cooperative, we believe good food should nourish people, strengthen
+          communities, and respect the earth.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The home page says the employees own the business. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.alvaradostreetbakery.com/
+        title: Alvarado Street Bakery | Organic Sprouted Grain Breads & Bagels
+        publisher: Alvarado Street Bakery
+        accessed: 2026-12-31
+        kind: company
+        quote: Our employees not only bake and package our bread to you – they also own the business.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The who-we-are page states the company's mission of putting people over profits and
+      nutrition over shortcuts. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.alvaradostreetbakery.com/pages/who-we-are
+        title: Who We Are - Organic Sprouted Grains, Baked with Purpose | Alvarado Street Bakery
+        publisher: Alvarado Street Bakery
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to keep prioritizing people over profits and nutrition over shortcuts , to
+          bake a better way to eat, one slice at a time.

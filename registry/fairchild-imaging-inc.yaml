@@ -1,0 +1,21 @@
+id: fairchild-imaging-inc
+name: Fairchild Imaging, Inc.
+country: US
+website: https://fairchildimaging.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: wholly owned subsidiary of Hamamatsu Photonics
+    tags:
+      - parent
+    status: verified
+    summary: The about page says the company is a wholly owned subsidiary of Hamamatsu Photonics.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://fairchildimaging.com/about-us
+        title: About Us | Our History
+        publisher: Fairchild Imaging, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, Fairchild Imaging is an independent US entity that is a wholly owned subsidiary of
+          Hamamatsu Photonics .

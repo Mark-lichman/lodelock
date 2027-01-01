@@ -1,0 +1,84 @@
+id: neura-robotics
+name: Neura Robotics
+country: DE
+website: https://neura-robotics.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The company timeline says investors, including a named firm, funded its Series A round.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://neura-robotics.com/about-us/
+        title: About NEURA Robotics | Cognitive Robotics Company
+        publisher: Neura Robotics
+        accessed: 2026-12-31
+        kind: company
+        quote: European investors contribute €50M, joined by $16M from InterAlpen Partners, laying the
+          foundation for global expansion.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page attributes a statement to the company's CEO and founder. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://neura-robotics.com/about-us/
+        title: About NEURA Robotics | Cognitive Robotics Company
+        publisher: Neura Robotics
+        speaker: David Reger, CEO and Founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: “I’m convinced that within the next ten years, everyone will own a robot.” David Reger, CEO
+          and Founder
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company states it raised money from outside investors in its Series A round. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://neura-robotics.com/about-us/
+        title: About NEURA Robotics | Cognitive Robotics Company
+        publisher: Neura Robotics
+        accessed: 2026-12-31
+        kind: company
+        quote: European investors contribute €50M, joined by $16M from InterAlpen Partners, laying the
+          foundation for global expansion.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its cognitive robots are meant to work safely alongside people. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://neura-robotics.com/
+        title: NEURA Robotics | The Future of Intelligent Robotics
+        publisher: Neura Robotics
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to expand human potential through cognitive robotics that work safely
+          alongside us, making work more meaningful and life more human-centered.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to expand human potential through cognitive robotics. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://neura-robotics.com/
+        title: NEURA Robotics | The Future of Intelligent Robotics
+        publisher: Neura Robotics
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to expand human potential through cognitive robotics that work safely
+          alongside us, making work more meaningful and life more human-centered.

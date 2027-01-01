@@ -1,0 +1,39 @@
+id: rude-records
+name: Rude Records
+country: IT
+website: https://www.ruderecords.com
+last_reviewed: 2026-12-31
+signals:
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The home page says the company is a certified B Corp. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.ruderecords.com/
+        title: Rude Records Shop
+        publisher: Rude Records
+        accessed: 2026-12-31
+        kind: company
+        quote: Rude is a certified  B-Corp  supporting multiple projects such as Green Future Project,
+          Education for the Future, and Merch for Good and, among others, has launched Be The Change
+          global project to offer eco-friendly and sustainable Vinyl Record variants to fans all
+          over the world.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to discover, develop and distribute diverse musical
+      projects and connect artists with global audiences. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.ruderecords.com/pages/about-rude-records
+        title: About Rude Records – Rude Records Shop
+        publisher: Rude Records
+        accessed: 2026-12-31
+        kind: company
+        quote: Rude Records’ mission is to discover, develop, and distribute diverse musical projects that
+          transcend borders, amplify authentic voices, and connect artists with global audiences.

@@ -1,0 +1,48 @@
+id: taste-labs
+name: Taste Labs
+country: US
+website: https://tastelabs.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: A company post says CRV co-led its seed round. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://tastelabs.com/blog/mission-as-a-moat
+        title: "Mission as a Moat: Taste Labs and CRV"
+        publisher: Taste Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: CRV co-led Taste Labs’ seed round.
+  market_pressure:
+    value: medium, venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it has a venture investor. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://tastelabs.com/blog/mission-as-a-moat
+        title: "Mission as a Moat: Taste Labs and CRV"
+        publisher: Taste Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: CRV co-led Taste Labs’ seed round.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to end low-quality AI output. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://tastelabs.com/careers
+        title: Careers in AI Research and Design | Taste Labs
+        publisher: Taste Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: Join our mission to end AI slop.

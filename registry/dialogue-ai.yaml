@@ -1,0 +1,23 @@
+id: dialogue-ai
+name: Dialogue AI
+country: US
+website: https://dialogueai.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the team built its tool because every organization deserves to hear
+      directly from the people it serves. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.dialogueai.com/about
+        title: About Dialogue AI | The team behind AI-moderated research
+        publisher: Dialogue AI
+        accessed: 2026-12-31
+        kind: company
+        quote: We're a team of researchers, builders, and storytellers who believe every organization
+          deserves to hear directly from the people they serve. So we built the tool we always
+          wished we had.

@@ -1,0 +1,20 @@
+id: propel-software-solutions
+name: Propel Software Solutions
+country: US
+website: https://propelsoftware.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to help product companies win customers for life. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.propelsoftware.com/about-us
+        title: Learn More About Propel | Propel
+        publisher: Propel Software Solutions
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to help product companies win customers for life.

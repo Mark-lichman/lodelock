@@ -1,0 +1,21 @@
+id: vestmark-inc
+name: Vestmark, Inc.
+country: US
+website: https://www.vestmark.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: part of Envestnet
+    tags:
+      - parent
+    status: verified
+    summary: The company page says Vestmark is a part of Envestnet. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.vestmark.com/company
+        title: About | Vestmark
+        publisher: Vestmark, Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: As a part of Envestnet, Vestmark brings clients access to broader resources and capabilities
+          across wealth management.

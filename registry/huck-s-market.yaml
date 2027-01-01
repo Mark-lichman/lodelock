@@ -1,0 +1,38 @@
+id: huck-s-market
+name: Huck's Market
+country: US
+website: https://hucks.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: 100% employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The history page says the owning families sold the company to its employees in 2001, making
+      it fully employee-owned. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hucks.com/about_hucks_convenience_store/
+        title: Our History - Huck&#039;s Convenience Store - Fast • Fresh • Friendly
+        publisher: Huck's Market
+        accessed: 2026-12-31
+        kind: company
+        quote: In March 2001, the Martin & Bayley families sold the company to its employees, transforming
+          it into a 100% employee-owned organization, which has fostered a strong sense of ownership
+          and dedication among its workforce.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is fully employee-owned. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://hucks.com/about_hucks_convenience_store/
+        title: Our History - Huck&#039;s Convenience Store - Fast • Fresh • Friendly
+        publisher: Huck's Market
+        accessed: 2026-12-31
+        kind: company
+        quote: In March 2001, the Martin & Bayley families sold the company to its employees, transforming
+          it into a 100% employee-owned organization, which has fostered a strong sense of ownership
+          and dedication among its workforce.

@@ -1,0 +1,23 @@
+id: bi-rite-market
+name: Bi-Rite Market
+country: US
+website: https://biritemarket.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - long_term_intent
+    status: verified
+    summary: The about page states the company's responsibility to help its community and planet thrive
+      for generations. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://biritemarket.com/about-us/
+        title: About Us | Bi-Rite Family of Businesses
+        publisher: Bi-Rite Market
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe it’s our responsibility to cultivate an organization that helps our community –
+          you, our guests, our producers and partners, our staff, and our planet – thrive for
+          generations to come.

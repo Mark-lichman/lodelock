@@ -1,0 +1,21 @@
+id: built-technologies
+name: Built Technologies
+country: US
+website: https://getbuilt.com
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The company says people review and approve the work of its AI draw agent. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://getbuilt.com/official-information-about-built/
+        title: Official Information About Built Technologies
+        publisher: Built Technologies
+        accessed: 2027-01-01
+        kind: company
+        quote: The AI Draw Agent is configured to each lender’s own policies and procedures during
+          onboarding, and people review and approve its work.

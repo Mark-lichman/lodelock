@@ -1,0 +1,51 @@
+id: d2l
+name: D2L
+country: CA
+website: https://d2l.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The leadership page says the company's founder is President, CEO and Board Chair. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.d2l.com/about/leadership/
+        title: Leadership Team | About D2L
+        publisher: D2L
+        accessed: 2026-12-31
+        kind: company
+        quote: President, CEO and Board Chair John founded D2L in 1999, while attending the University of
+          Waterloo.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its view of AI is that it gives instructors room to teach and does not
+      replace them. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.d2l.com/
+        title: D2L Brightspace Learning Platform With Built-In AI
+        publisher: D2L
+        accessed: 2026-12-31
+        kind: company
+        quote: Great AI doesn’t replace instructors. It gives them room to teach, not more to manage.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to transform the way the world learns. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.d2l.com/about/
+        title: "About D2L: Story & Mission"
+        publisher: D2L
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, D2L is on a mission to transform the way the world learns.

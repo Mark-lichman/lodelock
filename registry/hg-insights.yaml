@@ -1,0 +1,22 @@
+id: hg-insights
+name: HG Insights
+country: US
+website: https://hginsights.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to deliver contextual intelligence and AI automation to B2B
+      technology companies. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://hginsights.com/about/
+        title: About HG Insights, Contextual Intelligence for Agentic GTM
+        publisher: HG Insights
+        accessed: 2027-01-01
+        kind: company
+        quote: At HG Insights , our mission is to deliver trusted, actionable contextual intelligence and AI
+          automation for B2B technology companies to accelerate revenue growth, improve customer
+          retention, and drive operational efficiency.

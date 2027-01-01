@@ -1,0 +1,21 @@
+id: bondsmith
+name: Bondsmith
+country: GB
+website: https://www.bondsmith.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: A company announcement identifies the founder as Chief Executive. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.bondsmith.com/insights/investment-and-bondsmith-international
+        title: Bondsmith secures £15.4m investment and launches Bondsmith International · Bondsmith
+        publisher: Bondsmith
+        accessed: 2026-12-31
+        kind: company
+        quote: "Michael Doyle, Founder and Chief Executive of Bondsmith, said:"

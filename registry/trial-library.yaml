@@ -1,0 +1,54 @@
+id: trial-library
+name: Trial Library
+country: US
+website: https://triallibrary.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page reports a Series A co-led by venture firms, with other named investors.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.triallibrary.com/about
+        title: About Us | Trial Library - AI-Powered Clinical Trial Access
+        publisher: Trial Library
+        accessed: 2027-01-01
+        kind: company
+        quote: $10M Series A closes — bringing total funding to $17.6M. Co-led by SemperVirens VC and Next
+          Ventures, with Sanofi Ventures, Lux Capital, Civilization Ventures, How Women Invest, and
+          others.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company reports venture investors in its Series A. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.triallibrary.com/about
+        title: About Us | Trial Library - AI-Powered Clinical Trial Access
+        publisher: Trial Library
+        accessed: 2027-01-01
+        kind: company
+        quote: $10M Series A closes — bringing total funding to $17.6M. Co-led by SemperVirens VC and Next
+          Ventures, with Sanofi Ventures, Lux Capital, Civilization Ventures, How Women Invest, and
+          others.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission of making access to clinical trials the standard. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.triallibrary.com/about
+        title: About Us | Trial Library - AI-Powered Clinical Trial Access
+        publisher: Trial Library
+        accessed: 2027-01-01
+        kind: company
+        quote: Trial Library is an AI-native platform that integrates clinical research into routine care
+          pathways, activating providers, identifying eligible patients, and navigating them through
+          the trial lifecycle to make access to clinical trials the standard, not the exception.

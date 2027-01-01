@@ -1,0 +1,38 @@
+id: anyvan
+name: AnyVan
+country: GB
+website: https://www.anyvan.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page attributes a statement to the company's founder and CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.anyvan.com/about-us
+        title: About us | AnyVan - AnyVan
+        publisher: AnyVan
+        accessed: 2026-12-31
+        kind: company
+        quote: "\"We're creating the world’s most efficient logistics technology, to help halve the number
+          of wasted miles.\" Angus Elphinstone, Founder & CEO"
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The home page says the company was founded to create efficient logistics technology and
+      help halve wasted miles driven. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.anyvan.com/
+        title: Move Anything Anywhere. FREE Delivery Quotes - AnyVan.com - AnyVan
+        publisher: AnyVan
+        accessed: 2026-12-31
+        kind: company
+        quote: I founded AnyVan in 2009 with the mission to create the world’s most efficient logistics
+          technology, which would help halve the number of wasted miles driven.

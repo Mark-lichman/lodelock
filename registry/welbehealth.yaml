@@ -1,0 +1,35 @@
+id: welbehealth
+name: WelbeHealth
+country: US
+website: https://welbehealth.com
+last_reviewed: 2027-01-01
+signals:
+  legal_purpose:
+    value: public benefit company
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The company says it amended its certificate of formation and became a public benefit
+      company in 2022. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://welbehealth.com/about/
+        title: About - WelbeHealth
+        publisher: WelbeHealth
+        accessed: 2027-01-01
+        kind: company
+        quote: In June 2022 we amended our certificate of formation and became the first PBC in PACE.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to meet the needs of vulnerable older adults. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://welbehealth.com/about/
+        title: About - WelbeHealth
+        publisher: WelbeHealth
+        accessed: 2027-01-01
+        kind: company
+        quote: WelbeHealth was founded in 2015 as a mission-driven organization dedicated to meeting the
+          needs of vulnerable older adults in California.

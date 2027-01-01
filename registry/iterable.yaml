@@ -1,0 +1,20 @@
+id: iterable
+name: Iterable
+country: US
+website: https://iterable.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that it exists to make meaningful customer connections possible for
+      brands. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://iterable.com/company/
+        title: Company | Iterable
+        publisher: Iterable
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to make meaningful customer connections possible for every brand.

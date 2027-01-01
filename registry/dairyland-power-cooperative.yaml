@@ -1,0 +1,39 @@
+id: dairyland-power-cooperative
+name: Dairyland Power Cooperative
+country: US
+website: https://dairylandpower.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The careers page states a mission to improve members' quality of life, says employees come
+      first and says the cooperative invests in their growth. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://dairylandpower.com/careers
+        title: Careers | Dairyland Power Cooperative
+        publisher: Dairyland Power Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: As part of Dairyland’s mission to improve the quality of life for cooperative members,
+          Dairyland’s Contributions Committee manages an annual budget of charitable funds to be
+          donated throughout the year.
+      - url: https://dairylandpower.com/careers
+        title: Careers | Dairyland Power Cooperative
+        publisher: Dairyland Power Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: At Dairyland, we recognize that our employees are our most important asset. That's why you
+          come first!
+      - url: https://dairylandpower.com/careers
+        title: Careers | Dairyland Power Cooperative
+        publisher: Dairyland Power Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Dairyland invests in the professional and personal growth of its employees through numerous
+          opportunities such as leadership training, conferences, community involvement and more.

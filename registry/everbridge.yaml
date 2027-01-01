@@ -1,0 +1,21 @@
+id: everbridge
+name: Everbridge
+country: US
+website: https://everbridge.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded with the mission of empowering organizational resilience.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.everbridge.com/about/history/
+        title: About Everbridge | 20+ Years of CEM Leadership - Everbridge
+        publisher: Everbridge
+        accessed: 2027-01-01
+        kind: company
+        quote: Everbridge was founded in 2002 in the aftermath of the September 11 terrorist attacks, with
+          the mission of empowering organizational resilience at scale.

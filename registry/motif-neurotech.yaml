@@ -1,0 +1,35 @@
+id: motif-neurotech
+name: Motif Neurotech
+country: US
+website: https://motifneuro.tech
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: a co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page says a co-founder is CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://motifneuro.tech/company
+        title: Our Company
+        publisher: Motif Neurotech
+        accessed: 2026-12-31
+        kind: company
+        quote: Jacob Robinson, PhD, is the co-founder and CEO of Motif Neurotech.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states it works to help people live free from the effects of mental illness.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://motifneuro.tech/company
+        title: Our Company
+        publisher: Motif Neurotech
+        accessed: 2026-12-31
+        kind: company
+        quote: We work to help people live free from the effects of mental illness.

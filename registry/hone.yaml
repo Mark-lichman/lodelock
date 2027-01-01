@@ -1,0 +1,79 @@
+id: hone
+name: Hone
+country: US
+website: https://hone.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The site says the company raised a $60M seed round from two venture firms. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hone.com/
+        title: "Hone: AI Engines That Own Outcomes"
+        publisher: Hone
+        accessed: 2026-12-31
+        kind: company
+        quote: Hone Raises a $60M Seed from Benchmark and Index Ventures to Build AI Engines
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The site says the company is funded by a venture seed round. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://hone.com/
+        title: "Hone: AI Engines That Own Outcomes"
+        publisher: Hone
+        accessed: 2026-12-31
+        kind: company
+        quote: Hone Raises a $60M Seed from Benchmark and Index Ventures to Build AI Engines
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the founders started the company to close the gap between what
+      frontier AI can do and the economic value it creates. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://hone.com/careers/
+        title: Careers — Hone
+        publisher: Hone
+        accessed: 2026-12-31
+        kind: company
+        quote: We started Hone to apply that experience to building the team that can close the gap between
+          what frontier AI can do and the economic value it creates.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The careers page describes its Engines as AI teammates that take on a role in a company;
+      the home page says sensitive actions can be set to need approval first and anyone on the team
+      can correct an Engine. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hone.com/careers/
+        title: Careers — Hone
+        publisher: Hone
+        accessed: 2026-12-31
+        kind: company
+        quote: "We build Engines: AI teammates that take on a role, learn how a company works, act in its
+          systems and get better the longer they hold the role."
+      - url: https://hone.com/
+        title: "Hone: AI Engines That Own Outcomes"
+        publisher: Hone
+        accessed: 2026-12-31
+        kind: company
+        quote: Define custom policies so that sensitive actions are always approved first.
+      - url: https://hone.com/
+        title: "Hone: AI Engines That Own Outcomes"
+        publisher: Hone
+        accessed: 2026-12-31
+        kind: company
+        quote: Anyone on the team can ask, correct, or hand off work, and every correction makes the Engine
+          better for everyone.

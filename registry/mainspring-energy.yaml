@@ -1,0 +1,34 @@
+id: mainspring-energy
+name: Mainspring Energy
+country: US
+website: https://mainspringenergy.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page says energy investors back the company and names a venture firm among
+      them. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.mainspringenergy.com/company
+        title: "Mainspring Energy | About Us: Maker of the Linear Generator"
+        publisher: Mainspring Energy
+        accessed: 2027-01-01
+        kind: company
+        quote: Backed by world’s top energy investors. Khosla Ventures
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company names a venture firm among its investors. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.mainspringenergy.com/company
+        title: "Mainspring Energy | About Us: Maker of the Linear Generator"
+        publisher: Mainspring Energy
+        accessed: 2027-01-01
+        kind: company
+        quote: Backed by world’s top energy investors. Khosla Ventures

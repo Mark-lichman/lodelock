@@ -1,0 +1,32 @@
+id: carrot
+name: Carrot
+country: XX
+website: https://www.get-carrot.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The about page states the mission of providing access to fertility care and family-building
+      support for everyone. The careers page says the health and well-being of employees and their
+      families is a top priority. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.get-carrot.com/company
+        title: About Carrot
+        publisher: Carrot
+        accessed: 2026-12-31
+        kind: company
+        quote: Carrot's mission is to provide access to fertility care and family-building support — for
+          everyone, everywhere.
+      - url: https://www.get-carrot.com/company/careers
+        title: Careers at Carrot
+        publisher: Carrot
+        accessed: 2026-12-31
+        kind: company
+        quote: At Carrot, one of our top priorities is the health and well-being of our employees and their
+          families.

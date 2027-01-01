@@ -1,0 +1,21 @@
+id: newform
+name: Newform
+country: US
+website: https://newform.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists the company's founders, one of them as CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.newform.com/about
+        title: About | NewForm
+        publisher: Newform
+        accessed: 2026-12-31
+        kind: company
+        quote: Hamza Alsamraee (CEO), Andrew Presser (COO), and Alec Velikanov (CTO) founded NewForm in
+          2023.

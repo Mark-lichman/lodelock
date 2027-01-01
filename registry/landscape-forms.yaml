@@ -1,0 +1,22 @@
+id: landscape-forms
+name: Landscape Forms
+country: US
+website: https://landscapeforms.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded with a purpose of creating well-designed furniture for
+      outdoor spaces. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.landscapeforms.com/about/design-culture-craft
+        title: Design, Culture and Craft - Landscape Forms
+        publisher: Landscape Forms
+        accessed: 2026-12-31
+        kind: company
+        quote: More than fifty years ago, right here in Kalamazoo, Michigan, he brought these passions
+          together and founded Landscape Forms, a company with a purpose to create beautifully
+          designed furniture for outdoor spaces.

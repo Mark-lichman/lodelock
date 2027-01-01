@@ -1,0 +1,21 @@
+id: recraft
+name: Recraft
+country: GB
+website: https://www.recraft.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to give creators full control over their creative process
+      with AI. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.recraft.ai/about
+        title: About
+        publisher: Recraft
+        accessed: 2026-12-31
+        kind: company
+        quote: Recraft's ongoing mission is to ensure that creators can have full control over their
+          creative process with AI, providing them with innovative tools to turn ideas into reality.

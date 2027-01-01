@@ -1,0 +1,23 @@
+id: kobold-metals
+name: KoBold Metals
+country: US
+website: https://koboldmetals.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a vision of changing mineral exploration into a repeatable science to
+      supply materials for the future economy. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://koboldmetals.com/about-us/
+        title: About Us - KoBold Metals
+        publisher: KoBold Metals
+        accessed: 2026-12-31
+        kind: company
+        quote: Our vision is to fundamentally change how exploration is done and turn it into a repeatable
+          science because the industry standard approach will not be able produce the materials we
+          need for our future economy.

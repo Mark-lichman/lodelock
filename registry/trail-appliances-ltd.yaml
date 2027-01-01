@@ -1,0 +1,20 @@
+id: trail-appliances-ltd
+name: Trail Appliances Ltd.
+country: CA
+website: https://www.trailappliances.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: family-owned
+    tags:
+      - family
+    status: verified
+    summary: The site says the company is family owned. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://www.trailappliances.com/bc/
+        title: Home & Kitchen Appliances · Trail Appliances British Columbia
+        publisher: Trail Appliances Ltd.
+        accessed: 2027-01-01
+        kind: company
+        quote: Proudly Canadian & local family owned since 1974

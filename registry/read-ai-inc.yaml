@@ -1,0 +1,36 @@
+id: read-ai-inc
+name: Read AI, Inc.
+country: US
+website: https://www.read.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is backed by Madrona Venture Group and Goodwater. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.read.ai/about
+        title: About Us, Building The Future of Work with AI | Read
+        publisher: Read AI, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Based out of Seattle, WA, Read AI was founded in 2021 by David Shim, Robert Williams, Elliott
+          Waldron and backed by Madrona Venture Group and Goodwater.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states venture investors back it. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.read.ai/about
+        title: About Us, Building The Future of Work with AI | Read
+        publisher: Read AI, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Based out of Seattle, WA, Read AI was founded in 2021 by David Shim, Robert Williams, Elliott
+          Waldron and backed by Madrona Venture Group and Goodwater.

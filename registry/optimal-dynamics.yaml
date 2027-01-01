@@ -1,0 +1,53 @@
+id: optimal-dynamics
+name: Optimal Dynamics
+country: US
+website: https://optimaldynamics.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is backed by named investors, including venture firms.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.optimaldynamics.com/about
+        title: About Optimal Dynamics
+        publisher: Optimal Dynamics
+        accessed: 2026-12-31
+        kind: company
+        quote: Headquartered in New York City and backed by top-tier investors including Koch Disruptive
+          Technologies, Bessemer Venture Partners, The Westly Group, and Activate Capital - we’ve
+          raised $95M to date.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says it is backed by venture investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.optimaldynamics.com/about
+        title: About Optimal Dynamics
+        publisher: Optimal Dynamics
+        accessed: 2026-12-31
+        kind: company
+        quote: Headquartered in New York City and backed by top-tier investors including Koch Disruptive
+          Technologies, Bessemer Venture Partners, The Westly Group, and Activate Capital - we’ve
+          raised $95M to date.
+  automation_stance:
+    product:
+      tags:
+        - sells_headcount_cuts
+    status: verified
+    summary: The home page says the product lets customers expand without increasing headcount in step.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.optimaldynamics.com/
+        title: Optimal Dynamics
+        publisher: Optimal Dynamics
+        accessed: 2026-12-31
+        kind: company
+        quote: Consolidate functions and reallocate resources as productivity improves through automation.
+          Expand your network without linearly increasing headcount.

@@ -1,0 +1,36 @@
+id: thumbtack
+name: Thumbtack
+country: US
+website: https://www.thumbtack.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company raised money from named investment firms, including venture
+      firms. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.thumbtack.com/about
+        title: About
+        publisher: Thumbtack
+        accessed: 2026-12-31
+        kind: company
+        quote: raised from Sequoia Capital, Tiger Global Management, Javelin Venture Partners, Baillie
+          Gifford, and CapitalG
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture and investment firms it has raised money from. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.thumbtack.com/about
+        title: About
+        publisher: Thumbtack
+        accessed: 2026-12-31
+        kind: company
+        quote: raised from Sequoia Capital, Tiger Global Management, Javelin Venture Partners, Baillie
+          Gifford, and CapitalG

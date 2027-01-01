@@ -1,0 +1,28 @@
+id: ledger
+name: Ledger
+country: FR
+website: https://www.ledger.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states its mission is to secure people's digital lives and describes the world
+      it wants. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ledger.com/blog/we-are-ledger-a-brand-vision
+        title: We Are Ledger | Ledger A Brand Vision
+        publisher: Ledger
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our Mission: Secure Your Digital Life"
+      - url: https://www.ledger.com/blog/we-are-ledger-a-brand-vision
+        title: We Are Ledger | Ledger A Brand Vision
+        publisher: Ledger
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe in a world where users, creators, and enterprises manage their digital value,
+          identity, and life free from compromise, even as AI agents act on their behalf.

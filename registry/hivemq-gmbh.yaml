@@ -1,0 +1,21 @@
+id: hivemq-gmbh
+name: HiveMQ GmbH
+country: DE
+website: https://www.hivemq.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to help customers turn industrial data into insights and
+      autonomous action. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hivemq.com/company/careers/
+        title: Jobs and Careers at HiveMQ – Join our Team
+        publisher: HiveMQ GmbH
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help customers like BMW, Mercedes-Benz, and Eli Lilly turn industrial data
+          into trusted insights and autonomous action at scale.

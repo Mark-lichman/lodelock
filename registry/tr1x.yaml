@@ -1,0 +1,44 @@
+id: tr1x
+name: Tr1X
+country: US
+website: https://tr1x.bio
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as Chief Executive Officer. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://tr1x.bio/about/
+        title: About - Tr1X Bio
+        publisher: Tr1X
+        accessed: 2027-01-01
+        kind: company
+        quote: David de Vries, MPhil Co-founder, Chief Executive Officer
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page says why the company was founded and that its mission is to move treatment
+      of autoimmune and inflammatory diseases toward cure. Checked against the company's page, read
+      in full on 2027-01-01.
+    sources:
+      - url: https://tr1x.bio/about/
+        title: About - Tr1X Bio
+        publisher: Tr1X
+        accessed: 2027-01-01
+        kind: company
+        quote: We were founded to bring novel, life-changing therapies to patients suffering from autoimmune
+          and inflammatory diseases with high unmet medical need.
+      - url: https://tr1x.bio/about/
+        title: About - Tr1X Bio
+        publisher: Tr1X
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to transform the fight against autoimmune and inflammatory diseases — shifting
+          from treatment to cure.

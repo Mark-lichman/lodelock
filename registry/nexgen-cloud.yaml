@@ -1,0 +1,21 @@
+id: nexgen-cloud
+name: NexGen Cloud
+country: GB
+website: https://nexgencloud.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as Chief Executive Officer. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nexgencloud.com/about
+        title: About NexGen Cloud | The AI Factory
+        publisher: NexGen Cloud
+        accessed: 2026-12-31
+        kind: company
+        quote: Chief Executive Officer & Co-Founder Our dynamic CEO and tech investor is driving NexGen
+          Cloud towards becoming a European Unicorn.

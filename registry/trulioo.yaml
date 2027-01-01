@@ -1,0 +1,22 @@
+id: trulioo
+name: Trulioo
+country: CA
+website: https://www.trulioo.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The careers page names a shared goal of opening the digital economy to everyone. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.trulioo.com/company/careers
+        title: Careers - Overview | Trulioo
+        publisher: Trulioo
+        accessed: 2026-12-31
+        kind: company
+        quote: Walk into any Trulioo office around the world, and you’ll see a team of the brightest minds
+          working toward the shared goal of opening the digital economy to everyone.

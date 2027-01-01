@@ -1,0 +1,23 @@
+id: tebi
+name: Tebi
+country: NL
+website: https://www.tebi.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was built because hospitality deserves technology that
+      connects the dots and gives time back. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.tebi.com/about
+        title: About Tebi
+        publisher: Tebi
+        accessed: 2026-12-31
+        kind: company
+        quote: "We believe hospitality deserves better: tech that connects the dots, gives time back, and
+          helps businesses thrive while protecting what makes them special. That's why we built Tebi
+          from the ground up as one connected system."

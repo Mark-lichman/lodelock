@@ -1,0 +1,68 @@
+id: compound-eye
+name: Compound Eye
+country: US
+website: https://www.compoundeye.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page lists Khosla Ventures and K9 Ventures as backers. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.compoundeye.com/company
+        title: About Compound Eye | Teaching Machines to See
+        publisher: Compound Eye
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed By Khosla Ventures khoslaventures.com K9 Ventures k9ventures.com
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is backed by venture firms. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.compoundeye.com/company
+        title: About Compound Eye | Teaching Machines to See
+        publisher: Compound Eye
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed By Khosla Ventures khoslaventures.com K9 Ventures k9ventures.com
+  automation_stance:
+    product:
+      tags:
+        - replaces_roles
+      replaces:
+        - driving
+    status: verified
+    summary: The home page says its technology replaces dull, dangerous and dirty jobs with teleoperated
+      and autonomous construction and mining vehicles. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.compoundeye.com/
+        title: Compound Eye | AI Vision for Autonomous Machines
+        publisher: Compound Eye
+        accessed: 2026-12-31
+        kind: company
+        quote: Replace dull, dangerous, and dirty jobs with guarded teleoperation and fully autonomous
+          operation of construction and mining vehicles.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The site states a vision of a world with intelligent machines that augment human abilities,
+      and a mission of teaching them to see. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.compoundeye.com/careers
+        title: Open Positions | Compound Eye Careers
+        publisher: Compound Eye
+        accessed: 2026-12-31
+        kind: company
+        quote: We have a vision of a world filled with intelligent machines that augment human abilities.
+          Our mission is to teach these machines to see.

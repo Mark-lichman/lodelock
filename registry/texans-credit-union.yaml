@@ -1,0 +1,49 @@
+id: texans-credit-union
+name: Texans Credit Union
+country: US
+website: https://www.texanscu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The membership page says members become owners of the credit union. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.texanscu.org/about/membership
+        title: Membership
+        publisher: Texans Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: When you become a member, you become one of the owners of Texans Credit Union.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The membership page says the members are the owners. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.texanscu.org/about/membership
+        title: Membership
+        publisher: Texans Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: When you become a member, you become one of the owners of Texans Credit Union.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The membership page says the credit union is a not-for-profit organization. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.texanscu.org/about/membership
+        title: Membership
+        publisher: Texans Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Since we're a not-for-profit organization, we're able to provide you with low fees and great
+          rates.

@@ -1,0 +1,21 @@
+id: bridgeway-benefit-technologies
+name: Bridgeway Benefit Technologies
+country: US
+website: https://www.bridgewaybentech.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to deliver technology that empowers benefit
+      administrators and members. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bridgewaybentech.com/careers
+        title: Career Opportunities at Bridgeway Benefit Technologies
+        publisher: Bridgeway Benefit Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to deliver the best technology solutions to empower benefit administrators and
+          members

@@ -1,0 +1,52 @@
+id: technology-credit-union
+name: Technology Credit Union
+country: US
+website: https://www.techcu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by its members
+    tags:
+      - cooperative
+    status: verified
+    summary: The history page states that the credit union was formed to be owned by the people it
+      served. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.techcu.com/About-Tech-CU/History
+        title: Our History | 65+ Years of Innovation | About Tech CU
+        publisher: Technology Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Over 60 years ago, they formed Tech CU — a credit union solely dedicated to the financial
+          success of its members — and owned by the people it served.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The history page states that the credit union is owned by the people it serves. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.techcu.com/About-Tech-CU/History
+        title: Our History | 65+ Years of Innovation | About Tech CU
+        publisher: Technology Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Over 60 years ago, they formed Tech CU — a credit union solely dedicated to the financial
+          success of its members — and owned by the people it served.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The mission statement is to empower members' financial success. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.techcu.com/About-Tech-CU/Mission-Statement
+        title: Mission, Vision & Values | Technology Credit Union
+        publisher: Technology Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          Our Mission Statement
+          WOW members and empower their financial success.

@@ -1,0 +1,47 @@
+id: sacmi
+name: Sacmi
+country: IT
+website: https://www.sacmi.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - long_term_intent
+      - people_commitment
+    status: verified
+    summary: The company says it was founded to improve living conditions through work, speaks of an
+      inter-generational approach and says it invests in staff skills within stable working
+      relationships. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://sacmi.com/en-US/corporate/about-us/our-history
+        title: Continuous innovation since 1919 | SACMI EN
+        publisher: Sacmi
+        accessed: 2026-12-31
+        kind: company
+        quote: "SACMI was founded in 1919 by the courage and determination of 9 people who shared an ideal:
+          improving living conditions through work."
+      - url: https://sacmi.com/en-US/corporate/sustainability
+        title: Industrial Sustainability and Integrated Esg | SACMI EN
+        publisher: Sacmi
+        accessed: 2026-12-31
+        kind: company
+        quote: "SACMI is an international industrial group with a clear commitment: to improve everyone’s
+          quality of life with highly innovative technological solutions that deliver sustainable
+          production processes."
+      - url: https://sacmi.com/en-US/corporate/about-us
+        title: Global Leader in Industrial Plant Engineering | SACMI EN
+        publisher: Sacmi
+        accessed: 2026-12-31
+        kind: company
+        quote: Propriety and far-sighted financial management also ensure an inter-generational approach,
+          the main goal of which is the creation of shared value for the company and the wider
+          community.
+      - url: https://sacmi.com/en-US/corporate/sustainability
+        title: Industrial Sustainability and Integrated Esg | SACMI EN
+        publisher: Sacmi
+        accessed: 2026-12-31
+        kind: company
+        quote: SACMI invests in skills and nurtures them as part of a stable, continuous working
+          relationship.

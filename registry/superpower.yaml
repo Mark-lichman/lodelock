@@ -1,0 +1,55 @@
+id: superpower
+name: Superpower
+country: US
+website: https://superpower.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - long_term_intent
+      - bold_goal
+      - people_commitment
+    status: verified
+    summary: The pages state why the company was started, a world without disease it works toward, a
+      commitment to members over short-term business for decades, a plan to replace primary care and
+      own labs and clinics, and investment in staff health. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://superpower.com/manifesto
+        title: About
+        publisher: Superpower
+        accessed: 2026-12-31
+        kind: company
+        quote: "We started Superpower with one simple belief: we could build a health system capable of
+          helping prevent disease and enhancing human capability."
+      - url: https://superpower.com/careers
+        title: Careers | Superpower
+        publisher: Superpower
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe in a world where everyone is disease free, happy, creative, and capable of more.
+      - url: https://superpower.com/manifesto
+        title: About
+        publisher: Superpower
+        accessed: 2026-12-31
+        kind: company
+        quote: We will always choose the option that best serves our members, even if it’s worse for the
+          ‘business’ in the short term. We believe that doing so helps the business long term as it
+          allows us to be the trusted place for health for decades to come.
+      - url: https://superpower.com/careers
+        title: Careers | Superpower
+        publisher: Superpower
+        accessed: 2026-12-31
+        kind: company
+        quote: Now, we are replacing primary care with something far better. In the future, we will own
+          labs, clinics, wellness centers, pharmacies, and perform research.
+      - url: https://superpower.com/careers
+        title: Careers | Superpower
+        publisher: Superpower
+        accessed: 2026-12-31
+        kind: company
+        quote: We invest in the health, happiness and performance of our team, with benefits designed to
+          help you do your best work and feel your best outside it.

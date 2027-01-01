@@ -1,0 +1,36 @@
+id: armorous
+name: Armorous
+country: US
+website: https://www.armorous.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page attributes a pledge to a person identified as CEO and founder. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.armorous.com/about
+        title: About | Armorous
+        publisher: Armorous
+        accessed: 2027-01-01
+        kind: company
+        quote: “We have your back” is a pledge we make to our clients and our team. Eric Hanson CEO +
+          Founder
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the company exists to restore dignity to the security industry for its
+      team, clients and communities. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.armorous.com/
+        title: Armorous | Private Security in Northern California
+        publisher: Armorous
+        accessed: 2027-01-01
+        kind: company
+        quote: Built in 2018 by a second-generation security professional, we exist to restore dignity to
+          the security industry, for our team, our clients, and the communities we protect.

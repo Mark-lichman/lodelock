@@ -1,0 +1,20 @@
+id: energyhub
+name: EnergyHub
+country: US
+website: https://www.energyhub.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: subsidiary of Alarm.com
+    tags:
+      - parent
+    status: verified
+    summary: The careers page says EnergyHub is a subsidiary of Alarm.com, which is listed on Nasdaq.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.energyhub.com/careers
+        title: Ready to put your skills to work fighting climate change? | EnergyHub Careers
+        publisher: EnergyHub
+        accessed: 2026-12-31
+        kind: company
+        quote: "EnergyHub is a subsidiary of Alarm.com (Nasdaq: ALRM)."

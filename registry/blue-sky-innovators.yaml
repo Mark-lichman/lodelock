@@ -1,0 +1,36 @@
+id: blue-sky-innovators
+name: Blue Sky Innovators
+country: US
+website: https://blueskyinnovators.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder is the CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://blueskyinnovators.com/about/
+        title: About | BlueSky Innovators
+        publisher: Blue Sky Innovators
+        accessed: 2026-12-31
+        kind: company
+        quote: Tim Tkacz is the founder and CEO of Blue Sky Innovators, a company at the forefront of
+          defense technology innovation.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to carry defense technology from concept to real-world
+      use. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://blueskyinnovators.com/careers/
+        title: Careers | BlueSky Innovators
+        publisher: Blue Sky Innovators
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to bridge the “valley of death” in technology development, ensuring
+          groundbreaking innovations make it from concept to real-world application.

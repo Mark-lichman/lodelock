@@ -1,0 +1,30 @@
+id: wellth
+name: Wellth
+country: XX
+website: https://www.wellthapp.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The story page says the company's mission comes from the CEO's family experience with type
+      2 diabetes and states its commitment to helping people follow care plans. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.wellthapp.com/company/our-story
+        title: Our Story
+        publisher: Wellth
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is deeply personal. CEO Matthew Loper saw firsthand how adherence to a care plan
+          can change lives when his aunt and uncle were both diagnosed with type 2 diabetes.
+      - url: https://www.wellthapp.com/company/our-story
+        title: Our Story
+        publisher: Wellth
+        accessed: 2026-12-31
+        kind: company
+        quote: This experience shaped Wellth’s commitment to empowering individuals with the motivation and
+          support they need to follow their care plans—because better habits lead to better health.

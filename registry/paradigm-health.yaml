@@ -1,0 +1,80 @@
+id: paradigm-health
+name: Paradigm Health
+country: US
+website: https://www.paradigmhealth.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company was incubated by a venture firm and is backed by healthcare
+      and life sciences investors, with a Series A co-led by venture firms. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.paradigmhealth.ai/about
+        title: About Paradigm Health | AI-Native Clinical Research Platform
+        publisher: Paradigm Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Incubated by ARCH Venture Partners and backed by leading healthcare and life sciences
+          investors, Paradigm Health aims to break down barriers across the trial ecosystem through
+          one seamless infrastructure implemented at healthcare provider organizations, bringing
+          potentially life-saving therapies to patients faster.
+      - url: https://www.paradigmhealth.ai/about
+        title: About Paradigm Health | AI-Native Clinical Research Platform
+        publisher: Paradigm Health
+        accessed: 2026-12-31
+        kind: company
+        quote: ">$200M Series A funding announced co-led by ARCH Venture Partners and General Catalyst along
+          with F-Prime, GV, Lux Capital, Mubadala, American Cancer Society’s BrightEdge Fund, and
+          others"
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page says the company is backed by venture investors through a Series A round.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.paradigmhealth.ai/about
+        title: About Paradigm Health | AI-Native Clinical Research Platform
+        publisher: Paradigm Health
+        accessed: 2026-12-31
+        kind: company
+        quote: ">$200M Series A funding announced co-led by ARCH Venture Partners and General Catalyst along
+          with F-Prime, GV, Lux Capital, Mubadala, American Cancer Society’s BrightEdge Fund, and
+          others"
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the company's founder is its CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.paradigmhealth.ai/about
+        title: About Paradigm Health | AI-Native Clinical Research Platform
+        publisher: Paradigm Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Kent Thoelke is founder and CEO of Paradigm Health, a healthcare technology company that
+          combines a global provider network with an AI-powered research platform to make clinical
+          trials more accessible and efficient, so that patients, researchers, and study sponsors
+          can maximize the impact of clinical research.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page states a mission to create equitable access to clinical trials for any
+      patient. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.paradigmhealth.ai/about
+        title: About Paradigm Health | AI-Native Clinical Research Platform
+        publisher: Paradigm Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to create equitable access to clinical trials for any patient, anywhere

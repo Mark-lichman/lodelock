@@ -1,0 +1,47 @@
+id: secureframe
+name: Secureframe
+country: US
+website: https://secureframe.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - growth_culture
+      - people_commitment
+    status: verified
+    summary: The careers page says the company offers resources for personal and career growth and 8
+      weeks of fully paid family leave for parents. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://secureframe.com/careers
+        title: Careers | Secureframe
+        publisher: Secureframe
+        accessed: 2026-12-31
+        kind: company
+        quote: From online classes and certifications to in-person training, we offer resources for ongoing
+          personal and career growth.
+      - url: https://secureframe.com/careers
+        title: Careers | Secureframe
+        publisher: Secureframe
+        accessed: 2026-12-31
+        kind: company
+        quote: For either birthing or non-birthing parents, we provide 100% pay for 8 weeks.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says its AI features automate manual compliance tasks to save customers time.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://secureframe.com/
+        title: "Secureframe: Build trust. Unlock growth."
+        publisher: Secureframe
+        accessed: 2026-12-31
+        kind: company
+        quote: Automate manual tasks with Secureframe’s AI-powered capabilities to efficiently manage
+          security, risk, and compliance, saving you time so you can focus on your business and grow
+          revenue.

@@ -1,0 +1,75 @@
+id: pie-insurance
+name: Pie Insurance
+country: US
+website: https://www.pieinsurance.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: investor-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page, under a heading on its investors, says the company has raised more than
+      $615 million. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.pieinsurance.com/about
+        title: About Pie Insurance | Small Business Insurance
+        publisher: Pie Insurance
+        accessed: 2026-12-31
+        kind: company
+        quote: Pie has raised more than $615 million to fund its innovative approach.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The about page says the company has raised outside investment. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.pieinsurance.com/about
+        title: About Pie Insurance | Small Business Insurance
+        publisher: Pie Insurance
+        accessed: 2026-12-31
+        kind: company
+        quote: Pie has raised more than $615 million to fund its innovative approach.
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is CEO and oversees all aspects of the company. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pieinsurance.com/about
+        title: About Pie Insurance | Small Business Insurance
+        publisher: Pie Insurance
+        accessed: 2026-12-31
+        kind: company
+        quote: As CEO and co-founder of Pie Insurance, John Swigart is responsible for overseeing all
+          aspects of the company.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The careers page states a mission to make insurance less expensive, simpler and more
+      transparent for small business owners, and says the company is creating a workplace where
+      people thrive. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pieinsurance.com/culture/careers
+        title: Careers | Pie Insurance
+        publisher: Pie Insurance
+        accessed: 2026-12-31
+        kind: company
+        quote: Our team of seasoned technology and insurance experts is on a mission to make insurance less
+          expensive, simpler, and more transparent for small business owners. In the process, we're
+          creating a workplace where people thrive and ideas become actions.
+      - url: https://www.pieinsurance.com/culture/careers
+        title: Careers | Pie Insurance
+        publisher: Pie Insurance
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe that diversity fuels innovation and we aim to foster an inclusive environment
+          where everyone has an opportunity for impact and growth.

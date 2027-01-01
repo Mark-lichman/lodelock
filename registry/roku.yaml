@@ -1,0 +1,21 @@
+id: roku
+name: Roku
+country: US
+website: https://weareroku.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - bold_goal
+    status: verified
+    summary: The careers site states a goal of powering every television in the world. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.weareroku.com/
+        title: Home | Roku Jobs
+        publisher: Roku
+        accessed: 2026-12-31
+        kind: company
+        quote: We are dynamic individuals with diverse skills and perspectives, all working together to
+          achieve our goal of powering every television on the globe.

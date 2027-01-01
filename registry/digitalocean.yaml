@@ -1,0 +1,52 @@
+id: digitalocean
+name: DigitalOcean
+country: US
+website: https://digitalocean.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on the NYSE
+    tags:
+      - public
+    status: verified
+    summary: The about page says the company is publicly traded on the NYSE. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.digitalocean.com/about
+        title: About DigitalOcean | The AI-Native Cloud | DigitalOcean
+        publisher: DigitalOcean
+        accessed: 2026-12-31
+        kind: company
+        quote: "Led by CEO Paddy Srinivasan, DigitalOcean is publicly traded (NYSE: DOCN) and operates 20
+          data centers across 13 regions."
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: verified
+    summary: The company says its shares are publicly traded on the NYSE. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.digitalocean.com/about
+        title: About DigitalOcean | The AI-Native Cloud | DigitalOcean
+        publisher: DigitalOcean
+        accessed: 2026-12-31
+        kind: company
+        quote: "Led by CEO Paddy Srinivasan, DigitalOcean is publicly traded (NYSE: DOCN) and operates 20
+          data centers across 13 regions."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to simplify cloud and AI for builders. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.digitalocean.com/about
+        title: About DigitalOcean | The AI-Native Cloud | DigitalOcean
+        publisher: DigitalOcean
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to simplify cloud and AI so builders can spend more time creating software
+          that changes the world, while owning their intelligence, their economics, and their
+          velocity.

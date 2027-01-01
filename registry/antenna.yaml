@@ -1,0 +1,48 @@
+id: antenna
+name: Antenna
+country: US
+website: https://antenna.live
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names venture firms that led the company's seed and Series A rounds. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.antenna.live/about-us
+        title: About Us - The new Standard for Subscription Analytics - Antenna
+        publisher: Antenna
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2020, we raised a seed funding round led by Raine Ventures.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page names a venture firm that led the company's seed round. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.antenna.live/about-us
+        title: About Us - The new Standard for Subscription Analytics - Antenna
+        publisher: Antenna
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2020, we raised a seed funding round led by Raine Ventures.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a mission to help subscription brands. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.antenna.live/
+        title: Antenna - Market Data platform for the Subscription Economy
+        publisher: Antenna
+        accessed: 2026-12-31
+        kind: company
+        quote: "We’re on a mission: to help subscription brands entertain, inspire, and empower the world."

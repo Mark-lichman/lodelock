@@ -1,0 +1,20 @@
+id: cross-river
+name: Cross River
+country: US
+website: https://crossriver.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: A quote attribution identifies the founder as CEO and Chairman. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.crossriver.com/about-us
+        title: About Cross River | Embedded Finance Infrastructure
+        publisher: Cross River
+        accessed: 2027-01-01
+        kind: company
+        quote: Gilles Gade, Founder, CEO and Chairman of Cross River

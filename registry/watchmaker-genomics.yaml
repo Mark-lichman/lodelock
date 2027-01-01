@@ -1,0 +1,21 @@
+id: watchmaker-genomics
+name: Watchmaker Genomics
+country: US
+website: https://watchmakergenomics.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it is driven by a mission to advance genomic science and give its team a
+      good work environment. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.watchmakergenomics.com/company/careers
+        title: Careers | Shape The Future of Genomics at Watchmaker
+        publisher: Watchmaker Genomics
+        accessed: 2027-01-01
+        kind: company
+        quote: We’re driven by a mission to advance genomic science and empower our team with an exceptional
+          work environment.

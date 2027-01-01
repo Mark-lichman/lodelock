@@ -1,0 +1,22 @@
+id: solink
+name: Solink
+country: CA
+website: https://solink.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The company says its alerts and responses help lean teams do more without adding headcount.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://solink.com/vision-intelligence-platform/
+        title: Vision intelligence platform - SOLINK
+        publisher: Solink
+        accessed: 2026-12-31
+        kind: company
+        quote: Every alert can trigger a guided, human-in-the-loop or autonomous response, helping lean
+          teams move faster, scale their impact, and drive more high-value outcomes without adding
+          headcount.

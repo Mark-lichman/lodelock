@@ -1,0 +1,22 @@
+id: chenmoore
+name: ChenMoore
+country: US
+website: https://www.chenmoore.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to shape solutions that serve people and create lasting value
+      for communities. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.chenmoore.com/about-us/
+        title: About Chen Moore | Engineering & Community Focus
+        publisher: ChenMoore
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to approach challenges differently, bringing together diverse perspectives to
+          shape solutions that serve people and create lasting value for the communities we are part
+          of.

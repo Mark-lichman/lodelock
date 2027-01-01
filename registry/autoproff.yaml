@@ -1,0 +1,37 @@
+id: autoproff
+name: AutoProff
+country: DK
+website: https://www.autoproff.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: majority owned by AutoScout24
+    tags:
+      - parent
+    status: verified
+    summary: The about page says AutoScout24 acquired a majority stake in the company in August 2022.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.autoproff.com/about-us
+        title: AutoProff - your B2B platform for used car buying and selling
+        publisher: AutoProff
+        accessed: 2026-12-31
+        kind: company
+        quote: In August 2022, AutoScout24 , the leading specialised pan-European online car marketplace,
+          acquired a majority stake in AutoProff .
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was established with a mission to make business-to-business car trading
+      easy, secure and more profitable across Europe. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.autoproff.com/about-us
+        title: AutoProff - your B2B platform for used car buying and selling
+        publisher: AutoProff
+        accessed: 2026-12-31
+        kind: company
+        quote: As proud car dealers ourselves, we established AutoProff in 2013 with a mission of making it
+          easy, secure and more profitable to trade-in, sell and buy cars B2B across Europe.

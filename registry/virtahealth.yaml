@@ -1,0 +1,28 @@
+id: virtahealth
+name: Virtahealth
+country: US
+website: https://www.virtahealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+      - bold_goal
+    status: verified
+    summary: The about page states a mission to reverse metabolic disease in one billion people. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.virtahealth.com/about
+        title: About Virta | Virta Health
+        publisher: Virtahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We're on a mission to reverse metabolic disease in one billion people
+      - url: https://www.virtahealth.com/careers
+        title: Careers | Virta Health
+        publisher: Virtahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We empower our employees to do work that matters, and give our people autonomy to do their
+          best work.

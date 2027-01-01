@@ -1,0 +1,70 @@
+id: zoomlogi
+name: Zoomlogi
+country: US
+website: https://zoomlogi.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The announcement says Flare Capital Partners and General Catalyst led the company's
+      funding. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.zoomlogi.com/writing/zoomlogi-emerges-from-stealth-with-28m-and-the-ai-operating-system-for-critical-shipments
+        title: Zoomlogi Emerges from Stealth with $28M and the AI Operating System for Critical Shipments |
+          Zoomlogi
+        publisher: Zoomlogi
+        accessed: 2026-12-31
+        kind: company
+        quote: Zoomlogi emerges from stealth with $28M in Seed and Series A funding led by Flare Capital
+          Partners and General Catalyst, with over 20 customers and more than $1B in goods monitored
+          each month.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is venture backed. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.zoomlogi.com/writing/zoomlogi-emerges-from-stealth-with-28m-and-the-ai-operating-system-for-critical-shipments
+        title: Zoomlogi Emerges from Stealth with $28M and the AI Operating System for Critical Shipments |
+          Zoomlogi
+        publisher: Zoomlogi
+        accessed: 2026-12-31
+        kind: company
+        quote: Zoomlogi emerges from stealth with $28M in Seed and Series A funding led by Flare Capital
+          Partners and General Catalyst, with over 20 customers and more than $1B in goods monitored
+          each month.
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The announcement identifies a co-founder as CEO. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.zoomlogi.com/writing/zoomlogi-emerges-from-stealth-with-28m-and-the-ai-operating-system-for-critical-shipments
+        title: Zoomlogi Emerges from Stealth with $28M and the AI Operating System for Critical Shipments |
+          Zoomlogi
+        publisher: Zoomlogi
+        accessed: 2026-12-31
+        kind: company
+        quote: Olivier Causse – Co-founder and CEO, Zoomlogi
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - call_center
+    status: verified
+    summary: The home page says AI agents make calls so the customer's team does not have to. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.zoomlogi.com/
+        title: Zoomlogi | The AI Operating System for Critical Shipments
+        publisher: Zoomlogi
+        accessed: 2026-12-31
+        kind: company
+        quote: AUGMENT YOUR TEAM AI agents work the phones so your team doesn't have to.

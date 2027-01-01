@@ -1,0 +1,21 @@
+id: regscale
+name: RegScale
+country: US
+website: https://regscale.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://regscale.com/about-us/
+        title: RegScale About Us | Taking the Complexity Out of Compliance
+        publisher: RegScale
+        accessed: 2026-12-31
+        kind: company
+        quote: Learn from our Co-Founder and CEO, Travis Howerton, why compliance is where fun goes to die
+          and how RegScale is disrupting the GRC industry—with ease.

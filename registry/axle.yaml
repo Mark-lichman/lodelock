@@ -1,0 +1,40 @@
+id: axle
+name: Axle
+country: US
+website: https://www.axle.insure
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it is backed by venture funds and announces a Series A. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.axle.insure/about
+        title: About
+        publisher: Axle
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by top venture funds and operators
+      - url: https://www.axle.insure/
+        title: Axle - AI Agents to Automate Insurance Workflows
+        publisher: Axle
+        accessed: 2026-12-31
+        kind: company
+        quote: Announcing our $17.5M Series A led by Base10
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says venture funds back it. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.axle.insure/about
+        title: About
+        publisher: Axle
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by top venture funds and operators

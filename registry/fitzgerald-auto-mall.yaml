@@ -1,0 +1,52 @@
+id: fitzgerald-auto-mall
+name: Fitzgerald Auto Mall
+country: US
+website: https://www.fitzmall.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: 100% employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The company story says it moved to 100% employee ownership. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fitzmall.com/our-story
+        title: Our Story | The history of Fitzgerald Auto Malls
+        publisher: Fitzgerald Auto Mall
+        accessed: 2026-12-31
+        kind: company
+        quote: On February 1, Fitzgerald Auto Malls became the largest dealership group in the United States
+          to transition to 100% employee ownership.
+  market_pressure:
+    value: "low: employee-owned"
+    tags:
+      - low
+    status: verified
+    summary: The company story says it moved to 100% employee ownership. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fitzmall.com/our-story
+        title: Our Story | The history of Fitzgerald Auto Malls
+        publisher: Fitzgerald Auto Mall
+        accessed: 2026-12-31
+        kind: company
+        quote: On February 1, Fitzgerald Auto Malls became the largest dealership group in the United States
+          to transition to 100% employee ownership.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - values_trace
+    status: verified
+    summary: The company story says a founding belief in fairness, transparency and respect for
+      customers still guides how it serves its communities. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.fitzmall.com/our-story
+        title: Our Story | The history of Fitzgerald Auto Malls
+        publisher: Fitzgerald Auto Mall
+        accessed: 2026-12-31
+        kind: company
+        quote: What began as a belief in fairness, transparency, and respect for every customer still guides
+          how we serve our communities today.

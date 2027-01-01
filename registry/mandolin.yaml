@@ -1,0 +1,63 @@
+id: mandolin
+name: Mandolin
+country: US
+website: https://www.mandolin.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page says it raised funding with a Series A led by Greylock. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mandolin.com/company
+        title: Company | Mandolin
+        publisher: Mandolin
+        accessed: 2026-12-31
+        kind: company
+        quote: $40M raised · Series A led by Greylock
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is backed by a venture investor. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.mandolin.com/company
+        title: Company | Mandolin
+        publisher: Mandolin
+        accessed: 2026-12-31
+        kind: company
+        quote: $40M raised · Series A led by Greylock
+  automation_stance:
+    product:
+      tags:
+        - sells_headcount_cuts
+    status: verified
+    summary: The site says customers can grow patient volume without growing headcount. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mandolin.com/
+        title: Mandolin
+        publisher: Mandolin
+        accessed: 2026-12-31
+        kind: company
+        quote: Patients start therapy sooner, and you grow volume without growing headcount.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+      - states_purpose
+    status: verified
+    summary: The company says it is building toward a world where every patient starts treatment as soon
+      as they are ready. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mandolin.com/
+        title: Mandolin
+        publisher: Mandolin
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re building toward a world where every patient starts treatment as soon as they’re ready.

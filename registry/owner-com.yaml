@@ -1,0 +1,51 @@
+id: owner-com
+name: Owner.com
+country: US
+website: https://www.owner.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says its Series D was led by Goldman Sachs Alternatives, with other major
+      investors joining. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.owner.com/d
+        title: Owner Series D memo
+        publisher: Owner.com
+        accessed: 2026-12-31
+        kind: company
+        quote: This is an inside look at what led to Owner's $240M Series D, led by Goldman Sachs
+          Alternatives, bringing us to a $2.3B valuation. Our other major investors joined this
+          round, including Meritech, Redpoint, Headline, and Jack Altman.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The home page identifies a co-founder as the company's CEO. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.owner.com/
+        title: The AI Platform for Restaurants | Owner
+        publisher: Owner.com
+        accessed: 2026-12-31
+        kind: company
+        quote: Adam Guild Co-Founder and CEO at Owner
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states it raised a Series D from investment firms. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.owner.com/d
+        title: Owner Series D memo
+        publisher: Owner.com
+        accessed: 2026-12-31
+        kind: company
+        quote: This is an inside look at what led to Owner's $240M Series D, led by Goldman Sachs
+          Alternatives, bringing us to a $2.3B valuation.

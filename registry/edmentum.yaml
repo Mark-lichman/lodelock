@@ -1,0 +1,48 @@
+id: edmentum
+name: Edmentum
+country: US
+website: https://edmentum.com
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The commitments page says the technology is not designed to replace educators and that
+      educators keep authority over AI outputs. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.edmentum.com/about/our-commitments/
+        title: Our Commitments | Edmentum
+        publisher: Edmentum
+        accessed: 2027-01-01
+        kind: company
+        quote: It is never designed to replace an educator—rather, we work to individualize insights, then
+          speed and scale instructional delivery, so every learner can benefit from the qualities
+          that make educators irreplaceable.
+      - url: https://www.edmentum.com/about/our-commitments/
+        title: Our Commitments | Edmentum
+        publisher: Edmentum
+        accessed: 2027-01-01
+        kind: company
+        quote: When we build with AI, outputs are recommendations, not final decisions. Educators retain
+          authority and can review, override, or intervene in AI-driven insights.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission of partnering with educators on student potential. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.edmentum.com/about/
+        title: About | Edmentum
+        publisher: Edmentum
+        accessed: 2027-01-01
+        kind: company
+        quote: We create innovative, proven learning acceleration solutions, partnering with educators to
+          ignite student potential.

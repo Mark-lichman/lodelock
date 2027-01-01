@@ -1,0 +1,68 @@
+id: galaxy
+name: Galaxy
+country: US
+website: https://galaxy.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The company's own description gives its Nasdaq ticker. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.galaxy.com/newsroom/galaxy-announces-digital-asset-referral-program-for-ubs-clients-and-a-corporate-advisory-engagement
+        title: Galaxy Announces Digital Asset Referral Program for UBS Clients and a Corporate Advisory
+          Engagement | Galaxy
+        publisher: Galaxy
+        accessed: 2026-12-31
+        kind: company
+        quote: "Galaxy Digital Inc. (Nasdaq: GLXY) is a global leader in digital assets and data center
+          infrastructure, growing the economy that runs on code."
+  market_pressure:
+    value: listed on Nasdaq
+    tags:
+      - high
+    status: verified
+    summary: The company's shares are listed on Nasdaq. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.galaxy.com/newsroom/galaxy-announces-digital-asset-referral-program-for-ubs-clients-and-a-corporate-advisory-engagement
+        title: Galaxy Announces Digital Asset Referral Program for UBS Clients and a Corporate Advisory
+          Engagement | Galaxy
+        publisher: Galaxy
+        accessed: 2026-12-31
+        kind: company
+        quote: "Galaxy Digital Inc. (Nasdaq: GLXY) is a global leader in digital assets and data center
+          infrastructure, growing the economy that runs on code."
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page identifies the founder as CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.galaxy.com/about
+        title: About Galaxy Digital | Galaxy Company Overview | Galaxy
+        publisher: Galaxy
+        accessed: 2026-12-31
+        kind: company
+        quote: Michael Novogratz, Founder and CEO We believe blockchain and AI innovations will permeate and
+          improve all aspects of life.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to accelerate progress in finance and artificial
+      intelligence. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.galaxy.com/careers
+        title: "Galaxy Careers: Join the Crew | Galaxy"
+        publisher: Galaxy
+        accessed: 2026-12-31
+        kind: company
+        quote: A bunch of talented people working together on a mission to accelerate progress in finance
+          and artificial intelligence.

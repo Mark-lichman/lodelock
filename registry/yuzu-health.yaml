@@ -1,0 +1,57 @@
+id: yuzu-health
+name: Yuzu Health
+country: US
+website: https://yuzu.health
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page lists the company's investors and a news item on a $35M raise led by venture
+      investors. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://yuzu.health/about
+        title: About | Yuzu
+        publisher: Yuzu Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Yuzu Health raises $35M led by General Catalyst and Chemistry
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page reports a $35M funding round led by venture investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://yuzu.health/about
+        title: About | Yuzu
+        publisher: Yuzu Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Yuzu Health raises $35M led by General Catalyst and Chemistry
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The careers page invites people to fix a system it calls broken for millions of Americans,
+      and says taking care of the team is part of building something meaningful. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://yuzu.health/careers
+        title: Careers | Yuzu
+        publisher: Yuzu Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We're a team of builders and idealists. Join us and fix a system broken for millions of
+          Americans.
+      - url: https://yuzu.health/careers
+        title: Careers | Yuzu
+        publisher: Yuzu Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe taking care of our team is part of building something meaningful.

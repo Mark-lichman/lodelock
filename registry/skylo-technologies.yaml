@@ -1,0 +1,34 @@
+id: skylo-technologies
+name: Skylo Technologies
+country: US
+website: https://www.skylo.tech
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the company's CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.skylo.tech/about-us
+        title: About Us - Skylo Technologies
+        publisher: Skylo Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Parthsarathi “Parth” Trivedi is the CEO and co-founder of Skylo.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to ensure people never lose coverage. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.skylo.tech/careers
+        title: Careers - Skylo Technologies
+        publisher: Skylo Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: We are on a mission to ensure you never lose coverage.

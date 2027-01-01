@@ -1,0 +1,52 @@
+id: atticus
+name: Atticus
+country: US
+website: https://www.atticus.com
+last_reviewed: 2026-12-31
+signals:
+  b_corp:
+    value: Certified B Corp
+    tags:
+      - certified
+    status: verified
+    summary: The mission page says the company is a licensed law firm and a Certified B Corp. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.atticus.com/mission
+        title: Our mission | Atticus
+        publisher: Atticus
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a licensed law firm and Certified B Corp.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: A statement signed by the founder and CEO says they started the company. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.atticus.com/mission
+        title: Our mission | Atticus
+        publisher: Atticus
+        speaker: Sam Byker, Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: I knew there had to be a better way, so I started Atticus. Our mission is to make it easy for
+          any person in crisis to access the life-changing aid they deserve. Sam Byker, Founder &
+          CEO
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The mission page states a mission to make finding help easy for people in crisis. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.atticus.com/mission
+        title: Our mission | Atticus
+        publisher: Atticus
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make finding help easy – to be the first place people in crisis turn to
+          claim the aid they deserve.

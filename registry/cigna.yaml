@@ -1,0 +1,24 @@
+id: cigna
+name: Cigna
+country: XX
+website: https://www.cigna.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  ownership:
+    value: subsidiaries of The Cigna Group
+    tags:
+      - parent
+    status: extracted
+    summary: The home page says Cigna Healthcare products and services are provided by or through
+      operating subsidiaries of The Cigna Group. Found by Claude on the company's own pages. Not yet
+      read by a maintainer.
+    sources:
+      - url: https://www.cigna.com/
+        title: Cigna Healthcare | Health Insurance and Dental Plans
+        publisher: Cigna
+        accessed: 2026-12-31
+        kind: company
+        quote: Cigna Healthcare products and services are provided exclusively by or through operating
+          subsidiaries of The Cigna Group, including Cigna Health and Life Insurance Company
+          (Bloomfield, CT) or its affiliates.

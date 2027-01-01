@@ -1,0 +1,36 @@
+id: auctor
+name: Auctor
+country: US
+website: https://www.getauctor.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company is backed by venture and corporate investors. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.getauctor.com/careers
+        title: Careers at Auctor | Build AI for Software Implementations
+        publisher: Auctor
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a quickly growing team, backed by Sequoia, Microsoft, HubSpot, Workday, OneStream, and
+          Y Combinator.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states that venture investors back it. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.getauctor.com/careers
+        title: Careers at Auctor | Build AI for Software Implementations
+        publisher: Auctor
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a quickly growing team, backed by Sequoia, Microsoft, HubSpot, Workday, OneStream, and
+          Y Combinator.

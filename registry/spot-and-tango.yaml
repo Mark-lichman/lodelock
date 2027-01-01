@@ -1,0 +1,21 @@
+id: spot-and-tango
+name: Spot & Tango
+country: US
+website: https://spotandtango.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to make high-quality dog food convenient for pet owners.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.spotandtango.com/faq?a=How-do-I-contact-customer-support---id--IKoHhdLiR3SYrMUbeS90EQ
+        title: Help Center - Frequently Asked Questions About Spot & Tango
+        publisher: Spot & Tango
+        accessed: 2027-01-01
+        kind: company
+        quote: That's why we're on a mission to make high-quality dog food radically convenient for busy pet
+          parents like you!

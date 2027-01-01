@@ -1,0 +1,61 @@
+id: belfast-community-co-op
+name: Belfast Community Co-op
+country: US
+website: https://www.belfast.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: community-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says the grocery store is a co-op owned by its neighbors as owner-members. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://belfast.coop/the-co-op/become-an-owner/
+        title: Join A Cooperative Food Market | Belfast Community Co-op
+        publisher: Belfast Community Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: One of the wonderful things about the Belfast Community Co-op is that we are a
+          community-owned grocery store— that means we’re owned by you, our neighbors.
+  market_pressure:
+    value: low, owned by community members
+    tags:
+      - low
+    status: verified
+    summary: The store is owned by its community members. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://belfast.coop/the-co-op/become-an-owner/
+        title: Join A Cooperative Food Market | Belfast Community Co-op
+        publisher: Belfast Community Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: One of the wonderful things about the Belfast Community Co-op is that we are a
+          community-owned grocery store— that means we’re owned by you, our neighbors.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The site states why the co-op exists and that it is committed to supporting its staff.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://belfast.coop/the-co-op/become-an-owner/
+        title: Join A Cooperative Food Market | Belfast Community Co-op
+        publisher: Belfast Community Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: The Belfast Community Co-op exists so that our member-owners and our community will have a
+          thriving, just, and sustainable local food economy and a source of healthy, nutritious,
+          affordable food and water.
+      - url: https://belfast.coop/the-co-op/become-an-owner/
+        title: Join A Cooperative Food Market | Belfast Community Co-op
+        publisher: Belfast Community Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: "We also strive to be a great place to work: the Belfast Community Community is committed to
+          supporting an invested, engaged, and empowered staff that thrive in a safe, respectful,
+          inclusive, and equitable workplace."

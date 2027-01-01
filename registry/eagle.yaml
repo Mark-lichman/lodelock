@@ -1,0 +1,37 @@
+id: eagle
+name: Eagle
+country: US
+website: https://www.eagleeng.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says it builds tools around engineers and believes the world needs more
+      engineers, not fewer. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.eagleeng.com/
+        title: Eagle | Re-energizing the engineering profession
+        publisher: Eagle
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe the world needs more engineers, not less. So we sit next to your team, learn how
+          they work, and build tools that fit your firm.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to re-energize the engineering profession. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.eagleeng.com/
+        title: Eagle | Re-energizing the engineering profession
+        publisher: Eagle
+        accessed: 2026-12-31
+        kind: company
+        quote: Eagle is on a mission to re-energize the engineering profession .

@@ -1,0 +1,22 @@
+id: gismart
+name: Gismart
+country: GB
+website: https://gismart.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the company's mission is to create technology that encourages people to
+      prioritize their well-being and keep healthy habits. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://gismart.com/
+        title: "Gismart: Top Mobile App Developer in Health, Wellness, & Music"
+        publisher: Gismart
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to create technology that encourages people to prioritize their well-being,
+          stay consistent with healthy habits, and become the best version of themselves.

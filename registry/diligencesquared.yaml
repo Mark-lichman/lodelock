@@ -1,0 +1,25 @@
+id: diligencesquared
+name: DiligenceSquared
+country: US
+website: https://diligencesquared.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - replaces_roles
+        - human_in_loop
+      replaces:
+        - other
+    status: verified
+    summary: The company says its AI agents replace junior consultants and draft the first pass, with
+      project leads checking every finding. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.diligencesquared.com/
+        title: DiligenceSquared — The AI-native consulting firm
+        publisher: DiligenceSquared
+        accessed: 2026-12-31
+        kind: company
+        quote: AI agents replace junior consultants and draft the first pass. DiligenceSquared's project
+          leads frame the theses and challenge every finding.

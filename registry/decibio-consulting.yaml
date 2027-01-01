@@ -1,0 +1,21 @@
+id: decibio-consulting
+name: DeciBio Consulting
+country: US
+website: https://decibio.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The culture page says team happiness goals are part of the annual objectives and feedback
+      is collected monthly. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://decibio.com/careers/culture
+        title: DeciBio Culture
+        publisher: DeciBio Consulting
+        accessed: 2026-12-31
+        kind: company
+        quote: Since team happiness goals are included in DeciBio's annual OKRs, we collect happiness
+          feedback monthly.

@@ -1,0 +1,36 @@
+id: sunsweet-growers
+name: Sunsweet Growers
+country: US
+website: https://www.sunsweet.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: grower-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The home page says Sunsweet is a grower-owned cooperative that began as a group of farmers
+      in 1917. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.sunsweet.com/
+        title: Sunsweet | Growers of Prunes &amp; Dried Fruit
+        publisher: Sunsweet Growers
+        accessed: 2026-12-31
+        kind: company
+        quote: What started as a group of farmers in 1917 has turned into a grower-owned cooperative
+          responsible for 20% of the world’s prune production.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The page says the company is a grower-owned cooperative. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.sunsweet.com/
+        title: Sunsweet | Growers of Prunes &amp; Dried Fruit
+        publisher: Sunsweet Growers
+        accessed: 2026-12-31
+        kind: company
+        quote: What started as a group of farmers in 1917 has turned into a grower-owned cooperative
+          responsible for 20% of the world’s prune production.

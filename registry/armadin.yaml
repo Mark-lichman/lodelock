@@ -1,0 +1,28 @@
+id: armadin
+name: Armadin
+country: US
+website: https://www.armadin.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The team page identifies a founder as the company's CEO, leading its strategy and
+      operations. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.armadin.com/team-members/kevin-mandia
+        title: Kevin Mandia - Founder & CEO | Armadin Team
+        publisher: Armadin
+        accessed: 2026-12-31
+        kind: company
+        quote: Kevin Mandia - Founder & CEO | Armadin Team
+      - url: https://www.armadin.com/team-members/kevin-mandia
+        title: Kevin Mandia - Founder & CEO | Armadin Team
+        publisher: Armadin
+        accessed: 2026-12-31
+        kind: company
+        quote: As the CEO of Armadin, Kevin Mandia leads the company’s vision, business strategy, and
+          operations, while guiding its mission of securing the largest and most complex
+          environments around the world.

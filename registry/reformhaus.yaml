@@ -1,0 +1,60 @@
+id: reformhaus
+name: Reformhaus
+country: DE
+website: https://reformhaus.de
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: co-operative of Reformhaus retailers
+    tags:
+      - cooperative
+    status: extracted
+    summary: The co-operative page says Reformhaus operators joined in a co-operative in 1927 and that
+      it is carried by nearly 340 members and partners. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://reformhaus.de/pages/reformhaus-genossenschaft
+        title: Reformhaus® Genossenschaft — Reformhaus.de
+        publisher: Reformhaus
+        accessed: 2026-12-31
+        kind: company
+        quote: Getreu dem Motto von Friedrich Wilhelm Raiffeisen schließen sich 1927 zahlreiche Reformhaus®
+          Betreiber in einer Genossenschaft zusammen, um gemeinschaftlich entwickelte
+          Dienstleistungen und Services zu nutzen.
+      - url: https://reformhaus.de/pages/reformhaus-genossenschaft
+        title: Reformhaus® Genossenschaft — Reformhaus.de
+        publisher: Reformhaus
+        accessed: 2026-12-31
+        kind: company
+        quote: Die Reformhaus Genossenschaft wird getragen von knapp 340 Mitgliedern und Partnern mit circa
+          1.000 Reformhäusern und Partnergeschäften in Deutschland und Österreich.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: extracted
+    summary: The co-operative page says the co-operative is carried by its members and partners. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://reformhaus.de/pages/reformhaus-genossenschaft
+        title: Reformhaus® Genossenschaft — Reformhaus.de
+        publisher: Reformhaus
+        accessed: 2026-12-31
+        kind: company
+        quote: Die Reformhaus Genossenschaft wird getragen von knapp 340 Mitgliedern und Partnern mit circa
+          1.000 Reformhäusern und Partnergeschäften in Deutschland und Österreich.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: "The history text states the idea behind Reformhaus: selling products that are good for
+      body, mind and environment. Checked against the company's page, read in full on 2026-12-31."
+    sources:
+      - url: https://reformhaus.de/pages/reformhaus-genossenschaft
+        title: Reformhaus® Genossenschaft — Reformhaus.de
+        publisher: Reformhaus
+        accessed: 2026-12-31
+        kind: company
+        quote: "Die Idee: Der Verkauf von Produkten, die gut für Körper, Geist und Umwelt sind. Eine
+          ganzheitliche Vision – damals revolutionär, heute top aktuell."

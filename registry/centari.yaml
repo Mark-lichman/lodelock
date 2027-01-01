@@ -1,0 +1,21 @@
+id: centari
+name: Centari
+country: US
+website: https://www.centari.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was built to unlock the potential of proprietary deal data
+      and with it economic growth. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.centari.com/about-us
+        title: About Centari | Built by Deal Makers, for Deal Makers
+        publisher: Centari
+        accessed: 2026-12-31
+        kind: company
+        quote: When you unlock the full potential of your proprietary deal data, you unlock economic growth.
+          Centari was built to deliver on that possibility.

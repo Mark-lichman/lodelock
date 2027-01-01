@@ -1,0 +1,21 @@
+id: arceus
+name: Arceus
+country: US
+website: https://arceus.legal
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The home page says AI agents and experienced attorneys review and negotiate contracts
+      together. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://arceus.legal/
+        title: Arceus | A better law firm
+        publisher: Arceus
+        accessed: 2026-12-31
+        kind: company
+        quote: See how agents and experienced attorneys review, negotiate, and accelerate contracts
+          together.

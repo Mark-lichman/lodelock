@@ -1,0 +1,36 @@
+id: flip-ai
+name: Flip AI
+country: DE
+website: https://www.getflip.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says investors including HV Capital and Notion Capital joined. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.getflip.com/about-us/
+        title: "Flip AI | About us: The Frontline Employee Experience Platform"
+        publisher: Flip AI
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2022, new investors join Flip AI's vision including former VW CEO Matthias Müller,
+          Business Consultant Roland Berger, HV Capital and Notion Capital.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture investors. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.getflip.com/about-us/
+        title: "Flip AI | About us: The Frontline Employee Experience Platform"
+        publisher: Flip AI
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2022, new investors join Flip AI's vision including former VW CEO Matthias Müller,
+          Business Consultant Roland Berger, HV Capital and Notion Capital.

@@ -1,0 +1,63 @@
+id: faherty-brand
+name: Faherty Brand
+country: US
+website: https://fahertybrand.com
+last_reviewed: 2026-12-31
+signals:
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The about page announces that the company has achieved B Corporation certification. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://fahertybrand.com/pages/about
+        title: Faherty Brand Story | Faherty Brand — Family-Owned Since 2013
+        publisher: Faherty Brand
+        accessed: 2026-12-31
+        kind: company
+        quote: That’s why we are proud to announce that Faherty Brand has achieved B Corporation™
+          certification.
+  ownership:
+    value: family-owned
+    tags:
+      - family
+    status: verified
+    summary: The about page describes the company as family-owned and a family business. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://fahertybrand.com/pages/about
+        title: Faherty Brand Story | Faherty Brand — Family-Owned Since 2013
+        publisher: Faherty Brand
+        accessed: 2026-12-31
+        kind: company
+        quote: Faherty Brand Story | Faherty Brand — Family-Owned Since 2013
+      - url: https://fahertybrand.com/pages/about
+        title: Faherty Brand Story | Faherty Brand — Family-Owned Since 2013
+        publisher: Faherty Brand
+        accessed: 2026-12-31
+        kind: company
+        quote: As a family business, we feel a deep level of accountability for how we run this brand.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - values_trace
+    status: verified
+    summary: The company states a mission and says its values are woven into everything it does. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://fahertybrand.com/pages/impact
+        title: Impact | Faherty Brand
+        publisher: Faherty Brand
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to spread good vibes and make things better.
+      - url: https://fahertybrand.com/pages/careers
+        title: Careers | Come Work With Us! | Faherty Brand
+        publisher: Faherty Brand
+        accessed: 2026-12-31
+        kind: company
+        quote: Our team leads consciously, bravely, and inclusively, ensuring these values are woven into
+          everything we do.

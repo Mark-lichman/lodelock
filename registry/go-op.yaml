@@ -1,0 +1,21 @@
+id: go-op
+name: Go-op
+country: GB
+website: https://go-op.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by its members
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the society is owned by its members, including some corporate members
+      that are other co-operatives. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://go-op.coop/about-go-op-co-op/
+        title: About Go-op Co-operative &#8211; Go-op
+        publisher: Go-op
+        accessed: 2026-12-31
+        kind: company
+        quote: The society is owned by its members (which include a small number of corporate members –
+          those being other co-operatives which in turn have over half a million members).

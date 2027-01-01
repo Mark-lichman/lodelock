@@ -1,0 +1,56 @@
+id: anima
+name: Anima
+country: GB
+website: https://www.animahealth.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - call_center
+        - clinical_documentation
+    status: verified
+    summary: The home page says its AI teammates expand what care teams can do by handling requests,
+      calls, documents, consultations and referrals. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.animahealth.com/
+        title: Anima gives you more room for care
+        publisher: Anima
+        accessed: 2026-12-31
+        kind: company
+        quote: Anima expands what care teams can do, with AI teammates to handle requests , calls ,
+          documents , consultations , and referrals .
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company page says the founder started it after seeing NHS patients wait too long for
+      care and states a mission of personalised healthcare at scale. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.animahealth.com/company
+        title: About us | Anima
+        publisher: Anima
+        accessed: 2026-12-31
+        kind: company
+        quote: Dr Shun Pang founded Anima after working as a medic in the NHS and seeing patients wait too
+          long for the care they needed.
+      - url: https://www.animahealth.com/company
+        title: About us | Anima
+        publisher: Anima
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is supporting personalised healthcare at scale, with more time for healthcare
+          teams to do the work they love.
+      - url: https://www.animahealth.com/company/careers
+        title: Careers | Anima
+        publisher: Anima
+        accessed: 2026-12-31
+        kind: company
+        quote: Our flat team minimises line management, with a focus on building collaborative teams, and
+          coaching and learning from one another.

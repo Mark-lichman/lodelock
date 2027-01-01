@@ -1,0 +1,20 @@
+id: denner
+name: Denner
+country: CH
+website: https://www.denner.ch
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The jobs page says Denner is a humane and fair company that supports its employees. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.denner.ch/de/ueber-uns/jobs
+        title: Jobs | Denner
+        publisher: Denner
+        accessed: 2026-12-31
+        kind: company
+        quote: Denner ist ein menschliches und faires Unternehmen – und unterstützt seine Mitarbeitenden.

@@ -1,0 +1,34 @@
+id: daily-bread-co-operative
+name: Daily Bread Co-operative
+country: GB
+website: https://dailybread.co.uk
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: worker-owned co-operative
+    tags:
+      - cooperative
+    status: verified
+    summary: The home page describes the shop as an independent worker-owned co-operative. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://dailybread.co.uk/
+        title: Healthy food and Environmentally friendly Products at Daily Bread Co-operative Ltd
+        publisher: Daily Bread Co-operative
+        accessed: 2026-12-31
+        kind: company
+        quote: Daily Bread Co-operative is an independent worker-owned wholefood shop.
+  market_pressure:
+    value: low, worker-owned
+    tags:
+      - low
+    status: verified
+    summary: The home page describes the shop as independent and worker-owned. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://dailybread.co.uk/
+        title: Healthy food and Environmentally friendly Products at Daily Bread Co-operative Ltd
+        publisher: Daily Bread Co-operative
+        accessed: 2026-12-31
+        kind: company
+        quote: Daily Bread Co-operative is an independent worker-owned wholefood shop.

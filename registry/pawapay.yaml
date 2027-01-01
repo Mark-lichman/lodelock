@@ -1,0 +1,22 @@
+id: pawapay
+name: PawaPay
+country: GB
+website: https://www.pawapay.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company's vision is to simplify business for companies and
+      consumers in Africa. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pawapay.io/careers
+        title: "Careers at PawaPay: Join Our Team"
+        publisher: PawaPay
+        accessed: 2026-12-31
+        kind: company
+        quote: Our vision is to simplify business for companies and consumers in Africa and we do that by
+          ensuring that payments simply work, at scale, despite fragmentation and complexity that
+          exists on the Continent.

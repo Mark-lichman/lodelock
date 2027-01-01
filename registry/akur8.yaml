@@ -1,0 +1,35 @@
+id: akur8
+name: Akur8
+country: FR
+website: https://www.akur8.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company says a co-founder is its CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.akur8.com/about
+        title: About Akur8
+        publisher: Akur8
+        accessed: 2026-12-31
+        kind: company
+        quote: Samuel Falmagne is CEO and co-founder of Akur8.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it started from a conviction that transparent AI can transform insurance
+      pricing and empower actuaries. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.akur8.com/about
+        title: About Akur8
+        publisher: Akur8
+        accessed: 2026-12-31
+        kind: company
+        quote: "We started from a clear conviction: transparent AI can transform insurance pricing and
+          empower actuaries to make better, faster decisions with full governance."

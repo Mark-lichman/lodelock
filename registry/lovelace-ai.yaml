@@ -1,0 +1,43 @@
+id: lovelace-ai
+name: Lovelace AI
+country: US
+website: https://lovelace.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The home page says the company's founder is its CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://lovelace.ai/
+        title: Lovelace
+        publisher: Lovelace AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Founder and CEO Andrew Moore, PhD, is one of the most consequential figures in the history of
+          artificial intelligence.
+      - url: https://lovelace.ai/
+        title: Lovelace
+        publisher: Lovelace AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Lovelace CEO Andrew Moore talks about the industry-defining context engine technology for
+          enterprise AI.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the company was built to make autonomous agents reliable when stakes are
+      high. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://lovelace.ai/
+        title: Lovelace
+        publisher: Lovelace AI
+        accessed: 2026-12-31
+        kind: company
+        quote: "Lovelace was built to solve the problem that matters most in enterprise AI: making
+          autonomous agents reliable when the stakes are highest."

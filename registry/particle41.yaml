@@ -1,0 +1,24 @@
+id: particle41
+name: Particle41
+country: US
+website: https://particle41.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - software_engineering
+    status: verified
+    summary: The company says its professionals work with AI agents in delivery, and its engineers set
+      direction and review all outputs. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://particle41.com/
+        title: AI and Software Development for Your Operation | Particle41
+        publisher: Particle41
+        accessed: 2026-12-31
+        kind: company
+        quote: We pair experienced professionals with AI agents to accelerate every phase of delivery. Our
+          engineers set the direction, define the architecture, and review all outputs.

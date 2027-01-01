@@ -1,0 +1,48 @@
+id: educational-systems-federal-credit-union
+name: Educational Systems Federal Credit Union
+country: US
+website: https://www.esfcu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by its members
+    tags:
+      - cooperative
+    status: verified
+    summary: The credit union says it is owned by its members, who elect a volunteer board. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.esfcu.org/about/membership/join-us
+        title: Join Us | MD Credit Union Membership | Educational Systems FCU
+        publisher: Educational Systems Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: This is because we are owned by our members who elect our volunteer Board of Directors .
+  market_pressure:
+    value: member-owned
+    tags:
+      - low
+    status: verified
+    summary: The credit union says it is owned by its members. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.esfcu.org/about/membership/join-us
+        title: Join Us | MD Credit Union Membership | Educational Systems FCU
+        publisher: Educational Systems Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: This is because we are owned by our members who elect our volunteer Board of Directors .
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The credit union describes itself as not for profit. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.esfcu.org/about/membership/join-us
+        title: Join Us | MD Credit Union Membership | Educational Systems FCU
+        publisher: Educational Systems Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Here for people, not for profit

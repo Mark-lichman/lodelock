@@ -1,0 +1,22 @@
+id: netradyne
+name: Netradyne
+country: US
+website: https://netradyne.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to build intelligence for the physical world so that vehicles,
+      workers and operations run safer. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.netradyne.com/company/about
+        title: About Netradyne | Revolutionizing Fleet Safety
+        publisher: Netradyne
+        accessed: 2026-12-31
+        kind: company
+        quote: We're on a mission to build intelligence for the physical world. So every vehicle, worker,
+          and operation runs safer and smarter in the moments that matter.

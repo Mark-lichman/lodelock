@@ -1,0 +1,37 @@
+id: tactogen
+name: Tactogen
+country: XX
+website: https://tactogen.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  legal_purpose:
+    value: public benefit company
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The home page describes the company as a public benefit company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://tactogen.com/
+        title: Tactogen - A next generation of medicines for mental health
+        publisher: Tactogen
+        accessed: 2026-12-31
+        kind: company
+        quote: Tactogen is a public benefit company developing a next generation of mental wellness
+          medicines.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: verified
+    summary: The home page states a vision of a world with fewer barriers to effective care. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://tactogen.com/
+        title: Tactogen - A next generation of medicines for mental health
+        publisher: Tactogen
+        accessed: 2026-12-31
+        kind: company
+        quote: Our vision is a world where novel medicines and treatments dramatically reduce or even
+          eliminate barriers to effective care.

@@ -1,0 +1,80 @@
+id: buildops
+name: BuildOps
+country: US
+website: https://buildops.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page reports a Series C from an investment firm. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://buildops.com/about
+        title: About BuildOps
+        publisher: BuildOps
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised $127M in Series C from Meritech Capital Partners, reaching unicorn status and doubling
+          down on the commercial platform.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page identifies a co-founder as CEO. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://buildops.com/careers
+        title: Careers at BuildOps | Build Something That Lasts in the Trades
+        publisher: BuildOps
+        accessed: 2026-12-31
+        kind: company
+        quote: Alok Chanani, Co-founder & CEO, BuildOps
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company reports raising a Series C from an investment firm. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://buildops.com/about
+        title: About BuildOps
+        publisher: BuildOps
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised $127M in Series C from Meritech Capital Partners, reaching unicorn status and doubling
+          down on the commercial platform.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The company says its software handles administrative work so contractor teams do more with
+      less overhead. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://buildops.com/department/owners
+        title: Operations Software for Field Service Business Owners
+        publisher: BuildOps
+        accessed: 2026-12-31
+        kind: company
+        quote: BuildOps handles the admin so your team does more with less overhead.
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The CEO says the company was built because tradespeople deserve technology that works as
+      hard as they do. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://buildops.com/careers
+        title: Careers at BuildOps | Build Something That Lasts in the Trades
+        publisher: BuildOps
+        speaker: Alok Chanani, Co-founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: The people who keep the lights on, the water running, and the buildings standing — they
+          deserve technology that works as hard as they do. That's why we built BuildOps.

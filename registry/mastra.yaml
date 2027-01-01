@@ -1,0 +1,36 @@
+id: mastra
+name: Mastra
+country: US
+website: https://mastra.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it has raised money from venture firms including Spark Capital and Y
+      Combinator. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://mastra.ai/about
+        title: "About Mastra: The Team Behind the TypeScript Agent Framework | Mastra"
+        publisher: Mastra
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised $35m from some of the world's top venture firms, including Spark Capital,
+          Gradient, basecase, and Y Combinator.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is backed by venture firms. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://mastra.ai/about
+        title: "About Mastra: The Team Behind the TypeScript Agent Framework | Mastra"
+        publisher: Mastra
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised $35m from some of the world's top venture firms, including Spark Capital,
+          Gradient, basecase, and Y Combinator.

@@ -1,0 +1,67 @@
+id: openspace
+name: OpenSpace
+country: US
+website: https://openspace.ai
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says investors include venture firms and customers, with about $200M raised.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.openspace.ai/about/
+        title: About OpenSpace, a Cutting-Edge Construction Technology
+        publisher: OpenSpace
+        accessed: 2027-01-01
+        kind: company
+        quote: Our investors include world-class technology venture firms & customers We have a healthy
+          foundation of capital—with about $200M raised to date—and a strong network of builders
+          that help us develop our products and ensure they solve the right problems.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page names a co-founder as CEO. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://www.openspace.ai/about/
+        title: About OpenSpace, a Cutting-Edge Construction Technology
+        publisher: OpenSpace
+        accessed: 2027-01-01
+        kind: company
+        quote: Penny Pritzker, in her PSP Partners interview series,  A Penny for Your Thoughts , discusses
+          how OpenSpace is bringing innovation, transparency, and objectivity to construction and
+          real estate with OpenSpace co-founder and CEO, Jeevan Kalanithi.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The about page says venture firms are among its investors. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.openspace.ai/about/
+        title: About OpenSpace, a Cutting-Edge Construction Technology
+        publisher: OpenSpace
+        accessed: 2027-01-01
+        kind: company
+        quote: Our investors include world-class technology venture firms & customers
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a vision of a smarter, more connected construction industry. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.openspace.ai/about/
+        title: About OpenSpace, a Cutting-Edge Construction Technology
+        publisher: OpenSpace
+        accessed: 2027-01-01
+        kind: company
+        quote: Our vision is a smarter, more connected industry. A jobsite that runs on insight, not
+          intuition.

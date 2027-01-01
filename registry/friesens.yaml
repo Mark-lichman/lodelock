@@ -1,0 +1,56 @@
+id: friesens
+name: Friesens
+country: CA
+website: https://www.friesens.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The home page says Friesens has been employee-owned in some form since the 1950s. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.friesens.com/
+        title: Premier Book Printer &amp; Manufacturer | Friesens Corporation
+        publisher: Friesens
+        accessed: 2026-12-31
+        kind: company
+        quote: Friesens has been employee-owned in some form since the 1950s.
+  market_pressure:
+    value: low, employee-owned
+    tags:
+      - low
+    status: verified
+    summary: The careers page describes the company as employee-owned, so it has no listed or venture
+      shareholders on this page. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.friesens.com/friesens-way/careers/
+        title: Friesens - Careers
+        publisher: Friesens
+        accessed: 2026-12-31
+        kind: company
+        quote: Friesens Corporation, Canada’s leading print manufacturer based in Altona, Manitoba, is a
+          thriving employee-owned company that is second to none.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The about page states the company vision and says training and education are for all
+      employee-owners. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.friesens.com/about/
+        title: About Friesens | Book Manufacturer &amp; Book Printing Company
+        publisher: Friesens
+        accessed: 2026-12-31
+        kind: company
+        quote: Help others share their best story with the world through the power of print.
+      - url: https://www.friesens.com/about/
+        title: About Friesens | Book Manufacturer &amp; Book Printing Company
+        publisher: Friesens
+        accessed: 2026-12-31
+        kind: company
+        quote: Training and education unlocks the potential of all our employee-owners.

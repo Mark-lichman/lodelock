@@ -1,0 +1,22 @@
+id: spectrum-vascular
+name: Spectrum Vascular
+country: US
+website: https://spectrumvascular.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission includes building safeguards into products and making
+      infection prevention a standard. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://spectrumvascular.com/about-us/
+        title: About Us – Spectrum Vascular
+        publisher: Spectrum Vascular
+        accessed: 2027-01-01
+        kind: company
+        quote: We are on a mission to build safeguards into every product, design innovations into every
+          solution, and make infection prevention a standard, not a feature.

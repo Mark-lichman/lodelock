@@ -1,0 +1,22 @@
+id: cyberhaven
+name: Cyberhaven
+country: US
+website: https://www.cyberhaven.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help enterprises protect their data. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cyberhaven.com/legal/privacy-policy
+        title: legal page
+        publisher: Cyberhaven
+        accessed: 2026-12-31
+        kind: company
+        quote: Cyberhaven is on a mission to help enterprises protect their data and help companies gain
+          complete visibility into the movement of all enterprise data wherever it travels across
+          cloud and on-premises environments.

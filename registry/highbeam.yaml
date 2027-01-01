@@ -1,0 +1,34 @@
+id: highbeam
+name: Highbeam
+country: US
+website: https://www.highbeam.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page names a co-founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.highbeam.com/about
+        title: Highbeam | About us
+        publisher: Highbeam
+        accessed: 2026-12-31
+        kind: company
+        quote: Samir is the co-founder and CEO of Highbeam.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it believes in creating a world where brand founders are successful.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.highbeam.com/about
+        title: Highbeam | About us
+        publisher: Highbeam
+        accessed: 2026-12-31
+        kind: company
+        quote: At Highbeam, we’ve always believed in creating a world where brand founders are successful.

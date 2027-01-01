@@ -1,0 +1,64 @@
+id: jumpcloud
+name: JumpCloud
+country: US
+website: https://jumpcloud.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The leadership page lists an investor board member from an investment firm, and the about
+      page says the company has raised more than $400 million since seed funding. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://jumpcloud.com/about-us/leadership
+        title: Leadership | JumpCloud - JumpCloud
+        publisher: JumpCloud
+        accessed: 2027-01-01
+        kind: company
+        quote: Board Member/Investor Alex Crisses Alex Crisses is a Managing Director at General Atlantic
+          and focuses on investments in the firm’s Technology sector.
+      - url: https://jumpcloud.com/about-us
+        title: About Us - JumpCloud&#039;s Cross-Platform Cloud Directory
+        publisher: JumpCloud
+        accessed: 2027-01-01
+        kind: company
+        quote: Since JumpCloud's initial seed funding and launch of the product, the company has raised more
+          than $400 million.
+  founder_control:
+    value: a co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company's pages identify a co-founder as CEO. Checked against the company's page, read
+      in full on 2027-01-01.
+    sources:
+      - url: https://jumpcloud.com/about-us/leadership
+        title: Leadership | JumpCloud - JumpCloud
+        publisher: JumpCloud
+        accessed: 2027-01-01
+        kind: company
+        quote: Rajat Bhargava is an entrepreneur, investor, author, and a co-founder of JumpCloud.
+      - url: https://jumpcloud.com/about-us
+        title: About Us - JumpCloud&#039;s Cross-Platform Cloud Directory
+        publisher: JumpCloud
+        accessed: 2027-01-01
+        kind: company
+        quote: -Rajat Bhargava, CEO, JumpCloud
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The leadership page lists an investor board member from an investment firm. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://jumpcloud.com/about-us/leadership
+        title: Leadership | JumpCloud - JumpCloud
+        publisher: JumpCloud
+        accessed: 2027-01-01
+        kind: company
+        quote: Board Member/Investor Alex Crisses Alex Crisses is a Managing Director at General Atlantic
+          and focuses on investments in the firm’s Technology sector.

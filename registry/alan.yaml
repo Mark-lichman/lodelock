@@ -1,0 +1,74 @@
+id: alan
+name: Alan
+country: FR
+website: https://alan.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page names the company's CEO as a co-founder. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://alan.com/en/careers
+        title: Careers at Alan
+        publisher: Alan
+        accessed: 2026-12-31
+        kind: company
+        quote: Hear from our CEO & Co-Founder, Jean-Charles Samuelian-Werve, on why prevention should be a
+          universal right.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - bold_goal
+      - growth_culture
+    status: verified
+    summary: The pages say the company exists to end waiting in healthcare, aims to make prevention a
+      universal right and to help people live in good health to 100, and treats career progression
+      as a top priority. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://alan.com/en/careers
+        title: Careers at Alan
+        publisher: Alan
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make prevention a universal right.
+      - url: https://alan.com/en/careers
+        title: Careers at Alan
+        publisher: Alan
+        accessed: 2026-12-31
+        kind: company
+        quote: Alan exists to end the wait.
+      - url: https://alan.com/en
+        title: "Alan - Your health partner: prevention, insurance and daily support"
+        publisher: Alan
+        accessed: 2026-12-31
+        kind: company
+        quote: At Alan we want to ensure people live in good health to 100 while helping employers feel
+          proud, turning health benefits from a cost center into their most valuable investment.
+      - url: https://alan.com/en/careers
+        title: Careers at Alan
+        publisher: Alan
+        accessed: 2026-12-31
+        kind: company
+        quote: Career progression is a top priority, providing Alaners with varied, ambitious and
+          non-traditional career paths they could not have outside Alan.
+  automation_stance:
+    inside:
+      tags:
+        - ai_first_policy
+    status: extracted
+    summary: The careers page says every team at the company, from Care to HR to Engineering, uses AI.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://alan.com/en/careers
+        title: Careers at Alan
+        publisher: Alan
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe recent developments in AI can support us in our mission and every team at Alan,
+          from Care to HR to Engineering, uses it to unlock new possibilities.

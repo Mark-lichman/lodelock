@@ -1,0 +1,73 @@
+id: nest-health
+name: Nest Health
+country: XX
+website: https://www.nesthealth.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page reports seed and Series A funding rounds led by venture investors. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nesthealth.com/about
+        title: About Nest Health I Mission, Leadership, Team & Advisors — Nest Health
+        publisher: Nest Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised $12.5 million Series A funding co-led by 8VC and Blue Venture Fund, with new investors
+          Amboy Street Ventures, Alumni Ventures, Health 2047, and others.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The about page reports a Series A round from venture investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nesthealth.com/about
+        title: About Nest Health I Mission, Leadership, Team & Advisors — Nest Health
+        publisher: Nest Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Completed Series A at $22.5 million with additional investors including Socium Ventures,
+          Impact America Fund, Hopelab, University Growth Fund, and Luminary Impact Fund.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page gives the founder of Nest the title of CEO. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nesthealth.com/about
+        title: About Nest Health I Mission, Leadership, Team & Advisors — Nest Health
+        publisher: Nest Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Dr. Rebekah Gee, MD, MPH, FACOG · Founder & CEO
+      - url: https://www.nesthealth.com/about
+        title: About Nest Health I Mission, Leadership, Team & Advisors — Nest Health
+        publisher: Nest Health
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2021, she founded Nest to bring care into families' homes — so fewer daughters lose their
+          moms to illness that could have been caught in time.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded to bring care into families' homes. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nesthealth.com/about
+        title: About Nest Health I Mission, Leadership, Team & Advisors — Nest Health
+        publisher: Nest Health
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2021, she founded Nest to bring care into families' homes — so fewer daughters lose their
+          moms to illness that could have been caught in time.

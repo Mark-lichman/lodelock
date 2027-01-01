@@ -1,0 +1,41 @@
+id: brinc
+name: BRINC
+country: US
+website: https://brincdrones.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company pages name the founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://brincdrones.com/blake-resnick/
+        title: Blake Resnick - BRINC
+        publisher: BRINC
+        accessed: 2026-12-31
+        kind: company
+        quote: Blake Resnick Founder &#038; CEO of BRINC
+      - url: https://brincdrones.com/blake-resnick/
+        title: Blake Resnick - BRINC
+        publisher: BRINC
+        accessed: 2026-12-31
+        kind: company
+        quote: From founding to expansion, Blake has kept BRINC focused on building life saving technology
+          for first responders.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to keep people safe in dangerous situations. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://brincdrones.com/blake-resnick/
+        title: Blake Resnick - BRINC
+        publisher: BRINC
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to keep people safe in dangerous situations.

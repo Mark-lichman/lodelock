@@ -1,0 +1,51 @@
+id: columbia-forest-products
+name: Columbia Forest Products
+country: US
+website: https://www.columbiaforestproducts.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The about page says the company is employee-owned and that its employee-owners have a stake
+      in the company. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.columbiaforestproducts.com/about-us
+        title: Who We Are | Columbia Forest Products
+        publisher: Columbia Forest Products
+        accessed: 2026-12-31
+        kind: company
+        quote: Our employee-owners have a stake in the products we make, the customers we serve, and the
+          natural resources we rely on.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The page describes the company as employee-owned, which points to no outside investor
+      pressure. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.columbiaforestproducts.com/about-us
+        title: Who We Are | Columbia Forest Products
+        publisher: Columbia Forest Products
+        accessed: 2026-12-31
+        kind: company
+        quote: Our employee-owners have a stake in the products we make, the customers we serve, and the
+          natural resources we rely on.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company's mission. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.columbiaforestproducts.com/about-us
+        title: Who We Are | Columbia Forest Products
+        publisher: Columbia Forest Products
+        accessed: 2026-12-31
+        kind: company
+        quote: To significantly serve our customers, employee owners and their families, our communities and
+          natural resources.

@@ -1,0 +1,51 @@
+id: capchase
+name: Capchase
+country: US
+website: https://www.capchase.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names fintech investors that back the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.capchase.com/about
+        title: Capchase is reimagining B2B payments and financing | About Us
+        publisher: Capchase
+        accessed: 2026-12-31
+        kind: company
+        quote: Capchase is based in New York, with offices in San Francisco and  Madrid, and is backed by
+          leading fintech investors QED, Invesco, Thomvest, and 01 Advisors.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says it is backed by named fintech investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.capchase.com/about
+        title: Capchase is reimagining B2B payments and financing | About Us
+        publisher: Capchase
+        accessed: 2026-12-31
+        kind: company
+        quote: Capchase is based in New York, with offices in San Francisco and  Madrid, and is backed by
+          leading fintech investors QED, Invesco, Thomvest, and 01 Advisors.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to help software companies grow faster through flexible
+      payments. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.capchase.com/careers
+        title: Capchase Careers | Join to disrupt the B2B Payments space
+        publisher: Capchase
+        accessed: 2026-12-31
+        kind: company
+        quote: Capchase is on a mission to help SaaS companies grow faster by accessing revenue earlier and
+          more predictably through a flexible payment and collections solution.

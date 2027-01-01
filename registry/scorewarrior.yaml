@@ -1,0 +1,20 @@
+id: scorewarrior
+name: Scorewarrior
+country: CY
+website: https://scorewarrior.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a mission to unite and excite people around the world through its
+      game. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://scorewarrior.com/
+        title: Scorewarrior
+        publisher: Scorewarrior
+        accessed: 2026-12-31
+        kind: company
+        quote: We create our game with the mission to unite and excite people all over the world.

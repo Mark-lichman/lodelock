@@ -1,0 +1,37 @@
+id: jazzx-ai
+name: JazzX AI
+country: US
+website: https://jazzx.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: part of SAI Group
+    tags:
+      - parent
+    status: verified
+    summary: The home page says JazzX is part of SAI Group. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://jazzx.ai/
+        title: "AI-Powered Mortgage Platform: Scale Growth & Close Faster | JazzX"
+        publisher: JazzX AI
+        accessed: 2026-12-31
+        kind: company
+        quote: JazzX is part of SAI Group, bringing enterprise AI expertise and operating support to
+          residential mortgage lending.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The home page says the customer's people set the authority and the underwriter keeps the
+      credit decision. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://jazzx.ai/
+        title: "AI-Powered Mortgage Platform: Scale Growth & Close Faster | JazzX"
+        publisher: JazzX AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Your people set the authority. Your underwriter keeps the credit decision and signature.

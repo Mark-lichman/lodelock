@@ -1,0 +1,20 @@
+id: plaid
+name: Plaid
+country: US
+website: https://plaid.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company is building a financial system that works for everyone.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://plaid.com/careers/
+        title: "Plaid Careers: Explore jobs | Plaid"
+        publisher: Plaid
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re building a financial system that works for everyone

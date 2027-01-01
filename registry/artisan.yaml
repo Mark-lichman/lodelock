@@ -1,0 +1,73 @@
+id: artisan
+name: Artisan
+country: US
+website: https://www.artisan.co
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names investors that back the company. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.artisan.co/about
+        title: Artisan | About
+        publisher: Artisan
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by top investors including HubSpot Ventures, Y Combinator and Soma Capital
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says it is backed by venture investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.artisan.co/about
+        title: Artisan | About
+        publisher: Artisan
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by top investors including HubSpot Ventures, Y Combinator and Soma Capital
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - sales_development
+    status: extracted
+    summary: The company says its AI collaborators handle tasks so teams can focus on other work,
+      starting with outbound sales. Found by Claude on the company's own pages. Not yet read by a
+      maintainer.
+    sources:
+      - url: https://www.artisan.co/about
+        title: Artisan | About
+        publisher: Artisan
+        accessed: 2026-12-31
+        kind: company
+        quote: We build specialized AI collaborators that handle real tasks, so your team can focus on more
+          complex business problems and human interaction.
+      - url: https://www.artisan.co/about
+        title: Artisan | About
+        publisher: Artisan
+        accessed: 2026-12-31
+        kind: company
+        quote: Ava runs outbound, Aaron runs inbound, Aria runs demos. Your reps get their time back.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a vision of AI employees enabling people to focus on work that
+      matters. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.artisan.co/about
+        title: Artisan | About
+        publisher: Artisan
+        accessed: 2026-12-31
+        kind: company
+        quote: We're building a future where AI employees redefine what's possible in every industry,
+          enabling humans to focus on work that matters.

@@ -1,0 +1,20 @@
+id: skyboxlabs
+name: Skyboxlabs
+country: CA
+website: https://skyboxlabs.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The company says it believes in reasonable workloads and achievable deadlines. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://skyboxlabs.com/jobs/
+        title: Careers - SkyBox Labs
+        publisher: Skyboxlabs
+        accessed: 2027-01-01
+        kind: company
+        quote: We believe that reasonable workloads and achievable deadlines are motivating and productive.

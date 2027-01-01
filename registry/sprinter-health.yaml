@@ -1,0 +1,29 @@
+id: sprinter-health
+name: Sprinter Health
+country: US
+website: https://www.sprinterhealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a mission to expand access to healthcare through care delivered at
+      home and powered by technology. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.sprinterhealth.com/
+        title: Sprinter Health | Bringing care to wherever patients call home
+        publisher: Sprinter Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to dramatically expand access to healthcare by reimagining the patient
+          experience—delivered at home and powered by technology for scale.
+      - url: https://www.sprinterhealth.com/
+        title: Sprinter Health | Bringing care to wherever patients call home
+        publisher: Sprinter Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Our “Sprinters” are W-2 phlebotomists hired from the communities they serve and trained in a
+          combination of Medical Assistant and Community Health Worker skills.

@@ -1,0 +1,23 @@
+id: lifeforce
+name: Lifeforce
+country: US
+website: https://www.mylifeforce.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: extracted
+    summary: The about page, in its founders and advisors section, says the company was built to be a
+      single, integrated guide for vitality and longevity. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.mylifeforce.com/about
+        title: About - mylifeforce.com
+        publisher: Lifeforce
+        accessed: 2026-12-31
+        kind: company
+        quote: "We built Lifeforce to be a trusted guide: a single, integrated solution that makes it easy
+          to optimize your vitality & longevity."

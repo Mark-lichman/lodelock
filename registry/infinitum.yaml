@@ -1,0 +1,21 @@
+id: infinitum
+name: Infinitum
+country: US
+website: https://goinfinitum.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page refers to the company's mission to help the world do more with less. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://goinfinitum.com/
+        title: Home - Infinitum
+        publisher: Infinitum
+        accessed: 2026-12-31
+        kind: company
+        quote: Build what’s next—join a team redefining electrification with breakthrough technology, bold
+          thinking, and a mission to help the world do more with less.

@@ -1,0 +1,36 @@
+id: american-tall
+name: American Tall
+country: CA
+website: https://americantall.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: family-owned
+    tags:
+      - family
+    status: verified
+    summary: The careers page says the company is family-owned. Checked against the company's page, read
+      in full on 2027-01-01.
+    sources:
+      - url: https://americantall.com/pages/careers
+        title: American Tall | Careers
+        publisher: American Tall
+        accessed: 2027-01-01
+        kind: company
+        quote: Family-owned, we have grown with purpose—making sure all employees feel supported, valued and
+          most importantly, well-fed.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to solve the clothing fit problem for tall people.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://americantall.com/pages/our-fit
+        title: Our Fit – American Tall
+        publisher: American Tall
+        accessed: 2027-01-01
+        kind: company
+        quote: We’re on a mission to solve the fit problem for tall people by creating products designed
+          exclusively for height.

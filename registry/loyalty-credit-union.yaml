@@ -1,0 +1,36 @@
+id: loyalty-credit-union
+name: LOYALTY Credit Union
+country: US
+website: https://loyaltycu.org
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The about page says the credit union is a not-for-profit financial institution. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://loyaltycu.org/about-us
+        title: About LOYALTY Credit Union | Loyalty CU
+        publisher: LOYALTY Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: When you join Loyalty CU, you become a member of a not-for-profit financial institution whose
+          primary mission is serving its members.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a primary mission of serving members. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://loyaltycu.org/about-us
+        title: About LOYALTY Credit Union | Loyalty CU
+        publisher: LOYALTY Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: When you join Loyalty CU, you become a member of a not-for-profit financial institution whose
+          primary mission is serving its members.

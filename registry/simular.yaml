@@ -1,0 +1,51 @@
+id: simular
+name: Simular
+country: US
+website: https://www.simular.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.simular.ai/about
+        title: About Simular — Building machine autonomy to unleash human potential
+        publisher: Simular
+        accessed: 2026-12-31
+        kind: company
+        quote: Ang · Co-founder & CEO Jiachen · Co-founder & CTO
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its autonomous computers take on digital work so people have more time for
+      what matters to them. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.simular.ai/about
+        title: About Simular — Building machine autonomy to unleash human potential
+        publisher: Simular
+        accessed: 2026-12-31
+        kind: company
+        quote: We build autonomous computers that take on digital work so people have more time for what
+          matters to them.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a belief that computers should give people more freedom. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.simular.ai/about
+        title: About Simular — Building machine autonomy to unleash human potential
+        publisher: Simular
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe computers should give people more freedom.

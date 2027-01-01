@@ -1,0 +1,35 @@
+id: twelve
+name: Twelve
+country: US
+website: https://www.twelve.co
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: benefit corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The site footer names the company as a Benefit Corporation. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.twelve.co/
+        title: Twelve | A New Era for Industry™
+        publisher: Twelve
+        accessed: 2026-12-31
+        kind: company
+        quote: "&copy; 2026 Twelve&trade; Benefit Corporation | A World Made From Air&trade;"
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to advance industry and make everyday products from air.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.twelve.co/about
+        title: Twelve | About
+        publisher: Twelve
+        accessed: 2026-12-31
+        kind: company
+        quote: We are on a mission to advance industry for the next century, and lead a new era of
+          innovation where everyday products are made from air.

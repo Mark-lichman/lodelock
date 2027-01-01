@@ -1,0 +1,39 @@
+id: metzineres
+name: Metzineres
+country: ES
+website: https://metzineres.org
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: nonprofit cooperative
+    tags:
+      - nonprofit
+    status: verified
+    summary: The home page says Metzineres is a nonprofit cooperative. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://metzineres.org/es/
+        title: Inicio - Metzineres
+        publisher: Metzineres
+        accessed: 2026-12-31
+        kind: company
+        quote: Metzineres es una cooperativa sin ánimo de lucro con sede en el barrio del Raval (Barcelona),
+          que crea entornos de cobijo para mujeres y personas de género expansivo que sobreviven a
+          múltiples violencias.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the cooperative creates shelter environments for women and
+      gender-expansive people who survive multiple forms of violence. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://metzineres.org/es/
+        title: Inicio - Metzineres
+        publisher: Metzineres
+        accessed: 2026-12-31
+        kind: company
+        quote: Metzineres es una cooperativa sin ánimo de lucro con sede en el barrio del Raval (Barcelona),
+          que crea entornos de cobijo para mujeres y personas de género expansivo que sobreviven a
+          múltiples violencias.

@@ -1,0 +1,34 @@
+id: champions-first-credit-union
+name: Champions First Credit Union
+country: US
+website: https://championsfirst.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned credit union
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says each person who joins is a part-owner of the credit union. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://championsfirst.org/connect/about-us/
+        title: About Us | Champions First Credit Union
+        publisher: Champions First Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: When you join Champions First Credit Union, you are a member-part-owner, not just a customer.
+  market_pressure:
+    value: low, owned by members
+    tags:
+      - low
+    status: verified
+    summary: The about page says members are part-owners of the credit union. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://championsfirst.org/connect/about-us/
+        title: About Us | Champions First Credit Union
+        publisher: Champions First Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: When you join Champions First Credit Union, you are a member-part-owner, not just a customer.

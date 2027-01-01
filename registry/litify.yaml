@@ -1,0 +1,38 @@
+id: litify
+name: Litify
+country: US
+website: https://www.litify.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - paralegal
+    status: verified
+    summary: The company says its workflows and autonomous agents let legal teams handle twice as many
+      matters with the same staff. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.litify.com/
+        title: "Legal Software: The Leading Platform of Action | Litify"
+        publisher: Litify
+        accessed: 2026-12-31
+        kind: company
+        quote: Plus, configurable workflows and autonomous agents streamline best practices so you can
+          handle 2X as many matters with the same staff.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of helping legal teams operate at their full potential.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.litify.com/about-us
+        title: Learn About Team Litify | Litify
+        publisher: Litify
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to help every legal team — and every teammate — operate at their full
+          potential.

@@ -1,0 +1,21 @@
+id: outside-analytics
+name: Outside Analytics
+country: XX
+website: https://www.outsideanalytics.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: extracted
+    summary: The home page states a mission to develop solutions that advance its people and its
+      customers' missions. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.outsideanalytics.com/
+        title: OutsideAnalytics
+        publisher: Outside Analytics
+        accessed: 2026-12-31
+        kind: company
+        quote: To imagine, develop and deploy solutions that advance our people and our customer's missions.

@@ -1,0 +1,25 @@
+id: sutty
+name: Sutty
+country: XX
+website: https://sutty.coop.ar
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the cooperative makes technology for human rights. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://sutty.coop.ar/
+        title: Sutty Cooperativa Tecnológica | Tecnologías libres decentralizadas y distribuidas desde los
+          cuidados
+        publisher: Sutty
+        accessed: 2026-12-31
+        kind: company
+        quote: Somos una cooperativa latinoamericana, diversa e inclusiva haciendo tecnología para los
+          derechos humanos, con experiencias en prácticas interseccionales, LGBTTIQANB+ y
+          ambientales desde una perspectiva de apropiación técnica, autonomía tecnológica y cuidados
+          digitales.

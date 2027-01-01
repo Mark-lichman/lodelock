@@ -1,0 +1,21 @@
+id: tacto
+name: Tacto
+country: DE
+website: https://www.tacto.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - bold_goal
+    status: verified
+    summary: The company states an ambition to build a global category leader in AI from Europe. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tacto.ai/de/karriere
+        title: Join the Team | Um Europas Industrie stark zu machen
+        publisher: Tacto
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe connecting atoms and bits is Europe’s best shot at building a global category
+          leader in the age of AI.

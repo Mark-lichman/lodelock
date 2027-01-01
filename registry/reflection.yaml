@@ -1,0 +1,22 @@
+id: reflection
+name: Reflection
+country: US
+website: https://reflection.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company says it builds in the open so that AI is not controlled by a few and everyone
+      can build on it. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://reflection.ai/about
+        title: About — Reflection
+        publisher: Reflection
+        accessed: 2026-12-31
+        kind: company
+        quote: By building in the open, we ensure that AI is not controlled by a few, but becomes the
+          foundation upon which everyone can build the next era of progress.

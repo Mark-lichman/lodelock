@@ -1,0 +1,22 @@
+id: stardog
+name: Stardog
+country: US
+website: https://stardog.com
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The careers page pledges that the company's AI will always operate with a human in the
+      loop. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.stardog.com/company/careers/
+        title: Careers | Stardog
+        publisher: Stardog
+        accessed: 2027-01-01
+        kind: company
+        quote: Our AI will always operate with “a human in the loop.”

@@ -1,0 +1,22 @@
+id: verana-health
+name: Verana Health
+country: US
+website: https://veranahealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company exists to help speed advances in medicine by studying
+      real-world healthcare settings. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://veranahealth.com/about-verana-health/
+        title: About | Quality Data in Digital Health
+        publisher: Verana Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to help speed those advancements in medicine by looking at what’s happening in
+          real-world healthcare settings.

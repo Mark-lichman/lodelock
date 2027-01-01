@@ -1,0 +1,48 @@
+id: orderful
+name: Orderful
+country: US
+website: https://www.orderful.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The story page lists venture firms as the company's investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.orderful.com/about/our-story
+        title: Taking EDI from 90 Days to 90 Seconds
+        publisher: Orderful
+        accessed: 2026-12-31
+        kind: company
+        quote: Investors Our Mission is Supported by the Best in the Business. Anorak Ventures
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company lists venture firms among its investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.orderful.com/about/our-story
+        title: Taking EDI from 90 Days to 90 Seconds
+        publisher: Orderful
+        accessed: 2026-12-31
+        kind: company
+        quote: Investors Our Mission is Supported by the Best in the Business. Anorak Ventures
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to improve the world's supply chain. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.orderful.com/about/careers
+        title: Talk About Trading Up
+        publisher: Orderful
+        accessed: 2026-12-31
+        kind: company
+        quote: Orderful is growing fast and on a mission to improve the world's supply chain.

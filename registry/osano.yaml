@@ -1,0 +1,79 @@
+id: osano
+name: Osano
+country: US
+website: https://www.osano.com
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The company says it has the status of a Public Benefit Corporation. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.osano.com/company/about
+        title: About Osano | Osano
+        publisher: Osano
+        accessed: 2026-12-31
+        kind: company
+        quote: "This status, along with our status as a Public Benefit Corporation, points toward our core
+          values:"
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The company says it is a Certified B Corporation. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.osano.com/
+        title: Intuitive Data Privacy Management Software for Compliance | Osano
+        publisher: Osano
+        accessed: 2026-12-31
+        kind: company
+        quote: Certified B Corporation The only B Corp in data privacy.
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page describes the company as venture-backed. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.osano.com/company/about
+        title: About Osano | Osano
+        publisher: Osano
+        accessed: 2026-12-31
+        kind: company
+        quote: I nterested in being part of our inclusive, mission-driven, venture-backed company ?
+  market_pressure:
+    value: "medium: venture-backed"
+    tags:
+      - medium
+    status: extracted
+    summary: The about page describes the company as venture-backed. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.osano.com/company/about
+        title: About Osano | Osano
+        publisher: Osano
+        accessed: 2026-12-31
+        kind: company
+        quote: I nterested in being part of our inclusive, mission-driven, venture-backed company ?
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to create societal good by informing businesses and consumers
+      about how private data is shared. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.osano.com/company/careers
+        title: Careers | Osano
+        publisher: Osano
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission at Osano is to create societal good by empowering businesses and consumers with
+          knowledge into how their private data is shared.

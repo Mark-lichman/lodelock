@@ -1,0 +1,52 @@
+id: norm
+name: Norm
+country: US
+website: https://www.norm.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: A letter on the about page is signed by the founder as CEO. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.norm.ai/about
+        title: About — Norm
+        publisher: Norm
+        accessed: 2026-12-31
+        kind: company
+        quote: If our firm serves its own purpose, we can accomplish far more together than any of us could
+          alone. John Nay Founder & CEO, Norm
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - paralegal
+    status: verified
+    summary: The about page says attorneys use AI agents while experts supervise the agents' output.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.norm.ai/about
+        title: About — Norm
+        publisher: Norm
+        accessed: 2026-12-31
+        kind: company
+        quote: Practicing attorneys leverage agents as much as they can to the clients’ benefit, while
+          simultaneously ensuring human expert supervision of agent output.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission of helping expert professionals deliver better work at
+      greater scale. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.norm.ai/careers
+        title: Careers — Norm
+        publisher: Norm
+        accessed: 2026-12-31
+        kind: company
+        quote: Our Mission is to help expert professionals deliver better work at greater scale.

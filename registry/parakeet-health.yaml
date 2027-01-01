@@ -1,0 +1,77 @@
+id: parakeet-health
+name: Parakeet Health
+country: US
+website: https://parakeethealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The blog announces a $10 million Series A round. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://parakeethealth.com/blog
+        title: Healthcare AI &amp; Patient Access Insights | Parakeet Health Blog
+        publisher: Parakeet Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Parakeet Health Raises $10 Million Series A Following 10x Growth and Rapid Enterprise
+          Adoption
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The blog announces a $10 million Series A round. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://parakeethealth.com/blog
+        title: Healthcare AI &amp; Patient Access Insights | Parakeet Health Blog
+        publisher: Parakeet Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Parakeet Health Raises $10 Million Series A Following 10x Growth and Rapid Enterprise
+          Adoption
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to enable more affordable, effective care by automating
+      repetitive healthcare administrative tasks. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://parakeethealth.com/careers
+        title: Careers at Parakeet Health | Build the Future of Healthcare Voice AI
+        publisher: Parakeet Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to enable more affordable, effective, and enjoyable care by automating
+          repetitive healthcare administrative tasks.
+  automation_stance:
+    product:
+      tags:
+        - replaces_roles
+      replaces:
+        - call_center
+    status: verified
+    summary: The about page says it uses conversational AI to replace manual patient access workflows
+      with autonomous agents, and the blog lists a post on calls handled without a human. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://parakeethealth.com/about
+        title: About Parakeet Health | Healthcare Operators + AI Engineers Building Voice AI
+        publisher: Parakeet Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We're using healthcare-native conversational AI to replace manual patient access workflows
+          with autonomous agents that don't just send messages — they book appointments, recover
+          cancellations, close referral loops, and deliver measurable financial outcomes.
+      - url: https://parakeethealth.com/blog
+        title: Healthcare AI &amp; Patient Access Insights | Parakeet Health Blog
+        publisher: Parakeet Health
+        accessed: 2026-12-31
+        kind: company
+        quote: 40% of Calls Handled Without a Human

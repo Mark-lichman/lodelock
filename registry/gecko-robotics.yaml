@@ -1,0 +1,51 @@
+id: gecko-robotics
+name: Gecko Robotics
+country: US
+website: https://www.geckorobotics.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company was backed by the Y Combinator accelerator and has raised a
+      Series D round. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.geckorobotics.com/about-us
+        title: About Us
+        publisher: Gecko Robotics
+        accessed: 2026-12-31
+        kind: company
+        quote: Gecko was part of Y Combinator’s Winter 2016 batch, becoming one of the first robotics
+          companies to be backed by the startup accelerator.
+      - url: https://www.geckorobotics.com/about-us
+        title: About Us
+        publisher: Gecko Robotics
+        accessed: 2026-12-31
+        kind: company
+        quote: The company has continued to raise funding, with its latest Series D round taking place in
+          June 2025, raising $125M and valuing the company at $1.25B .
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company says it has raised funding through a Series D round. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.geckorobotics.com/about-us
+        title: About Us
+        publisher: Gecko Robotics
+        accessed: 2026-12-31
+        kind: company
+        quote: Gecko was part of Y Combinator’s Winter 2016 batch, becoming one of the first robotics
+          companies to be backed by the startup accelerator.
+      - url: https://www.geckorobotics.com/about-us
+        title: About Us
+        publisher: Gecko Robotics
+        accessed: 2026-12-31
+        kind: company
+        quote: The company has continued to raise funding, with its latest Series D round taking place in
+          June 2025, raising $125M and valuing the company at $1.25B .

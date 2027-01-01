@@ -1,0 +1,22 @@
+id: color-health
+name: Color Health
+country: US
+website: https://www.color.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says everyone deserves access to good care and that it is reinventing how
+      cancer care is delivered. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.color.com/careers/
+        title: Careers - Color Health
+        publisher: Color Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Everyone deserves access to the best care possible when it matters most. At Color, we are
+          reinventing how cancer care is delivered by bringing together engineering, design,
+          science, and clinical expertise at every step of the journey.

@@ -1,0 +1,49 @@
+id: chariot
+name: Chariot
+country: US
+website: https://www.givechariot.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company is backed by fintech investors and points to Maveron's
+      investment. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.givechariot.com/careers
+        title: Careers at Chariot | Build the Future of Giving
+        publisher: Chariot
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by purpose-driven fintech investors Read about Maveron’s investment in Chariot
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The careers page says the company has venture investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.givechariot.com/careers
+        title: Careers at Chariot | Build the Future of Giving
+        publisher: Chariot
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by purpose-driven fintech investors Read about Maveron’s investment in Chariot
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the team's goal of helping generosity go further. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.givechariot.com/about
+        title: About Chariot | Building Modern Giving Infrastructure
+        publisher: Chariot
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our team brings together fintech, nonprofit, and product experience — all focused on one
+          goal: helping generosity go further."

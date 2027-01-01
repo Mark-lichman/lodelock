@@ -1,0 +1,22 @@
+id: apollo-graphql
+name: Apollo GraphQL
+country: US
+website: https://www.apollographql.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to make it easier for engineering teams to ship products
+      on top of the world's data. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.apollographql.com/careers
+        title: Careers at Apollo GraphQL
+        publisher: Apollo GraphQL
+        accessed: 2026-12-31
+        kind: company
+        quote: At Apollo GraphQL, we're on a mission to make it radically easier for engineering teams to
+          ship fast, reliable products and services on top of the world's data, powering everything
+          from web to mobile to agentic experiences.

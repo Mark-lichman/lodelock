@@ -1,0 +1,38 @@
+id: replit
+name: Replit
+country: US
+website: https://replit.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page attributes a statement to a person identified as founder and CEO. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://replit.com/careers
+        title: Careers | Replit
+        publisher: Replit
+        accessed: 2026-12-31
+        kind: company
+        quote: We hire a lot of normal people who do extraordinary things. I think that’s a better story.”
+          Amjad Masad Founder & CEO
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page states a mission to make software creation accessible to everyone. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://replit.com/about
+        title: About Us | Replit
+        publisher: Replit
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe software creation should be accessible to everyone, not just programmers — our
+          mission is to make turning an idea into working software as intuitive as drawing a picture
+          or writing a story.

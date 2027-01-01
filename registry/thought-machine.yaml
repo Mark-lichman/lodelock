@@ -1,0 +1,38 @@
+id: thought-machine
+name: Thought Machine
+country: GB
+website: https://www.thoughtmachine.net
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page quotes a person identified as founder and CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.thoughtmachine.net/careers
+        title: About Us | Careers
+        publisher: Thought Machine
+        speaker: Paul Taylor, Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: “We aren't here to play it safe or make incremental updates. We are here to solve the
+          foundational software problem of modern finance, and we back our team completely to do
+          it.” — Paul Taylor, Founder & CEO
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of building the foundation for core banking and payments.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.thoughtmachine.net/careers
+        title: About Us | Careers
+        publisher: Thought Machine
+        accessed: 2026-12-31
+        kind: company
+        quote: If you want to share our mission of building the definitive foundation for core banking and
+          payments, we’d love to hear from you.

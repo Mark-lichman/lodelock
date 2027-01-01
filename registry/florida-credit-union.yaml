@@ -1,0 +1,67 @@
+id: florida-credit-union
+name: Florida Credit Union
+country: US
+website: https://www.flcu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the credit union is a financial services cooperative owned by its
+      members. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://flcu.org/about/florida-credit-union/
+        title: About FCU | Florida Credit Union
+        publisher: Florida Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: FCU is a financial services cooperative – that means we’re owned by our members and are
+          committed to supporting them and their needs.
+  market_pressure:
+    value: low; owned by members
+    tags:
+      - low
+    status: verified
+    summary: The credit union states it is owned by its members. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://flcu.org/about/florida-credit-union/
+        title: About FCU | Florida Credit Union
+        publisher: Florida Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: FCU is a financial services cooperative – that means we’re owned by our members and are
+          committed to supporting them and their needs.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The about page says the credit union is a not-for-profit organization. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://flcu.org/about/florida-credit-union/
+        title: About FCU | Florida Credit Union
+        publisher: Florida Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Since we are a not-for-profit organization, you, the co-owners benefit from lower or no fees
+          on products and services, lower cost on loans and higher rates on savings , checking and
+          CDs.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission of serving members and communities. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://flcu.org/about/florida-credit-union/
+        title: About FCU | Florida Credit Union
+        publisher: Florida Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Florida Credit Union will serve our members and communities with efficient, convenient
+          services and quality products that meet their everyday and long term financial needs.

@@ -1,0 +1,24 @@
+id: securityscorecard
+name: SecurityScorecard
+country: US
+website: https://securityscorecard.com
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The home page says agents handle repetitive work and the customer's team steps in for
+      decisions that require judgment. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://securityscorecard.com/
+        title: SecurityScorecard | Supply Chain & Third-Party Risk Platform
+        publisher: SecurityScorecard
+        accessed: 2027-01-01
+        kind: company
+        quote: Agents handle the repetitive work automatically, so your team only steps in for the decisions
+          that actually require judgment.

@@ -1,0 +1,22 @@
+id: unanet
+name: Unanet
+country: US
+website: https://unanet.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states that the company's mission is to unlock productivity for
+      project-based businesses. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://unanet.com/about/careers
+        title: Careers | Unanet
+        publisher: Unanet
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to unlock productivity for project-based businesses. We help our customers
+          build a better world by delivering best-in-class solutions and services that enable teams
+          to thrive.

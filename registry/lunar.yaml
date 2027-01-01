@@ -1,0 +1,50 @@
+id: lunar
+name: Lunar
+country: US
+website: https://www.golunar.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company is backed by venture capital firms. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.golunar.com/about
+        title: About Lunar | Our Mission to Reinvent Hospital Technology
+        publisher: Lunar
+        accessed: 2026-12-31
+        kind: company
+        quote: Lunar is backed by Silicon Valley’s preeminent venture capital firms, the same investors
+          behind the world’s most transformative companies.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company is backed by venture capital firms. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://www.golunar.com/about
+        title: About Lunar | Our Mission to Reinvent Hospital Technology
+        publisher: Lunar
+        accessed: 2026-12-31
+        kind: company
+        quote: Lunar is backed by Silicon Valley’s preeminent venture capital firms, the same investors
+          behind the world’s most transformative companies.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to rebuild the foundation modern medicine runs on. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.golunar.com/about
+        title: About Lunar | Our Mission to Reinvent Hospital Technology
+        publisher: Lunar
+        accessed: 2026-12-31
+        kind: company
+        quote: We are on a mission to rebuild the foundation that modern medicine runs on.

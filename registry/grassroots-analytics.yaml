@@ -1,0 +1,22 @@
+id: grassroots-analytics
+name: Grassroots Analytics
+country: US
+website: https://www.grassrootsanalytics.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to lower barriers to entering the political and nonprofit
+      arenas. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.grassrootsanalytics.com/about
+        title: Our Team | Grassroots Analytics
+        publisher: Grassroots Analytics
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to provide innovative data solutions that dismantle the barriers to entering
+          the political and nonprofit arenas, while reimagining the fundraising practices of the
+          past.

@@ -1,0 +1,21 @@
+id: vessl-ai
+name: VESSL AI
+country: XX
+website: https://vessl.ai
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: extracted
+    summary: The careers page states a mission to help people push beyond limits through AI. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://vessl.ai/en/careers
+        title: Careers | VESSL AI
+        publisher: VESSL AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help people push beyond limits through AI.

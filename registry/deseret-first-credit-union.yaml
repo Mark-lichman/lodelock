@@ -1,0 +1,49 @@
+id: deseret-first-credit-union
+name: Deseret First Credit Union
+country: US
+website: https://www.dfcu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The eligibility page says members of the credit union are its owners. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dfcu.com/about/membership-eligibility
+        title: Membership Eligibility | DFCU
+        publisher: Deseret First Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: At Deseret First, you're more than a customer—you're an owner.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The credit union says its members are its owners. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.dfcu.com/about/membership-eligibility
+        title: Membership Eligibility | DFCU
+        publisher: Deseret First Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: At Deseret First, you're more than a customer—you're an owner.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The history page says the credit union was built by members for members and that decisions
+      come back to that. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dfcu.com/about/our-story
+        title: Our Story & History | DFCU
+        publisher: Deseret First Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: What hasn't changed is why we exist. We were built by members, for members — and every
+          decision since has come back to that.

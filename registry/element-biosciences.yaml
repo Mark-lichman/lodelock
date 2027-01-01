@@ -1,0 +1,55 @@
+id: element-biosciences
+name: Element Biosciences
+country: US
+website: https://www.elementbiosciences.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page lists financing rounds led by named investors. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.elementbiosciences.com/about
+        title: San Diego Genomics & Life Science | Element Biosciences
+        publisher: Element Biosciences
+        accessed: 2027-01-01
+        kind: company
+        quote: Series A financing is led by Foresite Capital and Venrock
+      - url: https://www.elementbiosciences.com/about
+        title: San Diego Genomics & Life Science | Element Biosciences
+        publisher: Element Biosciences
+        accessed: 2027-01-01
+        kind: company
+        quote: $277 million in Series D Financing Led By Wellington Management
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company reports venture financing rounds from named investors. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.elementbiosciences.com/about
+        title: San Diego Genomics & Life Science | Element Biosciences
+        publisher: Element Biosciences
+        accessed: 2027-01-01
+        kind: company
+        quote: Series A financing is led by Foresite Capital and Venrock
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to give the scientific community more freedom and flexibility
+      to accelerate its impact. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.elementbiosciences.com/
+        title: Opening the World of Biology to New Possibilities | Element Biosciences
+        publisher: Element Biosciences
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to empower the scientific community with more freedom and flexibility to
+          accelerate our collective impact on humanity.

@@ -1,0 +1,21 @@
+id: gay-lea
+name: Gay Lea
+country: CA
+website: https://www.gaylea.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: dairy farmer-owned co-operative
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the company is a Canadian dairy farmer-owned co-operative. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gaylea.com/about-us
+        title: About Us | Gay Lea
+        publisher: Gay Lea
+        accessed: 2026-12-31
+        kind: company
+        quote: Gay Lea Foods is a leading Canadian dairy farmer-owned co-operative renowned for producing
+          high quality, nutritious dairy products that Canadian families love and trust.

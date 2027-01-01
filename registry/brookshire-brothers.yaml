@@ -1,0 +1,60 @@
+id: brookshire-brothers
+name: Brookshire Brothers
+country: US
+website: https://www.brookshirebrothers.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The careers page says the company is employee-owned. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.brookshirebrothers.com/careers
+        title: Careers | Brookshire Brothers
+        publisher: Brookshire Brothers
+        accessed: 2026-12-31
+        kind: company
+        quote: Brookshire Brothers is an Employee Owned Company that has served the Texas and Louisiana
+          areas since 1921.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The careers page says the company is employee-owned. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.brookshirebrothers.com/careers
+        title: Careers | Brookshire Brothers
+        publisher: Brookshire Brothers
+        accessed: 2026-12-31
+        kind: company
+        quote: Brookshire Brothers is an Employee Owned Company that has served the Texas and Louisiana
+          areas since 1921.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - values_trace
+    status: verified
+    summary: The about page states a mission about people, food and good deeds, and says how the company
+      acts on it. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.brookshirebrothers.com/about-us
+        title: About Us | Brookshire Brothers
+        publisher: Brookshire Brothers
+        accessed: 2026-12-31
+        kind: company
+        quote: At Brookshire Brothers, and in each of our retail brands, our mission is to be good people
+          who sell good food and do good deeds .
+      - url: https://www.brookshirebrothers.com/about-us
+        title: About Us | Brookshire Brothers
+        publisher: Brookshire Brothers
+        accessed: 2026-12-31
+        kind: company
+        quote: "So that’s what we do: Deliver exceptional customer service, provide the freshest food and
+          volunteer our time and efforts to helping those around us, just like we’ve been doing for
+          the past century."

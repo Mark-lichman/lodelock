@@ -1,0 +1,51 @@
+id: starfish-space-inc
+name: Starfish Space Inc.
+country: US
+website: https://www.starfishspace.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The company page says it is venture-backed. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://www.starfishspace.com/company/
+        title: Company – Starfish Space
+        publisher: Starfish Space Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: We are proud to be venture-backed and supported by prominent organizations in the space and
+          startup ecosystems.
+  market_pressure:
+    value: medium, venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company states it is venture-backed. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://www.starfishspace.com/company/
+        title: Company – Starfish Space
+        publisher: Starfish Space Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: We are proud to be venture-backed and supported by prominent organizations in the space and
+          startup ecosystems.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to enable affordable, available satellite servicing. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.starfishspace.com/company/
+        title: Company – Starfish Space
+        publisher: Starfish Space Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: "Since our founding in 2019, our mission has been clear: to enable affordable, available
+          satellite servicing."

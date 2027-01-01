@@ -1,0 +1,21 @@
+id: meter
+name: Meter
+country: US
+website: https://www.meter.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - long_term_intent
+    status: verified
+    summary: The careers page says the company works toward a time horizon measured in decades. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.meter.com/careers
+        title: Build the next modern utility
+        publisher: Meter
+        accessed: 2026-12-31
+        kind: company
+        quote: So Meters work fast and ship faster while training their sights on a decades-long time
+          horizon.

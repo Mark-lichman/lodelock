@@ -1,0 +1,36 @@
+id: mondragon-corporation
+name: Mondragon Corporation
+country: XX
+website: https://www.mondragon-corporation.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: association of cooperatives
+    tags:
+      - cooperative
+    status: extracted
+    summary: The corporate page says MONDRAGON is an association of cooperatives and has been since its
+      origin. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.mondragon-corporation.com/somos/
+        title: Introducción, Corporación MONDRAGON | MONDRAGON Corporation
+        publisher: Mondragon Corporation
+        accessed: 2026-12-31
+        kind: company
+        quote: MONDRAGON es una asociación de cooperativas, y lo ha sido desde su origen.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The mission statement describes the group as a socioeconomic enterprise created by and for
+      people. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mondragon-corporation.com/somos/
+        title: Introducción, Corporación MONDRAGON | MONDRAGON Corporation
+        publisher: Mondragon Corporation
+        accessed: 2026-12-31
+        kind: company
+        quote: Una realidad socioeconómica de carácter empresarial, con hondas raíces culturales en el País
+          Vasco, creada por y para las personas.

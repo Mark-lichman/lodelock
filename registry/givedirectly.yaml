@@ -1,0 +1,37 @@
+id: givedirectly
+name: GiveDirectly
+country: US
+website: https://givedirectly.org
+last_reviewed: 2027-01-01
+signals:
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The organization says it is a nonprofit that lets donors send money directly to poor
+      households. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.givedirectly.org/about/
+        title: About GiveDirectly | GiveDirectly
+        publisher: GiveDirectly
+        accessed: 2027-01-01
+        kind: company
+        quote: GiveDirectly is a nonprofit that lets donors like you send money directly to the world's
+          poorest households.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The organization says it aims to accelerate the end of extreme poverty globally. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.givedirectly.org/about/
+        title: About GiveDirectly | GiveDirectly
+        publisher: GiveDirectly
+        accessed: 2027-01-01
+        kind: company
+        quote: GiveDirectly is a nonprofit that lets donors like you send money directly to the world's
+          poorest households. In doing so, we aim to accelerate the end of extreme poverty globally.

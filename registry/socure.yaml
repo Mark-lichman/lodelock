@@ -1,0 +1,99 @@
+id: socure
+name: Socure
+country: US
+website: https://www.socure.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page says the founder started the company in 2012, and the company page credits
+      a statement to the founder as Founder and CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.socure.com/careers
+        title: "Careers: Jobs in AI Fraud Prevention | Socure"
+        publisher: Socure
+        accessed: 2026-12-31
+        kind: company
+        quote: Johnny Ayers founded Socure in 2012, and the team has spent more than 12 years building the
+          identity graph, models, and platform that the world’s largest banks, Big Tech platforms,
+          and government agencies now run on.
+      - url: https://www.socure.com/company
+        title: "About Socure: AI-Native Identity &amp; Fraud Company"
+        publisher: Socure
+        speaker: Johnny Ayers, Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: "Socure built every layer, because each one makes the others better: when you know the
+          device, verifying the document gets easier; when you know the identity, catching the fraud
+          gets easier."
+  ownership:
+    value: venture-backed, $5.2 billion round led by a growth equity firm
+    tags:
+      - venture
+    status: verified
+    summary: The company page says the company was valued at $5.2 billion in August 2026 in a round led
+      by Summit Partners. The careers page says it just raised a large round. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.socure.com/company
+        title: "About Socure: AI-Native Identity &amp; Fraud Company"
+        publisher: Socure
+        accessed: 2026-12-31
+        kind: company
+        quote: Valued at $5.2 billion in August 2026, in a round led by Summit Partners.
+      - url: https://www.socure.com/careers
+        title: "Careers: Jobs in AI Fraud Prevention | Socure"
+        publisher: Socure
+        accessed: 2026-12-31
+        kind: company
+        quote: We just raised a huge round at a $5.2 billion valuation, and that’s only the beginning.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company page says a round led by Summit Partners valued the company at $5.2 billion in
+      August 2026. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.socure.com/company
+        title: "About Socure: AI-Native Identity &amp; Fraud Company"
+        publisher: Socure
+        accessed: 2026-12-31
+        kind: company
+        quote: Valued at $5.2 billion in August 2026, in a round led by Summit Partners.
+  automation_stance:
+    product:
+      tags:
+        - replaces_roles
+      replaces:
+        - other
+    status: extracted
+    summary: The company page says customers' fraud and risk teams staff up for manual review, and its
+      AI agents can now clear most of that review and cut cost per case by up to 80%. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.socure.com/company
+        title: "About Socure: AI-Native Identity &amp; Fraud Company"
+        publisher: Socure
+        accessed: 2026-12-31
+        kind: company
+        quote: Fraud and risk teams staff up to review questionable users. AI agents can now clear most of
+          that manual review, cutting cost per case by up to 80%.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says the company was founded to verify identities better by applying AI to
+      the right data. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.socure.com/company
+        title: "About Socure: AI-Native Identity &amp; Fraud Company"
+        publisher: Socure
+        accessed: 2026-12-31
+        kind: company
+        quote: Socure was founded to do better, with AI applied to the right data.

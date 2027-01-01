@@ -1,0 +1,74 @@
+id: translucent
+name: Translucent
+country: GB
+website: https://www.translucent.io
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The blog says the company raised a pre-seed round and a seed round co-led by venture firms.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.translucent.io/blog
+        title: Blog - Follow the Translucent journey
+        publisher: Translucent
+        accessed: 2026-12-31
+        kind: company
+        quote: Following its £2.7M pre-seed in March, Translucent closes a seed round of £5M co-led by
+          Chalfen Ventures and LocalGlobe, to better serve the demand for its platform.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The blog reports venture-led pre-seed and seed funding rounds. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.translucent.io/blog
+        title: Blog - Follow the Translucent journey
+        publisher: Translucent
+        accessed: 2026-12-31
+        kind: company
+        quote: Translucent, the accounting platform solving the everyday finance problems of multi-entity
+          businesses, has raised a £2.7M pre-seed round led by London-based VC firm LocalGlobe.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists the company's founder as its CEO and says he started work on the
+      company in 2022. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.translucent.io/about
+        title: About Translucent
+        publisher: Translucent
+        accessed: 2026-12-31
+        kind: company
+        quote: Michael Wood, founder and CEO
+      - url: https://www.translucent.io/about
+        title: About Translucent
+        publisher: Translucent
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2022, Michael started work on Translucent...
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - bookkeeping
+    status: verified
+    summary: The home page says agents prepare month-end schedules and journals, and nothing posts to
+      the books until the user approves it. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.translucent.io/
+        title: "Translucent: agents for your month end"
+        publisher: Translucent
+        accessed: 2026-12-31
+        kind: company
+        quote: The agents prepare the schedule and the journal and show the checks they ran. Nothing posts
+          until you approve it.

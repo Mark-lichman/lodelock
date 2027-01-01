@@ -1,0 +1,74 @@
+id: nuro
+name: Nuro
+country: US
+website: https://nuro.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is Co-CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page lists a founder of the company as Co-CEO. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nuro.ai/company
+        title: Company | Nuro
+        publisher: Nuro
+        accessed: 2026-12-31
+        kind: company
+        quote: >-
+          Co-Founder & Co-CEO
+
+          Prior to founding Nuro, Jiajun was a principal software engineer at Google and one of the
+          founding team members of the company’s self-driving program—now known as Waymo.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company page says the company exists to make autonomy accessible to all and aims for
+      safer streets and lower emissions. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.nuro.ai/company
+        title: Company | Nuro
+        publisher: Nuro
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          We exist to make autonomy
+          accessible to all.
+      - url: https://www.nuro.ai/company
+        title: Company | Nuro
+        publisher: Nuro
+        accessed: 2026-12-31
+        kind: company
+        quote: Through partnerships with auto and mobility companies, we’re revolutionizing personal
+          vehicles, ride-hailing services, and commercial fleets to create safer streets, reduce
+          emissions, and give people more time for what matters most.
+  automation_stance:
+    product:
+      tags:
+        - replaces_roles
+      replaces:
+        - driving
+    status: verified
+    summary: The home page describes an AI-first self-driving system licensed for robotaxis and
+      commercial fleets, and says the driver is out. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.nuro.ai/
+        title: Nuro—Autonomy for all. All roads, all rides. | Nuro
+        publisher: Nuro
+        accessed: 2026-12-31
+        kind: company
+        quote: The driver is officially out.
+      - url: https://www.nuro.ai/
+        title: Nuro—Autonomy for all. All roads, all rides. | Nuro
+        publisher: Nuro
+        accessed: 2026-12-31
+        kind: company
+        quote: Automakers and mobility platforms can license the Nuro Driver and Nuro Toolkit to power
+          everything from robotaxis and commercial fleets to personal vehicles.

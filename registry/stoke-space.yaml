@@ -1,0 +1,21 @@
+id: stoke-space
+name: Stoke Space
+country: US
+website: https://stokespace.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to unlock the space economy, starting with reusable
+      rockets. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.stokespace.com/about-us
+        title: About Us | Stoke Space
+        publisher: Stoke Space
+        accessed: 2027-01-01
+        kind: company
+        quote: We’re on a mission to unlock the space economy — Starting with fully and rapidly reusable
+          rockets

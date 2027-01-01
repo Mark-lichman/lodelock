@@ -1,0 +1,22 @@
+id: prime-medicine
+name: Prime Medicine
+country: US
+website: https://primemedicine.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded with the goal of transforming the lives of patients with
+      debilitating diseases. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://primemedicine.com/
+        title: Prime Medicine | Delivering on the promise of Prime Editing
+        publisher: Prime Medicine
+        accessed: 2027-01-01
+        kind: company
+        quote: Prime Medicine™ was founded with a goal of transforming the lives of patients with
+          debilitating diseases through the application of our groundbreaking Prime Editing platform
+          and technology.

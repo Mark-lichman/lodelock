@@ -1,0 +1,21 @@
+id: omaha-world-herald
+name: Omaha World-Herald
+country: US
+website: https://omaha.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by Lee Enterprises
+    tags:
+      - parent
+    status: verified
+    summary: The home page labels the paper as a newspaper of Lee Enterprises, Incorporated. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://omaha.com/
+        title: Omaha, NE News | omaha.com | Read Omaha, NE and Nebraska breaking news. Get latest news,
+          events and information on Nebraska sports, weather, entertainment and lifestyles
+        publisher: Omaha World-Herald
+        accessed: 2026-12-31
+        kind: company
+        quote: A Lee Enterprises , Incorporated newspaper.

@@ -1,0 +1,76 @@
+id: baba
+name: Baba
+country: XX
+website: https://www.baba.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company was founded in 2025 and is backed by venture and corporate
+      investors. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.baba.com/about/
+        title: About Baba | Healthcare Advocacy Covered by Insurance
+        publisher: Baba
+        accessed: 2026-12-31
+        kind: company
+        quote: Baba was founded in 2025 and is backed by leading investors including General Catalyst,
+          FirstMark Capital, CVS Health Ventures, Valtruis, Genius Ventures, Soma Capital, Ground Up
+          Ventures, and Triedge Investments.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page names venture investors backing the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.baba.com/about/
+        title: About Baba | Healthcare Advocacy Covered by Insurance
+        publisher: Baba
+        accessed: 2026-12-31
+        kind: company
+        quote: Baba was founded in 2025 and is backed by leading investors including General Catalyst,
+          FirstMark Capital, CVS Health Ventures, Valtruis, Genius Ventures, Soma Capital, Ground Up
+          Ventures, and Triedge Investments.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company exists to pair older adults with advocates who coordinate
+      their care. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.baba.com/about/
+        title: About Baba | Healthcare Advocacy Covered by Insurance
+        publisher: Baba
+        accessed: 2026-12-31
+        kind: company
+        quote: Baba makes it easier by pairing older adults with advocates who coordinate their care.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+    status: verified
+    summary: The home page says advocacy is provided by trained experts who use AI tools to work faster,
+      and that a care team reviews clinical guidance. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.baba.com/
+        title: Baba — Don’t manage your healthcare alone
+        publisher: Baba
+        accessed: 2026-12-31
+        kind: company
+        quote: Baba provides advocacy with trained experts. Our advocates use AI tools to let them work
+          smarter and faster, and ultimately achieve better outcomes for you.
+      - url: https://www.baba.com/
+        title: Baba — Don’t manage your healthcare alone
+        publisher: Baba
+        accessed: 2026-12-31
+        kind: company
+        quote: Your care team reviews clinical guidance, and you get updates as things move along.

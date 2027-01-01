@@ -1,0 +1,52 @@
+id: grounded-rv
+name: Grounded RV
+country: US
+website: https://groundedevs.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The home page says the company is backed by deep tech and venture investors. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://groundedevs.com/
+        title: Grounded | Specialty Vehicles & Adventure Vans
+        publisher: Grounded RV
+        accessed: 2026-12-31
+        kind: company
+        quote: Every Grounded vehicle is a fully integrated system, proudly built in Detroit and backed by
+          deep tech and venture investors.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company says venture investors back it. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://groundedevs.com/
+        title: Grounded | Specialty Vehicles & Adventure Vans
+        publisher: Grounded RV
+        accessed: 2026-12-31
+        kind: company
+        quote: Every Grounded vehicle is a fully integrated system, proudly built in Detroit and backed by
+          deep tech and venture investors.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company says it works to let people get closer to nature without harming it. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://groundedevs.com/about
+        title: About Grounded | Grounded Electric Vans
+        publisher: Grounded RV
+        accessed: 2026-12-31
+        kind: company
+        quote: That's why we're leading the electric revolution of recreational vehicles to allow people to
+          get closer to nature without harming it.

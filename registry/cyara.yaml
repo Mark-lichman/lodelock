@@ -1,0 +1,21 @@
+id: cyara
+name: Cyara
+country: US
+website: https://cyara.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the founders started the company to improve customer experience.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://cyara.com/about/
+        title: About Cyara — Cyara
+        publisher: Cyara
+        accessed: 2027-01-01
+        kind: company
+        quote: Alok Kulkarni, Luan Tran, and Bonny Malik founded Cyara with a vision to improve customer
+          experience.

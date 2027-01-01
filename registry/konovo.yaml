@@ -1,0 +1,20 @@
+id: konovo
+name: Konovo
+country: US
+website: https://konovo.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company's mission is to transform healthcare research. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://konovo.com/careers/
+        title: Konovo Careers
+        publisher: Konovo
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to transform modern healthcare research.

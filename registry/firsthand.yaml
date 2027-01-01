@@ -1,0 +1,98 @@
+id: firsthand
+name: Firsthand
+country: US
+website: https://firsthand.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page lists the company's investors, which include a venture firm that invests in
+      early-stage startups. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.firsthand.ai/about
+        title: Firsthand | About
+        publisher: Firsthand
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          Our investors and advisors
+          Supported by AI and technology luminaries
+      - url: https://www.firsthand.ai/about
+        title: Firsthand | About
+        publisher: Firsthand
+        accessed: 2026-12-31
+        kind: company
+        quote: >-
+          Crossbeam Venture Partners
+
+          Investing in early-stage startups that operate in new Internet / Platform Economies,
+          Financial Services, or Novel Asset Classes.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The about page lists investors, including a venture firm. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.firsthand.ai/about
+        title: Firsthand | About
+        publisher: Firsthand
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          Our investors and advisors
+          Supported by AI and technology luminaries
+      - url: https://www.firsthand.ai/about
+        title: Firsthand | About
+        publisher: Firsthand
+        accessed: 2026-12-31
+        kind: company
+        quote: >-
+          Crossbeam Venture Partners
+
+          Investing in early-stage startups that operate in new Internet / Platform Economies,
+          Financial Services, or Novel Asset Classes.
+  founder_control:
+    value: founders lead
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the company is founded and led by the same team. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.firsthand.ai/about
+        title: Firsthand | About
+        publisher: Firsthand
+        accessed: 2026-12-31
+        kind: company
+        quote: Firsthand is founded and led by a team at the forefront of some of the most transformative
+          moments in digital advertising over the last three decades.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The company states that AI should bring brands and consumers closer together, and that it
+      wants its people to have support and flexibility. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.firsthand.ai/about
+        title: Firsthand | About
+        publisher: Firsthand
+        accessed: 2026-12-31
+        kind: company
+        quote: "We believe AI should bring brands and consumers closer together. It's the idea behind our
+          name: giving companies a more direct way to share their expertise, build customer
+          relationships, and deliver better results."
+      - url: https://www.firsthand.ai/careers
+        title: Firsthand | Work at Firsthand
+        publisher: Firsthand
+        accessed: 2026-12-31
+        kind: company
+        quote: We want people to do their best work here, and have the support, flexibility, and connections
+          to thrive beyond it.

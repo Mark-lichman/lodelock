@@ -1,0 +1,37 @@
+id: getlabs
+name: Getlabs
+country: US
+website: https://getlabs.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The about page states the company's mission of expanding access to diagnostics, explains
+      why it was started, and says patient happiness starts with the team's happiness. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://getlabs.com/about
+        title: About Us - Getlabs
+        publisher: Getlabs
+        accessed: 2026-12-31
+        kind: company
+        quote: Save lives by expanding access to diagnostics for everyone.
+      - url: https://getlabs.com/about
+        title: About Us - Getlabs
+        publisher: Getlabs
+        accessed: 2026-12-31
+        kind: company
+        quote: To improve patient adherence and close gaps in care, the healthcare ecosystem needs to be
+          redesigned to put patients first, coming to them and making their care journey as easy to
+          complete as possible. That’s why we started Getlabs.
+      - url: https://getlabs.com/about
+        title: About Us - Getlabs
+        publisher: Getlabs
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe making patients happy starts with our team’s happiness.

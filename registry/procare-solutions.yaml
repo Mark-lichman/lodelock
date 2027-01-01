@@ -1,0 +1,23 @@
+id: procare-solutions
+name: Procare Solutions
+country: US
+website: https://www.procaresoftware.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The careers page says the company is committed to the development of every employee and
+      offers tuition reimbursement and professional development. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.procaresoftware.com/about-us/careers/
+        title: Careers | Procare Solutions
+        publisher: Procare Solutions
+        accessed: 2026-12-31
+        kind: company
+        quote: We are committed to the development of every employee. We offer both a tuition reimbursement
+          and professional development program to support the individual development plans of our
+          employees.

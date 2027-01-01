@@ -1,0 +1,36 @@
+id: disher
+name: DISHER
+country: US
+website: https://www.disher.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: employee ownership through an ESOP
+    tags:
+      - employees
+    status: verified
+    summary: The careers page says full-time employees become owners through an employee stock ownership
+      plan. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.disher.com/careers/
+        title: Careers at DISHER - Engineering & Design Jobs Near You
+        publisher: DISHER
+        accessed: 2027-01-01
+        kind: company
+        quote: When you are hired as a full-time employee, you immediately become an owner of DISHER! Our
+          Employee Stock Ownership Plan (ESOP) provides a unique retirement benefit in addition to
+          our 401k program.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it exists to make a positive difference in the world. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.disher.com/careers/
+        title: Careers at DISHER - Engineering & Design Jobs Near You
+        publisher: DISHER
+        accessed: 2027-01-01
+        kind: company
+        quote: Making a positive difference in our world is why we exist at DISHER.

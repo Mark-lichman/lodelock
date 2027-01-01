@@ -1,0 +1,21 @@
+id: sumo-logic
+name: Sumo Logic
+country: US
+website: https://sumologic.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The company says its AI agents triage, investigate and resolve issues with the user in
+      control. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.sumologic.com/
+        title: Cloud log management, monitoring, SIEM tools Sumo Logic
+        publisher: Sumo Logic
+        accessed: 2026-12-31
+        kind: company
+        quote: DojoAI agents proactively triage, investigate, and resolve issues on the same data, with you
+          in control.

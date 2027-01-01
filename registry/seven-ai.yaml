@@ -1,0 +1,94 @@
+id: seven-ai
+name: Seven AI
+country: US
+website: https://www.7ai.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page names the investors that back 7AI. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://7ai.com/company
+        title: About 7AI | 7AI
+        publisher: Seven AI
+        accessed: 2026-12-31
+        kind: company
+        quote: 7AI has raised $166 million in total funding from investors including Index Ventures,
+          Blackstone, Greylock, CRV and Spark Capital.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: A company press release identifies the CEO as a co-founder. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://7ai.com/press/fast-company-worlds-most-innovative
+        title: 7AI Named to Fast Company’s List of the World’s Most Innovative Companies for 2026 | 7AI
+        publisher: Seven AI
+        accessed: 2026-12-31
+        kind: company
+        quote: “Fast Company’s recognition validates what our customers are already seeing in production,”
+          said Lior Div, CEO and co‑founder of 7AI.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company page names the investors that back 7AI. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://7ai.com/company
+        title: About 7AI | 7AI
+        publisher: Seven AI
+        accessed: 2026-12-31
+        kind: company
+        quote: 7AI has raised $166 million in total funding from investors including Index Ventures,
+          Blackstone, Greylock, CRV and Spark Capital.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company pages say its AI agents take on security work while humans stay on the loop and
+      teams move to higher-value work. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://7ai.com/
+        title: "AI That Defends: Foundational AI Security | 7AI"
+        publisher: Seven AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Humans stay on the loop for the calls that matter.
+      - url: https://7ai.com/press/fast-company-worlds-most-innovative
+        title: 7AI Named to Fast Company’s List of the World’s Most Innovative Companies for 2026 | 7AI
+        publisher: Seven AI
+        accessed: 2026-12-31
+        kind: company
+        quote: "The company's AI agents autonomously investigate security alerts, proven in production at
+          Fortune 500 scale, eliminating the work humans shouldn't be doing, so security teams can
+          finally do human work: strategic threat hunting, proactive defense, and the work that
+          actually protects organizations."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says it builds defensive AI because the rise of AI should give defenders
+      the advantage. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://7ai.com/company
+        title: About 7AI | 7AI
+        publisher: Seven AI
+        accessed: 2026-12-31
+        kind: company
+        quote: "We believe the rise of AI should give defenders the advantage. That’s why we’re building AI
+          that defends: autonomous security technology that works at machine speed and scale, with
+          humans on the loop."

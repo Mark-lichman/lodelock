@@ -1,0 +1,47 @@
+id: pathos
+name: Pathos
+country: US
+website: https://www.thepath.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The careers page describes a co-founder starting the company and signs his note to
+      candidates as CEO. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.thepath.ai/careers/
+        title: Careers at The Path | Join Our Mission
+        publisher: Pathos
+        accessed: 2026-12-31
+        kind: company
+        quote: Dr. Whitmer started this work after losing two family members to suicide. He left academia,
+          joined Calm as its founding data scientist, and later teamed up with Calm's founding
+          engineer, Tyler, to build what they believe is the best AI therapy in the world.
+      - url: https://www.thepath.ai/careers/
+        title: Careers at The Path | Join Our Mission
+        publisher: Pathos
+        accessed: 2026-12-31
+        kind: company
+        quote: If that sounds like you, you're who I'm looking for. — Dr. Anson Whitmer, CEO
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - founder_values
+    status: verified
+    summary: The careers page says billions of people cannot get the help they need and that the company
+      works to close that gap. In a signed note, the CEO states a personal view against very long
+      office hours. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.thepath.ai/careers/
+        title: Careers at The Path | Join Our Mission
+        publisher: Pathos
+        accessed: 2026-12-31
+        kind: company
+        quote: Over 3 billion people a year need help their circumstances won't let them get. Price,
+          geography, stigma, and language keep out more than 90% of them. We're closing that gap,
+          because help shouldn't depend on privilege, and clarity is the first act of care.

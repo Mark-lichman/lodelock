@@ -1,0 +1,34 @@
+id: allego
+name: Allego
+country: US
+website: https://allego.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder has led the company as CEO since 2013. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.allego.com/about/
+        title: "About Allego: The Leading Sales Enablement Platform Provider"
+        publisher: Allego
+        accessed: 2026-12-31
+        kind: company
+        quote: Led by co-founder and CEO Yuchun Lee since 2013, and built on minimal outside funding.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to change how revenue teams learn, collaborate and grow.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.allego.com/
+        title: Allego Sales Enablement Software and Sales Training Platform
+        publisher: Allego
+        accessed: 2026-12-31
+        kind: company
+        quote: Allego was founded to transform how revenue teams learn, collaborate, and grow.

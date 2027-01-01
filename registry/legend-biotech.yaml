@@ -1,0 +1,21 @@
+id: legend-biotech
+name: Legend Biotech
+country: US
+website: https://legendbiotech.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a goal of bringing hope and opportunity to patients and their families.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://legendbiotech.com/our-story/
+        title: Our Story - Legend Biotech
+        publisher: Legend Biotech
+        accessed: 2026-12-31
+        kind: company
+        quote: Our goal is to bring hope and opportunity to patients and their families by continuing to
+          explore unique technologies.

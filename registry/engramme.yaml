@@ -1,0 +1,44 @@
+id: engramme
+name: Engramme
+country: US
+website: https://www.engramme.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The home page identifies a co-founder as the CEO. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.engramme.com/
+        title: Engramme – Remember Everything
+        publisher: Engramme
+        accessed: 2026-12-31
+        kind: company
+        quote: Our CEO and Co-founder, Gabriel Kreiman, talks about how a new vertical of AI, memory will
+          disrupt how we interact with data.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - bold_goal
+    status: verified
+    summary: The home page states a goal of building a world where people can remember everything.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.engramme.com/
+        title: Engramme – Remember Everything
+        publisher: Engramme
+        accessed: 2026-12-31
+        kind: company
+        quote: Our vision is to endow humans with infinite memory.
+      - url: https://www.engramme.com/
+        title: Engramme – Remember Everything
+        publisher: Engramme
+        accessed: 2026-12-31
+        kind: company
+        quote: Our goal is to build a world where humans can remember everything — every person they ever
+          met, every conversation ever had, every place ever visited.

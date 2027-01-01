@@ -1,0 +1,50 @@
+id: edwin
+name: Edwin
+country: US
+website: https://www.edwingov.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says venture firms and angel investors support the company. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.edwingov.com/about
+        title: About Edwin | Public Sector Treasury Platform
+        publisher: Edwin
+        accessed: 2026-12-31
+        kind: company
+        quote: Edwin is supported by Watertower Ventures, Wonder Ventures, Liquid 2, and angels who share
+          our belief that through technology we can make public money work harder for everyone.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states that venture investors support it. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.edwingov.com/about
+        title: About Edwin | Public Sector Treasury Platform
+        publisher: Edwin
+        accessed: 2026-12-31
+        kind: company
+        quote: Edwin is supported by Watertower Ventures, Wonder Ventures, Liquid 2, and angels who share
+          our belief that through technology we can make public money work harder for everyone.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a goal of making public money work harder for everyone. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.edwingov.com/careers
+        title: Careers
+        publisher: Edwin
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our goal is simple: make public money work harder for everyone."

@@ -1,0 +1,46 @@
+id: ayblehealth
+name: Ayblehealth
+country: US
+website: https://www.ayblehealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The founder says the company is the care they wished existed at diagnosis, and the story
+      page states the thesis of scaling multidisciplinary care nationwide and moving care to a
+      predictive, personalized model. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.ayblehealth.com/our-story
+        title: Our Story | Ayble Health
+        publisher: Ayblehealth
+        speaker: Sam Jactel, Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: Ayble Health is the care I wish existed when I was diagnosed.
+      - url: https://www.ayblehealth.com/our-story
+        title: Our Story | Ayble Health
+        publisher: Ayblehealth
+        accessed: 2026-12-31
+        kind: company
+        quote: "The thesis was straightforward: scale effective multidisciplinary care nationwide and move
+          the traditional trial-and-error care model to a predictive, personalized one."
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The story page says its AI is clinician-guided and combined with multidisciplinary clinical
+      care. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ayblehealth.com/our-story
+        title: Our Story | Ayble Health
+        publisher: Ayblehealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Ayble combines multidisciplinary clinical care with clinician-guided AI to deliver more
+          personalized, effective treatment.

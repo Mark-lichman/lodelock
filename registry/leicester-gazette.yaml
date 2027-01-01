@@ -1,0 +1,50 @@
+id: leicester-gazette
+name: Leicester Gazette
+country: XX
+website: https://www.leicester.news
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: multi-stakeholder co-op owned by members
+    tags:
+      - cooperative
+    status: verified
+    summary: The governance page says the Gazette is a multi-stakeholder co-operative owned by its
+      members. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.leicester.news/governance/
+        title: Governance
+        publisher: Leicester Gazette
+        accessed: 2026-12-31
+        kind: company
+        quote: The Leicester Gazette is a multi-stakeholder co-operative, owned by its members.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The governance page says the Gazette is a co-operative owned by its members. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.leicester.news/governance/
+        title: Governance
+        publisher: Leicester Gazette
+        accessed: 2026-12-31
+        kind: company
+        quote: The Leicester Gazette is a multi-stakeholder co-operative, owned by its members.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the outlet's mission. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.leicester.news/about/
+        title: About
+        publisher: Leicester Gazette
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to hold those in power accountable, push for change, and amplify the voices of
+          marginalised communities while finding real solutions to the challenges we face.

@@ -1,0 +1,49 @@
+id: tucows-inc
+name: Tucows Inc.
+country: CA
+website: https://tucows.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: publicly listed
+    tags:
+      - public
+    status: verified
+    summary: The history page says the company's shares began trading on public stock exchanges, and the
+      investors page refers to its ticker. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://tucows.com/about-us/history
+        title: Tucows | History and Timeline of Tucows Since 1994
+        publisher: Tucows Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: Shares of common stock in Tucows commence trading on the American Stock Exchange (AMEX:TCX)
+          and on the Toronto Stock Exchange (TSX:TC), on August 19.
+      - url: https://tucows.com/investors/overview
+        title: Tucows investors | TCX Financial Reports and Information
+        publisher: Tucows Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: Tucows investors | TCX Financial Reports and Information
+  market_pressure:
+    value: listed on a stock exchange
+    tags:
+      - high
+    status: verified
+    summary: The company's shares are listed on stock exchanges. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://tucows.com/about-us/history
+        title: Tucows | History and Timeline of Tucows Since 1994
+        publisher: Tucows Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: Shares of common stock in Tucows commence trading on the American Stock Exchange (AMEX:TCX)
+          and on the Toronto Stock Exchange (TSX:TC), on August 19.
+      - url: https://tucows.com/investors/overview
+        title: Tucows investors | TCX Financial Reports and Information
+        publisher: Tucows Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: Tucows investors | TCX Financial Reports and Information

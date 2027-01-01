@@ -1,0 +1,21 @@
+id: b2spin
+name: B2spin
+country: GI
+website: https://www.b2spin.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the company's mission is to create the best game experiences on the
+      market. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.b2spin.com/
+        title: Home
+        publisher: B2spin
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a globally distributed team of company builders with a mission to create the best game
+          experiences on the market.

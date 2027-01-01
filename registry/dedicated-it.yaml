@@ -1,0 +1,20 @@
+id: dedicated-it
+name: Dedicated IT
+country: US
+website: https://dedicatedit.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it exists to help people and organizations become better. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://dedicatedit.com/careers/
+        title: Advanced Your Career in IT Support and Managed IT Services
+        publisher: Dedicated IT
+        accessed: 2027-01-01
+        kind: company
+        quote: We exist to help people and organizations become better.

@@ -1,0 +1,34 @@
+id: kira
+name: Kira
+country: US
+website: https://www.kira-learning.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page says the company raised a Series B led by two named investment firms. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kira-learning.com/
+        title: Kira
+        publisher: Kira
+        accessed: 2026-12-31
+        kind: company
+        quote: Kira raises $35M in Series B led by NEA and Solari Capital
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The home page says the company raised a Series B led by two named investment firms. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kira-learning.com/
+        title: Kira
+        publisher: Kira
+        accessed: 2026-12-31
+        kind: company
+        quote: Kira raises $35M in Series B led by NEA and Solari Capital

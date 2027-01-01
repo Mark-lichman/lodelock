@@ -1,0 +1,59 @@
+id: antithesis
+name: Antithesis
+country: US
+website: https://antithesis.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says its seed round was led by Amplify Partners, Tamarack Global and First in
+      Ventures, and its Series A by Jane Street. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://antithesis.com/company/about/
+        title: Antithesis
+        publisher: Antithesis
+        accessed: 2026-12-31
+        kind: company
+        quote: Antithesis announces $47M in seed funding, led by Amplify Partners, Tamarack Global, and
+          First in Ventures.
+      - url: https://antithesis.com/company/about/
+        title: Antithesis
+        publisher: Antithesis
+        accessed: 2026-12-31
+        kind: company
+        quote: Antithesis raises $105M Series A, led by Jane Street.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company reports funding rounds led by named investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://antithesis.com/company/about/
+        title: Antithesis
+        publisher: Antithesis
+        accessed: 2026-12-31
+        kind: company
+        quote: Antithesis announces $47M in seed funding, led by Amplify Partners, Tamarack Global, and
+          First in Ventures.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to bring deterministic simulation testing to every
+      mission-critical software project. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://antithesis.com/company/about/
+        title: Antithesis
+        publisher: Antithesis
+        accessed: 2026-12-31
+        kind: company
+        quote: "Their mission was simple: to bring the superpower of deterministic simulation testing to
+          every mission-critical software project."

@@ -1,0 +1,35 @@
+id: scale-ai
+name: Scale AI
+country: US
+website: https://scale.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company's mission is to develop reliable AI systems for important
+      decisions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://scale.com/about
+        title: About Us | Reliable AI for Critical Decisions | Scale AI
+        publisher: Scale AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to develop reliable AI systems for the world's most important decisions.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The home page says humans stay in the loop in the company's work across the AI stack.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://scale.com/
+        title: "Scale: Reliable AI Systems for Critical Decisions"
+        publisher: Scale AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Scale works across the AI stack, from the data that trains the models you rely on, to the
+          systems that put them to work. Humans stay in the loop.

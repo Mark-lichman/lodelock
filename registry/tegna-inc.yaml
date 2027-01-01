@@ -1,0 +1,38 @@
+id: tegna-inc
+name: TEGNA Inc.
+country: US
+website: https://tegna.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: subsidiary of Nexstar Media Group
+    tags:
+      - parent
+    status: verified
+    summary: The home page says the company is a wholly owned subsidiary of Nexstar Media Group,
+      operating independently under a court's hold separate order. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tegna.com/
+        title: Stories That Matter. Brands That Deliver. | TEGNA
+        publisher: TEGNA Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: "TEGNA Inc. is a wholly owned subsidiary of Nexstar Media Group, Inc. (NASDAQ: NXST),
+          operating independently of Nexstar consistent with the “Hold Separate Order” issued by the
+          United States District Court for the Eastern District of California on April 17, 2026."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help people thrive in their local communities through local
+      news and services. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tegna.com/
+        title: Stories That Matter. Brands That Deliver. | TEGNA
+        publisher: TEGNA Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help people thrive in their local communities by providing the trusted
+          local news and services that matter most.

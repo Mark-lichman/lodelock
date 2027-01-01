@@ -1,0 +1,22 @@
+id: rematiq
+name: REMATIQ
+country: DE
+website: https://rematiq.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a goal of making sure nothing stands between medical innovation and
+      patients. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://rematiq.com/about-us
+        title: About us – REMATIQ
+        publisher: REMATIQ
+        accessed: 2026-12-31
+        kind: company
+        quote: "We’re a passionate team of AI engineers, regulatory experts, product designers and people
+          who’ve built companies before, united by one goal: making sure nothing stands between
+          medical innovation and the patients who need it."

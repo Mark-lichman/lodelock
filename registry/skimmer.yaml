@@ -1,0 +1,54 @@
+id: skimmer
+name: Skimmer
+country: US
+website: https://www.getskimmer.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: investor-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is supported by a $74M investment from Mainsail Partners.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.getskimmer.com/why-skimmer/about-us
+        title: About us
+        publisher: Skimmer
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, our 140+ person team is leading the pool service industry– buoyed by a $74M investment
+          from Mainsail Partners– with powerful software, genuine community, and support that always
+          shows up.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company names Mainsail Partners as an investor. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.getskimmer.com/why-skimmer/about-us
+        title: About us
+        publisher: Skimmer
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, our 140+ person team is leading the pool service industry– buoyed by a $74M investment
+          from Mainsail Partners– with powerful software, genuine community, and support that always
+          shows up.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to modernize the pool and spa industry. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.getskimmer.com/why-skimmer/about-us
+        title: About us
+        publisher: Skimmer
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to modernize the pool and spa industry—and we’re doing it with a team that
+          knows their stuff, takes pride in what we build, and prioritizes having a great time
+          together.

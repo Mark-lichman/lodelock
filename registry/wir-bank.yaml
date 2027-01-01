@@ -1,0 +1,22 @@
+id: wir-bank
+name: WIR Bank
+country: CH
+website: https://www.wir.ch
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - growth_culture
+    status: extracted
+    summary: The careers teaser says the bank values collaboration, trust and personal growth. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.wir.ch/de/privatkunden/
+        title: Privatkunden | Bank WIR
+        publisher: WIR Bank
+        accessed: 2026-12-31
+        kind: company
+        quote: Bei uns bist du Teil einer Community, die Wert auf Zusammenarbeit, Vertrauen und persönliches
+          Wachstum legt.

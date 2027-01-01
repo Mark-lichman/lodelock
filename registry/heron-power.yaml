@@ -1,0 +1,20 @@
+id: heron-power
+name: Heron Power
+country: US
+website: https://heronpower.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the company's founder is its CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://heronpower.com/company/about
+        title: About | Heron Power Electronics
+        publisher: Heron Power
+        accessed: 2026-12-31
+        kind: company
+        quote: Drew Baglino is founder and CEO of Heron.

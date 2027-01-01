@@ -1,0 +1,36 @@
+id: iambic-therapeutics-inc
+name: Iambic Therapeutics, Inc
+country: US
+website: https://www.iambic.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder has been Chief Executive Officer since April 2020. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.iambic.ai/about
+        title: About | Iambic Therapeutics
+        publisher: Iambic Therapeutics, Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: Dr. Miller has served as a member of Iambic’s board of directors since he co-founded Iambic
+          in October 2019 and as Iambic’s Chief Executive Officer since April 2020.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to make better technology for better medicines. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.iambic.ai/careers
+        title: Careers
+        publisher: Iambic Therapeutics, Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: "Together we are motivated to innovate and execute to achieve our mission: make better
+          technology for better medicines."

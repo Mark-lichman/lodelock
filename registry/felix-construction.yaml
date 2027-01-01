@@ -1,0 +1,36 @@
+id: felix-construction
+name: Felix Construction
+country: US
+website: https://felixconstruction.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: employee-owned (ESOP)
+    tags:
+      - employees
+    status: verified
+    summary: The company says it is an ESOP company in which every employee is also an owner. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://felixconstruction.com/
+        title: Home - Felix Construction
+        publisher: Felix Construction
+        accessed: 2027-01-01
+        kind: company
+        quote: Felix Construction is an ESOP (Employee Stock Ownership Plan) company, meaning every employee
+          is also an owner.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is owned by its employees through an ESOP. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://felixconstruction.com/
+        title: Home - Felix Construction
+        publisher: Felix Construction
+        accessed: 2027-01-01
+        kind: company
+        quote: Felix Construction is an ESOP (Employee Stock Ownership Plan) company, meaning every employee
+          is also an owner.

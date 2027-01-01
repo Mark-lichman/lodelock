@@ -1,0 +1,79 @@
+id: valency-systems-inc
+name: Valency Systems Inc.
+country: US
+website: https://valency.io
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page says venture investors led the company's first fund raise. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.valency.io/
+        title: Valency
+        publisher: Valency Systems Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: The $6.2M raise was led by The House Fund and Javelin Venture Partners
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.valency.io/about/
+        title: About Valency · Valency
+        publisher: Valency Systems Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Josh Bloom CEO and Co-founder.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The home page says venture investors led the company's first fund raise. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.valency.io/
+        title: Valency
+        publisher: Valency Systems Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: The $6.2M raise was led by The House Fund and Javelin Venture Partners
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says AI should augment scientists and not replace them. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.valency.io/
+        title: Valency
+        publisher: Valency Systems Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: AI is augmentation, not replacement of scientists
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded on the conviction that AI-accelerated science
+      remains human-centred. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.valency.io/about/
+        title: About Valency · Valency
+        publisher: Valency Systems Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: "Valency was founded on a simple conviction: the new era of AI-accelerated science is still,
+          and will be, fundamentally a human-centered endeavor."

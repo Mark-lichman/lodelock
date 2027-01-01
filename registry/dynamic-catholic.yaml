@@ -1,0 +1,35 @@
+id: dynamic-catholic
+name: Dynamic Catholic
+country: US
+website: https://www.dynamiccatholic.com
+last_reviewed: 2027-01-01
+signals:
+  legal_purpose:
+    value: 501(c)(3) nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The organization says it is a 501(c)(3) non-profit. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.dynamiccatholic.com/
+        title: Dynamic Catholic Homepage | Be Bold. Be Catholic.
+        publisher: Dynamic Catholic
+        accessed: 2027-01-01
+        kind: company
+        quote: The Dynamic Catholic Institute is a 501(c)(3) non-profit organization.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The organization states that its mission is to re-energize the Catholic Church in America.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.dynamiccatholic.com/mission/our-team.html
+        title: Meet the Team | Dynamic Catholic
+        publisher: Dynamic Catholic
+        accessed: 2027-01-01
+        kind: company
+        quote: "At Dynamic Catholic, we have many unique talents and abilities, but only one Mission: to
+          re-energize the Catholic Church in America."

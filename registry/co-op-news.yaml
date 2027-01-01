@@ -1,0 +1,35 @@
+id: co-op-news
+name: Co-op News
+country: XX
+website: https://www.thenews.coop
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: multistakeholder co-op owned by members
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the publisher is a multistakeholder co-operative owned by its members.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.thenews.coop/about-us/
+        title: About - Co-operative News
+        publisher: Co-op News
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a multistakeholder co-operative, owned by our members.
+  market_pressure:
+    value: low, member-owned
+    tags:
+      - low
+    status: verified
+    summary: The about page says the company is owned by its members, who include individuals and
+      organisations. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.thenews.coop/about-us/
+        title: About - Co-operative News
+        publisher: Co-op News
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a multistakeholder co-operative, owned by our members.

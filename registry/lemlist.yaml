@@ -1,0 +1,40 @@
+id: lemlist
+name: lemlist
+country: FR
+website: https://www.lemlist.com
+last_reviewed: 2026-12-31
+signals:
+  market_pressure:
+    value: no outside funding
+    tags:
+      - low
+    status: verified
+    summary: The company says it did not raise funding and has turned funding down. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lemlist.com/join-lemlist
+        title: Join lemlist, and give salespeople the unfair advantage they deserve
+        publisher: lemlist
+        accessed: 2026-12-31
+        kind: company
+        quote: We didn’t raise funding. We didn’t follow the playbook.
+      - url: https://www.lemlist.com/join-lemlist
+        title: Join lemlist, and give salespeople the unfair advantage they deserve
+        publisher: lemlist
+        accessed: 2026-12-31
+        kind: company
+        quote: We’ve turned down funding, invested in personal branding, and redefined how teams work.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - bold_goal
+    status: verified
+    summary: The company states a goal of $150M in annual recurring revenue by 2030. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lemlist.com/join-lemlist
+        title: Join lemlist, and give salespeople the unfair advantage they deserve
+        publisher: lemlist
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our next goal: $150M ARR by 2030."

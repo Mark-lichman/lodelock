@@ -1,0 +1,53 @@
+id: cambridge-mobile-telematics
+name: Cambridge Mobile Telematics
+country: US
+website: https://www.cmtelematics.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company's page says it has raised money from investors including SoftBank, TPG, Allianz
+      X and State Farm. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cmtelematics.com/who-we-are/
+        title: Who We Are - CMT.AI
+        publisher: Cambridge Mobile Telematics
+        accessed: 2026-12-31
+        kind: company
+        quote: Bill has raised nearly $1 billion to scale the company, including a $500 million investment
+          led by SoftBank in 2018 and a recent strategic investment from TPG, Allianz X, and State
+          Farm.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The page says a co-founder is the company's CEO. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.cmtelematics.com/who-we-are/
+        title: Who We Are - CMT.AI
+        publisher: Cambridge Mobile Telematics
+        accessed: 2026-12-31
+        kind: company
+        quote: Bill is the Co-Founder and CEO of CMT.AI, the world’s largest telematics and AI company for
+          safer mobility.
+  market_pressure:
+    value: investor backed
+    tags:
+      - medium
+    status: verified
+    summary: The page names outside investors in the company. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.cmtelematics.com/who-we-are/
+        title: Who We Are - CMT.AI
+        publisher: Cambridge Mobile Telematics
+        accessed: 2026-12-31
+        kind: company
+        quote: Bill has raised nearly $1 billion to scale the company, including a $500 million investment
+          led by SoftBank in 2018 and a recent strategic investment from TPG, Allianz X, and State
+          Farm.

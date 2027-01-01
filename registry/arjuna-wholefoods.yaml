@@ -1,0 +1,66 @@
+id: arjuna-wholefoods
+name: Arjuna Wholefoods
+country: GB
+website: https://arjunawholefoods.co.uk
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: worker-owned co-operative
+    tags:
+      - employees
+      - cooperative
+    status: verified
+    summary: The about page says it is a workers' co-operative fully and equally owned by those who work
+      there. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.arjunawholefoods.co.uk/about-us
+        title: About Us | Shop Ethical, Eat Well Today — Arjuna Wholefoods
+        publisher: Arjuna Wholefoods
+        accessed: 2026-12-31
+        kind: company
+        quote: Arjuna Wholefoods is a workers’ co-operative in Cambridge, fully and equally owned by those
+          who work here.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says its workers fully own it. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.arjunawholefoods.co.uk/
+        title: Arjuna Wholefoods | Discover Organic Goodness – Shop Now
+        publisher: Arjuna Wholefoods
+        accessed: 2026-12-31
+        kind: company
+        quote: Arjuna Wholefoods is a workers’ co-op, a business fully and equally owned by its workers.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The site names supplying vegetarian wholefoods and local produce as its core purpose and
+      says it upskills and involves its workers. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.arjunawholefoods.co.uk/our-history
+        title: Our History | Learn Our Origins Today — Arjuna Wholefoods
+        publisher: Arjuna Wholefoods
+        accessed: 2026-12-31
+        kind: company
+        quote: >-
+          The restauarnt closed in 1972 (the last customers did the washing up!) leaving the
+          business to concentrate on catering to a growing demand for vegetarian wholefoods and
+          local produce.
+
+          There have been ups and downs and changes, but in essence this remains our core purpose to
+          this day and our longevity would not be possible without the loyalty of our wonderful
+          customers and the trust they continue to put in us.
+      - url: https://www.arjunawholefoods.co.uk/about-us
+        title: About Us | Shop Ethical, Eat Well Today — Arjuna Wholefoods
+        publisher: Arjuna Wholefoods
+        accessed: 2026-12-31
+        kind: company
+        quote: Proudly independent since 1970, we upskill and involve our workers in all aspects of running
+          a successful ethical business.

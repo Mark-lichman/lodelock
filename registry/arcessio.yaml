@@ -1,0 +1,35 @@
+id: arcessio
+name: Arcessio
+country: US
+website: https://arcessio.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder is the CEO of the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://arcessio.ai/about
+        title: About Arcessio | AI-Powered Value Engineering at Scale
+        publisher: Arcessio
+        accessed: 2026-12-31
+        kind: company
+        quote: She is Founder and CEO of Arcessio, which connects manufacturing intelligence, engineering
+          collaboration, and supplier sourcing to help teams optimize their mechanical parts.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded to uncover savings hidden in mechanical parts.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://arcessio.ai/about
+        title: About Arcessio | AI-Powered Value Engineering at Scale
+        publisher: Arcessio
+        accessed: 2026-12-31
+        kind: company
+        quote: We founded Arcessio to uncover the savings hidden in mechanical parts.

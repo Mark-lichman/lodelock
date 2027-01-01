@@ -1,0 +1,21 @@
+id: legal-500
+name: Legal 500
+country: GB
+website: https://www.legal500.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it exists to help buyers and sellers of legal services make better
+      decisions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.legal500.com/info/about-us
+        title: Company overview | Legal 500
+        publisher: Legal 500
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to empower both buyers and sellers in the international legal marketplace to make
+          better decisions and have improved outcomes for their organisations.

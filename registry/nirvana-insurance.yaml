@@ -1,0 +1,68 @@
+id: nirvana-insurance
+name: Nirvana Insurance
+country: US
+website: https://www.nirvanatech.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company's press page reports a Series D round with named investment firms. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nirvanatech.com/press
+        title: Press Coverage & News | Nirvana Insurance
+        publisher: Nirvana Insurance
+        accessed: 2026-12-31
+        kind: company
+        quote: Trucking insurance startup Nirvana Insurance has raised $100 million in Series D funding led
+          by Valor Equity Partners, with participation from Lightspeed Venture Partners and General
+          Catalyst.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page attributes a statement to a co-founder who is CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nirvanatech.com/about
+        title: About Us | Nirvana Insurance
+        publisher: Nirvana Insurance
+        speaker: Rushil Goel, Co-founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: At Nirvana, we’re building fair, equitable insurance that prioritizes safety and proactive
+          protection above all else.” Rushil Goel Co-founder & CEO, Nirvana
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company's press page reports venture funding rounds. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nirvanatech.com/press
+        title: Press Coverage & News | Nirvana Insurance
+        publisher: Nirvana Insurance
+        accessed: 2026-12-31
+        kind: company
+        quote: Trucking insurance startup Nirvana Insurance has raised $100 million in Series D funding led
+          by Valor Equity Partners, with participation from Lightspeed Venture Partners and General
+          Catalyst.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to use data and AI to change commercial insurance. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nirvanatech.com/about
+        title: About Us | Nirvana Insurance
+        publisher: Nirvana Insurance
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to harness the power of data and AI to revolutionize commercial insurance.

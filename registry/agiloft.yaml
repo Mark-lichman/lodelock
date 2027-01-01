@@ -1,0 +1,20 @@
+id: agiloft
+name: Agiloft
+country: US
+website: https://agiloft.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that its mission is to turn contracts from static agreements into
+      drivers of growth. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.agiloft.com/about-us
+        title: "Agiloft: Learn About Our Team, Mission, & Vision Today"
+        publisher: Agiloft
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to transform contracts from static agreements into powerful drivers of growth.

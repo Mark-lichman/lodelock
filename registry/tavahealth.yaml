@@ -1,0 +1,77 @@
+id: tavahealth
+name: Tavahealth
+country: US
+website: https://www.tavahealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The company page timeline says it closed a $40M Series C. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.tavahealth.com/meet-tava-health
+        title: Tava | Meet Tava Health
+        publisher: Tavahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We announced Symphony, our AI-native Practice OS, and closed a $40M Series C to accelerate
+          the future of mental health care.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company page says it closed a $40M Series C round. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.tavahealth.com/meet-tava-health
+        title: Tava | Meet Tava Health
+        publisher: Tavahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We announced Symphony, our AI-native Practice OS, and closed a $40M Series C to accelerate
+          the future of mental health care.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The company page states the belief the company was founded on and says its benefits program
+      is meant to provide for the health and wellness of its team. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tavahealth.com/meet-tava-health
+        title: Tava | Meet Tava Health
+        publisher: Tavahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Tava Health was founded on the belief that mental health care should be simple, effective,
+          and available to everyone.
+      - url: https://www.tavahealth.com/meet-tava-health
+        title: Tava | Meet Tava Health
+        publisher: Tavahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Tava Health's benefits program is intended to provide for the health & wellness of our team,
+          without whom none of this would be possible.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The company page says it offers AI documentation tools to the licensed clinicians on its
+      platform. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tavahealth.com/meet-tava-health
+        title: Tava | Meet Tava Health
+        publisher: Tavahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We introduced Tava Scribe, the first of our native AI-powered documentation tools free for
+          all licensed clinicians on Tava Health.

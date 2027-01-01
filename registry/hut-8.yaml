@@ -1,0 +1,22 @@
+id: hut-8
+name: Hut 8
+country: US
+website: https://hut8.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - long_term_intent
+    status: verified
+    summary: The company states an ambition to build a platform that evolves alongside energy-intensive
+      technologies for decades. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hut8.com/
+        title: Hut 8
+        publisher: Hut 8
+        accessed: 2026-12-31
+        kind: company
+        quote: Our ambition is to build a platform that evolves alongside energy-intensive technologies for
+          decades to come—from the world-shaping innovations of today to the nascent ideas of
+          tomorrow and the breakthroughs yet to be achieved.

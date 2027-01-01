@@ -1,0 +1,36 @@
+id: workato
+name: Workato
+country: US
+website: https://workato.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: A company page identifies a co-founder as CEO. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://www.workato.com/about_us
+        title: About Us | Workato
+        publisher: Workato
+        accessed: 2027-01-01
+        kind: company
+        quote: Vijay Tella CEO & Co-Founder @ Workato
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The company says its platform gives control over AI agents with human-in-the-loop
+      approvals. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.workato.com/platform/security
+        title: Security & Governance for the Agentic Enterprise | Workato
+        publisher: Workato
+        accessed: 2027-01-01
+        kind: company
+        quote: Workato provides complete visibility and control over AI agents, MCP servers, and workflows,
+          with human-in-the-loop approvals and granular RBAC, including environment and
+          project-level permissions.

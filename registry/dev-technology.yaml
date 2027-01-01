@@ -1,0 +1,22 @@
+id: dev-technology
+name: Dev Technology
+country: US
+website: https://devtechnology.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the company is driven to make technology work for government so
+      government can work for people. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://devtechnology.com/
+        title: HOME - Dev Technology
+        publisher: Dev Technology
+        accessed: 2026-12-31
+        kind: company
+        quote: Dev Technology is driven to make technology work for the government so the government can
+          work for the people.

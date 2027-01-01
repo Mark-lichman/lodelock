@@ -1,0 +1,72 @@
+id: assured-health
+name: Assured Health
+country: US
+website: https://www.withassured.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The site banner announces that the company raised a Series A round. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.withassured.com/
+        title: AI-Powered Provider Credentialing &amp; Payer Enrollment Platform | Assured
+        publisher: Assured Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Assured raises $19M Series A
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company announces a Series A round, which places it among venture-backed firms. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.withassured.com/
+        title: AI-Powered Provider Credentialing &amp; Payer Enrollment Platform | Assured
+        publisher: Assured Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Assured raises $19M Series A
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The site says its agents verify data and submit applications while customer teams handle
+      exceptions and stay in control of decisions and signatures. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.withassured.com/about-us
+        title: About Us | Assured
+        publisher: Assured Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Teams remain in control of decisions, signatures, and exceptions while the work moves
+          forward.
+      - url: https://www.withassured.com/
+        title: AI-Powered Provider Credentialing &amp; Payer Enrollment Platform | Assured
+        publisher: Assured Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Agents verify data, submit applications, follow up, and keep records current. Your team
+          handles exceptions.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the team believes the pace of growth should be set by patient demand,
+      not paperwork. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.withassured.com/about-us
+        title: About Us | Assured
+        publisher: Assured Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Assured is a team that believes the pace of growth should be determined by patient demand,
+          not paperwork.

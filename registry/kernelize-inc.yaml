@@ -1,0 +1,21 @@
+id: kernelize-inc
+name: Kernelize Inc.
+country: US
+website: https://kernelize.ai
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its goal is reusable infrastructure so that high-performance inference can
+      run on any chip. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://kernelize.ai/about
+        title: Kernelize - Hardware-Agnostic AI Inference Platform
+        publisher: Kernelize Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: Our goal is to turn deep kernel and compiler expertise into reusable infrastructure, so
+          high-performance inference can run on any chip.

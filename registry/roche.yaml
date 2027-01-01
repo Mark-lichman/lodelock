@@ -1,0 +1,53 @@
+id: roche
+name: Roche
+country: CH
+website: https://www.roche.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by shareholders
+    tags:
+      - public
+    status: verified
+    summary: The governance page says the Board represents the Group's owners, its shareholders and
+      holders of non-voting equity securities. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.roche.com/about/governance
+        title: Roche | Governance
+        publisher: Roche
+        accessed: 2026-12-31
+        kind: company
+        quote: The Board of Directors represents the Group's owners (its shareholders and the holders of
+          non-voting equity securities).
+  market_pressure:
+    value: listed on the Swiss stock exchange
+    tags:
+      - high
+    status: verified
+    summary: The governance page says the Group complies with the directives of the Swiss stock
+      exchange. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.roche.com/about/governance
+        title: Roche | Governance
+        publisher: Roche
+        accessed: 2026-12-31
+        kind: company
+        quote: The Roche Group meets all of the requirements with respect to Corporate Governance complying
+          with the existing legal regulations, the SIX (Swiss stock exchange) directives and the
+          Swiss Code of Best Practice for Corporate Governance as promulgated by the Swiss business
+          federation ‘economiesuisse’.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company is determined to prevent, stop and cure diseases. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.roche.com/about
+        title: Roche | About Roche
+        publisher: Roche
+        accessed: 2026-12-31
+        kind: company
+        quote: We are determined to prevent, stop and cure diseases. Not someday, but now.

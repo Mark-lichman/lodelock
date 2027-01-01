@@ -1,0 +1,37 @@
+id: bighealth
+name: Bighealth
+country: US
+website: https://www.bighealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The company states its mission to help millions back to good mental health, names a shared
+      purpose of improving patients lives, and says it covers employee medical, vision and dental
+      care in full. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bighealth.com/
+        title: Mental Health Solutions | Big Health
+        publisher: Bighealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help millions back to good mental health with evidence-based digital
+          programs for the most prevalent mental health conditions.
+      - url: https://www.bighealth.com/careers
+        title: Careers
+        publisher: Bighealth
+        accessed: 2026-12-31
+        kind: company
+        quote: "We are united by a shared purpose: to improve the lives of our patients by providing
+          accessible evidence-based mental health care that delivers clinically significant outcomes
+          at scale."
+      - url: https://www.bighealth.com/careers
+        title: Careers
+        publisher: Bighealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We provide 100% employee coverage for medical, vision, and dental.

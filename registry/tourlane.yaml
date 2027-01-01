@@ -1,0 +1,64 @@
+id: tourlane
+name: Tourlane
+country: DE
+website: https://www.tourlane.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The press page says Sequoia, a venture capital firm, backs Tourlane. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tourlane.com/press/
+        title: Press page | Tourlane
+        publisher: Tourlane
+        accessed: 2026-12-31
+        kind: company
+        quote: Tourlane is backed by Sequoia, one of the world’s leading venture capital firms.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The press page lists a founder of Tourlane as its CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.tourlane.com/press/
+        title: Press page | Tourlane
+        publisher: Tourlane
+        accessed: 2026-12-31
+        kind: company
+        quote: Julian Weselek Tourlane Founder & CEO
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The press page says a venture capital firm backs the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tourlane.com/press/
+        title: Press page | Tourlane
+        publisher: Tourlane
+        accessed: 2026-12-31
+        kind: company
+        quote: Tourlane is backed by Sequoia, one of the world’s leading venture capital firms.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded to create a better way to arrange complex,
+      multi-stop travel. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tourlane.com/about-us/
+        title: We Are Tourlane | Meet the People Behind the Journey
+        publisher: Tourlane
+        accessed: 2026-12-31
+        kind: company
+        quote: "Tourlane was founded to create a better way: complex, multi-stop travel, powered by
+          technology and real expertise, seamlessly orchestrated from the first idea to the journey
+          home."

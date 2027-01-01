@@ -1,0 +1,22 @@
+id: agentmail
+name: AgentMail
+country: US
+website: https://agentmail.to
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to build infrastructure that lets AI agents communicate,
+      establish identity and operate safely on the internet. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.agentmail.to/about
+        title: About | AgentMail
+        publisher: AgentMail
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to build the infrastructure that lets AI agents communicate, establish
+          identity, and operate safely across the internet.

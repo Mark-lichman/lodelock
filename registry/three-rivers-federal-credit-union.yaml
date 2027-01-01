@@ -1,0 +1,81 @@
+id: three-rivers-federal-credit-union
+name: Three Rivers Federal Credit Union
+country: US
+website: https://www.3riversfcu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The credit union says it operates as a member-owned credit union. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://3riversfcu.org/resources/member-benefits
+        title: Member Benefits & Perks for 3Rivers Members | 3Rivers FCU
+        publisher: Three Rivers Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Since 1935, we've operated as a member-owned, not-for-profit credit union serving northeast,
+          central, and east central Indiana, and St. Mary's, Ohio.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The credit union says it is not-for-profit. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://3riversfcu.org/resources/member-benefits
+        title: Member Benefits & Perks for 3Rivers Members | 3Rivers FCU
+        publisher: Three Rivers Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Since 1935, we've operated as a member-owned, not-for-profit credit union serving northeast,
+          central, and east central Indiana, and St. Mary's, Ohio.
+  market_pressure:
+    value: owned by its members
+    tags:
+      - low
+    status: verified
+    summary: The credit union says it is member-owned and does not answer to shareholders. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://3riversfcu.org/about/community
+        title: Community Giving & Local Impact in Fort Wayne | 3Rivers FCU
+        publisher: Three Rivers Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a not-for-profit, member-owned cooperative serving Indiana, Ohio, and beyond operates
+          fundamentally differently from traditional banks. We don't answer to Wall Street
+          shareholders or distant corporate headquarters.
+  capital_allocation:
+    value: reinvests profits
+    tags:
+      - reinvest
+    status: verified
+    summary: The credit union states that it reinvests profits into rates, fees and community
+      investment. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://3riversfcu.org/
+        title: "Fort Wayne Credit Union: Loans & Banking | 3Rivers FCU"
+        publisher: Three Rivers Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We reinvest profits into better rates, lower fees, and community investment.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The credit union states a mission of helping people succeed and making a positive impact
+      for generations. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://3riversfcu.org/about/our-story
+        title: "Our Story: Fort Wayne Credit Union Since 1935 | 3Rivers FCU"
+        publisher: Three Rivers Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As we look to the future, our mission remains the same—helping people succeed and making a
+          positive impact for generations to come.

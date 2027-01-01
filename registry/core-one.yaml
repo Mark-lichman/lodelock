@@ -1,0 +1,22 @@
+id: core-one
+name: Core One
+country: US
+website: https://www.coreone.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states the company's mission concerning national security challenges. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.coreone.com/
+        title: Core One - Solutions To Support U.S. National Security
+        publisher: Core One
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to be at the forefront of delivering solutions to the most complex national
+          security challenges, ensuring our clients have the strategic advantage against our
+          Nation’s adversaries.

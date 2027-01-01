@@ -1,0 +1,50 @@
+id: stirchley-co-operative-development
+name: Stirchley Co-operative Development
+country: XX
+website: https://www.stirchley.coop
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  legal_purpose:
+    value: non-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The page says the organisation is non-profit. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.stirchley.coop/what-is-a-co-operative/
+        title: What is a co-operative? – Stirchley Co-operative Development
+        publisher: Stirchley Co-operative Development
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a non-profit organisation, so any profits will be reinvested as the members see fit.
+  capital_allocation:
+    value: profits reinvested
+    tags:
+      - reinvest
+    status: verified
+    summary: The page says any profits will be reinvested as members decide. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.stirchley.coop/what-is-a-co-operative/
+        title: What is a co-operative? – Stirchley Co-operative Development
+        publisher: Stirchley Co-operative Development
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a non-profit organisation, so any profits will be reinvested as the members see fit.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The page states a wish to support other co-operatives by providing secure and affordable
+      premises. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.stirchley.coop/what-is-a-co-operative/
+        title: What is a co-operative? – Stirchley Co-operative Development
+        publisher: Stirchley Co-operative Development
+        accessed: 2026-12-31
+        kind: company
+        quote: We wish to support and grow other co-operatives in the community by providing them with
+          secure and affordable premises.

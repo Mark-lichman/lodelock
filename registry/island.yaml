@@ -1,0 +1,53 @@
+id: island
+name: Island
+country: US
+website: https://island.io
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page names several investment firms that back the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.island.io/careers
+        title: Jobs, careers and opportunities at Island
+        publisher: Island
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Coatue Management, Insight Partners, Sequoia Capital, Cyberstarts, and other
+          world-class investors, Island is used by millions of people at some of the planet's
+          largest enterprises.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states that it is backed by named investment firms. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.island.io/careers
+        title: Jobs, careers and opportunities at Island
+        publisher: Island
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Coatue Management, Insight Partners, Sequoia Capital, Cyberstarts, and other
+          world-class investors, Island is used by millions of people at some of the planet's
+          largest enterprises.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of reimagining the work environment for large enterprises.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.island.io/careers
+        title: Jobs, careers and opportunities at Island
+        publisher: Island
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a team of world-class experts on a mission to reimagine the modern work environment for
+          the world’s leading enterprises.

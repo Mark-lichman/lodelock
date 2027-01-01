@@ -1,0 +1,50 @@
+id: kindo
+name: Kindo
+country: US
+website: https://www.kindo.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company news page reports a round co-led by Crosspoint and Forgepoint Capital. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kindo.ai/resources/company-news
+        title: Kindo Company News | Announcements & Press Releases
+        publisher: Kindo
+        accessed: 2026-12-31
+        kind: company
+        quote: Kindo raises $30M co-led by Crosspoint and Forgepoint Capital, bringing total funding to
+          $57.6M to scale its enterprise AI agent management platform.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page says the founder is the CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.kindo.ai/company
+        title: About Kindo | Our Team and Story
+        publisher: Kindo
+        accessed: 2026-12-31
+        kind: company
+        quote: Ron Williams is the founder and CEO of Kindo, an enterprise AI security platform.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company has raised funding from investment firms including Forgepoint Capital. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kindo.ai/resources/company-news
+        title: Kindo Company News | Announcements & Press Releases
+        publisher: Kindo
+        accessed: 2026-12-31
+        kind: company
+        quote: Kindo raises $30M co-led by Crosspoint and Forgepoint Capital, bringing total funding to
+          $57.6M to scale its enterprise AI agent management platform.

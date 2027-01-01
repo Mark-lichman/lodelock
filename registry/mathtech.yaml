@@ -1,0 +1,62 @@
+id: mathtech
+name: Mathtech
+country: US
+website: https://mathtechinc.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned (ESOP)
+    tags:
+      - employees
+    status: verified
+    summary: The about page says the company has been employee-owned since 1986 and is an ESOP firm.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://mathtechinc.com/about-us/
+        title: About Us - Mathtech, Inc.
+        publisher: Mathtech
+        accessed: 2026-12-31
+        kind: company
+        quote: Mathtech Inc. was originally formed as the Strategy and Consulting arm of Princeton-based
+          professional services firm Mathematica, Inc. in 1959 and has been employee-owned since
+          1986.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is employee-owned. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://mathtechinc.com/about-us/
+        title: About Us - Mathtech, Inc.
+        publisher: Mathtech
+        accessed: 2026-12-31
+        kind: company
+        quote: Mathtech Inc. was originally formed as the Strategy and Consulting arm of Princeton-based
+          professional services firm Mathematica, Inc. in 1959 and has been employee-owned since
+          1986.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The company states its purpose is to help clients reach project goals and says it provides
+      a supportive working environment. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://mathtechinc.com/
+        title: Mathtech, Inc.
+        publisher: Mathtech
+        accessed: 2026-12-31
+        kind: company
+        quote: Mathtech provides "Clear Direction for Project Success" and operates with the sole purpose of
+          helping every client achieve their project and process improvement goals.
+      - url: https://mathtechinc.com/about-us/
+        title: About Us - Mathtech, Inc.
+        publisher: Mathtech
+        accessed: 2026-12-31
+        kind: company
+        quote: We provide a supportive and collaborative working environment in which employees can pursue
+          fulfilling careers and develop long term relationships with both customers and colleagues.

@@ -1,0 +1,21 @@
+id: squire
+name: SQUIRE
+country: US
+website: https://getsquire.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says its mission is to enrich and elevate barbers, shop owners and their
+      communities. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://getsquire.com/company
+        title: About SQUIRE | Barbershop Business Management System
+        publisher: SQUIRE
+        accessed: 2026-12-31
+        kind: company
+        quote: SQUIRE seeks to embody these values on our mission of enriching and elevating all barbers,
+          shop owners, and their communities.

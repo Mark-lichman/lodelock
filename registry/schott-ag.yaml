@@ -1,0 +1,73 @@
+id: schott-ag
+name: Schott AG
+country: DE
+website: https://www.schott.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: foundation-owned (Carl Zeiss Foundation)
+    tags:
+      - foundation
+    status: verified
+    summary: The company says it is foundation-owned and that its owner is the Carl Zeiss Foundation.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.schott.com/en-gb/about-us/sustainability
+        title: Sustainability | SCHOTT
+        publisher: Schott AG
+        accessed: 2026-12-31
+        kind: company
+        quote: One of the fundamental ideas of our owner, the Carl Zeiss Foundation, is the special
+          responsibility we have for employees and society.
+      - url: https://www.schott.com/en-gb/about-us/sustainability
+        title: Sustainability | SCHOTT
+        publisher: Schott AG
+        accessed: 2026-12-31
+        kind: company
+        quote: As a foundation-owned company, we combine business development with long-term, responsible
+          action.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is owned by a foundation. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.schott.com/en-gb/about-us/sustainability
+        title: Sustainability | SCHOTT
+        publisher: Schott AG
+        accessed: 2026-12-31
+        kind: company
+        quote: As a foundation-owned company, we combine business development with long-term, responsible
+          action.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The company states a purpose of changing the world for the better and says employee health,
+      safety and social security have top priority. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.schott.com/en-gb
+        title: SCHOTT | Pioneer the impossible
+        publisher: Schott AG
+        accessed: 2026-12-31
+        kind: company
+        quote: We pioneer the impossible to make life richer while changing the world for the better
+      - url: https://www.schott.com/en-gb/about-us/sustainability
+        title: Sustainability | SCHOTT
+        publisher: Schott AG
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our sustainability strategy builds on principles that were already enshrined in our
+          Foundation Statute of 1896: thinking long term, conducting business responsibly and
+          reliably, and taking responsibility for our employees and society."
+      - url: https://www.schott.com/en-gb/about-us/sustainability
+        title: Sustainability | SCHOTT
+        publisher: Schott AG
+        accessed: 2026-12-31
+        kind: company
+        quote: Health, safety and social security have top priority for us.

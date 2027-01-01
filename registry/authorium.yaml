@@ -1,0 +1,35 @@
+id: authorium
+name: Authorium
+country: US
+website: https://authorium.com
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The company says it is structured as a Public Benefit Corporation. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://authorium.com/about-us/
+        title: About Us | Authorium
+        publisher: Authorium
+        accessed: 2026-12-31
+        kind: company
+        quote: We are structured as a Public Benefit Corporation to ensure we stay focused on the needs of
+          people served by government.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to make technology a force for social good in government.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://authorium.com/careers/
+        title: Careers | Authorium
+        publisher: Authorium
+        accessed: 2026-12-31
+        kind: company
+        quote: Join our mission to make technology a force for social good in government.

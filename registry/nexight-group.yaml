@@ -1,0 +1,22 @@
+id: nexight-group
+name: Nexight Group
+country: US
+website: https://nexightgroup.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists the founder as Chief Executive Officer. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://nexightgroup.com/about/
+        title: About Us | Nexight Group
+        publisher: Nexight Group
+        accessed: 2026-12-31
+        kind: company
+        quote: Founder and Chief Executive Officer I enjoy working with smart people on hard, important
+          problems. I love my job at Nexight because I am forced to be analytical and creative
+          almost every day.

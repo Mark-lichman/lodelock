@@ -1,0 +1,20 @@
+id: dropbox
+name: Dropbox
+country: US
+website: https://dropbox.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company's mission is to design a more enlightened way of working.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.dropbox.com/about
+        title: About the Company - Dropbox
+        publisher: Dropbox
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to design a more enlightened way of working

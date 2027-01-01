@@ -1,0 +1,21 @@
+id: earnin
+name: EarnIn
+country: US
+website: https://earnin.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to make financial momentum accessible to everyone.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.earnin.com/careers
+        title: Find Your Role At EarnIn | EarnIn Careers
+        publisher: EarnIn
+        accessed: 2026-12-31
+        kind: company
+        quote: As one of the first pioneers of earned wage access, our mission at EarnIn is to make
+          financial momentum accessible to everyone .

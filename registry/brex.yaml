@@ -1,0 +1,20 @@
+id: brex
+name: Brex
+country: US
+website: https://brex.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: subsidiary of Capital One
+    tags:
+      - parent
+    status: verified
+    summary: The home page says Brex LLC is a wholly owned subsidiary of Capital One. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.brex.com/
+        title: "Brex: The Modern Finance Software Platform | Spend Smarter"
+        publisher: Brex
+        accessed: 2026-12-31
+        kind: company
+        quote: Brex LLC is a wholly owned subsidiary of Capital One, N.A.

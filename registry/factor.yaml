@@ -1,0 +1,39 @@
+id: factor
+name: Factor
+country: US
+website: https://factor.law
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+    status: verified
+    summary: The company says its AI co-worker model enhances rather than replaces human legal judgment,
+      with expert oversight. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://factor.law/solutions/ai-integrated-contracting
+        title: AI-Integrated Contract Management | Factor
+        publisher: Factor
+        accessed: 2027-01-01
+        kind: company
+        quote: 'Our "virtual co-worker" model enhances—not replaces—human legal judgment and business
+          insight. Factor’s teams deploy generative AI where it adds the most value: automating
+          routine work, accelerating processes, and enabling smarter decision-making—always under
+          expert oversight.'
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded on the belief that the intersection of business and law
+      deserves better. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.factor.law/who-we-are
+        title: Who We Are | Factor
+        publisher: Factor
+        accessed: 2027-01-01
+        kind: company
+        quote: "Factor was founded on a simple belief: the intersection of business and law deserves better
+          than it was getting."

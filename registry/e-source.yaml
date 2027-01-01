@@ -1,0 +1,22 @@
+id: e-source
+name: E Source
+country: US
+website: https://esource.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page says the company moves the utility industry toward a cleaner, smarter, more
+      resilient energy future. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.esource.com/about-e-source
+        title: About E Source | E Source
+        publisher: E Source
+        accessed: 2026-12-31
+        kind: company
+        quote: Together, we move the industry forward toward a cleaner, smarter, more resilient energy
+          future.

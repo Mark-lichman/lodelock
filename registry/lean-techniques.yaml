@@ -1,0 +1,20 @@
+id: lean-techniques
+name: Lean TECHniques
+country: US
+website: https://leantechniques.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that helping individuals be successful has been its mission. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://leantechniques.com/who-we-are/
+        title: Who We Are | Lean TECHniques
+        publisher: Lean TECHniques
+        accessed: 2026-12-31
+        kind: company
+        quote: Helping individuals be successful has always been our mission.

@@ -1,0 +1,54 @@
+id: demant-a-s
+name: Demant A/S
+country: DK
+website: https://www.demant.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: foundation-controlled, listed on Nasdaq Copenhagen
+    tags:
+      - foundation
+      - public
+    status: verified
+    summary: The page states that the William Demant Foundation holds the majority of shares in Demant
+      A/S, which is listed on Nasdaq Copenhagen. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.demant.com/about
+        title: About
+        publisher: Demant A/S
+        accessed: 2026-12-31
+        kind: company
+        quote: William Demant Foundation holds the majority of shares in Demant A/S, which is listed on
+          Nasdaq Copenhagen and among the 25 most traded stocks.
+  market_pressure:
+    value: listed on Nasdaq Copenhagen
+    tags:
+      - high
+    status: verified
+    summary: The company's shares are listed on Nasdaq Copenhagen. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.demant.com/about/our-business
+        title: Our business
+        publisher: Demant A/S
+        accessed: 2026-12-31
+        kind: company
+        quote: Demant A/S is listed on Nasdaq Copenhagen.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The company states a purpose of creating life-changing hearing health and an ambition to
+      become the world's leading hearing healthcare company. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.demant.com/about/our-strategy
+        title: Our strategy
+        publisher: Demant A/S
+        accessed: 2026-12-31
+        kind: company
+        quote: They support our purpose to create life-changing hearing health and our ambition to become
+          the world's leading hearing healthcare company .

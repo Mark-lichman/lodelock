@@ -1,0 +1,65 @@
+id: fours
+name: Fours
+country: US
+website: https://www.fours.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names Y Combinator, Intel Capital, Craft Ventures and Threshold Ventures as
+      backers. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fours.com/about/
+        title: About Fours, formerly Suger | Cloud GTM Automation Company
+        publisher: Fours
+        accessed: 2026-12-31
+        kind: company
+        quote: Fours is backed by Y Combinator, Intel Capital, Craft Ventures, and Threshold Ventures, with
+          approximately $20 million raised.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.fours.com/about/
+        title: About Fours, formerly Suger | Cloud GTM Automation Company
+        publisher: Fours
+        accessed: 2026-12-31
+        kind: company
+        quote: Fours was co-founded by Jon Yoo (CEO) and Chengjun Yuan (CTO), both experienced cloud and
+          enterprise software leaders.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company says it raised money from venture firms. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.fours.com/about/
+        title: About Fours, formerly Suger | Cloud GTM Automation Company
+        publisher: Fours
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised ~$20 million from top venture firms who believe in our vision.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission of changing how software companies use cloud marketplaces.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fours.com/about/
+        title: About Fours, formerly Suger | Cloud GTM Automation Company
+        publisher: Fours
+        accessed: 2026-12-31
+        kind: company
+        quote: We're on a mission to change the way software companies navigate cloud marketplaces — from
+          listing to revenue, on autopilot.

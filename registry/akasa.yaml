@@ -1,0 +1,55 @@
+id: akasa
+name: Akasa
+country: XX
+website: https://akasa.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page says administrative inefficiencies raise healthcare spending and that the
+      company exists to fix that. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://akasa.com/about-us/
+        title: Say hello to AKASA
+        publisher: Akasa
+        accessed: 2026-12-31
+        kind: company
+        quote: Administrative inefficiencies bloat healthcare spending and drive staff burnout. This is one
+          reason medical bills are the number one cause of bankruptcy in the United States. AKASA is
+          here to fix that.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The site says the product autonomously codes inpatient encounters and also provides AI
+      assistants for revenue cycle teams. No page words describe replacing staff. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://akasa.com/
+        title: Autonomous Inpatient Coding | AKASA
+        publisher: Akasa
+        accessed: 2026-12-31
+        kind: company
+        quote: AKASA reads and reasons across the complete patient record, applies your health system's
+          coding standards, and autonomously codes the encounter with the evidence behind every
+          code.
+      - url: https://akasa.com/
+        title: Autonomous Inpatient Coding | AKASA
+        publisher: Akasa
+        accessed: 2026-12-31
+        kind: company
+        quote: Matched or exceeded expert coder accuracy
+      - url: https://akasa.com/about-us/
+        title: Say hello to AKASA
+        publisher: Akasa
+        accessed: 2026-12-31
+        kind: company
+        quote: Provide AI assistants to empower revenue cycle teams to work better and faster

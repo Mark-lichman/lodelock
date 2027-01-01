@@ -1,0 +1,29 @@
+id: banks-power
+name: Banks Power
+country: US
+website: https://bankspower.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder leads as president
+    tags:
+      - leads
+    status: verified
+    summary: The history page says the founder is the company's president and remains hands-on. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://bankspower.com/pages/about-banks-power-history
+        title: About Banks Power - Banks Power
+        publisher: Banks Power
+        accessed: 2027-01-01
+        kind: company
+        quote: More than sixty years of engineering milestones for Banks Power president and founder Gale
+          Banks began at age 14 with an engine teardown of his mother’s ’31 Ford Model A that
+          resulted in an increase of 65 horsepower.
+      - url: https://bankspower.com/pages/about-banks-power-history
+        title: About Banks Power - Banks Power
+        publisher: Banks Power
+        accessed: 2027-01-01
+        kind: company
+        quote: He remains the hands-on president to the manufacturing and engineering complex that today
+          occupies 12 acres in the San Gabriel Valley town of Azusa.

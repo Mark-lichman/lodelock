@@ -1,0 +1,106 @@
+id: qventus
+name: Qventus
+country: XX
+website: https://qventus.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company story page says it secured a $105M investment led by KKR, with other investors
+      taking part. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.qventus.com/company/story-team/
+        title: Our Story & Team | Qventus
+        publisher: Qventus
+        accessed: 2026-12-31
+        kind: company
+        quote: Building on the success of our AI-first care operations automation platform, Qventus secured
+          a $105M investment led by KKR with additional participation from investment firms,
+          strategic investors, and health systems.
+  market_pressure:
+    value: backed by investors
+    tags:
+      - medium
+    status: verified
+    summary: The company story page says it has raised investment from investment firms and others.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.qventus.com/company/story-team/
+        title: Our Story & Team | Qventus
+        publisher: Qventus
+        accessed: 2026-12-31
+        kind: company
+        quote: Building on the success of our AI-first care operations automation platform, Qventus secured
+          a $105M investment led by KKR with additional participation from investment firms,
+          strategic investors, and health systems.
+  founder_control:
+    value: a co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: A company press release identifies a co-founder as CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.qventus.com/company/newsroom/qventus-drives-next-wave-of-healthcare-ai-innovation-with-debut-of-ai-solution-factory-and-releases-new-roi-outcomes-from-health-systems/
+        title: Qventus Drives Next Wave of Healthcare AI Innovation with Debut of “AI Solution Factory” and
+          Releases New ROI Outcomes from Health Systems
+        publisher: Qventus
+        accessed: 2026-12-31
+        kind: company
+        quote: The AI Solution Factory is a major milestone for Qventus, allowing us to rapidly build a new
+          generation of solutions to solve critical problems,” said Mudit Garg, CEO and co-founder
+          of Qventus .
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The company says it was founded on the belief that world-class healthcare requires
+      world-class operations, and describes commitments to fair hiring and professional development.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.qventus.com/company/working-qventus/
+        title: Working at Qventus | Qventus
+        publisher: Qventus
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our business was founded on a simple but powerful belief: that world-class healthcare
+          requires world-class operations."
+      - url: https://www.qventus.com/company/working-qventus/
+        title: Working at Qventus | Qventus
+        publisher: Qventus
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re committed to fair hiring processes that mitigate unconscious bias, and strive to ensure
+          that people from underrepresented groups play meaningful roles on both sides of the
+          interview table.
+      - url: https://www.qventus.com/company/working-qventus/
+        title: Working at Qventus | Qventus
+        publisher: Qventus
+        accessed: 2026-12-31
+        kind: company
+        quote: Annual stipend supporting job-related skill building and professional development
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its AI gives hospital staff AI teammates that reduce burnout and take
+      action on problems. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.qventus.com/
+        title: Your AI teammates to automate hospital operations | Qventus
+        publisher: Qventus
+        accessed: 2026-12-31
+        kind: company
+        quote: Our game-changing AI optimizes end-to-end workflows, giving your staff AI teammates that
+          reduce burnout, identify upstream issues, surface interventions, and take action to solve
+          problems for busy staff.

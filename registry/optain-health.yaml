@@ -1,0 +1,38 @@
+id: optain-health
+name: Optain Health
+country: XX
+website: https://www.optainhealth.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: verified
+    summary: The about page says the company envisions a future where everyone can access early
+      detection of chronic disease. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.optainhealth.com/about/
+        title: "About Optain Health: AI-Enabled Retinal Imaging | Optain Health"
+        publisher: Optain Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Optain envisions a future where everyone can access early detection of chronic disease.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The home page describes its AI software and camera as a tool that lets clinicians capture
+      and analyse retinal images for signs of disease. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.optainhealth.com/
+        title: AI Retinal Imaging for Early Disease Detection | Optain Health
+        publisher: Optain Health
+        accessed: 2026-12-31
+        kind: company
+        quote: This combination allows clinicians to quickly capture and analyse high-quality retinal images
+          for early signs of eye diseases and, depending on the software option, cardiovascular
+          disease risk screening.

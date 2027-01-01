@@ -1,0 +1,38 @@
+id: revenuebase-inc
+name: RevenueBase Inc
+country: US
+website: https://revenuebase.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page identifies its founder as CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://revenuebase.ai/company
+        title: Company | RevenueBase
+        publisher: RevenueBase Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: Founder & CEO Former Head of Product and Marketing at NetProspex, later acquired by Dun &
+          Bradstreet. RevenueBase builds on that experience to create the next generation of B2B
+          data infrastructure.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to build the data layer for business-to-business go-to-market.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://revenuebase.ai/company
+        title: Company | RevenueBase
+        publisher: RevenueBase Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: "RevenueBase's mission is to build the foundational data layer for B2B go-to-market:
+          verified, always-current, and designed for the way modern GTM programs, AI agents, and
+          data-driven products actually work."

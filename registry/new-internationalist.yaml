@@ -1,0 +1,37 @@
+id: new-internationalist
+name: New Internationalist
+country: GB
+website: https://newint.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: co-op owned by staff and readers
+    tags:
+      - cooperative
+      - employees
+    status: verified
+    summary: The about page says the company is a co-operative co-owned by its staff team and over 4,600
+      reader-owners. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://newint.org/about
+        title: About New Internationalist | New Internationalist
+        publisher: New Internationalist
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a totally independent co-operative and proud to be co-owned by our staff team and over
+          4,600 reader-owners.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The about page says the company is a co-operative co-owned by staff and readers. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://newint.org/about
+        title: About New Internationalist | New Internationalist
+        publisher: New Internationalist
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a totally independent co-operative and proud to be co-owned by our staff team and over
+          4,600 reader-owners.

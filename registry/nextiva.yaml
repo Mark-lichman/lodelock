@@ -1,0 +1,21 @@
+id: nextiva
+name: Nextiva
+country: US
+website: https://nextiva.com
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: The company describes itself as AI-first and expects teams to use AI tools in daily work.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.nextiva.com/company/careers
+        title: Nextiva Careers & Job Openings - The Leader In Unified CXM
+        publisher: Nextiva
+        accessed: 2027-01-01
+        kind: company
+        quote: As an AI-first company, we expect teams to be comfortable using AI-enabled tools in their
+          day-to-day work.

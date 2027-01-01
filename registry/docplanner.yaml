@@ -1,0 +1,31 @@
+id: docplanner
+name: Docplanner
+country: NL
+website: https://www.docplanner.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - bold_goal
+    status: verified
+    summary: The home page states the mission of helping people live longer, healthier lives and a goal
+      of supporting 1 billion patient visits a year within the next decade. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.docplanner.com/
+        title: Docplanner Group
+        publisher: Docplanner
+        accessed: 2026-12-31
+        kind: company
+        quote: Docplanner is creating a healthcare ecosystem that seamlessly connects patients with doctors
+          while integrating smart tools to provide quicker, more precise diagnoses and treatments,
+          with the goal of supporting 1 billion patient visits annually within the next decade.
+      - url: https://www.docplanner.com/
+        title: Docplanner Group
+        publisher: Docplanner
+        accessed: 2026-12-31
+        kind: company
+        quote: Helping people live longer, healthier lives

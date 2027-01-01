@@ -1,0 +1,40 @@
+id: siftwell-analytics
+name: Siftwell Analytics
+country: US
+website: https://siftwell.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: A company article names a co-founder as CEO. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://siftwell.ai/acap-showcase-recap-mountain-health-co-op-delivers-unprecedented-growth-with-precision-ai-member-insights/
+        title: "ACAP Showcase Recap: Mountain Health Co-Op Delivers Unprecedented Growth with Precision AI
+          Member Insights - Siftwell"
+        publisher: Siftwell Analytics
+        accessed: 2026-12-31
+        kind: company
+        quote: As Trey Sutten, CEO & Co-founder of Siftwell, emphasized during the presentation, this
+          precise targeting methodology isn’t limited to the Idaho marketplace member enrollment
+          growth example.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says the platform delivers AI insights that enhance and never replace human
+      judgment. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://siftwell.ai/
+        title: Home - Siftwell
+        publisher: Siftwell Analytics
+        accessed: 2026-12-31
+        kind: company
+        quote: our platform combines real-world health plan leadership experience with clinical expertise to
+          deliver AI-powered actionable insights that enhance—never replace—human judgment

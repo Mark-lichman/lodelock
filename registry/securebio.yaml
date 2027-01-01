@@ -1,0 +1,21 @@
+id: securebio
+name: SecureBio
+country: US
+website: https://securebio.org
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The site says SecureBio, Inc is a federally registered 501(c)(3) non-profit organization.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://securebio.org/
+        title: Securing the future against catastrophic pandemics – SecureBio
+        publisher: SecureBio
+        accessed: 2026-12-31
+        kind: company
+        quote: SecureBio, Inc is a federally registered 501(c)(3) non-profit organization in the United
+          States (EIN 88-3068255).

@@ -1,0 +1,57 @@
+id: spark-advisors
+name: Spark Advisors
+country: US
+website: https://www.sparkadvisors.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The careers page says the company has raised a Series B from investors. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.sparkadvisors.com/careers
+        title: Careers
+        publisher: Spark Advisors
+        accessed: 2026-12-31
+        kind: company
+        quote: We’ve raised a Series B from leading investors who share our ambition, and are growing fast.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The careers page says the company raised a Series B from investors. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.sparkadvisors.com/careers
+        title: Careers
+        publisher: Spark Advisors
+        accessed: 2026-12-31
+        kind: company
+        quote: We’ve raised a Series B from leading investors who share our ambition, and are growing fast.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The careers page states the company's mission of helping independent Medicare brokers, and
+      says everyone on the team gets an equity allocation. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.sparkadvisors.com/careers
+        title: Careers
+        publisher: Spark Advisors
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help independent Medicare brokers build the insurance business of their
+          dreams.
+      - url: https://www.sparkadvisors.com/careers
+        title: Careers
+        publisher: Spark Advisors
+        accessed: 2026-12-31
+        kind: company
+        quote: Everyone in our team gets a meaningful equity allocation.

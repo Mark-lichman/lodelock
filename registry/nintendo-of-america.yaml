@@ -1,0 +1,34 @@
+id: nintendo-of-america
+name: Nintendo of America
+country: US
+website: https://nintendo.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to put smiles on the faces of everyone it touches. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nintendo.com/us/about/
+        title: "About Nintendo: Creating smiles for generations"
+        publisher: Nintendo of America
+        accessed: 2026-12-31
+        kind: company
+        quote: Nintendo's mission is to put smiles on the faces of everyone we touch.
+  ownership:
+    value: subsidiary of Nintendo Co., Ltd.
+    tags:
+      - parent
+    status: verified
+    summary: The about page says the company is a wholly owned subsidiary of Nintendo Co., Ltd. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nintendo.com/us/about/
+        title: "About Nintendo: Creating smiles for generations"
+        publisher: Nintendo of America
+        accessed: 2026-12-31
+        kind: company
+        quote: is a wholly owned subsidiary of Nintendo Co., Ltd.

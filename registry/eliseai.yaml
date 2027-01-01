@@ -1,0 +1,23 @@
+id: eliseai
+name: EliseAI
+country: US
+website: https://eliseai.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its AI solutions free a customer's team for high-impact tasks. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://eliseai.com/
+        title: EliseAI - Industry Leading AI for Housing and Healthcare
+        publisher: EliseAI
+        accessed: 2026-12-31
+        kind: company
+        quote: AI-driven solutions free your team for high-impact tasks, boosting productivity and reducing
+          overhead.

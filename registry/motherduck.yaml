@@ -1,0 +1,35 @@
+id: motherduck
+name: MotherDuck
+country: US
+website: https://motherduck.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The company's origin story names the investor who led its seed round. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://motherduck.com/about-us/
+        title: About MotherDuck | Built in Partnership with the DuckDB team
+        publisher: MotherDuck
+        accessed: 2026-12-31
+        kind: company
+        quote: The first was to Tomasz Tunguz, who would lead the seed investment in MotherDuck.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company says it took a seed investment. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://motherduck.com/about-us/
+        title: About MotherDuck | Built in Partnership with the DuckDB team
+        publisher: MotherDuck
+        accessed: 2026-12-31
+        kind: company
+        quote: The first was to Tomasz Tunguz, who would lead the seed investment in MotherDuck.

@@ -1,0 +1,23 @@
+id: mytos
+name: Mytos
+country: GB
+website: https://mytos.bio
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says manual production keeps tissue replacement therapies out of reach for most
+      patients, so it set out to fix that with automated production. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.mytos.bio/about
+        title: About | Mytos
+        publisher: Mytos
+        accessed: 2027-01-01
+        kind: company
+        quote: Tissue replacement therapies are showing they can cure Parkinson's, blindness, even spinal
+          cord injury - and yet most patients would never be able to afford or get access to them,
+          because they're produced manually. So we decided to fix that with automated production.

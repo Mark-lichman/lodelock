@@ -1,0 +1,20 @@
+id: caruso
+name: Caruso
+country: US
+website: https://caruso.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded on a belief in serving its communities through connection.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://caruso.com/about/overview/
+        title: Overview - Caruso
+        publisher: Caruso
+        accessed: 2027-01-01
+        kind: company
+        quote: We were founded on the belief of serving our communities through the power of connection.

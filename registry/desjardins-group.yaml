@@ -1,0 +1,38 @@
+id: desjardins-group
+name: Desjardins Group
+country: XX
+website: https://www.desjardins.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  capital_allocation:
+    value: surplus paid to members and community
+    tags:
+      - returns
+    status: verified
+    summary: The dividend page says the rebate comes from surpluses and is given each year to members
+      and the community. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.desjardins.com/fr/a-propos/choisir-desjardins/ristourne.html
+        title: Ristourne - Desjardins
+        publisher: Desjardins Group
+        accessed: 2026-12-31
+        kind: company
+        quote: La ristourne est une somme d’argent qui provient de nos excédents et que nous redonnons
+          chaque année à nos membres et à la communauté 1 .
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission of supporting members and clients in their financial
+      autonomy while contributing to community development. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.desjardins.com/fr/a-propos.html
+        title: À propos - Desjardins
+        publisher: Desjardins Group
+        accessed: 2026-12-31
+        kind: company
+        quote: En tant que groupe financier coopératif contribuant au développement des communautés, nous
+          accompagnons nos membres et clients dans leur autonomie financière.

@@ -1,0 +1,70 @@
+id: lower-east-side-people-s-federal-credit-union
+name: Lower East Side People's Federal Credit Union
+country: US
+website: https://www.lespeoples.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the credit union is owned by its members. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lespeoples.org/about-us
+        title: About Us — Lower East Side People's FCU
+        publisher: Lower East Side People's Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We are owned by our members and dedicated to providing high-quality financial services and
+          community development investments in low-income, immigrant, and other underserved
+          communities.
+  legal_purpose:
+    value: non-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The about page calls the credit union a non-profit financial cooperative. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lespeoples.org/about-us
+        title: About Us — Lower East Side People's FCU
+        publisher: Lower East Side People's Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Lower East Side People’s Federal Credit Union is a non-profit financial cooperative that was
+          organized in 1986 that promotes economic justice and opportunity in NYC neighborhoods.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The about page says the credit union is owned by its members. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lespeoples.org/about-us
+        title: About Us — Lower East Side People's FCU
+        publisher: Lower East Side People's Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We are owned by our members and dedicated to providing high-quality financial services and
+          community development investments in low-income, immigrant, and other underserved
+          communities.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page states a purpose of economic justice and building a just economy. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lespeoples.org/about-us
+        title: About Us — Lower East Side People's FCU
+        publisher: Lower East Side People's Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We are part of a broader cooperative movement committed to building a just economy and a
+          world in which individuals share ownership and control over finance, their workplaces,
+          housing, and land.

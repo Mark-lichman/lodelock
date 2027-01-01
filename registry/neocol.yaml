@@ -1,0 +1,22 @@
+id: neocol
+name: Neocol
+country: US
+website: https://neocol.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: The careers page says the company runs an AI-first delivery platform that takes repetitive
+      work while its teams focus on judgment, and that it uses AI not to replace the craft. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://neocol.com/careers
+        title: Careers | Neocol
+        publisher: Neocol
+        accessed: 2026-12-31
+        kind: company
+        quote: We use AI to sharpen the craft, not to replace it. Neocol Amplify, our AI-first delivery
+          platform, takes the repetitive work.

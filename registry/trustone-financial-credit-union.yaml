@@ -1,0 +1,79 @@
+id: trustone-financial-credit-union
+name: TruStone Financial Credit Union
+country: US
+website: https://www.trustonefinancial.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned credit union
+    tags:
+      - cooperative
+    status: verified
+    summary: The company says it is a member-owned financial cooperative and that members become owners.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://trustonefinancial.org/about-us
+        title: About TruStone Financial Credit Union - TruStone Financial CU
+        publisher: TruStone Financial Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As your member-owned, not-for-profit financial cooperative, the TruStone leadership team is
+          committed to fulfill our mission to engage, educate, and inspire our members to achieve
+          lifelong financial well-being.
+      - url: https://trustonefinancial.org/about-us/why-choose-us
+        title: Why Choose TruStone Financial Credit Union - TruStone Financial CU
+        publisher: TruStone Financial Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Imagine, by becoming a member at TruStone you also become an OWNER of TruStone.
+  legal_purpose:
+    value: not-for-profit financial cooperative
+    tags:
+      - nonprofit
+    status: verified
+    summary: The company says it is a not-for-profit financial cooperative. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://trustonefinancial.org/about-us
+        title: About TruStone Financial Credit Union - TruStone Financial CU
+        publisher: TruStone Financial Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As your member-owned, not-for-profit financial cooperative, the TruStone leadership team is
+          committed to fulfill our mission to engage, educate, and inspire our members to achieve
+          lifelong financial well-being.
+  market_pressure:
+    value: "low: owned by its members"
+    tags:
+      - low
+    status: verified
+    summary: The company says it is member-owned and that its elected board represents members, not
+      shareholders. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://trustonefinancial.org/about-us/why-choose-us
+        title: Why Choose TruStone Financial Credit Union - TruStone Financial CU
+        publisher: TruStone Financial Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Our Board of Directors is elected by you, TruStone’s members. They work diligently to
+          represent the interests of our members, not shareholders.
+      - url: https://trustonefinancial.org/about-us/why-choose-us
+        title: Why Choose TruStone Financial Credit Union - TruStone Financial CU
+        publisher: TruStone Financial Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Imagine, by becoming a member at TruStone you also become an OWNER of TruStone.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that its mission is to help members achieve lifelong financial
+      well-being. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://trustonefinancial.org/about-us/careers
+        title: Careers - TruStone Financial CU
+        publisher: TruStone Financial Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We engage, educate and inspire our members to achieve lifelong financial well-being.

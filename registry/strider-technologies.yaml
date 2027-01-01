@@ -1,0 +1,35 @@
+id: strider-technologies
+name: Strider Technologies
+country: US
+website: https://www.striderintel.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page says a co-founder is CEO and leads the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://striderintel.com/company/
+        title: About Us - Strider Technologies
+        publisher: Strider Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Greg Levesque is the CEO and co-founder of Strider Technologies. Greg leads the company,
+          charting and executing the company’s strategic vision.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states it exists to help organizations navigate geopolitical and nation-state
+      risk. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://striderintel.com/company/strider-impact/
+        title: Strider Impact - Strider Technologies
+        publisher: Strider Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Strider exists to help organizations navigate geopolitical and nation-state risk.

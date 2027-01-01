@@ -1,0 +1,52 @@
+id: canvas-medical
+name: Canvas Medical
+country: US
+website: https://www.canvasmedical.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder no longer CEO
+    tags:
+      - none
+    status: verified
+    summary: The about page history says a second chief executive succeeded the founder in 2024. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.canvasmedical.com/about
+        title: The EMR company accelerating everyday medicine | Canvas Medical
+        publisher: Canvas Medical
+        accessed: 2026-12-31
+        kind: company
+        quote: Adam becomes the company's second chief executive, succeeding Andrew.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the founder started the company to build a customizable and extensible
+      EMR after seeing a clinician struggle with bad medical software. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.canvasmedical.com/about
+        title: The EMR company accelerating everyday medicine | Canvas Medical
+        publisher: Canvas Medical
+        accessed: 2026-12-31
+        kind: company
+        quote: After watching his wife Annalies, a family nurse practitioner, grapple with bad medical
+          software, Andrew Hines founded Canvas to build a customizable and extensible EMR.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The about page describes the company's first AI product as a clinical co-pilot. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.canvasmedical.com/about
+        title: The EMR company accelerating everyday medicine | Canvas Medical
+        publisher: Canvas Medical
+        accessed: 2026-12-31
+        kind: company
+        quote: Canvas releases its first AI product, a clinical co-pilot with comprehensive context

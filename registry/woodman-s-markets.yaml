@@ -1,0 +1,36 @@
+id: woodman-s-markets
+name: Woodman's Markets
+country: US
+website: https://www.woodmans-food.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The careers page says Woodman’s is an employee-owned business. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.woodmans-food.com/careers/
+        title: Woodman&#8217;s Careers | Woodman&#039;s Markets
+        publisher: Woodman's Markets
+        accessed: 2026-12-31
+        kind: company
+        quote: Being an employee-owned business, Woodman’s is quite different from large corporate grocery
+          or big box stores.
+  market_pressure:
+    value: low, employee-owned
+    tags:
+      - low
+    status: verified
+    summary: The page says the business is employee-owned, so no outside investors are named as owners.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.woodmans-food.com/careers/
+        title: Woodman&#8217;s Careers | Woodman&#039;s Markets
+        publisher: Woodman's Markets
+        accessed: 2026-12-31
+        kind: company
+        quote: Being an employee-owned business, Woodman’s is quite different from large corporate grocery
+          or big box stores.

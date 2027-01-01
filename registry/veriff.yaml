@@ -1,0 +1,22 @@
+id: veriff
+name: Veriff
+country: EE
+website: https://veriff.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company says its mission is to make the internet safer for everyone. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.veriff.com/company
+        title: "AI Identity Verification: Infrastructure of Trust | Veriff.com"
+        publisher: Veriff
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to make the internet safer for everyone by enabling businesses to verify
+          users, foster transparency, and build authentic connections.

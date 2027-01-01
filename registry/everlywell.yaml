@@ -1,0 +1,26 @@
+id: everlywell
+name: Everlywell
+country: US
+website: https://www.everlywell.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states what the company is working to change in healthcare. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.everlywell.com/careers/
+        title: Everlywell | Careers
+        publisher: Everlywell
+        accessed: 2026-12-31
+        kind: company
+        quote: At Everlywell, we’re redefining how and where healthcare happens with access and precision.
+      - url: https://www.everlywell.com/careers/
+        title: Everlywell | Careers
+        publisher: Everlywell
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe our people are our greatest strength.

@@ -1,0 +1,21 @@
+id: redapt
+name: Redapt
+country: US
+website: https://www.redapt.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The leadership page says a co-founder is the CEO. Checked against the company's page, read
+      in full on 2027-01-01.
+    sources:
+      - url: https://www.redapt.com/about/leadership
+        title: Redapt Leadership
+        publisher: Redapt
+        accessed: 2027-01-01
+        kind: company
+        quote: As CEO and co-founder of Redapt, Rick is a key contributor to our vision, business strategy,
+          product development, marketing approach, and global operations.

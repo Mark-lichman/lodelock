@@ -1,0 +1,31 @@
+id: ulma-construction
+name: ULMA Construction
+country: ES
+website: https://www.ulmaconstruction.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The sustainability page says the company was founded to create a lasting project, and
+      states a commitment to developing internal talent. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.ulmaconstruction.com/en/ulma/sustainability
+        title: Sustainability | ULMA Construction
+        publisher: ULMA Construction
+        accessed: 2026-12-31
+        kind: company
+        quote: As a cooperative parent company, ULMA Construcción was founded and developed with the aim of
+          creating a project that would last over time, building a sustainable legacy that generates
+          value for our stakeholders.
+      - url: https://www.ulmaconstruction.com/en/ulma/sustainability
+        title: Sustainability | ULMA Construction
+        publisher: ULMA Construction
+        accessed: 2026-12-31
+        kind: company
+        quote: This is reflected in an annual training plan adapted to the needs of each person and a
+          commitment to developing internal talent.

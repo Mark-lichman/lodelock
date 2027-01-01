@@ -1,0 +1,21 @@
+id: juicebox
+name: Juicebox
+country: US
+website: https://juicebox.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was started so people can do their life's work and to help others find
+      that opportunity. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://juicebox.ai/careers
+        title: Build the Future of Hiring at Juicebox
+        publisher: Juicebox
+        accessed: 2026-12-31
+        kind: company
+        quote: We started Juicebox to build a company where people can do their life’s work, while creating
+          technology that helps others find the opportunity to do the same.

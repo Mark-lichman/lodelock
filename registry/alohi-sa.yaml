@@ -1,0 +1,52 @@
+id: alohi-sa
+name: Alohi SA
+country: CH
+website: https://www.alohi.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: A company blog post identifies the founder as CEO. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.alohi.com/blog/alohi-turns-10
+        title: "Alohi Turns 10: From Fax.Plus to Work That Flows Itself - Alohi Blog"
+        publisher: Alohi SA
+        accessed: 2026-12-31
+        kind: company
+        quote: “For the people who relied on it, fax was never old news,” says Ali Ghasemzadeh, Alohi’s
+          founder and CEO.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: extracted
+    summary: The company says it has never raised venture capital and that customers have funded its
+      growth since 2019. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.alohi.com/blog/alohi-turns-10
+        title: "Alohi Turns 10: From Fax.Plus to Work That Flows Itself - Alohi Blog"
+        publisher: Alohi SA
+        accessed: 2026-12-31
+        kind: company
+        quote: Alohi has never raised venture capital, and since 2019, our growth has been funded by our
+          customers.
+  founder_mission:
+    value: customer funded
+    tags:
+      - customer_funded
+    status: verified
+    summary: The company says it has never raised venture capital and that customers have funded its
+      growth since 2019. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.alohi.com/blog/alohi-turns-10
+        title: "Alohi Turns 10: From Fax.Plus to Work That Flows Itself - Alohi Blog"
+        publisher: Alohi SA
+        accessed: 2026-12-31
+        kind: company
+        quote: Alohi has never raised venture capital, and since 2019, our growth has been funded by our
+          customers. That independence allows us to build around their needs and plan beyond the
+          next quarter.

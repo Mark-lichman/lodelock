@@ -1,0 +1,53 @@
+id: scarlet
+name: Scarlet
+country: XX
+website: https://www.scarlet.cc
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed (Series B)
+    tags:
+      - venture
+    status: extracted
+    summary: The blog lists a post announcing a $50m Series B round. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.scarlet.cc/blog
+        title: "Blog: AI &amp; SaMD Regulatory Insights | Scarlet"
+        publisher: Scarlet
+        accessed: 2026-12-31
+        kind: company
+        quote: "Scarlet’s $50m Series B: Building a global AI certification body"
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The blog lists a post announcing a $50m Series B round. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.scarlet.cc/blog
+        title: "Blog: AI &amp; SaMD Regulatory Insights | Scarlet"
+        publisher: Scarlet
+        accessed: 2026-12-31
+        kind: company
+        quote: "Scarlet’s $50m Series B: Building a global AI certification body"
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The mission page says the company aims to bring next-generation medical devices into use
+      today by removing regulatory delays. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.scarlet.cc/mission
+        title: Our Mission &amp; Advisors | Scarlet
+        publisher: Scarlet
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to pull those devices from the future into today for our customers. We remove
+          unnecessary delays from every regulatory approval we do so people can access devices right
+          now that would otherwise not be available.

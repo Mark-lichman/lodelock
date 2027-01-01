@@ -1,0 +1,63 @@
+id: monadnock-food-co-op
+name: Monadnock Food Co-op
+country: US
+website: https://monadnockfood.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: community-owned cooperative with member-owners
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says the store is cooperatively owned by people in the community and that
+      member-owners own a share. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://monadnockfood.coop/our-co-op/
+        title: Learn More about Monadnock Food Co-op
+        publisher: Monadnock Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: It is cooperatively owned and operated by people in the community.
+      - url: https://monadnockfood.coop/our-co-op/become-a-member-owner/
+        title: Community Membership - Grocery Stores In Keene New Hampshire
+        publisher: Monadnock Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: Becoming a Member-Owner at Monadnock Food Co-op, means you own a share of our community owned
+          grocery store!
+  market_pressure:
+    value: low, owned by community member-owners
+    tags:
+      - low
+    status: verified
+    summary: The site says the store is cooperatively owned by people in the community. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://monadnockfood.coop/our-co-op/
+        title: Learn More about Monadnock Food Co-op
+        publisher: Monadnock Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: It is cooperatively owned and operated by people in the community.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - long_term_intent
+    status: verified
+    summary: The site says the co-op opened to provide local food for the community and that it will
+      always be locally owned. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://monadnockfood.coop/our-co-op/
+        title: Learn More about Monadnock Food Co-op
+        publisher: Monadnock Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: Monadnock Food Co-op opened its doors in 2013 to provide Good. Local. Food. for the
+          community.
+      - url: https://monadnockfood.coop/our-co-op/become-a-member-owner/
+        title: Community Membership - Grocery Stores In Keene New Hampshire
+        publisher: Monadnock Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: Join your friends and neighbors and invest in a business that will always be locally owned.

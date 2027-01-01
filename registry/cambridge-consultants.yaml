@@ -1,0 +1,35 @@
+id: cambridge-consultants
+name: Cambridge Consultants
+country: GB
+website: https://cambridgeconsultants.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: part of Capgemini
+    tags:
+      - parent
+    status: verified
+    summary: The about page says the company is now part of Capgemini. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cambridgeconsultants.com/about-us/
+        title: About us | Leading deep tech innovation | Cambridge Consultants
+        publisher: Cambridge Consultants
+        accessed: 2026-12-31
+        kind: company
+        quote: We are now part of Capgemini – one of the world’s largest technology consultancy firms.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded to put the expertise of Cambridge University at
+      the disposal of industry. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cambridgeconsultants.com/about-us/
+        title: About us | Leading deep tech innovation | Cambridge Consultants
+        publisher: Cambridge Consultants
+        accessed: 2026-12-31
+        kind: company
+        quote: CC was founded in 1960 by three graduates to put the brains of Cambridge University at the
+          disposal of industry.

@@ -1,0 +1,40 @@
+id: koley-jessen-p-c-l-l-o
+name: Koley Jessen P.C., L.L.O
+country: US
+website: https://koleyjessen.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    inside:
+      tags:
+        - retrains_staff
+    status: extracted
+    summary: The firm says it views AI as a tool that enhances its people's work and will give its team
+      knowledge and resources to use it. Found by Claude on the company's own pages. Not yet read by
+      a maintainer.
+    sources:
+      - url: https://www.koleyjessen.com/about/our-use-of-artificial-intelligence
+        title: Our Use of Artificial Intelligence | Koley Jessen
+        publisher: Koley Jessen P.C., L.L.O
+        accessed: 2026-12-31
+        kind: company
+        quote: We will continue empowering our team with the knowledge and resources needed to make
+          thoughtful use of AI — always aligned with our culture of continuous improvement and the
+          practical, client-focused approach that defines our work.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The firm says it was founded with a vision of being a great place to work that excels in
+      client service. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.koleyjessen.com/about/about-us
+        title: About Us | Koley Jessen
+        publisher: Koley Jessen P.C., L.L.O
+        accessed: 2026-12-31
+        kind: company
+        quote: "Founded in 1988 by Jim Koley, Paul Jessen, and four additional partners, Koley Jessen set
+          out with a clear vision: to create a firm that is a great place to work and excels in
+          client service."

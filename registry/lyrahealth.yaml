@@ -1,0 +1,21 @@
+id: lyrahealth
+name: Lyrahealth
+country: US
+website: https://www.lyrahealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page states the company's mission is to transform access to mental health care.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lyrahealth.com/about/
+        title: About | Lyra Health
+        publisher: Lyrahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to transform access to life-changing mental health care

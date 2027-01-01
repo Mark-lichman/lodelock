@@ -1,0 +1,23 @@
+id: hyperscience
+name: Hyperscience
+country: US
+website: https://www.hyperscience.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The company states its goal is technology that makes humans an integral part of the
+      long-term solution to data processing needs. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.hyperscience.ai/about-us/ethical-ai/
+        title: Ethical AI - Read about our Ethical AI Core Principles
+        publisher: Hyperscience
+        accessed: 2026-12-31
+        kind: company
+        quote: Our goal is to develop technology grounded in how work flows through an organization, that
+          makes humans an integral part of the long-term solution to growing data processing
+          needs—needs that are currently beyond human capacity.

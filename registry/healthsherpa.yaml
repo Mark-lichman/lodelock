@@ -1,0 +1,51 @@
+id: healthsherpa
+name: Healthsherpa
+country: XX
+website: https://www.healthsherpa.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The about page lists the CEO and says he co-founded the company in 2013 and leads it. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.healthsherpa.com/about
+        title: About Us | HealthSherpa
+        publisher: Healthsherpa
+        accessed: 2026-12-31
+        kind: company
+        quote: George co-founded HealthSherpa in 2013 with the aim to help every American feel the comfort
+          and security of having health coverage. With his leadership, HealthSherpa has built a data
+          ecosystem that empowers a national network of insurance agents, agencies, and carriers to
+          easily and efficiently enroll individuals in ACA, Medicare, Medicaid, and CHIP health
+          plans.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The about page states the company's mission of health coverage for every American and a
+      commitment to a diverse, equitable and inclusive workplace. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.healthsherpa.com/about
+        title: About Us | HealthSherpa
+        publisher: Healthsherpa
+        accessed: 2026-12-31
+        kind: company
+        quote: At HealthSherpa, our mission is to help every American feel the comfort and security of
+          having health coverage.
+      - url: https://www.healthsherpa.com/about
+        title: About Us | HealthSherpa
+        publisher: Healthsherpa
+        accessed: 2026-12-31
+        kind: company
+        quote: We're committed to building and fostering a diverse, equitable, and inclusive work
+          environment where we learn from each other, respect one another, and actively welcome and
+          celebrate different lived experiences and identities.

@@ -1,0 +1,68 @@
+id: tennr
+name: Tennr
+country: US
+website: https://www.tennr.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The about page team list names the CEO as a co-founder. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.tennr.com/about
+        title: About Us | Tennr
+        publisher: Tennr
+        accessed: 2026-12-31
+        kind: company
+        quote: Trey Holterman CEO, Co-Founder
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company says it is focused on reducing patient delays across the U.S. healthcare system
+      and names that change as its aim. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.tennr.com/about
+        title: About Us | Tennr
+        publisher: Tennr
+        accessed: 2026-12-31
+        kind: company
+        quote: Solving the pre-visit patient processing problem will massively reduce patient delays and
+          denials across the U.S. healthcare system.
+      - url: https://www.tennr.com/careers
+        title: Careers | Tennr
+        publisher: Tennr
+        accessed: 2026-12-31
+        kind: company
+        quote: We work hard, encourage strong perspectives, and are maniacally focused on reducing patient
+          delays across the U.S. healthcare system.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - data_entry
+    status: verified
+    summary: The home page describes the product as AI for a provider's administrative team that handles
+      faxes, phone calls and payer and patient communications. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.tennr.com/
+        title: Tennr
+        publisher: Tennr
+        accessed: 2026-12-31
+        kind: company
+        quote: Tennr is AI for your administrative team.
+      - url: https://www.tennr.com/
+        title: Tennr
+        publisher: Tennr
+        accessed: 2026-12-31
+        kind: company
+        quote: "We integrate directly with your systems and handle the work before and between every step of
+          the care journey: faxes, phone calls, payer and patient comms."

@@ -1,0 +1,21 @@
+id: mark43
+name: Mark43
+country: US
+website: https://mark43.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to build public safety software for communities. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://mark43.com/company/careers/
+        title: Mark43 | A public safety tech company made for your mission.
+        publisher: Mark43
+        accessed: 2027-01-01
+        kind: company
+        quote: We’re an award-winning company  on a mission to build the public safety software communities
+          deserve.

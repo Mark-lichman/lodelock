@@ -1,0 +1,22 @@
+id: viaduct
+name: Viaduct
+country: US
+website: https://viaduct.ai
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: subsidiary of Sumitomo Rubber Industries
+    tags:
+      - parent
+    status: verified
+    summary: The home page says the company is a subsidiary of Sumitomo Rubber Industries. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.viaduct.ai/
+        title: "Viaduct: AI Platform for Manufacturers and Fleets"
+        publisher: Viaduct
+        accessed: 2027-01-01
+        kind: company
+        quote: Viaduct, a subsidiary of Sumitomo Rubber Industries (SRI), combines more than 100 years of
+          manufacturing excellence with the latest AI innovations to transform how companies make,
+          operate, and maintain all types of equipment.

@@ -1,0 +1,82 @@
+id: dwelly
+name: Dwelly
+country: GB
+website: https://www.dwelly.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: A company news item says a Series B round was backed by named investment firms. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.dwelly.com/blog/handled-by-ai
+        title: Offer to signed agreement in 11 days, 55% handled by AI | Dwelly
+        publisher: Dwelly
+        accessed: 2027-01-01
+        kind: company
+        quote: New capital will help Dwelly to continue to invest in its AI platform capabilities and expand
+          customer base, with backing from EQT Growth, General Catalyst, and Al company founders,
+          including the CEOs of ElevenLabs, Legora, Synthesia, and a debt facility from Trinity
+          Capital
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: A company news item says a Series B round was backed by named investment firms. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.dwelly.com/blog/handled-by-ai
+        title: Offer to signed agreement in 11 days, 55% handled by AI | Dwelly
+        publisher: Dwelly
+        accessed: 2027-01-01
+        kind: company
+        quote: New capital will help Dwelly to continue to invest in its AI platform capabilities and expand
+          customer base, with backing from EQT Growth, General Catalyst, and Al company founders,
+          including the CEOs of ElevenLabs, Legora, Synthesia, and a debt facility from Trinity
+          Capital
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - other
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: The company says AI does letting work by default and escalates to a person when needed, and
+      that every function in the company uses AI. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://www.dwelly.com/blog/handled-by-ai
+        title: Offer to signed agreement in 11 days, 55% handled by AI | Dwelly
+        publisher: Dwelly
+        accessed: 2027-01-01
+        kind: company
+        quote: TAOS is built around an AI-native approach, which means that AI does the work by default,
+          escalating to a person only when it’s needed.
+      - url: https://www.dwelly.com/careers
+        title: Careers | Make the everyday exceptional at Dwelly
+        publisher: Dwelly
+        accessed: 2027-01-01
+        kind: company
+        quote: Every function at Dwelly uses AI.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says why the company was started. Checked against the company's page, read
+      in full on 2027-01-01.
+    sources:
+      - url: https://www.dwelly.com/about
+        title: About Dwelly | The team behind AI-first UK lettings
+        publisher: Dwelly
+        accessed: 2027-01-01
+        kind: company
+        quote: We started Dwelly because, frankly, we were tired of how painful renting could be — not just
+          for tenants, but for landlords too.

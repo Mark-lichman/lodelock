@@ -1,0 +1,64 @@
+id: american-airlines-federal-credit-union
+name: American Airlines Federal Credit Union
+country: US
+website: https://www.aacreditunion.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned credit union
+    tags:
+      - cooperative
+    status: verified
+    summary: The membership page says the credit union is owned by its members and has no outside
+      stakeholders. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.aacreditunion.org/membership/
+        title: Membership
+        publisher: American Airlines Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We're member owned. We have more than 386,000 member-owners and no outside stakeholders.
+  market_pressure:
+    value: low; no outside stakeholders
+    tags:
+      - low
+    status: verified
+    summary: The credit union states it has member-owners and no outside stakeholders. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.aacreditunion.org/membership/
+        title: Membership
+        publisher: American Airlines Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We're member owned. We have more than 386,000 member-owners and no outside stakeholders.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The membership page says the credit union is not for profit and returns profits to members.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.aacreditunion.org/membership/
+        title: Membership
+        publisher: American Airlines Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We're not for profit. All profits are returned to our members in the form of reduced fees,
+          higher dividend rates and lower loan rates.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The site says airline employees formed the institution to help their colleagues. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.aacreditunion.org/membership/why-the-credit-union/
+        title: Why the Credit Union
+        publisher: American Airlines Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: American Airlines Federal Credit Union started 90 years ago, when a small group of American
+          Airlines employees formed a financial institution dedicated to helping their colleagues.

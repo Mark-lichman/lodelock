@@ -1,0 +1,22 @@
+id: the-co-operators
+name: The Co-operators
+country: XX
+website: https://www.cooperators.ca
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: co-operative
+    tags:
+      - cooperative
+    status: extracted
+    summary: The About page describes the company as a financial services co-operative. Found by Claude
+      on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.cooperators.ca/about-us
+        title: About Us - Co-operators
+        publisher: The Co-operators
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a leading all-Canadian financial services co-operative deeply invested in helping
+          Canadians build and grow their financial strength and security.

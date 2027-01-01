@@ -1,0 +1,67 @@
+id: luminary
+name: Luminary
+country: US
+website: https://www.withluminary.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The company page says its investors include venture capitalists. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.withluminary.com/company
+        title: About | Powering the meaning in money
+        publisher: Luminary
+        accessed: 2026-12-31
+        kind: company
+        quote: Our investors are visionary venture capitalists and leaders in wealth management.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company is backed by venture investors. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://www.withluminary.com/company
+        title: About | Powering the meaning in money
+        publisher: Luminary
+        accessed: 2026-12-31
+        kind: company
+        quote: Our investors are visionary venture capitalists and leaders in wealth management.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The site says its tools help advisors find insights faster and communicate more clearly.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.withluminary.com/
+        title: AI Estate Planning Software | Luminary AI Platform
+        publisher: Luminary
+        accessed: 2026-12-31
+        kind: company
+        quote: Luminary transforms estate and ownership documents into structured data, powering
+          purpose-built tools and deliverables—helping wealth, legal, tax, and trust advisors
+          uncover insights faster, communicate with greater clarity, and deliver more value to
+          clients.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to help customers unlock the meaning in their clients'
+      money. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.withluminary.com/company
+        title: About | Powering the meaning in money
+        publisher: Luminary
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help our customers unlock the meaning in their client’s money.

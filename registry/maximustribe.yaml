@@ -1,0 +1,82 @@
+id: maximustribe
+name: Maximustribe
+country: US
+website: https://maximustribe.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company is venture-backed, and the information page lists a
+      Series A and its investors. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.maximustribe.com/careers
+        title: Build the future of performance medicine.
+        publisher: Maximustribe
+        accessed: 2026-12-31
+        kind: company
+        quote: Maximus is a venture-backed performance medicine company helping people to look, feel, and
+          perform at their best.
+      - url: https://www.maximustribe.com/official-information-about-maximus
+        title: "About Maximus Tribe: Programs, Research & Contact Info"
+        publisher: Maximustribe
+        accessed: 2026-12-31
+        kind: company
+        quote: "Funding: $15 million Series A (August 2022)."
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The careers page says the company is venture-backed. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.maximustribe.com/careers
+        title: Build the future of performance medicine.
+        publisher: Maximustribe
+        accessed: 2026-12-31
+        kind: company
+        quote: Maximus is a venture-backed performance medicine company helping people to look, feel, and
+          perform at their best.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The information page gives one person the title of founder and CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.maximustribe.com/official-information-about-maximus
+        title: "About Maximus Tribe: Programs, Research & Contact Info"
+        publisher: Maximustribe
+        accessed: 2026-12-31
+        kind: company
+        quote: "Founder and CEO: S. Cameron Sepah, PhD — clinical psychologist, professor of psychiatry at
+          the University of California San Francisco (UCSF) School of Medicine, and formerly the
+          Founding Medical Director of Omada Health, where he helped 250,000 people reduce their
+          risk of diabetes and heart disease."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The pages state the reason the company was founded and say it works to avoid staff burnout.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.maximustribe.com/official-information-about-maximus
+        title: "About Maximus Tribe: Programs, Research & Contact Info"
+        publisher: Maximustribe
+        accessed: 2026-12-31
+        kind: company
+        quote: "Maximus was founded in 2020 on a simple but powerful realization: hard work alone is not
+          enough to achieve peak health and performance."
+      - url: https://www.maximustribe.com/careers
+        title: Build the future of performance medicine.
+        publisher: Maximustribe
+        accessed: 2026-12-31
+        kind: company
+        quote: We avoid burn-out by promoting recovery, best-in-class health benefits, flexible time-off,
+          and remote work.

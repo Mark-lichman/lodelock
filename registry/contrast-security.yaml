@@ -1,0 +1,20 @@
+id: contrast-security
+name: Contrast Security
+country: US
+website: https://www.contrastsecurity.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company exists to unite builders and defenders to protect what
+      matters. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.contrastsecurity.com/about-us
+        title: About Us | Get Secure Code Moving | Contrast Security
+        publisher: Contrast Security
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to unite builders and defenders, working as one to protect what matters.

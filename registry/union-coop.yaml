@@ -1,0 +1,24 @@
+id: union-coop
+name: Union Coop
+country: XX
+website: https://www.unioncoop.ae
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states that the company's main object is to transform the community and
+      improve the economic and social well-being of its members and local community. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.unioncoop.ae/
+        title: Online Grocery Shopping & Delivery in Dubai, Abu Dhabi - Union Coop UAE
+        publisher: Union Coop
+        accessed: 2026-12-31
+        kind: company
+        quote: Union Coop’s main object is to transform the community through excellence, with dedication to
+          improving the economic and social well-being of its members and the local community it
+          serves.

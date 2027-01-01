@@ -1,0 +1,38 @@
+id: parallel-wireless
+name: Parallel Wireless
+country: US
+website: https://parallelwireless.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The who-we-are page identifies the founder as CEO. Checked against the company's page, read
+      in full on 2027-01-01.
+    sources:
+      - url: https://www.parallelwireless.com/company/who-we-are/
+        title: Who We are &#8226; Parallel Wireless
+        publisher: Parallel Wireless
+        accessed: 2027-01-01
+        kind: company
+        quote: "The Vision Behind GreenRAN™: Steve Papa, Founder & CEO Steve Papa founded Parallel Wireless
+          with the vision to fundamentally transform the RAN industry."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states a mission to make 5G available everywhere and bridge the digital divide.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.parallelwireless.com/company/who-we-are/
+        title: Who We are &#8226; Parallel Wireless
+        publisher: Parallel Wireless
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to make 5G available everywhere- bridging the digital divide through
+          intelligent, secure, and sustainable network solutions that evolve seamlessly from 2G
+          through to 5G.

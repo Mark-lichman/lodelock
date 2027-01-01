@@ -1,0 +1,21 @@
+id: datacor
+name: Datacor
+country: US
+website: https://www.datacor.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states it set out in 1981 to help process manufacturers work smarter with
+      software. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.datacor.com/company/about
+        title: About Us | Datacor
+        publisher: Datacor
+        accessed: 2026-12-31
+        kind: company
+        quote: "Back in 1981, we set out with a simple but ambitious goal: to help process manufacturers
+          work smarter using the power of software."

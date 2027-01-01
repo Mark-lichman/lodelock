@@ -1,0 +1,21 @@
+id: marathon-fusion
+name: Marathon Fusion
+country: US
+website: https://www.marathonfusion.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the company was started to develop tritium fuel systems that fusion
+      needs at commercial scale. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.marathonfusion.com/
+        title: Marathon Fusion
+        publisher: Marathon Fusion
+        accessed: 2026-12-31
+        kind: company
+        quote: We started Marathon in 2023 to develop the tritium fuel systems fusion needs to operate at
+          commercial scale.

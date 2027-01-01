@@ -1,0 +1,49 @@
+id: ebanx
+name: EBANX
+country: BR
+website: https://www.ebanx.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is backed by Advent International and FTV Capital. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ebanx.com/en/about-us/
+        title: About EBANX | Payments for Emerging Markets | EBANX
+        publisher: EBANX
+        accessed: 2026-12-31
+        kind: company
+        quote: "Investors: backed by Advent International and FTV Capital."
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a founder leads the company today as CEO. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ebanx.com/en/about-us/
+        title: About EBANX | Payments for Emerging Markets | EBANX
+        publisher: EBANX
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 2012 by João Del Valle, Alphonse Voigt and Wagner Ruiz. Led today by João Del
+          Valle as CEO, with an executive team across the globe.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company names investment firms as its backers. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.ebanx.com/en/about-us/
+        title: About EBANX | Payments for Emerging Markets | EBANX
+        publisher: EBANX
+        accessed: 2026-12-31
+        kind: company
+        quote: "Investors: backed by Advent International and FTV Capital."

@@ -1,0 +1,45 @@
+id: ceribell
+name: Ceribell, Inc
+country: US
+website: https://ceribell.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The careers page states a mission to make brain monitoring widely available and more
+      cost-effective, and says the company offers training, mentorship and development initiatives.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ceribell.com/about-us/culture-careers/
+        title: Culture & Careers | Ceribell
+        publisher: Ceribell, Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make brain monitoring widely available, more efficient, and more
+          cost-effective, to improve the detection and treatment of neurological conditions.
+      - url: https://ceribell.com/about-us/culture-careers/
+        title: Culture & Careers | Ceribell
+        publisher: Ceribell, Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: We already offer comprehensive sales training programs and mentorship opportunities, and are
+          launching leadership and professional development initiatives. Our goal is to offer you
+          the resources and support you need to excel and thrive in your career.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The site notice says the AI-powered device does not substitute for EEG review by a
+      qualified clinician. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ceribell.com/
+        title: Ceribell | Home
+        publisher: Ceribell, Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: Device does not substitute for EEG review by a qualified clinician.

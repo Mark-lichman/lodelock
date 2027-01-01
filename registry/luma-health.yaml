@@ -1,0 +1,98 @@
+id: luma-health
+name: Luma Health
+country: US
+website: https://www.lumahealth.io
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The media page says the company has raised over $160M from technology investors. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lumahealth.io/company/media
+        title: Media | Luma Health
+        publisher: Luma Health
+        accessed: 2026-12-31
+        kind: company
+        quote: The company has raised $160M+ in capital from leading technology investors including FTV
+          Capital, US Venture Partners, Texas Medical Center, InHealth Ventures, and the
+          Stanford-StartX Fund.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The media page says the company is funded by technology and venture investors. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lumahealth.io/company/media
+        title: Media | Luma Health
+        publisher: Luma Health
+        accessed: 2026-12-31
+        kind: company
+        quote: The company has raised $160M+ in capital from leading technology investors including FTV
+          Capital, US Venture Partners, Texas Medical Center, InHealth Ventures, and the
+          Stanford-StartX Fund.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.lumahealth.io/company/about
+        title: About | Luma Health
+        publisher: Luma Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Adnan Iqbal is the co-founder & CEO of Luma Health, the market-leading platform solving the
+          biggest challenge in healthcare – getting a patient in front of the right provider and to
+          the best health outcome quickly.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company started with the goal of making it easier for patients to
+      get care. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lumahealth.io/company/about
+        title: About | Luma Health
+        publisher: Luma Health
+        accessed: 2026-12-31
+        kind: company
+        quote: "Luma Health started with a simple goal: make it easier for patients to get care."
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The pages say the AI takes on repetitive work, gives staff time back and brings staff in
+      when needed. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lumahealth.io/company/about
+        title: About | Luma Health
+        publisher: Luma Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, we build practical AI that takes on the repetitive work that slows care down.
+      - url: https://www.lumahealth.io/company/about
+        title: About | Luma Health
+        publisher: Luma Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Your staff gets time back for the work that needs a human touch.
+      - url: https://www.lumahealth.io/blog
+        title: Luma Health | Future of Healthcare Blog
+        publisher: Luma Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We’ll show you how our agents complete tasks, follow your rules, and bring in staff when
+          needed.

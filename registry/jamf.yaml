@@ -1,0 +1,22 @@
+id: jamf
+name: Jamf
+country: US
+website: https://jamf.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states the company's purpose of simplifying work by helping organizations
+      manage and secure Apple devices. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.jamf.com/
+        title: Jamf Apple Device Management. Mac iPad iPhone TV Apple MDM
+        publisher: Jamf
+        accessed: 2027-01-01
+        kind: company
+        quote: Jamf’s purpose is to simplify work by helping organizations manage and secure an Apple
+          experience that end users love and organizations trust.

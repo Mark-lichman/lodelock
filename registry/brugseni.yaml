@@ -1,0 +1,21 @@
+id: brugseni
+name: Brugseni
+country: XX
+website: https://brugseni.gl
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: verified
+    summary: The vision page says the company is bold enough to take new paths to strengthen Greenland.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://brugseni.gl/takorluukkat-anguniakkallu/
+        title: Takorluukkat anguniakkallu - Kalaallit Nunaanni Brugseni
+        publisher: Brugseni
+        accessed: 2026-12-31
+        kind: company
+        quote: Sapiissuseqarpugut aqqutit nutaat aqqutiginissaanut Kalaallit Nunaat nukittorserniarlugu.

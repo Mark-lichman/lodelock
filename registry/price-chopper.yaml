@@ -1,0 +1,20 @@
+id: price-chopper
+name: Price Chopper
+country: US
+website: https://www.pricechopper.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company exists to help people feed and care for themselves and
+      their families. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pricechopper.com/about-us/
+        title: About Us - Price Chopper - Market 32
+        publisher: Price Chopper
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to help people feed and care for themselves and their families.

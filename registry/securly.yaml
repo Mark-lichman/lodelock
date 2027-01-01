@@ -1,0 +1,20 @@
+id: securly
+name: Securly
+country: US
+website: https://securly.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to keep K-12 students safe, secure and ready to learn.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.securly.com/careers
+        title: Careers at Securly | Remote-First K-12 EdTech Jobs
+        publisher: Securly
+        accessed: 2027-01-01
+        kind: company
+        quote: "Mission: Keep K-12 students safe, secure, and ready to learn."

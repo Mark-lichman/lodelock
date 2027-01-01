@@ -1,0 +1,22 @@
+id: lilt
+name: LILT
+country: US
+website: https://lilt.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states its mission is to make the world's information available to everyone in
+      any language. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://lilt.com/company
+        title: About LILT & Agentic AI Translation | LILT
+        publisher: LILT
+        accessed: 2026-12-31
+        kind: company
+        quote: LILT’s mission is to make the world’s information available to everyone, no matter the
+          language they speak.

@@ -1,0 +1,21 @@
+id: esl-federal-credit-union
+name: ESL Federal Credit Union
+country: US
+website: https://www.esl.org
+last_reviewed: 2026-12-31
+signals:
+  capital_allocation:
+    value: pays members an Owners’ Dividend
+    tags:
+      - returns
+    status: verified
+    summary: The site says the credit union has paid an Owners' Dividend to members for three decades.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.esl.org/about-us/the-esl-difference/owners-dividend
+        title: About the ESL Owners’ Dividend | ESL Federal Credit Union
+        publisher: ESL Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: For three decades, the ESL Owners’ Dividend has been our way of giving back to the people who
+          make our community stronger — you, our members.

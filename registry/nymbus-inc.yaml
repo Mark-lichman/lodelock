@@ -1,0 +1,49 @@
+id: nymbus-inc
+name: Nymbus, Inc.
+country: US
+website: https://nymbus.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page lists Insight Partners under the company's investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nymbus.com/about/
+        title: About | Modern Banking Built to Move | Nymbus
+        publisher: Nymbus, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by leaders in banking, fintech, and financial services. Insight Partners
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The about page names an outside investment firm as a backer. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nymbus.com/about/
+        title: About | Modern Banking Built to Move | Nymbus
+        publisher: Nymbus, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by leaders in banking, fintech, and financial services. Insight Partners
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states the company's mission. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.nymbus.com/careers/
+        title: Careers | Build the Future of Banking | Nymbus
+        publisher: Nymbus, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to turn institutional vision into a banking model in production, combining the
+          technology to launch, the operations to run, and the expertise to grow.

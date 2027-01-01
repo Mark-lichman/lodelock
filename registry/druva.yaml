@@ -1,0 +1,37 @@
+id: druva
+name: Druva
+country: US
+website: https://druva.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page says the founder is CEO and has led the company's growth. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.druva.com/why-druva/about/company
+        title: About Druva | Trusted Leader in Data Security Solutions | Druva
+        publisher: Druva
+        accessed: 2027-01-01
+        kind: company
+        quote: Founder and CEO, Jaspreet Singh, brings a combination of product vision and general manager
+          experience and has led Druva to become one of the fastest-growing companies in the
+          multi-billion dollar data protection and management industry.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to keep client data safe and recoverable. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.druva.com/why-druva/about/support
+        title: Druva Customer Success | Druva
+        publisher: Druva
+        accessed: 2027-01-01
+        kind: company
+        quote: Druva's mission is to ensure our clients' data is always safe and recoverable with our
+          industry-leading cloud-native data security platform.

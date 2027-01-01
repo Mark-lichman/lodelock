@@ -1,0 +1,22 @@
+id: ebm
+name: EBM
+country: CH
+website: https://www.primeo-energie.ch
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: extracted
+    summary: The careers page says the company makes sure that many people and businesses can obtain and
+      use energy. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.primeo-energie.ch/ueber-uns/jobs.html
+        title: Karriere
+        publisher: EBM
+        accessed: 2026-12-31
+        kind: company
+        quote: Wir sorgen tagtäglich dafür, dass hundertausende Menschen und viele Unternehmen, Energie
+          beziehen und verwenden können.

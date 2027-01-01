@@ -1,0 +1,51 @@
+id: navan
+name: Navan
+country: US
+website: https://navan.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: extracted
+    summary: The about page says the company's shares began trading on Nasdaq. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://navan.com/about
+        title: "About Navan: Unraveling Our Journey and Mission"
+        publisher: Navan
+        accessed: 2027-01-01
+        kind: company
+        quote: Navan begins trading on the Nasdaq Global Select Market under the symbol “NAVN,” closing its
+          initial public offering in October 2025
+  market_pressure:
+    value: "high: listed company"
+    tags:
+      - high
+    status: extracted
+    summary: The company's shares are listed on Nasdaq. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://navan.com/about
+        title: "About Navan: Unraveling Our Journey and Mission"
+        publisher: Navan
+        accessed: 2027-01-01
+        kind: company
+        quote: Navan begins trading on the Nasdaq Global Select Market under the symbol “NAVN,” closing its
+          initial public offering in October 2025
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to make travel easy for every traveler. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://navan.com/about
+        title: "About Navan: Unraveling Our Journey and Mission"
+        publisher: Navan
+        accessed: 2027-01-01
+        kind: company
+        quote: "Navan has a singular mission: Make travel easy for every traveler by being the best travel
+          agency on the planet ."

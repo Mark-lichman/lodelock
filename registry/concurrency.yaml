@@ -1,0 +1,20 @@
+id: concurrency
+name: Concurrency
+country: US
+website: https://concurrency.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The history page says the founder still leads the company as CEO. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://concurrency.com/history/
+        title: Read About Concurrency&#039;s Amazing History
+        publisher: Concurrency
+        accessed: 2027-01-01
+        kind: company
+        quote: James Savage founded Concurrency in 1989 and continues to lead the company as CEO today.

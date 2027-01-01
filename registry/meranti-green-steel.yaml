@@ -1,0 +1,21 @@
+id: meranti-green-steel
+name: Meranti Green Steel
+country: SG
+website: https://www.merantigreensteel.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: verified
+    summary: The company says it works to speed the steel industry's move to lower emissions. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.merantigreensteel.com/sustainability
+        title: Meranti Green Steel | Green HBI & Green Steel in Oman and Thailand
+        publisher: Meranti Green Steel
+        accessed: 2026-12-31
+        kind: company
+        quote: We bring together low carbon ironmaking and electric arc furnace steelmaking in long-term
+          partnerships to accelerate the steel industry's transition to lower emissions.

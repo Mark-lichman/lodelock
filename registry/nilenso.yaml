@@ -1,0 +1,35 @@
+id: nilenso
+name: Nilenso
+country: XX
+website: https://nilenso.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The home page states that the company is employee-owned. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://nilenso.com/
+        title: product, engineering and AI consultancy | nilenso
+        publisher: Nilenso
+        accessed: 2026-12-31
+        kind: company
+        quote: We are an employee-owned organisation that cares about the impact we create in the world.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The home page states that the company is owned by its employees. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://nilenso.com/
+        title: product, engineering and AI consultancy | nilenso
+        publisher: Nilenso
+        accessed: 2026-12-31
+        kind: company
+        quote: We are an employee-owned organisation that cares about the impact we create in the world.

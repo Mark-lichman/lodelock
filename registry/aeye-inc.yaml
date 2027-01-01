@@ -1,0 +1,53 @@
+id: aeye-inc
+name: AEye, Inc
+country: US
+website: https://www.aeye.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The company page gives a Nasdaq ticker for the company. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.aeye.ai/company/
+        title: About AEye | Software-Defined Lidar Technology Company
+        publisher: AEye, Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: "AEye , Inc. (Nasdaq: LIDR) is a U.S.-based  lidar  technology company developing
+          high-performance, software-defined  lidar  solutions that enable machines to perceive,
+          understand, and respond to the world around them."
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: verified
+    summary: The company's shares are listed on Nasdaq. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.aeye.ai/company/
+        title: About AEye | Software-Defined Lidar Technology Company
+        publisher: AEye, Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: "AEye , Inc. (Nasdaq: LIDR) is a U.S.-based  lidar  technology company developing
+          high-performance, software-defined  lidar  solutions that enable machines to perceive,
+          understand, and respond to the world around them."
+  founder_mission:
+    value: states its vision
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states a vision of extending how far and how clearly machines can perceive
+      their surroundings. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.aeye.ai/company/
+        title: About AEye | Software-Defined Lidar Technology Company
+        publisher: AEye, Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: AEye’s vision is to create a safer, smarter, and more automated world by extending how far
+          and how clearly machines can perc eive their surroundings.

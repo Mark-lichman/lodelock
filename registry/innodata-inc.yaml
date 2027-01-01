@@ -1,0 +1,52 @@
+id: innodata-inc
+name: Innodata Inc.
+country: US
+website: https://innodata.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The company states that its shares trade on Nasdaq under the symbol INOD. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://innodata.com/federal/
+        title: Federal AI Solutions for Defense, Intelligence and Civilian Agencies
+        publisher: Innodata Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: "Innodata Federal is a new business unit of Innodata Inc. (NASDAQ: INOD) dedicated to helping
+          government agencies harness the power of artificial intelligence."
+  market_pressure:
+    value: high, publicly listed
+    tags:
+      - high
+    status: verified
+    summary: The company states that it is Nasdaq-listed. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://innodata.com/federal/
+        title: Federal AI Solutions for Defense, Intelligence and Civilian Agencies
+        publisher: Innodata Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: As a NASDAQ-listed company with 20+ global delivery centers, Innodata brings the scale and
+          financial stability to support the complete AI lifecycle
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to enable the responsible advancement of artificial
+      intelligence. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://innodata.com/contact-us/
+        title: Contact Us — Innodata
+        publisher: Innodata Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to enable the responsible advancement of artificial intelligence by providing
+          the data, evaluation frameworks, and human expertise required to build AI systems that can
+          be trusted at scale.

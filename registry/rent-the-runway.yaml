@@ -1,0 +1,20 @@
+id: rent-the-runway
+name: Rent the Runway
+country: US
+website: https://renttherunway.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to power women to feel their best every day. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.renttherunway.com/about-us?action_type=footer_link
+        title: About
+        publisher: Rent the Runway
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to power women to feel their best every day.

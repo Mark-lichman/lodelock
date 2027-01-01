@@ -1,0 +1,34 @@
+id: code-metal
+name: Code Metal
+country: US
+website: https://www.codemetal.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page says the founder is the CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.codemetal.ai/company
+        title: Company | Code Metal
+        publisher: Code Metal
+        accessed: 2026-12-31
+        kind: company
+        quote: Peter Morales is Founder and CEO of Code Metal.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make AI trustworthy for systems that cannot fail. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.codemetal.ai/company
+        title: Company | Code Metal
+        publisher: Code Metal
+        accessed: 2026-12-31
+        kind: company
+        quote: At Code Metal, our mission is to make AI trustworthy for systems that can't fail.

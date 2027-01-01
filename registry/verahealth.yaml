@@ -1,0 +1,94 @@
+id: verahealth
+name: Verahealth
+country: US
+website: https://www.verahealth.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: investor-funded, $32M raised
+    tags:
+      - venture
+    status: extracted
+    summary: The site says the company has raised $32 million in total funding. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.verahealth.ai/home
+        title: Vera Health - Evidence-Based Clinical Answers
+        publisher: Verahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Vera Health raises $32M to give every clinician in the world the best medical knowledge in
+          seconds.
+      - url: https://www.verahealth.ai/blog
+        title: Vera Health Blog | Latest Insights and Announcements
+        publisher: Verahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: With a team of just 12 employees, Vera Health has grown largely through physician referrals
+          to more than 800,000 clinicians in 190 countries, bringing total funding to $32 million.
+  market_pressure:
+    value: investor-funded, $32M raised
+    tags:
+      - medium
+    status: extracted
+    summary: The site says the company has raised $32 million in total funding. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.verahealth.ai/blog
+        title: Vera Health Blog | Latest Insights and Announcements
+        publisher: Verahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: With a team of just 12 employees, Vera Health has grown largely through physician referrals
+          to more than 800,000 clinicians in 190 countries, bringing total funding to $32 million.
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The co-founders' vision statement says the company exists to close the gap in access to
+      medical knowledge for every clinician, and the about page states a mission to transform how
+      providers access medical knowledge. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.verahealth.ai/home
+        title: Vera Health - Evidence-Based Clinical Answers
+        publisher: Verahealth
+        speaker: Max and Taieb, co-founders of Vera Health
+        accessed: 2026-12-31
+        kind: leader
+        quote: Vera exists to close that gap, for every clinician, everywhere.
+      - url: https://www.verahealth.ai/home
+        title: Vera Health - Evidence-Based Clinical Answers
+        publisher: Verahealth
+        speaker: Max and Taieb, co-founders of Vera Health
+        accessed: 2026-12-31
+        kind: leader
+        quote: We build toward a world where what a clinician can know doesn’t depend on where in the world
+          they practice.
+      - url: https://www.verahealth.ai/about
+        title: About Vera Health - Built by clinicians and AI researchers
+        publisher: Verahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Built by Taieb & Maxime, Vera Health is on a mission to transform how healthcare providers
+          access and utilize medical knowledge.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The vision statement says the product strengthens what clinicians already know by putting
+      the literature within reach. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.verahealth.ai/home
+        title: Vera Health - Evidence-Based Clinical Answers
+        publisher: Verahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Built with clinicians and by clinicians, it strengthens what healthcare professionals already
+          know, so that wherever they practice, the best of the scientific literature is within
+          reach, in seconds.

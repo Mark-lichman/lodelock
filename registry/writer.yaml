@@ -1,0 +1,21 @@
+id: writer
+name: WRITER
+country: US
+website: https://writer.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founders lead
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the co-founders are at the helm of the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://writer.com/company/about/
+        title: About WRITER | Founders, leadership, and values
+        publisher: WRITER
+        accessed: 2026-12-31
+        kind: company
+        quote: Co-founders May Habib and Waseem AlShikh met over a tweet about machine translation. Fifteen
+          years later, they’re at the helm of the defining platform for enterprise growth.

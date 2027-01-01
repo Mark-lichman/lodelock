@@ -1,0 +1,22 @@
+id: syner-g
+name: Syner-G
+country: US
+website: https://synergbiopharma.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to deliver outcomes that improve patient lives. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://synergbiopharma.com/north-american-careers/
+        title: North American Careers | Syner-G
+        publisher: Syner-G
+        accessed: 2026-12-31
+        kind: company
+        quote: Our North American team is the foundation of Syner-G’s operations, driving strategy,
+          scientific expertise, and client partnerships that advance our mission to deliver
+          inspiring outcomes that improve patient lives.

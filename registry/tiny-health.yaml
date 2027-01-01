@@ -1,0 +1,21 @@
+id: tiny-health
+name: Tiny Health
+country: US
+website: https://tinyhealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the company developed its tests to give families access to microbiome
+      science. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tinyhealth.com/
+        title: Gut health for every age and stage – Tiny Health
+        publisher: Tiny Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We are prevention and wellness focused. We've developed tests to give families access to this
+          innovative science right now.

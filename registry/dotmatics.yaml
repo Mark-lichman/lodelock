@@ -1,0 +1,63 @@
+id: dotmatics
+name: Dotmatics
+country: US
+website: https://dotmatics.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: part of Siemens Digital Industries Software
+    tags:
+      - parent
+    status: verified
+    summary: The home page says the company is part of Siemens Digital Industries Software. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dotmatics.com/
+        title: Scientific R&D Data Platform & Agentic AI | Dotmatics
+        publisher: Dotmatics
+        accessed: 2026-12-31
+        kind: company
+        quote: "Dotmatics, part of Siemens Digital Industries Software, was named a leader in the IDC
+          MarketScape: Lab of the Future 2026"
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The careers page states a mission to accelerate scientific innovation and help make the
+      world healthier, cleaner and safer. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.dotmatics.com/about-careers
+        title: Careers in Science & Technology | Work at Dotmatics
+        publisher: Dotmatics
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our global team of 800+ colleagues is united by a shared mission: to accelerate scientific
+          innovation and help make the world a healthier, cleaner, and safer place to live."
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company describes its AI as a co-scientist for research teams, with recommendations
+      that can be checked before acting. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.dotmatics.com/
+        title: Scientific R&D Data Platform & Agentic AI | Dotmatics
+        publisher: Dotmatics
+        accessed: 2026-12-31
+        kind: company
+        quote: Dotmatics is bringing AI into science as a co-scientist for your team, and it starts with a
+          strong data foundation.
+      - url: https://www.dotmatics.com/
+        title: Scientific R&D Data Platform & Agentic AI | Dotmatics
+        publisher: Dotmatics
+        accessed: 2026-12-31
+        kind: company
+        quote: Recommendations you can trace and check, step by step, before you act on them.

@@ -1,0 +1,36 @@
+id: surfshark
+name: Surfshark
+country: NL
+website: https://surfshark.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: under a holding company with Nord Security
+    tags:
+      - parent
+    status: verified
+    summary: The about page says Surfshark and Nord Security merged under one holding company in 2022.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://surfshark.com/about-us
+        title: "What is Surfshark: about us, our products, & our story - Surfshark"
+        publisher: Surfshark
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2022, Surfshark and Nord Security merged under one holding company to form a cybersecurity
+          powerhouse while operating independently.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that its goal is to empower people to control their digital lives.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://surfshark.com/about-us
+        title: "What is Surfshark: about us, our products, & our story - Surfshark"
+        publisher: Surfshark
+        accessed: 2026-12-31
+        kind: company
+        quote: Our goal is to empower people to take full control of their digital lives, raise awareness
+          about evolving online threats, and champion the accessibility and future of the internet.

@@ -1,0 +1,45 @@
+id: uncommon-goods
+name: Uncommon Goods
+country: US
+website: https://www.uncommongoods.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The story page identifies the founder as CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.uncommongoods.com/about/our-story
+        title: Uncommon Goods | What Is Uncommon Goods?
+        publisher: Uncommon Goods
+        speaker: Dave Bolotsky, Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: In talking with artists, I saw how the Internet could help connect them with customers they
+          wouldn't meet face-to-face. Dave Bolotsky, Founder & CEO
+  founder_mission:
+    value: states a purpose and a people commitment
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The story page says using the business to help improve the world is why the company exists,
+      and states its starting pay and paid family leave practices. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.uncommongoods.com/about/our-story
+        title: Uncommon Goods | What Is Uncommon Goods?
+        publisher: Uncommon Goods
+        accessed: 2026-12-31
+        kind: company
+        quote: Starting pay for hourly team members is more than double the federal minimum wage.
+      - url: https://www.uncommongoods.com/about/our-story
+        title: Uncommon Goods | What Is Uncommon Goods?
+        publisher: Uncommon Goods
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe in fair paid family leave. We offer it to our new parents and those on our team
+          caring for sick loved ones.

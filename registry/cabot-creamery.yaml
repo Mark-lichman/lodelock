@@ -1,0 +1,97 @@
+id: cabot-creamery
+name: Cabot Creamery
+country: XX
+website: https://cabotcreamery.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The company says it is a B Corp certified dairy cooperative. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://cabotcreamery.com/
+        title: "Cabot Creamery: Cheese & Dairy Products from Vermont"
+        publisher: Cabot Creamery
+        accessed: 2026-12-31
+        kind: company
+        quote: We are proud to be the first B Corp certified dairy cooperative.
+  ownership:
+    value: farmer-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The company says farm families own the cooperative. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://cabotcreamery.com/pages/about
+        title: About – Cabot Creamery
+        publisher: Cabot Creamery
+        accessed: 2026-12-31
+        kind: company
+        quote: The farm families who own Cabot Creamery Cooperative love what they do.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is owned by the farm families of its cooperative. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cabotcreamery.com/pages/about
+        title: About – Cabot Creamery
+        publisher: Cabot Creamery
+        accessed: 2026-12-31
+        kind: company
+        quote: The farm families who own Cabot Creamery Cooperative love what they do.
+  capital_allocation:
+    value: all profits go back to members
+    tags:
+      - returns
+    status: verified
+    summary: The company says its cooperative gives all profits back to its members. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cabotcreamery.com/pages/our-purpose
+        title: Our Purpose – Cabot Creamery
+        publisher: Cabot Creamery
+        accessed: 2026-12-31
+        kind: company
+        quote: By using the freshest milk from our family farms, crafting our products with both tradition
+          and innovation, and giving back 100% of profits to our members, our cooperative makes
+          award-winning cheese and dairy products that are as good as good gets.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - values_trace
+      - world_mission
+    status: verified
+    summary: The company states why farms matter, says it applies social, environmental and cooperative
+      values in its work, and names a regenerative economy as a movement it helps lead. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cabotcreamery.com/pages/our-purpose
+        title: Our Purpose – Cabot Creamery
+        publisher: Cabot Creamery
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe that farms and the food they produce are vital to our communities, culture, and
+          landscape.
+      - url: https://cabotcreamery.com/pages/protein-packed
+        title: Cabot Cheddar has 7g of Protein Per Serving – Cabot Creamery
+        publisher: Cabot Creamery
+        accessed: 2026-12-31
+        kind: company
+        quote: Cabot Creamery is committed to social, environmental and cooperative values in everything we
+          do.
+      - url: https://cabotcreamery.com/pages/our-cooperative
+        title: Our Farmer-Owned Cooperative – Cabot Creamery
+        publisher: Cabot Creamery
+        accessed: 2026-12-31
+        kind: company
+        quote: We're proud to be a part of leading a global movement for an inclusive, equitable, and
+          regenerative economy.

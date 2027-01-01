@@ -1,0 +1,20 @@
+id: controlplane
+name: ControlPlane
+country: GB
+website: https://control-plane.io
+last_reviewed: 2026-12-31
+signals:
+  market_pressure:
+    value: bootstrapped
+    tags:
+      - low
+    status: verified
+    summary: The about page says the company is bootstrapped and profitable. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://control-plane.io/about
+        title: "About ControlPlane: Open Source Security Consultancy | ControlPlane"
+        publisher: ControlPlane
+        accessed: 2026-12-31
+        kind: company
+        quote: Bootstrapped and profitable

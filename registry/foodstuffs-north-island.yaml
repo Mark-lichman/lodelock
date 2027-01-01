@@ -1,0 +1,21 @@
+id: foodstuffs-north-island
+name: Foodstuffs North Island
+country: NZ
+website: https://foodstuffs.co.nz
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that it exists to make sure New Zealanders get more out of life. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.foodstuffs.co.nz/who-we-are
+        title: Who we are
+        publisher: Foodstuffs North Island
+        accessed: 2027-01-01
+        kind: company
+        quote: We exist to make sure New Zealanders get more out of life - and we've got a big customer
+          driven aspiration to keep on doing that for years to come.

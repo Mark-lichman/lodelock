@@ -1,0 +1,20 @@
+id: precision-medicine-group
+name: Precision Medicine Group
+country: US
+website: https://precisionmedicinegrp.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to bring science closer to health. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.precisionmedicinegrp.com/privacy-policy/
+        title: legal page
+        publisher: Precision Medicine Group
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to bring Science closer to Health.

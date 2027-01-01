@@ -1,0 +1,35 @@
+id: bolius
+name: Bolius
+country: DK
+website: https://www.bolius.dk
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: part of the philanthropic association Realdania
+    tags:
+      - parent
+    status: extracted
+    summary: The site says Bolius is part of the philanthropic association Realdania. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.bolius.dk/
+        title: Bolius - en del af Realdania
+        publisher: Bolius
+        accessed: 2026-12-31
+        kind: company
+        quote: Bolius er en del af den filantropiske forening Realdania.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The site states that Bolius aims to improve quality of life by making knowledge about the
+      home accessible and usable. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bolius.dk/
+        title: Bolius - en del af Realdania
+        publisher: Bolius
+        accessed: 2026-12-31
+        kind: company
+        quote: Formålet med Bolius er at forbedre livskvaliteten for alle ved at gøre viden om boligen
+          tilgængelig og anvendelig.

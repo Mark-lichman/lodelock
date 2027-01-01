@@ -1,0 +1,49 @@
+id: radar
+name: Radar
+country: US
+website: https://radar.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company raised money from investors including Accel and Insight
+      Partners. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://radar.com/careers
+        title: Careers | Radar
+        publisher: Radar
+        accessed: 2026-12-31
+        kind: company
+        quote: We’ve raised $85.5M from top investors including Accel and Insight Partners.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states it raised capital from venture investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://radar.com/careers
+        title: Careers | Radar
+        publisher: Radar
+        accessed: 2026-12-31
+        kind: company
+        quote: We’ve raised $85.5M from top investors including Accel and Insight Partners.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to build a trusted location infrastructure and intelligence
+      platform. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://radar.com/careers
+        title: Careers | Radar
+        publisher: Radar
+        accessed: 2026-12-31
+        kind: company
+        quote: Since 2016, Radar has been on a mission to build the world’s most trusted location
+          infrastructure and intelligence platform.

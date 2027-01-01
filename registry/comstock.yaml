@@ -1,0 +1,37 @@
+id: comstock
+name: Comstock
+country: US
+website: https://comstock.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The about page gives a Nasdaq ticker for the company. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://comstock.com/about-us/
+        title: About Us - Comstock Companies
+        publisher: Comstock
+        accessed: 2026-12-31
+        kind: company
+        quote: "Comstock Holding Companies ® , Inc. (NASDAQ: CHCI) is a diversified real estate organization
+          with a 30+ year history of investing in, developing, acquiring, owning and operating
+          virtually all types of residential, commercial, and mixed-use real estate"
+  market_pressure:
+    value: listed on a stock exchange
+    tags:
+      - high
+    status: verified
+    summary: The company's shares are listed on Nasdaq. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://comstock.com/about-us/
+        title: About Us - Comstock Companies
+        publisher: Comstock
+        accessed: 2026-12-31
+        kind: company
+        quote: "Comstock Holding Companies ® , Inc. (NASDAQ: CHCI) is a diversified real estate
+          organization"

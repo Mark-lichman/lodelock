@@ -1,0 +1,67 @@
+id: first-commerce-credit-union
+name: First Commerce Credit Union
+country: US
+website: https://www.firstcommercecu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says First Commerce is a member-owned cooperative. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.firstcommercecu.org/community/about-fccu/
+        title: About First Commerce Credit Union
+        publisher: First Commerce Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a result, we are a financially strong, member-owned cooperative serving consumer and
+          business needs in nearly 40 counties across North Florida and South Georgia.
+  market_pressure:
+    value: "low: member-owned"
+    tags:
+      - low
+    status: verified
+    summary: The site says the credit union is a member-owned cooperative. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.firstcommercecu.org/community/about-fccu/
+        title: About First Commerce Credit Union
+        publisher: First Commerce Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a result, we are a financially strong, member-owned cooperative serving consumer and
+          business needs in nearly 40 counties across North Florida and South Georgia.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The site says First Commerce is a not-for-profit financial institution that supports
+      members, not shareholders. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.firstcommercecu.org/
+        title: First Commerce Credit Union | North Florida & South Georgia CU
+        publisher: First Commerce Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a not-for-profit financial institution, First Commerce Credit Union exists to support our
+          members – not shareholders.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The site states a purpose of empowering people to improve their financial well-being.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.firstcommercecu.org/community/about-fccu/leadership-team/
+        title: Leadership Team | First Commerce Credit Union
+        publisher: First Commerce Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Our purpose is to empower people to enhance their financial well-being by helping them
+          achieve their financial goals – whether it’s simplifying their day-to-day finances, buying
+          their first car or home, or building a great retirement.

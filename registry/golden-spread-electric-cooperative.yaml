@@ -1,0 +1,70 @@
+id: golden-spread-electric-cooperative
+name: Golden Spread Electric Cooperative
+country: US
+website: https://www.gsec.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: consumer-owned cooperative serving its member cooperatives
+    tags:
+      - cooperative
+    status: verified
+    summary: The history page calls the company a consumer-owned public utility organized to serve its
+      member cooperatives. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gsec.coop/gsec-history
+        title: GSEC - History
+        publisher: Golden Spread Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Golden Spread Electric Cooperative, Inc. is a tax-exempt, consumer-owned public utility,
+          organized in 1984 to provide low cost, reliable electric service for its rural
+          distribution cooperative Members.
+  market_pressure:
+    value: low, consumer-owned
+    tags:
+      - low
+    status: verified
+    summary: The history page says the company is consumer-owned. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.gsec.coop/gsec-history
+        title: GSEC - History
+        publisher: Golden Spread Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Golden Spread Electric Cooperative, Inc. is a tax-exempt, consumer-owned public utility,
+          organized in 1984 to provide low cost, reliable electric service for its rural
+          distribution cooperative Members.
+  legal_purpose:
+    value: not-for-profit cooperative
+    tags:
+      - nonprofit
+    status: verified
+    summary: The home page says the company is a not-for-profit generation and transmission cooperative.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gsec.coop/home
+        title: GSEC - HOME
+        publisher: Golden Spread Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Golden Spread Electric Cooperative, Inc. is a not-for-profit generation and transmission
+          cooperative organized in 1984 to provide low-cost reliable electric power and energy to
+          its 16 Member cooperatives.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The mission page states the cooperative's mission of cost effective and reliable power for
+      future generations. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gsec.coop/mission
+        title: GSEC - Mission
+        publisher: Golden Spread Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: The Golden Spread Electric Cooperative mission is to deliver cost effective, competitive and
+          reliable power to provide a secure energy future for generations to come by creating
+          opportunities, cultivating cooperation and navigating industry risk.

@@ -1,0 +1,23 @@
+id: sailorhealth
+name: Sailorhealth
+country: XX
+website: https://www.sailorhealth.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: extracted
+    summary: A blog post title says the company uses AI in therapy to support care without replacing the
+      human element. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.sailorhealth.com/blog
+        title: Sailor Health | Expert insights on aging happier and healthier
+        publisher: Sailorhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Discover how technology can support mental health without replacing the human element.

@@ -1,0 +1,21 @@
+id: latchbio
+name: Latchbio
+country: US
+website: https://latch.bio
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The careers page states the mission is to advance humanity's ability to engineer biology.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://latch.bio/careers
+        title: Careers | LatchBio
+        publisher: Latchbio
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to advance humanity’s ability to engineer biology.

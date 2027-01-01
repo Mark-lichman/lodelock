@@ -1,0 +1,36 @@
+id: sapien
+name: Sapien
+country: US
+website: https://www.sapien.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says a venture firm led the company's seed round. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://sapien.ai/careers
+        title: Sapien | Careers
+        publisher: Sapien
+        accessed: 2026-12-31
+        kind: company
+        quote: General Catalyst led our $8.7M seed round, and Neo's Ali Partovi led our latest round at a
+          $180M valuation.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The careers page says investors led the company's funding rounds. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://sapien.ai/careers
+        title: Sapien | Careers
+        publisher: Sapien
+        accessed: 2026-12-31
+        kind: company
+        quote: General Catalyst led our $8.7M seed round, and Neo's Ali Partovi led our latest round at a
+          $180M valuation.

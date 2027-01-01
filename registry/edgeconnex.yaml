@@ -1,0 +1,52 @@
+id: edgeconnex
+name: EdgeConneX
+country: US
+website: https://edgeconnex.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: owned by an infrastructure private equity investor
+    tags:
+      - venture
+    status: extracted
+    summary: The company says it was acquired by EQT Infrastructure in 2020. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.edgeconnex.com/company/about-edgeconnex/
+        title: About EdgeConneX | Global Data Center Provider
+        publisher: EdgeConneX
+        accessed: 2027-01-01
+        kind: company
+        quote: In 2020, EdgeConneX was acquired by  EQT Infrastructure , giving the company access to
+          additional capital for expansion, investment in land and power, and Build-To-Suit projects
+          worldwide.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company says it was acquired by EQT Infrastructure. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.edgeconnex.com/company/about-edgeconnex/
+        title: About EdgeConneX | Global Data Center Provider
+        publisher: EdgeConneX
+        accessed: 2027-01-01
+        kind: company
+        quote: In 2020, EdgeConneX was acquired by  EQT Infrastructure , giving the company access to
+          additional capital for expansion, investment in land and power, and Build-To-Suit projects
+          worldwide.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company identifies its CEO as a co-founder. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://www.edgeconnex.com/company/about-edgeconnex/
+        title: About EdgeConneX | Global Data Center Provider
+        publisher: EdgeConneX
+        accessed: 2027-01-01
+        kind: company
+        quote: EdgeConneX Co-Founder and CEO, Randy Brouckman Made 2023 Titans List

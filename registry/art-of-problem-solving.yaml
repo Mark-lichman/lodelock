@@ -1,0 +1,36 @@
+id: art-of-problem-solving
+name: Art of Problem Solving
+country: US
+website: https://artofproblemsolving.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company says its founder is its CEO. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: http://artofproblemsolving.com/discover
+        title: AoPS | Art of Problem Solving
+        publisher: Art of Problem Solving
+        accessed: 2027-01-01
+        kind: company
+        quote: Founder and CEO of AoPS, Richard Rusczyk is a global leader in math education, USA Math
+          Olympiad winner, and the author behind many of the AoPS textbooks.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company's mission is to discover and train the problem solvers of
+      the next generation. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://artofproblemsolving.com/company/about
+        title: Art of Problem Solving
+        publisher: Art of Problem Solving
+        accessed: 2027-01-01
+        kind: company
+        quote: At Art of Problem Solving, our mission is to discover, inspire, and train the great problem
+          solvers of the next generation.

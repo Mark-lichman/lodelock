@@ -1,0 +1,22 @@
+id: tru-consulting
+name: Tru Consulting
+country: US
+website: https://truconsulting.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission of serving higher education and public sector
+      organizations. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://truconsulting.com/about/
+        title: About Tru Consulting | Higher Ed & Public Sector Advisors
+        publisher: Tru Consulting
+        accessed: 2026-12-31
+        kind: company
+        quote: "At Tru Consulting, Our Mission is Simple: to Serve Those Who Serve. We help higher education
+          and public sector organizations solve their most complex challenges, modernize their
+          operations, and maximize their impact."

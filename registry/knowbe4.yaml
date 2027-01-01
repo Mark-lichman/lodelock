@@ -1,0 +1,20 @@
+id: knowbe4
+name: KnowBe4
+country: US
+website: https://knowbe4.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of enabling employees to make smarter security decisions.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.knowbe4.com/about-us
+        title: About Us | KnowBe4
+        publisher: KnowBe4
+        accessed: 2026-12-31
+        kind: company
+        quote: KnowBe4’s mission is to enable your employees to make smarter security decisions, every day.

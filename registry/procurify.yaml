@@ -1,0 +1,22 @@
+id: procurify
+name: Procurify
+country: CA
+website: https://www.procurify.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+    status: verified
+    summary: The home page says AI agents handle routine procurement work while the customer's team
+      controls the decisions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.procurify.com/
+        title: Procurement Software That Runs Intake to Payment | Procurify
+        publisher: Procurify
+        accessed: 2026-12-31
+        kind: company
+        quote: With agentic procurement, AI agents handle the routine work across every stage of the spend
+          lifecycle, with your team in control of the decisions.

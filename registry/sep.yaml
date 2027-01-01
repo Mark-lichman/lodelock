@@ -1,0 +1,40 @@
+id: sep
+name: SEP
+country: US
+website: https://sep.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: 100% employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The company says it is employee-owned, with an ESOP, at 100%. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://sep.com/careers/
+        title: "Tech Careers in Indianapolis: Build Software That Matters - SEP"
+        publisher: SEP
+        accessed: 2027-01-01
+        kind: company
+        quote: Employee Stock Ownership Plan (we are 100% employee-owned)
+      - url: https://sep.com/about/
+        title: SEP | Employee-Owned Software Development Company in Indiana
+        publisher: SEP
+        accessed: 2027-01-01
+        kind: company
+        quote: In 2010, we became employee-owned, a milestone that reflects our belief in shared success.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is owned by its employees. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://sep.com/careers/
+        title: "Tech Careers in Indianapolis: Build Software That Matters - SEP"
+        publisher: SEP
+        accessed: 2027-01-01
+        kind: company
+        quote: Employee Stock Ownership Plan (we are 100% employee-owned)

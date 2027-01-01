@@ -1,0 +1,35 @@
+id: silna-health
+name: Silna Health
+country: US
+website: https://www.silnahealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page links an investor's article about its seed and Series A investment in the
+      company. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.silnahealth.com/company/
+        title: Company - Silna Health
+        publisher: Silna Health
+        accessed: 2026-12-31
+        kind: company
+        quote: "Stitching Together Care Readiness: Our Seed and Series A Investment in Silna Accel"
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The company says its product takes care of paperwork so providers can get back to patients.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.silnahealth.com/company/
+        title: Company - Silna Health
+        publisher: Silna Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Powered by AI, easy-to-use and backed by a team of therapeutic experts, Silna takes care of
+          the paperwork, so providers can get back to their patients.

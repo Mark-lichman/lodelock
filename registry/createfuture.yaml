@@ -1,0 +1,35 @@
+id: createfuture
+name: CreateFuture
+country: GB
+website: https://createfuture.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: owned by Version 1
+    tags:
+      - parent
+    status: verified
+    summary: The about page says the company is a Version 1 company. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://createfuture.com/about
+        title: About CreateFuture | Edinburgh, Leeds, London, Sofia
+        publisher: CreateFuture
+        accessed: 2027-01-01
+        kind: company
+        quote: CreateFuture is a Version 1 company.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it exists to unleash potential in its clients, its staff and its
+      communities. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://createfuture.com/about
+        title: About CreateFuture | Edinburgh, Leeds, London, Sofia
+        publisher: CreateFuture
+        accessed: 2027-01-01
+        kind: company
+        quote: We exist to unleash potential - in the businesses we work with, the people who work here, and
+          the communities we're part of.

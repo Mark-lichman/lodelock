@@ -1,0 +1,39 @@
+id: mednet
+name: Mednet
+country: US
+website: https://www.themednet.org
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The co-founders explain how the company was formed to share undocumented physician
+      knowledge, the page states a vision for patients, and the careers page says everyone on the
+      team has ownership. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.themednet.org/about
+        title: Our Mission and Team | Mednet
+        publisher: Mednet
+        speaker: Nadine Housri, M.D. and Samir Housri, co-founders
+        accessed: 2026-12-31
+        kind: leader
+        quote: In hearing from these experts, we realized that there is a great deal of knowledge that often
+          goes undocumented and is inaccessible to other physicians who may be treating similar
+          cases. We imagined a platform within which this kind of intelligence could be better
+          shared amongst physicians. That's how Mednet was formed.
+      - url: https://www.themednet.org/about
+        title: Our Mission and Team | Mednet
+        publisher: Mednet
+        accessed: 2026-12-31
+        kind: company
+        quote: A world where every patient benefits from the collective knowledge of the medical community.
+      - url: https://www.themednet.org/careers
+        title: Careers | Mednet
+        publisher: Mednet
+        accessed: 2026-12-31
+        kind: company
+        quote: Everyone on the team has ownership — we’re building this together.

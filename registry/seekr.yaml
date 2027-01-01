@@ -1,0 +1,36 @@
+id: seekr
+name: Seekr
+country: US
+website: https://seekr.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is backed by venture firms and names two. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.seekr.com/about/
+        title: "About Seekr: Transparent and Trustworthy AI You Can Rely On"
+        publisher: Seekr
+        accessed: 2026-12-31
+        kind: company
+        quote: Seekr is backed by Danu Venture Group , AMD Ventures , and other recognized leaders in
+          innovation and technology investment.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company says venture firms back it. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.seekr.com/about/
+        title: "About Seekr: Transparent and Trustworthy AI You Can Rely On"
+        publisher: Seekr
+        accessed: 2026-12-31
+        kind: company
+        quote: Seekr is backed by Danu Venture Group , AMD Ventures , and other recognized leaders in
+          innovation and technology investment.

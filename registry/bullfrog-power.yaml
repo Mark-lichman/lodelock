@@ -1,0 +1,22 @@
+id: bullfrog-power
+name: Bullfrog Power
+country: XX
+website: https://bullfrogpower.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: part of Envest Corp.
+    tags:
+      - parent
+    status: extracted
+    summary: The careers page describes Bullfrog Power as an Envest Corp. company. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://bullfrogpower.com/careers/
+        title: Careers in renewable energy | Bullfrog Power
+        publisher: Bullfrog Power
+        accessed: 2026-12-31
+        kind: company
+        quote: Working at Bullfrog Power, an Envest Corp. company, is about having a passion for the
+          environment and a commitment to high-quality, meaningful work.

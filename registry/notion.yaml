@@ -1,0 +1,21 @@
+id: notion
+name: Notion
+country: US
+website: https://www.notion.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it exists to help its customers do their life's work. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.notion.com/careers
+        title: Careers at Notion | We're Hiring!
+        publisher: Notion
+        accessed: 2026-12-31
+        kind: company
+        quote: "This value is at the heart of our mission: we are a tool company, and we exist to help our
+          customers do their life’s work."

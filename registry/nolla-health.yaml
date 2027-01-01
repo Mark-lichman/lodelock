@@ -1,0 +1,20 @@
+id: nolla-health
+name: Nolla Health
+country: US
+website: https://www.nollahealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to make healthcare faster, smarter and more accessible.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nollahealth.com/about
+        title: About Nolla Health
+        publisher: Nolla Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Nolla was founded to make healthcare faster, smarter, and more accessible.

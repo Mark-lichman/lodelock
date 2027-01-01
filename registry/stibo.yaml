@@ -1,0 +1,54 @@
+id: stibo
+name: Stibo
+country: DK
+website: https://www.stibo.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: 100% foundation-owned
+    tags:
+      - foundation
+    status: verified
+    summary: The site says Stibo is 100% owned by the Stibo Foundation. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.stibo.com/
+        title: STIBO | stibo.com
+        publisher: Stibo
+        accessed: 2026-12-31
+        kind: company
+        quote: With subsidiaries across Europe, the USA, Latin America, Australia, and Asia, and over 2,000
+          employees, Stibo remains 100% owned by the Stibo Foundation, committed to technological
+          excellence and customer value creation.
+  market_pressure:
+    value: low, wholly owned by a foundation
+    tags:
+      - low
+    status: verified
+    summary: The company says a foundation owns all of it. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.stibo.com/
+        title: STIBO | stibo.com
+        publisher: Stibo
+        accessed: 2026-12-31
+        kind: company
+        quote: With subsidiaries across Europe, the USA, Latin America, Australia, and Asia, and over 2,000
+          employees, Stibo remains 100% owned by the Stibo Foundation, committed to technological
+          excellence and customer value creation.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - long_term_intent
+    status: verified
+    summary: The site says the form of ownership has been in place for a long time and will not change.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.stibo.com/
+        title: STIBO | stibo.com
+        publisher: Stibo
+        accessed: 2026-12-31
+        kind: company
+        quote: It has been that way for more than 200 years and there will be no changes to the form of
+          ownership. The foundation adheres to the aim of owning and developing the business of the
+          future.

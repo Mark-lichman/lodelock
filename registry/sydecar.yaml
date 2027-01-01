@@ -1,0 +1,21 @@
+id: sydecar
+name: Sydecar
+country: US
+website: https://www.sydecar.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to build infrastructure for private markets. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://sydecar.io/about
+        title: About Us - Sydecar
+        publisher: Sydecar
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 2021, Sydecar is on a mission to build the infrastructure that powers private
+          markets.

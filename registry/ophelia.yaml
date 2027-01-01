@@ -1,0 +1,96 @@
+id: ophelia
+name: Ophelia
+country: US
+website: https://ophelia.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The story page lists press headlines saying the company is backed by Y Combinator and by
+      Menlo Ventures. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ophelia.com/our-story
+        title: Our Story | About Ophelia - Reinventing the Drug Rehab Model
+        publisher: Ophelia
+        accessed: 2026-12-31
+        kind: company
+        quote: "Rehab 2.0: YC-backed Ophelia raises $2.7 million to help people quit opioids without the
+          burden and cost of rehab"
+      - url: https://ophelia.com/our-story
+        title: Our Story | About Ophelia - Reinventing the Drug Rehab Model
+        publisher: Ophelia
+        accessed: 2026-12-31
+        kind: company
+        quote: Ophelia Health gets menlo ventures backing for opioid-addiction therapy
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The story page lists press headlines saying the company raised money as a YC-backed startup
+      and has Menlo Ventures backing. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://ophelia.com/our-story
+        title: Our Story | About Ophelia - Reinventing the Drug Rehab Model
+        publisher: Ophelia
+        accessed: 2026-12-31
+        kind: company
+        quote: "Rehab 2.0: YC-backed Ophelia raises $2.7 million to help people quit opioids without the
+          burden and cost of rehab"
+      - url: https://ophelia.com/our-story
+        title: Our Story | About Ophelia - Reinventing the Drug Rehab Model
+        publisher: Ophelia
+        accessed: 2026-12-31
+        kind: company
+        quote: Ophelia Health gets menlo ventures backing for opioid-addiction therapy
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The story page quotes the co-founder and CEO on starting the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ophelia.com/our-story
+        title: Our Story | About Ophelia - Reinventing the Drug Rehab Model
+        publisher: Ophelia
+        speaker: Zack Gray, Co-Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: I started Ophelia with the mission of making evidence-based addiction treatment universally
+          accessible.
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The co-founder and CEO says he started the company to make evidence-based addiction
+      treatment universally accessible, after losing someone to an overdose. The page states a
+      mission to provide opioid addiction treatment without the burden of rehab. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ophelia.com/our-story
+        title: Our Story | About Ophelia - Reinventing the Drug Rehab Model
+        publisher: Ophelia
+        speaker: Zack Gray, Co-Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: I started Ophelia with the mission of making evidence-based addiction treatment universally
+          accessible.
+      - url: https://ophelia.com/our-story
+        title: Our Story | About Ophelia - Reinventing the Drug Rehab Model
+        publisher: Ophelia
+        accessed: 2026-12-31
+        kind: company
+        quote: Zack started Ophelia after losing someone he loved to an opioid overdose.
+      - url: https://ophelia.com/our-story
+        title: Our Story | About Ophelia - Reinventing the Drug Rehab Model
+        publisher: Ophelia
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to provide the best opioid addiction treatment without the baggage of rehab.

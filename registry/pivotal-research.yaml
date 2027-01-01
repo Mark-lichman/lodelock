@@ -1,0 +1,22 @@
+id: pivotal-research
+name: Pivotal Research
+country: GB
+website: https://www.pivotal-research.org
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: non-profit company limited by guarantee
+    tags:
+      - nonprofit
+    status: verified
+    summary: The site footer says the organisation is a non-profit company limited by guarantee
+      registered in England and Wales. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.pivotal-research.org/
+        title: Pivotal Research
+        publisher: Pivotal Research
+        accessed: 2026-12-31
+        kind: company
+        quote: Pivotal Research Ltd · Non-profit company limited by guarantee · Registered in England and
+          Wales, Company No. 16440066

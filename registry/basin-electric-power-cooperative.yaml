@@ -1,0 +1,81 @@
+id: basin-electric-power-cooperative
+name: Basin Electric Power Cooperative
+country: US
+website: https://www.basinelectric.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: cooperative owned by its member systems
+    tags:
+      - cooperative
+    status: verified
+    summary: The home page says the cooperative is owned by 138 member systems across nine states.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.basinelectric.com/
+        title: Home - Basin Electric Power Cooperative
+        publisher: Basin Electric Power Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: As a not-for-profit generation and transmission cooperative owned by 138 member systems
+          across nine states, we help power the lives of 3 million consumers.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The company describes itself as a not-for-profit cooperative. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.basinelectric.com/
+        title: Home - Basin Electric Power Cooperative
+        publisher: Basin Electric Power Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: As a not-for-profit generation and transmission cooperative owned by 138 member systems
+          across nine states, we help power the lives of 3 million consumers.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The cooperative says it is owned by its member systems. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.basinelectric.com/
+        title: Home - Basin Electric Power Cooperative
+        publisher: Basin Electric Power Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: As a not-for-profit generation and transmission cooperative owned by 138 member systems
+          across nine states, we help power the lives of 3 million consumers.
+  capital_allocation:
+    value: margins go to operations, reserves or members
+    tags:
+      - balanced
+    status: verified
+    summary: The members page says margins must go to operations, reserves or distribution to members.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.basinelectric.com/about-us/Members/index
+        title: Members - Basin Electric Power Cooperative
+        publisher: Basin Electric Power Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Basin Electric's margins must be used to improve or maintain operations, set aside in
+          reserves, or distributed to the membership.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says providing reliable, affordable electricity is why it exists. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.basinelectric.com/
+        title: Home - Basin Electric Power Cooperative
+        publisher: Basin Electric Power Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: At Basin Electric Power Cooperative, providing reliable, affordable electricity is why we
+          exist.

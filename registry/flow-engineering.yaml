@@ -1,0 +1,58 @@
+id: flow-engineering
+name: Flow Engineering
+country: US
+website: https://flowengineering.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The press release names venture investors in the company's funding rounds. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.flowengineering.com/blog/series-b-press-release
+        title: "Press Release: Flow Engineering Raises $50M Series B at $750M Valuation to Make Hardware
+          Iteration as Fast as Software — Flow Engineering"
+        publisher: Flow Engineering
+        accessed: 2026-12-31
+        kind: company
+        quote: Sequoia Capital, which led Flow’s Series A, also participated in the round alongside Human
+          Capital, Evantic, SV Angel, Odyssey, EQT, with contributions from Hugging Face co-founder
+          Thomas Wolf, Mercedes-Benz CIO Jonas von Malottki, and Formula 1 world champion Nico
+          Rosberg.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: A company blog page says the founder is CEO. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://www.flowengineering.com/blog/bloomberg-tech-series-b
+        title: "Bloomberg: Flow Engineering Raises $50M to Bring AI to Hardware — Flow Engineering"
+        publisher: Flow Engineering
+        accessed: 2026-12-31
+        kind: company
+        quote: Flow Engineering founder and CEO Pari Singh and Roelof Botha, Flow investor and board member,
+          join Ed Ludlow to discuss how faster hardware development could support a broader revival
+          of US manufacturing.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company reports funding from venture investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.flowengineering.com/blog/series-b-press-release
+        title: "Press Release: Flow Engineering Raises $50M Series B at $750M Valuation to Make Hardware
+          Iteration as Fast as Software — Flow Engineering"
+        publisher: Flow Engineering
+        accessed: 2026-12-31
+        kind: company
+        quote: Sequoia Capital, which led Flow’s Series A, also participated in the round alongside Human
+          Capital, Evantic, SV Angel, Odyssey, EQT, with contributions from Hugging Face co-founder
+          Thomas Wolf, Mercedes-Benz CIO Jonas von Malottki, and Formula 1 world champion Nico
+          Rosberg.

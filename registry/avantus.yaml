@@ -1,0 +1,50 @@
+id: avantus
+name: Avantus
+country: US
+website: https://avantus.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: majority-owned by KKR
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is majority-owned by the investment firm KKR, with EIG as
+      the minority equity partner. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://avantus.com/about-us
+        title: Delivering clean energy at scale | Avantus
+        publisher: Avantus
+        accessed: 2027-01-01
+        kind: company
+        quote: Avantus is majority-owned by global investment firm KKR, with global energy investor EIG as
+          the sole minority equity partner.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is owned by investment firms. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://avantus.com/about-us
+        title: Delivering clean energy at scale | Avantus
+        publisher: Avantus
+        accessed: 2027-01-01
+        kind: company
+        quote: Avantus is majority-owned by global investment firm KKR, with global energy investor EIG as
+          the sole minority equity partner.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to deliver affordable clean energy that meets growing demand.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://avantus.com/about-us
+        title: Delivering clean energy at scale | Avantus
+        publisher: Avantus
+        accessed: 2027-01-01
+        kind: company
+        quote: To responsibly deliver affordable clean energy that reliably meets our growing energy demand.

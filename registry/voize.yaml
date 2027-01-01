@@ -1,0 +1,39 @@
+id: voize
+name: voize
+country: DE
+website: https://www.voize.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The product page says caregivers approve or edit every data entry the AI produces. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.voize.ai/us
+        title: voize – AI Companion for Nurses
+        publisher: voize
+        accessed: 2026-12-31
+        kind: company
+        quote: All data entries need to be approved (or edited) by the caregiver on the device- there’s
+          always a human in the loop.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states that frontline workers should be free of admin work so they can focus on
+      people. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.voize.ai/us/careers
+        title: "Join Our Team: Explore Career Opportunities at voize"
+        publisher: voize
+        accessed: 2026-12-31
+        kind: company
+        quote: "At voize, we believe every frontline worker should be free of admin work to focus on what
+          really matters: people."

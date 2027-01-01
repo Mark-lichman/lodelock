@@ -1,0 +1,63 @@
+id: chaidiscovery
+name: Chaidiscovery
+country: XX
+website: https://www.chaidiscovery.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed (Series C)
+    tags:
+      - venture
+    status: extracted
+    summary: The home page announces a Series C round and says the company raised $400M of new funding.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.chaidiscovery.com/
+        title: Chai Discovery
+        publisher: Chaidiscovery
+        accessed: 2026-12-31
+        kind: company
+        quote: Announcing our Series C
+      - url: https://www.chaidiscovery.com/
+        title: Chai Discovery
+        publisher: Chaidiscovery
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised $400M of new funding to accelerate our work at Chai.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The home page announces a Series C funding round of $400M. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.chaidiscovery.com/
+        title: Chai Discovery
+        publisher: Chaidiscovery
+        accessed: 2026-12-31
+        kind: company
+        quote: Announcing our Series C
+      - url: https://www.chaidiscovery.com/
+        title: Chai Discovery
+        publisher: Chaidiscovery
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised $400M of new funding to accelerate our work at Chai.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: verified
+    summary: The home page says the company is building a future where new medicines can be designed
+      with the precision and speed of modern engineering. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.chaidiscovery.com/
+        title: Chai Discovery
+        publisher: Chaidiscovery
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re building a future where new medicines can be designed with the precision and speed of
+          modern engineering.

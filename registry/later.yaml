@@ -1,0 +1,21 @@
+id: later
+name: Later
+country: US
+website: https://later.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a shared mission of uniting marketers and creators to grow together.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://later.com/about/
+        title: Influencer Marketing and Social Media Management | Later
+        publisher: Later
+        accessed: 2026-12-31
+        kind: company
+        quote: "What began as three companies is now one shared mission: uniting marketers and creators to
+          grow together."

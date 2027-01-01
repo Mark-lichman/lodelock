@@ -1,0 +1,52 @@
+id: butterfly-network
+name: Butterfly Network
+country: XX
+website: https://butterflynetwork.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The mission page quotes the founder saying the mission is to make medical imaging
+      accessible to everyone around the world. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.butterflynetwork.com/our-mission
+        title: Our Mission - Butterfly Network
+        publisher: Butterfly Network
+        speaker: Jonathan M. Rothberg, Founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: Our mission is to democratize healthcare by making medical imaging accessible to everyone
+          around the world.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The site says its AI tools support clinical workflows and are not meant to replace clinical
+      judgment, and that its software automates documentation. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.butterflynetwork.com/index.html
+        title: The clear answer in point-of-care ultrasound | Butterfly iQ3
+        publisher: Butterfly Network
+        accessed: 2026-12-31
+        kind: company
+        quote: AI-assisted ultrasound tools, including those in Butterfly devices, are designed to improve
+          consistency in image acquisition and support clinical workflows — not to replace clinical
+          judgment.
+      - url: https://www.butterflynetwork.com/index.html
+        title: The clear answer in point-of-care ultrasound | Butterfly iQ3
+        publisher: Butterfly Network
+        accessed: 2026-12-31
+        kind: company
+        quote: Butterfly's CompassAI™ enterprise software automates documentation, quality assurance, and
+          billing workflows for point-of-care ultrasound programs.

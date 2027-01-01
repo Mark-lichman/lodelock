@@ -1,0 +1,40 @@
+id: quantinuum
+name: Quantinuum
+country: US
+website: https://quantinuum.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The company says it went public in 2026 and trades on Nasdaq. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.quantinuum.com/press-releases/quantinuum-and-bmw-group-expand-landmark-quantum-computing-collaboration-with-new-multi-year-partnership
+        title: Quantinuum and BMW Group Expand Landmark Quantum Computing Collaboration with New Multi-Year
+          Partnership
+        publisher: Quantinuum
+        accessed: 2027-01-01
+        kind: company
+        quote: "Quantinuum, (Nasdaq: QNT), a leading full-stack quantum computing company, has made a $40
+          million strategic investment in Monarch Quantum, a leading developer and manufacturer of
+          advanced photonics technologies."
+  market_pressure:
+    value: listed company
+    tags:
+      - high
+    status: verified
+    summary: The company is listed on Nasdaq. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.quantinuum.com/press-releases/quantinuum-and-bmw-group-expand-landmark-quantum-computing-collaboration-with-new-multi-year-partnership
+        title: Quantinuum and BMW Group Expand Landmark Quantum Computing Collaboration with New Multi-Year
+          Partnership
+        publisher: Quantinuum
+        accessed: 2027-01-01
+        kind: company
+        quote: "Quantinuum, (Nasdaq: QNT), a leading full-stack quantum computing company, has made a $40
+          million strategic investment in Monarch Quantum, a leading developer and manufacturer of
+          advanced photonics technologies."

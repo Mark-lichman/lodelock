@@ -1,0 +1,67 @@
+id: griffin
+name: Griffin
+country: GB
+website: https://www.griffin.com
+last_reviewed: 2026-12-31
+signals:
+  b_corp:
+    value: certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The about page says Griffin is a certified B Corp. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.griffin.com/about
+        title: About - Griffin
+        publisher: Griffin
+        accessed: 2026-12-31
+        kind: company
+        quote: Griffin is a certified B Corp. We’re committed to operating as a bank that is genuinely good
+          for our people, our customers, and our environment.
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company facts page lists venture capital investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.griffin.com/company-facts
+        title: Griffin Company facts - Griffin
+        publisher: Griffin
+        accessed: 2026-12-31
+        kind: company
+        quote: "Venture capital (VC): Notion Capital, EQT Ventures, MassMutual Ventures, NordicNinja,
+          Breega, Seedcamp, Tribe Capital, Octagon Partners"
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company lists venture capital investors. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.griffin.com/company-facts
+        title: Griffin Company facts - Griffin
+        publisher: Griffin
+        accessed: 2026-12-31
+        kind: company
+        quote: "Venture capital (VC): Notion Capital, EQT Ventures, MassMutual Ventures, NordicNinja,
+          Breega, Seedcamp, Tribe Capital, Octagon Partners"
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The sustainability policy states why the company exists. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.griffin.com/sustainability-policy
+        title: Sustainability policy - Griffin
+        publisher: Griffin
+        accessed: 2026-12-31
+        kind: company
+        quote: Griffin exists to provide banking infrastructure that enables more companies to bring
+          financial products to market, expanding access to better financial services while
+          operating as a bank that is genuinely good for its people, its customers and the world.

@@ -1,0 +1,21 @@
+id: phdata
+name: phData
+country: US
+website: https://phdata.io
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - growth_culture
+    status: verified
+    summary: The about page says the company builds a culture that encourages employees to learn and
+      sharpen skills. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.phdata.io/about-us/
+        title: About phData | Data Engineering, Data Strategy, Data Analytics, and Machine Learning
+        publisher: phData
+        accessed: 2027-01-01
+        kind: company
+        quote: Founded by three Cloudera and Thomson Reuters alumni, phData is focused on building a culture
+          that encourages employees to ask questions, take risks, and sharpen skills.

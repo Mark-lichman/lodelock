@@ -1,0 +1,22 @@
+id: dennis-eagle
+name: Dennis Eagle
+country: GB
+website: https://dennis-eagle.co.uk
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: part of the Royal Terberg Group
+    tags:
+      - parent
+    status: verified
+    summary: The site says the company is part of the Royal Terberg Group. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dennis-eagle.co.uk/
+        title: Dennis Eagle UK
+        publisher: Dennis Eagle
+        accessed: 2026-12-31
+        kind: company
+        quote: Part of the Royal Terberg Group, we are known across the waste and recycling sector as a
+          trusted authority when it comes to enriching refuse collections, with an established
+          reputation for supplying innovative solutions that make operators' lives easier.

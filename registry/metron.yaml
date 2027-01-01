@@ -1,0 +1,103 @@
+id: metron
+name: Metron
+country: CH
+website: https://www.metron.ch
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: majority of share votes held by a foundation whose members are the employees
+    tags:
+      - foundation
+    status: verified
+    summary: The co-determination page says a foundation holds 60% of the holding company's share votes
+      and that all employees become members of that foundation. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.metron.ch/ueber-uns/mitbestimmung/
+        title: Mitbestimmung – Metron
+        publisher: Metron
+        accessed: 2026-12-31
+        kind: company
+        quote: Die Stiftung besitzt die Mehrheit der Aktienstimmen der Holding (60%).
+      - url: https://www.metron.ch/ueber-uns/mitbestimmung/
+        title: Mitbestimmung – Metron
+        publisher: Metron
+        accessed: 2026-12-31
+        kind: company
+        quote: Alle Metron-Mitarbeitenden sind mit Stellenantritt automatisch Mitglieder der Metron Stiftung
+          für Mitbestimmung.
+  mission_guardian:
+    value: foundation with majority vote secures employee co-determination
+    tags:
+      - present
+    status: verified
+    summary: The page says the founders set up a foundation to secure employee rights, and that it holds
+      the majority of share votes. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.metron.ch/ueber-uns/mitbestimmung/
+        title: Mitbestimmung – Metron
+        publisher: Metron
+        accessed: 2026-12-31
+        kind: company
+        quote: Damals entstand die «Metron Stiftung für Mitbestimmung», mit der die Firmengründer den
+          Mitarbeitenden weitgehende Rechte sicherten.
+      - url: https://www.metron.ch/ueber-uns/mitbestimmung/
+        title: Mitbestimmung – Metron
+        publisher: Metron
+        accessed: 2026-12-31
+        kind: company
+        quote: Die Stiftung besitzt die Mehrheit der Aktienstimmen der Holding (60%).
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The page says an employee-membership foundation holds the majority of share votes. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.metron.ch/ueber-uns/mitbestimmung/
+        title: Mitbestimmung – Metron
+        publisher: Metron
+        accessed: 2026-12-31
+        kind: company
+        quote: Die Stiftung besitzt die Mehrheit der Aktienstimmen der Holding (60%).
+      - url: https://www.metron.ch/ueber-uns/mitbestimmung/
+        title: Mitbestimmung – Metron
+        publisher: Metron
+        accessed: 2026-12-31
+        kind: company
+        quote: Alle Metron-Mitarbeitenden sind mit Stellenantritt automatisch Mitglieder der Metron Stiftung
+          für Mitbestimmung.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+      - growth_culture
+      - states_purpose
+    status: verified
+    summary: The pages say the firm shapes living spaces for today and tomorrow, lets employees decide
+      on strategy and pay, and sets aside working time for education leave. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.metron.ch/ueber-uns/leitbild/
+        title: Leitbild – Metron
+        publisher: Metron
+        accessed: 2026-12-31
+        kind: company
+        quote: Wir gestalten Lebensräume für heute und morgen.
+      - url: https://www.metron.ch/ueber-uns/leitbild/
+        title: Leitbild – Metron
+        publisher: Metron
+        accessed: 2026-12-31
+        kind: company
+        quote: In unserem selbstverwalteten Unternehmen bestimmen die Mitarbeitenden basisdemokratisch über
+          Unternehmensstrategie und Budgets, Lohnsystem, Arbeitsbedingungen und Gewinnverwendung.
+      - url: https://www.metron.ch/ueber-uns/arbeitskultur/
+        title: Arbeitskultur – Metron
+        publisher: Metron
+        accessed: 2026-12-31
+        kind: company
+        quote: "Stolz sind wir auch auf unser internes Weiterbildungsangebot und den «Bildungsurlaub»: 3 %
+          der Arbeitszeit werden auf ein Bildungsurlaubskonto angespart, das individuell nach
+          frühestens drei Jahren bezogen werden kann, zum Beispiel für eine Reise oder längere
+          Weiterbildung."

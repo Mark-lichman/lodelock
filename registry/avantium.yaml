@@ -1,0 +1,50 @@
+id: avantium
+name: Avantium
+country: NL
+website: https://avantium.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Euronext Amsterdam and Brussels
+    tags:
+      - public
+    status: verified
+    summary: The governance page says the company's shares are listed on Euronext Amsterdam and Euronext
+      Brussels. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://avantium.com/corporate-governance/
+        title: Corporate Governance - Avantium Corporate
+        publisher: Avantium
+        accessed: 2026-12-31
+        kind: company
+        quote: "Avantium’s shares are listed on Euronext Amsterdam and Euronext Brussels (symbol: AVTX)."
+  market_pressure:
+    value: listed on Euronext
+    tags:
+      - high
+    status: verified
+    summary: The governance page says the company's shares are listed on Euronext Amsterdam and Euronext
+      Brussels. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://avantium.com/corporate-governance/
+        title: Corporate Governance - Avantium Corporate
+        publisher: Avantium
+        accessed: 2026-12-31
+        kind: company
+        quote: "Avantium’s shares are listed on Euronext Amsterdam and Euronext Brussels (symbol: AVTX)."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company page states a mission to lead the transition from fossil-based to sustainable
+      plastics and materials. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://avantium.com/our-company/
+        title: Our Company - Avantium Corporate
+        publisher: Avantium
+        accessed: 2026-12-31
+        kind: company
+        quote: At Avantium, our mission is to lead the transition from fossil-based to sustainable plastics
+          and materials by using renewable feedstocks.

@@ -1,0 +1,23 @@
+id: coop57
+name: Coop57
+country: ES
+website: https://coop57.coop
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: verified
+    summary: The home page says the cooperative believes an ethical financial system should be built to
+      serve citizens and the social and solidarity economy. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://coop57.coop/
+        title: Inicio | Coop57
+        publisher: Coop57
+        accessed: 2026-12-31
+        kind: company
+        quote: Estem convençudes que hem d'articular un sistema financer ètic que pugui oferir el major
+          número de respostes possibles a les diferents necessitats financeres de la ciutadania i
+          l'economia social i solidària.

@@ -1,0 +1,20 @@
+id: pantograph
+name: Pantograph
+country: US
+website: https://pantograph.com
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The home page says the company is a public benefit corporation. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://pantograph.com/
+        title: Pantograph
+        publisher: Pantograph
+        accessed: 2026-12-31
+        kind: company
+        quote: Pantograph is a public benefit corporation based in San Francisco.

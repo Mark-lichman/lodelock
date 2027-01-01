@@ -1,0 +1,48 @@
+id: censys
+name: Censys
+country: US
+website: https://censys.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: investor-backed (Series D)
+    tags:
+      - venture
+    status: extracted
+    summary: The careers page says the company's Series D round was led by Morgan Stanley. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://censys.com/careers/
+        title: Careers at Censys Join a Team with Purpose
+        publisher: Censys
+        accessed: 2026-12-31
+        kind: company
+        quote: Read about our Series D raise led by Morgan Stanley .
+  market_pressure:
+    value: investor-backed (Series D)
+    tags:
+      - medium
+    status: extracted
+    summary: The careers page says the company's Series D round was led by Morgan Stanley. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://censys.com/careers/
+        title: Careers at Censys Join a Team with Purpose
+        publisher: Censys
+        accessed: 2026-12-31
+        kind: company
+        quote: Read about our Series D raise led by Morgan Stanley .
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to make the internet safer. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://censys.com/about-censys/
+        title: Censys Built by Cybersecurity Experts for Real-Time Threat Intelligence
+        publisher: Censys
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission is simple but ambitious: to make the internet a safer place."

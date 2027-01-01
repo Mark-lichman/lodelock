@@ -1,0 +1,56 @@
+id: nextech
+name: Nextech
+country: US
+website: https://www.nextech.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The about page says technology should empower the people who deliver care, and the home
+      page says its AI scribe helps providers with documentation so they can end the workday on
+      time. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nextech.com/company/about
+        title: EMR Software | Medical Software Companies | About | Nextech
+        publisher: Nextech
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe technology should empower the people who deliver care, not complicate it.
+      - url: https://www.nextech.com/
+        title: EHR Software &amp; Practice Management for Specialty Physicians | Nextech
+        publisher: Nextech
+        accessed: 2026-12-31
+        kind: company
+        quote: Nextech is building artificial intelligence that helps providers deliver even greater care to
+          their patients and still end the workday on time. Nextech Cora Scribe® is a two-way,
+          intelligently integrated, near real-time scribe for ophthalmology, making documentation
+          effortless.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The careers page states a mission to be the trusted advisor for specialty practices and
+      lists a value of creating an environment where its people can grow. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nextech.com/company/careers
+        title: Careers at Nextech | Join Our Healthcare Technology Team
+        publisher: Nextech
+        accessed: 2026-12-31
+        kind: company
+        quote: To be the trusted advisor for specialty practices, by delivering an intuitive purpose-built
+          technology platform that empowers meaningful provider and patient interactions to improve
+          the health and wellbeing of our communities.
+      - url: https://www.nextech.com/company/careers
+        title: Careers at Nextech | Join Our Healthcare Technology Team
+        publisher: Nextech
+        accessed: 2026-12-31
+        kind: company
+        quote: Creating an environment where our teams and people can grow and thrive.

@@ -1,0 +1,76 @@
+id: william-demant-invest
+name: William Demant Invest
+country: DK
+website: https://www.demantinvest.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: wholly owned by the William Demant Foundation
+    tags:
+      - foundation
+    status: verified
+    summary: The site says the company is wholly owned by the charitable William Demant Foundation.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.demantinvest.com/
+        title: William Demant Invest A/S
+        publisher: William Demant Invest
+        accessed: 2026-12-31
+        kind: company
+        quote: Headquartered in Denmark, William Demant Invest is a highly respected evergreen investment
+          company, wholly owned by the charitable William Demant Foundation and the holding company
+          for William Demant Foundation's investment activities.
+  market_pressure:
+    value: low; foundation-owned
+    tags:
+      - low
+    status: verified
+    summary: The about page says the company is wholly owned by a foundation. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.demantinvest.com/about
+        title: About
+        publisher: William Demant Invest
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 2004, William Demant Invest is wholly owned by William Demant Foundation with
+          identical Board of Directors.
+  mission_guardian:
+    value: owning foundation with the same board
+    tags:
+      - present
+    status: verified
+    summary: A foundation with an identical board owns the company, and the foundation's main purpose is
+      to secure and expand Demant and donate to charter-defined causes. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.demantinvest.com/about
+        title: About
+        publisher: William Demant Invest
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 2004, William Demant Invest is wholly owned by William Demant Foundation with
+          identical Board of Directors.
+      - url: https://www.demantinvest.com/about
+        title: About
+        publisher: William Demant Invest
+        accessed: 2026-12-31
+        kind: company
+        quote: The main purpose of William Demant Foundation is to secure and expand the hearing healthcare
+          company Demant and to donate a share of its net income to charter-defined causes.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a purpose of keeping majority ownership in Demant and securing its
+      competitiveness over time. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.demantinvest.com/about
+        title: About
+        publisher: William Demant Invest
+        accessed: 2026-12-31
+        kind: company
+        quote: Aside from the purpose of maintaining the majority ownership in Demant and securing the
+          longevity of Demant’s commercial competitiveness, William Demant Invest seeks to utilise
+          excess liquidity to increase ownership share in its strategic investments.

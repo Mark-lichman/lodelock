@@ -1,0 +1,38 @@
+id: appzen-inc
+name: AppZen, Inc.
+country: US
+website: https://appzen.com
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - bookkeeping
+    status: verified
+    summary: The home page says AI agents review expense transactions and bring in humans when judgment
+      is needed. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.appzen.com/
+        title: Agentic AI for Accounts Payable and Expense Management | AppZen
+        publisher: AppZen, Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: AI Agents review 100% of expense report and card transactions, approving, rejecting, or
+          requesting changes, and looping in humans when real judgment is needed.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to give teams tools that simplify workflows and reduce costs.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.appzen.com/about-us
+        title: About Us | AppZen
+        publisher: AppZen, Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to empower teams with tools that simplify workflows, reduce costs, and drive
+          smarter decisions.

@@ -1,0 +1,22 @@
+id: transgrid-energy
+name: TransGrid Energy
+country: US
+website: https://transgridenergy.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: subsidiary of Hanwha FutureProof
+    tags:
+      - parent
+    status: verified
+    summary: The company page says it is a wholly-owned subsidiary of another company. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.transgridenergy.com/about/company/
+        title: Company | TransGrid Energy
+        publisher: TransGrid Energy
+        accessed: 2026-12-31
+        kind: company
+        quote: TransGrid Energy is a wholly-owned subsidiary of Hanwha FutureProof, whose mission is to
+          invest in and operate assets across the USA that drive the shift toward a more sustainable
+          future.

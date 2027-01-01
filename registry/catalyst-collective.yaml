@@ -1,0 +1,33 @@
+id: catalyst-collective
+name: Catalyst Collective
+country: XX
+website: https://www.catalystcollective.org
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The home page says the co-op supports co-operatives, collectives and community-led housing
+      and states a vision of a world of co-operation within ecological limits. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.catalystcollective.org/
+        title: Catalyst Collective – Catalyst Collective is a worker’s co-operative supporting other co-ops
+          and collectives.
+        publisher: Catalyst Collective
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a workers’ co-op committed to supporting the development of co-operatives, collectives
+          and community-led housing
+      - url: https://www.catalystcollective.org/
+        title: Catalyst Collective – Catalyst Collective is a worker’s co-operative supporting other co-ops
+          and collectives.
+        publisher: Catalyst Collective
+        accessed: 2026-12-31
+        kind: company
+        quote: A liberated world of co-operation and solidarity where collectives and communities can meet
+          their needs within ecological limits.

@@ -1,0 +1,51 @@
+id: habitat-health
+name: Habitat Health
+country: US
+website: https://habitathealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The about page leadership list names a co-founder as Chief Executive Officer. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://habitathealth.com/about
+        title: What Makes Habitat Health Different | Habitat Health
+        publisher: Habitat Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Matthew Bennett Co-Founder, Chief Executive Officer
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The about page says the company was founded because the current approach to aging fails
+      older adults, and says it is committed to an environment where employees feel safety and
+      belonging. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://habitathealth.com/about
+        title: What Makes Habitat Health Different | Habitat Health
+        publisher: Habitat Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We founded Habitat Health because the current approach to aging fails older adults,
+          caregivers, providers, and health systems.
+      - url: https://habitathealth.com/about
+        title: What Makes Habitat Health Different | Habitat Health
+        publisher: Habitat Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Habitat Health is committed to fostering an environment where both participants and employees
+          feel a sense of safety and belonging.
+      - url: https://habitathealth.com/careers
+        title: Careers | Habitat Health | Habitat Health
+        publisher: Habitat Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We are growth-oriented, constructively seek and share feedback, and take risks and learn from
+          them.

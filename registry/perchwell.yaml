@@ -1,0 +1,50 @@
+id: perchwell
+name: Perchwell
+country: US
+website: https://www.perchwell.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company is backed by multiple listing services and venture capital
+      investors. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.perchwell.com/about
+        title: About Perchwell
+        publisher: Perchwell
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Leading MLSs and VC investors
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company is backed by venture capital investors. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.perchwell.com/about
+        title: About Perchwell
+        publisher: Perchwell
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Leading MLSs and VC investors
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The press kit says the company was born from the belief that residential real estate
+      deserves better technology. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.perchwell.com/about/press-kit
+        title: Perchwell Press Kit
+        publisher: Perchwell
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in New York City, Perchwell was born out of the belief that the residential real
+          estate industry deserves the same caliber of technology that powers the most advanced
+          financial and data platforms in the world.

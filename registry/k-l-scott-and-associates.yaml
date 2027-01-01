@@ -1,0 +1,22 @@
+id: k-l-scott-and-associates
+name: K.L. Scott & Associates
+country: US
+website: https://klscottassociates.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - growth_culture
+    status: verified
+    summary: The company says investing in its people is a priority, through development and mentorship.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://klscottassociates.com/our-people/
+        title: Our People — K.L. Scott & Associates, LLC. %
+        publisher: K.L. Scott & Associates
+        accessed: 2027-01-01
+        kind: company
+        quote: Investing in our people is a priority. Through ongoing professional development, mentorship,
+          and a supportive culture, we empower our team members to grow, thrive, and bring their
+          best to our clients every day.

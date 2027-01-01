@@ -1,0 +1,20 @@
+id: affiniti
+name: Affiniti
+country: US
+website: https://affiniti.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company is building the financial foundation for independent
+      businesses in America. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.affiniti.com/careers
+        title: Affiniti Careers | Build for Independent Businesses
+        publisher: Affiniti
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re building the financial foundation for America’s independent businesses.

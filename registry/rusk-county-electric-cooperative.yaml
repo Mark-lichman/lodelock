@@ -1,0 +1,66 @@
+id: rusk-county-electric-cooperative
+name: Rusk County Electric Cooperative
+country: US
+website: https://www.rcelectric.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The home page says the company is a member-owned cooperative. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rcelectric.org/
+        title: Rusk County Electric Cooperative
+        publisher: Rusk County Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Headquartered in Henderson Texas, Rusk County Electric is a member-owned cooperative serving
+          areas in Rusk, Gregg, Panola, Nacogdoches and Shelby Counties.
+  legal_purpose:
+    value: non-profit cooperative
+    tags:
+      - nonprofit
+    status: verified
+    summary: The FAQ page says the cooperative is non-profit and refunds margins to members. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rcelectric.org/about-us/faqs/
+        title: FAQ's
+        publisher: Rusk County Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Since we are a non-profit cooperative, any margin above operating cost is refunded back to
+          our members as capital credits.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The home page says the cooperative is member-owned. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.rcelectric.org/
+        title: Rusk County Electric Cooperative
+        publisher: Rusk County Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Headquartered in Henderson Texas, Rusk County Electric is a member-owned cooperative serving
+          areas in Rusk, Gregg, Panola, Nacogdoches and Shelby Counties.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states the cooperative's mission. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.rcelectric.org/
+        title: Rusk County Electric Cooperative
+        publisher: Rusk County Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to provide safe, reliable, and affordable service to our members that enhances
+          their quality of life.

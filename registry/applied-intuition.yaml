@@ -1,0 +1,34 @@
+id: applied-intuition
+name: Applied Intuition
+country: US
+website: https://www.appliedintuition.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page identifies a co-founder of the company as its CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.appliedintuition.com/about
+        title: About us | Applied Intuition
+        publisher: Applied Intuition
+        accessed: 2026-12-31
+        kind: company
+        quote: Co-founder and CEO Qasar Younis is the co-founder of Applied Intuition.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to build physical AI that creates a safer, more prosperous
+      world. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.appliedintuition.com/about
+        title: About us | Applied Intuition
+        publisher: Applied Intuition
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to build physical AI that creates a safer, more prosperous world.

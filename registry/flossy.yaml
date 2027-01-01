@@ -1,0 +1,47 @@
+id: flossy
+name: Flossy
+country: US
+website: https://www.flossy.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - sells_headcount_cuts
+      helps:
+        - customer_support
+    status: verified
+    summary: The company says its AI agents let office staff focus on other work and handle inquiries
+      without adding headcount. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.flossy.com/about
+        title: About Us | Flossy
+        publisher: Flossy
+        accessed: 2026-12-31
+        kind: company
+        quote: We build AI agents that handle the conversations, scheduling, and performance coaching that
+          dental front offices depend on so the people running those offices can focus on what they
+          do best.
+      - url: https://www.flossy.com/industries/med-spas
+        title: Med Spas - AI Receptionist | Flossy
+        publisher: Flossy
+        accessed: 2026-12-31
+        kind: company
+        quote: Overflow, after-hours, and new client inquiries handled automatically, without adding
+          headcount or letting a single call go to voicemail.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make interactions between dental practices and patients
+      faster and more human. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.flossy.com/about
+        title: About Us | Flossy
+        publisher: Flossy
+        accessed: 2026-12-31
+        kind: company
+        quote: "Flossy's mission is simple: make every interaction between a dental practice and its
+          patients faster, smarter, and more human for everyone involved."

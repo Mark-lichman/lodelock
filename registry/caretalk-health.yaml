@@ -1,0 +1,40 @@
+id: caretalk-health
+name: CareTalk Health
+country: XX
+website: https://caretalkhealth.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The about page says the company was founded to connect Medicare patients with the care they
+      need. The careers page says shifts are set in advance and staff are not measured on how
+      quickly they move patients along. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://caretalkhealth.com/about-us
+        title: CareTalk Health
+        publisher: CareTalk Health
+        accessed: 2026-12-31
+        kind: company
+        quote: "CareTalk Health was founded by leaders with deep roots in virtual care operations who saw an
+          opportunity to do more: to connect Medicare patients with the care they need, when and
+          where they need it."
+      - url: https://caretalkhealth.com/careers
+        title: CareTalk Health
+        publisher: CareTalk Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Patients need to know someone will be there, so shifts are set and shared in advance. You'll
+          know your hours before you accept the role and you won't be guessing week to week.
+      - url: https://caretalkhealth.com/careers
+        title: CareTalk Health
+        publisher: CareTalk Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Our model is built around unhurried visits. You won't be measured on how quickly you can move
+          someone along.

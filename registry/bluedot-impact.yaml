@@ -1,0 +1,35 @@
+id: bluedot-impact
+name: BlueDot Impact
+country: US
+website: https://bluedot.org
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The contact page says the US entity is a tax-exempt nonprofit organisation under section
+      501(c)(3). Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://bluedot.org/contact
+        title: Contact & legal | BlueDot Impact
+        publisher: BlueDot Impact
+        accessed: 2026-12-31
+        kind: company
+        quote: BlueDot Impact US Inc is a tax-exempt nonprofit organisation recognised under section
+          501(c)(3) of the US Internal Revenue Code.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to build the workforce that protects humanity. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://bluedot.org/about
+        title: About us | BlueDot Impact
+        publisher: BlueDot Impact
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to build the workforce that protects humanity.

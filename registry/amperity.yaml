@@ -1,0 +1,24 @@
+id: amperity
+name: Amperity
+country: US
+website: https://amperity.com
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company says its AI agent proposes work for review and a person approves changes before
+      they are carried out. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://amperity.com/solutions/customer-journey-orchestration
+        title: Customer Journey Orchestration Platform & Tools | Amperity
+        publisher: Amperity
+        accessed: 2027-01-01
+        kind: company
+        quote: Where enabled, Pér, Amperity’s AI agent for customer data, can help you understand available
+          customer data and propose work for review. You approve changes before Pér carries them out
+          in Amperity.

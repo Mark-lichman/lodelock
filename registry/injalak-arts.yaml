@@ -1,0 +1,22 @@
+id: injalak-arts
+name: Injalak Arts
+country: AU
+website: https://injalak.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the organisation is committed to being a viable enterprise that supports
+      the economic and cultural aspirations of its members. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://injalak.com/
+        title: Home - Injalak Arts Centre
+        publisher: Injalak Arts
+        accessed: 2026-12-31
+        kind: company
+        quote: Working closely with Bininj people, Injalak Arts is committed to being a viable enterprise
+          that supports the economic and cultural aspirations of its members.

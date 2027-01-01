@@ -1,0 +1,53 @@
+id: insitro
+name: Insitro
+country: US
+website: https://www.insitro.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The purpose page says the company's CEO founded it in 2018. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.insitro.com/purpose/
+        title: Better Medicine in the Epoch of Machine Learning - insitro
+        publisher: Insitro
+        accessed: 2026-12-31
+        kind: company
+        quote: Our CEO Daphne Koller founded insitro in 2018 to harness these developments on behalf of the
+          many patients in need.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - growth_culture
+    status: verified
+    summary: The purpose page says why the company was founded and states a mission to bring better
+      drugs faster to patients. The join-us page describes training programs and learning
+      opportunities for staff. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.insitro.com/purpose/
+        title: Better Medicine in the Epoch of Machine Learning - insitro
+        publisher: Insitro
+        accessed: 2026-12-31
+        kind: company
+        quote: Our CEO Daphne Koller founded insitro in 2018 to harness these developments on behalf of the
+          many patients in need.
+      - url: https://www.insitro.com/purpose/
+        title: Better Medicine in the Epoch of Machine Learning - insitro
+        publisher: Insitro
+        accessed: 2026-12-31
+        kind: company
+        quote: To bring better drugs faster to the patients who can benefit most, through machine learning
+          and data at scale.
+      - url: https://www.insitro.com/join-us/
+        title: Work With Us - insitro
+        publisher: Insitro
+        accessed: 2026-12-31
+        kind: company
+        quote: Beyond our work, life at insitro includes ample learning opportunities on the job, through
+          internal and external training programs, expert internal and external speakers, and more.

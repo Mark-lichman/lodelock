@@ -1,0 +1,63 @@
+id: conor-byrne-pub
+name: Conor Byrne Pub
+country: US
+website: https://www.conorbyrnepub.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: community-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The FAQ page says employees, musicians and community members formed a cooperative that
+      bought the pub, and that it has over 600 member-owners. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.conorbyrnepub.com/about
+        title: Frequently Asked Questions — Conor Byrne Pub
+        publisher: Conor Byrne Pub
+        accessed: 2026-12-31
+        kind: company
+        quote: In an effort to preserve this Ballard music institution, a group of employees, musicians, and
+          community members came together to form the Conor Byrne Cooperative and purchase Conor
+          Byrne from the previous owners in May 2024.
+      - url: https://www.conorbyrnepub.com/about
+        title: Frequently Asked Questions — Conor Byrne Pub
+        publisher: Conor Byrne Pub
+        accessed: 2026-12-31
+        kind: company
+        quote: With over 600 member-owners and a nonprofit arm fiscally sponsored by Shunpike Arts, we’re
+          committed to investing in our stage, supporting early-career musicians in the Puget Sound,
+          and creating resilient arts programming that’s as diverse as the community we serve.
+  market_pressure:
+    value: "low: owned by member-owners"
+    tags:
+      - low
+    status: verified
+    summary: The FAQ page says the cooperative has over 600 member-owners. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.conorbyrnepub.com/about
+        title: Frequently Asked Questions — Conor Byrne Pub
+        publisher: Conor Byrne Pub
+        accessed: 2026-12-31
+        kind: company
+        quote: With over 600 member-owners and a nonprofit arm fiscally sponsored by Shunpike Arts, we’re
+          committed to investing in our stage, supporting early-career musicians in the Puget Sound,
+          and creating resilient arts programming that’s as diverse as the community we serve.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The FAQ page says the cooperative aims to foster shared ownership while preserving the
+      venue's cultural significance. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.conorbyrnepub.com/about
+        title: Frequently Asked Questions — Conor Byrne Pub
+        publisher: Conor Byrne Pub
+        accessed: 2026-12-31
+        kind: company
+        quote: By transitioning Conor Byrne into a cooperative, we aim to foster a sense of shared
+          ownership, engagement, and responsibility among its stakeholders while also preserving its
+          cultural significance and ensuring its long-term sustainability.

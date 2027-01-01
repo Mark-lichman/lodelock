@@ -1,0 +1,22 @@
+id: tapcheck
+name: Tapcheck
+country: US
+website: https://www.tapcheck.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it offers a better way to get paid to improve employees' lives and
+      communities. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tapcheck.com/careers
+        title: Careers at Tapcheck | Join Our Mission for Financial Freedom
+        publisher: Tapcheck
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re giving everyday people a better way to get paid — an innovative way that improves the
+          lives of employees, increases business productivity, and makes a positive difference in
+          communities.

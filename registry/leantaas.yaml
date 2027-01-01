@@ -1,0 +1,90 @@
+id: leantaas
+name: Leantaas
+country: US
+website: https://leantaas.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: private equity majority-owned
+    tags:
+      - venture
+    status: verified
+    summary: The company overview says a private equity firm made a growth investment and became the
+      majority shareholder. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://leantaas.com/company/overview/
+        title: Overview - LeanTaaS
+        publisher: Leantaas
+        accessed: 2026-12-31
+        kind: company
+        quote: Bain Capital makes a significant growth investment in LeanTaaS and becomes our majority
+          shareholder.
+  market_pressure:
+    value: private equity backed
+    tags:
+      - medium
+    status: verified
+    summary: The company overview says a private equity firm is the majority shareholder. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://leantaas.com/company/overview/
+        title: Overview - LeanTaaS
+        publisher: Leantaas
+        accessed: 2026-12-31
+        kind: company
+        quote: Bain Capital makes a significant growth investment in LeanTaaS and becomes our majority
+          shareholder.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The overview says the company was founded by the person the home page names as its CEO.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://leantaas.com/company/overview/
+        title: Overview - LeanTaaS
+        publisher: Leantaas
+        accessed: 2026-12-31
+        kind: company
+        quote: LeanTaaS is founded by Mohan Giridharadas with $1.35M in seed money.
+      - url: https://leantaas.com/
+        title: "LeanTaaS: AI-Driven Digital Transformation for Healthcare"
+        publisher: Leantaas
+        accessed: 2026-12-31
+        kind: company
+        quote: In Better Healthcare through Math , LeanTaaS CEO Mohan Giridharadas and President Sanjeev
+          Agrawal share the secrets to bending the cost and access curves in healthcare.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - bold_goal
+    status: verified
+    summary: The overview states a long-term vision to optimize patient flow and capacity across the
+      entire continuum of care. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://leantaas.com/company/overview/
+        title: Overview - LeanTaaS
+        publisher: Leantaas
+        accessed: 2026-12-31
+        kind: company
+        quote: Our long-term vision is to be the AI-enabled “air traffic control” that optimizes patient
+          flow and capacity across the entire continuum of care.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says its generative AI removes repetitive tasks from hospital staff workflows
+      so staff can focus on patient care. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://leantaas.com/
+        title: "LeanTaaS: AI-Driven Digital Transformation for Healthcare"
+        publisher: Leantaas
+        accessed: 2026-12-31
+        kind: company
+        quote: Remove mundane, repetitive tasks from staff workflows with human-like conversations rooted in
+          generative AI and automation.

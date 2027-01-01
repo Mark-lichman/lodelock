@@ -1,0 +1,69 @@
+id: consum
+name: Consum
+country: ES
+website: https://www.consum.es
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: cooperative of worker and consumer members
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says Consum is a cooperative of worker members and consumer members, and that its
+      workers are also owners. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.consum.es/sobre-nosotros/conocenos/
+        title: Conócenos | Consum
+        publisher: Consum
+        accessed: 2026-12-31
+        kind: company
+        quote: En 1981, como la cooperativa de consumidores seguía creciendo en tiendas y también en
+          trabajadores, la plantilla pasó a formar parte de la organización como socios de pleno
+          derecho, convirtiéndose Consum en una cooperativa polivalente de socios trabajadores y
+          socios consumidores.
+      - url: https://www.consum.es/
+        title: Supermercados Consum | Juntos es cooperativa
+        publisher: Consum
+        accessed: 2026-12-31
+        kind: company
+        quote: Somos dueños y trabajadores
+  market_pressure:
+    value: low, owned by its members
+    tags:
+      - low
+    status: extracted
+    summary: The site says the cooperative's workers and consumers are its members. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.consum.es/sobre-nosotros/conocenos/
+        title: Conócenos | Consum
+        publisher: Consum
+        accessed: 2026-12-31
+        kind: company
+        quote: En 1981, como la cooperativa de consumidores seguía creciendo en tiendas y también en
+          trabajadores, la plantilla pasó a formar parte de la organización como socios de pleno
+          derecho, convirtiéndose Consum en una cooperativa polivalente de socios trabajadores y
+          socios consumidores.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - long_term_intent
+    status: verified
+    summary: The company states a mission of serving members and customers and a vision of being an
+      independent cooperative. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.consum.es/sobre-nosotros/conocenos/
+        title: Conócenos | Consum
+        publisher: Consum
+        accessed: 2026-12-31
+        kind: company
+        quote: Satisfacer a nuestros socios y clientes con una compra única de calidad, variedad, precio y
+          servicio, basada en la atención y el compromiso de nuestros trabajadores.
+      - url: https://www.consum.es/sobre-nosotros/conocenos/
+        title: Conócenos | Consum
+        publisher: Consum
+        accessed: 2026-12-31
+        kind: company
+        quote: Ser una cooperativa independiente, innovadora, honesta y sostenible en la que comprar con
+          capacidad de elección y buenos precios.

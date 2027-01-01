@@ -1,0 +1,34 @@
+id: seyna
+name: Seyna
+country: FR
+website: https://www.seyna.eu
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page lists investment funds, including a venture capital fund that invested in
+      2025. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.seyna.eu/about-us
+        title: Seyna - About us
+        publisher: Seyna
+        accessed: 2026-12-31
+        kind: company
+        quote: La Banque Postale’s venture capital fund, which invested in 2025.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page says a venture capital fund invested in 2025. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.seyna.eu/about-us
+        title: Seyna - About us
+        publisher: Seyna
+        accessed: 2026-12-31
+        kind: company
+        quote: La Banque Postale’s venture capital fund, which invested in 2025.

@@ -1,0 +1,107 @@
+id: plenful
+name: Plenful
+country: US
+website: https://www.plenful.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page lists several venture investors that back the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.plenful.com/company
+        title: About Plenful | Mission, Team &amp; Careers
+        publisher: Plenful
+        accessed: 2026-12-31
+        kind: company
+        quote: Plenful has received support from investors including Arena Holdings, Notable Capital,
+          Bessemer Venture Partners, TQ Ventures, and Susa Ventures.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company page lists venture investors that back the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.plenful.com/company
+        title: About Plenful | Mission, Team &amp; Careers
+        publisher: Plenful
+        accessed: 2026-12-31
+        kind: company
+        quote: Plenful has received support from investors including Arena Holdings, Notable Capital,
+          Bessemer Venture Partners, TQ Ventures, and Susa Ventures.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page names the company's founder as its CEO. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.plenful.com/company
+        title: About Plenful | Mission, Team &amp; Careers
+        publisher: Plenful
+        accessed: 2026-12-31
+        kind: company
+        quote: Founder and CEO Joy Liu founded Plenful after years running specialty pharmacy operations.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says the company was built on the belief that the people who make care
+      possible deserve better tools. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.plenful.com/company
+        title: About Plenful | Mission, Team &amp; Careers
+        publisher: Plenful
+        accessed: 2026-12-31
+        kind: company
+        quote: "We built Plenful on a simple belief: the people who make care possible deserve better
+          tools."
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - data_entry
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: The site says its AI extracts referral data and takes manual work off pharmacy teams, with
+      staff reviewing AI output before it is final. The company page says it invests in making every
+      employee AI-first. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.plenful.com/company
+        title: About Plenful | Mission, Team &amp; Careers
+        publisher: Plenful
+        accessed: 2026-12-31
+        kind: company
+        quote: Our AI agents take manual work off pharmacy teams’ plates.
+      - url: https://www.plenful.com/
+        title: Plenful | Indispensable AI for the Future of Pharmacy
+        publisher: Plenful
+        accessed: 2026-12-31
+        kind: company
+        quote: AI proposes and your team reviews and confirms before anything is final.
+      - url: https://www.plenful.com/
+        title: Plenful | Indispensable AI for the Future of Pharmacy
+        publisher: Plenful
+        accessed: 2026-12-31
+        kind: company
+        quote: Plenful's pharmacy-specialized AI splits, classifies and extracts data from every referral
+          packet, including batch faxes with multiple patients and handwritten pages.
+      - url: https://www.plenful.com/company
+        title: About Plenful | Mission, Team &amp; Careers
+        publisher: Plenful
+        accessed: 2026-12-31
+        kind: company
+        quote: "Internally, making every teammate AI-first is one of our biggest investments: everyone gets
+          enterprise tools like Claude and/or Codex on day one, plus training and a team that
+          approves new tools fast."

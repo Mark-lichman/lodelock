@@ -1,0 +1,49 @@
+id: uncovr
+name: Uncovr
+country: US
+website: https://uncovr.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page says the company raised a round led by a venture firm. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://uncovr.ai/
+        title: Uncovr - Automatically turn your surgical videos into reports
+        publisher: Uncovr
+        accessed: 2026-12-31
+        kind: company
+        quote: Uncovr raises $7 million led by Index Ventures
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it raised money from a venture firm. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://uncovr.ai/
+        title: Uncovr - Automatically turn your surgical videos into reports
+        publisher: Uncovr
+        accessed: 2026-12-31
+        kind: company
+        quote: Uncovr raises $7 million led by Index Ventures
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to remove the documentation burden from surgeons. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://uncovr.ai/about
+        title: Uncovr | Our team
+        publisher: Uncovr
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission is to take away the documentation pain so surgeons can focus on what they do
+          best: surgery."

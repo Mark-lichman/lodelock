@@ -1,0 +1,36 @@
+id: motion-twin
+name: Motion Twin
+country: FR
+website: https://motiontwin.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: worker cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The page says the studio is organized as a worker cooperative with no hierarchy. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://motiontwin.com/
+        title: Motion Twin
+        publisher: Motion Twin
+        accessed: 2026-12-31
+        kind: company
+        quote: Organized as a worker cooperative, with no hierarchy, we choose our projects, our objectives
+          and our working structure together.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The page says the studio is a worker cooperative, so its owners are its workers. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://motiontwin.com/
+        title: Motion Twin
+        publisher: Motion Twin
+        accessed: 2026-12-31
+        kind: company
+        quote: Organized as a worker cooperative, with no hierarchy, we choose our projects, our objectives
+          and our working structure together.

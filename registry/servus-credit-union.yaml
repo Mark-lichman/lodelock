@@ -1,0 +1,80 @@
+id: servus-credit-union
+name: Servus Credit Union
+country: CA
+website: https://www.servus.ca
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The community page says Servus is a member-owned credit union. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://servus.ca/about/our-impact/community
+        title: Servus Credit Union - Community
+        publisher: Servus Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a member-owned credit union, it's only natural that we help build up neighbourhoods such
+          as yours by supporting worthy causes.
+  market_pressure:
+    value: "low: member-owned"
+    tags:
+      - low
+    status: verified
+    summary: The community page says Servus is a member-owned credit union. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://servus.ca/about/our-impact/community
+        title: Servus Credit Union - Community
+        publisher: Servus Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a member-owned credit union, it's only natural that we help build up neighbourhoods such
+          as yours by supporting worthy causes.
+  capital_allocation:
+    value: invests and shares profit with members
+    tags:
+      - balanced
+    status: verified
+    summary: The organization page says Servus invests in its sustainability and shares profits with
+      members. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://servus.ca/about/our-story/our-organization
+        title: Servus Credit Union - Our Organization
+        publisher: Servus Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We work to invest in the sustainability of Servus and share our profits with our members.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The careers page states a purpose of reimagining financial fitness and commitments to
+      employee belonging and development. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://servus.ca/about/our-story/careers
+        title: Servus Credit Union - Careers
+        publisher: Servus Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: "A great career contributes to your community through our noble purpose: reimagining
+          financial fitness."
+      - url: https://servus.ca/about/our-story/careers
+        title: Servus Credit Union - Careers
+        publisher: Servus Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We commit to building a culture of belonging that makes a real difference.
+      - url: https://servus.ca/about/our-story/careers
+        title: Servus Credit Union - Careers
+        publisher: Servus Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We invest in the future of our employees, supporting their growth and development.

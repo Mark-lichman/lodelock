@@ -1,0 +1,22 @@
+id: tem
+name: tem
+country: GB
+website: https://www.tem.energy
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company says it is building new transaction infrastructure to make energy more
+      affordable and efficient. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tem.energy/
+        title: tem energy | Business energy without wholesale markups
+        publisher: tem
+        accessed: 2026-12-31
+        kind: company
+        quote: We're building the new transaction rails for a modern energy market, making energy more
+          affordable and efficient - with nothing to hide.

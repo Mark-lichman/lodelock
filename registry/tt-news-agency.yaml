@@ -1,0 +1,37 @@
+id: tt-news-agency
+name: TT News Agency
+country: XX
+website: https://tt.se
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: owned by Swedish media houses
+    tags:
+      - parent
+    status: extracted
+    summary: The about page says the agency is privately owned by large Swedish media houses. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://tt.se/about-us
+        title: About TT News Agency
+        publisher: TT News Agency
+        accessed: 2026-12-31
+        kind: company
+        quote: TT News Agency is privately owned by the largest Swedish media houses (Bonnier, Schibsted and
+          NTM) and stands absolutely free from any government, religious or political spheres.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to convey fast, impartial and reliable news to the media
+      market. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://tt.se/about-us
+        title: About TT News Agency
+        publisher: TT News Agency
+        accessed: 2026-12-31
+        kind: company
+        quote: The agency's mission has always been to convey fast, impartial and reliable news to the media
+          market.

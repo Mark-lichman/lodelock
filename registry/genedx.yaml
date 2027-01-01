@@ -1,0 +1,51 @@
+id: genedx
+name: GeneDx
+country: US
+website: https://genedx.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page states a belief that everyone deserves personalized care and names a future
+      where any genetic disorder is diagnosed quickly. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.genedx.com/about
+        title: About GeneDx | Advancing Genomic Medicine and Rare Disease Diagnosis
+        publisher: GeneDx
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe everyone deserves personalized care—and that it begins with a genetic diagnosis.
+      - url: https://www.genedx.com/about
+        title: About GeneDx | Advancing Genomic Medicine and Rare Disease Diagnosis
+        publisher: GeneDx
+        accessed: 2026-12-31
+        kind: company
+        quote: We see a future where any genetic disorder is diagnosed quickly to prevent disease
+          progression and ensure long and healthy lives for all.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The page says the company's AI tools do not replace clinical judgment and that a genetics
+      expert reviews and signs off each case. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.genedx.com/providers/infinity
+        title: GeneDx Infinity | The largest rare disease dataset, powering progress
+        publisher: GeneDx
+        accessed: 2026-12-31
+        kind: company
+        quote: Our AI tools are trained on more real diagnostic cases than any other lab. They don't replace
+          clinical judgment, they guide our team to focus where their expertise matters most.
+      - url: https://www.genedx.com/providers/infinity
+        title: GeneDx Infinity | The largest rare disease dataset, powering progress
+        publisher: GeneDx
+        accessed: 2026-12-31
+        kind: company
+        quote: Each case is reviewed and signed off by a genetics expert.

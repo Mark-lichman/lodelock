@@ -1,0 +1,35 @@
+id: valimail-inc
+name: Valimail Inc.
+country: US
+website: https://www.valimail.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: part of DigiCert
+    tags:
+      - parent
+    status: verified
+    summary: The about page says the company is part of DigiCert. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.valimail.com/about/
+        title: About Us | Valimail
+        publisher: Valimail Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: Valimail is part of DigiCert, backed by experienced leadership shaping the future of digital
+          trust.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to make email identity as reliable as digital trust.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.valimail.com/about/
+        title: About Us | Valimail
+        publisher: Valimail Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to make email identity as reliable as digital trust itself.

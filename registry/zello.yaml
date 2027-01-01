@@ -1,0 +1,34 @@
+id: zello
+name: Zello
+country: US
+website: https://zello.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names two investment firms that led new funding. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://zello.com/about-us/
+        title: About | Zello
+        publisher: Zello
+        accessed: 2026-12-31
+        kind: company
+        quote: New funding led by Virgo Capital and Recurring Capital Partners.
+  market_pressure:
+    value: backed by private investment firms
+    tags:
+      - medium
+    status: verified
+    summary: The company states that investment firms led its funding. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://zello.com/about-us/
+        title: About | Zello
+        publisher: Zello
+        accessed: 2026-12-31
+        kind: company
+        quote: New funding led by Virgo Capital and Recurring Capital Partners.

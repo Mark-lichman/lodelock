@@ -1,0 +1,54 @@
+id: bestow
+name: Bestow
+country: US
+website: https://www.bestow.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the company's CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.bestow.com/about
+        title: About | Bestow
+        publisher: Bestow
+        accessed: 2026-12-31
+        kind: company
+        quote: Melbourne O’Banion is Bestow's CEO and co-founder, guiding the company’s vision to modernize
+          the life insurance industry.
+  founder_mission:
+    value: employee health comes first
+    tags:
+      - people_commitment
+    status: verified
+    summary: The careers page says employee and family health comes first, with fully funded healthcare
+      for full-time employees, and lists equity and bonus opportunities for all employees. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bestow.com/careers
+        title: Join The Team | Bestow
+        publisher: Bestow
+        accessed: 2026-12-31
+        kind: company
+        quote: The health of our employees and their families comes first. We offer high-quality,
+          fully-funded dental, vision, physical and mental healthcare to all full-time employees,
+          dependents, spouses, and domestic partners.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The home page says its underwriting supports automated paths alongside referral to
+      underwriters and full human underwriting. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.bestow.com/
+        title: Bestow
+        publisher: Bestow
+        accessed: 2026-12-31
+        kind: company
+        quote: Support multiple underwriting paths, including STP, refer to underwriting, and full human
+          underwriting.

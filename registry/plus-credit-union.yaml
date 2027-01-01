@@ -1,0 +1,52 @@
+id: plus-credit-union
+name: Plus Credit Union
+country: US
+website: https://www.pluscu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the credit union is member-owned with a board elected by the
+      membership. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://pluscu.org/about-us
+        title: About Us | Las Vegas, NV | Plus CU
+        publisher: Plus Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Plus Credit Union is a member-owned financial organization with its own Board of Directors
+          elected by the membership.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The about page says the credit union is member-owned. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://pluscu.org/about-us
+        title: About Us | Las Vegas, NV | Plus CU
+        publisher: Plus Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Plus Credit Union is a member-owned financial organization with its own Board of Directors
+          elected by the membership.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the credit union's mission. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://pluscu.org/about-us
+        title: About Us | Las Vegas, NV | Plus CU
+        publisher: Plus Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to assist our members in achieving their financial goals by providing
+          innovative and adaptive financial services through a highly qualified staff and a
+          financially solid credit union.

@@ -1,0 +1,68 @@
+id: biosphere
+name: Biosphere
+country: US
+website: https://biosphere.io
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says named investors back the company. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://biosphere.io/about
+        title: Biosphere - About
+        publisher: Biosphere
+        accessed: 2026-12-31
+        kind: company
+        quote: Biosphere was founded in 2022 by Brian Heligman and Arye Lipman, with significant backing
+          from world-class investors Lower Carbon, VXI Capital, Founders Fund, and GS Futures.
+  founder_control:
+    value: founders lead the company
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the two founders are now leading the team. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://biosphere.io/about
+        title: Biosphere - About
+        publisher: Biosphere
+        accessed: 2026-12-31
+        kind: company
+        quote: Biosphere was founded in 2022 by Brian Heligman and Arye Lipman, with significant backing
+          from world-class investors Lower Carbon, VXI Capital, Founders Fund, and GS Futures.
+          They’re now leading a small, passionate team with expertise in manufacturing everything
+          from commercial-scale fermentation products and robotic greenhouses, to thin-film
+          semiconductors and high throughput bioinformatics pipelines.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says venture investors back it. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://biosphere.io/about
+        title: Biosphere - About
+        publisher: Biosphere
+        accessed: 2026-12-31
+        kind: company
+        quote: Biosphere was founded in 2022 by Brian Heligman and Arye Lipman, with significant backing
+          from world-class investors Lower Carbon, VXI Capital, Founders Fund, and GS Futures.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to help customers scale production of new bioproducts.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://biosphere.io/
+        title: Biosphere
+        publisher: Biosphere
+        accessed: 2026-12-31
+        kind: company
+        quote: Our Mission is to Help You Scale Production of New Bioproducts.

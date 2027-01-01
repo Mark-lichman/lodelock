@@ -1,0 +1,24 @@
+id: nosis-bio
+name: Nosis Bio
+country: US
+website: https://www.nosisbio.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page says the company was founded to address cell-specific delivery in RNA
+      therapeutics and aspires to end chronic disease. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.nosisbio.com/about
+        title: About | Nosis Bio
+        publisher: Nosis Bio
+        accessed: 2026-12-31
+        kind: company
+        quote: "Nosis was founded to address the largest unmet need in RNA therapeutic development:
+          cell-specific delivery. We aspire to end chronic disease by changing the cost and risk
+          curve of new therapeutic development."

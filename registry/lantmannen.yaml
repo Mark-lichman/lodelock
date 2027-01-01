@@ -1,0 +1,37 @@
+id: lantmannen
+name: Lantmännen
+country: XX
+website: https://www.lantmannen.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: agricultural cooperative owned by Swedish farmers
+    tags:
+      - cooperative
+    status: verified
+    summary: The home page says the company is an agricultural cooperative owned by Swedish farmers.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lantmannen.com/
+        title: Responsibility from Field to Fork | Lantm&#xE4;nnen
+        publisher: Lantmännen
+        accessed: 2026-12-31
+        kind: company
+        quote: Lantmännen is an agricultural cooperative owned by Swedish farmers and is Northern Europe's
+          leading player in agriculture, machinery, bioenergy and food.
+  market_pressure:
+    value: low, farmer-owned cooperative
+    tags:
+      - low
+    status: verified
+    summary: The home page says the company is a cooperative owned by Swedish farmers. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lantmannen.com/
+        title: Responsibility from Field to Fork | Lantm&#xE4;nnen
+        publisher: Lantmännen
+        accessed: 2026-12-31
+        kind: company
+        quote: Lantmännen is an agricultural cooperative owned by Swedish farmers and is Northern Europe's
+          leading player in agriculture, machinery, bioenergy and food.

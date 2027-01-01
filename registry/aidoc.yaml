@@ -1,0 +1,25 @@
+id: aidoc
+name: Aidoc
+country: XX
+website: https://www.aidoc.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The about page says the company believes technology should serve medicine by empowering
+      physicians and helping them be more effective. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.aidoc.com/about/
+        title: Learn About Aidoc | Aidoc
+        publisher: Aidoc
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe that technology should serve medicine by empowering physicians and helping them to
+          be more effective and efficient.

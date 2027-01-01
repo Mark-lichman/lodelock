@@ -1,0 +1,53 @@
+id: near-fm
+name: Near FM
+country: IE
+website: https://nearfm.ie
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The about page describes the Near Media Co-op as a not-for-profit community media project.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://nearfm.ie/about-the-media-co-op/
+        title: About the Near Media Co-Op &#8211; Near FM
+        publisher: Near FM
+        accessed: 2026-12-31
+        kind: company
+        quote: Near Media Co-op is a not-for-profit community media project operating across the northside
+          of Dublin City and beyond.
+  ownership:
+    value: communally owned co-operative
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the station is communally owned and operated by a democratic
+      co-operative. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://nearfm.ie/about-us/
+        title: About Us &#8211; Near FM
+        publisher: Near FM
+        accessed: 2026-12-31
+        kind: company
+        quote: It is a Coimisiún na Meán licensed, communally owned, not-for-profit radio station. It is
+          operated by a democratic co-operative, open to all organisations and individuals living or
+          working in the Northside of Dublin.
+  market_pressure:
+    value: low, owned by a co-operative
+    tags:
+      - low
+    status: verified
+    summary: The about page says the station is communally owned and run by a democratic co-operative.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://nearfm.ie/about-us/
+        title: About Us &#8211; Near FM
+        publisher: Near FM
+        accessed: 2026-12-31
+        kind: company
+        quote: It is a Coimisiún na Meán licensed, communally owned, not-for-profit radio station. It is
+          operated by a democratic co-operative, open to all organisations and individuals living or
+          working in the Northside of Dublin.

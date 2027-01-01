@@ -1,0 +1,47 @@
+id: freenome
+name: Freenome
+country: XX
+website: https://www.freenome.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The pages state a vision since 2014 to detect cancer at its earliest stages, and the
+      careers page says equity is granted to every U.S. full-time employee and that the goal is to
+      help staff thrive. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.freenome.com/our-company/
+        title: Our Company | Learn About Freenome&#039;s Team
+        publisher: Freenome
+        accessed: 2026-12-31
+        kind: company
+        quote: Since 2014, Freenome has had a clear vision—to detect cancer in its earliest, most treatable
+          stages.
+      - url: https://www.freenome.com/careers/
+        title: Freenome Careers | View Current Job Opportunities
+        publisher: Freenome
+        speaker: Riley Ennis, Co-founder and Chief Product Officer
+        accessed: 2026-12-31
+        kind: leader
+        quote: It was clear that to make a real dent in ending cancer, we needed to improve the entire
+          concept of early detection.
+      - url: https://www.freenome.com/careers/
+        title: Freenome Careers | View Current Job Opportunities
+        publisher: Freenome
+        accessed: 2026-12-31
+        kind: company
+        quote: We grant equity packages to every U.S. full-time employee, providing a genuine stake in
+          achieving our mission and objectives.
+      - url: https://www.freenome.com/careers/
+        title: Freenome Careers | View Current Job Opportunities
+        publisher: Freenome
+        accessed: 2026-12-31
+        kind: company
+        quote: Our goal is to help all team members thrive both personally and professionally, and to make
+          sure they feel valued, supported and set up for success.

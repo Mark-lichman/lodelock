@@ -1,0 +1,51 @@
+id: enova-international
+name: Enova International
+country: US
+website: https://enova.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on NYSE
+    tags:
+      - public
+    status: verified
+    summary: The home page gives the company's New York Stock Exchange ticker. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.enova.com/
+        title: Enova International - Work Someplace Awesome.
+        publisher: Enova International
+        accessed: 2026-12-31
+        kind: company
+        quote: Enova International ( NYSE:ENVA ) is a leading financial technology company that provides
+          online financial services through our machine learning-powered Colossus™ platform.
+  market_pressure:
+    value: listed on NYSE
+    tags:
+      - high
+    status: verified
+    summary: The company's shares are listed on the New York Stock Exchange. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.enova.com/
+        title: Enova International - Work Someplace Awesome.
+        publisher: Enova International
+        accessed: 2026-12-31
+        kind: company
+        quote: Enova International ( NYSE:ENVA ) is a leading financial technology company that provides
+          online financial services through our machine learning-powered Colossus™ platform.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: verified
+    summary: The home page states a vision of closing the world's credit gap. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.enova.com/
+        title: Enova International - Work Someplace Awesome.
+        publisher: Enova International
+        accessed: 2026-12-31
+        kind: company
+        quote: It’s what enables us to consistently deliver results and achieve our vision of closing the
+          world’s credit gap.

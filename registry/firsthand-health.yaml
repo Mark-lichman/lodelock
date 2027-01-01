@@ -1,0 +1,30 @@
+id: firsthand-health
+name: firsthand Health
+country: US
+website: https://www.firsthandcares.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The site states a commitment to helping people with serious mental and physical health
+      challenges, and a vision of a world where they live their best lives. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.firsthandcares.com/
+        title: firsthand
+        publisher: firsthand Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re committed to helping individuals living with serious mental and physical health
+          challenges to live their best lives.
+      - url: https://www.firsthandcares.com/who-we-are
+        title: Who We Are — firsthand
+        publisher: firsthand Health
+        accessed: 2026-12-31
+        kind: company
+        quote: A world where individuals living with serious mental and physical illnesses live their best
+          possible lives.

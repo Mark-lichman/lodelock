@@ -1,0 +1,36 @@
+id: coop-amba
+name: Coop amba
+country: XX
+website: https://forening.coop.dk
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: owned by its members
+    tags:
+      - cooperative
+    status: verified
+    summary: The page says the company has been owned by its members since its 1866 founding as a
+      consumer society. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://forening.coop.dk/
+        title: Forside
+        publisher: Coop amba
+        accessed: 2026-12-31
+        kind: company
+        quote: Lige siden vi i 1866 stiftede den brugsforening, som i dag er blevet til Coop, har vi været
+          ejet af vores medlemmer og handlet i fællesskab.
+  market_pressure:
+    value: member-owned
+    tags:
+      - low
+    status: verified
+    summary: The page says the members jointly own the company. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://forening.coop.dk/
+        title: Forside
+        publisher: Coop amba
+        accessed: 2026-12-31
+        kind: company
+        quote: Sammen ejer vi Coop, og sammen har vi meget større handlekraft.

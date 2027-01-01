@@ -1,0 +1,22 @@
+id: perpay
+name: Perpay
+country: US
+website: https://perpay.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to improve quality of life through simple, inclusive and
+      transparent financial products. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://perpay.com/careers
+        title: Careers at Perpay
+        publisher: Perpay
+        accessed: 2027-01-01
+        kind: company
+        quote: We are on a mission to improve quality of life through simple, inclusive, and transparent
+          financial products.

@@ -1,0 +1,31 @@
+id: interrahealth
+name: Interrahealth
+country: US
+website: https://interrahealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The company page states a mission to simplify healthcare decisions for providers and
+      patients. The careers page says its people come first and describes the support it offers
+      staff. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://interrahealth.com/about/company/
+        title: About Our Company | Interra Health
+        publisher: Interrahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We simplify complex healthcare decisions by delivering accurate information to providers, and
+          empowering care teams and patients with trusted, personalized insight on how to access and
+          pay for care.
+      - url: https://interrahealth.com/about/careers/
+        title: Careers | Interra Health
+        publisher: Interrahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: At Interra Health, our people come first. We offer great perks and a supportive culture
+          because we know that when our team thrives, so do our customers.

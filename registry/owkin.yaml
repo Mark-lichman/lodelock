@@ -1,0 +1,117 @@
+id: owkin
+name: Owkin
+country: US
+website: https://www.owkin.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed, with biopharma investors
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company raised money from biopharma companies and venture funds.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.owkin.com/about-us
+        title: About Owkin | The AI Scientist for Biomedical Research
+        publisher: Owkin
+        accessed: 2026-12-31
+        kind: company
+        quote: Million dollars raised from leading biopharma companies (Sanofi & BMS) and venture funds
+          (F-Prime, Google Ventures & Bpifrance Large Ventures, among others)
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page says the company raised money from venture funds. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.owkin.com/about-us
+        title: About Owkin | The AI Scientist for Biomedical Research
+        publisher: Owkin
+        accessed: 2026-12-31
+        kind: company
+        quote: Million dollars raised from leading biopharma companies (Sanofi & BMS) and venture funds
+          (F-Prime, Google Ventures & Bpifrance Large Ventures, among others)
+  founder_control:
+    value: founder-led
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the company is founder-led and names its two founders. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.owkin.com/about-us
+        title: About Owkin | The AI Scientist for Biomedical Research
+        publisher: Owkin
+        accessed: 2026-12-31
+        kind: company
+        quote: Owkin is founder-led
+      - url: https://www.owkin.com/about-us
+        title: About Owkin | The AI Scientist for Biomedical Research
+        publisher: Owkin
+        accessed: 2026-12-31
+        kind: company
+        quote: Thomas Clozel, MD, Oncologist, and Gilles Wainrib, PhD, Professor of Machine Learning
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The about page states the conviction the company was founded on and an ambition to build an
+      autonomous AI scientist exceeding human performance in life science. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.owkin.com/about-us
+        title: About Owkin | The AI Scientist for Biomedical Research
+        publisher: Owkin
+        accessed: 2026-12-31
+        kind: company
+        quote: "Founded in 2016 by a clinical oncologist and a machine learning pioneer, Owkin was built on
+          a single conviction: AI applied to multimodal patient data should do science, not just
+          support it."
+      - url: https://www.owkin.com/about-us
+        title: About Owkin | The AI Scientist for Biomedical Research
+        publisher: Owkin
+        accessed: 2026-12-31
+        kind: company
+        quote: "We are working towards biological artificial superintelligence: an autonomous,
+          self-improving AI Scientist that exceeds human performance across all life science domains
+          and is capable of running large parts of drug discovery on its own."
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The about page says its AI scientist works alongside pharmaceutical research teams with
+      scientists shaping every hypothesis, decision and discovery, and states an ambition for an AI
+      scientist that can run large parts of drug discovery on its own. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.owkin.com/about-us
+        title: About Owkin | The AI Scientist for Biomedical Research
+        publisher: Owkin
+        accessed: 2026-12-31
+        kind: company
+        quote: Owkin builds K Pro - an AI scientist that works alongside pharmaceutical research teams to
+          power discovery and strategic decision-making.
+      - url: https://www.owkin.com/about-us
+        title: About Owkin | The AI Scientist for Biomedical Research
+        publisher: Owkin
+        accessed: 2026-12-31
+        kind: company
+        quote: K Pro autonomously orchestrates a suite of AI skills and tools to decode complex biology and
+          accelerate research, with scientists shaping every hypothesis, decision, and discovery.
+      - url: https://www.owkin.com/about-us
+        title: About Owkin | The AI Scientist for Biomedical Research
+        publisher: Owkin
+        accessed: 2026-12-31
+        kind: company
+        quote: "We are working towards biological artificial superintelligence: an autonomous,
+          self-improving AI Scientist that exceeds human performance across all life science domains
+          and is capable of running large parts of drug discovery on its own."

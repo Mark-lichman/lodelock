@@ -1,0 +1,21 @@
+id: inbolt
+name: Inbolt
+country: FR
+website: https://www.inbolt.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to transform manufacturing automation. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.inbolt.com/about-us/
+        title: About Us - Inbolt
+        publisher: Inbolt
+        accessed: 2026-12-31
+        kind: company
+        quote: What began as a vision-guided robotics project has grown into a mission to transform
+          manufacturing automation.

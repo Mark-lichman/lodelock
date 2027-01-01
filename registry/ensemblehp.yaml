@@ -1,0 +1,60 @@
+id: ensemblehp
+name: Ensemblehp
+country: US
+website: https://www.ensemblehp.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The leadership page says one executive founded the company, and the about page names the
+      same person as CEO. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ensemblehp.com/about-us/leadership/
+        title: Find an RCM Executive | Ensemble
+        publisher: Ensemblehp
+        accessed: 2026-12-31
+        kind: company
+        quote: He founded Ensemble in 2014 and infused his passion for innovation and excellence into the
+          company’s core.
+      - url: https://www.ensemblehp.com/about-us/
+        title: Revenue Cycle Management Jobs | Ensemble
+        publisher: Ensemblehp
+        accessed: 2026-12-31
+        kind: company
+        quote: Ensemble Health Partners CEO Judson Ivy speaks to the Budner family about their health care
+          journey.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The about page states why the company was founded, puts staff engagement at the core of
+      decisions and describes development programs. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.ensemblehp.com/about-us/
+        title: Revenue Cycle Management Jobs | Ensemble
+        publisher: Ensemblehp
+        accessed: 2026-12-31
+        kind: company
+        quote: We were founded in 2014 with the purpose of redefining the possible in healthcare by
+          empowering people to be the difference.
+      - url: https://www.ensemblehp.com/about-us/
+        title: Revenue Cycle Management Jobs | Ensemble
+        publisher: Ensemblehp
+        accessed: 2026-12-31
+        kind: company
+        quote: Our people are our number one asset and associate engagement is at the core of corporate
+          decision-making.
+      - url: https://www.ensemblehp.com/about-us/
+        title: Revenue Cycle Management Jobs | Ensemble
+        publisher: Ensemblehp
+        accessed: 2026-12-31
+        kind: company
+        quote: Ensemble offers extensive virtual curriculum, mentorship programs, career development
+          resources and certifications.

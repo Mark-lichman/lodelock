@@ -1,0 +1,69 @@
+id: jasper-newton-electric-cooperative
+name: Jasper-Newton Electric Cooperative
+country: US
+website: https://www.jnec.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says the local Touchstone Energy cooperative is owned and operated by the members
+      it serves. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.jnec.com/what-are-touchstone-energy-cooperatives
+        title: What are Touchstone Energy Cooperatives? | Jasper-Newton Electric Cooperative, Inc
+        publisher: Jasper-Newton Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Despite this growth, your local Touchstone Energy cooperative is owned and operated by the
+          members it serves, giving everyone in your community a democratic voice in how the
+          cooperative is managed.
+  market_pressure:
+    value: low, owned by its members
+    tags:
+      - low
+    status: verified
+    summary: The site says the cooperative is owned and operated by its members. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.jnec.com/what-are-touchstone-energy-cooperatives
+        title: What are Touchstone Energy Cooperatives? | Jasper-Newton Electric Cooperative, Inc
+        publisher: Jasper-Newton Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Despite this growth, your local Touchstone Energy cooperative is owned and operated by the
+          members it serves, giving everyone in your community a democratic voice in how the
+          cooperative is managed.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The site describes its electric cooperative as a not-for-profit entity. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.jnec.com/what-are-touchstone-energy-cooperatives
+        title: What are Touchstone Energy Cooperatives? | Jasper-Newton Electric Cooperative, Inc
+        publisher: Jasper-Newton Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: As a not-for-profit entity, members know they can trust their electric cooperative because it
+          was created to deliver on the promise of providing safe, reliable, and affordable
+          electricity to member-owners – not to generate money for shareholders.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the cooperative was formed in 1943 to bring electric service to rural
+      Jasper and Newton counties. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.jnec.com/about-jnec
+        title: About JNEC | Jasper-Newton Electric Cooperative, Inc
+        publisher: Jasper-Newton Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Jasper-Newton Electric Cooperative was formed on June 7, 1943, for the purpose of building
+          electric service to the rural areas of Jasper and Newton counties.

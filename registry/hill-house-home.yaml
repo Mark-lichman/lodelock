@@ -1,0 +1,21 @@
+id: hill-house-home
+name: Hill House Home
+country: US
+website: https://hillhousehome.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page describes the founder as the company's CEO. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hillhousehome.com/pages/about-us
+        title: About Us – Hill House Home
+        publisher: Hill House Home
+        accessed: 2026-12-31
+        kind: company
+        quote: As the Founder and CEO, Nell’s unique design aesthetic and customer-centric approach has
+          helped build a fiercely loyal and engaged Hill House Home community.

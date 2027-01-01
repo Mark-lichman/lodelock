@@ -1,0 +1,38 @@
+id: peregrine-technologies
+name: Peregrine Technologies
+country: US
+website: https://peregrine.io
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The home page says the optional AI is built to support human-led decisions and action.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://peregrine.io/
+        title: Peregrine data integration platform
+        publisher: Peregrine Technologies
+        accessed: 2027-01-01
+        kind: company
+        quote: AI is an optional, secure capability that only draws from authorized data, with answers
+          traceable to the source, and built to support human-led decisions and action.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states why the company exists. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://peregrine.io/careers
+        title: "Careers at Peregrine: Solve the world's hardest problems | Peregrine"
+        publisher: Peregrine Technologies
+        accessed: 2027-01-01
+        kind: company
+        quote: We exist to help the world's most critical organizations solve their hardest problems — the
+          ones that shape the safety, stability, and strength of entire communities.

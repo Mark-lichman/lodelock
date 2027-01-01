@@ -1,0 +1,38 @@
+id: re-build-manufacturing
+name: Re:Build Manufacturing
+country: US
+website: https://rebuildmanufacturing.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the chief executive. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://rebuildmanufacturing.com/about/
+        title: Our Role in U.S. Manufacturing | Re:Build Manufacturing
+        publisher: Re:Build Manufacturing
+        accessed: 2026-12-31
+        kind: company
+        quote: Miles Arnone is the CEO of Re:Build, which he co-founded in 2020 alongside Jeff Wilke and
+          William Barker to help revitalize the U.S. manufacturing base.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a purpose of building a better long-term future for stakeholders
+      through a new model of industrialization. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://rebuildmanufacturing.com/about/
+        title: Our Role in U.S. Manufacturing | Re:Build Manufacturing
+        publisher: Re:Build Manufacturing
+        accessed: 2026-12-31
+        kind: company
+        quote: "Re:Build’s leadership is unified in its purpose: build a better future over the long term
+          for the company’s customers, employees, partners, communities, and stakeholders through a
+          new model of industrialization."

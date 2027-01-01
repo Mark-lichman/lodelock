@@ -1,0 +1,50 @@
+id: parloa
+name: Parloa
+country: DE
+website: https://www.parloa.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names investment firms among the company's investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.parloa.com/company/about/
+        title: About Parloa | The AI Agent Management Platform Company
+        publisher: Parloa
+        accessed: 2026-12-31
+        kind: company
+        quote: Our investors include leading global firms such as General Catalyst, SAP, Durable Capital,
+          Altimeter, EQT Ventures, Mosaic Ventures, G Squared, and H14.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page names venture investors in the company. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.parloa.com/company/about/
+        title: About Parloa | The AI Agent Management Platform Company
+        publisher: Parloa
+        accessed: 2026-12-31
+        kind: company
+        quote: Our investors include leading global firms such as General Catalyst, SAP, Durable Capital,
+          Altimeter, EQT Ventures, Mosaic Ventures, G Squared, and H14.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that it exists to build meaningful relationships between companies and
+      their customers. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.parloa.com/company/about/
+        title: About Parloa | The AI Agent Management Platform Company
+        publisher: Parloa
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to build the most meaningful relationships between companies and their customers.

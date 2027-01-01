@@ -1,0 +1,55 @@
+id: freewill
+name: FreeWill
+country: US
+website: https://www.freewill.com
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The footer says the company is a Delaware Public Benefit Corporation. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.freewill.com/
+        title: Write Your Legal Will Online, Free & Simple | FreeWill
+        publisher: FreeWill
+        accessed: 2026-12-31
+        kind: company
+        quote: FreeWill Co., a Delaware Public Benefit Corporation. All rights reserved.
+  founder_control:
+    value: founders are co-CEOs
+    tags:
+      - leads
+    status: verified
+    summary: The about page names two founders and lists them as co-CEOs. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.freewill.com/about
+        title: About | FreeWill
+        publisher: FreeWill
+        accessed: 2026-12-31
+        kind: company
+        quote: In Town & Country, our founders Jenny and Patrick were recognized among the top 50
+          philanthropists in 2019.
+      - url: https://www.freewill.com/about
+        title: About | FreeWill
+        publisher: FreeWill
+        accessed: 2026-12-31
+        kind: company
+        quote: Jenny Xia Spradling Co-CEO Before FreeWill, Jenny worked at McKinsey and Bain Capital
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to help people do the most good for the people and causes
+      they love. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.freewill.com/about
+        title: About | FreeWill
+        publisher: FreeWill
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help people do the most good for the people and causes they love.

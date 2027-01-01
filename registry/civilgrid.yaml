@@ -1,0 +1,36 @@
+id: civilgrid
+name: CivilGrid
+country: US
+website: https://www.civilgrid.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page presents a statement from the person who started CivilGrid, signed as CEO
+      and Founder. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.civilgrid.com/about-us
+        title: About CivilGrid | Built by Industry Experts
+        publisher: CivilGrid
+        accessed: 2026-12-31
+        kind: company
+        quote: We're building the tool I wish I'd had." Josh Mackanic CEO and Founder
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to help teams build faster, smarter and safer with
+      collaborative scoping and design. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.civilgrid.com/about-us
+        title: About CivilGrid | Built by Industry Experts
+        publisher: CivilGrid
+        accessed: 2026-12-31
+        kind: company
+        quote: "That's our mission: to help teams build faster, smarter, and safer with collaborative,
+          data-driven scoping and design."

@@ -1,0 +1,50 @@
+id: fable-security
+name: Fable Security
+country: US
+website: https://www.fablesecurity.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company raised funding from named investment firms. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://fablesecurity.com/about/
+        title: "About Fable Security: Our story, mission, & team"
+        publisher: Fable Security
+        accessed: 2026-12-31
+        kind: company
+        quote: "New funding: Fable Security raised $31 million from investors Greylock Partners and Redpoint
+          Ventures."
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it raised money from venture investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://fablesecurity.com/about/
+        title: "About Fable Security: Our story, mission, & team"
+        publisher: Fable Security
+        accessed: 2026-12-31
+        kind: company
+        quote: "New funding: Fable Security raised $31 million from investors Greylock Partners and Redpoint
+          Ventures."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to eliminate the human attack surface. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://fablesecurity.com/about/
+        title: "About Fable Security: Our story, mission, & team"
+        publisher: Fable Security
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to eliminate the human attack surface.

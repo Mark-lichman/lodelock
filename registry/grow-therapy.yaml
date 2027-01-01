@@ -1,0 +1,28 @@
+id: grow-therapy
+name: Grow Therapy
+country: US
+website: https://www.growtherapy.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The about page states the company's goal of making therapy that feels like care, and the
+      careers page says growing employees' careers is as essential as the mission. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.growtherapy.com/about-us
+        title: "About Grow Therapy: Mental healthcare that works for each and every person seeking it."
+        publisher: Grow Therapy
+        accessed: 2026-12-31
+        kind: company
+        quote: And we did it all with one goal–make therapy that actually feels like care.
+      - url: https://www.growtherapy.com/careers
+        title: Grow Therapy Careers &amp; Culture - Explore Life at Grow
+        publisher: Grow Therapy
+        accessed: 2026-12-31
+        kind: company
+        quote: Growing yourself and your career is as essential as helping us achieve our mission.

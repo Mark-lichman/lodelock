@@ -1,0 +1,76 @@
+id: amperos
+name: Amperos
+country: US
+website: https://www.amperos.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: investor-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company is backed by investors. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.amperos.com/about
+        title: About | Amperos
+        publisher: Amperos
+        accessed: 2026-12-31
+        kind: company
+        quote: Amperos is backed by investors who believe the healthcare revenue cycle can work better — for
+          providers, patients, and the teams responsible for keeping it running.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The about page says outside investors back the company. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.amperos.com/about
+        title: About | Amperos
+        publisher: Amperos
+        accessed: 2026-12-31
+        kind: company
+        quote: Amperos is backed by investors who believe the healthcare revenue cycle can work better — for
+          providers, patients, and the teams responsible for keeping it running.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The site says its AI takes repetitive insurance collections work so the customer's team can
+      focus on higher-value work, with RCM experts handling complex judgment calls. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.amperos.com/
+        title: Home | Amperos
+        publisher: Amperos
+        accessed: 2026-12-31
+        kind: company
+        quote: Empower your team to focus on higher-value works by assigning Amperos to first-touch denials,
+          resubmission, and more.
+      - url: https://www.amperos.com/about
+        title: About | Amperos
+        publisher: Amperos
+        accessed: 2026-12-31
+        kind: company
+        quote: Repetitive tasks are automated, complex judgment calls are handled by RCM experts, and every
+          claim moves forward until it’s resolved.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company exists to help healthcare teams recover revenue they have
+      earned. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.amperos.com/about
+        title: About | Amperos
+        publisher: Amperos
+        accessed: 2026-12-31
+        kind: company
+        quote: Amperos   exists   to   help   healthcare   teams   recover   the   revenue   they’ve   already   earned.

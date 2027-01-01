@@ -1,0 +1,49 @@
+id: stackline
+name: Stackline
+country: US
+website: https://www.stackline.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: investor backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company raised capital from Goldman Sachs and TA. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.stackline.com/about
+        title: About
+        publisher: Stackline
+        accessed: 2026-12-31
+        kind: company
+        quote: $180 million capital raised from Goldman Sachs and TA
+  market_pressure:
+    value: investor backed
+    tags:
+      - medium
+    status: verified
+    summary: The company names outside investors. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.stackline.com/about
+        title: About
+        publisher: Stackline
+        accessed: 2026-12-31
+        kind: company
+        quote: $180 million capital raised from Goldman Sachs and TA
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to build better intelligence and automation technology for
+      consumer brands. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.stackline.com/about
+        title: About
+        publisher: Stackline
+        accessed: 2026-12-31
+        kind: company
+        quote: Michael Lagoni founded Stackline with $300 in a one-room apartment in Seattle with the
+          mission to build better intelligence and automation technology for consumer brands.

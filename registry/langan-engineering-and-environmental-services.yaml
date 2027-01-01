@@ -1,0 +1,22 @@
+id: langan-engineering-and-environmental-services
+name: Langan Engineering & Environmental Services
+country: US
+website: https://langan.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to contribute to its clients' success. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.langan.com/about/who-we-are
+        title: Who We Are | Langan
+        publisher: Langan Engineering & Environmental Services
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to contribute to the success of our clients by providing an unmatched
+          combination of our people’s technical excellence, practical experience, and
+          responsiveness.

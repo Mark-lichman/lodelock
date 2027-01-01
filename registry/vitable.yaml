@@ -1,0 +1,52 @@
+id: vitable
+name: Vitable
+country: US
+website: https://www.vitablehealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the company's founder is also its CEO. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.vitablehealth.com/about
+        title: Vitable Health - About Us | Healthcare Solutions for All
+        publisher: Vitable
+        accessed: 2026-12-31
+        kind: company
+        quote: Vitable’s story begins with our founder and CEO, Joseph Kitonga.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The about page states a mission to make healthcare accessible and affordable for everyday
+      workers and a vision of affordable care for every person; the careers page commits to a
+      workplace for meaningful work. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.vitablehealth.com/about
+        title: Vitable Health - About Us | Healthcare Solutions for All
+        publisher: Vitable
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make high-quality healthcare more accessible and affordable for everyday
+          workers by delivering simple, flexible benefits that employers can actually offer and
+          employees will actually use.
+      - url: https://www.vitablehealth.com/about
+        title: Vitable Health - About Us | Healthcare Solutions for All
+        publisher: Vitable
+        accessed: 2026-12-31
+        kind: company
+        quote: Our vision is to create a future where every person has easy access to affordable,
+          high-quality healthcare regardless of job type, income, location, or background.
+      - url: https://www.vitablehealth.com/careers
+        title: Careers at Vitable Health
+        publisher: Vitable
+        accessed: 2026-12-31
+        kind: company
+        quote: We build a space where people can do meaningful work and feel fulfilled doing it.

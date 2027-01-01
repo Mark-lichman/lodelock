@@ -1,0 +1,21 @@
+id: aspira
+name: Aspira
+country: US
+website: https://aspiraconnect.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of cultivating a connected world through shared outdoor
+      experiences. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://aspiraconnect.com/about
+        title: Aspira Connect | About
+        publisher: Aspira
+        accessed: 2026-12-31
+        kind: company
+        quote: Aspira®, originally founded as ReserveAmerica®, is on a mission to cultivate a connected
+          world through shared outdoor experiences.

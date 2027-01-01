@@ -1,0 +1,88 @@
+id: inato
+name: Inato
+country: XX
+website: https://www.inato.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  ownership:
+    value: investor-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page lists the company's investors and says it is backed by global investors.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.inato.com/about-us
+        title: About Us
+        publisher: Inato
+        accessed: 2026-12-31
+        kind: company
+        quote: Empowered by global investors committed to healthcare innovation
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The about page says the company is backed by outside investors. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.inato.com/about-us
+        title: About Us
+        publisher: Inato
+        accessed: 2026-12-31
+        kind: company
+        quote: Empowered by global investors committed to healthcare innovation
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: A co-founder says the company was founded to make clinical trials more accessible and
+      representative, and the about page states a mission to give all patients access to the right
+      trials. The careers page commits to staff well-being and growth. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.inato.com/about-us
+        title: About Us
+        publisher: Inato
+        speaker: Liz Beatty, Co-founder and Chief Strategy Officer
+        accessed: 2026-12-31
+        kind: leader
+        quote: For too long, clinical trials have been inaccessible, inefficient, and unrepresentative of
+          the patients they aim to serve. We founded Inato to change this.
+      - url: https://www.inato.com/about-us
+        title: About Us
+        publisher: Inato
+        accessed: 2026-12-31
+        kind: company
+        quote: Create a world where all patients can access the right trials for them in their community,
+          making medical research more accessible, inclusive, and efficient
+      - url: https://www.inato.com/careers
+        title: Careers
+        publisher: Inato
+        accessed: 2026-12-31
+        kind: company
+        quote: We support your well-being, growth, and voice because when you thrive, so does our mission.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says its AI pre-screens patients against trial criteria and links findings to
+      the record, while the site team reviews the evidence and decides. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.inato.com/
+        title: Inato | One platform to run faster, more inclusive trials, together
+        publisher: Inato
+        accessed: 2026-12-31
+        kind: company
+        quote: Inato’s AI pre-screens your patients against each trial’s criteria and links every finding to
+          the medical record, so your team reviews the evidence and decides.

@@ -1,0 +1,21 @@
+id: cuesta-partners
+name: Cuesta Partners
+country: US
+website: https://www.cuestapartners.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the firm was founded to treat clients differently from consultants
+      focused on quick revenue. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cuestapartners.com/about-2/
+        title: About Cuesta Partners | Mid-Market Tech & Strategy Consulting| Cuesta Partners
+        publisher: Cuesta Partners
+        accessed: 2026-12-31
+        kind: company
+        quote: That’s how a lot of consultants treat their clients — as an avenue for quick revenue. That’s
+          not the way we wanted to do things. That’s why we founded Cuesta Partners.

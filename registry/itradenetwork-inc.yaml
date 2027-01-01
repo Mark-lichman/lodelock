@@ -1,0 +1,34 @@
+id: itradenetwork-inc
+name: iTradeNetwork, Inc.
+country: US
+website: https://itradenetwork.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: unit of Roper Technologies
+    tags:
+      - parent
+    status: verified
+    summary: The site footer says the company is a unit of Roper Technologies. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.itradenetwork.com/
+        title: iTradeNetwork - Leading Perishables Supply Chain Management Solutions
+        publisher: iTradeNetwork, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: ©2026 iTradeNetwork, Inc., All Rights Reserved.   |  A unit of Roper Technologies
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it began with the purpose of feeding the world. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.itradenetwork.com/about-us
+        title: About The Industry Pioneer | iTradeNetwork
+        publisher: iTradeNetwork, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our journey began with a simple, yet powerful purpose: to feed the world."

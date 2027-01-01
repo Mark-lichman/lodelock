@@ -1,0 +1,58 @@
+id: inspiren
+name: Inspiren
+country: XX
+website: https://www.inspiren.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The site banner says the company raised a Series C round led by a venture firm. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.inspiren.com/
+        title: AI-Powered Senior Living Care Solutions | Inspiren
+        publisher: Inspiren
+        accessed: 2026-12-31
+        kind: company
+        quote: "Inspiren's Series C: $70M raised, led by NewView Capital, at a $550M valuation"
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The site banner says the company raised a venture-led Series C round. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.inspiren.com/
+        title: AI-Powered Senior Living Care Solutions | Inspiren
+        publisher: Inspiren
+        accessed: 2026-12-31
+        kind: company
+        quote: "Inspiren's Series C: $70M raised, led by NewView Capital, at a $550M valuation"
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says its AI tools give care staff data and visibility so they can coordinate
+      and spend time with residents. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.inspiren.com/
+        title: AI-Powered Senior Living Care Solutions | Inspiren
+        publisher: Inspiren
+        accessed: 2026-12-31
+        kind: company
+        quote: Equip teams with the data and visibility they need to coordinate seamlessly, optimize care
+          delivery, and spend time with residents
+      - url: https://www.inspiren.com/
+        title: AI-Powered Senior Living Care Solutions | Inspiren
+        publisher: Inspiren
+        accessed: 2026-12-31
+        kind: company
+        quote: Tools that improve workflows, provide context, and empower teams to focus on residents

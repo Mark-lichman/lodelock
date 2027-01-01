@@ -1,0 +1,21 @@
+id: shared-interest
+name: Shared Interest
+country: GB
+website: https://www.shared-interest.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  legal_purpose:
+    value: community benefit society
+    tags:
+      - benefit_corp
+    status: extracted
+    summary: The about page says Shared Interest is a community benefit society that brings together
+      investors. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.shared-interest.com/en/invest/about-us
+        title: What we do - Shared Interest - About Us
+        publisher: Shared Interest
+        accessed: 2026-12-31
+        kind: company
+        quote: Shared Interest is a community benefit society.

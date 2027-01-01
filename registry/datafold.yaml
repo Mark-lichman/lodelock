@@ -1,0 +1,49 @@
+id: datafold
+name: Datafold
+country: US
+website: https://www.datafold.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company raised money from named investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.datafold.com/about/
+        title: About Datafold | Enterprise modernization as an outcome
+        publisher: Datafold
+        accessed: 2026-12-31
+        kind: company
+        quote: Datafold has raised $22M from YC, NEA and Amplify Partners.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company reports funding from venture investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.datafold.com/about/
+        title: About Datafold | Enterprise modernization as an outcome
+        publisher: Datafold
+        accessed: 2026-12-31
+        kind: company
+        quote: Datafold has raised $22M from YC, NEA and Amplify Partners.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it started with a mission to automate data engineering. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.datafold.com/about/
+        title: About Datafold | Enterprise modernization as an outcome
+        publisher: Datafold
+        accessed: 2026-12-31
+        kind: company
+        quote: "We started in 2020, before frontier AI, with a mission that sounded ambitious at the time:
+          automate data engineering."

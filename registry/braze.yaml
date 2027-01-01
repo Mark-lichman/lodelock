@@ -1,0 +1,49 @@
+id: braze
+name: Braze
+country: US
+website: https://braze.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The company page says it became publicly traded in November 2021 on Nasdaq. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.braze.com/company
+        title: About Braze | Our Company, History, Leadership Team
+        publisher: Braze
+        accessed: 2026-12-31
+        kind: company
+        quote: "Braze became a publicly traded company in November 2021 (Nasdaq: BRZE)."
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page names its CEO as one of the cofounders. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.braze.com/company
+        title: About Braze | Our Company, History, Leadership Team
+        publisher: Braze
+        accessed: 2026-12-31
+        kind: company
+        quote: Braze CEO Bill Magnuson and CTO Jon Hyman participated in a 2011 hackathon that led to a
+          chance meeting with their third cofounder, Mark Ghermezian.
+  market_pressure:
+    value: listed on a stock exchange
+    tags:
+      - high
+    status: verified
+    summary: The company's shares are listed on Nasdaq. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.braze.com/company
+        title: About Braze | Our Company, History, Leadership Team
+        publisher: Braze
+        accessed: 2026-12-31
+        kind: company
+        quote: "Braze became a publicly traded company in November 2021 (Nasdaq: BRZE)."

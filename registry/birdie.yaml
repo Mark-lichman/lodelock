@@ -1,0 +1,38 @@
+id: birdie
+name: Birdie
+country: GB
+website: https://www.birdie.care
+last_reviewed: 2026-12-31
+signals:
+  b_corp:
+    value: B Corp certified
+    tags:
+      - certified
+    status: verified
+    summary: The about page says the company is a B Corp certified business. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.birdie.care/about-us
+        title: About Us | Birdie Homecare Software
+        publisher: Birdie
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a B-Corp certified business, have been named as one of two top Home Health Tech
+          providers in the 150 Most Innovative Digital Health startups, and work closely alongside
+          health and research bodies to further proactive and preventative care at home.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to transform care delivery so older adults can live
+      independently for longer. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.birdie.care/join-us
+        title: Work At Birdie | Join Us | Birdie
+        publisher: Birdie
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to transform the way care is delivered – empowering care providers with
+          digital tools, real-time insights, and predictive technology to help older adults live
+          independently for longer.

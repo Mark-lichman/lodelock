@@ -1,0 +1,22 @@
+id: bluestaq
+name: Bluestaq
+country: US
+website: https://bluestaq.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states a mission to turn clients' data into a competitive advantage.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://bluestaq.com/us/company.html
+        title: Company & ventures | Bluestaq
+        publisher: Bluestaq
+        accessed: 2026-12-31
+        kind: company
+        quote: Recognized among America's fastest-growing private companies by Inc. 5000, we are a diverse
+          team united in our mission to turn our clients' data into their greatest competitive
+          advantage.

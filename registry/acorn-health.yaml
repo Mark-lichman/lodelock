@@ -1,0 +1,34 @@
+id: acorn-health
+name: Acorn Health
+country: US
+website: https://acornhealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - founder_values
+      - values_trace
+      - growth_culture
+    status: verified
+    summary: The about page says the founder, a mother, built the company the way she would want care
+      delivered to her own children, and that this shapes how it works. The careers page says it
+      invests in employee training and development. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://acornhealth.com/about-us/
+        title: Acorn Health - About Us - ABA Therapy Services
+        publisher: Acorn Health
+        accessed: 2026-12-31
+        kind: company
+        quote: "Acorn Health was founded by a mom. Vicki Kroviak built Acorn the way she'd want care
+          delivered to her own children. That perspective shapes everything: how we talk with
+          families, how we hire clinicians, how we measure whether a program is actually working for
+          the child in front of us."
+      - url: https://acornhealth.com/careers/
+        title: Careers in Autism Therapy | Work with Acorn Health
+        publisher: Acorn Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We invest in training and employee development to ensure our therapy services are rooted in
+          quality and outcomes.

@@ -1,0 +1,23 @@
+id: thinking-machines-lab
+name: Thinking Machines Lab
+country: XX
+website: https://thinkingmachines.ai
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: extracted
+    summary: The home page says the company builds AI systems that work collaboratively with people
+      rather than only fully autonomous ones. Found by Claude on the company's own pages. Not yet
+      read by a maintainer.
+    sources:
+      - url: https://thinkingmachines.ai/
+        title: Thinking Machines Lab
+        publisher: Thinking Machines Lab
+        accessed: 2026-12-31
+        kind: company
+        quote: Instead of focusing solely on making fully autonomous AI systems, we are excited to build
+          multimodal systems that work with people collaboratively.

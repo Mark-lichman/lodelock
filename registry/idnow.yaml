@@ -1,0 +1,37 @@
+id: idnow
+name: IDnow
+country: DE
+website: https://idnow.io
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: majority investment from a private equity firm
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company is backed by a strategic majority investment from Corsair
+      Capital. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://idnow.io/about-idnow/
+        title: "About IDnow: Where Trust Powers Identity"
+        publisher: IDnow
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, backed by a strategic majority investment from Corsair Capital, we’re now more than a
+          verification provider
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company states that an investment firm took a majority investment in it in 2025. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://idnow.io/about-idnow/
+        title: "About IDnow: Where Trust Powers Identity"
+        publisher: IDnow
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2025, a strategic majority investment from Corsair Capital accelerated our evolution from
+          verification provider to digital trust platform.

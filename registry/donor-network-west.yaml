@@ -1,0 +1,36 @@
+id: donor-network-west
+name: Donor Network West
+country: US
+website: https://www.donornetworkwest.org
+last_reviewed: 2027-01-01
+signals:
+  legal_purpose:
+    value: 501(c)3 nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The organization says it is a federally designated nonprofit 501(c)3 organ procurement
+      organization. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.donornetworkwest.org/about-us/
+        title: About Us - Donor Network West
+        publisher: Donor Network West
+        accessed: 2027-01-01
+        kind: company
+        quote: Donor Network West is a federally designated nonprofit 501(c)3 Organ Procurement Organization
+          (OPO) with headquarters in northern California and northern Nevada.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The organization states that its mission is to save and heal lives through organ and tissue
+      donation. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.donornetworkwest.org/about-us/careers/
+        title: Careers - Donor Network West
+        publisher: Donor Network West
+        accessed: 2027-01-01
+        kind: company
+        quote: Donor Network West’s mission is to save and heal lives through organ and tissue donation for
+          transplantation and research.

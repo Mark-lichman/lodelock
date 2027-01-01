@@ -1,0 +1,20 @@
+id: ingenio-llc
+name: Ingenio, LLC
+country: US
+website: https://ingenio.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company's vision is to create a calmer, more resilient world.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ingenio.com/careers
+        title: Careers Page
+        publisher: Ingenio, LLC
+        accessed: 2026-12-31
+        kind: company
+        quote: Our company vision is to create a calmer, more resilient world.

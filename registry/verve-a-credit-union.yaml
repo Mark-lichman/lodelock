@@ -1,0 +1,69 @@
+id: verve-a-credit-union
+name: Verve, a Credit Union
+country: US
+website: https://www.verveacu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: A company announcement says the credit union is a member-owned financial cooperative.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://verveacu.com/verve-x-bloom-build-credit-history-with-everyday-bills.html
+        title: "Verve x Bloom+: Build Credit History with Everyday Bills - Verve, a Credit Union"
+        publisher: Verve, a Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 1937, Verve, a Credit Union, is a member-owned, not-for-profit financial
+          cooperative with more than $1.6 billion in assets and serves close to 65,000 members at 20
+          locations.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is owned by its members. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://verveacu.com/verve-x-bloom-build-credit-history-with-everyday-bills.html
+        title: "Verve x Bloom+: Build Credit History with Everyday Bills - Verve, a Credit Union"
+        publisher: Verve, a Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 1937, Verve, a Credit Union, is a member-owned, not-for-profit financial
+          cooperative with more than $1.6 billion in assets and serves close to 65,000 members at 20
+          locations.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: A company announcement calls the credit union a not-for-profit financial cooperative.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://verveacu.com/verve-promotes-kristin-moore-to-avp-of-member-experience-growth.html
+        title: Verve Promotes Kristin Moore to AVP of Member Experience + Growth - Verve, a Credit Union
+        publisher: Verve, a Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 1937, Verve, a Credit Union, is a member-owned, not-for-profit financial
+          cooperative with more than $1.6 billion in assets and serves close to 65,000 members at 20
+          locations.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: "The careers page states why the credit union exists: to better serve others' needs so
+      people can live fuller lives. Checked against the company's page, read in full on 2026-12-31."
+    sources:
+      - url: https://verveacu.com/careers.html
+        title: Careers - Verve, a Credit Union
+        publisher: Verve, a Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We challenge the status quo to better serve the needs of others so we all can live fuller,
+          richer, and more impactful lives.

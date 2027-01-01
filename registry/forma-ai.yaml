@@ -1,0 +1,25 @@
+id: forma-ai
+name: Forma.ai
+country: CA
+website: https://forma.ai
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - sells_headcount_cuts
+      helps:
+        - other
+    status: verified
+    summary: The home page says the product helps enterprises scale sales compensation without adding
+      unnecessary administrative headcount. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.forma.ai/
+        title: Enterprise sales compensation software | Forma.ai
+        publisher: Forma.ai
+        accessed: 2027-01-01
+        kind: company
+        quote: Forma.ai combines AI-powered incentive compensation management software with dedicated,
+          white-glove operational expertise to help enterprises scale sales compensation without
+          adding unnecessary administrative headcount or technical overhead.

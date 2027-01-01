@@ -1,0 +1,36 @@
+id: raiffeisen-switzerland
+name: Raiffeisen Switzerland
+country: CH
+website: https://www.raiffeisen.ch
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: cooperative group owned by members
+    tags:
+      - cooperative
+    status: verified
+    summary: The investor page says the group's independent Raiffeisen banks are owned by cooperative
+      members. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.raiffeisen.ch/rch/de/ueber-uns/raiffeisen-group-for-investors.html
+        title: Raiffeisen Switzerland ­ Investor Relations
+        publisher: Raiffeisen Switzerland
+        accessed: 2026-12-31
+        kind: company
+        quote: Based on a cooperative structure, Raiffeisen Group consists of 208 legally independent
+          Raiffeisen banks owned by more than 2 million cooperative members.
+  market_pressure:
+    value: "low: owned by cooperative members"
+    tags:
+      - low
+    status: verified
+    summary: The investor page says the group's banks are owned by cooperative members. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.raiffeisen.ch/rch/de/ueber-uns/raiffeisen-group-for-investors.html
+        title: Raiffeisen Switzerland ­ Investor Relations
+        publisher: Raiffeisen Switzerland
+        accessed: 2026-12-31
+        kind: company
+        quote: Based on a cooperative structure, Raiffeisen Group consists of 208 legally independent
+          Raiffeisen banks owned by more than 2 million cooperative members.

@@ -1,0 +1,88 @@
+id: varicent
+name: Varicent
+country: CA
+website: https://varicent.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: private equity-backed
+    tags:
+      - venture
+    status: verified
+    summary: A company page says the CEO partnered with Great Hill Partners and Spectrum Equity to buy
+      the company back from IBM in 2019. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.varicent.com/company
+        title: About Us | Varicent
+        publisher: Varicent
+        accessed: 2027-01-01
+        kind: company
+        quote: He then partnered with Great Hill Partners and Spectrum Equity to buy back Varicent from IBM
+          on December 31, 2019.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: A company page says the CEO was the founder of the company. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.varicent.com/company
+        title: About Us | Varicent
+        publisher: Varicent
+        accessed: 2027-01-01
+        kind: company
+        quote: Marc Altshuller is CEO of Varicent.
+      - url: https://www.varicent.com/company
+        title: About Us | Varicent
+        publisher: Varicent
+        accessed: 2027-01-01
+        kind: company
+        quote: Marc was the founder of Varicent in 2004, leading Varicent to become Canada’s fastest-growing
+          company in 2010 and the 2010 Deloitte Fast 500 fastest growing software company in North
+          America.
+  market_pressure:
+    value: private equity-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company was bought back with private investment firms as partners. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.varicent.com/company
+        title: About Us | Varicent
+        publisher: Varicent
+        accessed: 2027-01-01
+        kind: company
+        quote: He then partnered with Great Hill Partners and Spectrum Equity to buy back Varicent from IBM
+          on December 31, 2019.
+  automation_stance:
+    product:
+      tags:
+        - sells_headcount_cuts
+    status: verified
+    summary: The company says its AI helps increase sales without adding headcount. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.varicent.com/
+        title: Sales and Revenue Performance Software Solutions | Varicent
+        publisher: Varicent
+        accessed: 2027-01-01
+        kind: company
+        quote: Reclaim missed revenue by using AI to balance territories and keep sellers working on the
+          right accounts. Increase sales, without adding headcount.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it exists because companies want to achieve their revenue goals. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.varicent.com/company
+        title: About Us | Varicent
+        publisher: Varicent
+        accessed: 2027-01-01
+        kind: company
+        quote: "Every company wants the same thing: to achieve its revenue goals. That’s why we exist."

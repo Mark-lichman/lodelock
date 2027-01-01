@@ -1,0 +1,77 @@
+id: becu
+name: BECU
+country: US
+website: https://www.becu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The membership page says the credit union is member-owned. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.becu.org/members-matter/about-membership
+        title: Learn about BECU membership | BECU
+        publisher: BECU
+        accessed: 2026-12-31
+        kind: company
+        quote: Member-owned, not-for-profit banking since 1935
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The membership page says the credit union is not-for-profit. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.becu.org/members-matter/about-membership
+        title: Learn about BECU membership | BECU
+        publisher: BECU
+        accessed: 2026-12-31
+        kind: company
+        quote: Member-owned, not-for-profit banking since 1935
+  market_pressure:
+    value: low, owned by its members
+    tags:
+      - low
+    status: verified
+    summary: The credit union says it is member-owned. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.becu.org/members-matter/about-membership
+        title: Learn about BECU membership | BECU
+        publisher: BECU
+        accessed: 2026-12-31
+        kind: company
+        quote: Member-owned, not-for-profit banking since 1935
+  capital_allocation:
+    value: reinvests profits for members
+    tags:
+      - reinvest
+    status: verified
+    summary: The page says profits are reinvested into members through rates, low fees and services.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.becu.org/members-matter/about-membership
+        title: Learn about BECU membership | BECU
+        publisher: BECU
+        accessed: 2026-12-31
+        kind: company
+        quote: We're a financial cooperative, meaning profits are reinvested into you through great rates,
+          low-to-no fees and services to help members get ahead.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The page says the credit union works to improve the financial health of members and
+      communities. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.becu.org/members-matter/about-membership
+        title: Learn about BECU membership | BECU
+        publisher: BECU
+        accessed: 2026-12-31
+        kind: company
+        quote: We help improve the financial health of our members and communities.

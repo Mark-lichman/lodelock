@@ -1,0 +1,47 @@
+id: galileo
+name: Galileo
+country: US
+website: https://galileo.io
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The careers page lists an interview with the company's founder and CEO. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://galileo.io/careers
+        title: Careers | Galileo
+        publisher: Galileo
+        accessed: 2026-12-31
+        kind: company
+        quote: Galileo Health Founder & CEO Dr. Thomas Lee | A Connected & Sustainable Society
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page says the company was started to redesign what it calls a broken healthcare
+      system by bringing doctors closer to the people who need them. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://galileo.io/about
+        title: About Galileo – Transforming Healthcare Delivery
+        publisher: Galileo
+        accessed: 2026-12-31
+        kind: company
+        quote: We started Galileo to redesign this broken system from the inside-out—to enhance quality of
+          care, reduce costs, and improve outcomes by bringing great doctors closer to the people
+          who need them.
+      - url: https://galileo.io/about
+        title: About Galileo – Transforming Healthcare Delivery
+        publisher: Galileo
+        speaker: Tom X Lee, Founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: After Epocrates and One Medical, I wanted to invest more deeply into a future model of care
+          that would be able to reach the first and last mile with equal intensity. A higher-quality
+          system that takes excellent care for all in a more affordable fashion.

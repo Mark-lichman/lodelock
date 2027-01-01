@@ -1,0 +1,28 @@
+id: levelpath
+name: Levelpath
+country: US
+website: https://www.levelpath.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company says its agents take routine procurement work while procurement professionals
+      move to other work and approve higher-risk decisions. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.levelpath.com/blog/ranger-autonomous-procurement-platform
+        title: "Ranger: The First AI Platform for Autonomous Procurement | Levelpath"
+        publisher: Levelpath
+        accessed: 2026-12-31
+        kind: company
+        quote: No. Autonomous procurement moves routine work such as routing, policy checks, status updates,
+          and invoice matching to agents, and procurement professionals move to negotiations,
+          supplier relationships, and complex deals. Humans set the policies and playbooks, choose
+          each workflow's autonomy ceiling, and approve the decisions that carry financial or
+          strategic risk.

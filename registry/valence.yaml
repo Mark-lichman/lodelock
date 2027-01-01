@@ -1,0 +1,39 @@
+id: valence
+name: Valence
+country: US
+website: https://www.valence.co
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says its $50M Series B was led by Bessemer Venture Partners, with Insight
+      Partners and Resolute Ventures taking part. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.valence.co/careers
+        title: Careers - Valence
+        publisher: Valence
+        accessed: 2026-12-31
+        kind: company
+        quote: In September 2025, we raised a $50M Series B, led by Bessemer Venture Partners with
+          participation from best-in-class software investors, including Insight Partners and
+          Resolute Ventures.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company reports a Series B led by a venture firm. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.valence.co/careers
+        title: Careers - Valence
+        publisher: Valence
+        accessed: 2026-12-31
+        kind: company
+        quote: In September 2025, we raised a $50M Series B, led by Bessemer Venture Partners with
+          participation from best-in-class software investors, including Insight Partners and
+          Resolute Ventures.

@@ -1,0 +1,59 @@
+id: netlify
+name: Netlify
+country: US
+website: https://netlify.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it is venture-backed and names its investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.netlify.com/careers/
+        title: Careers at Netlify
+        publisher: Netlify
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, we're a venture-backed company headquartered in San Francisco with a truly global
+          perspective.
+      - url: https://www.netlify.com/about/
+        title: About Netlify
+        publisher: Netlify
+        accessed: 2026-12-31
+        kind: company
+        quote: $212M raised from Andreessen Horowitz, Bessemer Venture Partners, Bloomberg Beta, BOND,
+          Designer Fund, EQT Ventures, Kleiner Perkins, Mango Capital, Menlo Ventures and at.inc/,
+          plus founders from Figma, GitHub, Heroku, Rackspace, Slack and Yelp.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company describes itself as venture-backed. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.netlify.com/careers/
+        title: Careers at Netlify
+        publisher: Netlify
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, we're a venture-backed company headquartered in San Francisco with a truly global
+          perspective.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to enable developers to create and to unlock the power of
+      the web. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.netlify.com/careers/
+        title: Careers at Netlify
+        publisher: Netlify
+        accessed: 2026-12-31
+        kind: company
+        quote: "Through every challenge and milestone, our mission has remained clear: enable the world's
+          developers to create, and unlock the power of the web."

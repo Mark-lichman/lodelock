@@ -1,0 +1,23 @@
+id: augmodo
+name: Augmodo
+country: XX
+website: https://www.augmodo.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: extracted
+    summary: The home page says the AI badge makes the customer's people more capable. Found by Claude
+      on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.augmodo.com/
+        title: Augmodo | Wearable AI assistants for the physical workforce
+        publisher: Augmodo
+        accessed: 2026-12-31
+        kind: company
+        quote: Make your greatest asset, your people, more capable.

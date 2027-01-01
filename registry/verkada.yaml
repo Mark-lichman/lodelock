@@ -1,0 +1,36 @@
+id: verkada
+name: Verkada
+country: US
+website: https://verkada.com
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company says its analytics are designed to support human judgement rather than replace
+      it. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.verkada.com/
+        title: Security Systems for the Modern Enterprise | Verkada
+        publisher: Verkada
+        accessed: 2027-01-01
+        kind: company
+        quote: Our analytics are designed to support human judgement, not replace it.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company's mission is to protect people and places in a
+      privacy-sensitive way. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.verkada.com/about/
+        title: "The Future of Physical Security for the Enterprise: About Verkada"
+        publisher: Verkada
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to protect people and places in a privacy-sensitive way

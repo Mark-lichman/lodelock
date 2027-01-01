@@ -1,0 +1,35 @@
+id: palmetto-clean-technology
+name: Palmetto Clean Technology
+country: US
+website: https://palmetto.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The media page says the founder is Chairman and CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://palmetto.com/about/media-center
+        title: Media Center and Press - Palmetto
+        publisher: Palmetto Clean Technology
+        accessed: 2026-12-31
+        kind: company
+        quote: Chris is the Founder, Chairman, and CEO of Palmetto.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states a mission to lead the world towards a clean energy future. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://palmetto.com/mission
+        title: "Our Mission: Lead the World to a Clean Energy Future | Palmetto"
+        publisher: Palmetto Clean Technology
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission is simple: we are leading the world towards a clean energy future."

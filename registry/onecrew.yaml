@@ -1,0 +1,21 @@
+id: onecrew
+name: OneCrew
+country: US
+website: https://www.getonecrew.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: "The about page says why the company was started: to give paving businesses tools built for
+      them. Checked against the company's page, read in full on 2026-12-31."
+    sources:
+      - url: https://www.getonecrew.com/about-us
+        title: About OneCrew | Built for Paving Contractors
+        publisher: OneCrew
+        accessed: 2026-12-31
+        kind: company
+        quote: We started OneCrew because the businesses behind the ground everyone stands on deserve the
+          right tools built for them.

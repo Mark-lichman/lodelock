@@ -1,0 +1,25 @@
+id: zauber
+name: Zauber
+country: DE
+website: https://gozauber.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The home page says the AI agents automate rate requests, bookings, data updates and
+      document handling while keeping operators in control. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://gozauber.com/
+        title: Zauber – AI Agents for Global Trade
+        publisher: Zauber
+        accessed: 2026-12-31
+        kind: company
+        quote: The agents work inside the operator's inbox and connect to CargoWise One and other core
+          systems, automating rate requests, bookings, milestone and data updates, and document
+          handling while keeping operators in control.

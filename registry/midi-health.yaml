@@ -1,0 +1,29 @@
+id: midi-health
+name: Midi Health
+country: US
+website: https://www.joinmidi.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company says it was founded by women for women and names a mission to change healthcare
+      for women at midlife. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.joinmidi.com/about-us
+        title: About Us | Midi Health
+        publisher: Midi Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Midi was founded by women, for women. We understand the struggles—from finding expert care to
+          getting prescriptions covered—because we’ve been there.
+      - url: https://www.joinmidi.com/careers
+        title: Midi Health
+        publisher: Midi Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We're on a mission to revolutionize healthcare for women at midlife—to relieve their symptoms
+          and support their wellbeing—wherever they live and whatever their health story.

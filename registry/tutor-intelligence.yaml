@@ -1,0 +1,67 @@
+id: tutor-intelligence
+name: Tutor Intelligence
+country: US
+website: https://tutorintelligence.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company announces a Series B round led by a16z. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://tutorintelligence.com/
+        title: Intelligent robot workers for industry | Tutor Intelligence
+        publisher: Tutor Intelligence
+        accessed: 2026-12-31
+        kind: company
+        quote: ANNOUNCING OUR $75M SERIES B LED BY A16Z
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is backed by venture investors, having announced a Series B round. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://tutorintelligence.com/
+        title: Intelligent robot workers for industry | Tutor Intelligence
+        publisher: Tutor Intelligence
+        accessed: 2026-12-31
+        kind: company
+        quote: ANNOUNCING OUR $75M SERIES B LED BY A16Z
+  automation_stance:
+    product:
+      tags:
+        - replaces_roles
+      replaces:
+        - warehouse
+    status: verified
+    summary: The company says its robot hours are an operating expense that stands in for labor. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://tutorintelligence.com/palletizing
+        title: Palletizing robots from $14 an hour | Tutor Intelligence
+        publisher: Tutor Intelligence
+        accessed: 2026-12-31
+        kind: company
+        quote: Robot hours are an operating expense, on the same line as the labor they stand in for, so a
+          site can fund a robot the way it funds a shift.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to spread generally capable robotics for the common good.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://tutorintelligence.com/about
+        title: About | Tutor Intelligence
+        publisher: Tutor Intelligence
+        accessed: 2026-12-31
+        kind: company
+        quote: Tutor Intelligence was founded out of MIT CSAIL to proliferate generally capable robotics for
+          the common good, with the belief that robotics requires a full stack approach across
+          hardware, software, models and operations.

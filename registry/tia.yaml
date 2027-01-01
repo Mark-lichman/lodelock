@@ -1,0 +1,50 @@
+id: tia
+name: Tia
+country: US
+website: https://asktia.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The careers page calls the company a venture-backed startup. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://asktia.com/careers/
+        title: Careers at Tia, The Premier Women&#x27;s Health Care Provider | Join Our Team &amp; Transform
+          Women&#x27;s Healthcare
+        publisher: Tia
+        accessed: 2026-12-31
+        kind: company
+        quote: Join the venture-backed startup changing the game for healthcare.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The careers page calls the company a venture-backed startup. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://asktia.com/careers/
+        title: Careers at Tia, The Premier Women&#x27;s Health Care Provider | Join Our Team &amp; Transform
+          Women&#x27;s Healthcare
+        publisher: Tia
+        accessed: 2026-12-31
+        kind: company
+        quote: Join the venture-backed startup changing the game for healthcare.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states its mission for women's health. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://asktia.com/company/
+        title: Learn More About Tia’s Mission, Team &amp; Vision | Tia Women&#x27;s Healthcare
+        publisher: Tia
+        accessed: 2026-12-31
+        kind: company
+        quote: Tia’s mission is to enable women to live in greater vitality, as defined by herself.

@@ -1,0 +1,35 @@
+id: angitia-incorporated-limited
+name: Angitia Incorporated Limited
+country: US
+website: https://angitiabio.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder is chairman and chief executive officer. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.angitiabio.com/aboutus
+        title: ANGITIA - INNOVATION FOR PATIENTS
+        publisher: Angitia Incorporated Limited
+        accessed: 2026-12-31
+        kind: company
+        quote: David is the Founder, Chairman of the Board, and Chief Executive Officer of Angitia.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to develop therapies for serious musculoskeletal diseases.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.angitiabio.com/aboutus
+        title: ANGITIA - INNOVATION FOR PATIENTS
+        publisher: Angitia Incorporated Limited
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to discover, develop, and commercialize breakthrough therapeutics that address
+          large unmet medical needs of patients with serious musculoskeletal diseases.

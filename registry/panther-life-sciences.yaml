@@ -1,0 +1,21 @@
+id: panther-life-sciences
+name: Panther Life Sciences
+country: US
+website: https://www.pantherls.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it is committed to making its products accessible to everyone. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pantherls.com/about.html
+        title: Panther Life Sciences - About
+        publisher: Panther Life Sciences
+        accessed: 2026-12-31
+        kind: company
+        quote: Panther is committed to ensuring that its products transcend geographic and demographic
+          barriers, making them accessible to everyone everywhere, without exception.

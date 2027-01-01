@@ -1,0 +1,57 @@
+id: cylake-inc
+name: Cylake, Inc
+country: US
+website: https://www.cylake.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page names venture investors that back the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cylake.com/company/careers/
+        title: Careers — Cylake
+        publisher: Cylake, Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: Cylake is backed by Greylock, Lightspeed, Picture Capital, Redpoint and IQT with $290M
+          cumulative investments and a tier one board of directors.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company's page names a founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://cylake.com/company/careers/
+        title: Careers — Cylake
+        publisher: Cylake, Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: Nir Zuk & Udi Shamir Founder and CEO · Co-founder and Chief Architect
+      - url: https://cylake.com/company/careers/
+        title: Careers — Cylake
+        publisher: Cylake, Inc
+        speaker: Nir Zuk, CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: We started Cylake to end that dilemma. ” Nir Zuk CEO, Cylake
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says venture investors back it. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://cylake.com/company/careers/
+        title: Careers — Cylake
+        publisher: Cylake, Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: Cylake is backed by Greylock, Lightspeed, Picture Capital, Redpoint and IQT with $290M
+          cumulative investments and a tier one board of directors.

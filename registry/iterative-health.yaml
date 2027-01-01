@@ -1,0 +1,49 @@
+id: iterative-health
+name: Iterative Health
+country: US
+website: https://iterative.health
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The site announces that the company closed a $77 million Series C round. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://iterative.health/
+        title: Iterative Health
+        publisher: Iterative Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Iterative Health Closes $77 Million Series C to Accelerate the Future of Clinical Research
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company raised a $77 million Series C round from outside investors. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://iterative.health/
+        title: Iterative Health
+        publisher: Iterative Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Iterative Health Closes $77 Million Series C to Accelerate the Future of Clinical Research
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company's mission is to speed clinical research so therapies
+      reach patients sooner. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://iterative.health/about-us/
+        title: About Us - Iterative Health
+        publisher: Iterative Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to accelerate clinical research to bring life-changing therapies to patients
+          sooner, transforming care through expertise and proven results.

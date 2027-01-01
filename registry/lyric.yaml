@@ -1,0 +1,53 @@
+id: lyric
+name: Lyric
+country: US
+website: https://lyric.tech
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company raised a Series B and more than $80M to date from
+      investors. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://lyric.tech/about-us
+        title: About Lyric | Why We&#x27;re Rebuilding Supply Chain Tech
+        publisher: Lyric
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by the best. A $55.5M Series B, more than $80M raised to date, and revenue up 500%.
+          The investors who back category leaders put their weight behind Lyric.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The about page says the company has raised a Series B round from investors. Found by Claude
+      on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://lyric.tech/about-us
+        title: About Lyric | Why We&#x27;re Rebuilding Supply Chain Tech
+        publisher: Lyric
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by the best. A $55.5M Series B, more than $80M raised to date, and revenue up 500%.
+          The investors who back category leaders put their weight behind Lyric.
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: In a letter on the about page signed by the founder and CEO, the founder says the company
+      was built on the belief that supply chain decisions are math problems. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://lyric.tech/about-us
+        title: About Lyric | Why We&#x27;re Rebuilding Supply Chain Tech
+        publisher: Lyric
+        speaker: Ganesh Ramakrishna, Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: We built Lyric on a belief that felt almost too simple to say out loud. These are math
+          problems.

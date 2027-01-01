@@ -1,0 +1,38 @@
+id: gritt-robotics
+name: Gritt Robotics
+country: US
+website: https://gritt.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page names several venture firms that support the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gritt.ai/
+        title: Gritt — AI that does the hardest work in the hardest places
+        publisher: Gritt Robotics
+        accessed: 2026-12-31
+        kind: company
+        quote: Gritt brings together AI, robotics and construction experts to solve the single hardest
+          technical problem in the world, with support from Obvious Ventures, Union Square Ventures,
+          First Round Capital, Congruent Ventures, and Climactic.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The home page names several venture firms that support the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gritt.ai/
+        title: Gritt — AI that does the hardest work in the hardest places
+        publisher: Gritt Robotics
+        accessed: 2026-12-31
+        kind: company
+        quote: Gritt brings together AI, robotics and construction experts to solve the single hardest
+          technical problem in the world, with support from Obvious Ventures, Union Square Ventures,
+          First Round Capital, Congruent Ventures, and Climactic.

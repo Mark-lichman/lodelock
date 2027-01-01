@@ -1,0 +1,34 @@
+id: arla-foods
+name: Arla Foods
+country: DK
+website: https://www.arla.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by dairy farmers (cooperative)
+    tags:
+      - cooperative
+    status: verified
+    summary: The page says Arla is owned by the dairy farmers who produce most of its milk. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.arla.com/
+        title: Arla - your global dairy company | Arla
+        publisher: Arla Foods
+        accessed: 2026-12-31
+        kind: company
+        quote: Arla is owned by dairy farmers who produce most of our milk.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The page says the company is owned by the dairy farmers who supply its milk, not by outside
+      investors. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.arla.com/
+        title: Arla - your global dairy company | Arla
+        publisher: Arla Foods
+        accessed: 2026-12-31
+        kind: company
+        quote: Arla is owned by dairy farmers who produce most of our milk.

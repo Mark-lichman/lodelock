@@ -1,0 +1,64 @@
+id: evertune
+name: Evertune
+country: US
+website: https://www.evertune.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The team page says seed-stage investors support the company and lists them. Found by Claude
+      on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.evertune.ai/about-us/our-team
+        title: Our Team — Where AI Meets Marketing | Evertune
+        publisher: Evertune
+        accessed: 2026-12-31
+        kind: company
+        quote: Evertune is supported by some of the best seed-stage investors in tech. Roger Ehrenberg
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company overview says the CEO is one of the co-founders. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.evertune.ai/about-us/company-overview
+        title: About Evertune — The AI Discovery Platform
+        publisher: Evertune
+        accessed: 2026-12-31
+        kind: company
+        quote: "Key personnel: Brian Stempeck (CEO), Ed Chater (CPO), Poul Costinsky (CSO), all Co-Founders"
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company says seed-stage investors support it. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.evertune.ai/about-us/our-team
+        title: Our Team — Where AI Meets Marketing | Evertune
+        publisher: Evertune
+        accessed: 2026-12-31
+        kind: company
+        quote: Evertune is supported by some of the best seed-stage investors in tech. Roger Ehrenberg
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The founders say they launched the company to power the change AI brings to marketing and
+      advertising. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.evertune.ai/about-us/our-team
+        title: Our Team — Where AI Meets Marketing | Evertune
+        publisher: Evertune
+        accessed: 2026-12-31
+        kind: company
+        quote: We launched Evertune in April 2024 because we believe AI is in the early stages of
+          revolutionizing marketing and advertising, and we're building a company to power that
+          future.

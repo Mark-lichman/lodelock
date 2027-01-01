@@ -1,0 +1,22 @@
+id: north-coast-brewing-company
+name: North Coast Brewing Company
+country: US
+website: https://northcoastbrewing.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company's mission as making the world a better place, one pint at
+      a time. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://northcoastbrewing.com/about-us/
+        title: "About Us: Craft Brew Trailblazer| North Coast Brewing Co."
+        publisher: North Coast Brewing Company
+        accessed: 2026-12-31
+        kind: company
+        quote: Featuring Red Seal Ale, Old Rasputin Russian Imperial Stout, Scrimshaw Pilsner, Brother
+          Thelonious Abbey Ale, North Coast Steller IPA and other fine North Coast brands, we
+          continue our mission to “Make the World a Better Place, One Pint at a Time”.

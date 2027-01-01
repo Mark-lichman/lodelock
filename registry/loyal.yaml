@@ -1,0 +1,49 @@
+id: loyal
+name: Loyal
+country: US
+website: https://loyal.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page lists an announcement of a Series C funding round led by an investor. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://loyal.com/about
+        title: Loyal | About us
+        publisher: Loyal
+        accessed: 2026-12-31
+        kind: company
+        quote: Loyal raises $100M Series C, led by age1, to advance the first canine longevity drug
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The about page lists an announcement of a Series C funding round led by an investor. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://loyal.com/about
+        title: Loyal | About us
+        publisher: Loyal
+        accessed: 2026-12-31
+        kind: company
+        quote: Loyal raises $100M Series C, led by age1, to advance the first canine longevity drug
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the team is on a mission to help dogs live longer, healthier lives.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://loyal.com/careers
+        title: Loyal | Careers
+        publisher: Loyal
+        accessed: 2026-12-31
+        kind: company
+        quote: We are scientists, engineers, operators, creatives, and veterinarians on a mission to help
+          dogs live longer, healthier lives.

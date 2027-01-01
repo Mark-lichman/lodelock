@@ -1,0 +1,21 @@
+id: wincent
+name: Wincent
+country: GI
+website: https://www.wincent.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states the founders' shared mission to shape the future of crypto. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.wincent.com/careers/quant-trading
+        title: Quant & Trading Jobs | Wincent Careers
+        publisher: Wincent
+        accessed: 2026-12-31
+        kind: company
+        quote: "Hands-on founders with real skin in the game, unique stories, and a shared mission: to shape
+          the future of crypto through code, conviction, and creativity."

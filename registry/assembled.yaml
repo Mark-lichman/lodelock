@@ -1,0 +1,54 @@
+id: assembled
+name: Assembled
+country: US
+website: https://www.assembled.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names investors from venture firms who back the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.assembled.com/about
+        title: About Assembled | Our Mission & Support Platform
+        publisher: Assembled
+        accessed: 2026-12-31
+        kind: company
+        quote: "We’re lucky to have the backing and guidance from our amazing investors: Jake Saper (Board
+          Member, Emergence Capital), Vanessa Larco (Board Member, NEA), and Hilarie Koplow-McAdams
+          (Board Observer, NEA, former President of New Relic, Salesforce)."
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture firm investors, some with board seats. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.assembled.com/about
+        title: About Assembled | Our Mission & Support Platform
+        publisher: Assembled
+        accessed: 2026-12-31
+        kind: company
+        quote: "We’re lucky to have the backing and guidance from our amazing investors: Jake Saper (Board
+          Member, Emergence Capital), Vanessa Larco (Board Member, NEA), and Hilarie Koplow-McAdams
+          (Board Observer, NEA, former President of New Relic, Salesforce)."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to solve operational challenges and help support leaders
+      manage their teams. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.assembled.com/about
+        title: About Assembled | Our Mission & Support Platform
+        publisher: Assembled
+        accessed: 2026-12-31
+        kind: company
+        quote: We're on a mission to solve the operational challenges that come after the big idea. We're
+          empowering customer support leaders to assemble and manage the best team of in-house, BPO,
+          and AI agents.

@@ -1,0 +1,37 @@
+id: eudia
+name: Eudia
+country: US
+website: https://www.eudia.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - paralegal
+    status: verified
+    summary: The company says its research, drafting and review tools speed the work of agency attorneys
+      and JAG officers. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.eudia.com/
+        title: Eudia | AI for Legal, Procurement & Government Acquisition
+        publisher: Eudia
+        accessed: 2026-12-31
+        kind: company
+        quote: Research, drafting, and review that accelerate every agency attorney and JAG officer.
+  founder_mission:
+    value: states its purpose
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it is building an operating system for human expertise in the AI age.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.eudia.com/company/about
+        title: About Us | Eudia
+        publisher: Eudia
+        accessed: 2026-12-31
+        kind: company
+        quote: We're building the operating system for human expertise in the AI age. A world where
+          knowledge compounds instead of disappears.

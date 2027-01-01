@@ -1,0 +1,21 @@
+id: ben
+name: Ben
+country: GB
+website: https://thanksben.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission of turning global benefits complexity into clarity. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.thanksben.com/about-us
+        title: About Ben — The Employee Benefits Platform
+        publisher: Ben
+        accessed: 2026-12-31
+        kind: company
+        quote: "Today, we’re a team of over 100 people focused on one mission: turning global benefits
+          complexity into clarity."

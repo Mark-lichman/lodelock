@@ -1,0 +1,41 @@
+id: restate
+name: Restate
+country: DE
+website: https://www.restate.dev
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: investor-backed, including venture firms
+    tags:
+      - venture
+    status: verified
+    summary: The about page says investors back the company and lists people from venture firms among
+      them. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://restate.dev/about
+        title: About | Restate
+        publisher: Restate
+        accessed: 2026-12-31
+        kind: company
+        quote: We are backed by some of the best investors in the infrastructure space.
+      - url: https://restate.dev/about
+        title: About | Restate
+        publisher: Restate
+        accessed: 2026-12-31
+        kind: company
+        quote: Jordan Segall Partner, Redpoint Ventures
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to make durable execution a building block for every AI
+      agent or backend. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://restate.dev/about
+        title: About | Restate
+        publisher: Restate
+        accessed: 2026-12-31
+        kind: company
+        quote: Restate is on a mission to make durable execution a building block for every AI agent or
+          backend - efficient, fast, and highly scalable.

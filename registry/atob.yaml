@@ -1,0 +1,20 @@
+id: atob
+name: AtoB
+country: US
+website: https://www.atob.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company was founded to change the trucking industry's financial
+      infrastructure. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://atob.com/careers
+        title: "AtoB Careers: Join the Fintech Reinventing Trucking Payments"
+        publisher: AtoB
+        accessed: 2026-12-31
+        kind: company
+        quote: AtoB was founded in 2019 to revolutionize the trucking industry’s financial infrastructure.

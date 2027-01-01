@@ -1,0 +1,73 @@
+id: security-service-federal-credit-union
+name: Security Service Federal Credit Union
+country: US
+website: https://www.ssfcu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The site states that the credit union is owned by its members. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ssfcu.org/membership/credit-unions-and-banks
+        title: Credit Unions vs. Banks | Security Service
+        publisher: Security Service Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: A credit union is a not-for-profit financial institution that is owned by its members and
+          works to serve their best interests.
+      - url: https://www.ssfcu.org/about-us
+        title: About Us | Security Service
+        publisher: Security Service Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Security Service was founded as a not-for-profit, member-owned financial cooperative to serve
+          the fiscal needs of the members and families of the U.S. Air Force Security Service
+          Command.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The site states that a credit union is a not-for-profit financial institution. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ssfcu.org/membership/credit-unions-and-banks
+        title: Credit Unions vs. Banks | Security Service
+        publisher: Security Service Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: A credit union is a not-for-profit financial institution that is owned by its members and
+          works to serve their best interests.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The credit union is described as owned by its members. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.ssfcu.org/
+        title: Security Service Federal Credit Union
+        publisher: Security Service Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: A credit union is member-owned, not-for-profit. A bank is shareholder-owned, for-profit.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a dedication to improving lives in the communities it serves. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ssfcu.org/about-us
+        title: About Us | Security Service
+        publisher: Security Service Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Since 1956, we have been dedicated to improving the lives of people in the communities we
+          serve.

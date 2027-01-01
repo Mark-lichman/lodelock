@@ -1,0 +1,21 @@
+id: titan
+name: Titan
+country: US
+website: https://www.titan.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make sophisticated wealth management accessible to
+      everyone. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.titan.com/about
+        title: Titan | About
+        publisher: Titan
+        accessed: 2026-12-31
+        kind: company
+        quote: We're a team of investors, engineers, and advisors on a mission to make sophisticated wealth
+          management accessible to everyone — not just the ultra-wealthy.

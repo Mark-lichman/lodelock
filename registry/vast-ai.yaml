@@ -1,0 +1,40 @@
+id: vast-ai
+name: Vast.ai
+country: US
+website: https://vast.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The jobs page says the founder is the CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://vast.ai/jobs
+        title: Jobs | Vast.ai
+        publisher: Vast.ai
+        accessed: 2026-12-31
+        kind: company
+        quote: All technical roles report directly to Jake Cannell, founder and CEO.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states why it exists and what its mission is. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://vast.ai/jobs
+        title: Jobs | Vast.ai
+        publisher: Vast.ai
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to organize, optimize, and orient the world's computation.
+      - url: https://vast.ai/about
+        title: About Vast.ai — The Story Behind the GPU Cloud
+        publisher: Vast.ai
+        accessed: 2026-12-31
+        kind: company
+        quote: Whoever controls compute controls AI. Vast.ai exists to keep that power distributed

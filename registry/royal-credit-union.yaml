@@ -1,0 +1,75 @@
+id: royal-credit-union
+name: Royal Credit Union
+country: US
+website: https://www.rcu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says Royal Credit Union is owned by the people who bank there. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rcu.org/about-royal/royal-credit-union/become-a-member
+        title: Royal Credit Union Membership | Become A Member Today!
+        publisher: Royal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Royal Credit Union is owned by the people who bank here, and earnings are returned to Members
+          through better rates, lower fees, and more free services instead of being paid out to
+          shareholders or investors.
+  market_pressure:
+    value: "low: member-owned"
+    tags:
+      - low
+    status: verified
+    summary: The site says earnings go to members instead of shareholders or investors. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rcu.org/about-royal/royal-credit-union/become-a-member
+        title: Royal Credit Union Membership | Become A Member Today!
+        publisher: Royal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Royal Credit Union is owned by the people who bank here, and earnings are returned to Members
+          through better rates, lower fees, and more free services instead of being paid out to
+          shareholders or investors.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The site says Royal is a not-for-profit credit union. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.rcu.org/
+        title: Royal Credit Union | Wisconsin & Minnesota
+        publisher: Royal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We are Royal Credit Union, a not-for-profit credit union committed to making a positive
+          impact in the lives we touch.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The site states a core purpose of creating a positive impact and commits to developing team
+      members. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rcu.org/about-royal/royal-credit-union/values-culture
+        title: Values & Culture | Royal Credit Union
+        publisher: Royal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our Core Purpose: To create a positive impact in the lives we touch."
+      - url: https://www.rcu.org/about-royal/royal-credit-union/values-culture
+        title: Values & Culture | Royal Credit Union
+        publisher: Royal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re also committed to developing our team members to reach their career goals and keep them
+          engaged and challenged.

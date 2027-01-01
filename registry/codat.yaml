@@ -1,0 +1,21 @@
+id: codat
+name: Codat
+country: GB
+website: https://codat.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page refers to a mission to reshape how banks understand their business
+      customers. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://codat.io/careers/
+        title: Careers at Codat | Join the Team
+        publisher: Codat
+        accessed: 2026-12-31
+        kind: company
+        quote: "At Codat, our mission to reshape how banks understand their business customers hinges on one
+          crucial element: our people."

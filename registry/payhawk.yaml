@@ -1,0 +1,88 @@
+id: payhawk
+name: Payhawk
+country: GB
+website: https://payhawk.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says investors back it, with a Series C led by Goldman Sachs Growth Equity.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://payhawk.com/en-us
+        title: AI Financial Controller Agent for Finance Teams | Payhawk
+        publisher: Payhawk
+        accessed: 2027-01-01
+        kind: company
+        quote: Payhawk raises $280 million at a $2 billion valuation Growth Equity at Goldman Sachs
+          Alternatives leads an all-equity Series C round.
+      - url: https://payhawk.com/en-us/about
+        title: About Payhawk - The AI-Native Spend Management Platform | Payhawk
+        publisher: Payhawk
+        accessed: 2027-01-01
+        kind: company
+        quote: One of CEE’s largest seed rounds, led by Bek Ventures.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page names a co-founder as CEO. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://payhawk.com/en-us/about
+        title: About Payhawk - The AI-Native Spend Management Platform | Payhawk
+        publisher: Payhawk
+        accessed: 2027-01-01
+        kind: company
+        quote: Our co-founder and CEO, Hristo Borisov, shares how Payhawk started in Bulgaria and grew into
+          a platform trusted by businesses worldwide.
+  market_pressure:
+    value: "medium: venture-backed"
+    tags:
+      - medium
+    status: verified
+    summary: The company has raised venture and growth equity rounds from named investors. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://payhawk.com/en-us
+        title: AI Financial Controller Agent for Finance Teams | Payhawk
+        publisher: Payhawk
+        accessed: 2027-01-01
+        kind: company
+        quote: Growth Equity at Goldman Sachs Alternatives leads an all-equity Series C round.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - bookkeeping
+    status: verified
+    summary: The company says its AI agent chases missing receipts and follow-ups so the customer's
+      finance team does not have to. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://payhawk.com/en-us
+        title: AI Financial Controller Agent for Finance Teams | Payhawk
+        publisher: Payhawk
+        accessed: 2027-01-01
+        kind: company
+        quote: Your AI agent automatically chases missing receipts and handles the follow-ups, so your
+          finance team doesn’t have to.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The newsroom says the company is on a mission to change how businesses manage finances.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://payhawk.com/en-us/newsroom
+        title: "Newsroom: Official News, PR & Media Kits | Payhawk"
+        publisher: Payhawk
+        accessed: 2027-01-01
+        kind: company
+        quote: Founded in 2018, Payhawk is on a mission to revolutionize how businesses manage their
+          finances, offering a comprehensive global solution.

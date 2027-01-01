@@ -1,0 +1,30 @@
+id: amae-health
+name: Amae Health
+country: US
+website: https://www.amaehealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page says the founders started the company after facing untreated mental illness
+      in their own families, and the home page says it aims to transform psychiatry. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.amaehealth.com/about-us
+        title: About Amae Health - Leading Mental Health Outpatient Care
+        publisher: Amae Health
+        accessed: 2026-12-31
+        kind: company
+        quote: "After navigating the devastating reality of untreated illness within their own families,
+          they refused to accept the status quo. Today, Amae is the change they needed to see: a
+          place where high-quality, compassionate care is a right, not a rarity."
+      - url: https://www.amaehealth.com/
+        title: Specialized Mental Health &amp; Psychiatric Care - Amae Health
+        publisher: Amae Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re not just treating SMI—we’re aiming to transform the field of psychiatry.

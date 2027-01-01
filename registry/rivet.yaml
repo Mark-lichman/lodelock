@@ -1,0 +1,46 @@
+id: rivet
+name: Rivet
+country: US
+website: https://www.rivet.us
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The site says the company is on a mission to build tools for the people who build, operate,
+      maintain and protect the world, and that it addresses a shortage of support for frontline
+      workers. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rivet.us/
+        title: Home | Rivet
+        publisher: Rivet
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to build the best tools for the people who build, operate, maintain, and
+          protect our world.
+      - url: https://www.rivet.us/company
+        title: Company | Rivet
+        publisher: Rivet
+        accessed: 2026-12-31
+        kind: company
+        quote: Rivet is addressing the chronic shortage of support for workers at the front lines of global
+          security and economic prosperity.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says its systems, including AI, are built so frontline workers can do their
+      jobs. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rivet.us/
+        title: Home | Rivet
+        publisher: Rivet
+        accessed: 2026-12-31
+        kind: company
+        quote: We produce defense-grade mobile systems with the latest interfaces, sensors, AI, and
+          communications tech so people can do the job right.

@@ -1,0 +1,21 @@
+id: avochato
+name: Avochato
+country: US
+website: https://www.avochato.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company's mission is to make it easy for organizations to connect
+      with their customers. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.avochato.com/about
+        title: About Us | Avochato
+        publisher: Avochato
+        accessed: 2026-12-31
+        kind: company
+        quote: Avochato’s mission is to make it easy for organizations to connect with their customers in
+          the most modern and rewarding ways.

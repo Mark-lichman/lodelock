@@ -1,0 +1,22 @@
+id: horizon-surgical-systems-inc
+name: Horizon Surgical Systems, Inc.
+country: US
+website: https://horizonsurgicalsystems.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company aims to transform cataract care with robotics and AI.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://horizonsurgicalsystems.com/about-us/
+        title: About Us - Horizon Surgical Systems
+        publisher: Horizon Surgical Systems, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Horizon Surgical Systems is on a mission to transform cataract care with robotics and AI. Our
+          goal is to make eye surgery more precise, consistent, and accessible — because restoring
+          clear vision changes lives.

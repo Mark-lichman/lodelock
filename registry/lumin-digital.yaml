@@ -1,0 +1,45 @@
+id: lumin-digital
+name: Lumin Digital
+country: US
+website: https://lumindigital.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The site says the company was founded in 2016 by the person it names as its CEO. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://lumindigital.com/about-us/
+        title: About Us | Lumin Digital
+        publisher: Lumin Digital
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2016, Jeff Chambers founded Lumin Digital with a clear vision to create the first modern,
+          cloud native, digital banking platform for credit unions and community banks.
+      - url: https://lumindigital.com/
+        title: "Lumin Digital: The Compounding Growth Platform"
+        publisher: Lumin Digital
+        accessed: 2026-12-31
+        kind: company
+        quote: Lumin Digital CEO Jeff Chambers joins a podcast imagining a bank built from scratch, arguing
+          that purpose must precede technology.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was built to replace aging digital banking platforms for
+      credit unions and community banks. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://lumindigital.com/about-us/
+        title: About Us | Lumin Digital
+        publisher: Lumin Digital
+        accessed: 2026-12-31
+        kind: company
+        quote: At the time, most digital platforms were aging and unreliable. Lumin was built to change that
+          by combining advanced technology, reliability, and service with the creativity of a
+          company that puts people first.

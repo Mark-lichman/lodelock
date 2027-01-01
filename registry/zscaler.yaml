@@ -1,0 +1,49 @@
+id: zscaler
+name: Zscaler
+country: US
+website: https://zscaler.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: "The home page refers to investor filings and governance for NASDAQ: ZS. Checked against
+      the company's page, read in full on 2027-01-01."
+    sources:
+      - url: https://www.zscaler.com/
+        title: Leading Cloud Enterprise Security Provider for Zero Trust
+        publisher: Zscaler
+        accessed: 2027-01-01
+        kind: company
+        quote: "Investor Relations Financial results, SEC filings, and corporate governance for NASDAQ: ZS."
+  market_pressure:
+    value: listed on Nasdaq
+    tags:
+      - high
+    status: verified
+    summary: The company's shares are listed on Nasdaq. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://www.zscaler.com/
+        title: Leading Cloud Enterprise Security Provider for Zero Trust
+        publisher: Zscaler
+        accessed: 2027-01-01
+        kind: company
+        quote: "Investor Relations Financial results, SEC filings, and corporate governance for NASDAQ: ZS."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to secure the world's digital transformation. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.zscaler.com/careers
+        title: Zscaler Jobs | Zscaler Careers
+        publisher: Zscaler
+        accessed: 2027-01-01
+        kind: company
+        quote: We are driven by customer obsession and united by our mission to secure the world’s digital
+          transformation.

@@ -1,0 +1,51 @@
+id: whole-foods-co-op
+name: Whole Foods Co-op
+country: US
+website: https://www.wholefoods.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: consumer-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The page says the business is a cooperative owned by its shoppers. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://wholefoods.coop/get-involved/ownership/
+        title: Ownership | Whole Foods Co-op
+        publisher: Whole Foods Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: Our business is a cooperative, which means it’s owned by our shoppers — folks like you who
+          care about where their food comes from and how it’s grown.
+  market_pressure:
+    value: "low: owned by its shoppers"
+    tags:
+      - low
+    status: verified
+    summary: The page says the business is owned by its shoppers. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://wholefoods.coop/get-involved/ownership/
+        title: Ownership | Whole Foods Co-op
+        publisher: Whole Foods Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: Our business is a cooperative, which means it’s owned by our shoppers — folks like you who
+          care about where their food comes from and how it’s grown.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: verified
+    summary: The co-op states aims of a better connected community, a resilient food system and a
+      thriving regional economy. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://wholefoods.coop/about/co-op-impact/
+        title: Co-op Impact | Whole Foods Co-op
+        publisher: Whole Foods Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: With Whole Foods Co-op, our community is better connected, our food system is resilient, and
+          our regional economy is thriving.

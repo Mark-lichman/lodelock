@@ -1,0 +1,60 @@
+id: practice-better
+name: Practice Better
+country: CA
+website: https://practicebetter.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: A co-founder says the company was created because no tool let a practitioner run and grow a
+      practice without heavy admin work. The careers page says its benefits and perks are
+      investments in staff and commits to helping them grow and learn. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://practicebetter.io/about-us
+        title: About Practice Better | All-in-One EHR for Private Practices
+        publisher: Practice Better
+        speaker: Nathalie Garcia, Co-founder, Practice Better
+        accessed: 2026-12-31
+        kind: leader
+        quote: I needed an easier way of not only scheduling and billing, but building a business that could
+          grow to support more clients. The reality was, a solution didn’t exist, and that’s when my
+          partner and I knew we needed to create Practice Better.
+      - url: https://practicebetter.io/about-us
+        title: About Practice Better | All-in-One EHR for Private Practices
+        publisher: Practice Better
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to empower health and wellness professionals to help millions of clients
+          live better lives.
+      - url: https://practicebetter.io/careers
+        title: Join Our Team | Practice Better
+        publisher: Practice Better
+        accessed: 2026-12-31
+        kind: company
+        quote: From unlimited vacation to professional development, our benefits and perks are investments
+          in you. We want to empower you to grow, learn, and know you fully belong.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+        - augments_workers
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The home page says its AI works inside practitioners' existing tasks such as charting, and
+      the practitioner reviews and signs off on everything. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://practicebetter.io/
+        title: "Practice Better: All-in-One EHR &amp; Practice Management"
+        publisher: Practice Better
+        accessed: 2026-12-31
+        kind: company
+        quote: AI built into the work you already do — from intake review to charting to client follow-up.
+          You review and sign off on everything.

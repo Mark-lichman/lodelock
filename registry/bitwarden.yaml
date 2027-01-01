@@ -1,0 +1,22 @@
+id: bitwarden
+name: Bitwarden
+country: US
+website: https://bitwarden.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company says it envisions a world where no one gets hacked. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://bitwarden.com/about/
+        title: About Us | Bitwarden
+        publisher: Bitwarden
+        accessed: 2027-01-01
+        kind: company
+        quote: Bitwarden envisions a world where no one gets hacked, and we recognize this is only possible
+          by working together.

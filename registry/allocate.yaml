@@ -1,0 +1,36 @@
+id: allocate
+name: Allocate
+country: US
+website: https://allocate.co
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the Chief Executive Officer. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://allocate.co/about
+        title: About Allocate – Building Infrastructure for Private Markets | Team & Mission
+        publisher: Allocate
+        accessed: 2026-12-31
+        kind: company
+        quote: Samir is the Co-Founder and Chief Executive Officer (CEO) of Allocate.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the founders started the company to open private markets to wealth
+      advisors and connect their capital to asset managers. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://allocate.co/about
+        title: About Allocate – Building Infrastructure for Private Markets | Team & Mission
+        publisher: Allocate
+        accessed: 2026-12-31
+        kind: company
+        quote: They founded Allocate to fix that – building the infrastructure to connect billions in wealth
+          channel capital to institutional asset managers.

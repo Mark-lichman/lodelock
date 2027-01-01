@@ -1,0 +1,36 @@
+id: collective-health
+name: Collective Health
+country: US
+website: https://collectivehealth.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The leadership page says a co-founder is the Chief Executive Officer. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://collectivehealth.com/company-overview/leadership/
+        title: Our Leadership - Collective Health
+        publisher: Collective Health
+        accessed: 2027-01-01
+        kind: company
+        quote: Ali Diab is the Co-founder and Chief Executive Officer of Collective Health, the world’s
+          leading employer health benefit plan administration platform.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to make healthcare easier to understand, navigate and pay
+      for. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://collectivehealth.com/company-overview/
+        title: Company Overview - Collective Health
+        publisher: Collective Health
+        accessed: 2027-01-01
+        kind: company
+        quote: Founded in 2013, Collective Health’s mission is to make it easier to understand, navigate and
+          pay for healthcare.

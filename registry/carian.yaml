@@ -1,0 +1,21 @@
+id: carian
+name: CARIAN
+country: US
+website: https://www.thecariangroup.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that it exists to help power companies deliver capital programs for a
+      more reliable grid. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://thecariangroup.com/company/
+        title: Company - CARIAN
+        publisher: CARIAN
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to help power companies deliver complex capital programs that build a more reliable,
+          resilient grid.

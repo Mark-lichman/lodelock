@@ -1,0 +1,24 @@
+id: calico
+name: Calico
+country: US
+website: https://calicolabs.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The mission page says the company works to understand the biology of aging and use it to
+      help people live longer, healthier lives. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.calicolabs.com/mission-and-values/
+        title: Mission and Values - Calico
+        publisher: Calico
+        accessed: 2027-01-01
+        kind: company
+        quote: Calico (Calico Life Sciences LLC) is an Alphabet-founded research and development company
+          whose mission is to harness advanced technologies and model systems to increase our
+          understanding of the biology that controls human aging.

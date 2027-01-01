@@ -1,0 +1,92 @@
+id: overjet
+name: Overjet
+country: US
+website: https://www.overjet.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: investor-funded startup
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company has raised more than $130 million in funding and calls it
+      an AI startup. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.overjet.com/about
+        title: "About | Overjet - The #1 Dental AI Platform for Providers &amp; Payers"
+        publisher: Overjet
+        accessed: 2026-12-31
+        kind: company
+        quote: We’ve raised more than $130 million in funding, hired experts from around the globe, and been
+          recognized as one of the top AI startups by Forbes, Fast Company, and LinkedIn.
+  market_pressure:
+    value: investor-funded
+    tags:
+      - medium
+    status: extracted
+    summary: The about page says the company has raised more than $130 million in funding. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.overjet.com/about
+        title: "About | Overjet - The #1 Dental AI Platform for Providers &amp; Payers"
+        publisher: Overjet
+        accessed: 2026-12-31
+        kind: company
+        quote: We’ve raised more than $130 million in funding, hired experts from around the globe, and been
+          recognized as one of the top AI startups by Forbes, Fast Company, and LinkedIn.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - bold_goal
+    status: verified
+    summary: The site states a mission to improve oral health outcomes for all and a goal to build a
+      universal operating system for dentistry. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.overjet.com/
+        title: "Overjet - The #1 Dental AI Platform for Providers &amp; Payers"
+        publisher: Overjet
+        accessed: 2026-12-31
+        kind: company
+        quote: OUR MISSION IS TO IMPROVE ORAL HEALTH OUTCOMES FOR ALL.
+      - url: https://www.overjet.com/about
+        title: "About | Overjet - The #1 Dental AI Platform for Providers &amp; Payers"
+        publisher: Overjet
+        accessed: 2026-12-31
+        kind: company
+        quote: Ultimately, we’ll build a universal operating system for dentistry, creating the ideal
+          experience for patients around the world.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+        - augments_workers
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The home page says its AI insurance coordinator hands staff only the steps that need a
+      person, and that automated charting and visit summaries free dental teams to focus on
+      patients. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.overjet.com/
+        title: "Overjet - The #1 Dental AI Platform for Providers &amp; Payers"
+        publisher: Overjet
+        accessed: 2026-12-31
+        kind: company
+        quote: Ivy works through the day's schedule before patients arrive, shows where every value came
+          from and hands your team only the steps that need a person.
+      - url: https://www.overjet.com/
+        title: "Overjet - The #1 Dental AI Platform for Providers &amp; Payers"
+        publisher: Overjet
+        accessed: 2026-12-31
+        kind: company
+        quote: "Reduced Administrative Burden: Automated charting and visit summaries free dental teams to
+          focus on patients"
+      - url: https://www.overjet.com/
+        title: "Overjet - The #1 Dental AI Platform for Providers &amp; Payers"
+        publisher: Overjet
+        accessed: 2026-12-31
+        kind: company
+        quote: AI teammates handle insurance operations end to end, in your systems and under your rules.

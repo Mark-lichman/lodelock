@@ -1,0 +1,66 @@
+id: turquoise-health
+name: Turquoise Health
+country: US
+website: https://turquoise.health
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed (Series C)
+    tags:
+      - venture
+    status: extracted
+    summary: The careers page describes the company as a Series C company. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://turquoise.health/careers
+        title: Careers at Turquoise Health | Join us in fixing healthcare pricing
+        publisher: Turquoise Health
+        accessed: 2026-12-31
+        kind: company
+        quote: US-based, fully-remote Series C company
+  market_pressure:
+    value: venture-backed (Series C)
+    tags:
+      - medium
+    status: extracted
+    summary: The careers page says it is a Series C company. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://turquoise.health/careers
+        title: Careers at Turquoise Health | Join us in fixing healthcare pricing
+        publisher: Turquoise Health
+        accessed: 2026-12-31
+        kind: company
+        quote: US-based, fully-remote Series C company
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The about page states why the company exists and its mission to build a waste-free
+      healthcare transaction; the careers page says it strives to build an organization that cares
+      for its people. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://turquoise.health/about-us
+        title: About Turquoise Health | Building a waste-free transaction
+        publisher: Turquoise Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Turquoise exists because the most expensive part of American healthcare doesn't stem from
+          clinical care.
+      - url: https://turquoise.health/about-us
+        title: About Turquoise Health | Building a waste-free transaction
+        publisher: Turquoise Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to build a waste-free healthcare transaction—a cleaner, simpler interaction
+          between providers, payers, and patients.
+      - url: https://turquoise.health/careers
+        title: Careers at Turquoise Health | Join us in fixing healthcare pricing
+        publisher: Turquoise Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We deliberately foster openness and continuously strive to build an organization that cares
+          for its people.

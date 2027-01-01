@@ -1,0 +1,22 @@
+id: 3ive
+name: 3ive
+country: DE
+website: https://3ive.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a mission to change how engineering loses knowledge and time, using
+      AI. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://3ive.ai/
+        title: 3ive.AI Brain for Engineering Companies
+        publisher: 3ive
+        accessed: 2026-12-31
+        kind: company
+        quote: Engineering today is slowed down by lost knowledge, manual decisions, and disconnected tools.
+          3ive's Mission is to change that with AI that learns, assists, and evolves with every
+          project.

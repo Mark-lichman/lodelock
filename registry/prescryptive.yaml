@@ -1,0 +1,21 @@
+id: prescryptive
+name: Prescryptive
+country: US
+website: https://prescryptive.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was co-founded in 2017 to help people make better
+      healthcare decisions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://prescryptive.com/about-us/
+        title: About Us - Prescryptive Health
+        publisher: Prescryptive
+        accessed: 2026-12-31
+        kind: company
+        quote: Co-founded in 2017 by Microsoft cloud veterans, Prescryptive is rewriting the script to help
+          everyone make better healthcare decisions.

@@ -1,0 +1,35 @@
+id: quo
+name: Quo
+country: US
+website: https://www.quo.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company information page lists a co-founder as CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.quo.com/llm-info
+        title: /llm-info
+        publisher: Quo
+        accessed: 2026-12-31
+        kind: company
+        quote: "Key Personnel: Mahyar Raissi (Co‑founder & CEO), Daryna Kulya (Co‑founder & COO)"
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded to help businesses grow through stronger
+      customer relationships. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.quo.com/about
+        title: About Quo | Pioneering the future of the front office
+        publisher: Quo
+        accessed: 2026-12-31
+        kind: company
+        quote: "Mahyar and Daryna founded Quo (formerly OpenPhone) in 2018 with a single goal: Helping
+          businesses grow through building stronger customer relationships"

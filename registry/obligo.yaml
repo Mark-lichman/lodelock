@@ -1,0 +1,22 @@
+id: obligo
+name: Obligo
+country: US
+website: https://www.obligo.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to free renters and landlords from security deposits and
+      set a new standard of trust in renting. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.obligo.com/about
+        title: "Obligo: Powering Rental Experience of the Future with No Deposit Solutions"
+        publisher: Obligo
+        accessed: 2027-01-01
+        kind: company
+        quote: Obligo’s mission is to rid renters and landlords from the burden of security deposits and
+          establish a new standard of trust in renting

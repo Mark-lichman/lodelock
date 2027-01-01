@@ -1,0 +1,49 @@
+id: hightouch
+name: Hightouch
+country: US
+website: https://hightouch.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company is backed by venture capital firms and software companies.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://hightouch.com/about
+        title: About Hightouch | Hightouch
+        publisher: Hightouch
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by the top VCs and industry leading software companies
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company says venture capital firms back it. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://hightouch.com/about
+        title: About Hightouch | Hightouch
+        publisher: Hightouch
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by the top VCs and industry leading software companies
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission of modernizing enterprise marketing with data and AI
+      technology. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hightouch.com/about
+        title: About Hightouch | Hightouch
+        publisher: Hightouch
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to modernize enterprise marketing with revolutionary data and AI
+          technology.

@@ -1,0 +1,36 @@
+id: scanhealthplan
+name: Scanhealthplan
+country: US
+website: https://www.scanhealthplan.com
+last_reviewed: 2026-12-31
+signals:
+  capital_allocation:
+    value: every dollar goes back into care
+    tags:
+      - reinvest
+    status: verified
+    summary: The home page says every dollar goes back into members' care rather than to shareholders.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.scanhealthplan.com/
+        title: SCAN Health Plan | SCAN Medicare Advantage
+        publisher: Scanhealthplan
+        accessed: 2026-12-31
+        kind: company
+        quote: Every dollar goes back into your care — not to shareholders. We answer to our members, not
+          Wall Street.
+  market_pressure:
+    value: nonprofit, answers to members not shareholders
+    tags:
+      - low
+    status: verified
+    summary: The home page says the plan is nonprofit and exists for members, not shareholders. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.scanhealthplan.com/
+        title: SCAN Health Plan | SCAN Medicare Advantage
+        publisher: Scanhealthplan
+        accessed: 2026-12-31
+        kind: company
+        quote: SCAN is a nonprofit Medicare Advantage plan with 45+ years serving seniors. We exist for you
+          — not shareholders.

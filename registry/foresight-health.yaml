@@ -1,0 +1,61 @@
+id: foresight-health
+name: Foresight Health
+country: XX
+website: https://www.foresighthealth.ai
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: A letter from the founder and CEO on the company page says the company exists because early
+      detection saves lives, and the page names a vision of a fully autonomous healthcare system.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.foresighthealth.ai/company
+        title: Company | Foresight
+        publisher: Foresight Health
+        speaker: Tienlan Sun, Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: Foresight exists because early detection saves lives and today, it doesn’t exist at scale.
+      - url: https://www.foresighthealth.ai/company
+        title: Company | Foresight
+        publisher: Foresight Health
+        speaker: Tienlan Sun, Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: I’m building Foresight to change that. So families like mine, and yours, never miss the signs
+          again.
+      - url: https://www.foresighthealth.ai/company
+        title: Company | Foresight
+        publisher: Foresight Health
+        accessed: 2026-12-31
+        kind: company
+        quote: The world’s first fully autonomous healthcare system.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The home page says the company deploys medical intelligence that reasons, acts and delivers
+      care independently, and also says every action is logged so the institution's team can review
+      any decision. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.foresighthealth.ai/
+        title: Foresight | Medical Superintelligence
+        publisher: Foresight Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We partner with leading medical institutions to train and deploy medical intelligence that
+          reasons, acts, and delivers care independently.
+      - url: https://www.foresighthealth.ai/
+        title: Foresight | Medical Superintelligence
+        publisher: Foresight Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Every action taken is logged with the patient, the source and the reason, so your team can
+          review any decision.

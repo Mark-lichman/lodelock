@@ -1,0 +1,34 @@
+id: hr-wallingford
+name: HR Wallingford
+country: GB
+website: https://hrwallingford.com
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: non-profit distributing company limited by guarantee
+    tags:
+      - nonprofit
+    status: verified
+    summary: The leadership page says the company is limited by guarantee, is non-profit distributing
+      and has no shareholders. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hrwallingford.com/about-hr-wallingford/our-leadership
+        title: Our leadership | HR Wallingford
+        publisher: HR Wallingford
+        accessed: 2026-12-31
+        kind: company
+        quote: As a company limited by guarantee, we are non-profit distributing and have no shareholders.
+  market_pressure:
+    value: no shareholders
+    tags:
+      - low
+    status: verified
+    summary: The leadership page says the company has no shareholders. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hrwallingford.com/about-hr-wallingford/our-leadership
+        title: Our leadership | HR Wallingford
+        publisher: HR Wallingford
+        accessed: 2026-12-31
+        kind: company
+        quote: As a company limited by guarantee, we are non-profit distributing and have no shareholders.

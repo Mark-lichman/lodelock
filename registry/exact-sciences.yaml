@@ -1,0 +1,29 @@
+id: exact-sciences
+name: Exact Sciences
+country: XX
+website: https://www.exactsciences.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: extracted
+    summary: The company states a shared purpose of helping people live fuller lives through better
+      health and of helping eradicate cancer. Found by Claude on the company's own pages. Not yet
+      read by a maintainer.
+    sources:
+      - url: https://www.exactsciences.com/
+        title: Cancer Prevention, Screening & Therapy Guidance | Exact Sciences
+        publisher: Exact Sciences
+        accessed: 2026-12-31
+        kind: company
+        quote: "We're united by a shared purpose: helping people live fuller lives through better health."
+      - url: https://www.exactsciences.com/about/health-equity
+        title: Health equity | Exact Sciences
+        publisher: Exact Sciences
+        accessed: 2026-12-31
+        kind: company
+        quote: It’s critical in advancing our purpose to help eradicate cancer.

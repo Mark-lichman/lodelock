@@ -1,0 +1,21 @@
+id: acklen-avenue
+name: Acklen Avenue
+country: US
+website: https://acklenavenue.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its co-founders created it to deliver value to customers and develop
+      talent. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://acklenavenue.com/who-we-are/
+        title: Custom Software Development Company | Acklen Avenue
+        publisher: Acklen Avenue
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2010, our co-founders Colin Callahan and Byron Sommerdahl created Acklen with the goal to
+          both deliver value to customers and develop talent in a thriving environment.

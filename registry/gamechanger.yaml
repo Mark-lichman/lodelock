@@ -1,0 +1,39 @@
+id: gamechanger
+name: GameChanger
+country: US
+website: https://gc.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by DICK'S Sporting Goods
+    tags:
+      - parent
+    status: verified
+    summary: The about page says GameChanger is owned and operated by DICK'S Sporting Goods. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://gc.com/about-us
+        title: About Us | GameChanger
+        publisher: GameChanger
+        accessed: 2026-12-31
+        kind: company
+        quote: GameChanger is owned and operated by DICK'S Sporting Goods, one of the largest sporting goods
+          retailers in the United States.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states it is driven by the belief that youth sports change lives and works to
+      connect youth sports communities. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://gc.com/about-us
+        title: About Us | GameChanger
+        publisher: GameChanger
+        accessed: 2026-12-31
+        kind: company
+        quote: At GameChanger, we believe that youth sports change lives on and off the field. Since our
+          founding in 2009, our passionate team has been driven by this belief to help connect youth
+          sports communities to the most important game of the week — the one their athletes are
+          playing in.

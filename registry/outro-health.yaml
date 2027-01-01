@@ -1,0 +1,31 @@
+id: outro-health
+name: Outro Health
+country: XX
+website: https://www.outro.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page says everyone should have access to safe deprescribing, and a co-founder
+      says a lack of support for stopping antidepressants led to founding the company. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.outro.com/about/outro
+        title: About Us | Outro Health
+        publisher: Outro Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe everyone should have access to safe deprescribing
+      - url: https://www.outro.com/about/outro
+        title: About Us | Outro Health
+        publisher: Outro Health
+        speaker: Dr. Mark Horowitz, Co-Founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: I found there was a lack of support and knowledge from clinicians and researchers on how to
+          safely stop antidepressants and manage withdrawal, which led me to co-found Outro Health.

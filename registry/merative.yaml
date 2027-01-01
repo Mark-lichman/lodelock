@@ -1,0 +1,21 @@
+id: merative
+name: Merative
+country: US
+website: https://www.merative.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states a purpose of driving progress by putting people at the center of
+      health and social care. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.merative.com/company
+        title: About Merative | Merative
+        publisher: Merative
+        accessed: 2026-12-31
+        kind: company
+        quote: Our purpose is to drive real progress by putting people at the center of health and social
+          care.

@@ -1,0 +1,20 @@
+id: bridgebio-pharma
+name: BridgeBio Pharma
+country: US
+website: https://bridgebio.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it exists to bring meaningful medicines to patients quickly and safely.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://bridgebio.com/
+        title: BridgeBio - Developing Medicines For Genetic Conditions
+        publisher: BridgeBio Pharma
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to bring meaningful medicines to patients quickly & safely.

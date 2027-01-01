@@ -1,0 +1,21 @@
+id: parachute-health
+name: Parachute Health
+country: US
+website: https://parachutehealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page carries a statement signed by the founder as CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.parachutehealth.com/about/
+        title: About Us | Our Mission to Transform DME Workflows
+        publisher: Parachute Health
+        speaker: David Gelbard, Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: Because every patient deserves a safe landing at home. — David Gelbard, Founder & CEO

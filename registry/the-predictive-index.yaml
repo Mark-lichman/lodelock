@@ -1,0 +1,20 @@
+id: the-predictive-index
+name: The Predictive Index
+country: US
+website: https://www.predictiveindex.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The culture page states the company's vision of better work and a better world. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.predictiveindex.com/company/careers-at-pi/culture/
+        title: Culture - The Predictive Index
+        publisher: The Predictive Index
+        accessed: 2026-12-31
+        kind: company
+        quote: Our vision is Better Work, Better World. Our core values are how we work toward it.

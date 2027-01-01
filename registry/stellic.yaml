@@ -1,0 +1,22 @@
+id: stellic
+name: Stellic
+country: US
+website: https://www.stellic.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company is committed to making students' paths through higher
+      education easier to follow. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.stellic.com/careers
+        title: Careers
+        publisher: Stellic
+        accessed: 2026-12-31
+        kind: company
+        quote: There are over 235 million students in higher-ed, each with a path that will let them move
+          forward in the world with purpose. We have the opportunity to make the path easier to see
+          and follow. It’s a big endeavor, but we’re fully committed to it.

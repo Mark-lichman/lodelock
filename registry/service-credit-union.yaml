@@ -1,0 +1,55 @@
+id: service-credit-union
+name: Service Credit Union
+country: XX
+website: https://servicecu.org
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: member-owned credit union
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says members of the credit union are its owners and have a voice in how it
+      operates. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://servicecu.org/about-us/
+        title: About Us | Service Credit Union
+        publisher: Service Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: At a credit union, you’re not just a number; you’re an owner, with a voice in how we operate.
+  market_pressure:
+    value: low; owned by members
+    tags:
+      - low
+    status: verified
+    summary: The credit union states members are owners and earnings do not go to shareholders. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://servicecu.org/about-us/
+        title: About Us | Service Credit Union
+        publisher: Service Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: At a credit union, you’re not just a number; you’re an owner, with a voice in how we operate.
+      - url: https://servicecu.org/about-us/
+        title: About Us | Service Credit Union
+        publisher: Service Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Our structure means earnings go back to you, not shareholders.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The site says the credit union is committed to improving the lives of those who serve.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://servicecu.org/banking-for-military-members/
+        title: Military Banking | Service Credit Union
+        publisher: Service Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Service Credit Union is committed to helping improve the lives of those who serve.

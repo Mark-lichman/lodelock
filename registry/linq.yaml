@@ -1,0 +1,34 @@
+id: linq
+name: Linq
+country: US
+website: https://linqapp.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The site says the company raised new funding led by a16z. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://linqapp.com/
+        title: Messaging infrastructure for AI agents | Linq
+        publisher: Linq
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised $90M in new funding, led by a16z
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is backed by a venture investor. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://linqapp.com/
+        title: Messaging infrastructure for AI agents | Linq
+        publisher: Linq
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised $90M in new funding, led by a16z

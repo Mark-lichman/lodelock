@@ -1,0 +1,73 @@
+id: madison-reed
+name: Madison Reed
+country: US
+website: https://madison-reed.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The team page lists venture firms as the company's investors. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.madison-reed.com/about/team
+        title: Meet the Leadership Team | Madison Reed
+        publisher: Madison Reed
+        accessed: 2026-12-31
+        kind: company
+        quote: Maveron is a venture capital firm that concentrates only on consumer start-ups, helping
+          businesses like ours create world-class consumer brands.
+      - url: https://www.madison-reed.com/about/team
+        title: Meet the Leadership Team | Madison Reed
+        publisher: Madison Reed
+        accessed: 2026-12-31
+        kind: company
+        quote: Comcast Ventures, the venture capital affiliate of Comcast NBCUniversal, works with
+          businesses like ours who are building technology solutions to change the way people live.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The team page identifies the founder as CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.madison-reed.com/about/team
+        title: Meet the Leadership Team | Madison Reed
+        publisher: Madison Reed
+        accessed: 2026-12-31
+        kind: company
+        quote: Amy Errett CEO Founder & Board Member Amy Errett founded Madison Reed with over 30 years of
+          business and operating expertise as a four-time entrepreneur and venture capitalist.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The team page lists venture capital investors. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://www.madison-reed.com/about/team
+        title: Meet the Leadership Team | Madison Reed
+        publisher: Madison Reed
+        accessed: 2026-12-31
+        kind: company
+        quote: Maveron is a venture capital firm that concentrates only on consumer start-ups, helping
+          businesses like ours create world-class consumer brands.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that it exists to help customers feel confident. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.madison-reed.com/
+        title: Hair Color at Home or at a Hair Color Bar | Madison Reed
+        publisher: Madison Reed
+        accessed: 2026-12-31
+        kind: company
+        quote: Female-founded and female-led, Madison Reed exists to help you feel confident and unstoppable
+          every day.

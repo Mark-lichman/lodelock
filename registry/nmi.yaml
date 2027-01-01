@@ -1,0 +1,37 @@
+id: nmi
+name: NMI
+country: US
+website: https://nmi.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: private equity-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The company says three private equity firms back it. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.nmi.com/about-us/who-we-are/
+        title: What Is NMI? Embedded Payments Company for 6,000+ Partners
+        publisher: NMI
+        accessed: 2026-12-31
+        kind: company
+        quote: NMI is backed by three global private equity firms that specialize in payments and financial
+          technology investments.
+  market_pressure:
+    value: private equity-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company says three private equity firms back it. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.nmi.com/about-us/who-we-are/
+        title: What Is NMI? Embedded Payments Company for 6,000+ Partners
+        publisher: NMI
+        accessed: 2026-12-31
+        kind: company
+        quote: NMI is backed by three global private equity firms that specialize in payments and financial
+          technology investments.

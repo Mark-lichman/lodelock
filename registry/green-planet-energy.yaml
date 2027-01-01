@@ -1,0 +1,67 @@
+id: green-planet-energy
+name: Green Planet Energy
+country: DE
+website: https://green-planet-energy.de
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: cooperative owned by its members
+    tags:
+      - cooperative
+    status: verified
+    summary: The company says it is a cooperative that belongs to its members and to no corporation or
+      shareholders. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://green-planet-energy.de/genossenschaft/ueber-uns
+        title: Über Green Planet Energy | Green Planet Energy
+        publisher: Green Planet Energy
+        accessed: 2026-12-31
+        kind: company
+        quote: Als Genossenschaft gehören wir unseren Mitgliedern – und sind nur ihnen und der Energiewende
+          verpflichtet.
+      - url: https://green-planet-energy.de/genossenschaft
+        title: Als größte Energiegenossenschaft für die Energiewende | Green Planet Energy
+        publisher: Green Planet Energy
+        accessed: 2026-12-31
+        kind: company
+        quote: Wir gehören keinem Konzern und keinen Aktionären, sondern einzig und allein unseren
+          Mitgliedern.
+  market_pressure:
+    value: "low: member-owned, no large investors"
+    tags:
+      - low
+    status: verified
+    summary: The company says it is owned by its members and that large investors cannot influence
+      company policy. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://green-planet-energy.de/genossenschaft
+        title: Als größte Energiegenossenschaft für die Energiewende | Green Planet Energy
+        publisher: Green Planet Energy
+        accessed: 2026-12-31
+        kind: company
+        quote: Auch Green Planet Energy gehört seinen Mitgliedern. Diese Struktur sorgt dafür, dass keine
+          Großinvestoren Einfluss auf die Firmenpolitik nehmen können und wir unabhängig bleiben.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - long_term_intent
+    status: verified
+    summary: The company states that its purpose is the energy transition and that it wants to
+      contribute to the 1.5 degree target over the next 25 years. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://green-planet-energy.de/genossenschaft
+        title: Als größte Energiegenossenschaft für die Energiewende | Green Planet Energy
+        publisher: Green Planet Energy
+        accessed: 2026-12-31
+        kind: company
+        quote: Denn unser Zweck als Energiegenossenschaft ist die Energiewende.
+      - url: https://green-planet-energy.de/genossenschaft/ueber-uns
+        title: Über Green Planet Energy | Green Planet Energy
+        publisher: Green Planet Energy
+        accessed: 2026-12-31
+        kind: company
+        quote: "Denn wir wollen auch in den nächsten 25 Jahren unseren Anteil zum Erreichen des
+          1,5-Grad-Ziels leisten: mit Inspiration, mit Innovation und starken Argumenten."

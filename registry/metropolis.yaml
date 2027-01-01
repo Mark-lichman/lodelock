@@ -1,0 +1,37 @@
+id: metropolis
+name: Metropolis
+country: US
+website: https://metropolis.io
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page describes the company's acquisition as a venture-backed deal following its
+      fundraise. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.metropolis.io/about
+        title: Company — Metropolis
+        publisher: Metropolis
+        accessed: 2026-12-31
+        kind: company
+        quote: Metropolis raises $1.8B and acquires SP Plus Corporation, completing the third-largest AI
+          fundraise in 2023 and the largest venture-backed M&A deal of the year.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The about page indicates the company is venture-backed. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.metropolis.io/about
+        title: Company — Metropolis
+        publisher: Metropolis
+        accessed: 2026-12-31
+        kind: company
+        quote: Metropolis raises $1.8B and acquires SP Plus Corporation, completing the third-largest AI
+          fundraise in 2023 and the largest venture-backed M&A deal of the year.

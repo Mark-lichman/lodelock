@@ -1,0 +1,23 @@
+id: numos-ai-inc
+name: Numos AI, inc.
+country: US
+website: https://www.numos.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - bookkeeping
+    status: verified
+    summary: The company page says finance teams will work alongside AI teammates with more capacity to
+      lead and think strategically. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.numos.ai/company
+        title: "About Numos: AI Finance Automation Company Based in San Mateo | Careers"
+        publisher: Numos AI, inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe the best finance teams of the future will work alongside AI teammates, with more
+          capacity to lead, think strategically, and drive the business forward.

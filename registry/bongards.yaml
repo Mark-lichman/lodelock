@@ -1,0 +1,52 @@
+id: bongards
+name: Bongards
+country: US
+website: https://www.bongards.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: farmer-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The site states that the company is a farmer-owned co-op. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bongards.com/
+        title: Bongards Premium Cheese Partner | Trusted Cheese Supplier
+        publisher: Bongards
+        accessed: 2026-12-31
+        kind: company
+        quote: As a farmer-owned co-op since 1908, Bongards has the cheese-making expertise to meet all your
+          cheese needs.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The site states that the company is owned by farmers as a co-op. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bongards.com/
+        title: Bongards Premium Cheese Partner | Trusted Cheese Supplier
+        publisher: Bongards
+        accessed: 2026-12-31
+        kind: company
+        quote: As a farmer-owned co-op since 1908, Bongards has the cheese-making expertise to meet all your
+          cheese needs.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The history page states that farmers formed the cooperative to make premium dairy products
+      and serve area families. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bongards.com/about/history/
+        title: Bongards History | Minnesota Cheese Supplier Since 1908
+        publisher: Bongards
+        accessed: 2026-12-31
+        kind: company
+        quote: In 1908, a group of enterprising farmers in Bongards, Minnesota formed the Bongards
+          cooperative. Their goal was to craft the premium dairy products that the market demanded,
+          and to offer the superior quality that area families deserved.

@@ -1,0 +1,21 @@
+id: keyfactor-inc
+name: Keyfactor, Inc.
+country: US
+website: https://keyfactor.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to securely connect humans, machines and AI. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.keyfactor.com/careers/
+        title: Careers at Keyfactor – Explore Our Current Job Openings
+        publisher: Keyfactor, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: On a mission to securely connect the world — humans, machines, and AI — through PKI,
+          cryptography, and quantum-ready solutions.

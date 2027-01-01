@@ -1,0 +1,67 @@
+id: general-flash
+name: General Flash
+country: US
+website: https://generalflash.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The press release names venture firms as investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://generalflash.com/
+        title: General Flash
+        publisher: General Flash
+        accessed: 2026-12-31
+        kind: company
+        quote: Investors include Lux Capital, Construct Capital, Overmatch Ventures, GreatPoint Ventures,
+          Pillar VC, Lowercarbon Capital, Ensemble VC, Ravelin and leading angel investors.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is venture backed. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://generalflash.com/
+        title: General Flash
+        publisher: General Flash
+        accessed: 2026-12-31
+        kind: company
+        quote: Investors include Lux Capital, Construct Capital, Overmatch Ventures, GreatPoint Ventures,
+          Pillar VC, Lowercarbon Capital, Ensemble VC, Ravelin and leading angel investors.
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The home page identifies a co-founder as CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://generalflash.com/
+        title: General Flash
+        publisher: General Flash
+        speaker: Ric Fulop, Co-Founder and CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: “Critical metals are foundational to every advanced industry,” said Ric Fulop, Co-Founder and
+          CEO of General Flash
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: A co-founder says why the company was started. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://generalflash.com/
+        title: General Flash
+        publisher: General Flash
+        speaker: Ric Fulop, Co-Founder and CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: “We started General Flash because we believe there's a better, cleaner and more efficient way
+          to make these materials.

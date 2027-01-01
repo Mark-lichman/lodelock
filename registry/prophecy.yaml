@@ -1,0 +1,73 @@
+id: prophecy
+name: Prophecy
+country: US
+website: https://www.prophecy.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says venture capital firms and strategic investors back the company, and
+      names several. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.prophecy.ai/about
+        title: About Prophecy (Company) | Prophecy.ai
+        publisher: Prophecy
+        accessed: 2026-12-31
+        kind: company
+        quote: Prophecy is backed by leading venture capital firms and strategic investors who share our
+          vision for AI-powered data transformation.
+      - url: https://www.prophecy.ai/about
+        title: About Prophecy (Company) | Prophecy.ai
+        publisher: Prophecy
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Investors Who Believe in the Mission including, Smith Point Capital, Signal Fire,
+          Dig, HSBC, Berkeley Skydeck, JP Morgan, Dallas Venture Capital, Singtel Innov8, Insight
+          Partners, Databricks.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The newsroom page refers to the company's founder as its CEO. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.prophecy.ai/newsroom
+        title: Prophecy Newsroom | The AI Data Analysis Platform
+        publisher: Prophecy
+        accessed: 2026-12-31
+        kind: company
+        quote: Prophecy’s founder and CEO Raj Bains explains how organizations can overcome the challenges
+          to achieving enterprise-wide data transformation.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says venture capital firms back it. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.prophecy.ai/about
+        title: About Prophecy (Company) | Prophecy.ai
+        publisher: Prophecy
+        accessed: 2026-12-31
+        kind: company
+        quote: Prophecy is backed by leading venture capital firms and strategic investors who share our
+          vision for AI-powered data transformation.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to make insights faster, more reliable and accessible to
+      everyone. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.prophecy.ai/careers
+        title: Prophecy Careers | The AI Data Analysis Platform
+        publisher: Prophecy
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make insights faster, more reliable, and accessible to everyone.

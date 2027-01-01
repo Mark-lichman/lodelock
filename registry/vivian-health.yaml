@@ -1,0 +1,36 @@
+id: vivian-health
+name: Vivian Health
+country: US
+website: https://www.vivian.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: part of People Incorporated, a technology holding company
+    tags:
+      - parent
+    status: verified
+    summary: The about page says the company is a member of the People Incorporated family, a technology
+      holding company. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.vivian.com/about/
+        title: About us
+        publisher: Vivian Health
+        accessed: 2026-12-31
+        kind: company
+        quote: As a member of the People Incorporated family, Vivian benefits from the expertise and
+          guidance of one of the world's leading technology holding companies.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company's mission of helping healthcare professionals find jobs.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.vivian.com/about/
+        title: About us
+        publisher: Vivian Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Vivian's mission is to empower every healthcare professional to find their perfect job
+          opportunity, faster and easier than ever before.

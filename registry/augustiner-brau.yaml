@@ -1,0 +1,63 @@
+id: augustiner-brau
+name: Augustiner Bräu
+country: DE
+website: https://www.augustiner-braeu.de
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: majority foundation-owned
+    tags:
+      - foundation
+    status: verified
+    summary: The brewery page says the Edith-Haberland-Wagner foundation has been its majority owner
+      since 1996. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.augustiner-braeu.de/brauerei/
+        title: Augustiner-Bräu München – Traditionelles bayrisches Bier seit 1328
+        publisher: Augustiner Bräu
+        accessed: 2026-12-31
+        kind: company
+        quote: Die Stiftung ist seit 1996 die Mehrheitseigentümerin der Augustiner-Bräu Wagner KG.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The page says a foundation is the majority owner. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.augustiner-braeu.de/brauerei/
+        title: Augustiner-Bräu München – Traditionelles bayrisches Bier seit 1328
+        publisher: Augustiner Bräu
+        accessed: 2026-12-31
+        kind: company
+        quote: Die Stiftung ist seit 1996 die Mehrheitseigentümerin der Augustiner-Bräu Wagner KG.
+  mission_guardian:
+    value: majority-owning foundation
+    tags:
+      - present
+    status: verified
+    summary: The page says the majority-owning foundation guarantees the brewery's preservation as a
+      private brewery. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.augustiner-braeu.de/brauerei/
+        title: Augustiner-Bräu München – Traditionelles bayrisches Bier seit 1328
+        publisher: Augustiner Bräu
+        accessed: 2026-12-31
+        kind: company
+        quote: Die von ihr gegründete Stiftung garantiert den Erhalt der Augustiner-Bräu Wagner KG als
+          letzte große Privatbrauerei Münchens.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says brewing a beer of special quality is its concern and mandate. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.augustiner-braeu.de/brauerei/
+        title: Augustiner-Bräu München – Traditionelles bayrisches Bier seit 1328
+        publisher: Augustiner Bräu
+        accessed: 2026-12-31
+        kind: company
+        quote: Ihnen ein Bier von besonderer Qualität zu brauen, ist unser Anliegen und unser Auftrag.

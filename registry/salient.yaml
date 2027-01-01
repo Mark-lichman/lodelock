@@ -1,0 +1,34 @@
+id: salient
+name: Salient
+country: US
+website: https://www.trysalient.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page names two venture firms as backers. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.trysalient.com/
+        title: Salient — AI-Native Loan Servicing
+        publisher: Salient
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Andreessen Horowitz and Matrix · $75M raised
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture backers. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.trysalient.com/
+        title: Salient — AI-Native Loan Servicing
+        publisher: Salient
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Andreessen Horowitz and Matrix · $75M raised

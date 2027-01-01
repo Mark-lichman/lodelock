@@ -1,0 +1,22 @@
+id: ascent-developer-solutions
+name: Ascent Developer Solutions
+country: US
+website: https://www.ascentds.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was built on the belief that a lending partner should bring
+      more than capital. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.ascentds.com/about-us
+        title: About Ascent Developer Solutions | Private Lending Founded by Developers
+        publisher: Ascent Developer Solutions
+        accessed: 2027-01-01
+        kind: company
+        quote: We built Ascent on the belief that the right lending partner should bring more than
+          capital—providing the experience, responsiveness and execution needed to move projects
+          forward.

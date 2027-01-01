@@ -1,0 +1,67 @@
+id: raidium
+name: Raidium
+country: FR
+website: https://raidium.eu
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page reports a seed round with named investors. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://raidium.eu/about-us/
+        title: About us | Raidium
+        publisher: Raidium
+        accessed: 2027-01-01
+        kind: company
+        quote: Raidium successfully secured a seed round of more than 16M€, with prestigious investors,
+          including Kurma partners, Newfund, Galion.exe, Founders Future, Debiopharm, Techmind and
+          the European Commission
+  founder_control:
+    value: a co-founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The about page refers to a co-founder as CEO. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://raidium.eu/about-us/
+        title: About us | Raidium
+        publisher: Raidium
+        accessed: 2027-01-01
+        kind: company
+        quote: Paul Hérent (CEO & Co-founder) introduces Raidium, currently under development at the Centre
+          Cardiologique du Nord.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company reports venture investors in its seed round. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://raidium.eu/about-us/
+        title: About us | Raidium
+        publisher: Raidium
+        accessed: 2027-01-01
+        kind: company
+        quote: Raidium successfully secured a seed round of more than 16M€, with prestigious investors,
+          including Kurma partners, Newfund, Galion.exe, Founders Future, Debiopharm, Techmind and
+          the European Commission
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to bridge research and clinical practice. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://raidium.eu/
+        title: Raidium | Radiology foundation models and the AI-native PACS
+        publisher: Raidium
+        accessed: 2027-01-01
+        kind: company
+        quote: We're on a mission to bridge the gap between cutting-edge research and clinical practice.

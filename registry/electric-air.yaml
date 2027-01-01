@@ -1,0 +1,37 @@
+id: electric-air
+name: Electric Air
+country: US
+website: https://www.electricair.io
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The company calls itself a venture-backed technology startup. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.electricair.io/about-us
+        title: About Us - Electric Air
+        publisher: Electric Air
+        accessed: 2026-12-31
+        kind: company
+        quote: Electric Air is a tech-enabled HVAC contractor and venture-backed technology startup making
+          the heat pump buying and installation process easier and more affordable for homeowners.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company says it is venture-backed. Found by Claude on the company's own pages. Not yet
+      read by a maintainer.
+    sources:
+      - url: https://www.electricair.io/about-us
+        title: About Us - Electric Air
+        publisher: Electric Air
+        accessed: 2026-12-31
+        kind: company
+        quote: Electric Air is a tech-enabled HVAC contractor and venture-backed technology startup making
+          the heat pump buying and installation process easier and more affordable for homeowners.

@@ -1,0 +1,36 @@
+id: scrunch
+name: Scrunch
+country: US
+website: https://scrunch.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by Sitecore
+    tags:
+      - parent
+    status: verified
+    summary: The about page says Sitecore acquired Scrunch. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://scrunch.com/about/
+        title: Scrunch | About
+        publisher: Scrunch
+        accessed: 2026-12-31
+        kind: company
+        quote: Scrunch is acquired by Sitecore, a leader in digital experience and content management
+          software that has raised $1.23B in funding and has surpassed $500M in ARR.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page gives one of the founders the CEO title. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://scrunch.com/about/
+        title: Scrunch | About
+        publisher: Scrunch
+        accessed: 2026-12-31
+        kind: company
+        quote: CEO & Founder Chris is a seasoned leader in building SaaS products, previously the first
+          employee and Chief Product Officer for Hearsay Systems (acquired by Yext).

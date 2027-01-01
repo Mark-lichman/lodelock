@@ -1,0 +1,34 @@
+id: thera
+name: Thera
+country: US
+website: https://www.getthera.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page names investors that backed the company's seed funding. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://getthera.com/
+        title: Thera | Modern Payroll for Owners
+        publisher: Thera
+        accessed: 2026-12-31
+        kind: company
+        quote: Announcing our $4M Seed Funding backed by Y Combinator, Zillionize, 10x Founders and more.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it raised seed funding from investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://getthera.com/
+        title: Thera | Modern Payroll for Owners
+        publisher: Thera
+        accessed: 2026-12-31
+        kind: company
+        quote: Announcing our $4M Seed Funding backed by Y Combinator, Zillionize, 10x Founders and more.

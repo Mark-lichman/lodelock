@@ -1,0 +1,31 @@
+id: health-ecommerce-com
+name: Health-eCommerce.com
+country: XX
+website: https://www.health-ecommerce.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The careers page states a mission to educate and support people on personal health
+      improvement. The about page says the company funds outside education courses for employees.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.health-ecommerce.com/careers
+        title: Careers | Health-E Commerce
+        publisher: Health-eCommerce.com
+        accessed: 2026-12-31
+        kind: company
+        quote: Health-E Commerce&reg; is a digital health and wellness retail platform whose mission is to
+          educate and support individuals as they embark on the path to personal health improvement.
+      - url: https://www.health-ecommerce.com/about
+        title: About | Health-E Commerce
+        publisher: Health-eCommerce.com
+        accessed: 2026-12-31
+        kind: company
+        quote: We also fund outside education courses in a variety of relevant fields to help our employees
+          grow their professional skill sets.

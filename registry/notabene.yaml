@@ -1,0 +1,21 @@
+id: notabene
+name: Notabene
+country: US
+website: https://notabene.id
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+      - states_purpose
+    status: verified
+    summary: The careers page says the company's mission is to make crypto an everyday part of the
+      global economy. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://notabene.id/careers
+        title: Working at Notabene | Join us & Grow your career!
+        publisher: Notabene
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to make crypto an everyday part of the global economy.

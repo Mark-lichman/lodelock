@@ -1,0 +1,81 @@
+id: qualio
+name: Qualio
+country: US
+website: https://www.qualio.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page says venture capital firms have invested in the company. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.qualio.com/company
+        title: About Qualio — AI Compliance Platform for Life Sciences
+        publisher: Qualio
+        accessed: 2026-12-31
+        kind: company
+        quote: $60M+ Invested by VCs around the world
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The press page says the company's founder is its chief executive officer. Found by Claude
+      on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.qualio.com/press
+        title: Press Room | Qualio
+        publisher: Qualio
+        accessed: 2026-12-31
+        kind: company
+        quote: Robert Fenton is the founder and chief executive officer of Qualio.
+  market_pressure:
+    value: investor backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says venture capital firms have invested in it. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.qualio.com/company
+        title: About Qualio — AI Compliance Platform for Life Sciences
+        publisher: Qualio
+        accessed: 2026-12-31
+        kind: company
+        quote: $60M+ Invested by VCs around the world
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company says its AI assesses records and drafts fixes, and the customer's team approves
+      them. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.qualio.com/
+        title: Qualio | Quality, Product Lifecycle and Compliance for Life Sciences
+        publisher: Qualio
+        accessed: 2026-12-31
+        kind: company
+        quote: "Qualio's AI assesses your records clause by clause, puts a recommendation on every gap and
+          drafts the fix: a procedure, a change control or a CAPA, with the clause and the record
+          cited. Your team approves, and when a record changes the assessment runs again."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it is building its platform to speed delivery of life-saving products.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.qualio.com/company
+        title: About Qualio — AI Compliance Platform for Life Sciences
+        publisher: Qualio
+        accessed: 2026-12-31
+        kind: company
+        quote: We're building the Agentic Compliance Platform for Life Sciences to accelerate the delivery
+          of life-saving products.

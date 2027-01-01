@@ -1,0 +1,63 @@
+id: voxel51
+name: Voxel51
+country: US
+website: https://voxel51.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names the company's venture investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://voxel51.com/about
+        title: "About Voxel51: Founders Brian Moore and Jason Corso"
+        publisher: Voxel51
+        accessed: 2026-12-31
+        kind: company
+        quote: "Investors include: Bessemer Venture Partners, Drive Capital, Tru Arrow Partners, Top Harvest
+          Capital, Shasta Ventures, ID Ventures, and eLab Ventures"
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://voxel51.com/about
+        title: "About Voxel51: Founders Brian Moore and Jason Corso"
+        publisher: Voxel51
+        accessed: 2026-12-31
+        kind: company
+        quote: Brian Moore is the Co-founder and CEO of Voxel51.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is backed by named venture investors. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://voxel51.com/careers
+        title: "Voxel51 Careers: Remote-First Jobs in Visual and Physical AI"
+        publisher: Voxel51
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Bessemer, Drive Capital, Tru Arrow, Top Harvest, Shasta Ventures, and ID Ventures
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to bring transparency and clarity to the world's data.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://voxel51.com/about
+        title: "About Voxel51: Founders Brian Moore and Jason Corso"
+        publisher: Voxel51
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to bring transparency and clarity to the world's data.

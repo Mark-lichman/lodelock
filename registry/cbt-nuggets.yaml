@@ -1,0 +1,21 @@
+id: cbt-nuggets
+name: CBT Nuggets
+country: US
+website: https://cbtnuggets.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to keep improving the learning experience for IT
+      professionals. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.cbtnuggets.com/employment
+        title: Careers | CBT Nuggets
+        publisher: CBT Nuggets
+        accessed: 2027-01-01
+        kind: company
+        quote: Continually improve the learning experience for IT professionals. That is our mission at CBT
+          Nuggets, and it shapes how we work.

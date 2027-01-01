@@ -1,0 +1,52 @@
+id: cota-robotics
+name: Cota Robotics
+country: SE
+website: https://cotarobotics.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page names venture investors backing the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://cotarobotics.com/
+        title: Cota Robotics — We Put Robots In Your Store
+        publisher: Cota Robotics
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by byFounders Rethink Ventures Icebreaker.vc
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The home page names venture investors backing the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://cotarobotics.com/
+        title: Cota Robotics — We Put Robots In Your Store
+        publisher: Cota Robotics
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by byFounders Rethink Ventures Icebreaker.vc
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its robots take over restocking so store staff have time for customers and
+      other work. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cotarobotics.com/
+        title: Cota Robotics — We Put Robots In Your Store
+        publisher: Cota Robotics
+        accessed: 2026-12-31
+        kind: company
+        quote: Your staff get time back for customers and for the work that needs people. Restocking is
+          repetitive and physically demanding, and night and early shifts are hard to fill. We take
+          over that work so your team can focus on running a great store.

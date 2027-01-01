@@ -1,0 +1,68 @@
+id: pomelo-care
+name: Pomelo Care
+country: US
+website: https://www.pomelocare.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed (Series C)
+    tags:
+      - venture
+    status: extracted
+    summary: The careers page refers to the company's Series C funding round. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.pomelocare.com/careers
+        title: Careers | Pomelo Care
+        publisher: Pomelo Care
+        accessed: 2026-12-31
+        kind: company
+        quote: "With our Series C, we're doubling down on what AI enables us to build: a fundamentally
+          better way for our clinicians to deliver care."
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The careers page refers to a Series C funding round, indicating venture investors. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.pomelocare.com/careers
+        title: Careers | Pomelo Care
+        publisher: Pomelo Care
+        accessed: 2026-12-31
+        kind: company
+        quote: "With our Series C, we're doubling down on what AI enables us to build: a fundamentally
+          better way for our clinicians to deliver care."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company is a virtual medical practice built on proactive,
+      evidence-based care. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pomelocare.com/about-us
+        title: About us | Pomelo Care
+        publisher: Pomelo Care
+        accessed: 2026-12-31
+        kind: company
+        quote: "Pomelo is a virtual medical practice built on one idea: proactive, evidence-based care
+          delivers life-changing outcomes for patients and measurable value for our partners."
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The careers page says its AI products aim to extend what its clinicians can do. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pomelocare.com/careers
+        title: Careers | Pomelo Care
+        publisher: Pomelo Care
+        accessed: 2026-12-31
+        kind: company
+        quote: Our goal is to build AI native products that extend what our clinicians can do and deliver
+          incredible longitudinal care.

@@ -1,0 +1,52 @@
+id: latentlabs
+name: Latentlabs
+country: GB
+website: https://www.latentlabs.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page says the company is backed by several venture capital firms. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.latentlabs.com/
+        title: Latent Labs
+        publisher: Latentlabs
+        accessed: 2026-12-31
+        kind: company
+        quote: We're backed by Radical Ventures and Sofinnova Partners, alongside 8VC, Pillar VC, and
+          Kindred Capital.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The home page names venture capital firms as the company's backers. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.latentlabs.com/
+        title: Latent Labs
+        publisher: Latentlabs
+        accessed: 2026-12-31
+        kind: company
+        quote: We're backed by Radical Ventures and Sofinnova Partners, alongside 8VC, Pillar VC, and
+          Kindred Capital.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The home page states a mission to make biology programmable to transform health and
+      sustainability. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.latentlabs.com/
+        title: Latent Labs
+        publisher: Latentlabs
+        accessed: 2026-12-31
+        kind: company
+        quote: We're making biology programmable to transform health and sustainability for the benefit of
+          all.

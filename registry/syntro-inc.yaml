@@ -1,0 +1,64 @@
+id: syntro-inc
+name: Syntro Inc
+country: US
+website: https://www.usesyntro.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company is backed by venture firms, entrepreneurs and operators.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.usesyntro.com/about
+        title: About | Syntro
+        publisher: Syntro Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: We are fortunate to be backed by venture firms, entrepreneurs and operators behind our
+          generation’s defining software and hardware companies
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.usesyntro.com/about
+        title: About | Syntro
+        publisher: Syntro Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: Karan Agrawal is the Co-Founder and CEO of Syntro.
+  market_pressure:
+    value: medium, venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company states it has venture investors. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://www.usesyntro.com/about
+        title: About | Syntro
+        publisher: Syntro Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: We are fortunate to be backed by venture firms, entrepreneurs and operators behind our
+          generation’s defining software and hardware companies
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to power the world's hardware supply chains. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.usesyntro.com/about
+        title: About | Syntro
+        publisher: Syntro Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to power the world’s hardware supply chains

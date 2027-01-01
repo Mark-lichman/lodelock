@@ -1,0 +1,62 @@
+id: paymentology
+name: Paymentology
+country: GB
+website: https://www.paymentology.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: part of the Teya group, with investment firms as further investors
+    tags:
+      - parent
+      - venture
+    status: verified
+    summary: The investors page says the company became part of the Teya group and that two new
+      investors joined its capital structure in May 2026. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.paymentology.com/about-us/investors
+        title: Investors | Paymentology
+        publisher: Paymentology
+        accessed: 2026-12-31
+        kind: company
+        quote: Our evolution has been shaped by bringing together industry-leading capabilities and becoming
+          part of the Teya group, strengthening our ability to innovate and deliver for clients
+          globally.
+      - url: https://www.paymentology.com/about-us/investors
+        title: Investors | Paymentology
+        publisher: Paymentology
+        accessed: 2026-12-31
+        kind: company
+        quote: In May 2026, following tremendous company growth, two new investors, Apis Partners and
+          Aspirity Partners, joined our capital structure to support our next phase of expansion.
+  market_pressure:
+    value: private equity investors
+    tags:
+      - medium
+    status: verified
+    summary: The investors page says new investment firms joined the company's capital structure.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.paymentology.com/about-us/investors
+        title: Investors | Paymentology
+        publisher: Paymentology
+        accessed: 2026-12-31
+        kind: company
+        quote: In May 2026, following tremendous company growth, two new investors, Apis Partners and
+          Aspirity Partners, joined our capital structure to support our next phase of expansion.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a global mission to advance the world through payments. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.paymentology.com/en/about-us/careers
+        title: Careers at Paymentology | Unstoppable starts here
+        publisher: Paymentology
+        accessed: 2026-12-31
+        kind: company
+        quote: From engineers to product, implementation, systems and sales specialists, Paymentologists at
+          all levels play an important part in our global mission to advance the world through
+          payments.

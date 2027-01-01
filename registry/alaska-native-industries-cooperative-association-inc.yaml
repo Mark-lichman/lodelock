@@ -1,0 +1,20 @@
+id: alaska-native-industries-cooperative-association-inc
+name: Alaska Native Industries Cooperative Association, INC.
+country: US
+website: https://anicainc.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The site states that the organization's responsibility is the advancement of ANICA Native
+      stores. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://anicainc.com/
+        title: ANICA, Inc.
+        publisher: Alaska Native Industries Cooperative Association, INC.
+        accessed: 2026-12-31
+        kind: company
+        quote: Our responsibility is the advancement of ANICA Native stores.

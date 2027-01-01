@@ -1,0 +1,24 @@
+id: covar
+name: CoVar
+country: US
+website: https://covar.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: a founder helps lead the company
+    tags:
+      - leads
+    status: verified
+    summary: The about page names the company's founders and says one of them is among those leading it
+      today. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://covar.com/about-us/
+        title: About Us - CoVar
+        publisher: CoVar
+        accessed: 2026-12-31
+        kind: company
+        quote: Originally founded in 2011 by Mark Hibbard and Martin Milner, CoVar expanded through an
+          acquisition of New Folder Consulting, LLC in 2013 with the addition of Dr. Peter Torrione,
+          and Dr. Kenneth D Morton, Jr. as chief technologists. Today, led by Mark, Kenny, and Pete,
+          our tight-knit and growing team of engineers, scientists, and creators is committed to
+          producing ever-greater success for you.

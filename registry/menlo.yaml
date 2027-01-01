@@ -1,0 +1,21 @@
+id: menlo
+name: Menlo
+country: SG
+website: https://menlo.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - long_term_intent
+    status: verified
+    summary: The company lists building for decades among its principles and says it chooses trust and
+      relationships over speed. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://menlo.ai/company
+        title: Company | Menlo Research
+        publisher: Menlo
+        accessed: 2026-12-31
+        kind: company
+        quote: Building for Decades Trust, reputation and deep relationships compound over decades. We
+          choose them over speed.

@@ -1,0 +1,21 @@
+id: arca
+name: Arca
+country: US
+website: https://www.arcawealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was built to share clients' responsibility for protecting
+      what they have built. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.arcawealth.com/about
+        title: About Arca | Fee-Only Fiduciary RIA
+        publisher: Arca
+        accessed: 2026-12-31
+        kind: company
+        quote: This is why we built Arca. We carry that responsibility with you, helping protect what you’ve
+          built and looking after it as your life changes, always a step ahead.

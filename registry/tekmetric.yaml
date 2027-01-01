@@ -1,0 +1,21 @@
+id: tekmetric
+name: Tekmetric
+country: US
+website: https://tekmetric.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a purpose of making a meaningful impact on auto repair shops and
+      their customers. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tekmetric.com/about
+        title: About Us | Tekmetric
+        publisher: Tekmetric
+        accessed: 2026-12-31
+        kind: company
+        quote: "As Tekmetric continues to grow, our purpose remains the same: to make a meaningful impact on
+          auto repair shops and the customers they serve."

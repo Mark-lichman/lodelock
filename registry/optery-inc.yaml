@@ -1,0 +1,35 @@
+id: optery-inc
+name: Optery, Inc.
+country: US
+website: https://www.optery.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the CEO and leads the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.optery.com/about-us/
+        title: About Us - Optery
+        publisher: Optery, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Lawrence Gentilello is the CEO and co-founder of Optery. He leads the company's strategic
+          direction and overall operations.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to put consumers in control of their data. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.optery.com/about-us/
+        title: About Us - Optery
+        publisher: Optery, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to put consumers in control of their data.

@@ -1,0 +1,61 @@
+id: abridge
+name: Abridge
+country: US
+website: https://www.abridge.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page credits a quote to the company's CEO and Co-Founder. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.abridge.com/about
+        title: About Us — Abridge
+        publisher: Abridge
+        accessed: 2026-12-31
+        kind: company
+        quote: Shiv Rao, MD CEO and Co-Founder, Abridge
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The CEO and co-founder says the company was started to save time, save money, and save
+      lives. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.abridge.com/about
+        title: About Us — Abridge
+        publisher: Abridge
+        speaker: Shiv Rao, MD, CEO and Co-Founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: We started Abridge to save time, save money, and save lives.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The home page says the product captures the visit conversation so clinicians stay with the
+      patient, and produces notes and summaries ready for review. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.abridge.com/
+        title: Enterprise-Grade Clinical AI for Healthcare | Abridge — Abridge
+        publisher: Abridge
+        accessed: 2026-12-31
+        kind: company
+        quote: Captures the conversation in real time while surfacing clinical decision support, identifying
+          care gaps, and supporting orders—so clinicians stay with the patient, not the screen.
+      - url: https://www.abridge.com/
+        title: Enterprise-Grade Clinical AI for Healthcare | Abridge — Abridge
+        publisher: Abridge
+        accessed: 2026-12-31
+        kind: company
+        quote: Finalized notes, coding specificity, orders, and patient summaries—ready for review, billing,
+          and follow-up.

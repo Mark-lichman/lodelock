@@ -1,0 +1,53 @@
+id: two-chairs
+name: Two Chairs
+country: US
+website: https://twochairs.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The company says it is building a world where everyone has access to exceptional mental
+      health care, and commits to balanced lives and development for its staff. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.twochairs.com/about
+        title: About Us | Two Chairs
+        publisher: Two Chairs
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re building a world where everyone has access to exceptional mental health care
+      - url: https://www.twochairs.com/careers
+        title: Careers at Two Chairs - Join Our Team
+        publisher: Two Chairs
+        accessed: 2026-12-31
+        kind: company
+        quote: We want all of our employees to lead balanced, enriching lives.
+      - url: https://www.twochairs.com/careers
+        title: Careers at Two Chairs - Join Our Team
+        publisher: Two Chairs
+        accessed: 2026-12-31
+        kind: company
+        quote: We invest time and resources into your development, and support you as you grow in your
+          professional journey.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The careers page says an optional AI scribe can handle much of clinicians' documentation,
+      freeing time for client care. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.twochairs.com/careers
+        title: Careers at Two Chairs - Join Our Team
+        publisher: Two Chairs
+        accessed: 2026-12-31
+        kind: company
+        quote: Our optional AI Scribe can also handle much of the documentation, freeing up more time for
+          client care.

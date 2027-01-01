@@ -1,0 +1,63 @@
+id: upshur-rural-electric-cooperative
+name: Upshur Rural Electric Cooperative
+country: US
+website: https://urecc.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The company says it is owned by the members it serves. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://urecc.coop/urecc-to-return-1-million-in-capital-credits-to-members/
+        title: URECC to Return $1 Million in Capital Credits to Members - Upshur Rural Electric Cooperative
+        publisher: Upshur Rural Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: As a cooperative, URECC is owned by the Members we serve.
+  market_pressure:
+    value: low, owned by its members
+    tags:
+      - low
+    status: verified
+    summary: The company is owned by its members and says it does not generate profits for shareholders.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://urecc.coop/urecc-to-return-1-million-in-capital-credits-to-members/
+        title: URECC to Return $1 Million in Capital Credits to Members - Upshur Rural Electric Cooperative
+        publisher: Upshur Rural Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: As a cooperative, URECC is owned by the Members we serve.
+  legal_purpose:
+    value: not-for-profit cooperative
+    tags:
+      - nonprofit
+    status: verified
+    summary: The company says it is a not-for-profit cooperative. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://urecc.coop/urecc-to-return-1-million-in-capital-credits-to-members/
+        title: URECC to Return $1 Million in Capital Credits to Members - Upshur Rural Electric Cooperative
+        publisher: Upshur Rural Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Because URECC is a not-for-profit cooperative, we do not generate profits for shareholders.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of providing affordable, reliable electric energy to its
+      members and communities. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://urecc.coop/urecc-careers-2/
+        title: URECC Careers - Upshur Rural Electric Cooperative
+        publisher: Upshur Rural Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: URECC's mission is to provide affordable, reliable electric energy consistent with sound
+          economy, safety and quality management to our members and communities we serve.

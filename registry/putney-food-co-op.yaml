@@ -1,0 +1,52 @@
+id: putney-food-co-op
+name: Putney Food Co-op
+country: US
+website: https://putneyfood.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned food cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The membership page says the grocery store and deli is member-owned and that members own a
+      share. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://putneyfood.coop/become-a-member
+        title: Become a Member — The Putney Food Coop (Copy)
+        publisher: Putney Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: Become a Member-Owner today and own a share of your community member-owned grocery store and
+          deli.
+  market_pressure:
+    value: low (member-owned)
+    tags:
+      - low
+    status: verified
+    summary: The co-op says it is member-owned. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://putneyfood.coop/become-a-member
+        title: Become a Member — The Putney Food Coop (Copy)
+        publisher: Putney Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: Become a Member-Owner today and own a share of your community member-owned grocery store and
+          deli.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The story page says the co-op has from the start been committed to supporting local
+      farmers, producers and the community. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://putneyfood.coop/our-story
+        title: Our Story — The Putney Food Coop (Copy)
+        publisher: Putney Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: From the very beginning, the Putney Food Co-op has been committed to supporting local
+          farmers, producers, and the community around us.

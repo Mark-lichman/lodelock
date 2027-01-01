@@ -1,0 +1,52 @@
+id: igalia
+name: Igalia
+country: ES
+website: https://www.igalia.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by the people doing the work
+    tags:
+      - employees
+    status: extracted
+    summary: The news item describes the company's belief that it could be owned by the people doing the
+      work. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.igalia.com/
+        title: Igalia - Open Source Consulting and Development
+        publisher: Igalia
+        accessed: 2026-12-31
+        kind: company
+        quote: Learn more about our how our belief that code written for a customer and code given away
+          could be the same code, and that the company doing it could be owned by the people doing
+          the work, has shaped our success.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: extracted
+    summary: The page says the company was started with no investors. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.igalia.com/
+        title: Igalia - Open Source Consulting and Development
+        publisher: Igalia
+        accessed: 2026-12-31
+        kind: company
+        quote: Ten engineers started Igalia in A Coruña in September 2001 with no investors and no managers,
+          and today close to two hundred of us work on the browser engines, kernels, and graphics
+          drivers that most of the industry runs on.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company is inspired to make the world a better place through Free
+      Software. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.igalia.com/about/
+        title: About us | Igalia - Open Source Consulting and Development
+        publisher: Igalia
+        accessed: 2026-12-31
+        kind: company
+        quote: In short, we are inspired to make the world a better place through Free Software.

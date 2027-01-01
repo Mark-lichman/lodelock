@@ -1,0 +1,52 @@
+id: tortus
+name: TORTUS
+country: GB
+website: https://tortus.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says its seed round was led by Khosla Ventures, alongside Entrepreneur First
+      and angels. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://tortus.ai/about
+        title: About - TORTUS
+        publisher: TORTUS
+        accessed: 2026-12-31
+        kind: company
+        quote: $4.4M Seed raised, led by Khosla Ventures - one of the world's leading health-tech investors
+          - alongside Entrepreneur First and angels.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is backed by venture investors. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://tortus.ai/about
+        title: About - TORTUS
+        publisher: TORTUS
+        accessed: 2026-12-31
+        kind: company
+        quote: $4.4M Seed raised, led by Khosla Ventures - one of the world's leading health-tech investors
+          - alongside Entrepreneur First and angels.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company says medicine should be as safe as aviation and that carefully proven AI is the
+      path to it. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://tortus.ai/about
+        title: About - TORTUS
+        publisher: TORTUS
+        accessed: 2026-12-31
+        kind: company
+        quote: Medicine should be as safe as aviation, every single time. We believe AI, used carefully and
+          proven rigorously, is the path to get there.

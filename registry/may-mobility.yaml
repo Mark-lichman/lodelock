@@ -1,0 +1,71 @@
+id: may-mobility
+name: May Mobility
+country: US
+website: https://maymobility.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: A company announcement says it has raised funding from venture, corporate and financial
+      investors. It also announces a planned public listing that had not closed. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://maymobility.com/en/news/may-mobility-first-publicly-listed-pure-play-autonomous-ride-hail-technology-company-acp-holdings-acquisition-corp
+        title: May Mobility to Become the First U.S. Publicly Listed… | May Mobility
+        publisher: May Mobility
+        accessed: 2026-12-31
+        kind: company
+        quote: Since inception in 2017, May Mobility has raised approximately $445 million from leading
+          venture investors, strategic corporate partners and financial investors, each validating
+          the company’s technology and market opportunity.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder is the chief executive. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://maymobility.com/en/about
+        title: About | May Mobility
+        publisher: May Mobility
+        accessed: 2026-12-31
+        kind: company
+        quote: Dr. Edwin Olson is CEO and founder of May Mobility, Inc.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company says venture investors have funded it. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://maymobility.com/en/news/may-mobility-first-publicly-listed-pure-play-autonomous-ride-hail-technology-company-acp-holdings-acquisition-corp
+        title: May Mobility to Become the First U.S. Publicly Listed… | May Mobility
+        publisher: May Mobility
+        accessed: 2026-12-31
+        kind: company
+        quote: Since inception in 2017, May Mobility has raised approximately $445 million from leading
+          venture investors, strategic corporate partners and financial investors, each validating
+          the company’s technology and market opportunity.
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The founder says the company was started because getting around a city should not cost
+      people time, safety or freedom. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://maymobility.com/en/news/may-mobility-first-publicly-listed-pure-play-autonomous-ride-hail-technology-company-acp-holdings-acquisition-corp
+        title: May Mobility to Become the First U.S. Publicly Listed… | May Mobility
+        publisher: May Mobility
+        speaker: Dr. Edwin Olson, CEO and founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: “We started May Mobility because getting around a city shouldn't cost people their time,
+          their safety or their freedom. Becoming a public company is how we bring that within reach
+          for more people, faster,” said Dr. Edwin Olson, CEO and founder of May Mobility.

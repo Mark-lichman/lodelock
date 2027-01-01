@@ -1,0 +1,26 @@
+id: verint
+name: Verint
+country: US
+website: https://www.verint.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - customer_support
+        - call_center
+    status: verified
+    summary: The company page says its platform provides AI-powered bots to augment human staff in
+      contact centers and other functions. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.verint.com/our-company/
+        title: Our Company | Verint
+        publisher: Verint
+        accessed: 2026-12-31
+        kind: company
+        quote: The Verint Open Platform provides a team of AI-powered bots to augment human staff across the
+          enterprise, including contact centers, web/mobile channels, branches, back offices, CX
+          offices, and more.

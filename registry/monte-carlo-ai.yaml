@@ -1,0 +1,52 @@
+id: monte-carlo-ai
+name: Monte Carlo AI
+country: US
+website: https://montecarlo.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page quotes a person identified as co-founder and CEO of the company. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://montecarlo.ai/about-us
+        title: About Monte Carlo | The Agent Trust Platform
+        publisher: Monte Carlo AI
+        speaker: Barr Moses, Co-founder and CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: Barr Moses Co-founder and CEO, Monte Carlo
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - software_engineering
+    status: verified
+    summary: The company says its AI teammate resolves issues so engineering and data teams spend less
+      time firefighting and more time shipping. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://montecarlo.ai/about-us
+        title: About Monte Carlo | The Agent Trust Platform
+        publisher: Monte Carlo AI
+        accessed: 2026-12-31
+        kind: company
+        quote: As a result, engineering and data teams spend less time firefighting and more time shipping.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to enable enterprises to adopt trusted AI. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://montecarlo.ai/careers-at-monte-carlo
+        title: Careers - Monte Carlo
+        publisher: Monte Carlo AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Join us on a mission to enable the world&#039;s enterprises to adopt trusted AI

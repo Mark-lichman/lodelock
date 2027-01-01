@@ -1,0 +1,22 @@
+id: keenable-ai
+name: Keenable.ai
+country: US
+website: https://keenable.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded on the belief that AI systems should have
+      frictionless access to the world's knowledge. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://keenable.ai/about
+        title: What Is Keenable - Independent Web Search for AI
+        publisher: Keenable.ai
+        accessed: 2026-12-31
+        kind: company
+        quote: Keenable is founded on the belief that AI systems should have frictionless access to the
+          world’s constantly growing knowledge, and support its further growth.

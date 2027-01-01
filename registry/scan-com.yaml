@@ -1,0 +1,21 @@
+id: scan-com
+name: Scan.com
+country: US
+website: https://scan.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company's mission is to make medical scans accessible for
+      everyone. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://scan.com/careers
+        title: Careers — Scan.com
+        publisher: Scan.com
+        accessed: 2026-12-31
+        kind: company
+        quote: Scan.com is making medical scans accessible for everyone. We're joined on our mission by a
+          team of bar-raisers, and we'd love for you to build with us.

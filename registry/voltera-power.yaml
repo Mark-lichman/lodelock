@@ -1,0 +1,53 @@
+id: voltera-power
+name: Voltera Power
+country: US
+website: https://www.volterapower.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: backed by an infrastructure investment firm
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company launched with support from a named investment firm. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.volterapower.com/about
+        title: About Voltera Power | EV Charging Infrastructure Company
+        publisher: Voltera Power
+        accessed: 2027-01-01
+        kind: company
+        quote: In 2022, Voltera officially launched with support from EQT, one of the world’s leading
+          infrastructure investors. This gave us the capital and capabilities to move early in
+          priority urban markets.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The about page says a named investment firm provided capital. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.volterapower.com/about
+        title: About Voltera Power | EV Charging Infrastructure Company
+        publisher: Voltera Power
+        accessed: 2027-01-01
+        kind: company
+        quote: In 2022, Voltera officially launched with support from EQT, one of the world’s leading
+          infrastructure investors. This gave us the capital and capabilities to move early in
+          priority urban markets.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says why the company exists. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://www.volterapower.com/careers
+        title: Careers at Voltera Power | Join Our Mission
+        publisher: Voltera Power
+        accessed: 2027-01-01
+        kind: company
+        quote: Knowing that our collective future depends on zero-emission transportation, Voltera exists to
+          help make clean transportation at scale a reality.

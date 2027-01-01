@@ -1,0 +1,49 @@
+id: max-credit-union
+name: MAX Credit Union
+country: US
+website: https://www.mymax.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The member benefits page says people who open a share account become member-owners. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mymax.com/connect/who-we-serve/member-benefits
+        title: Member Benefits | AL New Credit Union Member | MAX Credit Union
+        publisher: MAX Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: With a deposit of just $6, you can become a member-owner of MAX Credit Union.
+  market_pressure:
+    value: low, owned by members
+    tags:
+      - low
+    status: verified
+    summary: The member benefits page says members are owners of the credit union. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mymax.com/connect/who-we-serve/member-benefits
+        title: Member Benefits | AL New Credit Union Member | MAX Credit Union
+        publisher: MAX Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: With a deposit of just $6, you can become a member-owner of MAX Credit Union.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a commitment to making the communities it serves better places.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mymax.com/
+        title: MAX Credit Union | Central & East AL Accounts | Loans | Insurance
+        publisher: MAX Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We are committed to making the communities we serve even better places to live, work, and
+          play.

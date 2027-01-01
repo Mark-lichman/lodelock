@@ -1,0 +1,51 @@
+id: frontier-audio
+name: Frontier Audio
+country: US
+website: https://www.frontieraudio.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company names Zigg Capital, Haystack, LMNT Ventures, Genius Ventures and Unruly Capital
+      as its backers. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.frontieraudio.com/about/
+        title: About | Frontier
+        publisher: Frontier Audio
+        accessed: 2026-12-31
+        kind: company
+        quote: Zigg Capital, Haystack, LMNT Ventures, Genius Ventures and Unruly Capital back Frontier with
+          patient capital and mission-critical technology expertise.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture investors that back it. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.frontieraudio.com/about/
+        title: About | Frontier
+        publisher: Frontier Audio
+        accessed: 2026-12-31
+        kind: company
+        quote: Zigg Capital, Haystack, LMNT Ventures, Genius Ventures and Unruly Capital back Frontier with
+          patient capital and mission-critical technology expertise.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to deliver operational intelligence and an AI supervisor to
+      frontline industries. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.frontieraudio.com/about/
+        title: About | Frontier
+        publisher: Frontier Audio
+        accessed: 2026-12-31
+        kind: company
+        quote: Frontier is on a mission to deliver critical frontline industries operational super
+          intelligence and a 24/7 AI supervisor.

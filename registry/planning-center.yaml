@@ -1,0 +1,87 @@
+id: planning-center
+name: Planning Center
+country: US
+website: https://www.planningcenter.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: founder-owned
+    tags:
+      - founders
+    status: verified
+    summary: The company says it is founder-owned, bootstrapped and has no investors. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.planningcenter.com/about
+        title: About Planning Center
+        publisher: Planning Center
+        accessed: 2026-12-31
+        kind: company
+        quote: Planning Center is founder-owned and totally bootstrapped. We don’t have any investors, we’ve
+          never taken any funding, and we’re 100% debt-free.
+  mission_guardian:
+    value: a foundation helps ensure the company is not sold
+    tags:
+      - present
+    status: verified
+    summary: The about page says that, thanks to a foundation, the company has ensured it is never sold.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.planningcenter.com/about
+        title: About Planning Center
+        publisher: Planning Center
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re privately held, and thanks to the Ministry Centered Foundation, we’ve ensured we’re
+          never sold
+  founder_control:
+    value: founder owns the company and is CEO
+    tags:
+      - control
+      - leads
+    status: verified
+    summary: The about page says the company is owned by its CEO, who is one of its founders. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.planningcenter.com/about
+        title: About Planning Center
+        publisher: Planning Center
+        accessed: 2026-12-31
+        kind: company
+        quote: Our founders, Jeff Berg and Aaron Stewart, worked together at a church in Southern
+          California.
+      - url: https://www.planningcenter.com/about
+        title: About Planning Center
+        publisher: Planning Center
+        accessed: 2026-12-31
+        kind: company
+        quote: Planning Center is owned by Jeff Berg, our CEO.
+  market_pressure:
+    value: no outside investors
+    tags:
+      - low
+    status: verified
+    summary: The company says it has no investors and has never taken funding. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.planningcenter.com/about
+        title: About Planning Center
+        publisher: Planning Center
+        accessed: 2026-12-31
+        kind: company
+        quote: We don’t have any investors, we’ve never taken any funding, and we’re 100% debt-free.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - long_term_intent
+    status: verified
+    summary: The company states that it has ensured it will never be sold. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.planningcenter.com/about
+        title: About Planning Center
+        publisher: Planning Center
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re privately held, and thanks to the Ministry Centered Foundation, we’ve ensured we’re
+          never sold

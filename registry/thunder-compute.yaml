@@ -1,0 +1,54 @@
+id: thunder-compute
+name: Thunder Compute
+country: US
+website: https://www.thundercompute.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it raised a Series A led by Matrix Partners, with backing from Y
+      Combinator and angel investors. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.thundercompute.com/careers
+        title: Careers | Thunder Compute
+        publisher: Thunder Compute
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised more than $17.5M to scale this approach, including a $13M Series A led by Matrix
+          Partners, with backing from Y Combinator and angel investors from CoreWeave, Microsoft,
+          Cognition and Anthropic.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is backed by venture investors. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.thundercompute.com/careers
+        title: Careers | Thunder Compute
+        publisher: Thunder Compute
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised more than $17.5M to scale this approach, including a $13M Series A led by Matrix
+          Partners, with backing from Y Combinator and angel investors from CoreWeave, Microsoft,
+          Cognition and Anthropic.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to unlock the world's idle compute. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.thundercompute.com/blog/thunder-compute-series-a
+        title: Thunder Compute Raises $13 Million Series A | Thunder Compute
+        publisher: Thunder Compute
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, we are announcing our $13 million Series A round to accelerate our mission to unlock
+          the world’s idle compute.

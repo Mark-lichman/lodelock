@@ -1,0 +1,21 @@
+id: ensono
+name: Ensono
+country: US
+website: https://ensono.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a purpose of being an ally that enables clients to do great things.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.ensono.com/company/about-us/
+        title: About Ensono | Ensono
+        publisher: Ensono
+        accessed: 2027-01-01
+        kind: company
+        quote: "Our Purpose : To be a relentless ally, disrupting the status quo, enabling our clients to do
+          great things"

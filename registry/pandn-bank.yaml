@@ -1,0 +1,64 @@
+id: pandn-bank
+name: P&N Bank
+country: AU
+website: https://www.pnbank.com.au
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: customer-owned
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the bank is owned by its customers, not external shareholders. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pnbank.com.au/about/
+        title: About us, our history & community initiatives | P&N Bank
+        publisher: P&N Bank
+        accessed: 2026-12-31
+        kind: company
+        quote: We're customer-owned. That means we're owned by our customers, not external shareholders.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The bank says it is owned by its customers rather than external shareholders. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pnbank.com.au/about/
+        title: About us, our history & community initiatives | P&N Bank
+        publisher: P&N Bank
+        accessed: 2026-12-31
+        kind: company
+        quote: We're customer-owned. That means we're owned by our customers, not external shareholders.
+  capital_allocation:
+    value: profits reinvested
+    tags:
+      - reinvest
+    status: verified
+    summary: The merger page says profits will continue to be reinvested in the bank for customers
+      rather than external investors. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.pnbank.com.au/corporate/merger-updates/
+        title: Latest merger updates – information and FAQs | P&N Bank
+        publisher: P&N Bank
+        accessed: 2026-12-31
+        kind: company
+        quote: Profits will continue to be reinvested in the bank for the benefit of customers, rather than
+          external investors.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The bank states that it exists to enrich the lives of its customers and their communities.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pnbank.com.au/about/
+        title: About us, our history & community initiatives | P&N Bank
+        publisher: P&N Bank
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to enrich the lives of our customers and their communities.

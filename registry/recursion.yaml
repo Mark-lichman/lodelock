@@ -1,0 +1,46 @@
+id: recursion
+name: Recursion
+country: US
+website: https://www.recursion.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: public shares offered
+    tags:
+      - public
+    status: verified
+    summary: The home page lists a company announcement of a $200 million public offering. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.recursion.com/
+        title: Pioneering AI Drug Discovery | Recursion
+        publisher: Recursion
+        accessed: 2026-12-31
+        kind: company
+        quote: Recursion Announces Clinical Progress Across Two First-in-Class Programs, Sanofi Partnership
+          Milestone, and $200 Million Public Offering
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+      - growth_culture
+    status: verified
+    summary: The mission page says the company aims to improve the cost, time and success rate of
+      developing new medicines, and the careers page says it prioritizes career development. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.recursion.com/mission
+        title: Our Unique Approach to AI Drug Discovery | Recursion
+        publisher: Recursion
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re changing the paradigm – leading with data, AI, and an industrialized approach to
+          dramatically improve the cost, timeline, and probability of success of developing new
+          medicines — because patients are waiting.
+      - url: https://www.recursion.com/careers
+        title: "Careers at Recursion: Join Our Mission | Recursion"
+        publisher: Recursion
+        accessed: 2026-12-31
+        kind: company
+        quote: Come do the most impactful work of your career at a company that prioritizes belonging,
+          collaboration and career development.

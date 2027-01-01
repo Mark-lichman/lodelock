@@ -1,0 +1,36 @@
+id: kaluza
+name: Kaluza
+country: GB
+website: https://www.kaluza.com
+last_reviewed: 2026-12-31
+signals:
+  b_corp:
+    value: B Corp certified
+    tags:
+      - certified
+    status: verified
+    summary: The sustainability page says the company is B Corp certified. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kaluza.com/sustainability
+        title: Clean Energy Transition & Sustainable Energy Technology
+        publisher: Kaluza
+        accessed: 2026-12-31
+        kind: company
+        quote: Proud to be B Corp certified and validated by the Science Based Targets initiative
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The home page states a mission to build software that makes a net-zero energy system work
+      for everyone. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kaluza.com/
+        title: Energy Intelligence & Optimisation Software - Kaluza
+        publisher: Kaluza
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to build the intelligent software that makes a net-zero energy system work for
+          everyone.

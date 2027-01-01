@@ -1,0 +1,23 @@
+id: salvohealth
+name: Salvohealth
+country: US
+website: https://www.salvohealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page states a mission to increase access to advanced specialty healthcare for
+      people with chronic conditions, starting with the gut. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.salvohealth.com/about
+        title: About Us | SalvoHealth
+        publisher: Salvohealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Salvo Health’s mission is to radically increase access to the best of advanced, specialty
+          healthcare for anyone living with chronic conditions - starting with the gut.

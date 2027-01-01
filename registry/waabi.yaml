@@ -1,0 +1,53 @@
+id: waabi
+name: Waabi
+country: CA
+website: https://waabi.ai
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it is backed by investors that include venture firms. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://waabi.ai/insights/crusoe-and-waabi-partner-tapping-ai-powered-autonomous-trucks-to-accelerate-buildout-of-ai-factories
+        title: Crusoe and Waabi partner, tapping AI-powered autonomous truc
+        publisher: Waabi
+        accessed: 2027-01-01
+        kind: company
+        quote: Waabi has raised over $1.4 billion to date and is backed by and partnered with world leaders
+          in AI, automotive, logistics, and deep tech, including Khosla Ventures, G2 Venture
+          Partners, Volvo Group Venture Capital, and Uber.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture firms among its backers. Checked against the company's page, read
+      in full on 2027-01-01.
+    sources:
+      - url: https://waabi.ai/insights/crusoe-and-waabi-partner-tapping-ai-powered-autonomous-trucks-to-accelerate-buildout-of-ai-factories
+        title: Crusoe and Waabi partner, tapping AI-powered autonomous truc
+        publisher: Waabi
+        accessed: 2027-01-01
+        kind: company
+        quote: Waabi has raised over $1.4 billion to date and is backed by and partnered with world leaders
+          in AI, automotive, logistics, and deep tech, including Khosla Ventures, G2 Venture
+          Partners, Volvo Group Venture Capital, and Uber.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says it was founded in the belief that Physical AI could change how people
+      move and connect. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://waabi.ai/company
+        title: Waabi Self Driving Trucks and Robotaxis
+        publisher: Waabi
+        accessed: 2027-01-01
+        kind: company
+        quote: In 2021, AI visionary Raquel Urtasun founded Waabi with an unwavering belief that Physical AI
+          could revolutionize how humanity moves and connects.

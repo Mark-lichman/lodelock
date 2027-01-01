@@ -1,0 +1,57 @@
+id: capital-credit-union
+name: Capital Credit Union
+country: GB
+website: https://www.capitalcreditunion.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned co-operative
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the credit union is a member-owned financial co-operative. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.capitalcreditunion.com/about/
+        title: About Capital Credit Union | Built for people
+        publisher: Capital Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a member-owned financial co-operative, helping people save, borrow and buy a home
+          since 1989.
+  market_pressure:
+    value: "low: member-owned"
+    tags:
+      - low
+    status: verified
+    summary: The page says the credit union is member-owned and pays no profit to shareholders. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.capitalcreditunion.com/about/
+        title: About Capital Credit Union | Built for people
+        publisher: Capital Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a member-owned financial co-operative, helping people save, borrow and buy a home
+          since 1989.
+      - url: https://www.capitalcreditunion.com/about/
+        title: About Capital Credit Union | Built for people
+        publisher: Capital Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Any profit we make is returned to members, never paid out to shareholders.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The page says the credit union began with the idea that people deserve a fairer place to
+      save and borrow. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.capitalcreditunion.com/about/
+        title: About Capital Credit Union | Built for people
+        publisher: Capital Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: "Founded in June 1989, Capital Credit Union began with a simple idea: that people deserve a
+          fairer place to save and borrow, run by an organisation that answers to them."

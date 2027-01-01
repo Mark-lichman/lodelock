@@ -1,0 +1,35 @@
+id: toloka
+name: Toloka
+country: NL
+website: https://toloka.ai
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder is the CEO. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://toloka.ai/about
+        title: About Toloka
+        publisher: Toloka
+        accessed: 2027-01-01
+        kind: company
+        quote: Olga Megorskaya is the founder and CEO of Toloka AI.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to supply data that helps businesses build safe and
+      trustworthy AI products. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://toloka.ai/about
+        title: About Toloka
+        publisher: Toloka
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to empower businesses with high quality data to develop AI products that are
+          safe, responsible and trustworthy.

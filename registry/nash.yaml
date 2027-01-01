@@ -1,0 +1,57 @@
+id: nash
+name: Nash
+country: US
+website: https://www.nash.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page names a16z and Y Combinator among the company's investors. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nash.ai/careers
+        title: Careers · The future of logistics runs on what you build next. | Nash
+        publisher: Nash
+        accessed: 2026-12-31
+        kind: company
+        quote: Nash is supported by renowned investors including a16z and Y Combinator, providing the
+          resources and strategic backing necessary to lead in one of the world's largest
+          industries.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is backed by venture investors. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.nash.ai/careers
+        title: Careers · The future of logistics runs on what you build next. | Nash
+        publisher: Nash
+        accessed: 2026-12-31
+        kind: company
+        quote: Nash is supported by renowned investors including a16z and Y Combinator, providing the
+          resources and strategic backing necessary to lead in one of the world's largest
+          industries.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The vision page says its system works with the humans running operations and frees them
+      from manual coordination work. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nash.ai/vision
+        title: The Logistics Singularity — Nash
+        publisher: Nash
+        accessed: 2026-12-31
+        kind: company
+        quote: Understands a business’s evolving objectives and orchestrates the network toward them
+          continuously, coordinating with the humans and AI Agents already running the operation but
+          freeing them from the manual coordination work that has historically consumed their
+          attention.

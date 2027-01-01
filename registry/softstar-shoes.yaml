@@ -1,0 +1,101 @@
+id: softstar-shoes
+name: Softstar Shoes
+country: US
+website: https://www.softstarshoes.com
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: Benefit Corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The about page says the company changed its legal structure in 2023 to become a Benefit
+      Corporation. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.softstarshoes.com/about-us
+        title: Softstar Shoes Handcrafted Minimal Footwear for Healthy Feet
+        publisher: Softstar Shoes
+        accessed: 2026-12-31
+        kind: company
+        quote: Softstar changes its legal structure and officially becomes a Benefit Corporation.
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The about page says the company is employee-owned. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.softstarshoes.com/about-us
+        title: Softstar Shoes Handcrafted Minimal Footwear for Healthy Feet
+        publisher: Softstar Shoes
+        accessed: 2026-12-31
+        kind: company
+        quote: As an Employee-Owned Company , we work hard to make Softstar a socially and environmentally
+          responsible company, as well as giving a good experience and value to our customers.
+  mission_guardian:
+    value: Employee-Owned Trust
+    tags:
+      - present
+    status: verified
+    summary: The about page says ownership was transferred in January 2026 to an Employee-Owned Trust
+      that secures and guides the mission and values. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.softstarshoes.com/about-us
+        title: Softstar Shoes Handcrafted Minimal Footwear for Healthy Feet
+        publisher: Softstar Shoes
+        accessed: 2026-12-31
+        kind: company
+        quote: In January 2026, Tricia and Sal Salcido transferred their ownership of the company to an
+          Employee-Owned Trust, securing and guiding the mission and values of the business into
+          perpetuity.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The about page says the company is employee-owned. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.softstarshoes.com/about-us
+        title: Softstar Shoes Handcrafted Minimal Footwear for Healthy Feet
+        publisher: Softstar Shoes
+        accessed: 2026-12-31
+        kind: company
+        quote: As an Employee-Owned Company , we work hard to make Softstar a socially and environmentally
+          responsible company, as well as giving a good experience and value to our customers.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+      - people_commitment
+      - long_term_intent
+    status: verified
+    summary: The about page states aims for a healthier, more connected world and a good workplace, and
+      says the ownership change secures the mission into perpetuity. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.softstarshoes.com/about-us
+        title: Softstar Shoes Handcrafted Minimal Footwear for Healthy Feet
+        publisher: Softstar Shoes
+        accessed: 2026-12-31
+        kind: company
+        quote: Promote well-being in our local and global communities by creating quality products that
+          promote a healthier, more connected world.
+      - url: https://www.softstarshoes.com/about-us
+        title: Softstar Shoes Handcrafted Minimal Footwear for Healthy Feet
+        publisher: Softstar Shoes
+        accessed: 2026-12-31
+        kind: company
+        quote: Make our workshop a wonderful place to work , providing fulfilling and meaningful work for
+          our employees in an inclusive, empowering and uplifting environment; a place where our
+          families and community are welcome and integrated.
+      - url: https://www.softstarshoes.com/about-us
+        title: Softstar Shoes Handcrafted Minimal Footwear for Healthy Feet
+        publisher: Softstar Shoes
+        accessed: 2026-12-31
+        kind: company
+        quote: In January 2026, Tricia and Sal Salcido transferred their ownership of the company to an
+          Employee-Owned Trust, securing and guiding the mission and values of the business into
+          perpetuity.

@@ -1,0 +1,66 @@
+id: olipop
+name: Olipop
+country: XX
+website: https://drinkolipop.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  legal_purpose:
+    value: Public Benefit Corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The sustainability page says the company is a Public Benefit Corporation. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://drinkolipop.com/pages/sustainability
+        title: Sustainability – OLIPOP
+        publisher: Olipop
+        accessed: 2026-12-31
+        kind: company
+        quote: As a Public Benefit Corporation (PBC), our actions—from sourcing to culture—are guided by
+          this pioneering spirit, aiming not only to enhance human health but also to protect our
+          planet.
+  b_corp:
+    value: Certified B Corp
+    tags:
+      - certified
+    status: extracted
+    summary: The sustainability page says the company became a Certified B Corp in July 2023. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://drinkolipop.com/pages/sustainability
+        title: Sustainability – OLIPOP
+        publisher: Olipop
+        accessed: 2026-12-31
+        kind: company
+        quote: On July 12, 2023, OLIPOP became a Certified B Corp with a score of 91, marking our steadfast
+          dedication to positive global impact.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - growth_culture
+    status: verified
+    summary: The site states a mission to have a positive effect on consumer health and says the company
+      is invested in the personal development of its team. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://drinkolipop.com/pages/careers
+        title: Careers – OLIPOP
+        publisher: Olipop
+        accessed: 2026-12-31
+        kind: company
+        quote: We share a singular mission to make the world a better place with a product that supports
+          your health and is truly enjoyable. And while we’re invested in our product, we’re equally
+          invested in one another's personal development.
+      - url: https://drinkolipop.com/pages/our-story
+        title: The OLIPOP Story
+        publisher: Olipop
+        accessed: 2026-12-31
+        kind: company
+        quote: "Ben Goodwin, our Founder, created OLIPOP after a personal health and wellness journey
+          sparked an interest in the gut-brain connection and how everyday choices shape how we
+          feel. This journey led to one clear belief: feeling good should fit into real life, not
+          require a complete overhaul."

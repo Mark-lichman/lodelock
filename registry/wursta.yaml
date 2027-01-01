@@ -1,0 +1,36 @@
+id: wursta
+name: Wursta
+country: US
+website: https://wursta.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The press page says the founder is CEO. Found by Claude on the company's own pages. Not yet
+      read by a maintainer.
+    sources:
+      - url: https://wursta.com/about/press/
+        title: Wursta Press Room - The Wursta Corporation
+        publisher: Wursta
+        accessed: 2026-12-31
+        kind: company
+        quote: Founder and CEO Matt Wursta and Director of Consulting Jacqueline Lunsford join Google Cloud
+          for a three-part series on taking Gemini agents from first experiment to everyday work.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The about page says the company uses AI to augment people rather than replace them. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://wursta.com/about/
+        title: About
+        publisher: Wursta
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe that the true power of artificial intelligence isn’t in replacing people, but in
+          augmenting them.

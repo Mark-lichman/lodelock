@@ -1,0 +1,49 @@
+id: coder
+name: Coder
+country: US
+website: https://coder.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: investor-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page reports a Series C led by an investment firm. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://coder.com/careers
+        title: Careers at Coder | Build the Future of Cloud Development
+        publisher: Coder
+        accessed: 2026-12-31
+        kind: company
+        quote: Coder secures $90M Series C led by KKR to advance secure enterprise AI development
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company reports a Series C led by an investment firm. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://coder.com/careers
+        title: Careers at Coder | Build the Future of Cloud Development
+        publisher: Coder
+        accessed: 2026-12-31
+        kind: company
+        quote: Coder secures $90M Series C led by KKR to advance secure enterprise AI development
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was started to fix fragile development environments.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://coder.com/about
+        title: About Coder | Empowering Secure, Scalable Cloud Development
+        publisher: Coder
+        accessed: 2026-12-31
+        kind: company
+        quote: Most teams still wrestle with fragile local setups, clunky onboarding, and dev environments
+          that don’t scale. We started Coder to change that.

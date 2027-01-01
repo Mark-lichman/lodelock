@@ -1,0 +1,50 @@
+id: range
+name: Range
+country: US
+website: https://www.range.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says investors back the company and lists venture firms among them. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.range.com/public/about-us
+        title: Range - Founders Story
+        publisher: Range
+        accessed: 2026-12-31
+        kind: company
+        quote: Range is backed by investors that know what success looks like. Scale Venture Partners
+          invests in companies transitioning from founder-led growth to go-to-market machines.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company lists venture firms among its investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.range.com/public/about-us
+        title: Range - Founders Story
+        publisher: Range
+        accessed: 2026-12-31
+        kind: company
+        quote: Range is backed by investors that know what success looks like. Scale Venture Partners
+          invests in companies transitioning from founder-led growth to go-to-market machines.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - bold_goal
+    status: verified
+    summary: The company states a vision of AI that gives expert-level financial advice autonomously.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.range.com/public/about-us
+        title: Range - Founders Story
+        publisher: Range
+        accessed: 2026-12-31
+        kind: company
+        quote: Our vision is to create AI capable of providing expert-level financial advice autonomously.

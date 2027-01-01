@@ -1,0 +1,82 @@
+id: mantacares
+name: Mantacares
+country: US
+website: https://mantacares.com
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: says it is a benefit corporation
+    tags:
+      - benefit_corp
+    status: extracted
+    summary: The company's own site says it is a benefit corporation. A free word match found it, so
+      confirm it in the state's business records.
+    sources:
+      - url: https://mantacares.com/about-us
+        title: About Manta Cares | Cancer Support by Survivors, for Patients
+        publisher: Mantacares
+        accessed: 2026-12-31
+        kind: company
+        quote: As a public benefit corporation, our purpose is to help patients and their care partners
+          understand their options and navigate their care with confidence, regardless of where they
+          live, their background or their health literacy.
+    open_questions:
+      - Check the charter or the state business search to confirm the benefit corporation status.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The site names the company's founder as its CEO. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://mantacares.com/
+        title: Free Cancer Support App | Manta Cares
+        publisher: Mantacares
+        accessed: 2026-12-31
+        kind: company
+        quote: The Patient From Hell, our podcast hosted by our Founder and CEO, Samira Daswani.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the mission is to support every cancer patient and care partner
+      through the cancer experience. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://mantacares.com/about-us
+        title: About Manta Cares | Cancer Support by Survivors, for Patients
+        publisher: Mantacares
+        accessed: 2026-12-31
+        kind: company
+        quote: Built for patients by patients, backed by world-leading oncologists. Our mission is to
+          support every cancer patient and care partner through the cancer experience, every step of
+          the way.
+  automation_stance:
+    product:
+      tags:
+        - no_worker_impact
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: The careers page says the company's tools enhance care and never replace it, as
+      patient-facing tools that strengthen the patient and care team relationship, and that the
+      company is AI-native and uses AI across its own work. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://mantacares.com/careers
+        title: Careers at Manta Cares | Join Our Cancer Support Mission
+        publisher: Mantacares
+        accessed: 2026-12-31
+        kind: company
+        quote: We don't practice medicine. Our job is to make the relationship between patients and their
+          care teams stronger, with clinically reviewed tools that help patients navigate care
+          confidently.
+      - url: https://mantacares.com/careers
+        title: Careers at Manta Cares | Join Our Cancer Support Mission
+        publisher: Mantacares
+        accessed: 2026-12-31
+        kind: company
+        quote: We build an AI product, and we use AI across our own work too, from engineering to marketing
+          and operations.

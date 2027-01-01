@@ -1,0 +1,64 @@
+id: east-kentucky-power-cooperative
+name: East Kentucky Power Cooperative
+country: US
+website: https://ekpc.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: cooperative owned by 16 distribution co-ops
+    tags:
+      - cooperative
+    status: verified
+    summary: The company says it is owned and governed by 16 member-owned electricity distribution
+      cooperatives. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ekpc.coop/ekpc-power-behind-your-local-electric-cooperative
+        title: "EKPC: The power behind your local electric cooperative | East Kentucky Power Cooperative"
+        publisher: East Kentucky Power Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: The cooperative is owned and governed by 16 member-owned electricity distribution co-ops.
+  market_pressure:
+    value: low, owned by its member co-ops
+    tags:
+      - low
+    status: verified
+    summary: The company is owned by the cooperatives it serves. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.ekpc.coop/ekpc-power-behind-your-local-electric-cooperative
+        title: "EKPC: The power behind your local electric cooperative | East Kentucky Power Cooperative"
+        publisher: East Kentucky Power Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: The cooperative is owned and governed by 16 member-owned electricity distribution co-ops.
+  legal_purpose:
+    value: not-for-profit cooperative
+    tags:
+      - nonprofit
+    status: verified
+    summary: The company says it is a member-owned, not-for-profit cooperative. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ekpc.coop/ekpc-power-behind-your-local-electric-cooperative
+        title: "EKPC: The power behind your local electric cooperative | East Kentucky Power Cooperative"
+        publisher: East Kentucky Power Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: EKPC is a member-owned, not-for-profit cooperative.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of safely generating and transmitting competitive, reliable
+      power to its member cooperatives. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.ekpc.coop/ekpc-power-behind-your-local-electric-cooperative
+        title: "EKPC: The power behind your local electric cooperative | East Kentucky Power Cooperative"
+        publisher: East Kentucky Power Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: EKPC’s vital mission is to safely generate and transmit competitive, reliable power to these
+          cooperatives serving more than 1.2 million Kentuckians.

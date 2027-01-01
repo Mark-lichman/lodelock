@@ -1,0 +1,54 @@
+id: swayable
+name: Swayable
+country: XX
+website: https://swayable.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The about page says the company is incorporated as a public benefit corporation. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.swayable.com/about/
+        title: About Swayable | Creative Testing & Ad Effectiveness
+        publisher: Swayable
+        accessed: 2026-12-31
+        kind: company
+        quote: Swayable is incorporated as a public benefit corporation dedicated to effective truth
+          telling.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The about page lists the founder as CEO in the company's team. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.swayable.com/about/
+        title: About Swayable | Creative Testing & Ad Effectiveness
+        publisher: Swayable
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          Meet the Team
+          James Slezak
+          Founder & CEO
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it is dedicated to effective truth telling. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.swayable.com/about/
+        title: About Swayable | Creative Testing & Ad Effectiveness
+        publisher: Swayable
+        accessed: 2026-12-31
+        kind: company
+        quote: Swayable is incorporated as a public benefit corporation dedicated to effective truth
+          telling.

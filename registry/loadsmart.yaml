@@ -1,0 +1,68 @@
+id: loadsmart
+name: Loadsmart
+country: US
+website: https://loadsmart.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page names investors and strategic partners that funded the company. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://loadsmart.com/careers/
+        title: Freight Tech Careers & Logistics Technology Jobs | Loadsmart
+        publisher: Loadsmart
+        accessed: 2027-01-01
+        kind: company
+        quote: We’ve raised $346.4M to date from some of the industry’s biggest names and strategic
+          partners, including BlackRock, SoftBank Latin America Fund , TFI International, Maersk,
+          Ports America, and CSX Corp.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company reports money raised from investors including an investment fund. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://loadsmart.com/careers/
+        title: Freight Tech Careers & Logistics Technology Jobs | Loadsmart
+        publisher: Loadsmart
+        accessed: 2027-01-01
+        kind: company
+        quote: We’ve raised $346.4M to date from some of the industry’s biggest names and strategic
+          partners, including BlackRock, SoftBank Latin America Fund , TFI International, Maersk,
+          Ports America, and CSX Corp.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The about page says AI agents handle freight tasks and the user's role shifts to
+      supervising the system. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://loadsmart.com/about/
+        title: About Loadsmart | Connected Logistics Platform, Run by AI
+        publisher: Loadsmart
+        accessed: 2027-01-01
+        kind: company
+        quote: AI agents handle tendering, tracking, documents, and auditing, and draft claims for your
+          approval. Your role shifts from operating the system to supervising it.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission about freight cost, service and productivity. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://loadsmart.com/about/
+        title: About Loadsmart | Connected Logistics Platform, Run by AI
+        publisher: Loadsmart
+        accessed: 2027-01-01
+        kind: company
+        quote: "Our mission is simple: Provide transportation services and technology that reduce your
+          freight spend, improve your service levels and raise your team's productivity."

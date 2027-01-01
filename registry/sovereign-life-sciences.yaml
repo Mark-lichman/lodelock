@@ -1,0 +1,58 @@
+id: sovereign-life-sciences
+name: Sovereign Life Sciences
+country: XX
+website: https://sovereignlife.ca
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  legal_purpose:
+    value: BC benefit company
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The about page says the company is a British Columbia benefit company with formal
+      commitments to stakeholders. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://sovereignlife.ca/about/
+        title: "About: mission, values and team – Sovereign Life Sciences"
+        publisher: Sovereign Life Sciences
+        accessed: 2026-12-31
+        kind: company
+        quote: It is a BC Benefits company, structured with formal ethical commitments to stakeholders,
+          including indigenous partners, environmental impact, and global access, alongside the
+          interests of its shareholders.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists the founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://sovereignlife.ca/about/
+        title: "About: mission, values and team – Sovereign Life Sciences"
+        publisher: Sovereign Life Sciences
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          Founder & CEO
+          Chris founded Sovereign on a belief that good medicine starts with good relationships.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - bold_goal
+    status: verified
+    summary: The company states a mission to develop the first clinically validated plant-based male
+      contraceptive and to advance a better life for people. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://sovereignlife.ca/about/
+        title: "About: mission, values and team – Sovereign Life Sciences"
+        publisher: Sovereign Life Sciences
+        accessed: 2026-12-31
+        kind: company
+        quote: Develop the world's first clinically validated plant-based male contraceptive — honouring
+          indigenous knowledge and whole-plant integrity — while advancing sexual and relational
+          sovereignty and a better life for all people.

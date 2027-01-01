@@ -1,0 +1,21 @@
+id: photoroom
+name: Photoroom
+country: FR
+website: https://www.photoroom.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to put the power of great images into more people's hands.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.photoroom.com/impact-and-sustainability
+        title: Photoroom ESG commitment | Photoroom
+        publisher: Photoroom
+        accessed: 2026-12-31
+        kind: company
+        quote: Photoroom’s mission is to put the power of great images into more people's hands. By doing
+          so, we strive to have a net positive impact on the world.

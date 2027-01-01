@@ -1,0 +1,53 @@
+id: cellink-corporation
+name: CelLink Corporation
+country: US
+website: https://cellinktechnologies.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page refers to a Series D venture investment completed in 2022. Found by Claude
+      on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://cellinktechnologies.com/about
+        title: About CelLink | Flexible Circuit Technology Leaders
+        publisher: CelLink Corporation
+        accessed: 2026-12-31
+        kind: company
+        quote: He leads CelLink's product development as well as business operations, completing a $250 M
+          Series D venture investment in 2022 and a $362 M DOE loan to build the Georgetown, TX
+          factory, with production in EVs since 2020.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as CEO who leads product development and operations.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cellinktechnologies.com/about
+        title: About CelLink | Flexible Circuit Technology Leaders
+        publisher: CelLink Corporation
+        accessed: 2026-12-31
+        kind: company
+        quote: CEO & Co-Founder Kevin co‑founded CelLink and has guided its growth into a world-leading
+          flex‑harness company.
+  market_pressure:
+    value: investor backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company refers to venture investment. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://cellinktechnologies.com/about
+        title: About CelLink | Flexible Circuit Technology Leaders
+        publisher: CelLink Corporation
+        accessed: 2026-12-31
+        kind: company
+        quote: He leads CelLink's product development as well as business operations, completing a $250 M
+          Series D venture investment in 2022 and a $362 M DOE loan to build the Georgetown, TX
+          factory, with production in EVs since 2020.

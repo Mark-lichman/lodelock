@@ -1,0 +1,29 @@
+id: dealpath
+name: Dealpath
+country: US
+website: https://dealpath.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The company states a mission around real estate investment performance and says it invests
+      in its people's development and well-being. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://www.dealpath.com/company/
+        title: "Learn About Dealpath: Digitizing CRE Investment Decisions"
+        publisher: Dealpath
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to drive real estate investment performance by uniting people, data, and
+          decision-making in the premier digital platform
+      - url: https://www.dealpath.com/careers/
+        title: "CRE Career Opportunities: Browse Open Roles at Dealpath"
+        publisher: Dealpath
+        accessed: 2027-01-01
+        kind: company
+        quote: We believe in investing in our people, their development, and their well-being.

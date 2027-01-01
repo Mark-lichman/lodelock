@@ -1,0 +1,36 @@
+id: expel
+name: Expel
+country: US
+website: https://expel.com
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The company says its approach combines AI and people rather than AI replacing humans.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://expel.com/about/
+        title: Company | Expel
+        publisher: Expel
+        accessed: 2027-01-01
+        kind: company
+        quote: Not AI replacing humans. Not humans drowning in alerts. The right combination of both, doing
+          what each does best.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The careers page says the company's core belief is to take care of its staff so they can
+      take care of customers. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://expel.com/about/careers/
+        title: Careers | Expel
+        publisher: Expel
+        accessed: 2027-01-01
+        kind: company
+        quote: Our core belief is that by taking care of our crew, we empower them to take care of our
+          customers, leading to innovative thinking and new ways of working.

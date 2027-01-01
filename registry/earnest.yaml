@@ -1,0 +1,22 @@
+id: earnest
+name: Earnest
+country: US
+website: https://earnest.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission of helping ambitious professionals make confident financial
+      decisions. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.earnest.com/about-us
+        title: Meet Earnest | Earnest | Earnest
+        publisher: Earnest
+        accessed: 2027-01-01
+        kind: company
+        quote: Our Mission We believe in your potential, and are here to support the journey Earnest
+          empowers ambitious professionals to make confident financial decisions and build the life
+          they envision.

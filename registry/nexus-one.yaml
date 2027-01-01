@@ -1,0 +1,23 @@
+id: nexus-one
+name: Nexus One
+country: US
+website: https://www.nx1.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company launched to solve the problem of enterprise data not being
+      ready for AI. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nx1.io/about
+        title: About NexusOne | AI and data control plane
+        publisher: Nexus One
+        accessed: 2026-12-31
+        kind: company
+        quote: "NexusOne launched in 2025 to solve a problem its team had watched play out inside the
+          largest enterprises in the world: AI mandates, budgets approved, models picked out — and
+          data that wasn't ready, with no platform on the market that could make it ready while
+          delivering critical ownership and sovereignty over enterprises' own data."

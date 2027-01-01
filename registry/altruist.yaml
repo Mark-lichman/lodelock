@@ -1,0 +1,38 @@
+id: altruist
+name: Altruist
+country: US
+website: https://altruist.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: subsidiary of Vanguard
+    tags:
+      - parent
+    status: verified
+    summary: The site says the company is a wholly owned subsidiary of The Vanguard Group. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://altruist.com/about-us/
+        title: Company - Altruist
+        publisher: Altruist
+        accessed: 2026-12-31
+        kind: company
+        quote: "Altruist Corp (“Altruist”) is a wholly owned subsidiary of The Vanguard Group, Inc.
+          (“Vanguard”) and offers technology and tools for financial advisors through its wholly
+          owned subsidiaries:"
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission of making independent financial advice better, more
+      affordable and more accessible. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://altruist.com/careers/
+        title: Careers - Altruist
+        publisher: Altruist
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to make independent financial advice better, more affordable, and more
+          accessible to everyone.

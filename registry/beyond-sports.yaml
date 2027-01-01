@@ -1,0 +1,22 @@
+id: beyond-sports
+name: Beyond Sports
+country: NL
+website: https://www.beyondsports.nl
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a shared mission to change the way sport is experienced. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.beyondsports.nl/careers-page
+        title: Careers — Beyond Sports
+        publisher: Beyond Sports
+        accessed: 2026-12-31
+        kind: company
+        quote: "From 3D artists and developers to storytellers and project managers, we’re united by a
+          shared mission: to change the way sport is experienced - with innovation at the heart of
+          everything we do."

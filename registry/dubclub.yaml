@@ -1,0 +1,37 @@
+id: dubclub
+name: DubClub
+country: US
+website: https://dubclub.win
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says venture capital firms and others have invested in the company. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://dubclub.win/about-dubclub/
+        title: About | DubClub
+        publisher: DubClub
+        accessed: 2026-12-31
+        kind: company
+        quote: We are backed with capital from leading venture capital firms, public company consumer
+          internet founders, and Hall of Fame athletes.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company states it has capital from venture capital firms. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://dubclub.win/about-dubclub/
+        title: About | DubClub
+        publisher: DubClub
+        accessed: 2026-12-31
+        kind: company
+        quote: We are backed with capital from leading venture capital firms, public company consumer
+          internet founders, and Hall of Fame athletes.

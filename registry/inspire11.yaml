@@ -1,0 +1,20 @@
+id: inspire11
+name: Inspire11
+country: US
+website: https://inspire11.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the firm exists to show what is possible when accountability is tied to
+      value creation. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.inspire11.com/about/
+        title: Inspire11 | About Us
+        publisher: Inspire11
+        accessed: 2027-01-01
+        kind: company
+        quote: We exist to show what's possible when accountability is tied to value-creation .

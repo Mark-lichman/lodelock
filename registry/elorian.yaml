@@ -1,0 +1,38 @@
+id: elorian
+name: Elorian
+country: US
+website: https://elorian.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it is backed by funding from Striker Ventures, Menlo Ventures, Altimeter
+      and others. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://elorian.ai/
+        title: Elorian — Frontier Intelligence
+        publisher: Elorian
+        accessed: 2026-12-31
+        kind: company
+        quote: Elorian is backed by $55 million in funding from Striker Ventures, Menlo Ventures, and
+          Altimeter with participation from NVIDIA, 49 Palms and others with prominent AI
+          researchers including Jeff Dean.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture investors that back it. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://elorian.ai/
+        title: Elorian — Frontier Intelligence
+        publisher: Elorian
+        accessed: 2026-12-31
+        kind: company
+        quote: Elorian is backed by $55 million in funding from Striker Ventures, Menlo Ventures, and
+          Altimeter with participation from NVIDIA, 49 Palms and others with prominent AI
+          researchers including Jeff Dean.

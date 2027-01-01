@@ -1,0 +1,38 @@
+id: logicgate
+name: LogicGate
+country: US
+website: https://www.logicgate.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The platform page says its AI agents automate key risk tasks so customer teams can focus on
+      more strategic work. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.logicgate.ai/platform/
+        title: Risk Cloud Platform | LogiGate
+        publisher: LogicGate
+        accessed: 2026-12-31
+        kind: company
+        quote: Automate key risk tasks with LogicGate AI agents, so your team can focus on more strategic
+          work.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the founders set out to transform governance, risk and compliance
+      software. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.logicgate.ai/company/about-us/
+        title: About Us | LogicGate Risk Cloud
+        publisher: LogicGate
+        accessed: 2026-12-31
+        kind: company
+        quote: Driven by their commitment to innovation and a passion for creating user‑friendly solutions,
+          they set out to transform GRC software, setting a new standard in the industry.

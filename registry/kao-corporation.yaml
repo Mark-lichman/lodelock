@@ -1,0 +1,21 @@
+id: kao-corporation
+name: Kao Corporation
+country: JP
+website: https://www.kao.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The history page says the company's mission has been to enrich people's lives. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kao.com/global/en/corporate/history/globalhistory/
+        title: Kao | The History of the Kao Group
+        publisher: Kao Corporation
+        accessed: 2026-12-31
+        kind: company
+        quote: Kao’s mission has been to enrich people’s lives while always building strong and productive
+          relationships with its consumers and customers.

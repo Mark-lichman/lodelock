@@ -1,0 +1,21 @@
+id: truveta
+name: Truveta
+country: US
+website: https://www.truveta.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The careers page states the company's mission as saving lives with data. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.truveta.com/careers/
+        title: Careers | Truveta
+        publisher: Truveta
+        accessed: 2026-12-31
+        kind: company
+        quote: Truveta has an ambitious mission of Saving Lives with Data

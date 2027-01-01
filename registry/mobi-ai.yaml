@@ -1,0 +1,23 @@
+id: mobi-ai
+name: Mobi.AI
+country: US
+website: https://www.mobi.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The about page says AI can enhance or replace human capability and that the company sides
+      with humanity. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mobi.ai/about
+        title: About Mobi
+        publisher: Mobi.AI
+        accessed: 2026-12-31
+        kind: company
+        quote: At Mobi, we believe that AI is a powerful set of tools and technologies that can either be
+          used to enhance human capability or replace it. We side with humanity.

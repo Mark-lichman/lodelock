@@ -1,0 +1,75 @@
+id: hello-heart
+name: Hello Heart
+country: XX
+website: https://www.helloheart.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The company page attributes a statement to the founder and CEO of Hello Heart. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.helloheart.com/about/company
+        title: "About Hello Heart: AI-Driven Heart Health"
+        publisher: Hello Heart
+        accessed: 2026-12-31
+        kind: company
+        quote: Founder & CEO at Hello Heart
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+      - growth_culture
+    status: verified
+    summary: The careers page says the company works toward a world without preventable heart attacks
+      and strokes and gives staff room to grow their careers. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.helloheart.com/about/careers
+        title: Hello Heart Careers | We're Hiring!
+        publisher: Hello Heart
+        accessed: 2026-12-31
+        kind: company
+        quote: Our team is working towards a world free from preventable heart attacks and strokes.
+      - url: https://www.helloheart.com/about/careers
+        title: Hello Heart Careers | We're Hiring!
+        publisher: Hello Heart
+        accessed: 2026-12-31
+        kind: company
+        quote: We give people room to stretch, take on meaningful challenges, and grow their careers
+          alongside the company.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: The pages say the product's AI is not meant to take humans out of care, and that staff work
+      with AI-first tools. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.helloheart.com/safe-ai
+        title: Safe AI
+        publisher: Hello Heart
+        accessed: 2026-12-31
+        kind: company
+        quote: At Hello Heart, AI is built to enhance the care experience — not to take humans out of it.
+      - url: https://www.helloheart.com/safe-ai
+        title: Safe AI
+        publisher: Hello Heart
+        accessed: 2026-12-31
+        kind: company
+        quote: When AI surfaces a potential issue, human expertise remains central to the next step.
+      - url: https://www.helloheart.com/about/careers
+        title: Hello Heart Careers | We're Hiring!
+        publisher: Hello Heart
+        accessed: 2026-12-31
+        kind: company
+        quote: Build a high-impact career with AI-first tools, continuous learning, and global collaboration
+          across our U.S. and Tel Aviv teams, plus an annual company-wide offsite that brings
+          everyone together.

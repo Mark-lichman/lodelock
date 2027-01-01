@@ -1,0 +1,22 @@
+id: biointellisense
+name: Biointellisense
+country: US
+website: https://www.biointellisense.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states its mission to improve and save lives through scalable proactive
+      monitoring while reducing the cost of care. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.biointellisense.com/company/
+        title: Company - BioIntelliSense
+        publisher: Biointellisense
+        accessed: 2026-12-31
+        kind: company
+        quote: At BioIntelliSense, our mission is to improve and save lives by pioneering a new standard of
+          scalable proactive monitoring, enabling better outcomes while reducing the cost of care.

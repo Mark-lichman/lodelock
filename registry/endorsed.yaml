@@ -1,0 +1,20 @@
+id: endorsed
+name: Endorsed
+country: US
+website: https://endorsed.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as CEO. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://endorsed.com/about
+        title: About Endorsed | Endorsed - Endorsed
+        publisher: Endorsed
+        accessed: 2027-01-01
+        kind: company
+        quote: Built by serial founders with deep recruiting tech experience David Head Co-founder & CEO

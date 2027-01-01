@@ -1,0 +1,36 @@
+id: stable
+name: Stable
+country: US
+website: https://www.usestable.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: backed by outside investors
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company is backed by investors and names several. Found by Claude
+      on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.usestable.com/about
+        title: About Stable | Headquarter any business on the internet
+        publisher: Stable
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re backed by world-class investors including Jack Altman (CEO & Co-Founder, Lattice),
+          Geoff Donaker (COO, Yelp), and Chris Erickson (COO & Co-Founder, Apartment List).
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make it simple for businesses to start and operate from
+      anywhere. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.usestable.com/about
+        title: About Stable | Headquarter any business on the internet
+        publisher: Stable
+        accessed: 2026-12-31
+        kind: company
+        quote: At Stable, our mission is to make it simple for businesses to start and operate from
+          anywhere.

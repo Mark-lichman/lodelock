@@ -1,0 +1,48 @@
+id: objective-corporation
+name: Objective Corporation
+country: AU
+website: https://objective.com.au
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: listed on ASX
+    tags:
+      - public
+    status: verified
+    summary: The investors page says the company is publicly listed on the ASX. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.objective.com.au/about/investors
+        title: Investor Information | Objective Corporation
+        publisher: Objective Corporation
+        accessed: 2027-01-01
+        kind: company
+        quote: As a publicly listed company on the ASX
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The investors page lists the Chief Executive Officer as the person who founded the company
+      in 1987. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.objective.com.au/about/investors
+        title: Investor Information | Objective Corporation
+        publisher: Objective Corporation
+        accessed: 2027-01-01
+        kind: company
+        quote: Chief Executive Officer Tony founded the company in 1987.
+  market_pressure:
+    value: listed company
+    tags:
+      - high
+    status: verified
+    summary: The company is listed on the ASX. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.objective.com.au/about/investors
+        title: Investor Information | Objective Corporation
+        publisher: Objective Corporation
+        accessed: 2027-01-01
+        kind: company
+        quote: As a publicly listed company on the ASX

@@ -1,0 +1,21 @@
+id: bidmachine
+name: BidMachine
+country: US
+website: https://www.bidmachine.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company identifies its founder as CEO. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://www.bidmachine.com/about-bidmachine
+        title: Company & Leadership | About BidMachine
+        publisher: BidMachine
+        accessed: 2027-01-01
+        kind: company
+        quote: BidMachine founder and CEO, Pavel Golubev , started as an indie developer shipping casual
+          puzzle games.

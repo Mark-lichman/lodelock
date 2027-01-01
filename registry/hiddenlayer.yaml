@@ -1,0 +1,22 @@
+id: hiddenlayer
+name: HiddenLayer
+country: US
+website: https://hiddenlayer.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was built to protect the next era of intelligent systems.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.hiddenlayer.com/about-us
+        title: About Us | HiddenLayer
+        publisher: HiddenLayer
+        accessed: 2027-01-01
+        kind: company
+        quote: At HiddenLayer, we believe AI’s success depends on security. Founded by security researchers
+          who uncovered the first-ever AI-specific malware, we’ve built a company dedicated to
+          protecting the next era of intelligent systems.

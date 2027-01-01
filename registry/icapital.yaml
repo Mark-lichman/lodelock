@@ -1,0 +1,66 @@
+id: icapital
+name: iCapital
+country: US
+website: https://icapital.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: investor-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company history reports a funding round led by a named investor with other new
+      investors. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://icapital.com/about-us/
+        title: About Us - iCapital
+        publisher: iCapital
+        accessed: 2026-12-31
+        kind: company
+        quote: iCapital completes $146M Fund Raising Round – led by Ping An, and including new investors
+          Goldman Sachs, AMG, Hamilton Lane and WestCap
+      - url: https://icapital.com/about-us/partners/
+        title: Partners - iCapital
+        publisher: iCapital
+        accessed: 2026-12-31
+        kind: company
+        quote: iCapital is backed by an experienced group of strategic investors who specialize in financial
+          services and financial technology.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states that it is backed by strategic investors and reports a funding round.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://icapital.com/about-us/
+        title: About Us - iCapital
+        publisher: iCapital
+        accessed: 2026-12-31
+        kind: company
+        quote: iCapital completes $146M Fund Raising Round – led by Ping An, and including new investors
+          Goldman Sachs, AMG, Hamilton Lane and WestCap
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission and a founding goal of making alternative investments
+      accessible to wealth advisors and their investors. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://icapital.com/about-us/
+        title: About Us - iCapital
+        publisher: iCapital
+        accessed: 2026-12-31
+        kind: company
+        quote: At iCapital, our mission is to Transform the World’s Investment Industry for Better Outcomes.
+      - url: https://icapital.com/about-us/
+        title: About Us - iCapital
+        publisher: iCapital
+        accessed: 2026-12-31
+        kind: company
+        quote: iCapital was founded in 2013 with the goal of making high-quality alternative investments
+          accessible to wealth advisors and their high-net-worth investors, and enabling fund
+          managers to reach new sources of capital.

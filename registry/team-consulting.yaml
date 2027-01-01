@@ -1,0 +1,37 @@
+id: team-consulting
+name: Team Consulting
+country: XX
+website: https://www.team-consulting.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The home page says the company is employee-owned. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.team-consulting.com/
+        title: Medical Device Development &amp; Design | Team Consulting
+        publisher: Team Consulting
+        accessed: 2026-12-31
+        kind: company
+        quote: Employee-owned, we are free to focus on delivering you value, while achieving our passion for
+          making people’s lives better.
+  market_pressure:
+    value: low, employee-owned
+    tags:
+      - low
+    status: verified
+    summary: The company says it is employee-owned, which means no outside shareholders are named.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.team-consulting.com/
+        title: Medical Device Development &amp; Design | Team Consulting
+        publisher: Team Consulting
+        accessed: 2026-12-31
+        kind: company
+        quote: Employee-owned, we are free to focus on delivering you value, while achieving our passion for
+          making people’s lives better.

@@ -1,0 +1,60 @@
+id: teletracking-technologies
+name: TeleTracking Technologies, Inc.
+country: US
+website: https://www.teletracking.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The company states why it exists, commits to how it treats its own people, and says it
+      invests in its people's training and growth. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.teletracking.com/about
+        title: About TeleTracking
+        publisher: TeleTracking Technologies, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to help hospitals and health systems transform operational complexity into
+          enterprise performance — so they can create capacity, improve access, and strengthen
+          financial performance with the resources they already have.
+      - url: https://www.teletracking.com/careers
+        title: Careers at TeleTracking
+        publisher: TeleTracking Technologies, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: At TeleTracking, we're in the business of improving how healthcare works — and we know that
+          starts with how we treat our own people.
+      - url: https://www.teletracking.com/careers
+        title: Careers at TeleTracking
+        publisher: TeleTracking Technologies, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Growth is constant at TeleTracking — in the solutions we build and in the people who build
+          them. We invest in ongoing training, external workshops, and conferences at every level of
+          the organization.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says the platform helps care teams act on operational intelligence by
+      triggering workflows and surfacing recommendations. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.teletracking.com/
+        title: TeleTracking — Transform Operational Complexity into Enterprise Performance
+        publisher: TeleTracking Technologies, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: TeleTracking helps care teams move from insight to execution, turning operational
+          intelligence into coordinated decisions and actions by automatically triggering workflows,
+          surfacing recommendations, and enabling teams to act with confidence across the
+          enterprise.

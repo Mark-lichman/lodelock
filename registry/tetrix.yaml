@@ -1,0 +1,22 @@
+id: tetrix
+name: Tetrix
+country: US
+website: https://www.tetrix.co
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the company was started to fix how private markets data reaches the
+      people making decisions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tetrix.co/
+        title: "Tetrix: Investment Intelligence Platform for Private Markets"
+        publisher: Tetrix
+        accessed: 2026-12-31
+        kind: company
+        quote: Decisions about them deserve the best information, yet the data behind a $20 trillion asset
+          class still arrives as PDFs, scattered across portals and inboxes. We started Tetrix to
+          change that.

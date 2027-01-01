@@ -1,0 +1,35 @@
+id: babylist
+name: Babylist
+country: US
+website: https://babylist.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: A letter on the company story page is signed by the founder as CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.babylist.com/our-story
+        title: Babylist
+        publisher: Babylist
+        accessed: 2026-12-31
+        kind: company
+        quote: Natalie Gordon, Founder & CEO on behalf of the Babylist team
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to take care of growing families. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.babylist.com/about
+        title: Babylist
+        publisher: Babylist
+        accessed: 2026-12-31
+        kind: company
+        quote: At Babylist, our mission is to take care of growing families so they can be confident,
+          connected, happy, and healthy.

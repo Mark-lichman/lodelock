@@ -1,0 +1,48 @@
+id: intellum-inc
+name: Intellum, Inc.
+country: US
+website: https://intellum.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: growth equity investor
+    tags:
+      - venture
+    status: verified
+    summary: The company says a growth equity firm invested in it in 2023. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.intellum.com/company/ai-info
+        title: Intellum Company Facts, Products, Customers and Pricing
+        publisher: Intellum, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Guidepost Growth Equity invested in Intellum in 2023.
+  market_pressure:
+    value: private equity backed
+    tags:
+      - medium
+    status: verified
+    summary: The company has a growth equity investor. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.intellum.com/company/ai-info
+        title: Intellum Company Facts, Products, Customers and Pricing
+        publisher: Intellum, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Guidepost Growth Equity invested in Intellum in 2023.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company says its founder serves as CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.intellum.com/company/ai-info
+        title: Intellum Company Facts, Products, Customers and Pricing
+        publisher: Intellum, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Chip Ramsey founded it in 2000 and serves as CEO.

@@ -1,0 +1,37 @@
+id: spinnaker-support
+name: Spinnaker Support
+country: US
+website: https://spinnakersupport.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The leadership page says the founder is CEO and chairman and has led the company since it
+      began. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.spinnakersupport.com/about-us/meet-the-team/
+        title: The Team At Spinnaker Support - Managed Services and Support Company
+        publisher: Spinnaker Support
+        accessed: 2027-01-01
+        kind: company
+        quote: As Spinnaker Support’s Founder, Chief Executive Officer and Chairman, Matt Stava has been
+          leading the company since its inception in 2008.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The leadership page says why the company was founded. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.spinnakersupport.com/about-us/meet-the-team/
+        title: The Team At Spinnaker Support - Managed Services and Support Company
+        publisher: Spinnaker Support
+        accessed: 2027-01-01
+        kind: company
+        quote: Matt founded Spinnaker Support to provide organizations with an alternative to
+          vendor-provided support, focused on delivering exceptional customer service at a
+          significantly lower cost.

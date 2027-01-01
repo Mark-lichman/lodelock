@@ -1,0 +1,22 @@
+id: vanna-health-inc
+name: Vanna Health, Inc
+country: US
+website: https://www.vanna.health
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a vision of making community-based, whole-person care the standard for
+      people with complex health needs. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.vanna.health/resources
+        title: Resources & Information | Vanna Health
+        publisher: Vanna Health, Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: Our vision is to make this model of healthcare the gold standard for supporting individuals
+          navigating complex health journeys, starting with whole-person, community-based care.

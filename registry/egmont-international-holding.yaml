@@ -1,0 +1,52 @@
+id: egmont-international-holding
+name: Egmont International Holding
+country: XX
+website: https://www.egmont.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: enterprise foundation
+    tags:
+      - foundation
+    status: verified
+    summary: The page describes Egmont as an enterprise foundation that supports children and young
+      people at risk. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.egmont.com/
+        title: Frontpage | Egmont
+        publisher: Egmont International Holding
+        accessed: 2026-12-31
+        kind: company
+        quote: As an enterprise foundation, we support children and young people at risk to take an
+          education, have an active voice in society, and create a good life.
+  market_pressure:
+    value: foundation-owned
+    tags:
+      - low
+    status: verified
+    summary: The page describes Egmont as an enterprise foundation. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.egmont.com/
+        title: Frontpage | Egmont
+        publisher: Egmont International Holding
+        accessed: 2026-12-31
+        kind: company
+        quote: As an enterprise foundation, we support children and young people at risk to take an
+          education, have an active voice in society, and create a good life.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a dual purpose of bringing stories to life and supporting children and
+      young people at risk. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.egmont.com/
+        title: Frontpage | Egmont
+        publisher: Egmont International Holding
+        accessed: 2026-12-31
+        kind: company
+        quote: We bring stories to life through TV, film, games, books and magazines, and simultaneously, we
+          support children and young people at risk to pursue a good life. That is our dual purpose.

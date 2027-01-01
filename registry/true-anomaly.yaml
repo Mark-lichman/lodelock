@@ -1,0 +1,36 @@
+id: true-anomaly
+name: True Anomaly
+country: US
+website: https://trueanomaly.space
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: A company page identifies a co-founder as CEO. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://www.trueanomaly.space/careers
+        title: Careers
+        publisher: True Anomaly
+        accessed: 2027-01-01
+        kind: company
+        quote: Even is the CEO and co-founder of True Anomaly, a defense tech company that designs and
+          builds hardware and software systems for space superiority.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its driving force is to develop technologies that create asymmetrical
+      advantages. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.trueanomaly.space/careers
+        title: Careers
+        publisher: True Anomaly
+        accessed: 2027-01-01
+        kind: company
+        quote: Our driving force is to develop technologies that create asymmetrical advantages and
+          strategic surprise.

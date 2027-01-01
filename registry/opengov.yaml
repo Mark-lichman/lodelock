@@ -1,0 +1,20 @@
+id: opengov
+name: OpenGov
+country: US
+website: https://opengov.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it exists to power more effective and accountable government. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://opengov.com/leadership/
+        title: "Leadership Team: Building the Future of Government | OpenGov"
+        publisher: OpenGov
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to power more effective and accountable government.

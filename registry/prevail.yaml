@@ -1,0 +1,37 @@
+id: prevail
+name: Prevail
+country: US
+website: https://prevail.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://prevail.ai/about-us
+        title: About | Prevail
+        publisher: Prevail
+        accessed: 2026-12-31
+        kind: company
+        quote: "Rob and Randy built Prevail on a simple belief: when attorneys can focus on taking better
+          depositions instead of wrestling with logistics, everyone in the case benefits. Rob
+          Feigenbaum Co-Founder & CEO"
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was built on the belief that everyone in a case benefits when attorneys
+      can focus on depositions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://prevail.ai/about-us
+        title: About | Prevail
+        publisher: Prevail
+        accessed: 2026-12-31
+        kind: company
+        quote: "Rob and Randy built Prevail on a simple belief: when attorneys can focus on taking better
+          depositions instead of wrestling with logistics, everyone in the case benefits."

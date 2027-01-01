@@ -1,0 +1,36 @@
+id: charterup
+name: CharterUP
+country: US
+website: https://www.charterup.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The sustainability page attributes a statement to the founder as CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.charterup.com/about-us/sustainability/
+        title: Sustainability | CharterUP
+        publisher: CharterUP
+        speaker: Armir Harris, CEO & Founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: I want to leave the world with less parking lots and more parks. –Armir Harris, CEO & Founder
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to provide transparent, safe group transportation that is good
+      for the planet. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.charterup.com/about-us/
+        title: "CharterUP: Accessible, Accountable and Transparent Group Travel"
+        publisher: CharterUP
+        accessed: 2026-12-31
+        kind: company
+        quote: CharterUP’s mission is to provide a group transportation experience that’s transparent, safe,
+          and good for the planet.

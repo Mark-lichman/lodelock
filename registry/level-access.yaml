@@ -1,0 +1,21 @@
+id: level-access
+name: Level Access
+country: US
+website: https://levelaccess.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of enabling all people to live their best lives through access
+      to technology. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.levelaccess.com/company/
+        title: About Level Access | Digital Accessibility Leader
+        publisher: Level Access
+        accessed: 2026-12-31
+        kind: company
+        quote: Here at Level Access, our mission is to enable all people to live their best lives through
+          access to technology.

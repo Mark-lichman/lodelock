@@ -1,0 +1,20 @@
+id: persona-ai-inc
+name: Persona AI Inc
+country: US
+website: https://persona.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the company's CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://persona.ai/about-us/
+        title: About Persona AI | Industrial Humanoid Robot Company
+        publisher: Persona AI Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: Our fearless leader, co-founder, and CEO Nicolaus Radford is a 15-year NASA veteran.

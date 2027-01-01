@@ -1,0 +1,50 @@
+id: hammerhead-ai
+name: Hammerhead AI
+country: US
+website: https://hammerheadco.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page carries a statement that SE Ventures has invested in the company. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hammerheadco.ai/
+        title: Hammerhead AI | Inference Capacity. Faster.
+        publisher: Hammerhead AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Its power-aware token maximization uniquely boosts operator revenue, and SE Ventures is proud
+          to double down on our investment.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: A news item listed on the home page names a founder as CEO. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://hammerheadco.ai/
+        title: Hammerhead AI | Inference Capacity. Faster.
+        publisher: Hammerhead AI
+        accessed: 2026-12-31
+        kind: company
+        quote: "Hammerhead AI: Interview With Founder &#38; CEO Rahul Kar"
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The home page names SE Ventures as an investor. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://hammerheadco.ai/
+        title: Hammerhead AI | Inference Capacity. Faster.
+        publisher: Hammerhead AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Its power-aware token maximization uniquely boosts operator revenue, and SE Ventures is proud
+          to double down on our investment.

@@ -1,0 +1,21 @@
+id: overview-corporation
+name: Overview Corporation
+country: US
+website: https://overview.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The company page states a mission to catch every manufacturing defect in the world. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.overview.ai/company/
+        title: About Overview | Built for the Factory Floor
+        publisher: Overview Corporation
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to catch every manufacturing defect in the world.

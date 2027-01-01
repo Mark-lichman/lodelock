@@ -1,0 +1,80 @@
+id: banca-etica
+name: Banca Etica
+country: IT
+website: https://www.bancaetica.it
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: cooperative owned by its members
+    tags:
+      - cooperative
+    status: verified
+    summary: The home page says the members own the cooperative bank, with one vote per head. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bancaetica.it/
+        title: "Banca Etica: l&#039;interesse più alto è quello di tutti"
+        publisher: Banca Etica
+        accessed: 2026-12-31
+        kind: company
+        quote: >-
+          50.404 soci e socie
+
+          proprietari della nostra Banca cooperativa dove vige il principio del voto capitario “una
+          testa, un voto”
+  market_pressure:
+    value: low, owned by its members
+    tags:
+      - low
+    status: verified
+    summary: The home page says the bank is a cooperative owned by its members. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bancaetica.it/
+        title: "Banca Etica: l&#039;interesse più alto è quello di tutti"
+        publisher: Banca Etica
+        accessed: 2026-12-31
+        kind: company
+        quote: >-
+          50.404 soci e socie
+
+          proprietari della nostra Banca cooperativa dove vige il principio del voto capitario “una
+          testa, un voto”
+  mission_drive:
+    value: finances only positive-impact projects
+    tags:
+      - present
+    status: verified
+    summary: The company says it finances only projects that produce positive social and environmental
+      impact. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bancaetica.it/
+        title: "Banca Etica: l&#039;interesse più alto è quello di tutti"
+        publisher: Banca Etica
+        accessed: 2026-12-31
+        kind: company
+        quote: Finanziamo esclusivamente progetti che producono impatti sociali ed ambientali positivi
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The company says it was founded to make finance a tool for change and participation, and
+      that it limits the gap between the highest and lowest salary. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bancaetica.it/
+        title: "Banca Etica: l&#039;interesse più alto è quello di tutti"
+        publisher: Banca Etica
+        accessed: 2026-12-31
+        kind: company
+        quote: Siamo nati per rendere la finanza uno strumento trasformativo, di partecipazione e di
+          promozione sociale.
+      - url: https://www.bancaetica.it/
+        title: "Banca Etica: l&#039;interesse più alto è quello di tutti"
+        publisher: Banca Etica
+        accessed: 2026-12-31
+        kind: company
+        quote: Come quella di non distribuire super bonus ai manager e di limitare la differenza tra lo
+          stipendio massimo e quello minimo.

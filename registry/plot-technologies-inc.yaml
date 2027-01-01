@@ -1,0 +1,34 @@
+id: plot-technologies-inc
+name: Plot Technologies, Inc.
+country: US
+website: https://www.plot.so
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page says the company raised $10M from named venture investors. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://plot.so/
+        title: Plot | the next generation of tools for social media teams
+        publisher: Plot Technologies, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Plot raises $10M from XYZ and Mischief Ventures.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The home page says venture investors have funded the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://plot.so/
+        title: Plot | the next generation of tools for social media teams
+        publisher: Plot Technologies, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Plot raises $10M from XYZ and Mischief Ventures.

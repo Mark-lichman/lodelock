@@ -1,0 +1,22 @@
+id: true-north-insights
+name: True North Insights
+country: US
+website: https://truenorthinsights.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says why the company exists. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://truenorthinsights.com/company
+        title: About True North Insights
+        publisher: True North Insights
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to break through complexity, giving global investors and business leaders
+          frictionless access to the insights that matter most — insights that fuel confident
+          decisions, unlock opportunity, and power successful careers.

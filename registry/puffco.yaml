@@ -1,0 +1,38 @@
+id: puffco
+name: Puffco
+country: US
+website: https://puffco.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the CEO started the journey in 2013 and created the company. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.puffco.com/pages/about-us
+        title: About Us – Puffco
+        publisher: Puffco
+        accessed: 2027-01-01
+        kind: company
+        quote: Our journey began in 2013 when CEO Roger Volodarsky saw the need for a better way to interact
+          with concentrates through technology. In response, with the mission of providing the best
+          platform for extract consumption, he brought together the disciplines of design,
+          technology, and engineering to create Puffco.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to create a platform for cannabis consumption through its
+      products. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.puffco.com/pages/about-us
+        title: About Us – Puffco
+        publisher: Puffco
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to create the best possible platform for cannabis consumption through
+          innovative products that give our customers the fullest possible cannabis experience.

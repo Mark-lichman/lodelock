@@ -1,0 +1,21 @@
+id: chicago-trading-company
+name: Chicago Trading Company
+country: US
+website: https://chicagotrading.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says strengthening options markets has been the firm's mission. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.chicagotrading.com/
+        title: Options Trading & Market Making Firm | CTC
+        publisher: Chicago Trading Company
+        accessed: 2026-12-31
+        kind: company
+        quote: From our origins on the trading floor to our modern, state-of-the-art trading and research
+          platform, strengthening options markets has always been our mission.

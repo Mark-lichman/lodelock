@@ -1,0 +1,34 @@
+id: tullis-russell
+name: Tullis Russell
+country: GB
+website: https://www.tullisrussell.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The home page describes the company as employee owned. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.tullisrussell.com/
+        title: Home | Tullis Russell
+        publisher: Tullis Russell
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a different kind of company, Employee owned, and Partnership driven.
+  market_pressure:
+    value: low, employee-owned
+    tags:
+      - low
+    status: verified
+    summary: The company says it is employee owned, which means no outside shareholders are named.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tullisrussell.com/
+        title: Home | Tullis Russell
+        publisher: Tullis Russell
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a different kind of company, Employee owned, and Partnership driven.

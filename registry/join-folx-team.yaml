@@ -1,0 +1,23 @@
+id: join-folx-team
+name: Join the FOLX Team!
+country: XX
+website: https://www.folxhealth.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page says the company was founded to transform healthcare for the LGBTQIA+
+      community. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.folxhealth.com/about
+        title: About | Folx
+        publisher: Join the FOLX Team!
+        accessed: 2026-12-31
+        kind: company
+        quote: Folx was founded to transform healthcare for the LGBTQIA+ community, because so many of us
+          have been marginalized and mistreated by mainstream healthcare.

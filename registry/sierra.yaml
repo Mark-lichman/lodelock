@@ -1,0 +1,48 @@
+id: sierra
+name: Sierra
+country: XX
+website: https://sierra.ai
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - customer_support
+    status: verified
+    summary: A customer quote on the about page says the AI agent frees the support team for more
+      complex conversations, a human stays available, and the aim is augmentation, not elimination.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://sierra.ai/about
+        title: About Sierra | Sierra
+        publisher: Sierra
+        accessed: 2026-12-31
+        kind: company
+        quote: Our support team is now focused on more complex, meaningful conversations. If a member wants
+          to speak to a human, that’s always an option. This is about augmentation, not elimination.
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: A note from the founders on the careers page states why the company exists, and the about
+      page says the company strives to be the best technology company for parents. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://sierra.ai/careers
+        title: "Careers at Sierra: Build the future of AI agents | Sierra"
+        publisher: Sierra
+        speaker: Bret Taylor and Clay Bavor, co-founders
+        accessed: 2026-12-31
+        kind: leader
+        quote: Sierra exists to help the great companies of the world show up at their best.
+      - url: https://sierra.ai/about
+        title: About Sierra | Sierra
+        publisher: Sierra
+        accessed: 2026-12-31
+        kind: company
+        quote: We strive to be the best technology company for parents.

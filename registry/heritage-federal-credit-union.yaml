@@ -1,0 +1,33 @@
+id: heritage-federal-credit-union
+name: Heritage Federal Credit Union
+country: US
+website: https://www.heritagefederal.org
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The credit union states a mission to improve lives and simplify banking, including its
+      employees' lives, and says it supports their personal and professional development. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.heritagefederal.org/about-us
+        title: About Us - Heritage Credit Union
+        publisher: Heritage Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: At Heritage, our mission is simple – Improve lives; Simplify banking – and that includes
+          improving the lives of our employees, who play an important role in simplifying the
+          banking experience for our members.
+      - url: https://www.heritagefederal.org/about-us/careers
+        title: Careers - Heritage Credit Union
+        publisher: Heritage Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Heritage continuously works to evolve business practices, improving member and employee
+          experiences, while also supporting the personal and professional development of our
+          employees.

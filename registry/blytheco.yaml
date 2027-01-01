@@ -1,0 +1,27 @@
+id: blytheco
+name: Blytheco
+country: US
+website: https://blytheco.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: states its mission
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to transform client companies by guiding them to software
+      decisions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://blytheco.com/company
+        title: About Blytheco | USA ERP & CRM Implementation Experts
+        publisher: Blytheco
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to successfully transform companies like yours, and we do that by guiding our
+          clients to thoughtful software decisions.
+      - url: https://blytheco.com/company
+        title: About Blytheco | USA ERP & CRM Implementation Experts
+        publisher: Blytheco
+        accessed: 2026-12-31
+        kind: company
+        quote: Our people are our biggest investment.

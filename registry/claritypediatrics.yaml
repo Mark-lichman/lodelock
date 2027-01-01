@@ -1,0 +1,91 @@
+id: claritypediatrics
+name: Claritypediatrics
+country: US
+website: https://www.claritypediatrics.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed (Series A)
+    tags:
+      - venture
+    status: extracted
+    summary: The about page lists an announcement of $14.5M in Series A funding. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.claritypediatrics.com/about-us
+        title: About Us | Clarity Pediatrics
+        publisher: Claritypediatrics
+        accessed: 2026-12-31
+        kind: company
+        quote: Clarity Pediatrics Announces $14.5M in Series A Funding and Expansion of Virtual Chronic Care
+          Platform into Pediatric Obesity Care
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The about page lists an announcement of $14.5M in Series A funding. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.claritypediatrics.com/about-us
+        title: About Us | Clarity Pediatrics
+        publisher: Claritypediatrics
+        accessed: 2026-12-31
+        kind: company
+        quote: Clarity Pediatrics Announces $14.5M in Series A Funding and Expansion of Virtual Chronic Care
+          Platform into Pediatric Obesity Care
+  founder_control:
+    value: a co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page carries a letter from the founders of the company, signed by a co-founder
+      who is Chief Executive Officer. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.claritypediatrics.com/about-us
+        title: About Us | Clarity Pediatrics
+        publisher: Claritypediatrics
+        accessed: 2026-12-31
+        kind: company
+        quote: We founded Clarity Pediatrics in 2022 to address a gap in access to evidence-based pediatric
+          ADHD and anxiety care covered by insurance.
+      - url: https://www.claritypediatrics.com/about-us
+        title: About Us | Clarity Pediatrics
+        publisher: Claritypediatrics
+        accessed: 2026-12-31
+        kind: company
+        quote: Christina LaMontagne , co-founder and Chief Executive Officer
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - values_trace
+      - world_mission
+    status: verified
+    summary: The about page says the company was founded to address a gap in insurance-covered pediatric
+      care, and that its belief that care should not depend on ability to pay led it to partner with
+      commercial insurers and Medicaid. It states a mission to help every kid get the most out of
+      childhood. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.claritypediatrics.com/about-us
+        title: About Us | Clarity Pediatrics
+        publisher: Claritypediatrics
+        accessed: 2026-12-31
+        kind: company
+        quote: We founded Clarity Pediatrics in 2022 to address a gap in access to evidence-based pediatric
+          ADHD and anxiety care covered by insurance.
+      - url: https://www.claritypediatrics.com/about-us
+        title: About Us | Clarity Pediatrics
+        publisher: Claritypediatrics
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe that quality care shouldn't depend on your ability to pay. From day one, we've
+          partnered with both commercial insurance providers and Medicaid to ensure every family can
+          access the specialized care their child needs.
+      - url: https://www.claritypediatrics.com/about-us
+        title: About Us | Clarity Pediatrics
+        publisher: Claritypediatrics
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to help every kid get the most out of childhood.

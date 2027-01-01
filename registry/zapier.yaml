@@ -1,0 +1,35 @@
+id: zapier
+name: Zapier
+country: US
+website: https://zapier.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make automation work for everyone. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://zapier.com/jobs
+        title: "Jobs at Zapier: Join us from anywhere"
+        publisher: Zapier
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to make automation work for everyone.
+  automation_stance:
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: The jobs page asks teammates to bring an AI-first mindset to their work. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://zapier.com/jobs
+        title: "Jobs at Zapier: Join us from anywhere"
+        publisher: Zapier
+        accessed: 2026-12-31
+        kind: company
+        quote: Whether you’re building with Zapier or imagining new ways to “build the robot,” you embrace
+          an AI-first mindset to unlock creativity, impact, and scale.

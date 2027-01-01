@@ -1,0 +1,36 @@
+id: taara
+name: Taara
+country: US
+website: https://taaraconnect.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder and CEO leads the team. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.taaraconnect.com/about
+        title: Taara - About
+        publisher: Taara
+        accessed: 2026-12-31
+        kind: company
+        quote: Founder and CEO Mahesh leads the Taara team in their mission to deliver fast, affordable
+          connectivity to people everywhere using beams of light.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to deliver fast, affordable connectivity to people
+      everywhere using light. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.taaraconnect.com/about
+        title: Taara - About
+        publisher: Taara
+        accessed: 2026-12-31
+        kind: company
+        quote: Mahesh leads the Taara team in their mission to deliver fast, affordable connectivity to
+          people everywhere using beams of light.

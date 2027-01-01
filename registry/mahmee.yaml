@@ -1,0 +1,49 @@
+id: mahmee
+name: Mahmee
+country: US
+website: https://www.mahmee.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as Chief Executive Officer who leads the company. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mahmee.com/about
+        title: About Mahmee | Meet the Team Transforming Maternal Health
+        publisher: Mahmee
+        accessed: 2026-12-31
+        kind: company
+        quote: Driven by her passion for equitable maternal care, Melissa leads Mahmee’s groundbreaking
+          approach to pregnancy and postpartum support.
+      - url: https://www.mahmee.com/about
+        title: About Mahmee | Meet the Team Transforming Maternal Health
+        publisher: Mahmee
+        accessed: 2026-12-31
+        kind: company
+        quote: Together, they founded Mahmee to unite that deep clinical insight with bold, tech-driven
+          solutions, ensuring no family has to navigate pregnancy or postpartum alone.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the mission is to make the United States the best place in the world
+      to give birth, with a vision of equitable access to maternal and infant care. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mahmee.com/about
+        title: About Mahmee | Meet the Team Transforming Maternal Health
+        publisher: Mahmee
+        accessed: 2026-12-31
+        kind: company
+        quote: To make the United States the best place in the world to give birth.
+      - url: https://www.mahmee.com/about
+        title: About Mahmee | Meet the Team Transforming Maternal Health
+        publisher: Mahmee
+        accessed: 2026-12-31
+        kind: company
+        quote: Our vision is equitable access to comprehensive maternal and infant healthcare.

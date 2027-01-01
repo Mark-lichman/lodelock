@@ -1,0 +1,36 @@
+id: wall-street-prep
+name: Wall Street Prep
+country: US
+website: https://www.wallstreetprep.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder is CEO. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.wallstreetprep.com/about/
+        title: About Wall Street Prep | Wall Street Prep
+        publisher: Wall Street Prep
+        accessed: 2027-01-01
+        kind: company
+        quote: Matan is founder and CEO of Wall Street Prep.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the goal the company was founded with. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.wallstreetprep.com/about/
+        title: About Wall Street Prep | Wall Street Prep
+        publisher: Wall Street Prep
+        accessed: 2027-01-01
+        kind: company
+        quote: "Matan founded Wall Street Prep in 2004 with a simple goal: To accelerate the learning curve
+          for professionals entering the most competitive careers in finance through engaging
+          training content."

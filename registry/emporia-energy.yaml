@@ -1,0 +1,22 @@
+id: emporia-energy
+name: Emporia Energy
+country: US
+website: https://emporiaenergy.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded to make the shift to a home-centred energy grid
+      work for every homeowner. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://emporiaenergy.com/about/
+        title: About Emporia Energy | Emporia Energy
+        publisher: Emporia Energy
+        accessed: 2027-01-01
+        kind: company
+        quote: Homes are becoming energy producers, battery systems, EV charging hubs, and active
+          participants in a grid that wasn't built to handle them. Emporia was founded to make that
+          transition work for every homeowner.

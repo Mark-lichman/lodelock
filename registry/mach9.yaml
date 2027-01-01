@@ -1,0 +1,46 @@
+id: mach9
+name: Mach9
+country: US
+website: https://www.mach9.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says its backers include Y Combinator and Quiet Capital, and that its investors
+      include technology venture firms. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://mach9.ai/careers
+        title: Careers — Mach9
+        publisher: Mach9
+        accessed: 2026-12-31
+        kind: company
+        quote: Trusted by global leaders in engineering and construction, we're backed by Y Combinator,
+          Quiet Capital, and top founders and executives from Cruise, Autodesk, Adobe, and DoorDash.
+      - url: https://mach9.ai/about
+        title: About Mach9
+        publisher: Mach9
+        accessed: 2026-12-31
+        kind: company
+        quote: Our investors include world-class technology venture firms and a strong network of industry
+          veterans that help us develop our products and ensure we solve the right problems and
+          unlock billions in value for our customers.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company says venture firms are among its investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://mach9.ai/about
+        title: About Mach9
+        publisher: Mach9
+        accessed: 2026-12-31
+        kind: company
+        quote: Our investors include world-class technology venture firms and a strong network of industry
+          veterans that help us develop our products and ensure we solve the right problems and
+          unlock billions in value for our customers.

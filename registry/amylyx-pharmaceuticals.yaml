@@ -1,0 +1,64 @@
+id: amylyx-pharmaceuticals
+name: Amylyx Pharmaceuticals
+country: US
+website: https://amylyx.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: extracted
+    summary: The company page says it completed an IPO and trades on Nasdaq. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.amylyx.com/our-company
+        title: Our Company | Amylyx
+        publisher: Amylyx Pharmaceuticals
+        accessed: 2027-01-01
+        kind: company
+        quote: Amylyx completes successful IPO and begins trading on NASDAQ as $AMLX.
+  founder_control:
+    value: founders are co-CEOs
+    tags:
+      - leads
+    status: verified
+    summary: The company page says its two co-CEOs founded the company. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.amylyx.com/our-company
+        title: Our Company | Amylyx
+        publisher: Amylyx Pharmaceuticals
+        accessed: 2027-01-01
+        kind: company
+        quote: Our co-CEOs Josh Cohen and Justin Klee founded Amylyx in 2013 and have continued to build an
+          organization on an audacious pursuit to discover and develop novel therapies for high
+          unmet needs.
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: extracted
+    summary: The company is listed on Nasdaq. Found by Claude on the company's own pages. Not yet read
+      by a maintainer.
+    sources:
+      - url: https://www.amylyx.com/our-company
+        title: Our Company | Amylyx
+        publisher: Amylyx Pharmaceuticals
+        accessed: 2027-01-01
+        kind: company
+        quote: Amylyx completes successful IPO and begins trading on NASDAQ as $AMLX.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to develop new therapies for high unmet needs. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.amylyx.com/our-company
+        title: Our Company | Amylyx
+        publisher: Amylyx Pharmaceuticals
+        accessed: 2027-01-01
+        kind: company
+        quote: We have an audacious mission to develop novel therapies for high unmet needs.

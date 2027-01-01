@@ -1,0 +1,34 @@
+id: infisical
+name: Infisical
+country: US
+website: https://infisical.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names the lead of its Series A and several venture investors. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://infisical.com/about
+        title: About Infisical | Security infrastructure developers love
+        publisher: Infisical
+        accessed: 2026-12-31
+        kind: company
+        quote: Elad Gil Led our Series A Also backed by TwentyTwo VC, Pace Capital and Dynamic Fund .
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says venture investors back it. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://infisical.com/about
+        title: About Infisical | Security infrastructure developers love
+        publisher: Infisical
+        accessed: 2026-12-31
+        kind: company
+        quote: Elad Gil Led our Series A Also backed by TwentyTwo VC, Pace Capital and Dynamic Fund .

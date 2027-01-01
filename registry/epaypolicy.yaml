@@ -1,0 +1,21 @@
+id: epaypolicy
+name: ePayPolicy
+country: US
+website: https://epaypolicy.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company was launched to solve outdated, inefficient payment
+      methods in insurance. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://epaypolicy.com/careers/
+        title: Careers - ePayPolicy
+        publisher: ePayPolicy
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2014, we launched ePayPolicy with the goal of solving for outdated, inefficient payment
+          methods in insurance.

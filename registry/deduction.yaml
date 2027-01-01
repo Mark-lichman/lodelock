@@ -1,0 +1,37 @@
+id: deduction
+name: Deduction
+country: US
+website: https://deduction.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: A statement on the about page is attributed to the co-founder and CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://deduction.com/about
+        title: About Deduction | AI Tax Preparation Built for You
+        publisher: Deduction
+        speaker: Sai Dhanak, Co-Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: We built Deduction to radically improve the end-customer experience. With Taylor, CPAI,
+          anyone can have a personal accountant, without the wait, the paperwork, or the high
+          expense." - Sai Dhanak, Co-Founder & CEO
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was started to address a shortage of CPAs. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://deduction.com/about
+        title: About Deduction | AI Tax Preparation Built for You
+        publisher: Deduction
+        accessed: 2026-12-31
+        kind: company
+        quote: "We started Deduction to solve a simple problem: there are not enough CPAs."

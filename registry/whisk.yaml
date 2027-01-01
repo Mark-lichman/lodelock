@@ -1,0 +1,20 @@
+id: whisk
+name: Whisk
+country: GB
+website: https://whisk.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: subsidiary of the Samsung Group
+    tags:
+      - parent
+    status: verified
+    summary: The home page says the company is a subsidiary of the Samsung Group. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://whisk.com/
+        title: Whisk — We make everyday care easy, everywhere, and extraordinary
+        publisher: Whisk
+        accessed: 2026-12-31
+        kind: company
+        quote: Whisk is a subsidiary of the Samsung Group .

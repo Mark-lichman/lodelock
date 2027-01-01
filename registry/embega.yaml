@@ -1,0 +1,21 @@
+id: embega
+name: Embega
+country: XX
+website: https://embega.es
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: cooperative in the Mondragon group
+    tags:
+      - cooperative
+    status: extracted
+    summary: The home page says Embega is a cooperative founded in 1971 that is part of the Mondragon
+      group. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://embega.es/
+        title: Embega - Embega
+        publisher: Embega
+        accessed: 2026-12-31
+        kind: company
+        quote: Embega es una cooperativa fundada en 1971 que forma parte del Grupo Mondragón.

@@ -1,0 +1,34 @@
+id: pa-consulting-group
+name: PA Consulting Group
+country: GB
+website: https://www.paconsulting.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by a parent company
+    tags:
+      - parent
+    status: verified
+    summary: The home page says another company has completed its acquisition of the remaining stake in
+      PA. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.paconsulting.com/
+        title: Strategic management consulting | PA Consulting
+        publisher: PA Consulting Group
+        accessed: 2026-12-31
+        kind: company
+        quote: Jacobs has completed its acquisition of the remaining stake in PA.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its purpose as building a positive human future through ingenuity.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.paconsulting.com/
+        title: Strategic management consulting | PA Consulting
+        publisher: PA Consulting Group
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe in the power of ingenuity to build a positive human future.

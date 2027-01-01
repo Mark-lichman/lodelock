@@ -1,0 +1,23 @@
+id: spring-fertility
+name: Spring Fertility
+country: US
+website: https://springfertility.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The team page says the company was founded to empower patients to reach their goals, with a
+      view that everyone who wants a family deserves one. Checked against the company's page, read
+      in full on 2027-01-01.
+    sources:
+      - url: https://springfertility.com/team/
+        title: Spring Fertility Team
+        publisher: Spring Fertility
+        accessed: 2027-01-01
+        kind: company
+        quote: Spring Fertility was founded with the mission to empower our patients to achieve their goals
+          and the vision that everyone deserves to have a family if they want one, regardless of
+          gender, race, ethnicity, or religion.

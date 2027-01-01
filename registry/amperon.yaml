@@ -1,0 +1,70 @@
+id: amperon
+name: Amperon
+country: US
+website: https://www.amperon.co
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company's news list reports an investment from Samsung Ventures and a Series A led by
+      HSBC Asset Management. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.amperon.co/newsroom/new-board-members
+        title: Amperon names Tim Healy and Catherine Flax to join board of directors
+        publisher: Amperon
+        accessed: 2026-12-31
+        kind: company
+        quote: Amperon Secures Investment from Samsung Ventures to Advance Energy Forecasting Technology
+      - url: https://www.amperon.co/newsroom/new-board-members
+        title: Amperon names Tim Healy and Catherine Flax to join board of directors
+        publisher: Amperon
+        accessed: 2026-12-31
+        kind: company
+        quote: Amperon raises $7 million Series A led by HSBC Asset Management
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder has served as CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.amperon.co/about-us
+        title: Amperon | The AI Company for the Energy Transition
+        publisher: Amperon
+        accessed: 2026-12-31
+        kind: company
+        quote: He co-founded Amperon in 2018, and as CEO led the company to a $20M Series B fundraising
+          round in 2023.
+  market_pressure:
+    value: "medium: venture-backed"
+    tags:
+      - medium
+    status: verified
+    summary: The company's news list reports investment from Samsung Ventures. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.amperon.co/newsroom/new-board-members
+        title: Amperon names Tim Healy and Catherine Flax to join board of directors
+        publisher: Amperon
+        accessed: 2026-12-31
+        kind: company
+        quote: Amperon Secures Investment from Samsung Ventures to Advance Energy Forecasting Technology
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: A 2022 company release states a mission to bring AI to global grids for reliability, risk
+      management and sustainability. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.amperon.co/newsroom/new-board-members
+        title: Amperon names Tim Healy and Catherine Flax to join board of directors
+        publisher: Amperon
+        accessed: 2026-12-31
+        kind: company
+        quote: Its mission is to bring AI to global grids in the service of grid reliability, risk
+          management, and sustainability.

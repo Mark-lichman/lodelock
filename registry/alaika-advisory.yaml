@@ -1,0 +1,23 @@
+id: alaika-advisory
+name: ALAIKA Advisory
+country: DE
+website: https://alaika-advisory.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: Under its mission heading the company says it believes in using technology and automation
+      to improve processes for financial services. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://www.alaika-advisory.com/careers
+        title: Careers | Build the Future of Financial Services | Join ALAIKA Advisory
+        publisher: ALAIKA Advisory
+        accessed: 2027-01-01
+        kind: company
+        quote: We believe in using technology and building automation to improve processes for Financial
+          Services. We create and define market standards for our clients, setting them on a new
+          trajectory.

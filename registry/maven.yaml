@@ -1,0 +1,22 @@
+id: maven
+name: Maven
+country: US
+website: https://maven.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company aims to democratize education by letting experts offer
+      cohort-based courses to their audience. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://maven.com/about
+        title: "About Maven: Helping experts make an impact teaching what they love."
+        publisher: Maven
+        accessed: 2026-12-31
+        kind: company
+        quote: Maven democratizes education by empowering the world’s experts to offer cohort-based courses
+          directly to their audience.

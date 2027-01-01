@@ -1,0 +1,36 @@
+id: ahead
+name: AHEAD
+country: US
+website: https://ahead.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The home page identifies the founder as CEO. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://www.ahead.com/
+        title: AHEAD | Digital Platforms Engineered for Modern Enterprises
+        publisher: AHEAD
+        accessed: 2027-01-01
+        kind: company
+        quote: AHEAD founder and CEO Dan Adamany explores what it takes to realize AI’s full potential, and
+          how enterprises can turn emerging technology into lasting business value.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to speed its clients' progress with lasting business impact.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.ahead.com/
+        title: AHEAD | Digital Platforms Engineered for Modern Enterprises
+        publisher: AHEAD
+        accessed: 2027-01-01
+        kind: company
+        quote: AHEAD’s mission is to accelerate their progress and do so in a way that creates significant
+          andsustainable business impact.

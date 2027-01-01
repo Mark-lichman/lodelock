@@ -1,0 +1,31 @@
+id: danaher
+name: Danaher
+country: XX
+website: https://www.danaher.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The home page states a commitment to improving human health through science and technology.
+      The about page states a commitment to hiring and developing from within. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.danaher.com/
+        title: Danaher Corporation
+        publisher: Danaher
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re Danaher - a leading global life sciences and diagnostics innovator, committed to
+          accelerating the power of science and technology to improve human health.
+      - url: https://www.danaher.com/about-danaher
+        title: About Danaher | Our Culture & Core Values
+        publisher: Danaher
+        accessed: 2026-12-31
+        kind: company
+        quote: Work at the forefront of science and technology every day, where your expertise drives
+          breakthrough thinking—and where we are committed to hiring and developing from within.

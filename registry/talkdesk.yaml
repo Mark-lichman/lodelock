@@ -1,0 +1,48 @@
+id: talkdesk
+name: Talkdesk
+country: US
+website: https://talkdesk.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page names the founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.talkdesk.com/about/
+        title: About Us | Talkdesk
+        publisher: Talkdesk
+        accessed: 2026-12-31
+        kind: company
+        quote: Talkdesk started in 2011 when our founder and CEO, Tiago Paiva, saw an opportunity to
+          reimagine the contact center for the cloud.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - customer_support
+        - call_center
+    status: verified
+    summary: The company says it combines autonomous AI for everyday work with human expertise for other
+      moments on one customer service platform. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.talkdesk.com/cloud-contact-center/
+        title: Cloud Contact Center Platform | Call Center Software | Talkdesk
+        publisher: Talkdesk
+        accessed: 2026-12-31
+        kind: company
+        quote: Deploy specialized, autonomous AI agents to handle defined workflows across self-service,
+          collections, scheduling, and industry use cases independently.
+      - url: https://www.talkdesk.com/about/
+        title: About Us | Talkdesk
+        publisher: Talkdesk
+        accessed: 2026-12-31
+        kind: company
+        quote: Talkdesk brings both together on one platform—autonomous AI for the everyday, human expertise
+          for the moments that matter, and the flexibility to deliver the right experience for every
+          customer.

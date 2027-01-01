@@ -1,0 +1,36 @@
+id: knock
+name: Knock
+country: US
+website: https://knock.app
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The company says AI agents can build and run customer messaging, with a person reviewing
+      every change before it reaches customers. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://knock.app/
+        title: Knock | Agentic customer engagement infrastructure
+        publisher: Knock
+        accessed: 2026-12-31
+        kind: company
+        quote: It is customer messaging that AI agents can build, run, and improve, with a person reviewing
+          every change before it reaches customers.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its purpose is to help great products grow faster. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://knock.app/about
+        title: Agentic customer engagement | Knock
+        publisher: Knock
+        accessed: 2026-12-31
+        kind: company
+        quote: Our purpose is to help great products grow faster.

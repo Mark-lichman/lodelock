@@ -1,0 +1,22 @@
+id: yipitdata
+name: YipitData
+country: US
+website: https://yipitdata.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to give brands and investors timely market intelligence.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.yipitdata.com/about
+        title: About YipitData | Market Intelligence & Consumer Insights
+        publisher: YipitData
+        accessed: 2027-01-01
+        kind: company
+        quote: YipitData is a fast-growing data and analytics company on a mission to give brands and
+          investors the market intelligence they need to see what’s happening right now and take
+          action.

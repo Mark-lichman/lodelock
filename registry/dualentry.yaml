@@ -1,0 +1,91 @@
+id: dualentry
+name: DualEntry
+country: US
+website: https://www.dualentry.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The funding announcement says the company raised a Series A from named venture firms.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dualentry.com/funding-announcement
+        title: DualEntry Raises $90M Series A to Redefine ERP as AI-Native | DualEntry
+        publisher: DualEntry
+        accessed: 2026-12-31
+        kind: company
+        quote: DualEntry raises a $90 million Series A from Lightspeed Venture Partners, Khosla Ventures,
+          and GV (Google Ventures)
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The funding announcement identifies a co-founder as CEO. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dualentry.com/funding-announcement
+        title: DualEntry Raises $90M Series A to Redefine ERP as AI-Native | DualEntry
+        publisher: DualEntry
+        accessed: 2026-12-31
+        kind: company
+        quote: said Santiago Nestares, co-founder and CEO of DualEntry.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The careers page says the company is backed by named venture firms. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dualentry.com/careers
+        title: "Careers: Open Roles in Engineering, GTM & Finance | DualEntry"
+        publisher: DualEntry
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Lightspeed, Khosla and GV
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+        - sells_headcount_cuts
+      helps:
+        - bookkeeping
+    status: verified
+    summary: The site says AI agents carry out accounting work and hand it to the team for approval, and
+      that the automations let a business grow without adding headcount. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dualentry.com/
+        title: AI-Native ERP | DualEntry
+        publisher: DualEntry
+        accessed: 2026-12-31
+        kind: company
+        quote: "An agentic ERP goes a step further: AI agents carry out multi-step work on their own, like
+          drafting accruals or preparing reconciliations, and hand it to your team for approval.
+          DualEntry does both."
+      - url: https://www.dualentry.com/about-us
+        title: About Us | DualEntry
+        publisher: DualEntry
+        accessed: 2026-12-31
+        kind: company
+        quote: Our AI automations help your enterprise to grow by working efficiently, without adding to
+          your headcount.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to change the manual work that businesses spend thousands
+      of hours on. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dualentry.com/careers
+        title: "Careers: Open Roles in Engineering, GTM & Finance | DualEntry"
+        publisher: DualEntry
+        accessed: 2026-12-31
+        kind: company
+        quote: Mid-to-large businesses spend thousands of hours manually fixing mismatches, verifying
+          compliance, and copying invoices. We want to change that. That's the mission.

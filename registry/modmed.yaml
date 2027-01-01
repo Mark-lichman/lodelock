@@ -1,0 +1,59 @@
+id: modmed
+name: Modmed
+country: US
+website: https://www.modmed.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - clinical_documentation
+        - other
+    status: verified
+    summary: The home page says the company's AI helps practice teams with documentation and billing
+      while staff review, approve and stay in control. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.modmed.com/
+        title: Specialty EHR, PM & RCM Software, Powered by AI | ModMed
+        publisher: Modmed
+        accessed: 2026-12-31
+        kind: company
+        quote: By embedding AI into ModMed's EHR, Practice Management, Revenue Cycle and Patient Engagement
+          suites, the practice helps your team work smarter and faster while keeping providers and
+          staff firmly in control.
+      - url: https://www.modmed.com/
+        title: Specialty EHR, PM & RCM Software, Powered by AI | ModMed
+        publisher: Modmed
+        accessed: 2026-12-31
+        kind: company
+        quote: ModMed Scribe works quietly in the background, capturing questions, answers, and diagnoses,
+          and then transforming them into suggested notes, prescriptions, and care plans for your
+          review.
+      - url: https://www.modmed.com/
+        title: Specialty EHR, PM & RCM Software, Powered by AI | ModMed
+        publisher: Modmed
+        accessed: 2026-12-31
+        kind: company
+        quote: For practices managing their revenue cycle in house, the ModMed RCM AI platform works
+          alongside your billing team to help slash the RCM tax, accelerating claims, preventing
+          denials, and lowering the cost to collect.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The leadership page states the company's mission of transforming how healthcare information
+      is created and used. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.modmed.com/who-we-are/leadership/
+        title: Meet the Modernizing Medicine Leadership Team
+        publisher: Modmed
+        accessed: 2026-12-31
+        kind: company
+        quote: His personal passion aligns with the company’s mission of transforming how healthcare
+          information is created, consumed and utilized to increase practice efficiency and patient
+          outcomes.

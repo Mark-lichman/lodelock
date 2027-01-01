@@ -1,0 +1,36 @@
+id: evio
+name: Evio
+country: US
+website: https://evio.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: owned by six health plans
+    tags:
+      - parent
+    status: verified
+    summary: The about page says the company is wholly owned by six independent health plans. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.evio.com/about
+        title: About
+        publisher: Evio
+        accessed: 2027-01-01
+        kind: company
+        quote: Evio is wholly owned by the six independent health plans, and offers solutions to each to
+          complement other innovative medication services they offer.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to use evidence to lead a shift to value-based medication
+      arrangements. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.evio.com/about
+        title: About
+        publisher: Evio
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to use evidence to innovate and lead in the volume-to-value shift for
+          medications.

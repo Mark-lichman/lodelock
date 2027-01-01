@@ -1,0 +1,21 @@
+id: knight-s-companies-inc
+name: Knight’s Companies Inc.
+country: US
+website: https://knightscompanies.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: family-owned
+    tags:
+      - family
+    status: verified
+    summary: The company states that it has been family owned and operated since it began. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.knightscompanies.com/our-team/
+        title: "Meet Our Team at Knight&#039;s Companies: A Legacy of Growth"
+        publisher: Knight’s Companies Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Knight’s has been family owned and operated since its beginning and welcomes all of its
+          customers into the Knight’s family with every new project.

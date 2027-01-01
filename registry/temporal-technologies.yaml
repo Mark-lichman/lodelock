@@ -1,0 +1,34 @@
+id: temporal-technologies
+name: Temporal Technologies
+country: US
+website: https://temporal.io
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://temporal.io/about
+        title: About Temporal | Cloud-Oriented Durable Workflow Solutions | Temporal
+        publisher: Temporal Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Samar is the CEO and co-founder of Temporal.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to transform how applications are built. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://temporal.io/careers
+        title: Careers | Temporal
+        publisher: Temporal Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Join us on our mission to transform how applications are built.

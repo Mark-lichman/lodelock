@@ -1,0 +1,39 @@
+id: alternative-payments
+name: Alternative Payments
+country: US
+website: https://alternativepayments.io
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - bookkeeping
+    status: verified
+    summary: The company says it automates repetitive financial work so teams can focus on other work.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.alternativepayments.io/
+        title: Alternative Payments | Home
+        publisher: Alternative Payments
+        accessed: 2026-12-31
+        kind: company
+        quote: From invoice reminders to autopay rules to vendor bill scanning, Alternative Payments
+          automates the repetitive work across your entire financial operation so your team can
+          focus on the work that actually pays.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make smarter payments accessible to all. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.alternativepayments.io/about
+        title: Alternative Payments | About our company and team
+        publisher: Alternative Payments
+        accessed: 2026-12-31
+        kind: company
+        quote: At Alternative Payments, our mission is to lower the barrier and make smarter payments
+          accessible to all

@@ -1,0 +1,21 @@
+id: revenuecat
+name: RevenueCat
+country: XX
+website: https://www.revenuecat.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: A founder's letter is signed by a co-founder as the company's CEO. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.revenuecat.com/state-of-subscription-apps
+        title: State of Subscription Apps 2026 | RevenueCat
+        publisher: RevenueCat
+        accessed: 2026-12-31
+        kind: company
+        quote: Jacob Eiting CEO and Co-Founder, RevenueCat

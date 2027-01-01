@@ -1,0 +1,35 @@
+id: darkhorse-visualization
+name: Darkhorse Visualization
+country: CA
+website: https://darkhorsevisualization.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: a co-founder is President
+    tags:
+      - leads
+    status: verified
+    summary: The company page says a co-founder is the company's President. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://darkhorsevisualization.com/company
+        title: Darkhorse Visualization - Company
+        publisher: Darkhorse Visualization
+        accessed: 2026-12-31
+        kind: company
+        quote: Daniel Haight is the President and co-founder of Darkhorse Analytics .
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states it was founded to have impact beyond academia. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://darkhorsevisualization.com/company
+        title: Darkhorse Visualization - Company
+        publisher: Darkhorse Visualization
+        accessed: 2026-12-31
+        kind: company
+        quote: We founded Darkhorse because we wanted impact beyond the academy—and because we craved
+          variety.

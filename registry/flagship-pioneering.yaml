@@ -1,0 +1,22 @@
+id: flagship-pioneering
+name: Flagship Pioneering, Inc.
+country: US
+website: https://www.flagshippioneering.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page states the company's mission to use technology to deliver a better future
+      for all. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.flagshippioneering.com/about
+        title: About | Flagship Pioneering
+        publisher: Flagship Pioneering, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Together, we are on a mission to harness the 21st century's most powerful technological
+          forces for good to deliver a better future for all.

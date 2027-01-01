@@ -1,0 +1,21 @@
+id: vivodyne
+name: Vivodyne
+country: US
+website: https://vivodyne.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its shared mission with biopharma partners is to bring breakthrough
+      medicines to patients. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.vivodyne.com/
+        title: Vivodyne | Make biology computable
+        publisher: Vivodyne
+        accessed: 2027-01-01
+        kind: company
+        quote: We work collaboratively with leading biopharmas to advance our shared mission to bring
+          breakthrough medicines to patients in need.

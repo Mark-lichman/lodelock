@@ -1,0 +1,36 @@
+id: chs-inc
+name: CHS Inc.
+country: US
+website: https://www.chsinc.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: cooperative owned by farmers and local co-ops
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says CHS is a cooperative governed by the farmers and local cooperatives
+      that own it. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.chsinc.com/about-us/
+        title: About us - CHS Inc
+        publisher: CHS Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: CHS is a cooperative, which means it’s governed by the farmers and local cooperatives that
+          own it.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The page says the company is owned by the farmers and local cooperatives it serves. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.chsinc.com/about-us/
+        title: About us - CHS Inc
+        publisher: CHS Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: CHS is a cooperative, which means it’s governed by the farmers and local cooperatives that
+          own it.

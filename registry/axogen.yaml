@@ -1,0 +1,21 @@
+id: axogen
+name: Axogen
+country: US
+website: https://axogeninc.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to restore health by making peripheral nerve repair an
+      expected standard of care. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.axogeninc.com/about-axogen/careers/
+        title: Careers - Join Our Mission to Move Nerve Care Forward | Axogen
+        publisher: Axogen
+        accessed: 2026-12-31
+        kind: company
+        quote: Axogen’s corporate mission is to restore health and improve quality of life by making
+          restoration of peripheral nerve function an expected standard of care.

@@ -1,0 +1,38 @@
+id: valera-health
+name: Valera Health
+country: US
+website: https://www.valerahealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The careers page says clinicians founded the company, states a mission to make quality
+      mental healthcare accessible to everyone, and lists the pay and benefits it gives providers.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.valerahealth.com/careers/
+        title: Careers - Valera Health
+        publisher: Valera Health
+        accessed: 2026-12-31
+        kind: company
+        quote: At Valera Health, we believe exceptional mental healthcare starts with supporting exceptional
+          providers. Founded by clinicians who know how hard it is to find quality care for
+          everyone, we’ve built something different.
+      - url: https://www.valerahealth.com/careers/
+        title: Careers - Valera Health
+        publisher: Valera Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Join our mission to make quality mental healthcare accessible to everyone.
+      - url: https://www.valerahealth.com/careers/
+        title: Careers - Valera Health
+        publisher: Valera Health
+        accessed: 2026-12-31
+        kind: company
+        quote: You’ll receive competitive per-visit rates, paid onboarding time, generous PTO, continuing
+          education support, and comprehensive healthcare coverage.

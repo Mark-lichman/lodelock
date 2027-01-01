@@ -1,0 +1,43 @@
+id: inco-ai
+name: Inco AI
+country: US
+website: https://inco.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as CEO and says the founders started the company. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://inco.ai/about/
+        title: About — Inco AI
+        publisher: Inco AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Lucas Liebenwein Co-Founder and CEO
+      - url: https://inco.ai/about/
+        title: About — Inco AI
+        publisher: Inco AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Together, they founded Inco AI to connect advances in research with the engineering needed to
+          bring fast agentic inference at scale to the market.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded to connect research advances with the
+      engineering needed to bring fast agentic inference to market. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://inco.ai/about/
+        title: About — Inco AI
+        publisher: Inco AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Together, they founded Inco AI to connect advances in research with the engineering needed to
+          bring fast agentic inference at scale to the market.

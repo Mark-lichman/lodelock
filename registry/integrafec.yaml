@@ -1,0 +1,22 @@
+id: integrafec
+name: IntegraFEC
+country: US
+website: https://www.integrafec.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company's mission is to restore integrity to the financial system
+      by finding fraud and aiding the defrauded. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.integrafec.com/about
+        title: About | Integra FEC
+        publisher: IntegraFEC
+        accessed: 2026-12-31
+        kind: company
+        quote: Integra’s mission is to restore integrity to the financial system by finding fraud and aiding
+          the defrauded.

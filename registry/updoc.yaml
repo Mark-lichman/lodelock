@@ -1,0 +1,88 @@
+id: updoc
+name: Updoc
+country: XX
+website: https://updoc.ai
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says a venture capital firm led the company's founding investment round.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://updoc.ai/about
+        title: About Us | UpDoc
+        publisher: Updoc
+        accessed: 2026-12-31
+        kind: company
+        quote: Gary Swart is an Operating Partner at Polaris Partners, the venture capital firm that led
+          UpDoc's founding investment round, where he invests in technology and healthcare companies
+          from the firm's San Francisco office.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page says a venture capital firm led the company's founding investment round.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://updoc.ai/about
+        title: About Us | UpDoc
+        publisher: Updoc
+        accessed: 2026-12-31
+        kind: company
+        quote: Gary Swart is an Operating Partner at Polaris Partners, the venture capital firm that led
+          UpDoc's founding investment round, where he invests in technology and healthcare companies
+          from the firm's San Francisco office.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page states the company's mission of physicians and clinical AI agents working
+      side by side, and says physicians founded it over a gap between medical knowledge and care
+      delivery. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://updoc.ai/about
+        title: About Us | UpDoc
+        publisher: Updoc
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to usher in a new era of healthcare where physicians and Clinical AI agents
+          work side by side.
+      - url: https://updoc.ai/about
+        title: About Us | UpDoc
+        publisher: Updoc
+        accessed: 2026-12-31
+        kind: company
+        quote: UpDoc was founded by physicians who experienced first hand the growing disconnect between
+          what medicine knows how to do and what the healthcare system is actually able to deliver.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company says its AI is meant to amplify doctors rather than replace them, and that the
+      physician prescribes while the AI implements within the treatment plan. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://updoc.ai/about
+        title: About Us | UpDoc
+        publisher: Updoc
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe AI's role in healthcare is not to replace doctors, but to amplify their impact.
+      - url: https://updoc.ai/
+        title: UpDoc | A New Era of Clinical AI
+        publisher: Updoc
+        accessed: 2026-12-31
+        kind: company
+        quote: Every clinical action falls within the patient's treatment plan. The physician prescribes.
+          The AI implements.

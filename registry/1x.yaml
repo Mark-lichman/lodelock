@@ -1,0 +1,38 @@
+id: 1x
+name: 1X
+country: US
+website: https://www.1x.tech
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the CEO founded the company. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.1x.tech/about
+        title: About
+        publisher: 1X
+        accessed: 2026-12-31
+        kind: company
+        quote: "Originally founded as Halodi Robotics, CEO Bernt Øyvind Børnich founded the company to
+          realize a new solution: general purpose robots that can coexist with humans and elevate
+          humanity."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to build an abundant society through general-purpose robots.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.1x.tech/about
+        title: About
+        publisher: 1X
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re an AI and robotics company based in San Carlos, CA, on a mission to build a truly
+          abundant society through general-purpose robots capable of performing any kind of work
+          autonomously.

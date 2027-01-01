@@ -1,0 +1,36 @@
+id: catena
+name: Catena
+country: US
+website: https://catena.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the CEO is one of the founders. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://catena.com/about
+        title: About | Catena
+        publisher: Catena
+        accessed: 2026-12-31
+        kind: company
+        quote: Sean Neville (CEO) and Matt Venables (CTO) founded Catena.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: A company blog post states an ambition for a financial system where businesses can give AI
+      agents authority under enforceable rules. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://catena.com/blog/introducing-catena-assure
+        title: Introducing Catena Assure | Catena
+        publisher: Catena
+        accessed: 2026-12-31
+        kind: company
+        quote: Our ambition is a financial system in which businesses can give agents meaningful authority
+          with enforceable rules, verifiable actions and clear financial responsibility.

@@ -1,0 +1,89 @@
+id: equal-exchange-trading
+name: Equal Exchange Trading
+country: GB
+website: https://www.equalexchange.co.uk
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: worker co-operative
+    tags:
+      - cooperative
+      - employees
+    status: extracted
+    summary: The about page says the company is organised as a worker co-op in which each worker-owner
+      has one vote and invests an equal share. It also says the UK and US businesses were brought
+      under one ownership. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.equalexchange.co.uk/pages/about-us
+        title: About Us – Equal Exchange UK
+        publisher: Equal Exchange Trading
+        accessed: 2026-12-31
+        kind: company
+        quote: For that reason we have chosen to organize ourselves as a worker co-op, an alternative
+          business model based on democratic principles. Each worker-owner gets one vote, has access
+          to shared financial information, and invests an equal share in the business.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: extracted
+    summary: The about page says worker-owners each invest an equal share in the business and have one
+      vote. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.equalexchange.co.uk/pages/about-us
+        title: About Us – Equal Exchange UK
+        publisher: Equal Exchange Trading
+        accessed: 2026-12-31
+        kind: company
+        quote: Each worker-owner gets one vote, has access to shared financial information, and invests an
+          equal share in the business.
+  governance_fortress:
+    value: by-law removes sale proceeds from owners
+    tags:
+      - some
+    status: extracted
+    summary: The about page says a by-law clause requires all net proceeds of any sale to be donated to
+      another alternative trade company. Found by Claude on the company's own pages. Not yet read by
+      a maintainer.
+    sources:
+      - url: https://www.equalexchange.co.uk/pages/about-us
+        title: About Us – Equal Exchange UK
+        publisher: Equal Exchange Trading
+        accessed: 2026-12-31
+        kind: company
+        quote: We also have a “Never Sell Out” clause in our by-laws ensuring that in the event of a sale,
+          all net proceeds would be donated to another alternative trade company.
+  capital_allocation:
+    value: excess profit shared among worker-owners
+    tags:
+      - returns
+    status: extracted
+    summary: The about page says excess profit is shared equally among worker-owners each year. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.equalexchange.co.uk/pages/about-us
+        title: About Us – Equal Exchange UK
+        publisher: Equal Exchange Trading
+        accessed: 2026-12-31
+        kind: company
+        quote: In contrast to the national trend of growing income inequality, we have a 5:1 top-to-bottom
+          pay ratio, plus excess profit distribution shared equally among worker-owners at the end
+          of each year.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page states a mission of fair trade partnerships and a more equitable and
+      sustainable world. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.equalexchange.co.uk/pages/about-us
+        title: About Us – Equal Exchange UK
+        publisher: Equal Exchange Trading
+        accessed: 2026-12-31
+        kind: company
+        quote: Equal Exchange’s mission is to build long-term trade partnerships that are economically just
+          and environmentally sound, to foster mutually beneficial relationships between farmers and
+          consumers and to demonstrate, through our success, the contribution of worker
+          co-operatives and Fair Trade to a more equitable, democratic and sustainable world.

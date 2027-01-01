@@ -1,0 +1,22 @@
+id: opusclip
+name: OpusClip
+country: US
+website: https://www.opus.pro
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to build an AI agent that makes personalized video
+      production available to anyone. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.opus.pro/about
+        title: About Us - OpusClip
+        publisher: OpusClip
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to build an AI video creation and editing agent that enables authentic and
+          personalized video production for anyone.

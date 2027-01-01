@@ -1,0 +1,36 @@
+id: tatari
+name: Tatari
+country: US
+website: https://tatari.tv
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: subsidiary of Infra TV, Inc.
+    tags:
+      - parent
+    status: verified
+    summary: The site says Tatari TV is a subsidiary of Infra TV, Inc. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tatari.tv/
+        title: "Tatari: Data Driven TV Advertising | Tatari"
+        publisher: Tatari
+        accessed: 2026-12-31
+        kind: company
+        quote: Tatari TV is a subsidiary of Infra TV, Inc.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was created because TV advertising relied on outdated methods. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tatari.tv/about-tv-ad-technology-company
+        title: About Tatari | Data Driven TV Advertising | Tatari
+        publisher: Tatari
+        accessed: 2026-12-31
+        kind: company
+        quote: For decades, TV advertising has been bought, sold, and measured using outdated methods.
+          Tatari was born out of this need, from first-hand experience as a modern advertiser trying
+          to navigate this antiquated industry.

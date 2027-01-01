@@ -1,0 +1,50 @@
+id: theori
+name: Theori
+country: US
+website: https://theori.io
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page reports a seed round led by an investment fund. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://theori.io/about
+        title: Theori
+        publisher: Theori
+        accessed: 2026-12-31
+        kind: company
+        quote: $15.5 million seed round funding led by K2G Fund
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page reports an investor-led funding round. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://theori.io/about
+        title: Theori
+        publisher: Theori
+        accessed: 2026-12-31
+        kind: company
+        quote: $15.5 million seed round funding led by K2G Fund
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a goal to lead the industry, train security leaders and raise
+      security standards. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://theori.io/about
+        title: Theori
+        publisher: Theori
+        accessed: 2026-12-31
+        kind: company
+        quote: Our goal is to lead the industry at the top of our game, train the next generation of
+          security leaders, and raise the standards of security through unwavering ethical
+          transparency.

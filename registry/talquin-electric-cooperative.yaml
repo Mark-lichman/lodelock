@@ -1,0 +1,66 @@
+id: talquin-electric-cooperative
+name: Talquin Electric Cooperative
+country: US
+website: https://www.talquinelectric.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The FAQ page says a cooperative belongs to the people who use its services and that each
+      member-owner shares equal control. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.talquinelectric.com/member-services/faqs/
+        title: FAQs – Talquin Electric Cooperative
+        publisher: Talquin Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: A cooperative is a business that belongs to the people who use the goods and services it
+          provides.
+      - url: https://www.talquinelectric.com/member-services/faqs/
+        title: FAQs – Talquin Electric Cooperative
+        publisher: Talquin Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Each Member-Owner shares equal control of the cooperative and Trustees are elected among
+          themselves to represent the co-op as a whole.
+  legal_purpose:
+    value: not-for-profit cooperative
+    tags:
+      - nonprofit
+    status: verified
+    summary: The FAQ page says a member-owned cooperative is a not-for-profit organization that returns
+      capital to members. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.talquinelectric.com/member-services/faqs/
+        title: FAQs – Talquin Electric Cooperative
+        publisher: Talquin Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: A Member-owned cooperative is a not-for-profit organization that returns its annual operating
+          capital, less operating expenses, back to the Members ( capital credits ).
+  market_pressure:
+    value: "low: owned by its members"
+    tags:
+      - low
+    status: verified
+    summary: The FAQ page says the cooperative belongs to its users and that each member-owner shares
+      equal control. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.talquinelectric.com/member-services/faqs/
+        title: FAQs – Talquin Electric Cooperative
+        publisher: Talquin Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: A cooperative is a business that belongs to the people who use the goods and services it
+          provides.
+      - url: https://www.talquinelectric.com/member-services/faqs/
+        title: FAQs – Talquin Electric Cooperative
+        publisher: Talquin Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Each Member-Owner shares equal control of the cooperative and Trustees are elected among
+          themselves to represent the co-op as a whole.

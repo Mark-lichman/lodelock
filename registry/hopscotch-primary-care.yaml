@@ -1,0 +1,39 @@
+id: hopscotch-primary-care
+name: Hopscotch Primary Care
+country: US
+website: https://www.hellohopscotch.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The about page says why the company was started, and the careers page states a mission of
+      transforming lives in rural communities through value-based care. The careers page also
+      commits to competitive pay and full benefits for staff. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.hellohopscotch.com/about
+        title: About Us | Hopscotch Primary Care
+        publisher: Hopscotch Primary Care
+        accessed: 2026-12-31
+        kind: company
+        quote: We started Hopscotch because we believe seniors deserve care that catches problems early,
+          comes with real support, and never feels far from home.
+      - url: https://www.hellohopscotch.com/careers
+        title: Careers | Hopscotch Primary Care
+        publisher: Hopscotch Primary Care
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission: transforming lives in rural communities through accessible and proactive
+          value-based care."
+      - url: https://www.hellohopscotch.com/careers
+        title: Careers | Hopscotch Primary Care
+        publisher: Hopscotch Primary Care
+        accessed: 2026-12-31
+        kind: company
+        quote: We offer equitable and competitive compensation alongside a comprehensive benefits package
+          for full-time employees.

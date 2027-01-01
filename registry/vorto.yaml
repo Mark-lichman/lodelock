@@ -1,0 +1,22 @@
+id: vorto
+name: Vorto
+country: US
+website: https://vorto.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states a mission to help businesses become more sustainable by transforming the
+      supply chain. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://vorto.ai/about-us/
+        title: About us - Vorto
+        publisher: Vorto
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to enable businesses to be more economically and environmentally sustainable
+          by digitally transforming the supply chain.

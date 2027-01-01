@@ -1,0 +1,49 @@
+id: ampersand
+name: Ampersand
+country: US
+website: https://www.ampersand.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says a venture firm led the company's Series A. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ampersand.ai/careers
+        title: Careers at Ampersand
+        publisher: Ampersand
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by $15M Series A led by Bessemer Venture Partners, with Matrix Partners
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The careers page names venture investors that back the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ampersand.ai/careers
+        title: Careers at Ampersand
+        publisher: Ampersand
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by $15M Series A led by Bessemer Venture Partners, with Matrix Partners
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to unlock enterprise AI through integration software.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ampersand.ai/about
+        title: About Ampersand | Building Connected B2B Software Experiences
+        publisher: Ampersand
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to unlock the power of enterprise AI by building the best integration
+          software that can handle even the messiest systems of record.

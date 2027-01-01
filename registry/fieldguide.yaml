@@ -1,0 +1,62 @@
+id: fieldguide
+name: Fieldguide
+country: US
+website: https://www.fieldguide.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company raised venture funding from named investors. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fieldguide.com/careers
+        title: "Careers: Work with the Best, Build What's Next – Fieldguide"
+        publisher: Fieldguide
+        accessed: 2026-12-31
+        kind: company
+        quote: We're based in San Francisco and have raised over $125M in venture funding from top Silicon
+          Valley investors — including Goldman Sachs, Bessemer Venture Partners, 8VC, Floodgate, Y
+          Combinator, Justin Kan, Elad Gil, and more.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it has raised venture funding. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.fieldguide.com/careers
+        title: "Careers: Work with the Best, Build What's Next – Fieldguide"
+        publisher: Fieldguide
+        accessed: 2026-12-31
+        kind: company
+        quote: We're based in San Francisco and have raised over $125M in venture funding from top Silicon
+          Valley investors — including Goldman Sachs, Bessemer Venture Partners, 8VC, Floodgate, Y
+          Combinator, Justin Kan, Elad Gil, and more.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company says its AI agents do repetitive audit work and augment practitioners, who stay
+      in control. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fieldguide.com/about
+        title: Increasing Trust in Commerce & Capital Markets – Fieldguide
+        publisher: Fieldguide
+        accessed: 2026-12-31
+        kind: company
+        quote: We build AI agents that execute the repetitive engagement work, end to end, while keeping
+          practitioners in control.
+      - url: https://www.fieldguide.com/careers
+        title: "Careers: Work with the Best, Build What's Next – Fieldguide"
+        publisher: Fieldguide
+        accessed: 2026-12-31
+        kind: company
+        quote: We enhance trust by augmenting the work of assurance and audit practitioners with AI agents.

@@ -1,0 +1,21 @@
+id: spycloud
+name: SpyCloud
+country: US
+website: https://spycloud.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states a mission of making the internet safer against cybercrime. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://spycloud.com/company/
+        title: About SpyCloud - Identity Threat Protection
+        publisher: SpyCloud
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make the internet safer with automated solutions that help businesses
+          prevent, remediate, and investigate cybercrime.

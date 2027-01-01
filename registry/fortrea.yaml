@@ -1,0 +1,23 @@
+id: fortrea
+name: Fortrea
+country: XX
+website: https://www.fortrea.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states that the company aims to raise contract research standards to help
+      bring treatments to patients faster. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.fortrea.com/about-us
+        title: About Fortrea | Advancing Clinical Development
+        publisher: Fortrea
+        accessed: 2026-12-31
+        kind: company
+        quote: Raising CRO standards for innovation and delivery to help bring life-changing treatments to
+          patients faster.

@@ -1,0 +1,21 @@
+id: bespoke-labs
+name: Bespoke Labs
+country: US
+website: https://www.bespokelabs.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a mission to accelerate post-training. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://bespokelabs.ai/
+        title: "Bespoke Labs: Ship Reliable AI Agents with SOTA Data Curation"
+        publisher: Bespoke Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: Horizon, our agent-native platform, is the backbone that powers our mission to accelerate
+          post-training.

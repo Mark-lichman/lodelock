@@ -1,0 +1,35 @@
+id: correlation-one
+name: Correlation One
+country: US
+website: https://correlation-one.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founders are co-CEOs
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists the co-founders as Co-CEOs of the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.correlation-one.com/about-correlation-one
+        title: About Us | Correlation one
+        publisher: Correlation One
+        accessed: 2026-12-31
+        kind: company
+        quote: Sham Mustafa and Rasheed Sabar Co-Founders and Co-CEOs, Correlation One
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states a mission to reskill the world for the AI economy. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.correlation-one.com/about-correlation-one
+        title: About Us | Correlation one
+        publisher: Correlation One
+        accessed: 2026-12-31
+        kind: company
+        quote: We're driven by our mission to reskill the world for the AI economy.

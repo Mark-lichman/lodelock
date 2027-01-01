@@ -1,0 +1,21 @@
+id: akuity
+name: Akuity
+country: US
+website: https://akuity.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to modernize cloud-native application delivery and the
+      developer experience. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://akuity.io/company
+        title: About Akuity
+        publisher: Akuity
+        accessed: 2026-12-31
+        kind: company
+        quote: Akuity’s mission is to modernize the cloud-native application delivery landscape and provide
+          a delightful end-to-end developer experience that just works.

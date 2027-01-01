@@ -1,0 +1,40 @@
+id: deaa6ad2-d184-436b-b69e-17f761da1d94
+name: Deaa6Ad2 D184 436B B69E 17F761Da1D94
+country: US
+website: https://www.springhealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The about page quotes both co-founders on why they started the company, aiming at
+      data-driven mental health care. The careers page commits to a paid four-week sabbatical after
+      four years. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.springhealth.com/about-us
+        title: About Us | Spring Health
+        publisher: Deaa6Ad2 D184 436B B69E 17F761Da1D94
+        speaker: April Koh, CEO and Co-founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: I started Spring Health because I wanted to build that future — where the hopelessness of
+          guessing is replaced with the hope of data-driven, accurate care.
+      - url: https://www.springhealth.com/about-us
+        title: About Us | Spring Health
+        publisher: Deaa6Ad2 D184 436B B69E 17F761Da1D94
+        speaker: Adam Chekroud, President and Co-founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: I founded Spring Health because mental healthcare shouldn't be this broken—patients deserve
+          much better.
+      - url: https://www.springhealth.com/careers
+        title: Spring Health Careers
+        publisher: Deaa6Ad2 D184 436B B69E 17F761Da1D94
+        accessed: 2026-12-31
+        kind: company
+        quote: When you complete your four-year Springaversary, you’ll get a four week, fully paid,
+          sabbatical leave, called Spring Renewal.

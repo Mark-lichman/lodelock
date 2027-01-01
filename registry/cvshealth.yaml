@@ -1,0 +1,28 @@
+id: cvshealth
+name: Cvshealth
+country: US
+website: https://www.cvshealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The company states that its purpose is to simplify health care and that it gives colleagues
+      training and support to grow. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cvshealth.com/
+        title: Leading Health Solutions Company | CVS Health
+        publisher: Cvshealth
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our purpose is simple and clear: To simplify health care one person, one family and one
+          community at a time."
+      - url: https://www.cvshealth.com/about/our-people.html
+        title: "Our People: Colleagues and Workplace Culture | CVS Health"
+        publisher: Cvshealth
+        accessed: 2026-12-31
+        kind: company
+        quote: As a company, we give colleagues the training and support they need to grow and succeed.

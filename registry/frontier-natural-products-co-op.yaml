@@ -1,0 +1,49 @@
+id: frontier-natural-products-co-op
+name: Frontier Natural Products Co-op
+country: US
+website: https://www.frontiercoop.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the company is a member-owned cooperative. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.frontiercoop.com/about-us
+        title: About Us | Frontier Co-op
+        publisher: Frontier Natural Products Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: Frontier Co-op &reg; is a member-owned cooperative founded in 1976 in Norway, Iowa.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The about page says the company is a member-owned cooperative. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.frontiercoop.com/about-us
+        title: About Us | Frontier Co-op
+        publisher: Frontier Natural Products Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: Frontier Co-op &reg; is a member-owned cooperative founded in 1976 in Norway, Iowa.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of putting people and planet before profits. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.frontiercoop.com/about-us
+        title: About Us | Frontier Co-op
+        publisher: Frontier Natural Products Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: As a responsible herb and spice brand with global reach and a broad culinary and wellness
+          portfolio, we are driven by our mission to put people and planet before profits.

@@ -1,0 +1,34 @@
+id: brain-co
+name: Brain Co.
+country: US
+website: https://www.brain.co
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page says the company raised a Series B led by a venture firm. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://brain.co/
+        title: Brain Co. · Brain Co.
+        publisher: Brain Co.
+        accessed: 2026-12-31
+        kind: company
+        quote: Brain Co. Raises $150 Million Series B Led by Kleiner Perkins
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states it raised a Series B from a venture firm. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://brain.co/
+        title: Brain Co. · Brain Co.
+        publisher: Brain Co.
+        accessed: 2026-12-31
+        kind: company
+        quote: Brain Co. Raises $150 Million Series B Led by Kleiner Perkins

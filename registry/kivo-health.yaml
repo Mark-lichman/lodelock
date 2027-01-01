@@ -1,0 +1,64 @@
+id: kivo-health
+name: Kivo Health
+country: US
+website: https://kivohealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The newsroom announces a $10M Series A led by a venture firm, and an earlier launch backed
+      by an accelerator. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://kivohealth.com/newsroom
+        title: COPD Resources and Company News | Kivo Health
+        publisher: Kivo Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Kivo Health Raises Oversubscribed $10M Series A Led by Allumia Ventures to Scale AI-Powered
+          Care for Seniors With Chronic Disease
+      - url: https://kivohealth.com/newsroom
+        title: COPD Resources and Company News | Kivo Health
+        publisher: Kivo Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Kivo Health Launches, Backed by YCombinator
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company raised a venture-led Series A round. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://kivohealth.com/newsroom
+        title: COPD Resources and Company News | Kivo Health
+        publisher: Kivo Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Kivo Health Raises Oversubscribed $10M Series A Led by Allumia Ventures to Scale AI-Powered
+          Care for Seniors With Chronic Disease
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The about page states a mission to help one billion people with chronic lung disease
+      breathe easier, and says the company exists for the patient. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://kivohealth.com/about
+        title: About Kivo Health | AI-Powered Lung Rehab and Care
+        publisher: Kivo Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Empower one billion people with chronic lung disease to breathe easier and live better
+      - url: https://kivohealth.com/about
+        title: About Kivo Health | AI-Powered Lung Rehab and Care
+        publisher: Kivo Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist for the patient.

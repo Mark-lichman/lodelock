@@ -1,0 +1,80 @@
+id: tulip-interfaces
+name: Tulip Interfaces
+country: US
+website: https://tulip.co
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names the investors in its Series D round. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://tulip.co/about-us/
+        title: About Tulip | The Frontline Operations Platform | Tulip
+        publisher: Tulip Interfaces
+        accessed: 2027-01-01
+        kind: company
+        quote: Today Tulip runs in regulated and discrete operations worldwide, backed by a $120M Series D
+          led by Mitsubishi Electric, alongside Insight Partners, NEA, Pitango Ventures and Vertex
+          Ventures.
+  founder_control:
+    value: a co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is CEO. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://tulip.co/about-us/
+        title: About Tulip | The Frontline Operations Platform | Tulip
+        publisher: Tulip Interfaces
+        accessed: 2027-01-01
+        kind: company
+        quote: Natan Linder, co-founder and CEO, and Rony Kubat, co-founder.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture investors that back it. Checked against the company's page, read
+      in full on 2027-01-01.
+    sources:
+      - url: https://tulip.co/about-us/
+        title: About Tulip | The Frontline Operations Platform | Tulip
+        publisher: Tulip Interfaces
+        accessed: 2027-01-01
+        kind: company
+        quote: Today Tulip runs in regulated and discrete operations worldwide, backed by a $120M Series D
+          led by Mitsubishi Electric, alongside Insight Partners, NEA, Pitango Ventures and Vertex
+          Ventures.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The about page says its AI augments an expert rather than replacing one. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://tulip.co/about-us/
+        title: About Tulip | The Frontline Operations Platform | Tulip
+        publisher: Tulip Interfaces
+        accessed: 2027-01-01
+        kind: company
+        quote: AI that augments an expert rather than replacing one.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to unlock human potential by transforming frontline
+      operations. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://tulip.co/about-us/
+        title: About Tulip | The Frontline Operations Platform | Tulip
+        publisher: Tulip Interfaces
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to unlock human potential by transforming how frontline operations work.

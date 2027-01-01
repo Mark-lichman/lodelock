@@ -1,0 +1,22 @@
+id: fluxon
+name: Fluxon
+country: US
+website: https://www.fluxon.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The company says staff wellbeing is part of good work, including time off and flexibility
+      about where to work. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fluxon.com/careers
+        title: Careers at Fluxon · Build with Ambitious Teams
+        publisher: Fluxon
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe that taking care of yourself is part of doing great work. That means taking time
+          off when you need it, working where you think most clearly, and making room for a life
+          outside work.

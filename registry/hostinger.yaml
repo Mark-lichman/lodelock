@@ -1,0 +1,23 @@
+id: hostinger
+name: Hostinger
+country: CY
+website: https://www.hostinger.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: The careers page says AI is built into the company's own operations and automates routine
+      work. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hostinger.com/careers
+        title: "Careers at Hostinger: Find your next role"
+        publisher: Hostinger
+        accessed: 2026-12-31
+        kind: company
+        quote: "It’s built into our operations: an internal agent connects our systems, and our handbook is
+          shared memory for people and agents. Teams own products end to end, while AI automates
+          routine work and removes bottlenecks. We’re building an operating model to scale with AI,
+          not just keep up."

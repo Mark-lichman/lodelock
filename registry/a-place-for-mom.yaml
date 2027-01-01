@@ -1,0 +1,37 @@
+id: a-place-for-mom
+name: A Place For Mom
+country: XX
+website: https://www.aplaceformom.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  ownership:
+    value: private equity owned
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company is owned by two private equity firms. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.aplaceformom.com/about/careers
+        title: A Place for Mom Job & Career Opportunities
+        publisher: A Place For Mom
+        accessed: 2026-12-31
+        kind: company
+        quote: Owned by two of the world's leading private equity firms, Silver Lake and General Atlantic, A
+          Place for Mom is the largest senior living referral service in North America.
+  market_pressure:
+    value: private equity backed
+    tags:
+      - medium
+    status: verified
+    summary: The careers page says private equity firms own the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.aplaceformom.com/about/careers
+        title: A Place for Mom Job & Career Opportunities
+        publisher: A Place For Mom
+        accessed: 2026-12-31
+        kind: company
+        quote: Owned by two of the world's leading private equity firms, Silver Lake and General Atlantic, A
+          Place for Mom is the largest senior living referral service in North America.

@@ -1,0 +1,60 @@
+id: k-health
+name: K Health
+country: US
+website: https://khealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The board page lists a co-founder of the company as its CEO. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.khealth.com/board-members-and-collaborators
+        title: Board Members & Collaborators | K Health
+        publisher: K Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Co-Founder & CEO, K Health
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its belief that healthcare should be smarter, more accessible and
+      centered on patients. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.khealth.com/
+        title: K Health | Clinical AI & Intelligent Front Door
+        publisher: K Health
+        accessed: 2026-12-31
+        kind: company
+        quote: At K Health, we believe healthcare should be smarter, more accessible, and centered around
+          patients.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+    status: verified
+    summary: The company says its AI handles routing and routine tasks, passes clinical matters to a
+      clinician, and lets physicians focus on medicine. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.khealth.com/
+        title: K Health | Clinical AI & Intelligent Front Door
+        publisher: K Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Clinicians stay at the center of care. The AI handles routing and routine tasks, and when it
+          recognizes clinical intent, it hands the conversation to a clinician with the full
+          conversation attached.
+      - url: https://www.khealth.com/careers
+        title: Careers at K Health | Jobs in AI Healthcare
+        publisher: K Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We deliver advanced agentic solutions that eliminates administrative overload and burnout so
+          physicians can focus on medicine.

@@ -1,0 +1,22 @@
+id: anomaly
+name: Anomaly
+country: US
+website: https://www.findanomaly.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to decode healthcare payment logic and remove financial
+      uncertainty. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.findanomaly.com/about-us
+        title: Anomaly - About Us
+        publisher: Anomaly
+        accessed: 2026-12-31
+        kind: company
+        quote: "Anomaly is a team of AI engineers, data scientists, healthcare experts, and technology
+          leaders with a shared mission: to decode healthcare payment logic and eliminate financial
+          uncertainty ."

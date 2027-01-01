@@ -1,0 +1,21 @@
+id: lab37
+name: Lab37
+country: US
+website: https://lab37.us
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to use technology to improve the physical world in ways people
+      can feel. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.lab37.us/careers
+        title: Lab37
+        publisher: Lab37
+        accessed: 2027-01-01
+        kind: company
+        quote: "Our mission is simple: use technology to improve the physical world in ways people can
+          feel."

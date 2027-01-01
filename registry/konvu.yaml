@@ -1,0 +1,50 @@
+id: konvu
+name: Konvu
+country: US
+website: https://konvu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says venture capital firms back the company. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://konvu.com/about
+        title: About Konvu | Making vulnerability management autonomous
+        publisher: Konvu
+        accessed: 2026-12-31
+        kind: company
+        quote: "We have raised $5M in Seed funding and are backed by top European and US venture capital
+          firms, along with founders and executives like:"
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company says venture capital firms back it. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://konvu.com/about
+        title: About Konvu | Making vulnerability management autonomous
+        publisher: Konvu
+        accessed: 2026-12-31
+        kind: company
+        quote: "We have raised $5M in Seed funding and are backed by top European and US venture capital
+          firms, along with founders and executives like:"
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The founders say they started with the ambition to make security feel invisible for
+      engineers. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://konvu.com/about
+        title: About Konvu | Making vulnerability management autonomous
+        publisher: Konvu
+        accessed: 2026-12-31
+        kind: company
+        quote: "In 2024, we left our jobs with a clear ambition: make security feel invisible."

@@ -1,0 +1,55 @@
+id: tenable-inc
+name: Tenable, Inc.
+country: US
+website: https://tenable.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: publicly listed
+    tags:
+      - public
+    status: extracted
+    summary: The about page says the company had its initial public offering in 2018. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.tenable.com/about-tenable/about-us
+        title: About Us | Tenable®
+        publisher: Tenable, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2015, Steve led Tenable through its Series B funding round which was, at the time, the
+          largest capital raise for a private cybersecurity company. He then led the company’s
+          initial public offering in 2018, which was one of the largest raises for a U.S.-listed
+          security company.
+  market_pressure:
+    value: listed company
+    tags:
+      - high
+    status: extracted
+    summary: The about page says the company went public in 2018 and describes it as U.S.-listed. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.tenable.com/about-tenable/about-us
+        title: About Us | Tenable®
+        publisher: Tenable, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: He then led the company’s initial public offering in 2018, which was one of the largest
+          raises for a U.S.-listed security company.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it works to remove cyber exposures so businesses can pursue their
+      ambitions without security worry. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.tenable.com/about-tenable/about-us
+        title: About Us | Tenable®
+        publisher: Tenable, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe every business has the right to pursue its ambitions free from security worry.
+          This is why we dedicate ourselves to isolating and eradicating the cyber exposures that
+          hold organizations back.

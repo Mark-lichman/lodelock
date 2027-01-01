@@ -1,0 +1,107 @@
+id: qualified-health
+name: Qualified Health Pbc
+country: US
+website: https://www.qualifiedhealthai.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The site reports new funding and quotes a venture firm saying it is investing heavily in
+      the company. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.qualifiedhealthai.com/careers
+        title: Careers at Qualified Health | Build the Future of Healthcare AI
+        publisher: Qualified Health Pbc
+        accessed: 2026-12-31
+        kind: company
+        quote: At NEA, we are known for making very large investments in a small, select number of companies
+          we believe in deeply, and we are going all-in on Qualified Health as the launch pad for
+          health systems to transform their organizations.
+      - url: https://www.qualifiedhealthai.com/
+        title: Enterprise AI Platform for Health Systems | Qualified Health
+        publisher: Qualified Health Pbc
+        accessed: 2026-12-31
+        kind: company
+        quote: "Qualified Health in the News: Qualified Health Locks in $125M in Fresh Funding to Scale
+          Enterprise AI at Health Systems"
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The site reports venture funding for the company. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.qualifiedhealthai.com/careers
+        title: Careers at Qualified Health | Build the Future of Healthcare AI
+        publisher: Qualified Health Pbc
+        accessed: 2026-12-31
+        kind: company
+        quote: At NEA, we are known for making very large investments in a small, select number of companies
+          we believe in deeply, and we are going all-in on Qualified Health as the launch pad for
+          health systems to transform their organizations.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as the company's CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.qualifiedhealthai.com/about-us
+        title: About Us | Qualified Health AI Leadership &amp; Expertise
+        publisher: Qualified Health Pbc
+        accessed: 2026-12-31
+        kind: company
+        quote: Co-Founder and CEO at Qualified Health | Adjunct Professor at Stanford Medicine
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company was built to close the gap in infrastructure for
+      deploying AI safely in health systems, and that it focuses on giving clinicians back time for
+      patient care. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.qualifiedhealthai.com/careers
+        title: Careers at Qualified Health | Build the Future of Healthcare AI
+        publisher: Qualified Health Pbc
+        accessed: 2026-12-31
+        kind: company
+        quote: AI is moving fast, but health systems haven’t been able to follow. Not because of a lack of
+          ideas, but because the infrastructure to deploy AI safely, consistently, and system-wide
+          hasn’t existed. That gap is what we built Qualified Health to solve.
+      - url: https://www.qualifiedhealthai.com/careers
+        title: Careers at Qualified Health | Build the Future of Healthcare AI
+        publisher: Qualified Health Pbc
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re laser focused on giving clinicians back time for patient care and helping health
+          systems harness the full power of AI without compromising safety or trust.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The company says its AI should align with the workforce it supports and works for
+      clinicians by reducing their workload. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.qualifiedhealthai.com/about-us
+        title: About Us | Qualified Health AI Leadership &amp; Expertise
+        publisher: Qualified Health Pbc
+        accessed: 2026-12-31
+        kind: company
+        quote: AI will only transform healthcare if it is deployed safely, governed rigorously, and aligned
+          with the workforce it aims to support.
+      - url: https://www.qualifiedhealthai.com/careers
+        title: Careers at Qualified Health | Build the Future of Healthcare AI
+        publisher: Qualified Health Pbc
+        accessed: 2026-12-31
+        kind: company
+        quote: "Led by physicians and healthcare executives who’ve lived the cognitive and administrative
+          burden of modern medicine firsthand, we’re building AI that finally works for clinicians:
+          reducing workload, restoring time, and rebuilding confidence in technology."

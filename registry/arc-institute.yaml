@@ -1,0 +1,23 @@
+id: arc-institute
+name: Arc Institute
+country: US
+website: https://arcinstitute.org
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: "The home page states the institute's mission: to accelerate scientific progress,
+      understand the root causes of complex diseases, and narrow the gap between discoveries and
+      impact on patients. Checked against the company's page, read in full on 2026-12-31."
+    sources:
+      - url: https://arcinstitute.org/
+        title: Arc Institute
+        publisher: Arc Institute
+        accessed: 2026-12-31
+        kind: company
+        quote: Arc’s mission is to accelerate scientific progress, understand the root causes of complex
+          diseases, and narrow the gap between discoveries and impact on patients.

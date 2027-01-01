@@ -1,0 +1,29 @@
+id: heartbeathealth
+name: Heartbeathealth
+country: US
+website: https://www.heartbeathealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home and about pages state the company's mission to deliver heart care through early
+      detection, virtual access and proactive management. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.heartbeathealth.com/
+        title: Heartbeat Health is a cardiology practice built for the modern era.
+        publisher: Heartbeathealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We are on a mission to deliver high-quality heart care through early detection, virtual
+          access, and proactive management, improving lives and lowering costs.
+      - url: https://www.heartbeathealth.com/about-us/
+        title: Learn about Heartbeat Health - revolutionizing heart care delivery.
+        publisher: Heartbeathealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Here at Heartbeat, we’re on a mission to revolutionize cardiovascular care, one intervention
+          at a time.

@@ -1,0 +1,57 @@
+id: nexhealth
+name: NexHealth
+country: US
+website: https://nexhealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The company news page reports a $125M Series C funding round. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.nexhealth.com/resource/company-news
+        title: Company news | NexHealth
+        publisher: NexHealth
+        accessed: 2026-12-31
+        kind: company
+        quote: >-
+          NexHealth Raises $125M Series C at $1B Valuation
+
+          NexHealth will expand the team to digitize the patient experience and build new health
+          record integrations to bolster its universal API
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company news page reports a $125M Series C funding round. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.nexhealth.com/resource/company-news
+        title: Company news | NexHealth
+        publisher: NexHealth
+        accessed: 2026-12-31
+        kind: company
+        quote: >-
+          NexHealth Raises $125M Series C at $1B Valuation
+
+          NexHealth will expand the team to digitize the patient experience and build new health
+          record integrations to bolster its universal API
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to accelerate healthcare innovation by solving data
+      interoperability. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nexhealth.com/careers
+        title: Careers
+        publisher: NexHealth
+        accessed: 2026-12-31
+        kind: company
+        quote: "NexHealth’s mission is to accelerate innovation in healthcare by solving the industry's
+          foundational problem: data interoperability."

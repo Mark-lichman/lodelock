@@ -1,0 +1,39 @@
+id: norm-law
+name: Norm Law
+country: US
+website: https://www.normlaw.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+        - augments_workers
+      helps:
+        - paralegal
+    status: verified
+    summary: The home page says AI agents complete first-pass legal work and attorneys supervise, refine
+      and advise. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.normlaw.com/
+        title: Norm Law
+        publisher: Norm Law
+        accessed: 2026-12-31
+        kind: company
+        quote: AI agents complete first-pass work with consistency no human team can match at scale.
+          Attorneys supervise, refine, advise, and negotiate.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a vision of transforming legal services by integrating lawyers and AI
+      agents. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.normlaw.com/about
+        title: About Us | Norm Law
+        publisher: Norm Law
+        accessed: 2026-12-31
+        kind: company
+        quote: To truly transform the delivery of legal services, lawyers and AI agents need to be fully
+          integrated from the ground up.

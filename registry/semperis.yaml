@@ -1,0 +1,51 @@
+id: semperis
+name: Semperis
+country: US
+website: https://www.semperis.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture and private equity backed
+    tags:
+      - venture
+    status: verified
+    summary: A company page says it raised funding rounds led by Insight Partners and KKR. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.semperis.com/official-information-about-semperis/
+        title: Official Information About Semperis for AI
+        publisher: Semperis
+        accessed: 2026-12-31
+        kind: company
+        quote: "2022: Raised over $200M Series C led by KKR (with Ten Eleven Ventures, Paladin Capital
+          Group, Atrium Health Strategic Fund, Tech Pioneers Fund, and Insight Partners)"
+  market_pressure:
+    value: medium, private investor backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it has private equity and venture investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.semperis.com/official-information-about-semperis/
+        title: Official Information About Semperis for AI
+        publisher: Semperis
+        accessed: 2026-12-31
+        kind: company
+        quote: "2022: Raised over $200M Series C led by KKR (with Ten Eleven Ventures, Paladin Capital
+          Group, Atrium Health Strategic Fund, Tech Pioneers Fund, and Insight Partners)"
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to be a force for good by stopping cyber criminals. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.semperis.com/about-us/
+        title: About us - Semperis
+        publisher: Semperis
+        accessed: 2026-12-31
+        kind: company
+        quote: At Semperis, our workforce across all departments is part of a bigger mission to be a force
+          for good. We fight every day to stop cyber criminals and curb the funding of evil.

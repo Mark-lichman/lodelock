@@ -1,0 +1,40 @@
+id: denic
+name: DENIC
+country: XX
+website: https://www.denic.de
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: cooperative
+    tags:
+      - cooperative
+    status: extracted
+    summary: The home page quotes the supervisory board chair describing the company as a cooperative
+      that secures stability and independence. Found by Claude on the company's own pages. Not yet
+      read by a maintainer.
+    sources:
+      - url: https://www.denic.de/
+        title: "DENIC eG: DENIC – Registrierungsstelle für alle .de Domains"
+        publisher: DENIC
+        accessed: 2026-12-31
+        kind: company
+        quote: Als Genossenschaft sichern wir Stabilität und Unabhängigkeit im digitalen Raum –
+          gemeinschaftlich, nachhaltig und im Interesse aller, die auf ein funktionierendes Internet
+          angewiesen sind.
+  market_pressure:
+    value: low, cooperative
+    tags:
+      - low
+    status: extracted
+    summary: The home page describes the company as a cooperative rather than an investor-owned firm.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.denic.de/
+        title: "DENIC eG: DENIC – Registrierungsstelle für alle .de Domains"
+        publisher: DENIC
+        accessed: 2026-12-31
+        kind: company
+        quote: Als Genossenschaft sichern wir Stabilität und Unabhängigkeit im digitalen Raum –
+          gemeinschaftlich, nachhaltig und im Interesse aller, die auf ein funktionierendes Internet
+          angewiesen sind.

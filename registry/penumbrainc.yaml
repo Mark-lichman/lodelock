@@ -1,0 +1,23 @@
+id: penumbrainc
+name: Penumbrainc
+country: US
+website: https://www.penumbrainc.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The investors page says the company treats healthcare as a calling and is guided by its
+      founding vision to help as many people as possible. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.penumbrainc.com/investors/
+        title: Investors - Penumbra Inc
+        publisher: Penumbrainc
+        accessed: 2026-12-31
+        kind: company
+        quote: For Penumbra, healthcare is not a sector or an industry – it is a calling. Guided by our
+          founding vision, we have built a purpose-driven enterprise dedicated to helping as many
+          people as possible.

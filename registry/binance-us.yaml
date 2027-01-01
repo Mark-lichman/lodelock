@@ -1,0 +1,21 @@
+id: binance-us
+name: Binance.US
+country: US
+website: https://www.binance.us
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to give Americans secure access to cryptocurrencies.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.binance.us/about
+        title: "About Binance.US: A Regulated U.S. Cryptocurrency Exchange"
+        publisher: Binance.US
+        accessed: 2026-12-31
+        kind: company
+        quote: Binance.US is on a mission to give every American secure and reliable access to the world's
+          most popular cryptocurrencies as a compliance-first, U.S.-regulated exchange.

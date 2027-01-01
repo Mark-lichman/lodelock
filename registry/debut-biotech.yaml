@@ -1,0 +1,57 @@
+id: debut-biotech
+name: Debut Biotech
+country: US
+website: https://debutbiotech.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company's milestones list funding rounds led by named investors, including KdT Ventures
+      and Material Impact. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://debutbiotech.com/about
+        title: About Us | Debut
+        publisher: Debut Biotech
+        accessed: 2027-01-01
+        kind: company
+        quote: Raises $2.6M led by KDT Ventures
+      - url: https://debutbiotech.com/about
+        title: About Us | Debut
+        publisher: Debut Biotech
+        accessed: 2027-01-01
+        kind: company
+        quote: Raises $22M Series A led by Material Impact
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page presents the company's founder as CEO. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://debutbiotech.com/about
+        title: About Us | Debut
+        publisher: Debut Biotech
+        accessed: 2027-01-01
+        kind: company
+        quote: Founder, CEO Joshua Britton founded Debut on the conviction that AI and biotechnology could
+          discover and manufacture high-performance ingredients never before seen, and that
+          vertically integrating the process from molecule to market could redefine beauty
+          innovation.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company has raised rounds led by named investors. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://debutbiotech.com/about
+        title: About Us | Debut
+        publisher: Debut Biotech
+        accessed: 2027-01-01
+        kind: company
+        quote: Raises $22M Series A led by Material Impact

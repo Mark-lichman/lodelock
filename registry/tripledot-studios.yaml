@@ -1,0 +1,21 @@
+id: tripledot-studios
+name: Tripledot Studios
+country: GB
+website: https://tripledot.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - bold_goal
+    status: verified
+    summary: The company states a vision to lead the world in data-driven game creation. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.tripledot.com/
+        title: Tripledot Studios | Game development careers
+        publisher: Tripledot Studios
+        accessed: 2027-01-01
+        kind: company
+        quote: "Our vision is bold: to lead the world in data-driven game creation, where every decision is
+          powered by insight and every game has the potential to be a breakthrough success ."

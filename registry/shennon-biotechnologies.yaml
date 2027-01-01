@@ -1,0 +1,21 @@
+id: shennon-biotechnologies
+name: Shennon Biotechnologies
+country: US
+website: https://shennonbio.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The company says it strives to create an environment where everyone thrives professionally
+      and personally. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.shennonbio.com/team
+        title: Leadership, Team and Advisors, ShennonBio
+        publisher: Shennon Biotechnologies
+        accessed: 2027-01-01
+        kind: company
+        quote: At ShennonBio, we believe that people are the foundation of everything. We strive to create
+          an environment where everyone thrives professionally and personally.

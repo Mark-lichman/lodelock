@@ -1,0 +1,21 @@
+id: mach-industries
+name: Mach Industries
+country: US
+website: https://machindustries.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its goal is to manufacture weapons that deter war and use its skills for
+      the broader good. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://machindustries.com/
+        title: Mach Industries
+        publisher: Mach Industries
+        accessed: 2027-01-01
+        kind: company
+        quote: "Our goal is to do whatever we can for the world: manufacture weapons that deter war, and
+          leverage our skills for the broader good."

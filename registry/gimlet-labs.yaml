@@ -1,0 +1,21 @@
+id: gimlet-labs
+name: Gimlet Labs
+country: US
+website: https://www.gimletlabs.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the company's CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://gimletlabs.ai/about_us
+        title: About Us | Gimlet Labs
+        publisher: Gimlet Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: Zain is the co-founder and CEO of Gimet Labs and an Adjunct Professor of Computer Science at
+          Stanford University.

@@ -1,0 +1,51 @@
+id: magnum-photos
+name: Magnum Photos
+country: XX
+website: https://www.magnumphotos.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: cooperative owned by its member photographers
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says the agency is a cooperative owned and operated by its member photographers.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.magnumphotos.com/about-magnum/submissions
+        title: Submissions • Magnum Photos
+        publisher: Magnum Photos
+        accessed: 2026-12-31
+        kind: company
+        quote: Magnum Photos is a cooperative agency, owned and operated by its Member photographers.
+  market_pressure:
+    value: "low: owned by its members"
+    tags:
+      - low
+    status: verified
+    summary: The site says the agency is owned by its member photographers. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.magnumphotos.com/about-magnum/submissions
+        title: Submissions • Magnum Photos
+        publisher: Magnum Photos
+        accessed: 2026-12-31
+        kind: company
+        quote: Magnum Photos is a cooperative agency, owned and operated by its Member photographers.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The history page says the founders formed the agency so photographers could work outside
+      the formulas of magazine journalism. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.magnumphotos.com/about-magnum/history/
+        title: History | Magnum Photos
+        publisher: Magnum Photos
+        accessed: 2026-12-31
+        kind: company
+        quote: These four formed Magnum to allow them and the fine photographers who would follow the
+          ability to work outside the formulas of magazine journalism.

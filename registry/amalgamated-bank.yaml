@@ -4,11 +4,11 @@ legal_name: Amalgamated Financial Corp.
 country: US
 headquarters: New York, NY
 founded: 1923
-founders: [Amalgamated Clothing Workers of America]
+founders:
+  - Amalgamated Clothing Workers of America
 website: https://www.amalgamatedbank.com
 mission_statement:
-  text: >-
-    To be America's socially responsible bank empowering organizations and individuals to advance
+  text: To be America's socially responsible bank empowering organizations and individuals to advance
     positive social change.
   sources:
     - url: https://www.amalgamatedbank.com/mission-values
@@ -16,56 +16,59 @@ mission_statement:
       publisher: Amalgamated Bank
       accessed: 2026-12-30
       kind: company
-      quote: >-
-        To be America’s socially responsible bank empowering organizations and individuals to advance
+      quote: To be America’s socially responsible bank empowering organizations and individuals to advance
         positive social change.
-last_reviewed: 2026-12-30
+last_reviewed: 2026-12-31
+review: unreviewed
 signals:
   legal_purpose:
     value: public benefit corporation
-    tags: [benefit_corp]
+    tags:
+      - benefit_corp
     status: verified
-    summary: >-
-      Amalgamated Financial Corp., the holding company, is a Delaware public benefit corporation. It
-      was formed in 2020 and became the parent of Amalgamated Bank on 2021-03-01, when each share of
-      the bank's Class A common stock became one share of the holding company. The company says it
-      was the first publicly traded financial services company to become a public benefit
+    summary: Amalgamated Financial Corp., the holding company, is a Delaware public benefit corporation.
+      It was formed in 2020 and became the parent of Amalgamated Bank on 2021-03-01, when each share
+      of the bank's Class A common stock became one share of the holding company. The company says
+      it was the first publicly traded financial services company to become a public benefit
       corporation. Before that, in 2020, the bank's stockholders added a purpose clause to the
       bank's New York Organization Certificate. The clause says the bank's purpose shall include
       creating a material positive impact on society and the environment.
     sources:
       - url: https://www.amalgamatedbank.com/news/amalgamated-financial-becomes-first-publicly-traded-financial-services-company-to-incorporate-as-a-public-benefit-company
-        title: Amalgamated Financial Becomes the First Publicly Traded Financial Services Company to Incorporate as a Public Benefit Corporation
+        title: Amalgamated Financial Becomes the First Publicly Traded Financial Services Company to
+          Incorporate as a Public Benefit Corporation
         publisher: Amalgamated Bank
         published: 2021-03-01
         accessed: 2026-12-30
         kind: company
-        quote: >-
-          Upon consummation of the reorganization, the Company, a Delaware public benefit corporation,
-          became the first publicly traded financial institution that is a public benefit corporation
+        quote: Upon consummation of the reorganization, the Company, a Delaware public benefit corporation,
+          became the first publicly traded financial institution that is a public benefit
+          corporation
       - url: https://www.amalgamatedbank.com/news/amalgamated-bank-becomes-first-public-us-company-to-add-environmental-and-societal-commitments-to-corporate-organization-certificate
-        title: Amalgamated Bank Becomes First Public U.S. Company To Add Environmental and Societal Commitments To Corporate Organization Certificate
+        title: Amalgamated Bank Becomes First Public U.S. Company To Add Environmental and Societal
+          Commitments To Corporate Organization Certificate
         publisher: Amalgamated Bank
         published: 2020-07-30
         accessed: 2026-12-30
         kind: company
-        quote: >-
-          shall include creating a material positive impact on society and the environment, taken as
-          a whole, from the business and operations of the Bank.
+        quote: shall include creating a material positive impact on society and the environment, taken as a
+          whole, from the business and operations of the Bank.
       - url: https://www.amalgamatedbank.com/sites/default/files/2025_CSR_Report.pdf
         title: 2025 Corporate Social Responsibility Report
         publisher: Amalgamated Bank
         accessed: 2026-12-30
         kind: company
-        quote: Amalgamated Financial Corp., a public benefit corporation (PBC), was formed in 2020 to serve as the holding company for
+        quote: Amalgamated Financial Corp., a public benefit corporation (PBC), was formed in 2020 to serve
+          as the holding company for
     open_questions:
-      - Read the holding company's certificate of incorporation to record its public benefit clause word for word.
+      - Read the holding company's certificate of incorporation to record its public benefit clause
+        word for word.
   b_corp:
     value: certified B Corp
-    tags: [certified]
+    tags:
+      - certified
     status: verified
-    summary: >-
-      The company says Amalgamated Bank has been a certified B Corporation since 2017. Its third
+    summary: The company says Amalgamated Bank has been a certified B Corporation since 2017. Its third
       recertification in 2023 raised its B Impact score from 115.1 to 155.3, and the next
       certification is planned for 2027. The certification is held in the bank's name.
     sources:
@@ -74,7 +77,8 @@ signals:
         publisher: Amalgamated Bank
         accessed: 2026-12-30
         kind: company
-        quote: Since 2017, Amalgamated is proud to be certified as a B Corporation by the nonprofit organization B Lab.
+        quote: Since 2017, Amalgamated is proud to be certified as a B Corporation by the nonprofit
+          organization B Lab.
       - url: https://www.amalgamatedbank.com/sites/default/files/2025_CSR_Report.pdf
         title: 2025 Corporate Social Responsibility Report
         publisher: Amalgamated Bank
@@ -85,11 +89,11 @@ signals:
       - Check the B Lab directory by hand.
   ownership:
     value: public company, founding union's successor holds about 38%
-    tags: [public]
+    tags:
+      - public
     status: verified
-    summary: >-
-      Common stock trades on the Nasdaq Global Market (AMAL), one share one vote. The company says
-      the union that founded the bank remains its largest shareholder. The 2026 proxy statement
+    summary: Common stock trades on the Nasdaq Global Market (AMAL), one share one vote. The company
+      says the union that founded the bank remains its largest shareholder. The 2026 proxy statement
       lists the Workers United Related Parties (Workers United, the successor of the Amalgamated
       Clothing Workers of America, and its joint boards and locals) with 11,471,914 shares, or
       38.43%, and BlackRock with 5.44%. Directors and executive officers held 1.63% together.
@@ -114,42 +118,44 @@ signals:
         kind: secondary
         quote: Workers United Related Parties own approximately 38% of our common stock.
     open_questions:
-      - The investor relations site (ir.amalgamatedbank.com) refused automated reads. Check the ownership table against the proxy statement there or on EDGAR.
+      - The investor relations site (ir.amalgamatedbank.com) refused automated reads. Check the
+        ownership table against the proxy statement there or on EDGAR.
   founder_control:
     value: founding union's successor names the chair, no majority control
-    tags: [leads]
+    tags:
+      - leads
     status: claimed
-    summary: >-
-      The bank was formed in 1923 by the Amalgamated Clothing Workers of America. Its successor,
+    summary: The bank was formed in 1923 by the Amalgamated Clothing Workers of America. Its successor,
       Workers United, and related joint boards and locals hold about 38% of the stock. Under a 2018
       investor rights agreement, while they hold 20% of the voting power they may name five of the
       13 directors (two of them independent) and the company must act to make a Workers United
-      designee the board chair. A Workers United designee also chairs the Trust Committee. The
-      union holds no majority of the votes, and the chief executive is not a union designee.
+      designee the board chair. A Workers United designee also chairs the Trust Committee. The union
+      holds no majority of the votes, and the chief executive is not a union designee.
     sources:
       - url: https://www.amalgamatedbank.com/sites/default/files/2025_CSR_Report.pdf
         title: 2025 Corporate Social Responsibility Report
         publisher: Amalgamated Bank
         accessed: 2026-12-30
         kind: company
-        quote: Amalgamated Bank was formed in 1923 by the Amalgamated Clothing Workers of America to support the union's working immigrant
+        quote: Amalgamated Bank was formed in 1923 by the Amalgamated Clothing Workers of America to support
+          the union's working immigrant
       - url: https://www.stocktitan.net/sec-filings/AMAL/def-14a-amalgamated-financial-corp-definitive-proxy-statement-51f4708c2e84.html
         title: Amalgamated Financial Corp. 2026 proxy statement (DEF 14A), copy on Stock Titan
         publisher: Stock Titan
         accessed: 2026-12-30
         kind: secondary
-        quote: >-
-          will take all requisite corporate action within each parties' control as is reasonably
+        quote: will take all requisite corporate action within each parties' control as is reasonably
           necessary to ensure that the Chair of the Board of Directors is a Director designated by
           Workers United.
     open_questions:
-      - Read the 2018 Investor Rights Agreement (exhibit 4.2 to the 10-K) from a company or primary source to confirm the board and chair rights.
+      - Read the 2018 Investor Rights Agreement (exhibit 4.2 to the 10-K) from a company or primary
+        source to confirm the board and chair rights.
   mission_guardian:
     value: large union holder with board rights, no body charged with the mission
-    tags: [weak]
+    tags:
+      - weak
     status: claimed
-    summary: >-
-      No trust, foundation or special share is charged with protecting the mission. The board
+    summary: No trust, foundation or special share is charged with protecting the mission. The board
       carries the public benefit duty. Workers United and related parties, about 38% holders, name
       five of 13 directors and the chair under the 2018 investor rights agreement, and their shares
       can be sold to an outside party only after the other related parties get the first offer. The
@@ -161,7 +167,8 @@ signals:
         publisher: Stock Titan
         accessed: 2026-12-30
         kind: secondary
-        quote: the Workers United Related Parties have the right to designate nominees to our Board of Directors.
+        quote: the Workers United Related Parties have the right to designate nominees to our Board of
+          Directors.
       - url: https://www.amalgamatedbank.com/sites/default/files/2025_CSR_Report.pdf
         title: 2025 Corporate Social Responsibility Report
         publisher: Amalgamated Bank
@@ -169,19 +176,20 @@ signals:
         kind: company
         quote: union-founded bank, and the union remains our largest shareholder.
     open_questions:
-      - Does any charter or bylaw term give Workers United a vote on changes to the public benefit purpose?
+      - Does any charter or bylaw term give Workers United a vote on changes to the public benefit
+        purpose?
   governance_fortress:
     value: few charter defenses, bank control rules, large union holder
-    tags: [some]
+    tags:
+      - some
     status: verified
-    summary: >-
-      The company lists annual election of all directors, majority voting, proxy access, a
+    summary: "The company lists annual election of all directors, majority voting, proxy access, a
       stockholder right to call a special meeting and to act by written consent, and one share one
       vote. Defenses that remain come from outside the charter terms: under federal bank law a buyer
       needs Federal Reserve review to acquire 10% or more of the voting stock and is deemed to
       control the company at 25%, New York must approve a new holding company of the bank, the
       founding union's successor holds about 38%, and the public benefit duty lets the board weigh
-      more than share value in a sale.
+      more than share value in a sale."
     sources:
       - url: https://www.amalgamatedbank.com/sites/default/files/2025_CSR_Report.pdf
         title: 2025 Corporate Social Responsibility Report
@@ -194,22 +202,23 @@ signals:
         publisher: Stock Titan
         accessed: 2026-12-30
         kind: secondary
-        quote: >-
-          Under the BHC Act, control is deemed to exist if a company acquires 25% or more of any class
+        quote: Under the BHC Act, control is deemed to exist if a company acquires 25% or more of any class
           of voting securities of a bank holding company
     open_questions:
-      - Read the certificate of incorporation and bylaws for supermajority terms, blank check preferred stock and the Delaware section 203 opt-out.
+      - Read the certificate of incorporation and bylaws for supermajority terms, blank check
+        preferred stock and the Delaware section 203 opt-out.
   market_pressure:
     value: public, Nasdaq-listed, one 38% holder
-    tags: [medium]
+    tags:
+      - medium
     status: verified
-    summary: >-
-      The common stock trades on the Nasdaq Global Market and the company reports quarterly. The bank
-      listed in an initial public offering in August 2018. The founding union's successor holds
+    summary: The common stock trades on the Nasdaq Global Market and the company reports quarterly. The
+      bank listed in an initial public offering in August 2018. The founding union's successor holds
       about 38% of the stock, which limits how much of the company short-term investors can hold.
     sources:
       - url: https://www.amalgamatedbank.com/news/amalgamated-financial-becomes-first-publicly-traded-financial-services-company-to-incorporate-as-a-public-benefit-company
-        title: Amalgamated Financial Becomes the First Publicly Traded Financial Services Company to Incorporate as a Public Benefit Corporation
+        title: Amalgamated Financial Becomes the First Publicly Traded Financial Services Company to
+          Incorporate as a Public Benefit Corporation
         publisher: Amalgamated Bank
         published: 2021-03-01
         accessed: 2026-12-30
@@ -223,12 +232,10 @@ signals:
         quote: Workers United Related Parties own approximately 38% of our common stock.
   layoffs:
     status: claimed
-    events: []
-    summary: >-
-      No layoff announcement or 8-K on job cuts was found. The 2026 proxy statement counts severance
-      expense for positions eliminated among 2025 one-time costs, and the fourth-quarter 2025
-      earnings release puts 2025 severance costs at $1.97 million, with no count of positions. The
-      company had 450 employees on 2025-12-31.
+    summary: No layoff announcement or 8-K on job cuts was found. The 2026 proxy statement counts
+      severance expense for positions eliminated among 2025 one-time costs, and the fourth-quarter
+      2025 earnings release puts 2025 severance costs at $1.97 million, with no count of positions.
+      The company had 450 employees on 2025-12-31.
     sources:
       - url: https://www.stocktitan.net/sec-filings/AMAL/def-14a-amalgamated-financial-corp-definitive-proxy-statement-51f4708c2e84.html
         title: Amalgamated Financial Corp. 2026 proxy statement (DEF 14A), copy on Stock Titan
@@ -243,23 +250,27 @@ signals:
         kind: secondary
         quote: As of December 31, 2025, we had 450 employees
       - url: https://www.stocktitan.net/news/AMAL/amalgamated-financial-corp-reports-fourth-quarter-2025-financial-if6otb6dsm2l.html
-        title: Amalgamated Financial Corp. Reports Fourth Quarter 2025 Financial Results, copy on Stock Titan
+        title: Amalgamated Financial Corp. Reports Fourth Quarter 2025 Financial Results, copy on Stock
+          Titan
         publisher: Stock Titan
         accessed: 2026-12-30
         kind: secondary
+    events: []
     searched:
       - Web search for Amalgamated Bank layoffs, job cuts and WARN notices
       - Amalgamated Financial Corp. 2026 proxy statement and 2025 Form 10-K
       - Amalgamated Bank news pages on amalgamatedbank.com
     open_questions:
-      - Run the WARN check for Amalgamated Bank. A search turned up New York WARN records for several Amalgamated Bank branches with a 2015-03-31 layoff date, but the tracker pages did not load.
+      - Run the WARN check for Amalgamated Bank. A search turned up New York WARN records for
+        several Amalgamated Bank branches with a 2015-03-31 layoff date, but the tracker pages did
+        not load.
       - How many positions did the 2025 severance cover?
   capital_allocation:
     value: dividends and buybacks about 47% of 2025 net income, CEO pay ratio 39 to 1
-    tags: [balanced]
+    tags:
+      - balanced
     status: claimed
-    summary: >-
-      In 2025 the company earned $104.4 million, paid $17.3 million in dividends and bought back
+    summary: In 2025 the company earned $104.4 million, paid $17.3 million in dividends and bought back
       $32.3 million of stock. The board approved a $40 million repurchase program on 2025-03-10 and
       added $31.4 million on 2026-06-09, bringing the amount available back to $40 million. The
       CEO's 2025 total pay was $4,432,169 against $113,330 for the median employee, a ratio of 39 to
@@ -276,7 +287,8 @@ signals:
         publisher: Stock Titan
         accessed: 2026-12-30
         kind: secondary
-        quote: the ratio of our CEO's annual total compensation to the annual total compensation of our median employee was 39 to 1.
+        quote: the ratio of our CEO's annual total compensation to the annual total compensation of our
+          median employee was 39 to 1.
       - url: https://www.stocktitan.net/sec-filings/AMAL/8-k-amalgamated-financial-corp-reports-material-event-92e08c34f3ef.html
         title: Amalgamated Financial Corp. Form 8-K on the share repurchase program, copy on Stock Titan
         publisher: Stock Titan
@@ -290,15 +302,15 @@ signals:
         kind: company
         quote: Mission-aligned business and people goals are included in executive goals tied to executive
     open_questions:
-      - Confirm the 2025 figures against the 10-K and proxy statement on the company's investor relations site or EDGAR.
+      - Confirm the 2025 figures against the 10-K and proxy statement on the company's investor
+        relations site or EDGAR.
   mission_drive:
     value: about two thirds of lending meets the company's high impact definition
     status: verified
-    summary: >-
-      The company serves unions, nonprofits, political organizations and impact businesses. It says
-      65.5% of its lending book met its own definition of high impact at the end of 2025, with 37.8%
-      in climate protection and 22.5% in workforce and affordable housing. The rest, 34.5%, it labels
-      non impact.
+    summary: The company serves unions, nonprofits, political organizations and impact businesses. It
+      says 65.5% of its lending book met its own definition of high impact at the end of 2025, with
+      37.8% in climate protection and 22.5% in workforce and affordable housing. The rest, 34.5%, it
+      labels non impact.
     sources:
       - url: https://www.amalgamatedbank.com/sites/default/files/2025_CSR_Report.pdf
         title: 2025 Corporate Social Responsibility Report

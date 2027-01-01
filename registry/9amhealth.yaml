@@ -1,0 +1,49 @@
+id: 9amhealth
+name: 9amHealth
+country: US
+website: https://join9am.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company's page reports funding rounds led by named venture firms. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://join9am.com/our-mission
+        title: 9amHealth–Our Mission
+        publisher: 9amHealth
+        accessed: 2026-12-31
+        kind: company
+        quote: The round was led by Define Ventures, bringing total funding to $55.6M.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it has raised money from venture investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://join9am.com/our-mission
+        title: 9amHealth–Our Mission
+        publisher: 9amHealth
+        accessed: 2026-12-31
+        kind: company
+        quote: The latest round was co-led by 7Wire Ventures and Human Capital.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it is building a system that brings specialized care and more affordable
+      medications to more people. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://join9am.com/our-mission
+        title: 9amHealth–Our Mission
+        publisher: 9amHealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe it's time for a system that brings together specialized care and more affordable
+          medications, scaled through technology so more people can benefit.

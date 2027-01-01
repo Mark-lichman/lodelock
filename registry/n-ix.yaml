@@ -1,0 +1,24 @@
+id: n-ix
+name: N-iX
+country: MT
+website: https://n-ix.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - founder_values
+    status: extracted
+    summary: A signed message from the founder says the company story is about people who take ownership
+      and care about their work and each other. Found by Claude on the company's own pages. Not yet
+      read by a maintainer.
+    sources:
+      - url: https://www.n-ix.com/company-overview/
+        title: "About N-iX: Company Overview - N-iX"
+        publisher: N-iX
+        speaker: Andrew Pavliv, Founder and Chairman of the Supervisory Board
+        accessed: 2026-12-31
+        kind: leader
+        quote: Our story is really about the people. Engineers who take ownership and get things done.
+          People who care about work and about each other.

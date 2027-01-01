@@ -1,0 +1,22 @@
+id: bluecherry
+name: BlueCherry
+country: XX
+website: https://bluecherry.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: extracted
+    summary: The about page says the mission is to make the fashion industry more efficient, profitable
+      and sustainable. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://bluecherry.com/en/about-us
+        title: About Us | BlueCherry
+        publisher: BlueCherry
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission is simple: to make the fashion industry more efficient, profitable, and
+          sustainable."

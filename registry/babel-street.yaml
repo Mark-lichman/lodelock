@@ -1,0 +1,36 @@
+id: babel-street
+name: Babel Street
+country: US
+website: https://babelstreet.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The company says its technology is built to amplify human capabilities and not replace
+      them. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.babelstreet.com/about-us/trust-center
+        title: Responsible AI and Data Privacy for a Productive World | Babel Street
+        publisher: Babel Street
+        accessed: 2026-12-31
+        kind: company
+        quote: Our technology is built to support and amplify human capabilities, not replace them.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company delivers risk intelligence to protect nations, empower
+      organizations and create a safer world. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.babelstreet.com/about-us
+        title: About Babel Street Risk Intelligence Solutions
+        publisher: Babel Street
+        accessed: 2026-12-31
+        kind: company
+        quote: We deliver mission-grade risk intelligence to protect nations, empower organizations, and
+          create a safer world.

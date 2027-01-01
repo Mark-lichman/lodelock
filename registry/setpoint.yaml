@@ -1,0 +1,65 @@
+id: setpoint
+name: Setpoint
+country: US
+website: https://setpoint.io
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The newsroom reports a Series B from named investors including venture firms. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://setpoint.io/company/newsroom
+        title: "Setpoint Newsroom: Press Releases and Announcements"
+        publisher: Setpoint
+        accessed: 2026-12-31
+        kind: company
+        quote: Setpoint Secures $31M Series B From Wells Fargo, Citi, 645 Ventures, Andreessen Horowitz and
+          Others to Revolutionize Credit Infrastructure
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company reports venture funding from named investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://setpoint.io/company/newsroom
+        title: "Setpoint Newsroom: Press Releases and Announcements"
+        publisher: Setpoint
+        accessed: 2026-12-31
+        kind: company
+        quote: Setpoint Secures $31M Series B From Wells Fargo, Citi, 645 Ventures, Andreessen Horowitz and
+          Others to Revolutionize Credit Infrastructure
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The company says experts review every output of its AI. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://setpoint.io/
+        title: The operating standard for asset-backed finance - Setpoint
+        publisher: Setpoint
+        accessed: 2026-12-31
+        kind: company
+        quote: Setpoint’s AI runs on verified data and your unique business logic. Experts review every
+          output, and each one traces to its source.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to pioneer a credit system where capital works together.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://setpoint.io/company/careers
+        title: "Careers at Setpoint: Capital Markets and AI Jobs"
+        publisher: Setpoint
+        accessed: 2026-12-31
+        kind: company
+        quote: Join our mission to pioneer a credit system where capital works together.

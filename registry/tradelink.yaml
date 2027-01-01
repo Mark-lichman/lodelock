@@ -1,0 +1,54 @@
+id: tradelink
+name: TradeLink
+country: DE
+website: https://tradelink.co
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page signs a statement as the CEO and co-founder of the company. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.tradelink.co/careers
+        title: Karriere bei TradeLink | Human led, AI powered
+        publisher: TradeLink
+        accessed: 2027-01-01
+        kind: company
+        quote: — Tobias, CEO & Co-Founder, TradeLink
+  automation_stance:
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: The company says it works AI-native itself, with AI taking on routine work and people
+      adding judgment and creativity. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.tradelink.co/careers
+        title: Karriere bei TradeLink | Human led, AI powered
+        publisher: TradeLink
+        speaker: Tobias, CEO & Co-Founder
+        accessed: 2027-01-01
+        kind: leader
+        quote: "Wir bauen deshalb nicht nur KI-Produkte, wir arbeiten selbst AI-native: KI übernimmt die
+          Routine, Menschen bringen Urteilsvermögen und Kreativität ein."
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: A co-founder says the company was founded to take the chaos out of Europe's supply chains
+      and give time and control back to the people who run them. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.tradelink.co/careers
+        title: Karriere bei TradeLink | Human led, AI powered
+        publisher: TradeLink
+        speaker: Tobias, CEO & Co-Founder
+        accessed: 2027-01-01
+        kind: leader
+        quote: Wir haben TradeLink gegründet, um das Chaos aus Europas Lieferketten zu nehmen – und den
+          Menschen, die sie steuern, Zeit und Kontrolle zurückzugeben.

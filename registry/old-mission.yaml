@@ -1,0 +1,23 @@
+id: old-mission
+name: Old Mission
+country: US
+website: https://www.oldmissioncapital.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the team strives to make financial markets more efficient through
+      technology and quantitative techniques. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.oldmissioncapital.com/
+        title: "Old Mission: Home"
+        publisher: Old Mission
+        accessed: 2026-12-31
+        kind: company
+        quote: Our team strives to make the financial markets more efficient by leveraging proprietary
+          technology, sophisticated quantitative techniques, and unique ability to manage diverse
+          portfolio of risks.

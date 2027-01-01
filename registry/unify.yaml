@@ -1,0 +1,69 @@
+id: unify
+name: Unify
+country: US
+website: https://unifygtm.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page names investors, including venture firms. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.unifygtm.com/careers
+        title: Unify Careers | Build The Future Of Growth
+        publisher: Unify
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re proud to serve some of the fastest growing product companies including Airwallex,
+          Perplexity, Together AI, and be backed by world-class investors like OpenAI, Thrive
+          Capital, Emergence Capital, and Battery Ventures.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it is backed by venture investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.unifygtm.com/careers
+        title: Unify Careers | Build The Future Of Growth
+        publisher: Unify
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re proud to serve some of the fastest growing product companies including Airwallex,
+          Perplexity, Together AI, and be backed by world-class investors like OpenAI, Thrive
+          Capital, Emergence Capital, and Battery Ventures.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - sales_development
+    status: verified
+    summary: The home page says the product frees sellers from the administrative burden of outbound
+      sales. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.unifygtm.com/
+        title: Unify | Outbound agents for every rep
+        publisher: Unify
+        accessed: 2026-12-31
+        kind: company
+        quote: Unify is an AI-native platform that frees your sellers from the administrative burden of
+          outbound.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that its mission is to help the best products win. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.unifygtm.com/about
+        title: About Unify | Transform growth into a science
+        publisher: Unify
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help the best products win.

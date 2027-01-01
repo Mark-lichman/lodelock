@@ -1,0 +1,110 @@
+id: candidhealth
+name: Candidhealth
+country: US
+website: https://candidhealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page timeline lists funding rounds led by outside investors, from a Series A to a
+      Series D. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://candidhealth.com/about
+        title: The Revenue Cycle Automation Journey | Candid Health
+        publisher: Candidhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised our Series A round, led by First Round Capital
+      - url: https://candidhealth.com/about
+        title: The Revenue Cycle Automation Journey | Candid Health
+        publisher: Candidhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Raise $120M Series D round, led by Sixth Street Growth
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page timeline lists a Series D round led by an outside growth investor. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://candidhealth.com/about
+        title: The Revenue Cycle Automation Journey | Candid Health
+        publisher: Candidhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Raise $120M Series D round, led by Sixth Street Growth
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The blog credits an article to the company's CEO and COO as co-founders of Candid Health.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://candidhealth.com/blog
+        title: Healthcare and RCM thought leadership blog | Candid Health
+        publisher: Candidhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Nick Perry (CEO) & Doug Proctor (COO) Co-Founders of Candid Health
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company says healthcare billing is broken and it is fixing it, and invites people to
+      help reinvent medical billing and reduce cost across the U.S. health system. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://candidhealth.com/about
+        title: The Revenue Cycle Automation Journey | Candid Health
+        publisher: Candidhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Healthcare billing is broken. We're fixing it!
+      - url: https://candidhealth.com/careers
+        title: Explore Careers - Healthcare technology startup
+        publisher: Candidhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Join us on our journey to reinvent medical billing and reduce cost across the U.S. health
+          system.
+      - url: https://candidhealth.com/careers
+        title: Explore Careers - Healthcare technology startup
+        publisher: Candidhealth
+        speaker: Nick Perry, Co-founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: Candid is the right place for people who are hungry and who want to grow.
+  automation_stance:
+    product:
+      tags:
+        - replaces_roles
+      replaces:
+        - other
+    status: verified
+    summary: The company describes its platform as built to end unnecessary human intervention in claims
+      and to replace manual billing with automation. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://candidhealth.com/
+        title: Healthcare Revenue Cycle Automation Software | Candid Health
+        publisher: Candidhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Remake your health insurance claims process with Candid Health – a transformative RCM
+          automation platform, custom built for providers to end unnecessary human intervention.
+      - url: https://candidhealth.com/blog
+        title: Healthcare and RCM thought leadership blog | Candid Health
+        publisher: Candidhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Candid Health raised $120M in Series D funding to advance its autonomous revenue cycle
+          management platform, replacing manual billing with data-driven automation for healthcare
+          providers.

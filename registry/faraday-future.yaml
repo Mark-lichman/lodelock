@@ -1,0 +1,36 @@
+id: faraday-future
+name: Faraday Future
+country: US
+website: https://www.ff.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The company page gives a Nasdaq ticker for the company. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.ff.com/us/our-company/
+        title: Our Company | Faraday Future
+        publisher: Faraday Future
+        accessed: 2026-12-31
+        kind: company
+        quote: "FF Robotics Ecosystem Inc. (Nasdaq: FFR) is a U.S.-based embodied AI robotics ecosystem
+          company."
+  market_pressure:
+    value: listed on a stock exchange
+    tags:
+      - high
+    status: verified
+    summary: The company's shares are listed on Nasdaq. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.ff.com/us/our-company/
+        title: Our Company | Faraday Future
+        publisher: Faraday Future
+        accessed: 2026-12-31
+        kind: company
+        quote: "FF Robotics Ecosystem Inc. (Nasdaq: FFR) is a U.S.-based embodied AI robotics ecosystem
+          company."

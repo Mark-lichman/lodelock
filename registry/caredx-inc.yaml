@@ -1,0 +1,21 @@
+id: caredx-inc
+name: CareDx, Inc.
+country: US
+website: https://caredx.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The corporate responsibility page says the company is committed to improving the lives of
+      transplant patients. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.caredx.com/company/corporate-responsibility-and-patient-advocacy
+        title: Corporate Responsibility | CareDx
+        publisher: CareDx, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Staying true to our mission and values, CareDx is committed to improving the lives of
+          transplant patients and continuously improving our focus on equity and sustainability.

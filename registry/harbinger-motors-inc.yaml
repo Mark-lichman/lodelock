@@ -1,0 +1,63 @@
+id: harbinger-motors-inc
+name: Harbinger Motors Inc.
+country: US
+website: https://harbingermotors.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page announces a Series D funding round led by a named investor. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://harbingermotors.com/
+        title: Harbinger Motors | Familiar Form. Revolutionary Foundation.
+        publisher: Harbinger Motors Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Harbinger Raises $240 Million Series D Funding Round, Led by Tiger Global
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page says a co-founder is the chief executive. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://harbingermotors.com/our-company/
+        title: Our Company - Harbinger Motors
+        publisher: Harbinger Motors Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Harbinger CEO and Co-Founder John Harris is focused on redefining the medium-duty commercial
+          vehicle industry and reducing harmful environmental emissions through electrification.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company reports a Series D round led by an investment firm. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://harbingermotors.com/
+        title: Harbinger Motors | Familiar Form. Revolutionary Foundation.
+        publisher: Harbinger Motors Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Harbinger Raises $240 Million Series D Funding Round, Led by Tiger Global
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says it was founded to modernize the medium-duty vehicle industry. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://harbingermotors.com/our-company/
+        title: Our Company - Harbinger Motors
+        publisher: Harbinger Motors Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: We founded Harbinger with a mission to modernize the medium-duty vehicle industry.

@@ -1,0 +1,30 @@
+id: ciridae
+name: Ciridae
+country: US
+website: https://ciridae.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company says its agents draft routine work and send exceptions to people, so staff
+      focus on decisions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ciridae.com/
+        title: Ciridae | Software that powers America
+        publisher: Ciridae
+        accessed: 2026-12-31
+        kind: company
+        quote: Put your people on the decisions that matter
+      - url: https://ciridae.com/
+        title: Ciridae | Software that powers America
+        publisher: Ciridae
+        accessed: 2026-12-31
+        kind: company
+        quote: Agents draft the routine work and send each exception to the right person, with the reason
+          attached.

@@ -1,0 +1,35 @@
+id: atomic-fi
+name: Atomic Fi
+country: US
+website: https://atomic.financial
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The site identifies a co-founder as the company's CEO. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://atomic.financial/manage/
+        title: "Atomic: Bill management, payments, and subscriptions"
+        publisher: Atomic Fi
+        accessed: 2026-12-31
+        kind: company
+        quote: Jordan Wright, Co-founder and CEO @ Atomic
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page states a mission to champion upward financial mobility for all. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://atomic.financial/about/
+        title: "Atomic: About"
+        publisher: Atomic Fi
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to champion upward financial mobility for all.

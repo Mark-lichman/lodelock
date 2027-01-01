@@ -1,0 +1,20 @@
+id: jane
+name: Jane
+country: CA
+website: https://jane.app
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to help the helpers, meaning health practitioners. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://jane.app/careers
+        title: Job Openings | Careers at Jane
+        publisher: Jane
+        accessed: 2026-12-31
+        kind: company
+        quote: At Jane, our mission is to help the helpers.

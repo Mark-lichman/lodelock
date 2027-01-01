@@ -1,0 +1,49 @@
+id: coviran
+name: Covirán
+country: ES
+website: https://www.coviran.es
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: cooperative of independent retailers
+    tags:
+      - cooperative
+    status: extracted
+    summary: The history page calls the company a cooperative of independent retailers. Found by Claude
+      on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.coviran.es/about/history
+        title: Nuestra historia | Supermercados Covirán
+        publisher: Covirán
+        accessed: 2026-12-31
+        kind: company
+        quote: Covirán, primera Cooperativa de detallistas independientes de la Península Ibérica.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: extracted
+    summary: The company is a cooperative of independent retailers. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.coviran.es/about/history
+        title: Nuestra historia | Supermercados Covirán
+        publisher: Covirán
+        accessed: 2026-12-31
+        kind: company
+        quote: Covirán, primera Cooperativa de detallistas independientes de la Península Ibérica.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The social responsibility page says the company puts people at the center of its decisions
+      and works for equality. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.coviran.es/corporate-social-responsibility
+        title: Responsabilidad social corporativa | Supermercados Covirán
+        publisher: Covirán
+        accessed: 2026-12-31
+        kind: company
+        quote: Covirán, como empresa de economía social, pone a las personas en el centro de sus decisiones,
+          trabaja por la igualdad y gestiona su diversidad.

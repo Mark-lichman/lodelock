@@ -1,0 +1,38 @@
+id: rogo
+name: Rogo
+country: US
+website: https://rogo.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its AI analysts make people at financial firms smarter and more efficient.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://rogo.com/company
+        title: Company | Rogo
+        publisher: Rogo
+        accessed: 2026-12-31
+        kind: company
+        quote: We're reinventing the way financial firms work, creating AI analysts that make people smarter
+          and more efficient.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - bold_goal
+    status: verified
+    summary: The company states an ambition to create the largest financial AI company. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://rogo.com/company
+        title: Company | Rogo
+        publisher: Rogo
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our team works extremely hard, and we're unabashed about our ambition: to create the biggest
+          financial AI company on earth."

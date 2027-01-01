@@ -1,0 +1,90 @@
+id: goodlord
+name: Goodlord
+country: GB
+website: https://www.goodlord.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company timeline says it raised a Series A from named investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.goodlord.com/about
+        title: About | Goodlord
+        publisher: Goodlord
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised £7M in our Series A (Rocket Internet, Local Globe).
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says it raised a Series A from named investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.goodlord.com/about
+        title: About | Goodlord
+        publisher: Goodlord
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised £7M in our Series A (Rocket Internet, Local Globe).
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+        - sells_headcount_cuts
+    inside:
+      tags:
+        - ai_first_policy
+        - retrains_staff
+    status: verified
+    summary: The company says its platform runs tenancy work while the customer's team approves
+      judgement calls, and pitches growth with AI rather than headcount. It calls itself AI-first
+      and says it upskills staff in AI. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.goodlord.com/
+        title: "Goodlord: Letting Agent Software, Tenant Referencing, Insurance"
+        publisher: Goodlord
+        accessed: 2026-12-31
+        kind: company
+        quote: Your team approves the calls that need judgement.
+      - url: https://www.goodlord.com/
+        title: "Goodlord: Letting Agent Software, Tenant Referencing, Insurance"
+        publisher: Goodlord
+        accessed: 2026-12-31
+        kind: company
+        quote: Grow your portfolio with AI, not headcount
+      - url: https://www.goodlord.com/about/careers
+        title: Careers | Goodlord
+        publisher: Goodlord
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re an AI-first company where every team is encouraged to explore, build, and ship
+          AI-powered tools.
+      - url: https://www.goodlord.com/about/careers
+        title: Careers | Goodlord
+        publisher: Goodlord
+        accessed: 2026-12-31
+        kind: company
+        quote: Plus, our engineering-led AI Guild runs regular sessions that upskill people across every
+          department on deploying and leveraging AI in their work.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to transform how people let and rent properties. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.goodlord.com/about
+        title: About | Goodlord
+        publisher: Goodlord
+        accessed: 2026-12-31
+        kind: company
+        quote: That’s why we’re on a mission to transform the way people let and rent properties — building
+          better experiences for agents, landlords, and tenants alike.

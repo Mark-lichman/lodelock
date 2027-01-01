@@ -1,0 +1,104 @@
+id: assured
+name: Assured
+country: US
+website: https://www.assured.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about and careers pages say the company is backed by Silicon Valley investors. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.assured.com/about
+        title: About Assured | The team behind frontier claims AI
+        publisher: Assured
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by leading Silicon Valley investors
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company says it is backed by Silicon Valley investors. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.assured.com/about
+        title: About Assured | The team behind frontier claims AI
+        publisher: Assured
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by leading Silicon Valley investors
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The blog describes the company's CEO as a co-founder. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.assured.com/blog
+        title: Assured blog | Insights for P&amp;C claims leaders
+        publisher: Assured
+        accessed: 2026-12-31
+        kind: company
+        quote: Assured CEO & Co-Founder Justin Lewis-Weber shares insights from TomorrowX Austin.
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: In a statement signed by the co-founder and CEO, the about page says the company exists to
+      automate claims processing for property and casualty insurance, and that cheaper insurance
+      leads to a better protected society. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.assured.com/about
+        title: About Assured | The team behind frontier claims AI
+        publisher: Assured
+        speaker: Justin Lewis-Weber, Co-Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: "Assured exists to bring insurance into the modern age, starting with the transaction at the
+          center of it all: the claim. We exist to automate claims processing for the property and
+          casualty insurance industry."
+      - url: https://www.assured.com/about
+        title: About Assured | The team behind frontier claims AI
+        publisher: Assured
+        speaker: Justin Lewis-Weber, Co-Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: Assured radically reduces the cost of insurance while improving the insured’s customer
+          experience. By making insurance less expensive, more people can afford more of it,
+          resulting in a better protected society in an increasingly volatile world.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says its claims AI uses human-in-the-loop where it counts, and that its agent
+      generates notes and tasks for adjusters and recommends next actions. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.assured.com/
+        title: The most widely deployed AI in P&amp;C claims | Assured
+        publisher: Assured
+        accessed: 2026-12-31
+        kind: company
+        quote: Assured combines agentic AI with the determinism, explainability, and guardrails that claims
+          demand—claims-tuned evaluations, real-time monitoring, and human-in-the-loop where it
+          counts.
+      - url: https://www.assured.com/
+        title: The most widely deployed AI in P&amp;C claims | Assured
+        publisher: Assured
+        accessed: 2026-12-31
+        kind: company
+        quote: Emma gathers information, gives recommendations on Next Best Actions, auto-generates notes
+          and tasks for adjusters, and moves claims forward across Assured’s products.

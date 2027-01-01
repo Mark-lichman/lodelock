@@ -1,0 +1,20 @@
+id: rescale
+name: Rescale
+country: US
+website: https://rescale.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to let anyone speed up innovation. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://rescale.com/company/careers/
+        title: Careers - Rescale
+        publisher: Rescale
+        accessed: 2026-12-31
+        kind: company
+        quote: Becoming a Rescaler means joining our mission to empower anyone to accelerate innovation.

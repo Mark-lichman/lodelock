@@ -1,0 +1,22 @@
+id: adaptive-biotechnologies
+name: Adaptive Biotechnologies
+country: US
+website: https://adaptivebiotech.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to turn the genetics of the adaptive immune system into
+      clinical products that diagnose and treat disease. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://www.adaptivebiotech.com/our-story/
+        title: Our Story - Adaptive Biotech
+        publisher: Adaptive Biotechnologies
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to translate the genetic language of the adaptive immune system into clinical
+          products to diagnose and treat disease.

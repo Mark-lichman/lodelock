@@ -1,0 +1,20 @@
+id: ciroos
+name: Ciroos
+country: US
+website: https://ciroos.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it exists to move site reliability work from reacting to incidents to
+      proactive engineering. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ciroos.ai/
+        title: Ciroos - The AI SRE solution built for enterprise complexity
+        publisher: Ciroos
+        accessed: 2026-12-31
+        kind: company
+        quote: Ciroos exists to shift SRE from reactive firefighting to proactive engineering.

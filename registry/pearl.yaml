@@ -1,0 +1,36 @@
+id: pearl
+name: Pearl
+country: US
+website: https://hellopearl.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page quotes the CEO saying he launched the company in 2019. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hellopearl.com/about
+        title: About Pearl | Dental AI for Better Practice Performance
+        publisher: Pearl
+        speaker: Ophir Tanz, Founder and CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: We launched Pearl in 2019. Dentistry, it turns out, is uniquely fertile ground for AI.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: verified
+    summary: The about page says the company aims to raise the standard of dental care with AI and
+      improve lives worldwide. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hellopearl.com/about
+        title: About Pearl | Dental AI for Better Practice Performance
+        publisher: Pearl
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re raising the standard of dental care with AI and improving the lives of billions of
+          people worldwide.

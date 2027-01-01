@@ -1,0 +1,80 @@
+id: anglehealth
+name: Anglehealth
+country: US
+website: https://www.anglehealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The site announces a Series C financing and says the company is backed by healthcare and
+      technology investors. Found by Claude on the company's own pages. Not yet read by a
+      maintainer.
+    sources:
+      - url: https://www.anglehealth.com/
+        title: Angle Health - The Modern Level-Funded Health Plan
+        publisher: Anglehealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Angle Health Announces Series C Financing at a $2.7B Valuation
+      - url: https://www.anglehealth.com/about-us
+        title: About Angle Health
+        publisher: Anglehealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re backed by top healthcare and technology investors with billions of dollars in assets
+          under management and a proven track record of success.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The site announces a Series C financing from investors. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.anglehealth.com/
+        title: Angle Health - The Modern Level-Funded Health Plan
+        publisher: Anglehealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Angle Health Announces Series C Financing at a $2.7B Valuation
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The home page says a co-founder of the company is its CEO. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.anglehealth.com/
+        title: Angle Health - The Modern Level-Funded Health Plan
+        publisher: Anglehealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Ty Wang, CEO and co-founder, honored for building a more transparent, accessible healthcare
+          system for small and mid-sized businesses
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The site states why the company was created and says its approach to employee benefits
+      follows its mission. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.anglehealth.com/about-us
+        title: About Angle Health
+        publisher: Anglehealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Born from a shared frustration with traditional healthcare, Angle Health was created to
+          remove unnecessary complexity from employer-sponsored benefits.
+      - url: https://www.anglehealth.com/careers
+        title: Open Roles at Angle
+        publisher: Anglehealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe that we should align our approach to employee benefits with our company mission to
+          help people live their best lives.

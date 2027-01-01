@@ -1,0 +1,25 @@
+id: manex-ai-gmbh
+name: Manex AI GmbH
+country: DE
+website: https://www.manex.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The mission page says experts spend time on repetitive tasks and that the autonomy it
+      builds frees them from that burden. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.manex.ai/en/company/mission
+        title: Mission - Manex AI
+        publisher: Manex AI GmbH
+        accessed: 2026-12-31
+        kind: company
+        quote: The truly decisive work - advancing the core business - often goes undone today, because
+          valuable experts spend their time on repetitive tasks. Autonomy means freedom from that
+          burden.

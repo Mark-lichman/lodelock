@@ -1,0 +1,36 @@
+id: checkr
+name: Checkr
+country: US
+website: https://checkr.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: The careers page says AI is used every day on every team and that AI skeptics are not a
+      fit. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://checkr.com/company/careers
+        title: Careers | Checkr
+        publisher: Checkr
+        accessed: 2026-12-31
+        kind: company
+        quote: We use AI every day, on every team, and we're deeply invested. If you're an AI skeptic, this
+          isn't for you.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page names second chances through fair chance hiring as the company's mission.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://checkr.com/company/careers
+        title: Careers | Checkr
+        publisher: Checkr
+        accessed: 2026-12-31
+        kind: company
+        quote: We've pioneered fair chance hiring for over a decade. Safety and fairness are not only built
+          into our product, but our hiring as well. We believe in second chances. It's our mission .

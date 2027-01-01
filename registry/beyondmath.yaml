@@ -1,0 +1,37 @@
+id: beyondmath
+name: BeyondMath
+country: GB
+website: https://beyondmath.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company is supported by venture firms. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://beyondmath.com/about
+        title: About BeyondMath
+        publisher: BeyondMath
+        accessed: 2026-12-31
+        kind: company
+        quote: BeyondMath is supported by leading venture firms and industry pioneers who recognize that
+          generative physics will define the next era of engineering innovation.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company says venture firms support it. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://beyondmath.com/about
+        title: About BeyondMath
+        publisher: BeyondMath
+        accessed: 2026-12-31
+        kind: company
+        quote: BeyondMath is supported by leading venture firms and industry pioneers who recognize that
+          generative physics will define the next era of engineering innovation.

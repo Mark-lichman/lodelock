@@ -1,0 +1,72 @@
+id: agility-robotics
+name: Agility Robotics
+country: US
+website: https://agilityrobotics.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The company says its shares are listed on Nasdaq following a business combination. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.agilityrobotics.com/content/agility-robotics-evolves-executive-leadership-team-to-support-next-phase-of-growth-as-a-public-company
+        title: Agility Robotics Evolves Executive Leadership Team to Support Next Phase of Growth as a
+          Public Company | Agility
+        publisher: Agility Robotics
+        accessed: 2027-01-01
+        kind: company
+        quote: The appointments follow the company’s November 4 completion of its business combination with
+          Churchill Capital Corp XI and its listing on Nasdaq, and come amid significant commercial
+          and product momentum following the unveiling of Digit 5 in September, including an
+          expanded deployment agreement with GXO, a planned pilot with AGCO and paid evaluation
+          programs with three additional enterprise manufacturing customers announced in October.
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: verified
+    summary: The company is listed on Nasdaq. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.agilityrobotics.com/content/agility-robotics-evolves-executive-leadership-team-to-support-next-phase-of-growth-as-a-public-company
+        title: Agility Robotics Evolves Executive Leadership Team to Support Next Phase of Growth as a
+          Public Company | Agility
+        publisher: Agility Robotics
+        accessed: 2027-01-01
+        kind: company
+        quote: "SALEM, Ore., November 18, 2026 — Agility ™ (Nasdaq: AGLT), a leading humanoid robotics and
+          physical AI company, today announced three executive leadership appointments to support
+          its public company operations and sharpen its focus on growth."
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The company says its mission is to build robots that augment the human workforce. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.agilityrobotics.com/company-overview
+        title: Company | Agility
+        publisher: Agility Robotics
+        accessed: 2027-01-01
+        kind: company
+        quote: Agility Robotics’ mission is to build robot partners that augment the human workforce,
+          ultimately enabling humans to be more human.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to build robot partners that augment the human workforce.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.agilityrobotics.com/company-overview
+        title: Company | Agility
+        publisher: Agility Robotics
+        accessed: 2027-01-01
+        kind: company
+        quote: Agility Robotics’ mission is to build robot partners that augment the human workforce,
+          ultimately enabling humans to be more human.

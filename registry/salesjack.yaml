@@ -1,0 +1,21 @@
+id: salesjack
+name: SalesJack
+country: US
+website: https://www.salesjack.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The story page says the company was started to help independent building materials dealers
+      grow. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.salesjack.com/our-story
+        title: "Our Story: Built by Building Materials Experts | SalesJack"
+        publisher: SalesJack
+        accessed: 2026-12-31
+        kind: company
+        quote: So in 2023 we started SalesJack to take what worked for us and use it to help independent
+          dealers grow.

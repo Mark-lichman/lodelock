@@ -1,0 +1,49 @@
+id: fora-financial
+name: Fora Financial
+country: US
+website: https://forafinancial.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: private equity majority owner
+    tags:
+      - venture
+    status: verified
+    summary: The company history states that a private equity firm purchased a majority stake. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.forafinancial.com/about-us/
+        title: About Us | Fora Financial
+        publisher: Fora Financial
+        accessed: 2026-12-31
+        kind: company
+        quote: Palladium Equity Partners LLC purchases a majority stake of Fora Financial, with Feldman and
+          Smith remaining at the helm
+  market_pressure:
+    value: private equity backed
+    tags:
+      - medium
+    status: verified
+    summary: The company history states that a private equity firm holds a majority stake bought from
+      the company. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.forafinancial.com/about-us/
+        title: About Us | Fora Financial
+        publisher: Fora Financial
+        accessed: 2026-12-31
+        kind: company
+        quote: Palladium Equity Partners LLC purchases a majority stake of Fora Financial
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that its purpose is to fund small businesses so they can grow. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.forafinancial.com/about-us/
+        title: About Us | Fora Financial
+        publisher: Fora Financial
+        accessed: 2026-12-31
+        kind: company
+        quote: Our Purpose To provide funding to small businesses, so that they can grow and succeed.

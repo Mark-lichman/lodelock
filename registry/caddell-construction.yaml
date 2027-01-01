@@ -1,0 +1,23 @@
+id: caddell-construction
+name: Caddell Construction
+country: US
+website: https://caddell.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a mission of constructing what matters for the long-term success of
+      employees, clients and partners. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://caddell.com/
+        title: Caddell Construction Co., LLC - Constructing What Matters
+        publisher: Caddell Construction
+        accessed: 2026-12-31
+        kind: company
+        quote: Caddell Construction is a customer-focused general contractor with a clear mission of
+          constructing what matters for the long-term success of employees, clients and strategic
+          partners.

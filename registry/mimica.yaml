@@ -1,0 +1,72 @@
+id: mimica
+name: Mimica
+country: GB
+website: https://www.mimica.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company timeline names investors in its funding rounds. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mimica.ai/about-us
+        title: About Us
+        publisher: Mimica
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised Series A funding from Khosla Ventures; 100% of pilots convert to paid customers
+      - url: https://www.mimica.ai/about-us
+        title: About Us
+        publisher: Mimica
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised Series B funding from Paladin Capital Group
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it raised venture rounds from named investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mimica.ai/about-us
+        title: About Us
+        publisher: Mimica
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised Series A funding from Khosla Ventures; 100% of pilots convert to paid customers
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its product gives teams time back by showing how work is done and
+      automating what slows it down. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mimica.ai/
+        title: Capture, Map & Automate Your Processes with AI | Mimica
+        publisher: Mimica
+        accessed: 2026-12-31
+        kind: company
+        quote: Mimica helps you give your team time back by showing how work really gets done and automating
+          what slows it down.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help individuals reclaim their time. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mimica.ai/careers
+        title: Work at Mimica
+        publisher: Mimica
+        accessed: 2026-12-31
+        kind: company
+        quote: "At Mimica, we're united by a bold mission: to empower individuals to reclaim their most
+          precious resource — time."

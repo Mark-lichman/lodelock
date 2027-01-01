@@ -1,0 +1,23 @@
+id: gem-technologies-inc
+name: GEM Technologies, Inc.
+country: US
+website: https://gemtechnologiesinc.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The about page says the founder is President and Chief Executive Officer. Found by Claude
+      on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://gemtechnologiesinc.com/about-us/
+        title: ABOUT US – GEM Technologies, Inc
+        publisher: GEM Technologies, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Michael Evans , Founder, President, and Chief Executive Officer (CEO) of GEM Technologies,
+          Inc ., brings over 40 years of engineering and management experience with the U.S.
+          Department of Energy (DOE), their prime contractors, and nuclear power plant utilities.

@@ -1,0 +1,20 @@
+id: fuse
+name: Fuse
+country: US
+website: https://www.f.energy
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: A company announcement identifies the founder as CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.f.energy/library/fuse-los-alamos-crada-announcement
+        title: Fuse-Los Alamos CRADA Announcement
+        publisher: Fuse
+        accessed: 2026-12-31
+        kind: company
+        quote: JC Btaiche, Fuse Founder and CEO, said,

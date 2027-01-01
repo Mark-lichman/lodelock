@@ -1,0 +1,51 @@
+id: dash0
+name: Dash0
+country: US
+website: https://www.dash0.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names the investors in the company's funding rounds. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dash0.com/about
+        title: About us · Dash0
+        publisher: Dash0
+        accessed: 2026-12-31
+        kind: company
+        quote: The company raised $110M in Series B funding at a $1B valuation, with participation from
+          Balderton Capital, Accel, Cherry Ventures, DTCP, DIG Ventures, July.fund, and T.Capital.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company reports venture funding from named investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dash0.com/about
+        title: About us · Dash0
+        publisher: Dash0
+        accessed: 2026-12-31
+        kind: company
+        quote: The company raised $110M in Series B funding at a $1B valuation, with participation from
+          Balderton Capital, Accel, Cherry Ventures, DTCP, DIG Ventures, July.fund, and T.Capital.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make observability easy for developers. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dash0.com/about
+        title: About us · Dash0
+        publisher: Dash0
+        accessed: 2026-12-31
+        kind: company
+        quote: "We are a group of observability and monitoring experts devoted to one mission: Make
+          Observability easy for every developer."

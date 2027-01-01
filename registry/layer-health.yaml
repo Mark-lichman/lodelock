@@ -1,0 +1,42 @@
+id: layer-health
+name: Layer Health
+country: US
+website: https://www.layerhealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: extracted
+    summary: The company page says it works toward health systems where AI takes on complex clinical
+      work and changes how care is delivered. Found by Claude on the company's own pages. Not yet
+      read by a maintainer.
+    sources:
+      - url: https://www.layerhealth.com/company
+        title: Company | Layer Health
+        publisher: Layer Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe the next generation of health systems will look fundamentally different, with AI
+          taking on complex clinical work at a scale that's impossible today, changing how care is
+          delivered.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The blog says its AI-guided registry abstraction expands registry teams' capacity while
+      keeping experts in control. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.layerhealth.com/blog
+        title: Layer Health
+        publisher: Layer Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Clinical registries are central to quality improvement, yet the manual work behind them is
+          becoming harder to sustain. AI-guided abstraction can help registry teams expand capacity
+          while keeping experts in control.

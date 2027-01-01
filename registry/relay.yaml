@@ -1,0 +1,53 @@
+id: relay
+name: Relay
+country: CA
+website: https://relayfi.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names Bain Capital Ventures, Better Tomorrow Ventures and Garage Capital as
+      investors. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://relayfi.com/about/
+        title: Business Banking That Empowers Small Businesses | Relay
+        publisher: Relay
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re fortunate to work with great investors, such as Bain Capital Ventures and Better
+          Tomorrow Ventures, Garage Capital, and others who believe in the small business ecosystem
+          and the vital role banking plays within it.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture investors. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://relayfi.com/about/
+        title: Business Banking That Empowers Small Businesses | Relay
+        publisher: Relay
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re fortunate to work with great investors, such as Bain Capital Ventures and Better
+          Tomorrow Ventures, Garage Capital, and others who believe in the small business ecosystem
+          and the vital role banking plays within it.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it builds business banking to help small businesses gain financial clarity
+      and last. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://relayfi.com/about/
+        title: Business Banking That Empowers Small Businesses | Relay
+        publisher: Relay
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re building business banking to help small businesses have greater financial clarity to
+          build healthy, lasting businesses.

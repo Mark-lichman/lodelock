@@ -1,0 +1,64 @@
+id: kyra
+name: Kyra
+country: GB
+website: https://kyra.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names the investors in its Series A. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.kyra.com/about
+        title: About Us | Kyra
+        publisher: Kyra
+        accessed: 2026-12-31
+        kind: company
+        quote: $15M raised led by Bonnier Ventures, with participation from LionTree, Torch Capital, and GMG
+          Ventures.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a founder as CEO. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.kyra.com/about
+        title: About Us | Kyra
+        publisher: Kyra
+        accessed: 2026-12-31
+        kind: company
+        quote: "Founders: Devran Amaratunga Karaca (CEO) and Nicholas Dart (COO/CTO)"
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says it raised a Series A from named investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kyra.com/about
+        title: About Us | Kyra
+        publisher: Kyra
+        accessed: 2026-12-31
+        kind: company
+        quote: $15M raised led by Bonnier Ventures, with participation from LionTree, Torch Capital, and GMG
+          Ventures.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make influencer marketing smarter, more effective and
+      easier to scale. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kyra.com/about
+        title: About Us | Kyra
+        publisher: Kyra
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make influencer marketing smarter, more effective, and easier to scale

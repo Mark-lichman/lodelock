@@ -1,0 +1,23 @@
+id: qontext
+name: Qontext
+country: DE
+website: https://qontext.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the team built the product because company context stayed scattered and
+      AI agents started from zero. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://qontext.ai/about
+        title: About – Qontext
+        publisher: Qontext
+        accessed: 2026-12-31
+        kind: company
+        quote: "Before Qontext, we built AI products and data infrastructure, and we kept hitting the same
+          wall: the models improved fast, but the company context they ran on stayed scattered
+          across tools, docs, and people. Every new agent started by learning the company from zero.
+          That's why we decided to build the missing layer."

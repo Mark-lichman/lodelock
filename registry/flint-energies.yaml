@@ -1,0 +1,68 @@
+id: flint-energies
+name: Flint Energies
+country: US
+website: https://www.flintenergies.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The company says it is a member-owned electric cooperative. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://flintenergies.com/not-profit-cooperative
+        title: Not-For-Profit Cooperative | Flint Energies. Powerful Information for Members
+        publisher: Flint Energies
+        accessed: 2026-12-31
+        kind: company
+        quote: Incorporated in 1937, Flint Energies is a not-for-profit member-owned electric cooperative
+          that provides energy services to residential, commercial, industrial and agricultural
+          members in parts of 17 central Georgia counties.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The company says it is a not-for-profit cooperative. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://flintenergies.com/not-profit-cooperative
+        title: Not-For-Profit Cooperative | Flint Energies. Powerful Information for Members
+        publisher: Flint Energies
+        accessed: 2026-12-31
+        kind: company
+        quote: Incorporated in 1937, Flint Energies is a not-for-profit member-owned electric cooperative
+          that provides energy services to residential, commercial, industrial and agricultural
+          members in parts of 17 central Georgia counties.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is a cooperative owned by the members it serves. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://flintenergies.com/
+        title: Home | Flint Energies. Powerful Information for Members
+        publisher: Flint Energies
+        accessed: 2026-12-31
+        kind: company
+        quote: At Flint Energies, we aren't just an electric utility—we’re a cooperative owned by the very
+          members we serve.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - growth_culture
+    status: verified
+    summary: The careers page says the cooperative invests in staff training, certifications and
+      leadership development. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://flintenergies.com/careers
+        title: Careers at Flint Energies | Flint Energies. Powerful Information for Members
+        publisher: Flint Energies
+        accessed: 2026-12-31
+        kind: company
+        quote: We invest heavily in our people through ongoing safety training, professional certifications,
+          and leadership development programs.

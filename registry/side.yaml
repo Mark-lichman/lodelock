@@ -1,0 +1,37 @@
+id: side
+name: Side
+country: US
+website: https://side.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the company's CEO. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.side.com/about/
+        title: About | Side
+        publisher: Side
+        accessed: 2027-01-01
+        kind: company
+        quote: As co-founder and CEO of Side, Guy Gal (yes, that’s his real name) believes the future of
+          real estate is local, boutique, and agent-owned.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to turn highly skilled real estate professionals into
+      their own companies. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.side.com/about/
+        title: About | Side
+        publisher: Side
+        accessed: 2027-01-01
+        kind: company
+        quote: "As long as there is still a need to be met, a problem to be solved, we’ll continue to invest
+          in our mission: Transforming highly skilled real estate professionals into unique
+          companies with teams that collaborate with one another and their communities."

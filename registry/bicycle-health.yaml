@@ -1,0 +1,31 @@
+id: bicycle-health
+name: Bicycle Health
+country: US
+website: https://bicyclehealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company says it was created to make evidence-based treatment more accessible, and that
+      it is building a future where more people can get care. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.bicyclehealth.com/our-story
+        title: About Bicycle Health | Bicycle Health
+        publisher: Bicycle Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Bicycle Health was created to make evidence-based treatment more accessible, more connected,
+          and easier to fit into everyday life.
+      - url: https://www.bicyclehealth.com/careers
+        title: Careers at Bicycle Health | Bicycle Health
+        publisher: Bicycle Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe opioid use disorder is a medical condition that deserves effective, accessible
+          treatment, and we’re building a future where more people can get the care and support they
+          need to move forward.

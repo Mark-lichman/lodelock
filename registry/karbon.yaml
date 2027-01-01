@@ -1,0 +1,21 @@
+id: karbon
+name: Karbon
+country: US
+website: https://karbonhq.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to give firms tools, knowledge and connections to reach
+      practice excellence. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://karbonhq.com/careers/
+        title: Careers at Karbon | Karbon
+        publisher: Karbon
+        accessed: 2027-01-01
+        kind: company
+        quote: We’re on a mission to provide innovative tools, share knowledge and facilitate connectivity
+          to empower firms to experience practice excellence.

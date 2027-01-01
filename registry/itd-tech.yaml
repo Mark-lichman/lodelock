@@ -1,0 +1,41 @@
+id: itd-tech
+name: itD Tech
+country: US
+website: https://itdtech.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company's pages say its founder is its CEO. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://itdtech.com/who-we-are
+        title: Woman-Owned Technology Consulting Firm & Software Development Company | itD
+        publisher: itD Tech
+        accessed: 2027-01-01
+        kind: company
+        quote: 20 years ago this year, I founded itD (innovate transform Deliver) to be the company that was
+          impossible to find when I was running teams at big tech brands like Apple and Cisco.
+      - url: https://itdtech.com/
+        title: Digital Transformation & Technology Consulting Firm - Software Development Company | itD
+        publisher: itD Tech
+        accessed: 2027-01-01
+        kind: company
+        quote: Founded by itD's CEO Renée La Londe
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The founder says the company was started to find a better way to meet the needs of clients
+      and team members. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://itdtech.com/who-we-are
+        title: Woman-Owned Technology Consulting Firm & Software Development Company | itD
+        publisher: itD Tech
+        accessed: 2027-01-01
+        kind: company
+        quote: It inspired me to find a better way to meet the needs of both clients and team members.

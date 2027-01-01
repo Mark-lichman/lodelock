@@ -1,0 +1,37 @@
+id: openloophealth
+name: Openloophealth
+country: US
+website: https://openloophealth.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The home page says AI runs through the platform to make clinicians more efficient, support
+      patients and streamline operations. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://openloophealth.com/
+        title: Launch a White-Label Telehealth Company in Days | OpenLoop Health
+        publisher: Openloophealth
+        accessed: 2026-12-31
+        kind: company
+        quote: AI is woven through every layer of OpenLoop — making clinicians more efficient, powering
+          on-demand patient support, and streamlining the operations behind the scenes.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: verified
+    summary: The careers page says the company's work helps solve the healthcare cost crisis. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://openloophealth.com/careers
+        title: OpenLoop Careers | Join the Team
+        publisher: Openloophealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Every line of code you write, clinician you onboard, or client you support helps solve the
+          $4.5 trillion healthcare cost crisis.

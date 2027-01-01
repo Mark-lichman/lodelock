@@ -1,0 +1,51 @@
+id: trustly
+name: Trustly
+country: SE
+website: https://www.trustly.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: private equity owners
+    tags:
+      - venture
+    status: verified
+    summary: The about page lists a private equity investor among the major shareholders. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.trustly.com/us/about-us
+        title: About Us - Trustly
+        publisher: Trustly
+        accessed: 2026-12-31
+        kind: company
+        quote: "Major shareholders: Nordic Capital: A leading private equity investor with a focus on
+          selected regions and sectors where it has extensive experience and proven success."
+  market_pressure:
+    value: private equity backed
+    tags:
+      - medium
+    status: verified
+    summary: A private equity investor is listed as a major shareholder. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.trustly.com/us/about-us
+        title: About Us - Trustly
+        publisher: Trustly
+        accessed: 2026-12-31
+        kind: company
+        quote: "Major shareholders: Nordic Capital: A leading private equity investor with a focus on
+          selected regions and sectors where it has extensive experience and proven success."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states why the company exists. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.trustly.com/us/careers
+        title: Careers - Trustly
+        publisher: Trustly
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to serve consumers, merchants and banks. We simplify incredibly complex challenges
+          and create innovative, trusted payment solutions.

@@ -1,0 +1,36 @@
+id: mfa-incorporated
+name: MFA Incorporated
+country: US
+website: https://mfa-inc.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: farmer-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page describes MFA as a farm supply and marketing cooperative serving
+      farmer/owners. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://mfa-inc.com/about-us
+        title: Made for Agriculture | MFA-inc.
+        publisher: MFA Incorporated
+        accessed: 2026-12-31
+        kind: company
+        quote: MFA Incorporated is a Midwest-based regional farm supply and marketing cooperative serving
+          more than 45,000 farmer/owners in Missouri and adjacent states.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The page says the company is a cooperative with farmer/owners. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://mfa-inc.com/about-us
+        title: Made for Agriculture | MFA-inc.
+        publisher: MFA Incorporated
+        accessed: 2026-12-31
+        kind: company
+        quote: MFA Incorporated is a Midwest-based regional farm supply and marketing cooperative serving
+          more than 45,000 farmer/owners in Missouri and adjacent states.

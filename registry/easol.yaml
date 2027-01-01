@@ -1,0 +1,74 @@
+id: easol
+name: Easol
+country: GB
+website: https://easol.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says investors back the company and names the lead investor of its Series A.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://easol.com/about/
+        title: About - Easol
+        publisher: Easol
+        accessed: 2027-01-01
+        kind: company
+        quote: We closed our Series A with lead investor Tiger Global!
+      - url: https://easol.com/about/
+        title: About - Easol
+        publisher: Easol
+        accessed: 2027-01-01
+        kind: company
+        quote: Easol is backed by the world’s greatest investors behind companies like Stripe, Airbnb,
+          Dropbox, Netflix, Slack, and GoCardless.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says it closed a Series A with a lead investor. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://easol.com/about/
+        title: About - Easol
+        publisher: Easol
+        accessed: 2027-01-01
+        kind: company
+        quote: We closed our Series A with lead investor Tiger Global!
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says AI agents carry out workflows so the customer's team can focus on
+      higher-value work. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://easol.com/
+        title: Easol | The AI Platform for Experience Businesses
+        publisher: Easol
+        accessed: 2027-01-01
+        kind: company
+        quote: Your AI agents carry out workflows on your behalf, supercharging your team to drive revenue
+          and focus on higher-value work.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to give experience creators technology and ownership. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://easol.com/about/
+        title: About - Easol
+        publisher: Easol
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to make Easol an experience commerce platform that puts the technology,
+          ownership, and possibilities in your hands—so you can create experiences that will shape
+          the future.

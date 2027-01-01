@@ -1,0 +1,80 @@
+id: neighborhood-credit-union
+name: Neighborhood Credit Union
+country: US
+website: https://www.myncu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says the credit union is a not-for-profit owned and governed by its members.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.myncu.com/about-us/who-we-are
+        title: Who We Are | Neighborhood Credit Union
+        publisher: Neighborhood Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a not-for-profit owned and governed by the members.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The credit union says its members are its owners and that it does not serve shareholders.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.myncu.com/about-us/best-credit-union-in-dfw
+        title: Best Credit Union in DFW | Neighborhood Credit Union
+        publisher: Neighborhood Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Our members aren't just customers—they're owners.
+      - url: https://www.myncu.com/about-us/best-credit-union-in-dfw
+        title: Best Credit Union in DFW | Neighborhood Credit Union
+        publisher: Neighborhood Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a not-for-profit financial cooperative, our focus is on serving members—not shareholders.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The site describes the credit union as a not-for-profit organization. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.myncu.com/about-us/who-we-are
+        title: Who We Are | Neighborhood Credit Union
+        publisher: Neighborhood Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a not-for-profit organization, we are in the business of helping people achieve their
+          short and long-term financial goals for their families.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The credit union says its goal is not to profit from customers but to help people reach
+      financial goals, and that it aims to develop its staff. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.myncu.com/about-us/who-we-are
+        title: Who We Are | Neighborhood Credit Union
+        publisher: Neighborhood Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Unlike traditional banking institutions, our goal is not to make a profit from our customers.
+          As a not-for-profit organization, we are in the business of helping people achieve their
+          short and long-term financial goals for their families.
+      - url: https://www.myncu.com/about-us/careers
+        title: Careers and Job Openings | Neighborhood Credit Union
+        publisher: Neighborhood Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We aim to develop and motivate the most talented people we can find, giving them the tools
+          and training need to succeed.

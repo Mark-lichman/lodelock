@@ -1,0 +1,34 @@
+id: mintive
+name: Mintive
+country: US
+website: https://www.mintive.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company raised money in a round led by Cowboy Ventures. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mintive.com/about
+        title: "About Mintive: Infrastructure for the agentic enterprise"
+        publisher: Mintive
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised $11 million, most recently in a round led by Cowboy Ventures.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page says a venture firm led the company's latest funding round. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mintive.com/about
+        title: "About Mintive: Infrastructure for the agentic enterprise"
+        publisher: Mintive
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised $11 million, most recently in a round led by Cowboy Ventures.

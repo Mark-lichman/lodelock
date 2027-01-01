@@ -1,0 +1,32 @@
+id: element451
+name: Element451
+country: US
+website: https://element451.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company says its AI agents are designed to support rather than replace admissions
+      staff, with counselors making the decision. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://element451.com/admissions-agents
+        title: "Bolt for Admissions: AI Agents for College Admissions | Element451"
+        publisher: Element451
+        accessed: 2026-12-31
+        kind: company
+        quote: No. AI agents are designed to support, not replace, your staff. They handle routine work so
+          counselors can focus on relationship-building, thoughtful review, and yield strategy.
+      - url: https://element451.com/admissions-agents
+        title: "Bolt for Admissions: AI Agents for College Admissions | Element451"
+        publisher: Element451
+        accessed: 2026-12-31
+        kind: company
+        quote: "Volume doesn't require more readers: the agent does the first read, and your counselors do
+          the second read and make the decision."

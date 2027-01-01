@@ -1,0 +1,20 @@
+id: milhouse-engineering-and-construction-inc
+name: Milhouse Engineering and Construction, Inc.
+country: US
+website: https://milhouseinc.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the group of companies is united by a shared vision to be a positive
+      impact. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://milhouseinc.com/
+        title: Improving Communities - The Milhouse Family of Companies
+        publisher: Milhouse Engineering and Construction, Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: Milhouse is a family of companies united by a shared vision to  be  a positive impact .

@@ -1,0 +1,68 @@
+id: coop-eesti
+name: Coop Eesti
+country: EE
+website: https://www.coop.ee
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by consumers through cooperatives
+    tags:
+      - cooperative
+    status: verified
+    summary: The page says Coop has always been owned by Estonian consumers. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.coop.ee/about-coop-estonia
+        title: About Coop Estonia | Coop
+        publisher: Coop Eesti
+        accessed: 2026-12-31
+        kind: company
+        quote: "Coop is not owned by any one businessman or corporation: it has always been owned by
+          Estonian consumers and currently has nearly 70,000 client-owners."
+  market_pressure:
+    value: low, owned by consumers
+    tags:
+      - low
+    status: verified
+    summary: The page says no businessman or corporation owns Coop and that consumers own it. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.coop.ee/about-coop-estonia
+        title: About Coop Estonia | Coop
+        publisher: Coop Eesti
+        accessed: 2026-12-31
+        kind: company
+        quote: "Coop is not owned by any one businessman or corporation: it has always been owned by
+          Estonian consumers and currently has nearly 70,000 client-owners."
+  capital_allocation:
+    value: reinvests profit
+    tags:
+      - reinvest
+    status: verified
+    summary: The page says profit is used to keep shops open, develop the sales environment and support
+      local communities. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.coop.ee/about-coop-estonia
+        title: About Coop Estonia | Coop
+        publisher: Coop Eesti
+        accessed: 2026-12-31
+        kind: company
+        quote: The greatest difference between cooperatives and private trade is that profit is not a
+          purpose in and of itself – the end goal is to use the profit to keep shops open close to
+          people all over Estonia, to develop the sales environment and to contribute to the
+          development of local communities.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The page says the cooperatives aim to maintain regional communities by improving local
+      trading. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.coop.ee/about-coop-estonia
+        title: About Coop Estonia | Coop
+        publisher: Coop Eesti
+        accessed: 2026-12-31
+        kind: company
+        quote: Coop Estonia’s consumer cooperatives are associations created by the people whose aim is to
+          maintain regional communities by improving local trading.

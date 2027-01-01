@@ -1,0 +1,52 @@
+id: goveagle
+name: GovEagle
+country: US
+website: https://www.goveagle.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is backed by named investment firms. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.goveagle.com/about
+        title: About GovEagle | AI for Government Contractors
+        publisher: GovEagle
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re based in New York City and backed by Y Combinator, Strategic Cyber Ventures and
+          Sorenson Capital.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a person who started the company as CEO and co-founder. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.goveagle.com/about
+        title: About GovEagle | AI for Government Contractors
+        publisher: GovEagle
+        accessed: 2026-12-31
+        kind: company
+        quote: CEO & Co-Founder Akash is a 2x founder and a former product manager at Meta, with a
+          background in federal sales at IBM. He started GovEagle after seeing how often BD teams
+          had to rebuild knowledge that should have moved with the opportunity.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it is backed by venture investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.goveagle.com/about
+        title: About GovEagle | AI for Government Contractors
+        publisher: GovEagle
+        accessed: 2026-12-31
+        kind: company
+        quote: GovEagle is backed by $10M from Y Combinator, Strategic Cyber Ventures, Sorenson Capital and
+          others.

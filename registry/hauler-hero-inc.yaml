@@ -1,0 +1,52 @@
+id: hauler-hero-inc
+name: Hauler Hero Inc.
+country: US
+website: https://www.haulerhero.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company's news page says it raised a Series A round led by Frontier Growth. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.haulerhero.com/news-and-press/
+        title: News & Press | Hauler Hero
+        publisher: Hauler Hero Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: New York–based waste management software company Hauler Hero has raised $16 million in a
+          Series A funding round led by Frontier Growth,
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company's news page says it raised a Series A round led by Frontier Growth. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.haulerhero.com/news-and-press/
+        title: News & Press | Hauler Hero
+        publisher: Hauler Hero Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: New York–based waste management software company Hauler Hero has raised $16 million in a
+          Series A funding round led by Frontier Growth,
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was started because waste haulers were stuck with software
+      not built for their work. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.haulerhero.com/about-us/
+        title: "About Us: Built for Waste Haulers | Hauler Hero"
+        publisher: Hauler Hero Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: We started Hauler Hero because we were tired of watching great operators get stuck with
+          clunky, one-size-fits-all software that was never built for routes, roll-offs, and the
+          back office all at once.

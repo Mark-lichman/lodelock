@@ -1,0 +1,35 @@
+id: giffy
+name: Giffy
+country: NL
+website: https://www.getgiffy.com
+last_reviewed: 2026-12-31
+signals:
+  b_corp:
+    value: Certified B Corp since October 2025
+    tags:
+      - certified
+    status: verified
+    summary: The about page says the company has officially been a B Corp since October 2025. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.getgiffy.com/about
+        title: Giffy maakt waardering zichtbaar.
+        publisher: Giffy
+        accessed: 2026-12-31
+        kind: company
+        quote: Giffy is vanaf oktober 2025 officieel een B Corp.
+  founder_control:
+    value: founder has died
+    tags:
+      - none
+    status: verified
+    summary: The about page says the person who founded the company in 2019 died in 2023. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.getgiffy.com/about
+        title: Giffy maakt waardering zichtbaar.
+        publisher: Giffy
+        accessed: 2026-12-31
+        kind: company
+        quote: Met meer dan 15 jaar ervaring in de cadeaukaartbranche richtte Olivier Chevalier in 2019
+          Giffy op. Olivier overleed in 2023 na een kort ziekbed.

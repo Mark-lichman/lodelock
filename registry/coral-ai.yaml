@@ -1,0 +1,40 @@
+id: coral-ai
+name: Coral AI
+country: US
+website: https://www.trycoral.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The about page says the technology augments clinical staff and does not replace them, with
+      humans in the loop. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.trycoral.ai/about-us
+        title: About Coral – Accelerating Patient Access with AI | Coral
+        publisher: Coral AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Humans in the loop, always Technology augments clinical staff, it doesn't replace them.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states a vision of a healthcare system where administrative work does not delay
+      treatment. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.trycoral.ai/about-us
+        title: About Coral – Accelerating Patient Access with AI | Coral
+        publisher: Coral AI
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our vision: a healthcare system where administrative work happens invisibly in the
+          background, providers focus entirely on patient care, and no one waits weeks for
+          life-saving treatment because of paperwork."

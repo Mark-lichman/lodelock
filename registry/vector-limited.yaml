@@ -1,0 +1,22 @@
+id: vector-limited
+name: Vector Limited
+country: XX
+website: https://vector.co.nz
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: share-listed company
+    tags:
+      - public
+    status: extracted
+    summary: The investors page addresses shareholders and gives a share ticker and dividend
+      information. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://vector.co.nz/investors
+        title: Investors Centre | Vector Limited
+        publisher: Vector Limited
+        accessed: 2026-12-31
+        kind: company
+        quote: For shareholders, analysts and anyone thinking about investing in Vector. You can find
+          information about dividends, financial reporting and reporting dates.

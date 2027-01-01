@@ -1,0 +1,21 @@
+id: bees
+name: BEES
+country: CH
+website: https://www.bees.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make commerce better for retailers and sellers around the
+      world. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.bees.com/careers
+        title: Our Company | BEES
+        publisher: BEES
+        accessed: 2027-01-01
+        kind: company
+        quote: "From every line of code to every partnership - it's all in service of one mission: making
+          commerce better for retailers and sellers around the world."

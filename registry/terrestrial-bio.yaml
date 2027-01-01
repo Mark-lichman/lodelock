@@ -1,0 +1,52 @@
+id: terrestrial-bio
+name: Terrestrial Bio
+country: US
+website: https://www.terrestrialbio.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company has raised grant and venture funding. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.terrestrialbio.com/about-us
+        title: Our Approach | Terrestrial
+        publisher: Terrestrial Bio
+        accessed: 2026-12-31
+        kind: company
+        quote: Terrestrial has raised grant and venture funding from esteemed groups in the biotechnology
+          and healthcare space.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The about page says the company has raised venture funding. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.terrestrialbio.com/about-us
+        title: Our Approach | Terrestrial
+        publisher: Terrestrial Bio
+        accessed: 2026-12-31
+        kind: company
+        quote: Terrestrial has raised grant and venture funding from esteemed groups in the biotechnology
+          and healthcare space.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The contact page states a mission to give patients everywhere access to effective
+      treatments in a convenient, patient-friendly way. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.terrestrialbio.com/contact
+        title: Contact | Terrestrial
+        publisher: Terrestrial Bio
+        accessed: 2026-12-31
+        kind: company
+        quote: We seek committed partners and collaborators who share our mission to enable patients
+          everywhere access to highly effective treatments in a convenient, patient-friendly way.

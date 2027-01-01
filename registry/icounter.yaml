@@ -1,0 +1,73 @@
+id: icounter
+name: Icounter
+country: US
+website: https://icounter.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: investor-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company is backed by investors. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://icounter.com/about
+        title: About iCOUNTER | The Cyber Risk Intelligence Company
+        publisher: Icounter
+        accessed: 2026-12-31
+        kind: company
+        quote: iCOUNTER is backed by investors who understand intelligence, compromise risk, and the future
+          of enterprise security.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The about page says the company is backed by outside investors. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://icounter.com/about
+        title: About iCOUNTER | The Cyber Risk Intelligence Company
+        publisher: Icounter
+        accessed: 2026-12-31
+        kind: company
+        quote: iCOUNTER is backed by investors who understand intelligence, compromise risk, and the future
+          of enterprise security.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: Under a heading on why it exists, the about page says the company helps security teams turn
+      evidence into intelligence before damage reaches the business. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://icounter.com/about
+        title: About iCOUNTER | The Cyber Risk Intelligence Company
+        publisher: Icounter
+        accessed: 2026-12-31
+        kind: company
+        quote: iCOUNTER helps security teams convert evidence and signals into actionable intelligence,
+          using analysis to detect threats and understand how attackers operate before damage
+          reaches the business.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: extracted
+    summary: The about page says its intelligence products automate data processing and reduce manual
+      effort for security analysts. Found by Claude on the company's own pages. Not yet read by a
+      maintainer.
+    sources:
+      - url: https://icounter.com/about
+        title: About iCOUNTER | The Cyber Risk Intelligence Company
+        publisher: Icounter
+        accessed: 2026-12-31
+        kind: company
+        quote: Our operators, security analysts, and executives bring more than two decades of operational
+          experience building intelligence products that automate data processing, reduce manual
+          effort for security analysts, and help teams prioritize critical risks based on
+          exploitability for global organizations.

@@ -1,0 +1,59 @@
+id: clearway-energy
+name: Clearway Energy
+country: US
+website: https://clearwayenergygroup.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: controlled by Clearway Energy Group; listed on NYSE
+    tags:
+      - parent
+      - public
+    status: extracted
+    summary: The about page says Clearway Energy Group owns a controlling interest in Clearway Energy,
+      Inc., whose common stock trades on the New York Stock Exchange. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.clearwayenergygroup.com/about/
+        title: Our team and values - Clearway Energy
+        publisher: Clearway Energy
+        accessed: 2026-12-31
+        kind: company
+        quote: Clearway Energy Group owns a controlling interest in Clearway Energy, Inc. and serves as its
+          supporting sponsor
+      - url: https://www.clearwayenergygroup.com/about/
+        title: Our team and values - Clearway Energy
+        publisher: Clearway Energy
+        accessed: 2026-12-31
+        kind: company
+        quote: Clearway Energy, Inc.’s common stock is traded on the New York Stock Exchange under the
+          symbol CWEN.
+  market_pressure:
+    value: listed on the New York Stock Exchange
+    tags:
+      - high
+    status: extracted
+    summary: The company says its common stock trades on the New York Stock Exchange. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.clearwayenergygroup.com/about/
+        title: Our team and values - Clearway Energy
+        publisher: Clearway Energy
+        accessed: 2026-12-31
+        kind: company
+        quote: Clearway Energy, Inc.’s common stock is traded on the New York Stock Exchange under the
+          symbol CWEN.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make clean, competitive and reliable energy. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.clearwayenergygroup.com/
+        title: Clearway Energy - Leading US clean energy developer & operator
+        publisher: Clearway Energy
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make clean, competitive, and reliable energy.

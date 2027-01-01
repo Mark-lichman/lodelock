@@ -1,0 +1,22 @@
+id: neighborly-software
+name: Neighborly Software
+country: US
+website: https://neighborlysoftware.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission tied to community development and helping communities help
+      people. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.neighborlysoftware.com/about-us/
+        title: About Us - Neighborly Software
+        publisher: Neighborly Software
+        accessed: 2026-12-31
+        kind: company
+        quote: Neighborly Software is on a mission to make a difference, and we believe community
+          development is one of the most powerful ways to create social and economic good. Helping
+          Communities Help People is at the heart of all we do.

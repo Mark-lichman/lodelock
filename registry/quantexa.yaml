@@ -1,0 +1,35 @@
+id: quantexa
+name: Quantexa
+country: GB
+website: https://www.quantexa.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The home page identifies the company's founder as its CEO. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.quantexa.com/
+        title: Quantexa - Uncover the Real World in Your Data
+        publisher: Quantexa
+        accessed: 2026-12-31
+        kind: company
+        quote: Quantexa Founder & CEO Vishal Marria on why trusted context decides whether AI scales.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that it exists to help organizations make explainable decisions. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.quantexa.com/about/
+        title: "Quantexa: Leading Contextual Decision Intelligence"
+        publisher: Quantexa
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to help organizations make every mission-critical decision explainable and grounded
+          in reality.

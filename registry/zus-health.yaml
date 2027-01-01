@@ -1,0 +1,50 @@
+id: zus-health
+name: Zus Health
+country: US
+website: https://zushealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The home page says the company raised Series B funding. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.zushealth.com/
+        title: Healthcare Data Platform for Longitudinal Care | Zus
+        publisher: Zus Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Zus Health Raises $33M in Series B Funding.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company says it raised Series B funding. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://www.zushealth.com/
+        title: Healthcare Data Platform for Longitudinal Care | Zus
+        publisher: Zus Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Zus Health Raises $33M in Series B Funding.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company says it brings information together to help build a health system that works
+      better for everyone. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.zushealth.com/about-us
+        title: Our Story | Zus
+        publisher: Zus Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Zus brings together the information our heroes need to make decisions they can trust and
+          build a health system that works better for everyone.

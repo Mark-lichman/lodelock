@@ -1,0 +1,22 @@
+id: audiomob
+name: Audiomob
+country: GB
+website: https://audiomob.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded on the principle that there is a better way to
+      advertise in games. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://audiomob.com/about
+        title: About | Audiomob
+        publisher: Audiomob
+        accessed: 2026-12-31
+        kind: company
+        quote: "Growing tired of seeing intrusive, interstitial-style ads inside mobile games, Google and
+          Facebook alumni Christian Facey and Wilfrid Obeng founded Audiomob in 2020 with a core
+          principle: that there is a better way to advertise in games."

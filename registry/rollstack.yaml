@@ -1,0 +1,21 @@
+id: rollstack
+name: Rollstack
+country: US
+website: https://www.rollstack.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to transform enterprise reporting. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rollstack.com/about
+        title: "About Us: Building the Next Era of Reporting | Rollstack"
+        publisher: Rollstack
+        accessed: 2026-12-31
+        kind: company
+        quote: Rollstack is on a mission to transform enterprise reporting, with an AI presentation platform
+          that turns trusted data into the decks leaders decide from.

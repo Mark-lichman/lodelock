@@ -1,0 +1,29 @@
+id: eclinical-solutions
+name: eClinical Solutions
+country: XX
+website: https://www.eclinicalsol.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The about page states the company's mission and lists putting its people first as a core
+      value. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.eclinicalsol.com/about/
+        title: Learn More About eClinical - Our Company, Team &amp; Mission
+        publisher: eClinical Solutions
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission: To make clinical research data acquisition and analysis easy and intelligent to
+          help bring new treatments to patients faster."
+      - url: https://www.eclinicalsol.com/about/
+        title: Learn More About eClinical - Our Company, Team &amp; Mission
+        publisher: eClinical Solutions
+        accessed: 2026-12-31
+        kind: company
+        quote: We put our people first in everything we do.

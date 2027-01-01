@@ -1,0 +1,49 @@
+id: calhoun-liberty-credit-union
+name: Calhoun Liberty Credit Union
+country: US
+website: https://calhounlibertycu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned credit union
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says the credit union is owned by its members, not shareholders. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://calhounlibertycu.com/about-clcu/
+        title: Credit Union Serving Florida | Calhoun Liberty Credit Union
+        publisher: Calhoun Liberty Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a credit union, we are owned by our members, not shareholders.
+  market_pressure:
+    value: "low: owned by its members"
+    tags:
+      - low
+    status: verified
+    summary: The site says the credit union is owned by its members, not shareholders. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://calhounlibertycu.com/about-clcu/
+        title: Credit Union Serving Florida | Calhoun Liberty Credit Union
+        publisher: Calhoun Liberty Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a credit union, we are owned by our members, not shareholders.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the credit union exists to give members financial solutions and
+      support. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://calhounlibertycu.com/about-clcu/
+        title: Credit Union Serving Florida | Calhoun Liberty Credit Union
+        publisher: Calhoun Liberty Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Built on strong community values and personalized service, we exist to provide our members
+          with reliable financial solutions and the support they need to thrive.

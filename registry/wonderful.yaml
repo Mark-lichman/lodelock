@@ -1,0 +1,50 @@
+id: wonderful
+name: Wonderful
+country: NL
+website: https://www.wonderful.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company's backers include venture firms. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.wonderful.ai/about-us
+        title: About Wonderful | The engine behind enterprise AI transformation
+        publisher: Wonderful
+        accessed: 2026-12-31
+        kind: company
+        quote: Our backers include highly accomplished venture firms and some of the world’s most
+          exceptional founders and builders.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The about page says venture firms back the company. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.wonderful.ai/about-us
+        title: About Wonderful | The engine behind enterprise AI transformation
+        publisher: Wonderful
+        accessed: 2026-12-31
+        kind: company
+        quote: Our backers include highly accomplished venture firms and some of the world’s most
+          exceptional founders and builders.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company's mission. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.wonderful.ai/about-us
+        title: About Wonderful | The engine behind enterprise AI transformation
+        publisher: Wonderful
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to unlock the full potential of the organizations our world runs on.

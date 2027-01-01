@@ -1,0 +1,21 @@
+id: cherry-technologies-inc
+name: Cherry Technologies, Inc.
+country: US
+website: https://withcherry.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it exists to serve health and wellness providers. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://withcherry.com/about-us
+        title: About Cherry - Growing Provider Revenue & Expanding Access to Care
+        publisher: Cherry Technologies, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to serve our health and wellness providers through an exceptional product and
+          experience.

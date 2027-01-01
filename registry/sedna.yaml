@@ -1,0 +1,50 @@
+id: sedna
+name: Sedna
+country: GB
+website: https://sedna.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names venture investors and SAP as backers. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://sedna.com/about-us
+        title: About Sedna | Our story, mission, values, and leadership.
+        publisher: Sedna
+        accessed: 2027-01-01
+        kind: company
+        quote: The company is backed by Insight Partners, GK Goh Ventures, Stride VC, Chalfen Ventures and
+          SAP.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company says venture investors back it. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://sedna.com/about-us
+        title: About Sedna | Our story, mission, values, and leadership.
+        publisher: Sedna
+        accessed: 2027-01-01
+        kind: company
+        quote: The company is backed by Insight Partners, GK Goh Ventures, Stride VC, Chalfen Ventures and
+          SAP.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The home page says its AI agents do work and its assistants advise, while the customer's
+      people decide. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://sedna.com/
+        title: Sedna | The Intelligent Operating System for Shipping
+        publisher: Sedna
+        accessed: 2027-01-01
+        kind: company
+        quote: AI Agents work. AI Assistants advise. Your people decide.

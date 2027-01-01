@@ -1,0 +1,66 @@
+id: dutrac-community-credit-union
+name: DuTrac Community Credit Union
+country: US
+website: https://www.dutrac.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says people who become members also become owners. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dutrac.org/connect/about-dutrac/
+        title: About Us | DuTrac Community Credit Union
+        publisher: DuTrac Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: When you become a DuTrac member, you also become an owner.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The about page describes the credit union as a not-for-profit cooperative. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dutrac.org/connect/about-dutrac/
+        title: About Us | DuTrac Community Credit Union
+        publisher: DuTrac Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, we serve individuals and families in a 34-county area and continue to be a
+          not-for-profit cooperative, existing solely to serve nearly 50,000 members rather than to
+          maximize corporate profits.
+  market_pressure:
+    value: low, owned by its members
+    tags:
+      - low
+    status: verified
+    summary: The about page says members are owners of the credit union. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dutrac.org/connect/about-dutrac/
+        title: About Us | DuTrac Community Credit Union
+        publisher: DuTrac Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: When you become a DuTrac member, you also become an owner.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says employees founded the credit union to give coworkers an alternative to
+      for-profit financial institutions. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.dutrac.org/connect/about-dutrac/
+        title: About Us | DuTrac Community Credit Union
+        publisher: DuTrac Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: DuTrac was founded by John Deere Dubuque Tractor Works employees who wanted to offer their
+          coworkers an alternative to commercial banks and other for-profit financial institutions.

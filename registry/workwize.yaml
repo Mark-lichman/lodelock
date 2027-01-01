@@ -1,0 +1,49 @@
+id: workwize
+name: Workwize
+country: NL
+website: https://goworkwize.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company's timeline lists a Series A round with named investors. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.goworkwize.com/about
+        title: About Workwize
+        publisher: Workwize
+        accessed: 2027-01-01
+        kind: company
+        quote: $13M Series A (Klass Capital, Peak, GEF)
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company reports a Series A round from named investors. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.goworkwize.com/about
+        title: About Workwize
+        publisher: Workwize
+        accessed: 2027-01-01
+        kind: company
+        quote: $13M Series A (Klass Capital, Peak, GEF)
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The company states an aim to build autonomous infrastructure to manage the world's IT.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.goworkwize.com/about
+        title: About Workwize
+        publisher: Workwize
+        accessed: 2027-01-01
+        kind: company
+        quote: Workwize aims to build intelligent autonomous infrastructure to manage the world’s IT.

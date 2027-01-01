@@ -1,0 +1,36 @@
+id: k18-hair
+name: K18 Hair
+country: US
+website: https://k18hair.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page attributes a quote to a person identified as co-founder and CEO. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.k18hair.com/pages/careers
+        title: Careers | K18Hair
+        publisher: K18 Hair
+        accessed: 2027-01-01
+        kind: company
+        quote: "\"It is said that it takes a whole orchestra to play a symphony, and that's true at K18.\"
+          -Suveen Sahib, Co-founder and CEO of K18"
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to free people from the limits of current haircare
+      through science. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.k18hair.com/pages/careers
+        title: Careers | K18Hair
+        publisher: K18 Hair
+        accessed: 2027-01-01
+        kind: company
+        quote: We are on a mission to liberate you from the constraints of modern haircare and empower you
+          with science to unlock a fearlessness in self-expression

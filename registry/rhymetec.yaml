@@ -1,0 +1,36 @@
+id: rhymetec
+name: Rhymetec
+country: US
+website: https://rhymetec.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: A letter on the about page is signed by the founder as Founder and CEO of the company.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://rhymetec.com/about/
+        title: About Our Cybersecurity Company | Rhymetec
+        publisher: Rhymetec
+        accessed: 2026-12-31
+        kind: company
+        quote: Just the same way Rhymetec has done. Justin Rende, Founder & CEO
+  founder_mission:
+    value: states what it is building toward
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it is building a world where cyber security is managed through a
+      partnership that lets companies grow. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://rhymetec.com/about/
+        title: About Our Cybersecurity Company | Rhymetec
+        publisher: Rhymetec
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re building a world where cyber safety and security are managed by a partnership so
+          seamless that companies can move with total freedom and grow without limits.

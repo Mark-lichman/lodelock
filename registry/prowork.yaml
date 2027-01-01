@@ -1,0 +1,48 @@
+id: prowork
+name: Prowork
+country: US
+website: https://prowork.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is backed by investors and names a venture firm. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://prowork.ai/about
+        title: About Prowork (formerly Parabola)
+        publisher: Prowork
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by incredible investors. Flexport Ventures
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page names a venture firm among the company's investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://prowork.ai/about
+        title: About Prowork (formerly Parabola)
+        publisher: Prowork
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by incredible investors. Flexport Ventures
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a mission to empower operators. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://prowork.ai/
+        title: Prowork (formerly Parabola) | AI for Finance and Operations
+        publisher: Prowork
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission to empower operators

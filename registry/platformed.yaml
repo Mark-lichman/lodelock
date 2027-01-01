@@ -1,0 +1,85 @@
+id: platformed
+name: Platformed
+country: GB
+website: https://platformed.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The careers page says the company is backed by seed venture capital firms and angels. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://platformed.com/careers
+        title: Careers at Platformed
+        publisher: Platformed
+        accessed: 2026-12-31
+        kind: company
+        quote: We're backed by world-leading seed VCs, alongside some of the best angels and operators
+          around.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://platformed.com/about
+        title: About Platformed - AI for audit firms
+        publisher: Platformed
+        accessed: 2026-12-31
+        kind: company
+        quote: Co-founder & CEO Henry is a veteran founder with experience building technology for regulated
+          enterprises.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The careers page says venture capital firms back the company. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://platformed.com/careers
+        title: Careers at Platformed
+        publisher: Platformed
+        accessed: 2026-12-31
+        kind: company
+        quote: We're backed by world-leading seed VCs, alongside some of the best angels and operators
+          around.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The about page says AI takes on more of the work while auditors keep control, review and
+      approval. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://platformed.com/about
+        title: About Platformed - AI for audit firms
+        publisher: Platformed
+        accessed: 2026-12-31
+        kind: company
+        quote: As AI takes on more of the work, auditors remain in control. Conclusions are linked to
+          evidence, work follows the firm's methodology, and review and approval remain in auditors'
+          hands.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded to bring AI advances to the audit profession.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://platformed.com/about
+        title: About Platformed - AI for audit firms
+        publisher: Platformed
+        accessed: 2026-12-31
+        kind: company
+        quote: They founded Platformed in London in 2023 to bring advances in AI to an audit profession long
+          underserved by technology.

@@ -1,0 +1,21 @@
+id: eliza
+name: Eliza
+country: US
+website: https://eliza.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The company says the agents it builds take actions across a customer's tools, with human
+      review built in. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://eliza.com/
+        title: Eliza - Enterprise AI Consulting & Implementation | OpenAI Services Partner
+        publisher: Eliza
+        accessed: 2026-12-31
+        kind: company
+        quote: Our agents draft, triage, route, and take action across your tools, with permissions, human
+          review, and testing built in.

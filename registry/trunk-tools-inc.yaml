@@ -1,0 +1,67 @@
+id: trunk-tools-inc
+name: Trunk Tools, Inc.
+country: US
+website: https://trunktools.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says venture capital firms and industry investors have funded the company.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://trunktools.com/about/
+        title: About | Construction AI, built by builders | Trunk Tools
+        publisher: Trunk Tools, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Over $70M raised from leading VCs and industry investors to transform outdated construction
+          workflows
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The about page says venture capital firms have funded the company. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://trunktools.com/about/
+        title: About | Construction AI, built by builders | Trunk Tools
+        publisher: Trunk Tools, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Over $70M raised from leading VCs and industry investors to transform outdated construction
+          workflows
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The about page says its AI takes document work off construction teams so they can build.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://trunktools.com/about/
+        title: About | Construction AI, built by builders | Trunk Tools
+        publisher: Trunk Tools, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: So we built AI that takes the document work off their plate. Let builders build.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to let project leaders lead from the field rather than
+      chase information. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://trunktools.com/about/
+        title: About | Construction AI, built by builders | Trunk Tools
+        publisher: Trunk Tools, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to let the people running projects lead from the field, not chase information
+          across it.

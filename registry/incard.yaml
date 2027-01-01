@@ -1,0 +1,20 @@
+id: incard
+name: Incard
+country: GB
+website: https://www.incard.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a mission to become a financial operating system for the digital-first
+      economy. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.incard.com/
+        title: Incard — Business accounts, cards & cashback for modern operators
+        publisher: Incard
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission: to become the world's first financial OS powering the digital-first economy."

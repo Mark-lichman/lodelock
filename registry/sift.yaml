@@ -1,0 +1,49 @@
+id: sift
+name: Sift
+country: US
+website: https://sift.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page names its venture investors. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://sift.com/company/
+        title: "About Sift: Fraud Prevention Company Trusted by 700+ Brands"
+        publisher: Sift
+        accessed: 2026-12-31
+        kind: company
+        quote: Sift is backed by Insight Partners, Union Square Ventures, Spark Capital, and Stripes.
+  market_pressure:
+    value: medium, venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it has venture investors. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://sift.com/company/
+        title: "About Sift: Fraud Prevention Company Trusted by 700+ Brands"
+        publisher: Sift
+        accessed: 2026-12-31
+        kind: company
+        quote: Sift is backed by Insight Partners, Union Square Ventures, Spark Capital, and Stripes.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that it started with a mission to help online businesses tell customers
+      from fraudsters. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://sift.com/company/
+        title: "About Sift: Fraud Prevention Company Trusted by 700+ Brands"
+        publisher: Sift
+        accessed: 2026-12-31
+        kind: company
+        quote: "Sift started with a clear mission: help online businesses distinguish legitimate customers
+          from fraudsters in real time."

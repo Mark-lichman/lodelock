@@ -1,0 +1,21 @@
+id: bbbank
+name: BBBank
+country: DE
+website: https://www.bbbank.de
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The bank says it works to make banking a bit better for its customers every day. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bbbank.de/karriere.html
+        title: Karriere - BBBank
+        publisher: BBBank
+        accessed: 2026-12-31
+        kind: company
+        quote: Wir setzen uns dafür ein, das Banking für unsere Kundinnen und Kunden jeden Tag ein Stück
+          besser zu machen – BETTER BANKING eben.

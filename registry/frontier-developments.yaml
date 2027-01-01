@@ -1,0 +1,52 @@
+id: frontier-developments
+name: Frontier Developments
+country: GB
+website: https://frontier.co.uk
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: listed on AIM
+    tags:
+      - public
+    status: verified
+    summary: The company says it is a public limited company listed on the Alternative Investment Market
+      of the London Stock Exchange. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.frontier.co.uk/about-us
+        title: About Us - Frontier Developments plc.
+        publisher: Frontier Developments
+        accessed: 2027-01-01
+        kind: company
+        quote: Frontier Developments plc, trading as Frontier or Frontier Developments, is a public limited
+          company incorporated in the United Kingdom, and is listed on the Alternative Investment
+          Market ("AIM") of the London Stock Exchange under the stock symbol FDEV.
+  market_pressure:
+    value: listed company
+    tags:
+      - high
+    status: verified
+    summary: The company is listed on the London Stock Exchange's AIM market. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.frontier.co.uk/about-us
+        title: About Us - Frontier Developments plc.
+        publisher: Frontier Developments
+        accessed: 2027-01-01
+        kind: company
+        quote: Frontier Developments plc, trading as Frontier or Frontier Developments, is a public limited
+          company incorporated in the United Kingdom, and is listed on the Alternative Investment
+          Market ("AIM") of the London Stock Exchange under the stock symbol FDEV.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to create games that delight players. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.frontier.co.uk/
+        title: Frontier Developments plc. - Endlessly Creative Videogames - Frontier Developments plc.
+        publisher: Frontier Developments
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to create games which continuously delight our players.

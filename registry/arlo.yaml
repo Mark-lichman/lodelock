@@ -1,0 +1,27 @@
+id: arlo
+name: Arlo
+country: US
+website: https://joinarlo.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The company says it was started to rethink how health insurance works and aims to cover 1
+      million lives in five years. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.joinarlo.com/about
+        title: Arlo | About Us
+        publisher: Arlo
+        accessed: 2026-12-31
+        kind: company
+        quote: We started Arlo to rethink how health insurance should work.
+      - url: https://www.joinarlo.com/about
+        title: Arlo | About Us
+        publisher: Arlo
+        accessed: 2026-12-31
+        kind: company
+        quote: Our goal is 1 million lives in the next 5 years—join us for the build.

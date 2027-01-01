@@ -1,0 +1,67 @@
+id: growmark
+name: Growmark
+country: US
+website: https://www.growmark.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: cooperative owned by the growers it serves
+    tags:
+      - cooperative
+    status: verified
+    summary: The sustainability page says the cooperative system is owned by the growers it serves.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.growmark.com/who-we-are/sustainability
+        title: Sustainability | GROWMARK
+        publisher: Growmark
+        accessed: 2026-12-31
+        kind: company
+        quote: We're owned by the growers we serve, which means our long-term success is directly tied to
+          the health of agriculture and the communities we support.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is owned by the growers it serves. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.growmark.com/who-we-are/sustainability
+        title: Sustainability | GROWMARK
+        publisher: Growmark
+        accessed: 2026-12-31
+        kind: company
+        quote: We're owned by the growers we serve, which means our long-term success is directly tied to
+          the health of agriculture and the communities we support.
+  founder_mission:
+    value: states a mission to help feed and fuel the world
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states a mission of helping feed and fuel the world. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.growmark.com/who-we-are/our-brands
+        title: Our Brands | GROWMARK
+        publisher: Growmark
+        accessed: 2026-12-31
+        kind: company
+        quote: Together, our brands strengthen the GROWMARK network and support our mission of helping feed
+          and fuel the world.
+      - url: https://www.growmark.com/who-we-are/sustainability
+        title: Sustainability | GROWMARK
+        publisher: Growmark
+        accessed: 2026-12-31
+        kind: company
+        quote: This cooperative structure allows us to invest in practices and initiatives that benefit
+          members and communities, not just shareholders, and to prioritize long-term stewardship
+          over short-term gains.
+      - url: https://www.growmark.com/who-we-are
+        title: Who We Are | GROWMARK
+        publisher: Growmark
+        accessed: 2026-12-31
+        kind: company
+        quote: We aim to be the best agricultural cooperative system in North America and improve the
+          long-term profitability of our member-owners.

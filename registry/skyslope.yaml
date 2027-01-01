@@ -1,0 +1,34 @@
+id: skyslope
+name: SkySlope
+country: US
+website: https://skyslope.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: owned by Fidelity National Financial
+    tags:
+      - parent
+    status: verified
+    summary: The company timeline says Fidelity National Financial acquired the company. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://skyslope.com/company/
+        title: Company - SkySlope - Real Estate Transaction Management
+        publisher: SkySlope
+        accessed: 2027-01-01
+        kind: company
+        quote: In October, SkySlope is acquired by Fidelity National Financial, FNF (NYSE).
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to build an autonomous transaction platform. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://skyslope.com/company/
+        title: Company - SkySlope - Real Estate Transaction Management
+        publisher: SkySlope
+        accessed: 2027-01-01
+        kind: company
+        quote: At SkySlope, we're on a mission to create the most powerful autonomous transaction platform.

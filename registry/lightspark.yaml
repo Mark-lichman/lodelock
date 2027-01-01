@@ -1,0 +1,21 @@
+id: lightspark
+name: Lightspark
+country: US
+website: https://www.lightspark.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it is building toward a world without inefficiency and outdated
+      intermediaries in payments. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lightspark.com/about
+        title: About Lightspark | The money API for platforms, apps, and agents
+        publisher: Lightspark
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re building toward a world free of inefficiency and of intermediaries that have outlived
+          their purpose.

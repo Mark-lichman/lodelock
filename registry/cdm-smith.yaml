@@ -1,0 +1,51 @@
+id: cdm-smith
+name: CDM Smith
+country: US
+website: https://www.cdmsmith.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The about page says the company is employee-owned. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.cdmsmith.com/about-us
+        title: About Us | CDM Smith
+        publisher: CDM Smith
+        accessed: 2026-12-31
+        kind: company
+        quote: CDM Smith is employee-owned, instilling pride in our work and allowing us the freedom and
+          independence to put our clients first.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: extracted
+    summary: The company says it is employee-owned and will remain privately owned. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.cdmsmith.com/about-us
+        title: About Us | CDM Smith
+        publisher: CDM Smith
+        accessed: 2026-12-31
+        kind: company
+        quote: CDM Smith will remain a privately owned firm, free to determine our own direction and
+          committed to building a stronger enterprise for each future generation.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - long_term_intent
+    status: verified
+    summary: The about page says the firm will remain privately owned and free to set its own direction
+      for future generations. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cdmsmith.com/about-us
+        title: About Us | CDM Smith
+        publisher: CDM Smith
+        accessed: 2026-12-31
+        kind: company
+        quote: CDM Smith will remain a privately owned firm, free to determine our own direction and
+          committed to building a stronger enterprise for each future generation.

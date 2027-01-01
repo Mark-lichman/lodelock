@@ -1,0 +1,45 @@
+id: point32health
+name: Point32Health
+country: US
+website: https://www.point32health.org
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The company describes itself as a nonprofit health and well-being organization. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.point32health.org/
+        title: Point32Health Home | Point32Health
+        publisher: Point32Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Point32Health is a leading nonprofit health and well-being organization, delivering a better
+          health care experience to the communities we serve.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The company states its purpose of guiding and empowering healthier lives, and says it
+      prioritizes inclusive colleague experiences, belonging and fairness. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.point32health.org/who-we-are/about-point32health/our-story
+        title: Our story | Point32Health
+        publisher: Point32Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Serving nearly 2 million members, our purpose is to guide and empower healthier lives.
+      - url: https://www.point32health.org/who-we-are/about-point32health/our-values
+        title: Our values | Point32Health
+        publisher: Point32Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe when our people thrive, our organization thrives . We prioritize meaningful and
+          inclusive colleague experiences, belonging and fairness alongside health and financial
+          outcomes.

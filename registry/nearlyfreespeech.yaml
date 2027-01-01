@@ -1,0 +1,59 @@
+id: nearlyfreespeech
+name: NearlyFreeSpeech
+country: XX
+website: https://www.nearlyfreespeech.net
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  mission_drive:
+    value: member-paid, no advertisers
+    tags:
+      - present
+    status: verified
+    summary: The about page says members pay for hosting, so the company has no advertisers to answer
+      to. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nearlyfreespeech.net/about/
+        title: About Us - NearlyFreeSpeech.NET Web Hosting
+        publisher: NearlyFreeSpeech
+        accessed: 2026-12-31
+        kind: company
+        quote: And, unlike social media, people pay us to host their sites. So we don't have advertisers to
+          placate.
+  capital_allocation:
+    value: reinvests profits
+    tags:
+      - reinvest
+    status: verified
+    summary: The about page says the company tends to reinvest the profits it makes in innovation and
+      equipment. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nearlyfreespeech.net/about/
+        title: About Us - NearlyFreeSpeech.NET Web Hosting
+        publisher: NearlyFreeSpeech
+        accessed: 2026-12-31
+        kind: company
+        quote: However, beyond the occasional pizza, we tend to reinvest what profits we make, be it
+          spending money on innovation, newer equipment sooner, or similar improvements.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - customer_funded
+    status: verified
+    summary: The about page states what the company is about and says its members pay for the service.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nearlyfreespeech.net/about/
+        title: About Us - NearlyFreeSpeech.NET Web Hosting
+        publisher: NearlyFreeSpeech
+        accessed: 2026-12-31
+        kind: company
+        quote: "NearlyFreeSpeech.NET is about three things: fairness, innovation, and free speech."
+      - url: https://www.nearlyfreespeech.net/about/
+        title: About Us - NearlyFreeSpeech.NET Web Hosting
+        publisher: NearlyFreeSpeech
+        accessed: 2026-12-31
+        kind: company
+        quote: And, unlike social media, people pay us to host their sites. So we don't have advertisers to
+          placate.

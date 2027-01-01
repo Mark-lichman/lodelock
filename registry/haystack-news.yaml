@@ -1,0 +1,21 @@
+id: haystack-news
+name: Haystack News
+country: US
+website: https://www.haystack.tv
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the service was started because trusted, high-quality news was hard to
+      stream. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.haystack.tv/
+        title: Haystack News | Watch 400+ Local and World News Channels Free
+        publisher: Haystack News
+        accessed: 2026-12-31
+        kind: company
+        quote: Haystack News was born in 2015 because it was hard to stream high-quality, trusted news
+          without sifting through masses of irrelevant video.

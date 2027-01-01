@@ -1,0 +1,51 @@
+id: the-trade-desk
+name: The Trade Desk
+country: US
+website: https://thetradedesk.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: publicly listed since 2016
+    tags:
+      - public
+    status: extracted
+    summary: The leadership page says the company had an IPO in 2016. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.thetradedesk.com/about-us/our-leadership
+        title: Our Leadership | The Trade Desk
+        publisher: The Trade Desk
+        accessed: 2027-01-01
+        kind: company
+        quote: Following a successful IPO in 2016, the company has experienced rapid growth with operations
+          across 24 markets around the world.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The leadership page says a co-founder is Chief Executive Officer and Board Chairman.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.thetradedesk.com/about-us/our-leadership
+        title: Our Leadership | The Trade Desk
+        publisher: The Trade Desk
+        accessed: 2027-01-01
+        kind: company
+        quote: Jeff Green is the Co-Founder, Chief Executive Officer and Board Chairman of The Trade Desk,
+          the world’s largest independent demand-side platform for media buying.
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: extracted
+    summary: The company has had an IPO and is publicly listed. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.thetradedesk.com/about-us/our-leadership
+        title: Our Leadership | The Trade Desk
+        publisher: The Trade Desk
+        accessed: 2027-01-01
+        kind: company
+        quote: Following a successful IPO in 2016, the company has experienced rapid growth with operations
+          across 24 markets around the world.

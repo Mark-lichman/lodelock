@@ -1,0 +1,37 @@
+id: think-of
+name: Think of
+country: US
+website: https://thinkofus.org
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The home page names the organization's founder as its CEO. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.thinkofus.org/
+        title: Think of Us - Welcome
+        publisher: Think of
+        accessed: 2027-01-01
+        kind: company
+        quote: CEO & Founder Sixto Cancel delivers a TED talk on kinship care
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The careers page says the organization is on a mission to re-architect the foster care
+      system. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.thinkofus.org/who-we-are/careers/careers
+        title: Join us at the forefront of change in child welfare
+        publisher: Think of
+        accessed: 2027-01-01
+        kind: company
+        quote: Think of Us (TOU) is a research and design lab on a mission to fundamentally re-architect the
+          foster care system as we know it, powered by the data, leadership and insights of people
+          with lived experience.

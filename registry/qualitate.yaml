@@ -1,0 +1,34 @@
+id: qualitate
+name: Qualitate
+country: US
+website: https://qualitate.io
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page says the company raised $25M from Insight Partners. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.qualitate.io/
+        title: Continuous Primary Intelligence · Qualitate
+        publisher: Qualitate
+        accessed: 2026-12-31
+        kind: company
+        quote: Qualitate raises $25M from Insight Partners to scale AI-native primary research
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The home page says the company raised $25M from Insight Partners. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.qualitate.io/
+        title: Continuous Primary Intelligence · Qualitate
+        publisher: Qualitate
+        accessed: 2026-12-31
+        kind: company
+        quote: Qualitate raises $25M from Insight Partners to scale AI-native primary research

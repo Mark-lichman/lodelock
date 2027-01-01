@@ -1,0 +1,66 @@
+id: crane-credit-union
+name: Crane Credit Union
+country: US
+website: https://www.cranecu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The membership page says the credit union is owned by its members. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cranecu.org/about-us/become-a-member/
+        title: Become a Member - Crane Credit Union
+        publisher: Crane Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a non-profit owned by its members, Crane Credit Union can offer better rates, low- to
+          no-cost services and a stronger, more personal relationship between members and staff.
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The careers page says the credit union is a not-for-profit financial cooperative. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cranecu.org/about-us/employment-opportunities/
+        title: Employment Opportunities - Crane Credit Union
+        publisher: Crane Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a member-focused, not-for-profit financial cooperative, we exist to serve the needs of our
+          members, not shareholders.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The credit union says it is owned by its members. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.cranecu.org/about-us/become-a-member/
+        title: Become a Member - Crane Credit Union
+        publisher: Crane Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a non-profit owned by its members, Crane Credit Union can offer better rates, low- to
+          no-cost services and a stronger, more personal relationship between members and staff.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - growth_culture
+    status: verified
+    summary: The careers page says the credit union supports employee growth through training and career
+      development. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cranecu.org/about-us/employment-opportunities/
+        title: Employment Opportunities - Crane Credit Union
+        publisher: Crane Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We support the growth of our employees through ongoing training, leadership opportunities and
+          access to career development resources.

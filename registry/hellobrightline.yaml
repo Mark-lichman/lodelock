@@ -1,0 +1,61 @@
+id: hellobrightline
+name: Hellobrightline
+country: XX
+website: https://www.brightline.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The about page says the company was started by a co-founder and lists that person as
+      Founder and CEO. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.brightline.com/about-us/
+        title: Brightline's Mission to Transform Pediatric Mental Health
+        publisher: Hellobrightline
+        accessed: 2026-12-31
+        kind: company
+        quote: Brightline was started by our co-founder, Naomi Allen, when her young son started showing
+          signs of anxiety.
+      - url: https://www.brightline.com/about-us/
+        title: Brightline's Mission to Transform Pediatric Mental Health
+        publisher: Hellobrightline
+        accessed: 2026-12-31
+        kind: company
+        quote: 2025 — Naomi Allen, Founder and CEO
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The company says why it was built, states a vision of mental health care for all children,
+      teens and families, and commits to an environment where employees have an equal opportunity to
+      thrive. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.brightline.com/about-us/
+        title: Brightline's Mission to Transform Pediatric Mental Health
+        publisher: Hellobrightline
+        accessed: 2026-12-31
+        kind: company
+        quote: The whole family could feel the ripple effects of fear and worry, and Naomi knew other
+          parents were in the same position — so she built Brightline to clear the path to better
+          mental health.
+      - url: https://www.brightline.com/about-us/our-culture/
+        title: Mission, Vision, Values, & Our Culture | Brightline
+        publisher: Hellobrightline
+        accessed: 2026-12-31
+        kind: company
+        quote: To create a brighter future with exceptional mental health care for all children, teens, and
+          families.
+      - url: https://www.brightline.com/about-us/our-culture/
+        title: Mission, Vision, Values, & Our Culture | Brightline
+        publisher: Hellobrightline
+        accessed: 2026-12-31
+        kind: company
+        quote: Creating an environment that encourages our employees to show up authentically, reach their
+          highest potential, and have an equal opportunity to thrive

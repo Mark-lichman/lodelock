@@ -1,0 +1,21 @@
+id: build-ai
+name: Build AI
+country: US
+website: https://build.ai
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The privacy notice says the company is a Delaware public benefit corporation. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.build.ai/privacy
+        title: legal page
+        publisher: Build AI
+        accessed: 2026-12-31
+        kind: company
+        quote: is a Delaware public benefit corporation at 2261 Market Street, Ste 85859, San Francisco, CA
+          94114.

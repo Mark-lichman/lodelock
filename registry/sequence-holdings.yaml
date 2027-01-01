@@ -1,0 +1,53 @@
+id: sequence-holdings
+name: Sequence Holdings
+country: XX
+website: https://seqholdings.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page names investment firms and a family office that back the company. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://seqholdings.com/about/
+        title: About | Sequence Holdings
+        publisher: Sequence Holdings
+        accessed: 2026-12-31
+        kind: company
+        quote: Sequence is based in New York City and backed by Affinity Partners, Conviction, Dell Family
+          Office, Lux Capital, 8VC, and others.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The about page names venture investors that back the company. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://seqholdings.com/about/
+        title: About | Sequence Holdings
+        publisher: Sequence Holdings
+        accessed: 2026-12-31
+        kind: company
+        quote: Sequence is based in New York City and backed by Affinity Partners, Conviction, Dell Family
+          Office, Lux Capital, 8VC, and others.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: extracted
+    summary: The about page says the company elevates human talent and judgment and does not replace it.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://seqholdings.com/about/
+        title: About | Sequence Holdings
+        publisher: Sequence Holdings
+        accessed: 2026-12-31
+        kind: company
+        quote: We elevate – not replace – human talent and judgment.

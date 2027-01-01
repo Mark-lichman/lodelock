@@ -1,0 +1,51 @@
+id: inference
+name: Inference
+country: US
+website: https://inference.net
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The company page says venture capital firms and industry experts back the company. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://inference.net/company/
+        title: About Inference.net
+        publisher: Inference
+        accessed: 2026-12-31
+        kind: company
+        quote: Inference.net is backed by top venture capital firms and industry experts.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company says it is backed by venture capital firms. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://inference.net/company/
+        title: About Inference.net
+        publisher: Inference
+        accessed: 2026-12-31
+        kind: company
+        quote: Inference.net is backed by top venture capital firms and industry experts.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says efficient markets for AI inference will spread AI and lead to human
+      flourishing, and that it aims to speed this up. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://inference.net/company/
+        title: About Inference.net
+        publisher: Inference
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe efficient markets for AI inference will drive the widespread proliferation of
+          artificial intelligence over the next decades, leading to unprecedented human flourishing
+          on Earth and beyond. We aim to accelerate this process.

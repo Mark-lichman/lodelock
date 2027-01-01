@@ -1,0 +1,21 @@
+id: rmci
+name: RMCI
+country: US
+website: https://rmci.us
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: Nox Group company
+    tags:
+      - parent
+    status: verified
+    summary: The company says it is a Nox Group company. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://rmci.us/
+        title: RMCI a self-perform general contractor specializing in water, wastewater, and industrial
+          projects.
+        publisher: RMCI
+        accessed: 2027-01-01
+        kind: company
+        quote: As a Nox Group company, RMCI is dedicated to humanizing construction.

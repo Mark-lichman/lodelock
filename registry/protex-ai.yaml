@@ -1,0 +1,21 @@
+id: protex-ai
+name: Protex AI
+country: IE
+website: https://www.protex.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: The careers page says the company is AI-first and welcomes candidates using AI tools to
+      prepare. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.protex.ai/careers
+        title: Careers | Protex AI
+        publisher: Protex AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Yes. We’re an AI-first company, and you’re welcome to use AI tools to research, prepare and
+          test your ideas.

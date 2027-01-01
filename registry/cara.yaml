@@ -1,0 +1,24 @@
+id: cara
+name: Cara
+country: US
+website: https://www.getcara.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says the product automates manual tasks and workflows so agency teams can
+      focus on production and customer relationships. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.getcara.ai/
+        title: Cara AI | AI for Insurance Agencies & Brokerages
+        publisher: Cara
+        accessed: 2026-12-31
+        kind: company
+        quote: It automates daily manual tasks, client requests, and new sale and renewal workflows, so your
+          team can focus on premium production and customer relationships.

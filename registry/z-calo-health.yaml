@@ -1,0 +1,62 @@
+id: z-calo-health
+name: Zócalo Health
+country: US
+website: https://zocalo.health
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: investor-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The careers page says the company is backed by healthcare and social impact investors.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://zocalo.health/careers
+        title: Jobs
+        publisher: Zócalo Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 2021 on the idea that our communities deserve more than just safety nets, we are
+          backed by leading healthcare and social impact investors in the country to bring our
+          vision to life.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The careers page says the company is backed by outside healthcare and social impact
+      investors. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://zocalo.health/careers
+        title: Jobs
+        publisher: Zócalo Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 2021 on the idea that our communities deserve more than just safety nets, we are
+          backed by leading healthcare and social impact investors in the country to bring our
+          vision to life.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The careers page states the company's mission to improve the lives of Latino communities
+      and says its team operates as a family that respects personal obligations. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://zocalo.health/careers
+        title: Jobs
+        publisher: Zócalo Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to improve the lives of our communities—communities that have dealt with
+          generations of poor experiences.
+      - url: https://zocalo.health/careers
+        title: Jobs
+        publisher: Zócalo Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Zócalo Health was founded on the principles of family and community. In practice this means
+          that our small and nimble team operates as a family.

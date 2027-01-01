@@ -1,0 +1,28 @@
+id: corridor
+name: Corridor
+country: US
+website: https://corridoradvisors.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The careers page says the company is building for a world where service businesses are not
+      limited by human scale. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://corridoradvisors.com/careers
+        title: Corridor Careers
+        publisher: Corridor
+        accessed: 2026-12-31
+        kind: company
+        quote: Corridor is building for a world where the service business is no longer constrained by human
+          scale.
+      - url: https://corridoradvisors.com/about
+        title: About Corridor
+        publisher: Corridor
+        accessed: 2026-12-31
+        kind: company
+        quote: Democratize world-class health benefits for every business.

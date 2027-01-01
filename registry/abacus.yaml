@@ -1,0 +1,21 @@
+id: abacus
+name: ABACUS
+country: US
+website: https://abacustechnology.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company's purpose is to advance and safeguard critical
+      technologies. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://abacustechnology.com/about/careers/
+        title: Careers - Abacus Technology
+        publisher: ABACUS
+        accessed: 2027-01-01
+        kind: company
+        quote: "Our purpose is simple: to advance and safeguard the critical technologies that power lives
+          and livelihoods."

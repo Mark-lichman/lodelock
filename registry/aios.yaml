@@ -1,0 +1,58 @@
+id: aios
+name: Aios
+country: XX
+website: https://aiosmedical.notion.site
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_control:
+    value: founder-led
+    tags:
+      - leads
+    status: extracted
+    summary: The company describes itself as founder-led. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://aiosmedical.notion.site/
+        title: Working at AIOS | Notion
+        publisher: Aios
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a young, founder-led company.
+  automation_stance:
+    product:
+      tags:
+        - replaces_roles
+      replaces:
+        - other
+    status: extracted
+    summary: The company says it is building an AI doctor and states a planned step of winning payer
+      contracts to replace human labor at scale. Found by Claude on the company's own pages. Not yet
+      read by a maintainer.
+    sources:
+      - url: https://aiosmedical.notion.site/
+        title: Working at AIOS | Notion
+        publisher: Aios
+        accessed: 2026-12-31
+        kind: company
+        quote: Win contracts at scale with European payers to mass replace human labor.
+      - url: https://aiosmedical.notion.site/
+        title: Working at AIOS | Notion
+        publisher: Aios
+        accessed: 2026-12-31
+        kind: company
+        quote: AIOS is building the world’s first full-stack AI doctor.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - bold_goal
+    status: extracted
+    summary: The company states a goal of becoming the first trillion-dollar healthcare company. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://aiosmedical.notion.site/
+        title: Working at AIOS | Notion
+        publisher: Aios
+        accessed: 2026-12-31
+        kind: company
+        quote: In so doing, we’ll become the world’s first trillion-dollar healthcare company.

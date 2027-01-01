@@ -1,0 +1,64 @@
+id: radiant-credit-union
+name: Radiant Credit Union
+country: US
+website: https://www.radiantcu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned credit union
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says members are the owners. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.radiantcu.org/who-we-are
+        title: About Us and History | Radiant Credit Union
+        publisher: Radiant Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Our members aren’t just customers, they’re owners.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The company says it is a not-for-profit financial institution. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.radiantcu.org/who-we-are
+        title: About Us and History | Radiant Credit Union
+        publisher: Radiant Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We're a credit union, a not-for-profit financial institution proudly serving our community
+          and members since 1957.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company is owned by its members. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.radiantcu.org/who-we-are
+        title: About Us and History | Radiant Credit Union
+        publisher: Radiant Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Our members aren’t just customers, they’re owners.
+  capital_allocation:
+    value: profits returned to member-owners
+    tags:
+      - returns
+    status: verified
+    summary: The company says it returns profits to member-owners through better rates, lower fees and
+      service. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.radiantcu.org/who-we-are
+        title: About Us and History | Radiant Credit Union
+        publisher: Radiant Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a not-for-profit cooperative, we return our profits to our member-owners in the form of
+          better rates, lower fees, a higher return on deposits, and personalized service.

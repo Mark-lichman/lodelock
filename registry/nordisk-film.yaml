@@ -1,0 +1,37 @@
+id: nordisk-film
+name: Nordisk Film
+country: XX
+website: https://www.nordiskfilm.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: part of Egmont
+    tags:
+      - parent
+    status: extracted
+    summary: The careers page states that Nordisk Film is part of Egmont. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://nordiskfilm.com/careers-nordisk-film
+        title: Careers in Nordisk Film | Nordisk Film
+        publisher: Nordisk Film
+        accessed: 2026-12-31
+        kind: company
+        quote: We are part of Egmont, where all our profits are reinvested in our development or help
+          support children and young people at risk.
+  capital_allocation:
+    value: profits reinvested or used to support children and young people
+    tags:
+      - reinvest
+    status: verified
+    summary: The page states that all profits are reinvested in development or help support children and
+      young people at risk. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://nordiskfilm.com/careers-nordisk-film
+        title: Careers in Nordisk Film | Nordisk Film
+        publisher: Nordisk Film
+        accessed: 2026-12-31
+        kind: company
+        quote: We are part of Egmont, where all our profits are reinvested in our development or help
+          support children and young people at risk.

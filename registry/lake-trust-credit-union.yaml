@@ -1,0 +1,28 @@
+id: lake-trust-credit-union
+name: Lake Trust Credit Union
+country: US
+website: https://laketrust.org
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: states its purpose and commits to staff growth
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The home page says what the credit union works to create, and the careers page says the
+      culture prioritizes team members' personal and professional growth. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://laketrust.org/
+        title: Lake Trust Credit Union - Homepage
+        publisher: Lake Trust Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We work to create a world in which everyone can explore, discover, and thrive.
+      - url: https://laketrust.org/our-story/who-is-lake-trust/careers
+        title: Lake Trust Credit Union - Careers at Lake Trust - Job openings
+        publisher: Lake Trust Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Experience a collaborative culture that prioritizes your personal and professional growth.

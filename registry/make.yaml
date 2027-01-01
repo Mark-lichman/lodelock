@@ -1,0 +1,21 @@
+id: make
+name: Make
+country: CZ
+website: https://make.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: part of Celonis
+    tags:
+      - parent
+    status: verified
+    summary: The company says it is part of Celonis. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.make.com/about
+        title: About Make | Make
+        publisher: Make
+        accessed: 2027-01-01
+        kind: company
+        quote: Make is part of Celonis, the leading process mining and execution management software
+          company, valued at $13 billion.

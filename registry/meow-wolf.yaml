@@ -1,0 +1,69 @@
+id: meow-wolf
+name: Meow Wolf
+country: US
+website: https://meowwolf.com
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: public-benefit corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The about page says the company is legally registered as a public-benefit corporation.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://meowwolf.com/about
+        title: About | Meow Wolf
+        publisher: Meow Wolf
+        accessed: 2026-12-31
+        kind: company
+        quote: Meow Wolf is legally registered as a public-benefit corporation and certified as a Benefit
+          Corporation, or B Corp.
+  b_corp:
+    value: Certified B Corp
+    tags:
+      - certified
+    status: verified
+    summary: The company says it is a certified B Corp. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://meowwolf.com/about
+        title: About | Meow Wolf
+        publisher: Meow Wolf
+        accessed: 2026-12-31
+        kind: company
+        quote: Meow Wolf is legally registered as a public-benefit corporation and certified as a Benefit
+          Corporation, or B Corp.
+      - url: https://meowwolf.com/about/impact
+        title: Impact | Meow Wolf
+        publisher: Meow Wolf
+        accessed: 2026-12-31
+        kind: company
+        quote: As a B Corp, we have been independently verified to meet the highest standards of social and
+          environmental performance, accountability, and transparency in order to balance profit
+          with purpose.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The about page states a mission to inspire creativity through art, exploration and play,
+      and a belief that artists must be paid on par with other skilled professionals. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://meowwolf.com/about
+        title: About | Meow Wolf
+        publisher: Meow Wolf
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to inspire creativity in people’s lives through art, exploration, and play so
+          that imagination will transform our worlds.
+      - url: https://meowwolf.com/about
+        title: About | Meow Wolf
+        publisher: Meow Wolf
+        accessed: 2026-12-31
+        kind: company
+        quote: We firmly believe that accomplished artists must be compensated on an equal level with other
+          skilled, in-demand professionals, and that successful businesses must give back to — and
+          participate energetically in — their communities.

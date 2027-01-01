@@ -1,0 +1,75 @@
+id: second-front-systems
+name: Second Front Systems
+country: US
+website: https://www.secondfront.com
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: public benefit company
+    tags:
+      - benefit_corp
+    status: extracted
+    summary: The site says the company is a public-benefit company. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.secondfront.com/about/
+        title: "About Second Front: Our Mission in National Security"
+        publisher: Second Front Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a public-benefit, venture-backed company delivering mission-critical software to the
+          world’s democracies.
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company is venture-backed. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.secondfront.com/about/
+        title: "About Second Front: Our Mission in National Security"
+        publisher: Second Front Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a public-benefit, venture-backed company delivering mission-critical software to the
+          world’s democracies.
+  market_pressure:
+    value: medium; venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company describes itself as venture-backed. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://www.secondfront.com/about/
+        title: "About Second Front: Our Mission in National Security"
+        publisher: Second Front Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a public-benefit, venture-backed company delivering mission-critical software to the
+          world’s democracies.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page says the founders started the company to speed delivery of emerging
+      technology and states a mission to strengthen global security. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.secondfront.com/about/
+        title: "About Second Front: Our Mission in National Security"
+        publisher: Second Front Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: They founded Second Front to fix it — accelerating the delivery of emerging technologies to
+          the U.S. and our allies.
+      - url: https://www.secondfront.com/about/
+        title: "About Second Front: Our Mission in National Security"
+        publisher: Second Front Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: To strengthen global security by accelerating access to emerging technologies, ensuring a
+          strategic advantage for the U.S. and our allies.

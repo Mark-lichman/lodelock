@@ -1,0 +1,70 @@
+id: bank-australia
+name: Bank Australia
+country: AU
+website: https://www.bankaust.com.au
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: customer-owned bank
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the bank is owned by its customers. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.bankaust.com.au/about-us
+        title: Australia's first customer-owned bank | About Bank Australia
+        publisher: Bank Australia
+        accessed: 2026-12-31
+        kind: company
+        quote: This bank is owned by our customers, and they’re the people we’re accountable to every day.
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The impact finance page says the bank is a certified B Corporation. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bankaust.com.au/about-us/impact-finance
+        title: What is impact finance? | Bank Australia
+        publisher: Bank Australia
+        accessed: 2026-12-31
+        kind: company
+        quote: As a certified B Corporation TM , we meet verified standards for social and environmental
+          business practices.
+  market_pressure:
+    value: low (customer-owned, no external investors)
+    tags:
+      - low
+    status: verified
+    summary: The bank says it is owned by its customers and has no external investors. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bankaust.com.au/about-us
+        title: Australia's first customer-owned bank | About Bank Australia
+        publisher: Bank Australia
+        accessed: 2026-12-31
+        kind: company
+        quote: Without external investors, we can focus on delivering value for you.
+      - url: https://www.bankaust.com.au/about-us
+        title: Australia's first customer-owned bank | About Bank Australia
+        publisher: Bank Australia
+        accessed: 2026-12-31
+        kind: company
+        quote: This bank is owned by our customers, and they’re the people we’re accountable to every day.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the bank exists to create positive impact for customers, communities,
+      people and the environment. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bankaust.com.au/about-us
+        title: Australia's first customer-owned bank | About Bank Australia
+        publisher: Bank Australia
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to create positive impact for our customers, communities, people and the
+          environment, for today and tomorrow.

@@ -1,0 +1,66 @@
+id: citadel-federal-credit-union
+name: Citadel Federal Credit Union
+country: US
+website: https://www.citadelbanking.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned credit union
+    tags:
+      - cooperative
+    status: verified
+    summary: The credit union says it is member-owned. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.citadelbanking.com/member-services/refer-a-friend
+        title: Refer a Friend
+        publisher: Citadel Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a not-for-profit, member-owned credit union committed to helping people, businesses,
+          and communities prosper.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The credit union says it is not-for-profit. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.citadelbanking.com/member-services/refer-a-friend
+        title: Refer a Friend
+        publisher: Citadel Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a not-for-profit, member-owned credit union committed to helping people, businesses,
+          and communities prosper.
+  market_pressure:
+    value: owned by its members
+    tags:
+      - low
+    status: verified
+    summary: The credit union says it is member-owned. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.citadelbanking.com/about-citadel/membership-requirements
+        title: Membership Requirements | Citadel Credit Union
+        publisher: Citadel Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a not-for-profit, member-owned credit union committed to helping people, businesses,
+          and communities prosper.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The credit union states that it exists to help people and communities grow together.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.citadelbanking.com/member-services
+        title: Member Services | Citadel
+        publisher: Citadel Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a member-owned, not-for-profit credit union, Citadel exists to help people and communities
+          grow together.

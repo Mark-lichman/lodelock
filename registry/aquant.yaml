@@ -1,0 +1,24 @@
+id: aquant
+name: Aquant
+country: US
+website: https://www.aquant.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - customer_support
+    status: verified
+    summary: The news page says the platform helps every team member make faster and smarter decisions.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.aquant.ai/company/aquant-in-the-news
+        title: Aquant in the News | Aquant
+        publisher: Aquant
+        accessed: 2026-12-31
+        kind: company
+        quote: By delivering precise answers to every service question, from basic troubleshooting to
+          advanced diagnostics and business insights, Aquant empowers every team member to make
+          faster, smarter decisions.

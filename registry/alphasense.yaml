@@ -1,0 +1,51 @@
+id: alphasense
+name: AlphaSense
+country: US
+website: https://alpha-sense.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: investor-backed
+    tags:
+      - venture
+    status: extracted
+    summary: A headline on the newsroom page says the company raised a funding round from investors and
+      names two of them. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.alpha-sense.com/newsroom/
+        title: AlphaSense | Newsroom
+        publisher: AlphaSense
+        accessed: 2026-12-31
+        kind: company
+        quote: Firm raises $350 million from investors including Accenture and JPMorgan’s asset-management
+          unit
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page refers to the company's CEO and Founder. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.alpha-sense.com/about/
+        title: About | AlphaSense
+        publisher: AlphaSense
+        accessed: 2026-12-31
+        kind: company
+        quote: Hear from our CEO and Founder Jaakko (Jack) Kokko and Chief People Officer Nilka Thomas on
+          what this new chapter means for AlphaSense.
+  market_pressure:
+    value: investor backed
+    tags:
+      - medium
+    status: extracted
+    summary: The newsroom page reports a funding round from named investors. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.alpha-sense.com/newsroom/
+        title: AlphaSense | Newsroom
+        publisher: AlphaSense
+        accessed: 2026-12-31
+        kind: company
+        quote: Firm raises $350 million from investors including Accenture and JPMorgan’s asset-management
+          unit

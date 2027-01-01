@@ -1,0 +1,38 @@
+id: outpost
+name: Outpost
+country: US
+website: https://outpost.us
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The gate automation page says clerks can step in to verify seals, review damage and assist
+      drivers. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://outpost.us/gate-automation/
+        title: Turnkey Gate Automation for Yards & Terminals - Outpost
+        publisher: Outpost
+        accessed: 2026-12-31
+        kind: company
+        quote: Clerks can step in to verify seals, review damage, and assist drivers, with all actions
+          logged and auditable.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to build the backbone of freight. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://outpost.us/careers/
+        title: Careers at Outpost
+        publisher: Outpost
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to build the backbone of freight, fueled by a $1 billion investment and a
+          team that brings expertise in logistics, real estate, technology, and operations.

@@ -1,0 +1,36 @@
+id: battle-river-railway
+name: Battle River Railway
+country: CA
+website: https://battleriverrailway.ca
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: cooperative owned by local producers and residents
+    tags:
+      - cooperative
+    status: verified
+    summary: The homepage calls the company a cooperative and says area producers and residents bought
+      the railway in 2010. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://battleriverrailway.ca/
+        title: Homepage - Battle River Railway
+        publisher: Battle River Railway
+        accessed: 2026-12-31
+        kind: company
+        quote: Battle River Railway is a new generation cooperative, shortline railway, based out of
+          Forestburg, Alberta. The railway was purchased in 2010 by area producers and residents.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The homepage says the railway is a cooperative bought by area producers and residents.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://battleriverrailway.ca/
+        title: Homepage - Battle River Railway
+        publisher: Battle River Railway
+        accessed: 2026-12-31
+        kind: company
+        quote: Battle River Railway is a new generation cooperative, shortline railway, based out of
+          Forestburg, Alberta. The railway was purchased in 2010 by area producers and residents.

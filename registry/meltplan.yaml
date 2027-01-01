@@ -1,0 +1,54 @@
+id: meltplan
+name: Meltplan
+country: US
+website: https://www.meltplan.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says its seed round was led by Bessemer Venture Partners with other investors.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.meltplan.com/about
+        title: About Us — Building Preconstruction Intelligence — MeltPlan
+        publisher: Meltplan
+        accessed: 2026-12-31
+        kind: company
+        quote: MeltPlan has raised $14 million to date, including a $10 million seed round led by Bessemer
+          Venture Partners with participation from NoaVC and WND Ventures.
+  market_pressure:
+    value: investor backed
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture investors. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.meltplan.com/about
+        title: About Us — Building Preconstruction Intelligence — MeltPlan
+        publisher: Meltplan
+        accessed: 2026-12-31
+        kind: company
+        quote: MeltPlan has raised $14 million to date, including a $10 million seed round led by Bessemer
+          Venture Partners with participation from NoaVC and WND Ventures.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company says its product does not replace estimating teams; it does a first pass that
+      estimators finish. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.meltplan.com/
+        title: "MeltPlan: AI-first Preconstruction platform for General Contractors"
+        publisher: Meltplan
+        accessed: 2026-12-31
+        kind: company
+        quote: No. MeltPlan handles the first pass. Your estimators handle the finish, applying experience
+          and judgment to a near-complete deliverable instead of generating one from scratch.

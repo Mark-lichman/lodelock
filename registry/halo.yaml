@@ -1,0 +1,21 @@
+id: halo
+name: Halo
+country: US
+website: https://www.halobraid.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the product was built for stylists, family members and people who spend
+      hours in the chair. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.halobraid.com/about
+        title: About HaloBraid
+        publisher: Halo
+        accessed: 2026-12-31
+        kind: company
+        quote: HaloBraid was built for my mum, my stylists, my aunties, and people around the world who know
+          what it means to spend hours in the chair.

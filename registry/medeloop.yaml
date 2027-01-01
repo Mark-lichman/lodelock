@@ -1,0 +1,74 @@
+id: medeloop
+name: Medeloop
+country: US
+website: https://medeloop.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company is backed by investors. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://medeloop.ai/about
+        title: Medeloop — About
+        publisher: Medeloop
+        accessed: 2026-12-31
+        kind: company
+        quote: Mission-driven, fast-moving, and backed by world-class investors.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The about page says the company is backed by investors. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://medeloop.ai/about
+        title: Medeloop — About
+        publisher: Medeloop
+        accessed: 2026-12-31
+        kind: company
+        quote: Mission-driven, fast-moving, and backed by world-class investors.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company's mission of giving clinical researchers AI tools to
+      generate evidence. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://medeloop.ai/about
+        title: Medeloop — About
+        publisher: Medeloop
+        accessed: 2026-12-31
+        kind: company
+        quote: At Medeloop, our mission is to empower clinical researchers and healthcare teams with AI
+          tools to generate evidence more efficiently, thoroughly, and productively.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company describes its AI research tools as empowering researchers, with a human
+      reviewing each step. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://medeloop.ai/
+        title: Medeloop — AI-Powered Clinical Research Intelligence
+        publisher: Medeloop
+        accessed: 2026-12-31
+        kind: company
+        quote: Human-in-the-loop at every step. Full audit trails, editable research plans, and transparent
+          reasoning.
+      - url: https://medeloop.ai/about
+        title: Medeloop — About
+        publisher: Medeloop
+        accessed: 2026-12-31
+        kind: company
+        quote: At Medeloop, our mission is to empower clinical researchers and healthcare teams with AI
+          tools to generate evidence more efficiently, thoroughly, and productively.

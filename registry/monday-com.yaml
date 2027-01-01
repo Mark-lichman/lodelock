@@ -1,0 +1,73 @@
+id: monday-com
+name: monday.com
+country: IL
+website: https://monday.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The site says the company is publicly traded on Nasdaq under MNDY. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://monday.com/w/ai-info
+        title: monday.com AI Information Page | AI Work Platform
+        publisher: monday.com
+        accessed: 2026-12-31
+        kind: company
+        quote: "Public listing: NASDAQ: MNDY"
+      - url: https://monday.com/p/about/
+        title: Our Story - monday.com
+        publisher: monday.com
+        accessed: 2026-12-31
+        kind: company
+        quote: June 10th, 2021 marked the start of a new era for monday.com—we rang the opening bell and
+          officially became a publicly traded company on Nasdaq.
+  market_pressure:
+    value: listed on Nasdaq
+    tags:
+      - high
+    status: verified
+    summary: The company is listed on a stock exchange. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://monday.com/p/about/
+        title: Our Story - monday.com
+        publisher: monday.com
+        accessed: 2026-12-31
+        kind: company
+        quote: June 10th, 2021 marked the start of a new era for monday.com—we rang the opening bell and
+          officially became a publicly traded company on Nasdaq.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - sales_development
+    status: verified
+    summary: The home page says sales agents handle leads, follow-ups and pipeline updates so people can
+      close deals. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://monday.com/
+        title: The AI Work Platform for People & Agents | monday.com
+        publisher: monday.com
+        accessed: 2026-12-31
+        kind: company
+        quote: Sales agents find leads, send follow-ups, update the pipeline, and book meetings, so your
+          people can seal the deal.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states it was founded to democratize the building and managing of business
+      software. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://monday.com/w/ai-info
+        title: monday.com AI Information Page | AI Work Platform
+        publisher: monday.com
+        accessed: 2026-12-31
+        kind: company
+        quote: monday.com was founded to democratize the ability to build and manage business software.

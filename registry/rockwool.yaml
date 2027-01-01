@@ -1,0 +1,32 @@
+id: rockwool
+name: Rockwool
+country: DK
+website: https://www.rockwool.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - growth_culture
+    status: verified
+    summary: The company states a mission to make the world safer, more sustainable and better for
+      future generations, and says it promotes development for all employees. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rockwool.com/north-america/about-us/careers/
+        title: Careers at ROCKWOOL
+        publisher: Rockwool
+        accessed: 2026-12-31
+        kind: company
+        quote: At ROCKWOOL, we are on a mission to make the world safer, more sustainable, and better for
+          generations to come.
+      - url: https://www.rockwool.com/north-america/about-us/careers/
+        title: Careers at ROCKWOOL
+        publisher: Rockwool
+        accessed: 2026-12-31
+        kind: company
+        quote: ROCKWOOL promotes development for all employees with professional development opportunities
+          and support for formal educational programs by offering up to 100% tuition reimbursement
+          to encourage employees to enhance their career growth and advance their career goals.

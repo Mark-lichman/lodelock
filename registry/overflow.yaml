@@ -1,0 +1,49 @@
+id: overflow
+name: Overflow
+country: US
+website: https://www.overflow.co
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page lists funding rounds led by venture investors, including a Series A led by
+      R7 and Salesforce Ventures. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.overflow.co/about
+        title: Who We Are | Overflow
+        publisher: Overflow
+        accessed: 2026-12-31
+        kind: company
+        quote: "Series A Round: Led by R7 & Salesforce Ventures"
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page lists venture-led funding rounds. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.overflow.co/about
+        title: Who We Are | Overflow
+        publisher: Overflow
+        accessed: 2026-12-31
+        kind: company
+        quote: "Series A Round: Led by R7 & Salesforce Ventures"
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded to make generosity frictionless. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.overflow.co/about
+        title: Who We Are | Overflow
+        publisher: Overflow
+        accessed: 2026-12-31
+        kind: company
+        quote: "We founded Overflow as a group of pastors and leaders with one goal in mind: to make
+          generosity frictionless."

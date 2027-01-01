@@ -1,0 +1,21 @@
+id: eradrive
+name: EraDrive
+country: US
+website: https://www.eradrive.space
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The home page identifies a co-founder as CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.eradrive.space/
+        title: EraDrive - Autonomy for Every Spacecraft
+        publisher: EraDrive
+        accessed: 2026-12-31
+        kind: company
+        quote: Sumant Sharma, Co-Founder and CEO of EraDrive, joins Black Flag VC to discuss self-driving
+          spacecraft, satellite swarms, and the future of orbital autonomy.

@@ -1,0 +1,43 @@
+id: aiprise
+name: AiPrise
+country: US
+website: https://www.aiprise.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+        - sells_headcount_cuts
+    status: verified
+    summary: The company says its AI agents review cases so a customer's team sees only the hard ones,
+      and that the product scales without hiring. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.aiprise.com/
+        title: AiPrise | Global KYB, KYC and AI compliance agents
+        publisher: AiPrise
+        accessed: 2026-12-31
+        kind: company
+        quote: Specialized AI agents review the case so your team only sees the hard ones.
+      - url: https://www.aiprise.com/
+        title: AiPrise | Global KYB, KYC and AI compliance agents
+        publisher: AiPrise
+        accessed: 2026-12-31
+        kind: company
+        quote: Scales without hiring and gets sharper over time.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to simplify global compliance so companies can grow across
+      borders. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.aiprise.com/careers
+        title: Careers | AiPrise
+        publisher: AiPrise
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to simplify global compliance, so companies can grow across borders without
+          being slowed down by complexity or fraud.

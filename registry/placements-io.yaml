@@ -1,0 +1,49 @@
+id: placements-io
+name: Placements.io
+country: US
+website: https://placements.io
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is backed by two named investment firms. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.placements.io/about
+        title: About
+        publisher: Placements.io
+        accessed: 2026-12-31
+        kind: company
+        quote: We are proudly backed by the late Paul Allen’s Vulcan Capital and Revel Partners.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company names the investment firms that back it. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.placements.io/about
+        title: About
+        publisher: Placements.io
+        accessed: 2026-12-31
+        kind: company
+        quote: We are proudly backed by the late Paul Allen’s Vulcan Capital and Revel Partners.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to make the internet a better place for everyone. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.placements.io/careers
+        title: Careers
+        publisher: Placements.io
+        accessed: 2026-12-31
+        kind: company
+        quote: Placements AI is a company with an ambitious mission – to make the internet a better place
+          for everyone.

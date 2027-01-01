@@ -1,0 +1,52 @@
+id: rime-labs
+name: Rime Labs
+country: US
+website: https://rime.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page names venture firms and angel investors that back Rime. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rime.ai/company
+        title: About Rime AI Voice Technology and Our Company
+        publisher: Rime Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Unusual Ventures, Cadenza Capital, Founders You Should Know, and additional angel
+          investors, Rime now powers tens of millions of conversations monthly spanning industries
+          from food service to healthcare.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company page names venture firms that back Rime. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.rime.ai/company
+        title: About Rime AI Voice Technology and Our Company
+        publisher: Rime Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Unusual Ventures, Cadenza Capital, Founders You Should Know, and additional angel
+          investors, Rime now powers tens of millions of conversations monthly spanning industries
+          from food service to healthcare.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states a mission to make voice AI sound and feel human. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rime.ai/company
+        title: About Rime AI Voice Technology and Our Company
+        publisher: Rime Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: Rime's mission is to make voice AI sound and feel human.

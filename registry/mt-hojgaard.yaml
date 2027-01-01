@@ -1,0 +1,21 @@
+id: mt-hojgaard
+name: MT Højgaard
+country: DK
+website: https://mth.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: part of MT Højgaard Holding
+    tags:
+      - parent
+    status: extracted
+    summary: The page says MT Højgaard Danmark is part of MT Højgaard Holding. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://mth.com/about-mt-hoejgaard-danmark
+        title: About MT H&#xF8;jgaard Danmark
+        publisher: MT Højgaard
+        accessed: 2026-12-31
+        kind: company
+        quote: MT H&oslash;jgaard Danmark is part of the MT H&oslash;jgaard Holding.

@@ -1,0 +1,34 @@
+id: bdx
+name: Bdx
+country: XX
+website: https://www.bd.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+      - growth_culture
+    status: extracted
+    summary: The company says its purpose is advancing the world of health and that it helps employees
+      thrive professionally and personally. Found by Claude on the company's own pages. Not yet read
+      by a maintainer.
+    sources:
+      - url: https://www.bd.com/en-us/about-bd/empowering-communities
+        title: Empowering Communities
+        publisher: Bdx
+        accessed: 2026-12-31
+        kind: company
+        quote: At BD, our purpose – advancing the world of health – drives everything we do, from pioneering
+          medical innovations to making a meaningful impact in the communities where we live, work
+          and serve.
+      - url: https://www.bd.com/en-us
+        title: Advancing the World of Health | BD
+        publisher: Bdx
+        accessed: 2026-12-31
+        kind: company
+        quote: From our robust benefits to our inclusive, growth-focused culture, we’re here to help you
+          thrive both professionally and personally.

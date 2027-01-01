@@ -1,0 +1,103 @@
+id: camber
+name: Camber
+country: US
+website: https://www.camber.health
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page says Camber is investor-backed and that a venture firm led its Series B.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.camber.health/company
+        title: About Camber | ABA Billing Company Built by Operators
+        publisher: Camber
+        accessed: 2026-12-31
+        kind: company
+        quote: Camber is operator-founded and investor-backed.
+      - url: https://www.camber.health/company
+        title: About Camber | ABA Billing Company Built by Operators
+        publisher: Camber
+        accessed: 2026-12-31
+        kind: company
+        quote: Andreessen Horowitz led our Series B, backing Camber's expansion into enterprise care
+          networks and growth partner verticals.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The careers page says the company is backed by a venture firm and an accelerator. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.camber.health/company/careers
+        title: Careers at Camber | Join the Leading RCM Billing Tech Team
+        publisher: Camber
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by a16z and Y Combinator.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page signs its founder's note with the title co-founder and CEO of Camber.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.camber.health/company
+        title: About Camber | ABA Billing Company Built by Operators
+        publisher: Camber
+        accessed: 2026-12-31
+        kind: company
+        quote: Co-founder and CEO, Camber
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: A founder's note says why the company was started, and the company page names a structural
+      change in healthcare payment it intends to push for. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.camber.health/company
+        title: About Camber | ABA Billing Company Built by Operators
+        publisher: Camber
+        speaker: Christophe Rimann, Co-founder and CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: We started this company because we spent years inside healthcare operations watching
+          providers lose money they had earned.
+      - url: https://www.camber.health/company
+        title: About Camber | ABA Billing Company Built by Operators
+        publisher: Camber
+        accessed: 2026-12-31
+        kind: company
+        quote: We intend to use that vantage point to push for structural change in how American healthcare
+          pays the people delivering it.
+  automation_stance:
+    product:
+      tags:
+        - sells_headcount_cuts
+        - human_in_loop
+    status: verified
+    summary: The home page says the product lets clinics scale billing without adding headcount, and the
+      company page says humans stay in the loop where judgment matters. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.camber.health/
+        title: Camber | RCM Billing Software for Specialty Care
+        publisher: Camber
+        accessed: 2026-12-31
+        kind: company
+        quote: Growing clinics hit a billing ceiling when revenue cycle relies on people. Camber scales with
+          your caseload without adding headcount.
+      - url: https://www.camber.health/company
+        title: About Camber | ABA Billing Company Built by Operators
+        publisher: Camber
+        accessed: 2026-12-31
+        kind: company
+        quote: Real data, trained on real claims, with humans in the loop where judgment actually matters.

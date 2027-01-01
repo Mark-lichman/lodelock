@@ -1,0 +1,20 @@
+id: parspec
+name: Parspec
+country: US
+website: https://parspec.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: verified
+    summary: The company says it is changing how the construction industry buys and sells materials.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.parspec.io/about-us
+        title: Revolutionizing Construction Materials Commerce | AI-Driven Solutions | Parspec
+        publisher: Parspec
+        accessed: 2026-12-31
+        kind: company
+        quote: We are changing how the industry buys and sells construction materials for the next century.

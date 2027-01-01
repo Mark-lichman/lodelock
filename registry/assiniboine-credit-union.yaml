@@ -1,0 +1,66 @@
+id: assiniboine-credit-union
+name: Assiniboine Credit Union
+country: CA
+website: https://www.acu.ca
+last_reviewed: 2026-12-31
+signals:
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The join page says the credit union is a certified B Corp. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.acu.ca/join
+        title: ACU - Join | Become a member of a values-based credit union - Winnipeg and Manitoba
+        publisher: Assiniboine Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a certified B Corp, we use banking as a force for good—supporting people, planet and
+          community in everything we do.
+  ownership:
+    value: owned by its members
+    tags:
+      - cooperative
+    status: verified
+    summary: The governance page says members are owners of the credit union under its cooperative
+      model. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.acu.ca/about/governance
+        title: ACU - Governance | Member-Owned and Accountable - Winnipeg and Manitoba
+        publisher: Assiniboine Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Our cooperative model means that our members are more than customers—they are owners, with a
+          voice in how ACU is governed.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The governance page says the credit union is owned by its members. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.acu.ca/about/governance
+        title: ACU - Governance | Member-Owned and Accountable - Winnipeg and Manitoba
+        publisher: Assiniboine Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Our cooperative model means that our members are more than customers—they are owners, with a
+          voice in how ACU is governed.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The personal banking page states the credit union's main goal for its member-owners.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.acu.ca/personal
+        title: Assiniboine Credit Union - Banking with Purpose - Winnipeg and Manitoba
+        publisher: Assiniboine Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a financial co-operative, our number one goal is to provide our member-owners with the
+          financial products, services and advice they want and need.

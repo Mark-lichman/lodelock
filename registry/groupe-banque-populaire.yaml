@@ -1,0 +1,36 @@
+id: groupe-banque-populaire
+name: Groupe Banque Populaire
+country: XX
+website: https://www.banquepopulaire.fr
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: cooperative banks owned by their members
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says the Banque Populaire banks are wholly owned by their member shareholders.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.banquepopulaire.fr/votre-banque/nos-engagements/qui-sommes-nous/
+        title: Quelle banque sommes-nous ? | Banque Populaire
+        publisher: Groupe Banque Populaire
+        accessed: 2026-12-31
+        kind: company
+        quote: Les établissements Banque Populaire sont détenus à 100 % par leurs sociétaires.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The site says there are no outside shareholders and the Banque Populaire banks are not
+      listed on a stock exchange. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.banquepopulaire.fr/votre-banque/nos-engagements/societaire/
+        title: Être client sociétaire | Banque Populaire
+        publisher: Groupe Banque Populaire
+        accessed: 2026-12-31
+        kind: company
+        quote: Il n’y a aucun actionnaire et les établissements Banque Populaire ne sont pas cotées en
+          Bourse.

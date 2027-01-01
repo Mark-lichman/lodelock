@@ -1,0 +1,21 @@
+id: render
+name: Render
+country: US
+website: https://render.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - long_term_intent
+    status: verified
+    summary: The careers page says the company aims to be an enduring company where people work over
+      decades. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://render.com/careers
+        title: Careers | Render
+        publisher: Render
+        accessed: 2026-12-31
+        kind: company
+        quote: We aspire to build an enduring company where talented and kind individuals can do their best
+          work over decades.

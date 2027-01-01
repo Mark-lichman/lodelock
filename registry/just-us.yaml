@@ -1,0 +1,66 @@
+id: just-us
+name: Just Us!
+country: CA
+website: https://justuscoffee.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: worker-owned co-op
+    tags:
+      - employees
+      - cooperative
+    status: verified
+    summary: The company states that it is a co-op owned by its workers. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://justuscoffee.com/
+        title: Organic & Fair Trade Coffee | Just Us! Coffee Roasters
+        publisher: Just Us!
+        accessed: 2026-12-31
+        kind: company
+        quote: 100% Canadian and Worker-Owned
+      - url: https://justuscoffee.com/
+        title: Organic & Fair Trade Coffee | Just Us! Coffee Roasters
+        publisher: Just Us!
+        accessed: 2026-12-31
+        kind: company
+        quote: Our Maritimes-based co-op has proudly been brewing change – and coffee – for 30 years.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company states that it is worker-owned. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://justuscoffee.com/
+        title: Organic & Fair Trade Coffee | Just Us! Coffee Roasters
+        publisher: Just Us!
+        accessed: 2026-12-31
+        kind: company
+        quote: 100% Canadian and Worker-Owned
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - values_trace
+    status: verified
+    summary: The company states a purpose of justice for coffee growers and says that belief shaped how
+      it became a fair trade organic roaster. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://justuscoffee.com/pages/our-coffee
+        title: Our Coffee & Fair Trade Commitment | Just Us! – Just Us! Coffee Roasters
+        publisher: Just Us!
+        accessed: 2026-12-31
+        kind: company
+        quote: Thirty years later, our purpose remains the same. We believe the people who grow coffee
+          deserve a meaningful voice in the trade, a fair return for their work and the opportunity
+          to build stronger futures for their communities.
+      - url: https://justuscoffee.com/pages/our-coffee
+        title: Our Coffee & Fair Trade Commitment | Just Us! – Just Us! Coffee Roasters
+        publisher: Just Us!
+        accessed: 2026-12-31
+        kind: company
+        quote: That belief helped make Just Us! Canada's first fair trade organic coffee roaster.

@@ -1,0 +1,43 @@
+id: nooks
+name: Nooks
+country: US
+website: https://www.nooks.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - sales_development
+    status: verified
+    summary: The about page says the company believes in the augmented worker and builds agents that
+      work alongside sales teams. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nooks.ai/about
+        title: "About Nooks: The Applied AI Lab Behind Revenue Agents"
+        publisher: Nooks
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe the future belongs to the augmented worker.
+      - url: https://www.nooks.ai/about
+        title: "About Nooks: The Applied AI Lab Behind Revenue Agents"
+        publisher: Nooks
+        accessed: 2026-12-31
+        kind: company
+        quote: "At Nooks, we're building agents to work alongside GTM: accelerating research, surfacing
+          strategic moves, and executing the busywork."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to democratize growth. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.nooks.ai/about
+        title: "About Nooks: The Applied AI Lab Behind Revenue Agents"
+        publisher: Nooks
+        accessed: 2026-12-31
+        kind: company
+        quote: We're an applied AI lab on a mission to democratize growth.

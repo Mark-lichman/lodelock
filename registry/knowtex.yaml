@@ -1,0 +1,48 @@
+id: knowtex
+name: Knowtex
+country: XX
+website: https://www.knowtex.ai
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The homepage says the company exists to make frontier AI clinical-grade. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.knowtex.ai/
+        title: Knowtex - The Frontier AI Lab for Healthcare
+        publisher: Knowtex
+        accessed: 2026-12-31
+        kind: company
+        quote: Knowtex exists to make that intelligence clinical-grade, powered by original models and
+          in-house evaluation science that advance with every patient encounter.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The homepage says its AI removes documentation and coding burden from clinicians, and
+      stages orders for clinician one-click approval. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.knowtex.ai/
+        title: Knowtex - The Frontier AI Lab for Healthcare
+        publisher: Knowtex
+        accessed: 2026-12-31
+        kind: company
+        quote: Knowtex applies frontier AI to eliminate that burden, turning every patient encounter into
+          accurate notes, correct codes, and actionable intelligence.
+      - url: https://www.knowtex.ai/
+        title: Knowtex - The Frontier AI Lab for Healthcare
+        publisher: Knowtex
+        accessed: 2026-12-31
+        kind: company
+        quote: Detects order intent in conversation and stages labs, imaging, and meds for one-click
+          approval.

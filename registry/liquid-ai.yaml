@@ -1,0 +1,37 @@
+id: liquid-ai
+name: Liquid AI
+country: US
+website: https://liquid.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page lists its founders and marks one of them as CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.liquid.ai/company
+        title: Company | Liquid AI
+        publisher: Liquid AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Spun out of MIT CSAIL, four founders — Ramin Hasani (CEO) , Mathias Lechner (CTO) , Alexander
+          Amini (CSO) , and Daniela Rus — started Liquid AI with the mission of building
+          state-of-the-art, general-purpose AI systems that are capable, efficient, highly aligned,
+          and trustworthy.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to build efficient general-purpose AI at every scale.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.liquid.ai/company
+        title: Company | Liquid AI
+        publisher: Liquid AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to build efficient general-purpose AI at every scale.

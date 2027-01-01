@@ -1,0 +1,35 @@
+id: smarterdx
+name: SmarterDx
+country: US
+website: https://smarterdx.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: part of Datavant
+    tags:
+      - parent
+    status: verified
+    summary: The about page says SmarterDx is part of Datavant. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.smarterdx.com/about-us
+        title: About SmarterDx | Clinical AI Built by Clinicians
+        publisher: SmarterDx
+        accessed: 2026-12-31
+        kind: company
+        quote: SmarterDx is proud to be a part of Datavant.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the CEO of SmarterDx. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.smarterdx.com/about-us
+        title: About SmarterDx | Clinical AI Built by Clinicians
+        publisher: SmarterDx
+        accessed: 2026-12-31
+        kind: company
+        quote: Michael Gao, MD, is the President of Smarter Technologies and the CEO and co-founder of
+          SmarterDx.

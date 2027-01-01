@@ -1,0 +1,66 @@
+id: coworker-ai
+name: Coworker.ai
+country: US
+website: https://www.coworker.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company names venture firms among its investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://coworker.ai/company
+        title: Company | Coworker AI
+        publisher: Coworker.ai
+        accessed: 2026-12-31
+        kind: company
+        quote: Its investors include Operator Collective, Soma Capital, Abstract Ventures, Eniac Ventures,
+          and Triatomic Capital.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page says it is led by its founder and CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://coworker.ai/company
+        title: Company | Coworker AI
+        publisher: Coworker.ai
+        accessed: 2026-12-31
+        kind: company
+        quote: Coworker was founded in 2022 as Village Labs and is led by founder and CEO Alex Calder.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture firm investors. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://coworker.ai/company
+        title: Company | Coworker AI
+        publisher: Coworker.ai
+        accessed: 2026-12-31
+        kind: company
+        quote: Its investors include Operator Collective, Soma Capital, Abstract Ventures, Eniac Ventures,
+          and Triatomic Capital.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The founder letter describes agents that work alongside people and scale an organization's
+      capacity. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://coworker.ai/company
+        title: Company | Coworker AI
+        publisher: Coworker.ai
+        accessed: 2026-12-31
+        kind: company
+        quote: Our ambition is to make agents that can work efficiently and effectively alongside your
+          people, and ultimately scale your organization’s capacity by 1,000 or even 1,000,000
+          times.

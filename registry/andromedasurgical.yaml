@@ -1,0 +1,70 @@
+id: andromedasurgical
+name: Andromedasurgical
+country: XX
+website: https://www.andromedasurgical.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The home page says the company was launched by two co-founders, one serving as CEO and one
+      as CTO. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.andromedasurgical.com/
+        title: Andromeda Surgical
+        publisher: Andromedasurgical
+        accessed: 2026-12-31
+        kind: company
+        quote: Nick Damiano (CEO) and Kartik Tiwari (CTO) launched Andromeda Surgical in San Francisco,
+          combining deep medtech experience with autonomous vehicle expertise.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says it is building surgeon-in-the-loop autonomous surgical tasks, with the
+      goal of letting surgeons perform more procedures per day. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.andromedasurgical.com/
+        title: Andromeda Surgical
+        publisher: Andromedasurgical
+        accessed: 2026-12-31
+        kind: company
+        quote: We are developing proprietary AI models that will allow for surgeon-in-the-loop autonomous
+          surgical tasks.
+      - url: https://www.andromedasurgical.com/
+        title: Andromeda Surgical
+        publisher: Andromedasurgical
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our goal: Enable surgeons to perform more procedures per day and empower every surgeon to
+          deliver optimal results to every patient, every time."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The site states a long-term goal of enabling every surgeon to operate at world-expert
+      level. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.andromedasurgical.com/careers/
+        title: Careers — Andromeda Surgical
+        publisher: Andromedasurgical
+        accessed: 2026-12-31
+        kind: company
+        quote: Help every surgeon operate at world-expert level.
+      - url: https://www.andromedasurgical.com/
+        title: Andromeda Surgical
+        publisher: Andromedasurgical
+        accessed: 2026-12-31
+        kind: company
+        quote: Our long-term vision positions us as "the Tesla of Surgical Robotics"—enabling every surgeon
+          to operate at world expert level through progressive autonomy and AI assistance.

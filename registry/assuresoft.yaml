@@ -1,0 +1,20 @@
+id: assuresoft
+name: AssureSoft
+country: US
+website: https://assuresoft.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder is CEO. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.assuresoft.com/about-us
+        title: About Us | AssureSoft
+        publisher: AssureSoft
+        accessed: 2026-12-31
+        kind: company
+        quote: Daniel Gumucio is the CEO and Founder of AssureSoft Corporation .

@@ -1,0 +1,22 @@
+id: petdesk
+name: PetDesk
+country: US
+website: https://petdesk.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to build technology that connects care for pets. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://petdesk.com/about-petdesk
+        title: About PetDesk | Trusted by 12,000+ Vet Clinics
+        publisher: PetDesk
+        accessed: 2027-01-01
+        kind: company
+        quote: Since founding the company in 2013, we’ve made it our mission to build technology that
+          connects care for every pet, everywhere—because better outcomes begin with better
+          communication.

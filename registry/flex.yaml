@@ -1,0 +1,21 @@
+id: flex
+name: Flex
+country: US
+website: https://www.flex.one
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it is there to give ambitious businesses the tools they need to succeed.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.flex.one/company
+        title: About
+        publisher: Flex
+        accessed: 2026-12-31
+        kind: company
+        quote: Inspired by our own experiences, we’re here to empower ambitious businesses with the tools
+          they need to succeed.

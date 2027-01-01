@@ -1,0 +1,56 @@
+id: left-bank-books
+name: Left Bank Books
+country: XX
+website: https://www.leftbankbooks.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: owned by its workers as a collective
+    tags:
+      - employees
+      - cooperative
+    status: verified
+    summary: The about page says the store is collectively owned and operated by its workers. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.leftbankbooks.com/aboutUs.php
+        title: About Us
+        publisher: Left Bank Books
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          Left Bank is collectively owned and operated by its workers, and has
+          been since its inception.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The store says its workers own it. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.leftbankbooks.com/aboutUs.php
+        title: About Us
+        publisher: Left Bank Books
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          Left Bank is collectively owned and operated by its workers, and has
+          been since its inception.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The store says people in the collective are equally empowered to make decisions. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.leftbankbooks.com/aboutUs.php
+        title: About Us
+        publisher: Left Bank Books
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          In our collective individuals are equally
+          empowered to make decisions related to the store.

@@ -1,0 +1,64 @@
+id: centra-credit-union
+name: Centra Credit Union
+country: US
+website: https://www.centra.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned credit union
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says a person who opens an account becomes one of the owners of the credit union.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.centra.org/become-a-member/
+        title: Become a Member | Centra Credit Union | Member Experience
+        publisher: Centra Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: When you open an account, you become one of the owners of Centra Credit Union.
+  market_pressure:
+    value: low, owned by members
+    tags:
+      - low
+    status: verified
+    summary: The credit union is owned by its members. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.centra.org/become-a-member/
+        title: Become a Member | Centra Credit Union | Member Experience
+        publisher: Centra Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: When you open an account, you become one of the owners of Centra Credit Union.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The company describes itself as a not-for-profit financial institution. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.centra.org/become-a-member/
+        title: Become a Member | Centra Credit Union | Member Experience
+        publisher: Centra Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a not-for-profit financial institution, our focus is solely on our Members.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The site states a vision of creating value for members, team members and communities.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.centra.org/centra-foundation/
+        title: The Centra Foundation | Centra Credit Union
+        publisher: Centra Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 2012, the Centra Foundation is the charitable arm of Centra and seeks to further
+          our vision of creating value for our Members, Team Members, and Communities we serve
+          through charitable giving.

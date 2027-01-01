@@ -1,0 +1,71 @@
+id: asimov
+name: Asimov
+country: US
+website: https://www.asimov.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: A company news page says it raised over $200 million from named institutional investors,
+      including a venture capital firm. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.asimov.com/news/asimov-joins-the-genesis-mission-using-boston-universitys-nsf-backed-cloud-lab-to-power-lab-in-the-loop-ai-models
+        title: Asimov Joins the Genesis Mission, Using Boston University's NSF-Backed Cloud Lab to Power
+          Lab-in-the-Loop AI Models
+        publisher: Asimov
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded by bioengineers from MIT and Boston University and headquartered in Boston, the
+          company has raised over $200 million from top institutional investors including Andreessen
+          Horowitz, CPP Investments, Horizons Ventures, and Fidelity Management & Research Company.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.asimov.com/about
+        title: About | Asimov — Intelligent Design
+        publisher: Asimov
+        accessed: 2026-12-31
+        kind: company
+        quote: Alec Nielsen, Asimov's co-founder and CEO, joined the Voigt lab as a PhD student during this
+          time.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page says the company received early backing from a venture capital firm and a US
+      research agency. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.asimov.com/about
+        title: About | Asimov — Intelligent Design
+        publisher: Asimov
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2017, Chris, Doug, Alec, and Raja Srinivas founded Asimov, receiving early backing from
+          Andreessen Horowitz and DARPA.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: A company news page states a mission to advance humanity's ability to design living systems
+      for societal benefit. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.asimov.com/news/asimov-joins-the-genesis-mission-using-boston-universitys-nsf-backed-cloud-lab-to-power-lab-in-the-loop-ai-models
+        title: Asimov Joins the Genesis Mission, Using Boston University's NSF-Backed Cloud Lab to Power
+          Lab-in-the-Loop AI Models
+        publisher: Asimov
+        accessed: 2026-12-31
+        kind: company
+        quote: Asimov's mission is to advance humanity's ability to design living systems, enabling
+          biotechnologies with outsized societal benefit.

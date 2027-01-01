@@ -1,0 +1,53 @@
+id: jobnimbus
+name: JobNimbus
+country: US
+website: https://www.jobnimbus.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: private equity-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company took funding from Mainsail Partners in 2020 and that Sumeru
+      Equity Partners invested in 2024. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.jobnimbus.com/about
+        title: About JobNimbus | Our Story, Mission, and Values
+        publisher: JobNimbus
+        accessed: 2027-01-01
+        kind: company
+        quote: We secure $53M in funding from Mainsail Partners to expand our software, support services,
+          and team.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company has taken investment from Mainsail Partners. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.jobnimbus.com/about
+        title: About JobNimbus | Our Story, Mission, and Values
+        publisher: JobNimbus
+        accessed: 2027-01-01
+        kind: company
+        quote: We secure $53M in funding from Mainsail Partners to expand our software, support services,
+          and team.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it exists to help contractors succeed. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.jobnimbus.com/about
+        title: About JobNimbus | Our Story, Mission, and Values
+        publisher: JobNimbus
+        accessed: 2027-01-01
+        kind: company
+        quote: Founded in 2013, JobNimbus exists to help make contractors heroes in their business,
+          industry, community, and at home by giving them the tools and insights they need to
+          succeed.

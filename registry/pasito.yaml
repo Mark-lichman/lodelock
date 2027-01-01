@@ -1,0 +1,42 @@
+id: pasito
+name: Pasito
+country: US
+website: https://pasito.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - data_entry
+    status: verified
+    summary: The home page says the company's AI agents handle data entry, document creation and client
+      setup so teams spend less time on paperwork. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://pasito.ai/
+        title: Pasito | The leading AI-native workspace for benefits
+        publisher: Pasito
+        accessed: 2026-12-31
+        kind: company
+        quote: AI agents handle the data entry, document creation, and client setup that eat up your team’s
+          day. Spend less time on paperwork and more time doing what actually grows your book of
+          business.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page says the company is on a mission to simplify employee benefits so more
+      families can live healthier lives and retire with dignity. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://pasito.ai/who-we-are/about-us
+        title: Pasito | The leading AI-native workspace for benefits
+        publisher: Pasito
+        accessed: 2026-12-31
+        kind: company
+        quote: We are on a mission to simplify the world of employee benefits so more families can live
+          healthier lives and retire with dignity.

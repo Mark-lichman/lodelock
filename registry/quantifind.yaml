@@ -1,0 +1,36 @@
+id: quantifind
+name: Quantifind
+country: US
+website: https://quantifind.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company says a co-founder is its CEO. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://www.quantifind.com/company-about
+        title: About Quantifind | AI Risk Intelligence Company
+        publisher: Quantifind
+        accessed: 2027-01-01
+        kind: company
+        quote: He is the co-founder and CEO of Quantifind, which provides AI-driven financial crime
+          intelligence solutions that help organizations detect and mitigate financial crimes.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The company says its platform augments analysts' decision-making. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.quantifind.com/company-about
+        title: About Quantifind | AI Risk Intelligence Company
+        publisher: Quantifind
+        accessed: 2027-01-01
+        kind: company
+        quote: By augmenting analysts’ decision-making processes, Graphyte™ reduces false positives and
+          streamlines compliance workflows across financial institutions and government agencies.

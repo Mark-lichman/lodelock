@@ -1,0 +1,23 @@
+id: teleport
+name: Teleport
+country: US
+website: https://goteleport.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: A press release identifies a co-founder as the company's CEO. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://goteleport.com/about/newsroom/press-releases/teleport-beams-trusted-runtime-ai-agents-general-availability/
+        title: Teleport Beams, a Trusted Runtime Securing Agents in Production Infrastructure, Now Generally
+          Available
+        publisher: Teleport
+        accessed: 2026-12-31
+        kind: company
+        quote: Beams brings these missing capabilities to the market,” said Ev Kontsevoy, CEO and co-founder
+          of Teleport.

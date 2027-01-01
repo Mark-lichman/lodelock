@@ -1,0 +1,59 @@
+id: ludia-consulting
+name: Ludia Consulting
+country: US
+website: https://www.ludiaconsulting.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The executive team page says the founders still lead the work and lists a co-founder as
+      CEO. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ludiaconsulting.com/about/executive-team/
+        title: Ludia Consulting - Executive team
+        publisher: Ludia Consulting
+        accessed: 2026-12-31
+        kind: company
+        quote: Ludia’s founders still lead the work.
+      - url: https://www.ludiaconsulting.com/about/executive-team/
+        title: Ludia Consulting - Executive team
+        publisher: Ludia Consulting
+        accessed: 2026-12-31
+        kind: company
+        quote: Co-founder and CEO · Portland, Oregon Lucas Diaz
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company says the AI agents it builds handle busywork while the customer's people make
+      the decisions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ludiaconsulting.com/
+        title: Ludia Consulting - Modern Solutions for Your Enterprise
+        publisher: Ludia Consulting
+        accessed: 2026-12-31
+        kind: company
+        quote: AI agents handle the busywork in between. Your people make the calls and run it after we
+          leave.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to serve its clients, communities and team. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ludiaconsulting.com/
+        title: Ludia Consulting - Modern Solutions for Your Enterprise
+        publisher: Ludia Consulting
+        accessed: 2026-12-31
+        kind: company
+        quote: "Two senior Dynamics 365 practitioners founded it in 2018 to put what they knew to work for
+          three groups: our clients, our communities, and our own team."

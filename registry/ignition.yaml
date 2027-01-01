@@ -1,0 +1,23 @@
+id: ignition
+name: Ignition
+country: AU
+website: https://www.ignitionapp.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to change how people do business together, putting
+      professional service businesses and their clients on the same page. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ignitionapp.com/about
+        title: About Us | Ignition
+        publisher: Ignition
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to transform the way people do business together, sparking long-lasting
+          relationships by putting professional service businesses and their clients on the same
+          page from the start.

@@ -1,0 +1,22 @@
+id: also
+name: ALSO
+country: US
+website: https://ridealso.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The company states a mission to build the best small vehicles for moving people and goods.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ridealso.com/pages/company
+        title: About Also – ALSO
+        publisher: ALSO
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re ALSO, an electric mobility company on a mission to build the world’s best small
+          vehicles for moving people and goods, driven and autonomous.

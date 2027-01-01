@@ -1,0 +1,21 @@
+id: mactores
+name: Mactores
+country: US
+website: https://mactores.com
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: The company says AI agents absorb its repeat engineering work while its engineers own
+      architecture and cutover. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://mactores.com/about
+        title: About Mactores | AWS Modernization Company Since 2008
+        publisher: Mactores
+        accessed: 2027-01-01
+        kind: company
+        quote: "Today the firm is agent-native by design: agents absorb the repeat engineering work, and
+          forward-deployed engineers own architecture, cutover and the delivery commitment."

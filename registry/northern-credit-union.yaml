@@ -1,0 +1,50 @@
+id: northern-credit-union
+name: Northern Credit Union
+country: CA
+website: https://www.northerncu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The home page says members are owners and shareholders with a say in how the credit union
+      operates. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.northerncu.com/
+        title: Northern Credit Union
+        publisher: Northern Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: At Northern, you’re an owner and shareholder with a say in how we operate.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The home page says members are the owners and shareholders. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.northerncu.com/
+        title: Northern Credit Union
+        publisher: Northern Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: At Northern, you’re an owner and shareholder with a say in how we operate.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The credit union states that it is dedicated to making a difference in people's lives.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.northerncu.com/about/join
+        title: Become a member | Northern Credit Union
+        publisher: Northern Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Northern Credit Union is dedicated to making a difference in people's lives. Our work
+          transforms communities—helping people achieve their dreams and build stronger, more
+          prosperous futures.

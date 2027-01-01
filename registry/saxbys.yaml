@@ -1,0 +1,40 @@
+id: saxbys
+name: Saxbys
+country: US
+website: https://saxbyscoffee.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The site identifies the company's founder as its CEO. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.saxbyscoffee.com/the-saxbys-elp/
+        title: About The Saxbys E.L.P. | Saxbys | For Students, By Students with a Mission to Make Life
+          Better
+        publisher: Saxbys
+        accessed: 2027-01-01
+        kind: company
+        quote: "Saxbys Founder & CEO, Nick Bayer, visited Davos, Switzerland in support of the World
+          Economic Forum 's Platform Initiative \"Shaping the Future of The New Economy & Society:
+          Education, Skills, and Learning.\""
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The mission page states a mission to make life better by supporting the next generation of
+      leaders through experiential learning. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.saxbyscoffee.com/our-mission/
+        title: Our Mission | Saxbys | For Students, By Students with a Mission to Make Life Better
+        publisher: Saxbys
+        accessed: 2027-01-01
+        kind: company
+        quote: Saxbys is an education company disguised as a coffee company on a mission to Make Life Better
+          by supporting and empowering the next generation of leaders and entrepreneurs through
+          experiential learning.

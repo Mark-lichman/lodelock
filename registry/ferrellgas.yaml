@@ -1,0 +1,37 @@
+id: ferrellgas
+name: Ferrellgas
+country: XX
+website: https://www.ferrellgas.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The home page says the company, founded as a family business, is now employee-owned.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ferrellgas.com/
+        title: Ferrellgas Propane | Local Delivery &amp; Service for Home &amp; Business
+        publisher: Ferrellgas
+        accessed: 2026-12-31
+        kind: company
+        quote: Now, more than 85 years later, we have transformed into an employee-owned, national company
+          with those same family values.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The page describes the company as employee-owned, which points to no outside investor
+      pressure. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ferrellgas.com/
+        title: Ferrellgas Propane | Local Delivery &amp; Service for Home &amp; Business
+        publisher: Ferrellgas
+        accessed: 2026-12-31
+        kind: company
+        quote: Now, more than 85 years later, we have transformed into an employee-owned, national company
+          with those same family values.

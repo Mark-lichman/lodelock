@@ -1,0 +1,51 @@
+id: nomihealth
+name: Nomihealth
+country: US
+website: https://www.nomihealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the chief executive officer. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nomihealth.com/about
+        title: About | Nomi Health
+        publisher: Nomihealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Mark Newman is the co-founder and CEO of Nomi Health.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+      - bold_goal
+      - growth_culture
+    status: verified
+    summary: The pages say the company is rebuilding healthcare to be affordable and accessible for
+      everyone, name a goal of cutting healthcare spending by 30%, and offer education programs for
+      staff careers. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nomihealth.com/careers
+        title: Careers | Nomi Health
+        publisher: Nomihealth
+        accessed: 2026-12-31
+        kind: company
+        quote: At Nomi Health we are rebuilding healthcare from the ground up to create a system that is
+          affordable and accessible for everyone.
+      - url: https://www.nomihealth.com/about
+        title: About | Nomi Health
+        publisher: Nomihealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Newman and his team are working to solve the healthcare crisis by removing the waste embedded
+          in the traditional process and cutting healthcare spending costs by 30%.
+      - url: https://www.nomihealth.com/careers
+        title: Careers | Nomi Health
+        publisher: Nomihealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Develop and enhance your career with various education programs.

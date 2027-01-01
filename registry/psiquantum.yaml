@@ -1,0 +1,21 @@
+id: psiquantum
+name: PsiQuantum
+country: US
+website: https://psiquantum.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The company states a mission to build and deploy useful, fault tolerant quantum computers.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.psiquantum.com/about
+        title: About — PsiQuantum
+        publisher: PsiQuantum
+        accessed: 2027-01-01
+        kind: company
+        quote: PsiQuantum’s mission is to build and deploy useful, fault tolerant quantum computers

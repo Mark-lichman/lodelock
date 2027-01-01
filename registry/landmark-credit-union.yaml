@@ -1,0 +1,64 @@
+id: landmark-credit-union
+name: Landmark Credit Union
+country: US
+website: https://www.landmarkcu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the credit union is owned by its members rather than stockholders.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://landmarkcu.com/about-us/
+        title: About us
+        publisher: Landmark Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: A credit union is owned by its members, rather than stockholders.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The about page says members, not stockholders, own the credit union. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://landmarkcu.com/about-us/
+        title: About us
+        publisher: Landmark Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: A credit union is owned by its members, rather than stockholders.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The about page calls the credit union a not-for-profit financial cooperative. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://landmarkcu.com/about-us/
+        title: About us
+        publisher: Landmark Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a not-for-profit financial cooperative, we return profits to our members, who enjoy better
+          rates and lower fees on a full range of straightforward financial options.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission of building relationships that empower members and
+      strengthen communities. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://landmarkcu.com/about-us/
+        title: About us
+        publisher: Landmark Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Build and nurture lasting relationships that empower our members and strengthen our
+          communities.

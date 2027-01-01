@@ -1,0 +1,20 @@
+id: pepper-auditors
+name: Pepper Auditors
+country: US
+website: https://www.pepperauditors.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is managing partner
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the firm's managing partner. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pepperauditors.com/about
+        title: About Pepper Auditors | CPA Firm for 401(k), 403(b) & PEP Audits
+        publisher: Pepper Auditors
+        accessed: 2026-12-31
+        kind: company
+        quote: Doug is co-founder and managing partner of Pepper Auditors.

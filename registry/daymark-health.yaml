@@ -1,0 +1,61 @@
+id: daymark-health
+name: Daymark Health
+country: US
+website: https://www.daymarkhealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company is backed by healthcare investors including named venture
+      funds. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.daymarkhealth.com/careers
+        title: Careers — Daymark Health
+        publisher: Daymark Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Daymark is led by CEO Dr. Justin Bekelman and a team of leaders in oncology and value-based
+          care, and is backed by leading healthcare investors including Maverick Ventures, Yosemite,
+          and Blue Venture Fund.
+  market_pressure:
+    value: venture-backed private company
+    tags:
+      - medium
+    status: verified
+    summary: The careers page says the company is backed by healthcare investors including venture
+      funds. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.daymarkhealth.com/careers
+        title: Careers — Daymark Health
+        publisher: Daymark Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Daymark is led by CEO Dr. Justin Bekelman and a team of leaders in oncology and value-based
+          care, and is backed by leading healthcare investors including Maverick Ventures, Yosemite,
+          and Blue Venture Fund.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The about page states a mission to make better cancer outcomes possible and says people,
+      including team members, are the company's priority. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.daymarkhealth.com/about
+        title: About — Daymark Health
+        publisher: Daymark Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We make better cancer outcomes possible
+      - url: https://www.daymarkhealth.com/about
+        title: About — Daymark Health
+        publisher: Daymark Health
+        accessed: 2026-12-31
+        kind: company
+        quote: At Daymark Health, people are our priority. Whether it’s a patient, a partner, or a team
+          member, we meet people where they are and walk alongside them.

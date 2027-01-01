@@ -1,0 +1,20 @@
+id: monzo
+name: Monzo
+country: GB
+website: https://monzo.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company is building a bank that works for everyone. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://monzo.com/careers
+        title: Careers at Monzo
+        publisher: Monzo
+        accessed: 2027-01-01
+        kind: company
+        quote: At Monzo, we’re building a bank that works for everyone.

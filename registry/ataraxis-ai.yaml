@@ -1,0 +1,79 @@
+id: ataraxis-ai
+name: Ataraxis Ai
+country: US
+website: https://ataraxis.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company raised Seed and Series A funding. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.ataraxis.ai/about-us
+        title: Ataraxis AI | About Us
+        publisher: Ataraxis Ai
+        accessed: 2026-12-31
+        kind: company
+        quote: Ataraxis spun out of New York University and raised a Seed round.
+      - url: https://www.ataraxis.ai/about-us
+        title: Ataraxis AI | About Us
+        publisher: Ataraxis Ai
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised $20.4 million in Series A funding.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The about page says the company raised Series A funding. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.ataraxis.ai/about-us
+        title: Ataraxis AI | About Us
+        publisher: Ataraxis Ai
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised $20.4 million in Series A funding.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The company states a mission to help physicians find effective treatments and a goal of
+      completely personalizing treatment. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.ataraxis.ai/about-us
+        title: Ataraxis AI | About Us
+        publisher: Ataraxis Ai
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to empower physicians with advanced tools that pinpoint the most effective
+          treatments, enhancing patient care and driving better health outcomes.
+      - url: https://www.ataraxis.ai/
+        title: Ataraxis AI | Homepage
+        publisher: Ataraxis Ai
+        accessed: 2026-12-31
+        kind: company
+        quote: Our goal is to completely personalize treatment by predicting patient outcomes and treatment
+          response, developing novel AI methods applied to multi-modal data.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The company says its AI tools help physicians select treatments. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ataraxis.ai/
+        title: Ataraxis AI | Homepage
+        publisher: Ataraxis Ai
+        accessed: 2026-12-31
+        kind: company
+        quote: Empowering physicians with advanced multi-modal tools to improve treatment selection and
+          patient outcomes.

@@ -1,0 +1,53 @@
+id: aera-technology
+name: Aera Technology
+country: US
+website: https://aeratechnology.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page lists venture capital firms as investors. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.aeratechnology.com/about-us/
+        title: About Us – Aera Technology
+        publisher: Aera Technology
+        accessed: 2027-01-01
+        kind: company
+        quote: Investors New Enterprise Association (NEA) is a global venture capital firm partnering with
+          entrepreneurs to build transformational businesses across multiple stages and sectors,
+          with more than 210 IPOs and 360 acquisitions
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page lists venture capital firms as investors. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.aeratechnology.com/about-us/
+        title: About Us – Aera Technology
+        publisher: Aera Technology
+        accessed: 2027-01-01
+        kind: company
+        quote: Investors New Enterprise Association (NEA) is a global venture capital firm partnering with
+          entrepreneurs to build transformational businesses across multiple stages and sectors,
+          with more than 210 IPOs and 360 acquisitions
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make decision intelligence the operating system of the
+      global enterprise. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.aeratechnology.com/about-us/
+        title: About Us – Aera Technology
+        publisher: Aera Technology
+        accessed: 2027-01-01
+        kind: company
+        quote: "We share one mission: to make decision intelligence the operating system of the global
+          enterprise."

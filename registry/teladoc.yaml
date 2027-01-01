@@ -1,0 +1,44 @@
+id: teladoc
+name: Teladoc
+country: US
+website: https://www.teladochealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The company states why it exists and the world it works toward, and states commitments to
+      an inclusive culture and employee growth. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.teladochealth.com/about
+        title: About Us | Teladoc Health
+        publisher: Teladoc
+        accessed: 2026-12-31
+        kind: company
+        quote: We bring together great care and technology to empower all people everywhere to live their
+          healthiest lives.
+      - url: https://www.teladochealth.com/about
+        title: About Us | Teladoc Health
+        publisher: Teladoc
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re working toward a world where great healthcare is always within reach.
+      - url: https://www.teladochealth.com/careers
+        title: Careers at Teladoc Health
+        publisher: Teladoc
+        accessed: 2026-12-31
+        kind: company
+        quote: We are committed to providing a culture where everyone feels safe, included and valued.
+      - url: https://www.teladochealth.com/careers
+        title: Careers at Teladoc Health
+        publisher: Teladoc
+        accessed: 2026-12-31
+        kind: company
+        quote: Discover meaningful career opportunities where your growth is nurtured and together we
+          thrive, driven by our shared purpose.

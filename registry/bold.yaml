@@ -1,0 +1,21 @@
+id: bold
+name: BOLD
+country: PR
+website: https://bold.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was started with a vision to be a trusted ally for job
+      seekers. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.bold.com/about/
+        title: About Us - BOLD
+        publisher: BOLD
+        accessed: 2027-01-01
+        kind: company
+        quote: "We started BOLD with a simple yet powerful vision: to be the world’s most trusted ally for
+          job seekers."

@@ -1,0 +1,21 @@
+id: voxel
+name: Voxel
+country: US
+website: https://voxelai.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to redefine workplace safety and operations using AI.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.voxelai.com/about
+        title: About
+        publisher: Voxel
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to redefine safety and operations in the workplace using AI for the betterment
+          of all.

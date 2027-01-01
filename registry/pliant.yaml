@@ -1,0 +1,49 @@
+id: pliant
+name: Pliant
+country: DE
+website: https://www.getpliant.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company has investors, among them Alstin Capital. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.getpliant.com/en-us/about-pliant
+        title: About | Pliant
+        publisher: Pliant
+        accessed: 2026-12-31
+        kind: company
+        quote: We're very fortunate to enjoy the trust and support of our amazing investors. Alstin Capital
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page names a capital firm among the company's investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.getpliant.com/en-us/about-pliant
+        title: About | Pliant
+        publisher: Pliant
+        accessed: 2026-12-31
+        kind: company
+        quote: We're very fortunate to enjoy the trust and support of our amazing investors. Alstin Capital
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to help companies grow through a smart way to pay. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.getpliant.com/en-us/about-pliant
+        title: About | Pliant
+        publisher: Pliant
+        accessed: 2026-12-31
+        kind: company
+        quote: Since 2020, Pliant has been on a mission to empower companies to grow by providing a smart
+          way to pay that scales with their business.

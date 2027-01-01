@@ -1,0 +1,29 @@
+id: purposemed
+name: PurposeMed
+country: CA
+website: https://purposemed.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says why the company was started and states a mission to improve access to
+      complex care for underserved communities. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.purposemed.com/about-us
+        title: About Us · Purpose Med
+        publisher: PurposeMed
+        accessed: 2027-01-01
+        kind: company
+        quote: We started PurposeMed because we believe virtual care has the potential to equalize how care
+          is provided to people, regardless of their social status, income, ethnicity, sexual
+          orientation, ability or gender identity.
+      - url: https://www.purposemed.com/about-us
+        title: About Us · Purpose Med
+        publisher: PurposeMed
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to improve access to complex care for underserved communities.

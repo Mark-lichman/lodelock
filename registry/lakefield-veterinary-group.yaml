@@ -1,0 +1,52 @@
+id: lakefield-veterinary-group
+name: Lakefield Veterinary Group
+country: US
+website: https://lakefieldvet.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: family-owned
+    tags:
+      - family
+    status: verified
+    summary: The company says it is family-owned. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://lakefieldvet.com/our-story/who-we-are/
+        title: Who We Are | Veterinary Practice Acquisition | Lakefield Veterinary Group
+        publisher: Lakefield Veterinary Group
+        accessed: 2027-01-01
+        kind: company
+        quote: Lakefield Veterinary Group is a family-owned veterinary hospital and veterinary practice
+          acquisition company, preserving the independence and local legacy for veterinarians
+          looking to sell their practice.
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page says a co-founder is its CEO. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://lakefieldvet.com/our-story/who-we-are/
+        title: Who We Are | Veterinary Practice Acquisition | Lakefield Veterinary Group
+        publisher: Lakefield Veterinary Group
+        accessed: 2027-01-01
+        kind: company
+        quote: Our CEO and Co-Founder, Mollie Hoff, and our Chief Development Officer Chad Quick, are
+          excellent examples of this passion.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - long_term_intent
+    status: verified
+    summary: The company says it aims to build over the next several decades a company that contributes
+      to veterinary medicine. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://lakefieldvet.com/our-story/who-we-are/
+        title: Who We Are | Veterinary Practice Acquisition | Lakefield Veterinary Group
+        publisher: Lakefield Veterinary Group
+        accessed: 2027-01-01
+        kind: company
+        quote: Over the next several decades, we aim to build a company that will make a positive
+          contribution to veterinary medicine.

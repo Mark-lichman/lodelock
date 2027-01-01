@@ -1,0 +1,21 @@
+id: honeybook
+name: HoneyBook
+country: US
+website: https://www.honeybook.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The company says its AI tools amplify users' strengths and take busy work off their plate.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.honeybook.com/company/responsible-ai
+        title: Responsible AI at HoneyBook | Privacy, Transparency & Control
+        publisher: HoneyBook
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re building AI tools to amplify your strengths, take busy work off your plate, and
+          transform your business.

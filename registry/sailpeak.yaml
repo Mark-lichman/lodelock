@@ -1,0 +1,22 @@
+id: sailpeak
+name: Sailpeak
+country: XX
+website: https://www.sailpeak.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: extracted
+    summary: The about page says the company was founded to change consulting and drive digital
+      transformation in financial services. Found by Claude on the company's own pages. Not yet read
+      by a maintainer.
+    sources:
+      - url: https://www.sailpeak.com/about-us
+        title: About Us | Sailpeak
+        publisher: Sailpeak
+        accessed: 2026-12-31
+        kind: company
+        quote: We founded Sailpeak to shake up the consulting world.

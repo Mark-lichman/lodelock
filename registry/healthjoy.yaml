@@ -1,0 +1,49 @@
+id: healthjoy
+name: HealthJoy
+country: US
+website: https://www.healthjoy.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The resources page describes the company's CEO as its co-founder. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.healthjoy.com/resources
+        title: Resources | HealthJoy
+        publisher: HealthJoy
+        accessed: 2026-12-31
+        kind: company
+        quote: A candid conversation with Justin Holland, CEO and co-founder of HealthJoy, on what's
+          actually happening with AI in benefits, why humans aren't going anywhere, and what the
+          next five years are going to demand from HR leaders, brokers, and the platforms that serve
+          them.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+        - augments_workers
+      helps:
+        - customer_support
+    status: verified
+    summary: The company describes its AI assistant as backed by a human concierge team, and says that
+      when AI handles routine work, people do more meaningful work rather than less. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.healthjoy.com/
+        title: HealthJoy — The Benefits Operating System
+        publisher: HealthJoy
+        accessed: 2026-12-31
+        kind: company
+        quote: 24/7/365 AI assistant that answers members' benefits questions with human support from our
+          healthcare concierge team when needed
+      - url: https://www.healthjoy.com/resources
+        title: Resources | HealthJoy
+        publisher: HealthJoy
+        accessed: 2026-12-31
+        kind: company
+        quote: "The framing we keep coming back to at HealthJoy is this: when AI handles the routine, humans
+          get to do more meaningful work. Not fewer responsibilities, deeper ones."

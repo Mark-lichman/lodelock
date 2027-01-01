@@ -1,0 +1,58 @@
+id: hivewatch
+name: HiveWatch
+country: US
+website: https://hivewatch.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page carries a statement signed by the co-founder and CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hivewatch.com/about-us/
+        title: About Us - HiveWatch
+        publisher: HiveWatch
+        accessed: 2026-12-31
+        kind: company
+        quote: — Ryan Schonfeld, Co-Founder & CEO
+      - url: https://hivewatch.com/
+        title: Home - HiveWatch
+        publisher: HiveWatch
+        accessed: 2026-12-31
+        kind: company
+        quote: Founder and CEO Ryan Schonfeld on The HiveWatch Difference
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company says its product uses human-in-the-loop operations to help security teams make
+      decisions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hivewatch.com/
+        title: Home - HiveWatch
+        publisher: HiveWatch
+        accessed: 2026-12-31
+        kind: company
+        quote: With human-in-the-loop operations and real-time insights, your team stops firefighting and
+          starts making decisions that actually matter.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to change how organizations protect their people and
+      assets. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hivewatch.com/careers/
+        title: Careers - HiveWatch
+        publisher: HiveWatch
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission? To fundamentally change how organizations protect their people and assets.

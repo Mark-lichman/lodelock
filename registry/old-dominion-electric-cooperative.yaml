@@ -1,0 +1,65 @@
+id: old-dominion-electric-cooperative
+name: Old Dominion Electric Cooperative
+country: US
+website: https://www.odec.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: cooperative owned by those it serves
+    tags:
+      - cooperative
+    status: verified
+    summary: The company says it is an electric cooperative owned by those it serves. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.odec.com/our-cooperative/who-we-are/
+        title: Who We Are – Old Dominion Electric Cooperative
+        publisher: Old Dominion Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Old Dominion Electric Cooperative is a not-for-profit wholesale generation and transmission
+          electric cooperative owned by those we serve.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The company says it is a not-for-profit cooperative. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.odec.com/our-cooperative/who-we-are/
+        title: Who We Are – Old Dominion Electric Cooperative
+        publisher: Old Dominion Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Old Dominion Electric Cooperative is a not-for-profit wholesale generation and transmission
+          electric cooperative owned by those we serve.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is owned by those it serves. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.odec.com/our-cooperative/who-we-are/
+        title: Who We Are – Old Dominion Electric Cooperative
+        publisher: Old Dominion Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Old Dominion Electric Cooperative is a not-for-profit wholesale generation and transmission
+          electric cooperative owned by those we serve.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it exists to serve its member cooperatives and through them local
+      communities. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.odec.com/our-cooperative/who-we-are/
+        title: Who We Are – Old Dominion Electric Cooperative
+        publisher: Old Dominion Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: ODEC exists to serve member cooperatives, and through them, champion local communities.

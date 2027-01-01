@@ -1,0 +1,53 @@
+id: vinyl-equity-inc
+name: Vinyl Equity, Inc.
+country: US
+website: https://www.vinylequity.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names venture firms and angels as backers. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.vinylequity.com/about
+        title: About Us
+        publisher: Vinyl Equity, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Vinyl Equity is backed by Index Ventures, Spark Capital, Infinity Ventures, Cambrian Fintech
+          and strategic angels.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is backed by venture investors. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.vinylequity.com/about
+        title: About Us
+        publisher: Vinyl Equity, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Vinyl Equity is backed by Index Ventures, Spark Capital, Infinity Ventures, Cambrian Fintech
+          and strategic angels.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to build infrastructure for public companies that supports
+      more efficient capital markets. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.vinylequity.com/about
+        title: About Us
+        publisher: Vinyl Equity, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to build compliant, transparent, efficient, and resilient infrastructure
+          solutions for public companies and, in doing so, create the foundation for more efficient
+          capital markets and significantly ease access to liquidity.

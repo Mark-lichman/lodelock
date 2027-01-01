@@ -1,0 +1,34 @@
+id: ellipsis-labs
+name: Ellipsis Labs
+country: US
+website: https://ellipsislabs.xyz
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company raised $43M from named investment firms. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ellipsislabs.xyz/careers
+        title: Careers
+        publisher: Ellipsis Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised $43M from Paradigm, Haun Ventures, and Electric Capital.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states it has raised money from venture investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ellipsislabs.xyz/careers
+        title: Careers
+        publisher: Ellipsis Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised $43M from Paradigm, Haun Ventures, and Electric Capital.

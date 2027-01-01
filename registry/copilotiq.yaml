@@ -1,0 +1,21 @@
+id: copilotiq
+name: CopilotIQ
+country: XX
+website: https://copilotiq.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: extracted
+    summary: The company states a mission to add five great years to the lives of a million older
+      Americans. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://copilotiq.com/about-us/
+        title: About Us - CopilotIQ
+        publisher: CopilotIQ
+        accessed: 2026-12-31
+        kind: company
+        quote: We're on a mission to add five great years to the lives of a million older Americans.

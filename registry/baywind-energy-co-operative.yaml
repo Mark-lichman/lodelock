@@ -1,0 +1,75 @@
+id: baywind-energy-co-operative
+name: Baywind Energy Co-operative
+country: GB
+website: https://www.baywind.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: co-operative owned by its member shareholders
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says members hold shares with equal votes and no one can hold a controlling
+      interest. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.baywind.coop/about-us-3/
+        title: About Us - Baywind Energy Co-op
+        publisher: Baywind Energy Co-operative
+        accessed: 2026-12-31
+        kind: company
+        quote: A co-operative society operates much like a traditional limited company except that the
+          voting rights are distributed equally amongst the members, regardless of the number of
+          shares held.
+      - url: https://www.baywind.coop/about-us-3/
+        title: About Us - Baywind Energy Co-op
+        publisher: Baywind Energy Co-operative
+        accessed: 2026-12-31
+        kind: company
+        quote: Hence a stake in the co-op is within easy reach of almost everyone but no single individual
+          or organisation can have a controlling interest. The co-op currently has over 1,300
+          shareholders throughout the UK and abroad.
+  market_pressure:
+    value: "low: owned by its members"
+    tags:
+      - low
+    status: verified
+    summary: The about page says the co-operative is held by its member shareholders and no one can have
+      a controlling interest. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.baywind.coop/about-us-3/
+        title: About Us - Baywind Energy Co-op
+        publisher: Baywind Energy Co-operative
+        accessed: 2026-12-31
+        kind: company
+        quote: Hence a stake in the co-op is within easy reach of almost everyone but no single individual
+          or organisation can have a controlling interest. The co-op currently has over 1,300
+          shareholders throughout the UK and abroad.
+  capital_allocation:
+    value: profits go to community funds and share interest to members
+    tags:
+      - balanced
+    status: extracted
+    summary: The home page says turbine profits are distributed to community funds and as share interest
+      to members. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.baywind.coop/
+        title: Home - Baywind Energy Co-op
+        publisher: Baywind Energy Co-operative
+        accessed: 2026-12-31
+        kind: company
+        quote: Profits from the turbines are distributed to community funds, such as sustainable energy
+          educational activities in the area along with share interest to the members.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the aim is to promote renewable energy generation and energy
+      conservation. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.baywind.coop/about-us-3/
+        title: About Us - Baywind Energy Co-op
+        publisher: Baywind Energy Co-operative
+        accessed: 2026-12-31
+        kind: company
+        quote: Baywind's aim is to promote the generation of renewable energy and energy conservation.

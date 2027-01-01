@@ -1,0 +1,23 @@
+id: neuropace
+name: NeuroPace
+country: US
+website: https://neuropace.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company is focused on transforming the lives of people with
+      epilepsy by reducing or eliminating seizures. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://neuropace.com/about-neuropace/
+        title: About NeuroPace | Watch the NeuroPace Story
+        publisher: NeuroPace
+        accessed: 2026-12-31
+        kind: company
+        quote: Based in Mountain View, Calif., NeuroPace is a commercial-stage medical device company
+          focused on transforming the lives of people suffering from epilepsy by reducing or
+          eliminating the occurrence of debilitating seizures.

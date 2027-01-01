@@ -1,0 +1,24 @@
+id: blitzy
+name: Blitzy
+country: US
+website: https://blitzy.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: A company blog post identifies a co-founder as CEO. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://blitzy.com/blog/blitzy-boston-common-golf-keegan-bradley-announce-multi-year-partnership
+        title: Blitzy, Boston Common Golf & Keegan Bradley announce multi-year partnership
+        publisher: Blitzy
+        speaker: Brian Elliott, CEO and Co-Founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: “Boston is Blitzy’s home, and our plan is to build a generational company here, so partnering
+          with a team that shares our ambition for the city felt like a natural fit,” said Brian
+          Elliott, CEO and Co-Founder of Blitzy.

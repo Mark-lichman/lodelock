@@ -1,0 +1,59 @@
+id: covantage-credit-union
+name: CoVantage Credit Union
+country: US
+website: https://www.covantagecu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The contact page says the members are all part-owners of the credit union. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.covantagecu.org/about/who-we-are/contact-us
+        title: Contact Us | MI, WI, IL Customer Service | CoVantage Credit Union
+        publisher: CoVantage Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: At CoVantage, our members are all part-owners of the credit union.
+  market_pressure:
+    value: low, owned by its members
+    tags:
+      - low
+    status: verified
+    summary: The credit union states that its members are its part-owners. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.covantagecu.org/about/who-we-are/contact-us
+        title: Contact Us | MI, WI, IL Customer Service | CoVantage Credit Union
+        publisher: CoVantage Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: At CoVantage, our members are all part-owners of the credit union.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The pages state a mission to welcome all regardless of wealth, and say employees are
+      treated with respect and fairness. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.covantagecu.org/about/who-we-are
+        title: Who We Are | MI WI IL Credit Union | CoVantage Credit Union
+        publisher: CoVantage Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: "At CoVantage Credit Union, our mission is simple: welcome all regardless of wealth; provide
+          outstanding value and exceptional service; work with members experiencing financial
+          challenges; and remain financially strong."
+      - url: https://www.covantagecu.org/about/covantage-careers
+        title: CoVantage Careers | MI, WI, IL Great Place to Work | CoVantage
+        publisher: CoVantage Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We offer a team-oriented environment where all employees are treated with respect and
+          fairness.

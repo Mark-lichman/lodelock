@@ -1,0 +1,51 @@
+id: appomni
+name: AppOmni
+country: US
+website: https://appomni.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says named investors, including venture firms, back the company. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://appomni.com/about-us/
+        title: About AppOmni - SaaS Security Company
+        publisher: AppOmni
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re backed by leading investors including Cisco Investments, Salesforce Ventures,
+          ServiceNow, Thoma Bravo, and Scale Venture Partners.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says venture investors back it. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://appomni.com/about-us/
+        title: About AppOmni - SaaS Security Company
+        publisher: AppOmni
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re backed by leading investors including Cisco Investments, Salesforce Ventures,
+          ServiceNow, Thoma Bravo, and Scale Venture Partners.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to prevent SaaS data breaches. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://appomni.com/about-us/
+        title: About AppOmni - SaaS Security Company
+        publisher: AppOmni
+        accessed: 2026-12-31
+        kind: company
+        quote: AppOmni’s mission is to prevent SaaS data breaches by securing the applications that power
+          the enterprise.

@@ -1,0 +1,38 @@
+id: incode-technologies
+name: Incode Technologies
+country: US
+website: https://incode.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder leads the company as CEO. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.incode.com/about/
+        title: "Incode: AI-Powered Identity Verification Company"
+        publisher: Incode Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Founder & CEO Ricardo founded Incode with the conviction that identity should power trust in
+          every digital interaction, and leads the company's vision of verification that is private,
+          instant, and universal.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the conviction the company was founded on. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.incode.com/about/
+        title: "Incode: AI-Powered Identity Verification Company"
+        publisher: Incode Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Ricardo founded Incode with the conviction that identity should power trust in every digital
+          interaction, and leads the company's vision of verification that is private, instant, and
+          universal.

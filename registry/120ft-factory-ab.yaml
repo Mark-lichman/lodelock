@@ -1,0 +1,21 @@
+id: 120ft-factory-ab
+name: 120ft Factory AB
+country: SE
+website: https://120ft.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The careers page states an aim of making modular robotics general-purpose technology for a
+      local, circular economy. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://120ft.com/careers
+        title: Robotics and Physical AI Careers in Stockholm | 120ft
+        publisher: 120ft Factory AB
+        accessed: 2026-12-31
+        kind: company
+        quote: Make modular robotics the general-purpose technology for a local, circular economy.

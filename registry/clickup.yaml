@@ -1,0 +1,66 @@
+id: clickup
+name: ClickUp
+country: US
+website: https://clickup.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page names investors that back the company. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://clickup.com/careers
+        title: Careers | ClickUp™
+        publisher: ClickUp
+        accessed: 2026-12-31
+        kind: company
+        quote: We're backed by $535M in funding from leading investors like Andreessen Horowitz, Tiger
+          Global, and others.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says named investors have funded it. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://clickup.com/careers
+        title: Careers | ClickUp™
+        publisher: ClickUp
+        accessed: 2026-12-31
+        kind: company
+        quote: We're backed by $535M in funding from leading investors like Andreessen Horowitz, Tiger
+          Global, and others.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The about page describes a product where humans and AI work side by side so teams focus on
+      work that matters. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://clickup.com/about
+        title: ClickUp™ | About
+        publisher: ClickUp
+        accessed: 2026-12-31
+        kind: company
+        quote: Where humans and AI work side by side, in one place, with full context - and where every team
+          can finally focus on the work that actually matters.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to maximize human productivity. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://clickup.com/about
+        title: ClickUp™ | About
+        publisher: ClickUp
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission is clear: maximize human productivity. Not by making people work harder, but by
+          fundamentally reinventing how work gets done - through the convergence of everything."

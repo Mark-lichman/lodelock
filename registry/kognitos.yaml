@@ -1,0 +1,70 @@
+id: kognitos
+name: Kognitos
+country: US
+website: https://kognitos.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names venture investors that back the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kognitos.com/about-us/
+        title: About Kognitos | Kognitos, AI Automation for Business Operations
+        publisher: Kognitos
+        accessed: 2026-12-31
+        kind: company
+        quote: Kognitos is backed by leading enterprise-software investors including Khosla Ventures, Clear
+          Ventures, Fin Capital, and Engineering Capital, alongside a roster of strategic operators
+          from Nutanix, Snowflake, and other category-defining enterprise companies.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder is the CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.kognitos.com/about-us/
+        title: About Kognitos | Kognitos, AI Automation for Business Operations
+        publisher: Kognitos
+        accessed: 2026-12-31
+        kind: company
+        quote: Binny Gill is the founder and CEO of Kognitos.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says venture investors back it. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.kognitos.com/about-us/
+        title: About Kognitos | Kognitos, AI Automation for Business Operations
+        publisher: Kognitos
+        accessed: 2026-12-31
+        kind: company
+        quote: Kognitos is backed by leading enterprise-software investors including Khosla Ventures, Clear
+          Ventures, Fin Capital, and Engineering Capital, alongside a roster of strategic operators
+          from Nutanix, Snowflake, and other category-defining enterprise companies.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company says deviations from a standard process pull in a human for guidance. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kognitos.com/platform/aws/
+        title: Kognitos on AWS, Deterministic AI Automation | Kognitos
+        publisher: Kognitos
+        accessed: 2026-12-31
+        kind: company
+        quote: Any deviation from a standard process automatically pulls in a human for guidance via our
+          Guidance Center, ensuring processes are followed with full auditability and
+          explainability.

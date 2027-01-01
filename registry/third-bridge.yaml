@@ -1,0 +1,28 @@
+id: third-bridge
+name: Third Bridge
+country: GB
+website: https://thirdbridge.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says why the company was founded and that its mission is to give clients
+      access to human insights. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.thirdbridge.com/en-us/about-us
+        title: Our story and vision
+        publisher: Third Bridge
+        accessed: 2027-01-01
+        kind: company
+        quote: Third Bridge was founded in 2007 on the belief that human insights drive better business
+          decisions.
+      - url: https://www.thirdbridge.com/en-us/about-us
+        title: Our story and vision
+        publisher: Third Bridge
+        accessed: 2027-01-01
+        kind: company
+        quote: Two decades later, our mission to enable clients to access those insights, when, where, and
+          how they need is as strong as ever.

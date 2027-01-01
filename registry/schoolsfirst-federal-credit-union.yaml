@@ -1,0 +1,21 @@
+id: schoolsfirst-federal-credit-union
+name: SchoolsFirst Federal Credit Union
+country: US
+website: https://www.schoolsfirstfcu.org
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The credit union says it has focused on serving school employees and their families for
+      more than 90 years. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.schoolsfirstfcu.org/membership/the-schoolsfirstfcu-difference/
+        title: The SchoolsFirst FCU Difference | SchoolsFirst FCU
+        publisher: SchoolsFirst Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: For more than 90 years, we've been singularly focused on serving school employees and their
+          families.

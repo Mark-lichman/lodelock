@@ -1,0 +1,23 @@
+id: amp-americas
+name: Amp Americas
+country: US
+website: https://www.ampamericas.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company says it has taken on the task of accelerating the global transition to
+      renewable fuels using energy from waste materials. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.ampamericas.com/careers
+        title: Careers — Amp Americas
+        publisher: Amp Americas
+        accessed: 2026-12-31
+        kind: company
+        quote: We have taken on the monumental task of accelerating the global transition to 100% renewable
+          fuels by harvesting energy from waste materials

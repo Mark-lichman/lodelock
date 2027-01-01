@@ -1,0 +1,23 @@
+id: vega
+name: Vega
+country: US
+website: https://www.vegaclaims.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says experienced claims adjusters are augmented by AI. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.vegaclaims.com/
+        title: Vega Claims — Your Proactive Risk Management & Claims Partner
+        publisher: Vega
+        accessed: 2026-12-31
+        kind: company
+        quote: Every step — FNOL, triage, coverage, fraud, payout, and other — runs on one system, with
+          experienced adjusters augmented by AI.

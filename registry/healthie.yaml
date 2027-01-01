@@ -1,0 +1,31 @@
+id: healthie
+name: Healthie
+country: US
+website: https://www.gethealthie.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The about page states a mission to make virtual-first, collaborative care the dominant form
+      of care delivery. The careers page describes a people-first culture that empowers team members
+      to thrive. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gethealthie.com/about
+        title: "About Healthie: Reshaping Healthcare Delivery | Healthie"
+        publisher: Healthie
+        accessed: 2026-12-31
+        kind: company
+        quote: Healthie is on the mission to make virtual-first, collaborative care the dominant form of
+          care delivery.
+      - url: https://www.gethealthie.com/careers
+        title: "Join Our Team: Healthie Careers and Jobs | Healthie"
+        publisher: Healthie
+        accessed: 2026-12-31
+        kind: company
+        quote: Healthie’s culture is rooted in fostering a collaborative, high-performing, and people-first
+          environment that empowers team members to thrive both professionally and personally.

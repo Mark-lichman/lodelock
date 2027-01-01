@@ -1,0 +1,35 @@
+id: numat
+name: Numat
+country: US
+website: https://www.numat.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page says a co-founder is the Chief Executive Officer. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.numat.com/company/
+        title: Company - Numat
+        publisher: Numat
+        accessed: 2027-01-01
+        kind: company
+        quote: Ben is Numat&#039;s Chief Executive Officer and co-founder, who has expanded the business
+          from a concept into the growing company it is today.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to drive industrial efficiency through chemistry
+      innovation. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.numat.com/company/
+        title: Company - Numat
+        publisher: Numat
+        accessed: 2027-01-01
+        kind: company
+        quote: At Numat we are on a mission to drive industrial efficiency through chemistry innovation.

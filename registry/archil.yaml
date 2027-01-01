@@ -1,0 +1,34 @@
+id: archil
+name: Archil
+country: US
+website: https://archil.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page states the company has raised $18M, including a Series A led by an
+      investment firm. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://archil.com/about
+        title: "Archil: About"
+        publisher: Archil
+        accessed: 2026-12-31
+        kind: company
+        quote: $18M raised, including an $11M Series A led by Standard Capital.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states it has raised a Series A round from investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://archil.com/about
+        title: "Archil: About"
+        publisher: Archil
+        accessed: 2026-12-31
+        kind: company
+        quote: $18M raised, including an $11M Series A led by Standard Capital.

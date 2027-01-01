@@ -1,0 +1,41 @@
+id: engflow
+name: EngFlow
+country: US
+website: https://www.engflow.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The investors page says the company is backed by investors including venture capital firms.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.engflow.com/company/investors?r=menu
+        title: "EngFlow — Investors: Top Tech and Startup leaders"
+        publisher: EngFlow
+        accessed: 2026-12-31
+        kind: company
+        quote: EngFlow is backed by top tech and startup leaders, who understand the space and recognize
+          EngFlow's potential within it.
+      - url: https://www.engflow.com/company/investors?r=menu
+        title: "EngFlow — Investors: Top Tech and Startup leaders"
+        publisher: EngFlow
+        accessed: 2026-12-31
+        kind: company
+        quote: Venture capital firms Andreessen Horowitz
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company lists venture capital firms among its backers. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.engflow.com/company/investors?r=menu
+        title: "EngFlow — Investors: Top Tech and Startup leaders"
+        publisher: EngFlow
+        accessed: 2026-12-31
+        kind: company
+        quote: Venture capital firms Andreessen Horowitz

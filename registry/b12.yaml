@@ -1,0 +1,28 @@
+id: b12
+name: B12
+country: US
+website: https://b12.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to help people do meaningful work and that it wants to
+      use automation to build a brighter future of work. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.b12.io/careers/
+        title: Careers | B12
+        publisher: B12
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help people do meaningful work
+      - url: https://www.b12.io/careers/
+        title: Careers | B12
+        publisher: B12
+        accessed: 2026-12-31
+        kind: company
+        quote: We look to use technology and automation as a force for good to build a brighter future of
+          work.

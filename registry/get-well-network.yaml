@@ -1,0 +1,35 @@
+id: get-well-network
+name: Get Well Network
+country: US
+website: https://www.getwellnetwork.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: part of SAI Group
+    tags:
+      - parent
+    status: verified
+    summary: The page says Get Well is now part of SAI Group, which acquired it. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.getwellnetwork.com/
+        title: Get Well | GW RhythmX Digital Patient Engagement Platform
+        publisher: Get Well Network
+        accessed: 2026-12-31
+        kind: company
+        quote: Get Well is now part of SAI Group – a leader in enterprise AI solutions.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The page says the founder made it his mission to help people feel more connected to their
+      care and founded the company. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.getwellnetwork.com/about-patient-centered/
+        title: About Get Well- Patient Centered | Get Well
+        publisher: Get Well Network
+        accessed: 2026-12-31
+        kind: company
+        quote: After his recovery, he made it his mission to help people feel more connected to their care
+          and he founded Get Well.

@@ -1,0 +1,37 @@
+id: ordergroove
+name: Ordergroove
+country: US
+website: https://ordergroove.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The leadership page says the founder is the CEO. Checked against the company's page, read
+      in full on 2027-01-01.
+    sources:
+      - url: https://www.ordergroove.com/company/leadership/
+        title: Ordergroove Leadership | Ordergroove
+        publisher: Ordergroove
+        accessed: 2027-01-01
+        kind: company
+        quote: Greg Alvo is the CEO and founder of Ordergroove, responsible for setting the overall
+          strategic direction for the company and overseeing day-to-day operations.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The leadership page states the company's purpose of helping merchants through relationships
+      in commerce. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.ordergroove.com/company/leadership/
+        title: Ordergroove Leadership | Ordergroove
+        publisher: Ordergroove
+        accessed: 2027-01-01
+        kind: company
+        quote: "Ordergroove's leadership team is made up of industry experts and strategic thinkers focused
+          on one purpose: putting relationships at the center of commerce to help all merchants
+          thrive."

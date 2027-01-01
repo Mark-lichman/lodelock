@@ -1,0 +1,64 @@
+id: clarium
+name: Clarium
+country: US
+website: https://www.clariumhealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The company page says venture and strategic investors back the company. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.clariumhealth.com/company
+        title: About Clarium | Redesigning the Infrastructure of Supply Chain Operations
+        publisher: Clarium
+        accessed: 2026-12-31
+        kind: company
+        quote: Top venture and strategic investors back Clarium.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company page says venture and strategic investors back the company. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.clariumhealth.com/company
+        title: About Clarium | Redesigning the Infrastructure of Supply Chain Operations
+        publisher: Clarium
+        accessed: 2026-12-31
+        kind: company
+        quote: Top venture and strategic investors back Clarium.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page names the founder as CEO and founder of the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.clariumhealth.com/company
+        title: About Clarium | Redesigning the Infrastructure of Supply Chain Operations
+        publisher: Clarium
+        accessed: 2026-12-31
+        kind: company
+        quote: CEO & Founder of Clarium
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says the company was founded to give health systems the technology to turn
+      supply chain into a source of operational strength. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.clariumhealth.com/company
+        title: About Clarium | Redesigning the Infrastructure of Supply Chain Operations
+        publisher: Clarium
+        accessed: 2026-12-31
+        kind: company
+        quote: So he founded Clarium to give health systems the technology to turn supply chain into a
+          source of operational strength.

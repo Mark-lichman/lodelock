@@ -1,0 +1,35 @@
+id: okta
+name: Okta
+country: US
+website: https://okta.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The leadership page lists a co-founder as CEO and chairperson of the board. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.okta.com/company/leadership/
+        title: Leadership - CEO Todd McKinnon | Okta
+        publisher: Okta
+        accessed: 2027-01-01
+        kind: company
+        quote: Todd McKinnon CEO, Chairperson of the Board and Co-Founder, Okta
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states a vision that everyone can safely use any technology. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.okta.com/company/
+        title: Identity for Customers, Workforce, and AI | Okta
+        publisher: Okta
+        accessed: 2027-01-01
+        kind: company
+        quote: As The World’s Identity Company™, our vision is to free everyone to safely use any
+          technology.

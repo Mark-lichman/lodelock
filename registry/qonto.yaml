@@ -1,0 +1,21 @@
+id: qonto
+name: Qonto
+country: FR
+website: https://qonto.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to multiply what small businesses achieve with financial tools
+      built for how they work. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://qonto.com/en/about
+        title: About Qonto • The fast lane of business banking
+        publisher: Qonto
+        accessed: 2026-12-31
+        kind: company
+        quote: "Small businesses drive Europe's economy. Outdated banking holds them back. Our mission:
+          multiply what they achieve with financial tools built for how they work."

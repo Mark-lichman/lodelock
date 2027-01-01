@@ -1,0 +1,22 @@
+id: patch
+name: Patch
+country: US
+website: https://www.patch.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The careers page says the company works every day to bring the planet back into balance.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.patch.io/careers
+        title: Patch | Careers
+        publisher: Patch
+        accessed: 2026-12-31
+        kind: company
+        quote: A planet back in balance isn’t a sure thing — yet. That’s why we’re working every day to make
+          it inevitable.

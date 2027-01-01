@@ -1,0 +1,36 @@
+id: tarsus-pharmaceuticals
+name: Tarsus Pharmaceuticals
+country: US
+website: https://tarsusrx.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: a co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The leadership page says a co-founder serves as President and CEO. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://tarsusrx.com/our-leadership/
+        title: Our Leadership | Tarsus
+        publisher: Tarsus Pharmaceuticals
+        accessed: 2027-01-01
+        kind: company
+        quote: Bobby cofounded Tarsus Pharmaceuticals, Inc. with Michael Ackermann in November 2016 and has
+          served as its President and CEO since September 2018.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to revolutionize treatment for patients with unmet needs.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://tarsusrx.com/careers/
+        title: Careers | Tarsus
+        publisher: Tarsus Pharmaceuticals
+        accessed: 2027-01-01
+        kind: company
+        quote: We are always looking for inspired, motivated people to join us in our mission to
+          revolutionize treatment for patients with unmet needs.

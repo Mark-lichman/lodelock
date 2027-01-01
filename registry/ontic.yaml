@@ -1,0 +1,21 @@
+id: ontic
+name: Ontic
+country: US
+website: https://ontic.co
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to keep people safe and make organizations stronger. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ontic.co/company/careers/
+        title: Careers at Ontic - B2B tech jobs - Austin, India, and remote jobs
+        publisher: Ontic
+        accessed: 2026-12-31
+        kind: company
+        quote: We're on a mission to keep people safe and make organizations stronger by creating
+          intelligent connections between humans and critical data.

@@ -1,0 +1,21 @@
+id: planner5d
+name: Planner5D
+country: LT
+website: https://planner5d.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to automate home improvement tasks for non-professional
+      users. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://planner5d.com/pages/about
+        title: About us | Planner 5D
+        publisher: Planner5D
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to automate home improvement tasks with the use of technology and become a
+          reliable service provider for non-professional users.

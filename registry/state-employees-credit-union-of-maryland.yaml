@@ -1,0 +1,21 @@
+id: state-employees-credit-union-of-maryland
+name: State Employees Credit Union of Maryland
+country: US
+website: https://www.secumd.org
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The credit union says it works to offer members solutions that help them achieve financial
+      well-being. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.secumd.org/
+        title: SECU Credit Union Home | Maryland’s Leading Credit Union
+        publisher: State Employees Credit Union of Maryland
+        accessed: 2026-12-31
+        kind: company
+        quote: We show up every day to learn about our members and offer solutions that help them achieve
+          financial well-being.

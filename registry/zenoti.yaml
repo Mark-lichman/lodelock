@@ -1,0 +1,24 @@
+id: zenoti
+name: Zenoti
+country: US
+website: https://zenoti.com
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The product page says billing, renewals, scheduling and reporting are automated so staff
+      can focus on member experience. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.zenoti.com/fitness-center-membership-software/gyms
+        title: Gym Management Software | Zenoti
+        publisher: Zenoti
+        accessed: 2027-01-01
+        kind: company
+        quote: Billing, renewals, scheduling, and reporting are automated—so your staff can focus on member
+          experience, not spreadsheets.

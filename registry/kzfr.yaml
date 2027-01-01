@@ -1,0 +1,36 @@
+id: kzfr
+name: KZFR
+country: US
+website: https://www.kzfr.org
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: nonprofit public benefit corporation
+    tags:
+      - nonprofit
+    status: verified
+    summary: The about page says the station is a registered 501c3 California nonprofit public benefit
+      corporation. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kzfr.org/about
+        title: About KZFR | KZFR 90.1 FM CHICO
+        publisher: KZFR
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a registered 501c3 California Nonprofit Public Benefit Corporation producing local
+          content for the public airwaves.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the mission of the station. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.kzfr.org/about
+        title: About KZFR | KZFR 90.1 FM CHICO
+        publisher: KZFR
+        accessed: 2026-12-31
+        kind: company
+        quote: It is the Mission of KZFR to enlighten, entertain, inform and educate our listeners in
+          support of community.

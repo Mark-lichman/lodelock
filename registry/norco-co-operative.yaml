@@ -1,0 +1,39 @@
+id: norco-co-operative
+name: Norco Co-operative
+country: XX
+website: https://www.norco.com.au
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: 100% Australian farmer-owned dairy co-operative
+    tags:
+      - cooperative
+    status: verified
+    summary: The home page says Norco is a 100% Australian farmer owned dairy co-operative with 258
+      active members. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.norco.com.au/
+        title: Norco - Home Page
+        publisher: Norco Co-operative
+        accessed: 2026-12-31
+        kind: company
+        quote: Established in Byron Bay, New South Wales in 1895 Norco is a 100% Australian farmer owned
+          dairy co-operative with 258 active members on 168 dairy farms in northern New South Wales
+          and south east Queensland.
+  market_pressure:
+    value: low, farmer-owned co-operative
+    tags:
+      - low
+    status: verified
+    summary: The home page says the company is 100% farmer owned and a co-operative. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.norco.com.au/
+        title: Norco - Home Page
+        publisher: Norco Co-operative
+        accessed: 2026-12-31
+        kind: company
+        quote: Established in Byron Bay, New South Wales in 1895 Norco is a 100% Australian farmer owned
+          dairy co-operative with 258 active members on 168 dairy farms in northern New South Wales
+          and south east Queensland.

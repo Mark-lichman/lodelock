@@ -1,0 +1,49 @@
+id: abode-money
+name: Abode Money
+country: US
+website: https://www.abodemoney.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company has raised $23M and names the investors. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://abodemoney.com/careers
+        title: "Careers at Abode: Build the Financial Layer for Homeownership"
+        publisher: Abode Money
+        accessed: 2026-12-31
+        kind: company
+        quote: raised to date (Permanent, Drive, Core VC and 81 Collection)
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The careers page names venture investors in the company's funding. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://abodemoney.com/careers
+        title: "Careers at Abode: Build the Financial Layer for Homeownership"
+        publisher: Abode Money
+        accessed: 2026-12-31
+        kind: company
+        quote: raised to date (Permanent, Drive, Core VC and 81 Collection)
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page attributes a statement to the company's founder and CEO. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://abodemoney.com/careers
+        title: "Careers at Abode: Build the Financial Layer for Homeownership"
+        publisher: Abode Money
+        accessed: 2026-12-31
+        kind: company
+        quote: “No one has an ongoing relationship with the homeowner. That’s our opportunity.” Tyler Bliha,
+          Founder & CEO

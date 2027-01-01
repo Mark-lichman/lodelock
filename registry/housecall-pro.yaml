@@ -1,0 +1,21 @@
+id: housecall-pro
+name: Housecall Pro
+country: US
+website: https://housecallpro.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company exists to empower its home service business customers.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.housecallpro.com/about/
+        title: About - Housecall Pro
+        publisher: Housecall Pro
+        accessed: 2027-01-01
+        kind: company
+        quote: We exist to empower our customers, and we get stronger with every Pro that trusts us to
+          champion them to success.

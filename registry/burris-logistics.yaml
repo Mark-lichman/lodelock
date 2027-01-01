@@ -1,0 +1,21 @@
+id: burris-logistics
+name: Burris Logistics
+country: US
+website: https://burrislogistics.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: family-owned
+    tags:
+      - family
+    status: verified
+    summary: The company says it is family-owned and operated. Checked against the company's page, read
+      in full on 2027-01-01.
+    sources:
+      - url: https://www.burrislogistics.com/
+        title: Burris Logistics | Foodservice Redistribution, Freight Management, & Logistics IT
+        publisher: Burris Logistics
+        accessed: 2027-01-01
+        kind: company
+        quote: Burris Logistics is a family-owned and operated third-party logistics company providing
+          partnerships for dependable supply chain management.

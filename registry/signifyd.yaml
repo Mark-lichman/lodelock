@@ -1,0 +1,51 @@
+id: signifyd
+name: Signifyd
+country: US
+website: https://signifyd.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is backed by named investment and venture firms. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.signifyd.com/about/
+        title: About Signifyd | Leading retail fraud protection company
+        publisher: Signifyd
+        accessed: 2026-12-31
+        kind: company
+        quote: Signifyd is backed by Premji Invest, Bain Capital Ventures, Menlo Ventures, American Express
+          Ventures, IA Ventures, Allegis Cyber and Resolute Ventures.
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page names a co-founder as CEO of the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.signifyd.com/about/
+        title: About Signifyd | Leading retail fraud protection company
+        publisher: Signifyd
+        accessed: 2026-12-31
+        kind: company
+        quote: Signifyd Co-founder and CEO Raj Ramanand talks generative AI with CNN’s Julia Chatterley on
+          First Move.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says venture firms back it. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.signifyd.com/about/
+        title: About Signifyd | Leading retail fraud protection company
+        publisher: Signifyd
+        accessed: 2026-12-31
+        kind: company
+        quote: Signifyd is backed by Premji Invest, Bain Capital Ventures, Menlo Ventures, American Express
+          Ventures, IA Ventures, Allegis Cyber and Resolute Ventures.

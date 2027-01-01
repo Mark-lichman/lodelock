@@ -1,0 +1,23 @@
+id: ochsner
+name: Ochsner
+country: US
+website: https://www.ochsner.org
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states the organization's commitment to improving community health through
+      access to care, education, economic opportunity and partnerships. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ochsner.org/
+        title: Expert Care in Louisiana and Beyond | Ochsner Health
+        publisher: Ochsner
+        accessed: 2026-12-31
+        kind: company
+        quote: Ochsner is committed to improving the health and wellness of our community by increasing
+          access to care, educating the next generation, creating economic opportunities, and
+          partnering with other mission-driven organizations.

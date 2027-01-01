@@ -1,0 +1,22 @@
+id: greynoise-intelligence
+name: GreyNoise Intelligence
+country: US
+website: https://greynoise.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of turning scanning and exploitation data into intelligence
+      for defenders. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.greynoise.io/about
+        title: About GreyNoise
+        publisher: GreyNoise Intelligence
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to collect the most diverse primary scanning and exploitation data, and
+          transform it into the most actionable intelligence for defenders, so that no attack works
+          twice.

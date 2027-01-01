@@ -1,0 +1,22 @@
+id: vantagescore
+name: VantageScore
+country: US
+website: https://vantagescore.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: joint venture of Equifax, Experian and TransUnion
+    tags:
+      - parent
+    status: verified
+    summary: The careers page says the company is an independently managed joint venture of three
+      consumer reporting agencies. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://vantagescore.com/about/careers
+        title: Careers - VantageScore
+        publisher: VantageScore
+        accessed: 2027-01-01
+        kind: company
+        quote: Launched in 2006, VantageScore Solutions LLC is an independently managed joint venture of the
+          nation's three Nationwide Consumer Reporting Agencies (NCRAs) - Equifax, Experian and
+          TransUnion.

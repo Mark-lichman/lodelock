@@ -1,0 +1,62 @@
+id: gulf-winds-credit-union
+name: Gulf Winds Credit Union
+country: US
+website: https://www.gogulfwinds.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The careers page says the credit union is owned by its members. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gogulfwinds.com/about/careers/
+        title: Careers at Gulf Winds | Gulf Winds Credit Union
+        publisher: Gulf Winds Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a not-for-profit credit union owned by our members.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The careers page says the credit union is not-for-profit. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gogulfwinds.com/about/careers/
+        title: Careers at Gulf Winds | Gulf Winds Credit Union
+        publisher: Gulf Winds Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a not-for-profit credit union owned by our members.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The careers page says the credit union is owned by its members. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gogulfwinds.com/about/careers/
+        title: Careers at Gulf Winds | Gulf Winds Credit Union
+        publisher: Gulf Winds Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a not-for-profit credit union owned by our members.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - growth_culture
+    status: verified
+    summary: The careers page says the credit union strives to promote from within. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gogulfwinds.com/about/careers/
+        title: Careers at Gulf Winds | Gulf Winds Credit Union
+        publisher: Gulf Winds Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: To ensure advancement opportunities, we strive to promote from within.

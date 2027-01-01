@@ -1,0 +1,98 @@
+id: click-therapeutics
+name: Click Therapeutics
+country: US
+website: https://www.clicktherapeutics.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is supported by a biotech and pharma investor base that
+      includes private equity and venture investors. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.clicktherapeutics.com/about
+        title: About Click Therapeutics - Redefining Modern Medicine
+        publisher: Click Therapeutics
+        accessed: 2026-12-31
+        kind: company
+        quote: We are supported by a biotech/pharma investor base, including HIG, Accelmed, & Sanofi
+          Ventures.
+  market_pressure:
+    value: venture and private equity backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page names private equity and venture investors behind the company. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.clicktherapeutics.com/about
+        title: About Click Therapeutics - Redefining Modern Medicine
+        publisher: Click Therapeutics
+        accessed: 2026-12-31
+        kind: company
+        quote: We are supported by a biotech/pharma investor base, including HIG, Accelmed, & Sanofi
+          Ventures.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the company's founder is also its CEO. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.clicktherapeutics.com/about
+        title: About Click Therapeutics - Redefining Modern Medicine
+        publisher: Click Therapeutics
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2012, our founder and CEO David recognized the enormous impact of smartphones on behavior
+          and cognition.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - exit_focus
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The about page states a mission of treatment access and a goal of reducing suffering
+      globally. The careers page calls the company pre-IPO and describes employee support and a
+      professional development stipend. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.clicktherapeutics.com/about
+        title: About Click Therapeutics - Redefining Modern Medicine
+        publisher: Click Therapeutics
+        accessed: 2026-12-31
+        kind: company
+        quote: Provide patients everywhere access to safe and effective treatments.
+      - url: https://www.clicktherapeutics.com/about
+        title: About Click Therapeutics - Redefining Modern Medicine
+        publisher: Click Therapeutics
+        accessed: 2026-12-31
+        kind: company
+        quote: Click Therapeutics is paving the way for a healthcare system where software-based treatments
+          can reduce suffering on a global scale.
+      - url: https://www.clicktherapeutics.com/careers
+        title: Join Our Team - Click Therapeutics
+        publisher: Click Therapeutics
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a rapidly growing pre-IPO company in a nascent and fast-growing space.
+      - url: https://www.clicktherapeutics.com/careers
+        title: Join Our Team - Click Therapeutics
+        publisher: Click Therapeutics
+        accessed: 2026-12-31
+        kind: company
+        quote: At Click, we believe in supporting our employees holistically.
+      - url: https://www.clicktherapeutics.com/careers
+        title: Join Our Team - Click Therapeutics
+        publisher: Click Therapeutics
+        accessed: 2026-12-31
+        kind: company
+        quote: We offer a yearly professional development stipend for full-time employees to help you expand
+          your skills and knowledge.

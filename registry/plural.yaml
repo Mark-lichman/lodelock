@@ -1,0 +1,50 @@
+id: plural
+name: Plural
+country: US
+website: https://plural.sh
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page lists investors backing the company, including Primary Ventures and Venture
+      Guides. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.plural.sh/about
+        title: About | Plural
+        publisher: Plural
+        accessed: 2026-12-31
+        kind: company
+        quote: Investors who work alongside us Primary Ventures Brian Schechter, Partner Venture Guides Mo
+          Garad, General Partner
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture investors that back it. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.plural.sh/about
+        title: About | Plural
+        publisher: Plural
+        accessed: 2026-12-31
+        kind: company
+        quote: Investors who work alongside us Primary Ventures Brian Schechter, Partner Venture Guides Mo
+          Garad, General Partner
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to make elite DevOps available to every team. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.plural.sh/about
+        title: About | Plural
+        publisher: Plural
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make elite DevOps available to every team by removing tooling complexity.

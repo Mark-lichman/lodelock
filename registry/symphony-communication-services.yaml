@@ -1,0 +1,20 @@
+id: symphony-communication-services
+name: Symphony Communication Services
+country: US
+website: https://symphony.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to enable secure collaboration across global markets.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://symphony.com/company/about/
+        title: About Symphony Communication | FinTech Software Company
+        publisher: Symphony Communication Services
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to enable secure collaboration across global markets.

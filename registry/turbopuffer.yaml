@@ -1,0 +1,48 @@
+id: turbopuffer
+name: turbopuffer
+country: CA
+website: https://turbopuffer.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names investors that back the company. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://turbopuffer.com/about
+        title: turbopuffer the company
+        publisher: turbopuffer
+        accessed: 2026-12-31
+        kind: company
+        quote: We're backed by Lachy Groom, Thrive, and most importantly, our team.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it has outside investors, including a venture firm. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://turbopuffer.com/about
+        title: turbopuffer the company
+        publisher: turbopuffer
+        accessed: 2026-12-31
+        kind: company
+        quote: We're backed by Lachy Groom, Thrive, and most importantly, our team.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that its mission is to make every byte searchable. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://turbopuffer.com/about
+        title: turbopuffer the company
+        publisher: turbopuffer
+        accessed: 2026-12-31
+        kind: company
+        quote: turbopuffer's mission is to make every byte searchable.

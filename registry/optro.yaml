@@ -1,0 +1,84 @@
+id: optro
+name: Optro
+country: US
+website: https://optro.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: investor-owned, acquired by Hg in 2024
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company took a $40 million investment from Battery Ventures in 2018
+      and that Hg acquired it in May 2024 in a transaction valued at over $3 billion. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://optro.ai/about-us
+        title: About Optro | Optro
+        publisher: Optro
+        accessed: 2026-12-31
+        kind: company
+        quote: In May 2024, Hg acquired AuditBoard in a transaction valued at over $3 billion.
+      - url: https://optro.ai/about-us
+        title: About Optro | Optro
+        publisher: Optro
+        accessed: 2026-12-31
+        kind: company
+        quote: In July 2018, we received a $40 million investment from Battery Ventures.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page says the company was acquired by Hg in 2024 after an earlier venture
+      investment. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://optro.ai/about-us
+        title: About Optro | Optro
+        publisher: Optro
+        accessed: 2026-12-31
+        kind: company
+        quote: In May 2024, Hg acquired AuditBoard in a transaction valued at over $3 billion.
+      - url: https://optro.ai/about-us
+        title: About Optro | Optro
+        publisher: Optro
+        accessed: 2026-12-31
+        kind: company
+        quote: In July 2018, we received a $40 million investment from Battery Ventures.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+    status: verified
+    summary: The home page says its AI agents take on routine risk work while strategic work stays with
+      people, and that humans stay in control of the agents' decisions. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://optro.ai/
+        title: Optro | GRC Intelligence Platform
+        publisher: Optro
+        accessed: 2026-12-31
+        kind: company
+        quote: Leave the grunt work of risk management to the agents, and keep the strategic, high-value
+          work with the humans.
+      - url: https://optro.ai/
+        title: Optro | GRC Intelligence Platform
+        publisher: Optro
+        accessed: 2026-12-31
+        kind: company
+        quote: Optro's AI agents work continuously, but humans stay firmly in control.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - growth_culture
+    status: verified
+    summary: The careers page lists professional development through workshops and mentoring programs as
+      a benefit. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://optro.ai/careers
+        title: Our Careers | Optro
+        publisher: Optro
+        accessed: 2026-12-31
+        kind: company
+        quote: Continuously grow through development workshops, mentoring programs, and more.

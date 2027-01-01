@@ -1,0 +1,76 @@
+id: unicorn-grocery
+name: Unicorn Grocery
+country: GB
+website: https://www.unicorn-grocery.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: worker-owned cooperative
+    tags:
+      - cooperative
+      - employees
+    status: verified
+    summary: The company says it is a workers' co-operative that is collectively owned and
+      democratically controlled by its workers. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.unicorn-grocery.coop/about-us/what-is-a-co-op/
+        title: What Is a Co-op - Unicorn Grocery
+        publisher: Unicorn Grocery
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a workers’ co-operative. That means our business is democratically controlled and
+          collectively owned by us, its workers.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is owned by those who work in it. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.unicorn-grocery.coop/about-us/what-is-a-co-op/
+        title: What Is a Co-op - Unicorn Grocery
+        publisher: Unicorn Grocery
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a workers’ co-operative. That means our business is democratically controlled and
+          collectively owned by us, its workers.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - values_trace
+      - people_commitment
+      - world_mission
+    status: verified
+    summary: The company states its founding mission, says five principles guide what it does, and
+      commits to secure employment for members and to trade that supports a sustainable world.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.unicorn-grocery.coop/about-us/our-story/
+        title: Our Story - Unicorn Grocery
+        publisher: Unicorn Grocery
+        accessed: 2026-12-31
+        kind: company
+        quote: "Unicorn Grocery began in 1996 with a simple mission: to make wholesome, affordable food
+          accessible to all, without compromising our ethics ."
+      - url: https://www.unicorn-grocery.coop/about-us/our-story/our-values/
+        title: Founded on environmental and social values - Unicorn Grocery
+        publisher: Unicorn Grocery
+        accessed: 2026-12-31
+        kind: company
+        quote: Unicorn was established on the foundations of five ‘Principles of Purpose’, which continue to
+          drive and inform everything we do…
+      - url: https://www.unicorn-grocery.coop/about-us/our-story/our-values/
+        title: Founded on environmental and social values - Unicorn Grocery
+        publisher: Unicorn Grocery
+        accessed: 2026-12-31
+        kind: company
+        quote: We aim to provide secure employment for our members.
+      - url: https://www.unicorn-grocery.coop/about-us/our-story/our-values/
+        title: Founded on environmental and social values - Unicorn Grocery
+        publisher: Unicorn Grocery
+        accessed: 2026-12-31
+        kind: company
+        quote: We aim to trade in a manner which supports a sustainable world environment and economy.

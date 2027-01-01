@@ -1,0 +1,22 @@
+id: sidecar-health
+name: Sidecar Health
+country: US
+website: https://www.sidecarhealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company's mission since its start has been to make quality
+      healthcare affordable and accessible for all. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.sidecarhealth.com/about-us
+        title: About Us
+        publisher: Sidecar Health
+        accessed: 2026-12-31
+        kind: company
+        quote: From day one, our mission has been to make quality healthcare affordable and accessible for
+          all.

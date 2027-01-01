@@ -1,0 +1,51 @@
+id: 7shifts
+name: 7shifts
+country: CA
+website: https://www.7shifts.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The careers page says the company is VC-backed. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://www.7shifts.com/careers/
+        title: Career Opportunities | 7shifts
+        publisher: 7shifts
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a Series C, VC-backed SaaS company, and we believe everyone should share in the success
+          they help create.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company says it is VC-backed. Found by Claude on the company's own pages. Not yet read
+      by a maintainer.
+    sources:
+      - url: https://www.7shifts.com/careers/
+        title: Career Opportunities | 7shifts
+        publisher: 7shifts
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a Series C, VC-backed SaaS company, and we believe everyone should share in the success
+          they help create.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company's purpose is to free up managers' time to serve staff and
+      customers. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.7shifts.com/about/
+        title: All About 7shifts | 7shifts
+        publisher: 7shifts
+        accessed: 2026-12-31
+        kind: company
+        quote: "7shifts exists with a core purpose: To free up time for managers to focus on serving their
+          staff and customers."

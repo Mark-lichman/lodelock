@@ -1,0 +1,21 @@
+id: trillium
+name: Trillium
+country: US
+website: https://www.trlm.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The company says it invests in training, technology and culture so its people have long
+      careers. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.trlm.com/about-us/
+        title: About Us - Trillium
+        publisher: Trillium
+        accessed: 2027-01-01
+        kind: company
+        quote: We invest more in our training, technology, and culture than any other proprietary trading
+          firm to ensure our people have long, successful careers.

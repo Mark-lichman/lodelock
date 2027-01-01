@@ -1,0 +1,81 @@
+id: skyways
+name: Skyways
+country: US
+website: https://www.skyways.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: has venture investment
+    tags:
+      - venture
+    status: verified
+    summary: The company page reports an investment from a corporate venture fund. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.skyways.com/company
+        title: Skyways | Company
+        publisher: Skyways
+        accessed: 2027-01-01
+        kind: company
+        quote: ANA Holdings invested $1 million through its corporate venture fund and signed a long-term
+          partnership with Skyways.
+  founder_control:
+    value: a founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page says a co-founder who is CEO leads vision and strategy. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.skyways.com/company
+        title: Skyways | Company
+        publisher: Skyways
+        accessed: 2027-01-01
+        kind: company
+        quote: Founder & CEO Charles co-founded Skyways to reinvent how the world moves cargo, and leads
+          company vision and strategy across engineering, product, and growth.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company reports investment from a corporate venture fund. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.skyways.com/company
+        title: Skyways | Company
+        publisher: Skyways
+        accessed: 2027-01-01
+        kind: company
+        quote: ANA Holdings invested $1 million through its corporate venture fund and signed a long-term
+          partnership with Skyways.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The home page says one operator can supervise many autonomous aircraft. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.skyways.com/
+        title: Skyways | Long-Range Autonomous Logistics for Commercial and Defense
+        publisher: Skyways
+        accessed: 2027-01-01
+        kind: company
+        quote: "One operator can supervise many aircraft: SkyNav plans routes and automates missions. Every
+          aircraft flies autonomously, so adding more adds capacity, not crews."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says it was co-founded to change how the world moves cargo. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.skyways.com/company
+        title: Skyways | Company
+        publisher: Skyways
+        accessed: 2027-01-01
+        kind: company
+        quote: Charles co-founded Skyways to reinvent how the world moves cargo, and leads company vision
+          and strategy across engineering, product, and growth.

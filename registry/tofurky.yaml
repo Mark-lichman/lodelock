@@ -1,0 +1,28 @@
+id: tofurky
+name: Tofurky
+country: US
+website: https://tofurky.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The homepage states the company mission, and the careers page says it cares that its people
+      are respected and fulfilled. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://tofurky.com/
+        title: Homepage - Tofurky
+        publisher: Tofurky
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make great food everyone can enjoy, and do it with respect for people,
+          animals and the planet.
+      - url: https://tofurky.com/careers/
+        title: Careers - English - Tofurky
+        publisher: Tofurky
+        accessed: 2026-12-31
+        kind: company
+        quote: We care about our people; that they’re respected and fulfilled.

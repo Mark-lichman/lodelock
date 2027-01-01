@@ -1,0 +1,21 @@
+id: esper
+name: Esper
+country: US
+website: https://esper.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that its mission is to be the system of record for policymaking in
+      government. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://esper.com/company/careers
+        title: Esper Careers
+        publisher: Esper
+        accessed: 2027-01-01
+        kind: company
+        quote: We are resiliently positive in pursuit of our mission to be the system of record for
+          policymaking in government.

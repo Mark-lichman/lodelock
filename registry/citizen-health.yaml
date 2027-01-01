@@ -1,0 +1,53 @@
+id: citizen-health
+name: Citizen Health
+country: US
+website: https://www.citizenhealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company is funded by investors including Transformation Capital
+      and others. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://citizenhealth.com/careers
+        title: Careers at Citizen Health | Join Our Mission
+        publisher: Citizen Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Citizen is founded by experienced entrepreneurs with multiple successes under their belts and
+          is funded by top-tier investors including Transformation Capital, Chan Zuckerberg
+          Initiative, Wavemaker 360, among others.
+  market_pressure:
+    value: investor backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says it is funded by investors, including an investment firm. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://citizenhealth.com/careers
+        title: Careers at Citizen Health | Join Our Mission
+        publisher: Citizen Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Citizen is founded by experienced entrepreneurs with multiple successes under their belts and
+          is funded by top-tier investors including Transformation Capital, Chan Zuckerberg
+          Initiative, Wavemaker 360, among others.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to provide relief to patients and families with rare and
+      complex conditions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://citizenhealth.com/about
+        title: About Citizen Health | AI for Rare Disease Patients
+        publisher: Citizen Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Inspired by our own stories, our mission is to use the power of shared experiences to provide
+          relief to patients and families navigating rare and complex conditions.

@@ -1,0 +1,23 @@
+id: falconer
+name: Falconer
+country: US
+website: https://falconer.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it is building tools toward a future without endless coordination work, so
+      people can do ambitious work alone or in small teams. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://falconer.com/about
+        title: About | Falconer
+        publisher: Falconer
+        accessed: 2026-12-31
+        kind: company
+        quote: We're delivering a future where endless coordination meetings, emails, Slack threads, and
+          task tracking are obsolete. We want you to accomplish extraordinary things by yourself and
+          with small teams.

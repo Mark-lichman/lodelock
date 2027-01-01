@@ -1,0 +1,50 @@
+id: lumos
+name: Lumos
+country: US
+website: https://www.lumos.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+        - augments_workers
+    status: verified
+    summary: The home page says its AI agents run identity work such as access reviews on their own and
+      pass the items that need a judgment to a human. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.lumos.com/
+        title: Lumos | Identity Governance for Humans, NHIs &amp; AI Agents
+        publisher: Lumos
+        accessed: 2026-12-31
+        kind: company
+        quote: Runs your access reviews end to end. It certifies the safe access on its own and brings you
+          only the items that need a human call.
+      - url: https://www.lumos.com/
+        title: Lumos | Identity Governance for Humans, NHIs &amp; AI Agents
+        publisher: Lumos
+        accessed: 2026-12-31
+        kind: company
+        quote: Agents scope the review, certify the obvious, investigate the ambiguous, and assemble
+          auditor-ready evidence. You make the judgment calls. They do everything else.
+      - url: https://www.lumos.com/
+        title: Lumos | Identity Governance for Humans, NHIs &amp; AI Agents
+        publisher: Lumos
+        accessed: 2026-12-31
+        kind: company
+        quote: Each agent runs an entire workstream so your team can focus on strategy, not operations.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: verified
+    summary: The careers page says the company aims to change how the world manages access, apps and
+      identities. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lumos.com/careers
+        title: "Careers at Lumos: Build Identity Security for the AI Era"
+        publisher: Lumos
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re revolutionizing how the world manages access, apps, and identities.

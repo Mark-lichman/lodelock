@@ -1,0 +1,21 @@
+id: eon
+name: EON
+country: US
+website: https://www.endeavornetworks.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to change how critical data moves around the Earth. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.endeavornetworks.com/careers
+        title: Join EON
+        publisher: EON
+        accessed: 2026-12-31
+        kind: company
+        quote: We're a company defined by the work, on a mission to change how critical data moves around
+          the Earth.

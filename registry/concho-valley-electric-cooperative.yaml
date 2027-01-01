@@ -1,0 +1,67 @@
+id: concho-valley-electric-cooperative
+name: Concho Valley Electric Cooperative
+country: US
+website: https://cvec.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: consumer-owned electric cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says the cooperative is owned and overseen by the consumers it serves. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cvec.coop/about
+        title: Our Story | Concho Valley Electric Cooperative
+        publisher: Concho Valley Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Concho Valley EC is a cooperative owned and overseen by the west central Texas consumers we
+          serve, known as "members".
+  legal_purpose:
+    value: non-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The site says the cooperative is non-profit. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://cvec.coop/about/board-of-directors
+        title: Board of Directors | Concho Valley Electric Cooperative
+        publisher: Concho Valley Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: As a non-profit, consumer-owned cooperative, CVEC is governed by a member-elected board of
+          directors.
+  market_pressure:
+    value: "low: owned by its members"
+    tags:
+      - low
+    status: verified
+    summary: The site says customers who sign up become owners of the cooperative. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cvec.coop/about/capital-credits
+        title: Capital Credits | Concho Valley Electric Cooperative
+        publisher: Concho Valley Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: When you sign up for electric service with CVEC, you become a member and an owner of the
+          cooperative.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The leadership page states the cooperative's purpose of providing safe, reliable and
+      affordable electricity and improving members' quality of life. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://cvec.coop/about/leadership
+        title: Leadership | Concho Valley Electric Cooperative
+        publisher: Concho Valley Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: The purpose at Concho Valley Electric Cooperative is to provide safe, reliable and affordable
+          electricity, while enhancing the quality of life of it's members.

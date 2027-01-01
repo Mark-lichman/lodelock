@@ -1,0 +1,20 @@
+id: supergoop
+name: Supergoop!
+country: US
+website: https://supergoop.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its goal has been to make sunscreen part of everyday life. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://supergoop.com/pages/about-us
+        title: About Us
+        publisher: Supergoop!
+        accessed: 2027-01-01
+        kind: company
+        quote: Since day one our goal has been to get sunscreen out of the beach bag and into everyday life.

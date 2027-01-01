@@ -1,0 +1,38 @@
+id: argon-ai
+name: Argon AI
+country: US
+website: https://argon-ai.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The use cases page says the AI assistants help teams automate repetitive and manual tasks.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://argon-ai.com/use-cases-and-reports
+        title: About | Argon
+        publisher: Argon AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Argon's AI assistants help teams automate repetitive, manual, and rote tasks across clinical
+          & commercial work
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The home page says the company hopes to reduce the cost and time of bringing drugs to
+      market. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://argon-ai.com/
+        title: Home | Argon
+        publisher: Argon AI
+        accessed: 2026-12-31
+        kind: company
+        quote: We hope to materially impact both the cost and speed of bringing drugs to market.

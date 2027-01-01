@@ -1,0 +1,34 @@
+id: altis-labs
+name: Altis Labs
+country: CA
+website: https://www.altislabs.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company says its founder is the CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.altislabs.com/about
+        title: Altis Labs | About
+        publisher: Altis Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: Felix is the Founder & CEO of Altis Labs.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to accelerate the development of life-changing therapies.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.altislabs.com/about
+        title: Altis Labs | About
+        publisher: Altis Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: Our values guide us on our mission to accelerate the development of life-changing therapies.

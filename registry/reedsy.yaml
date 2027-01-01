@@ -1,0 +1,21 @@
+id: reedsy
+name: Reedsy
+country: GB
+website: https://reedsy.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states that the company works to change how books are published. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://reedsy.com/about
+        title: We are Reedsy! | Reedsy
+        publisher: Reedsy
+        accessed: 2026-12-31
+        kind: company
+        quote: We're changing the way books are published by giving authors and publishers access to
+          talented professionals, powerful tools, and free educational content.

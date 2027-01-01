@@ -1,0 +1,49 @@
+id: davey-tree-expert-company
+name: Davey Tree Expert Company
+country: US
+website: https://www.davey.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned since 1979
+    tags:
+      - employees
+    status: verified
+    summary: The about page says the company has been employee-owned since 1979. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.davey.com/about/
+        title: About Us | Davey Tree
+        publisher: Davey Tree Expert Company
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded In 1880 And Employee-Owned Since 1979
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The page describes the company as employee-owned, which points to no outside investor
+      pressure. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.davey.com/about/
+        title: About Us | Davey Tree
+        publisher: Davey Tree Expert Company
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded In 1880 And Employee-Owned Since 1979
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - growth_culture
+    status: verified
+    summary: The about page says the company encourages learning and professional growth. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.davey.com/about/
+        title: About Us | Davey Tree
+        publisher: Davey Tree Expert Company
+        accessed: 2026-12-31
+        kind: company
+        quote: Davey cultivates an environment where expertise is valued, learning is constant, and
+          professional growth is encouraged.

@@ -1,0 +1,82 @@
+id: garner-health
+name: Garner Health
+country: US
+website: https://garnerhealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the company's founder is its CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://garnerhealth.com/about
+        title: About Garner Health | Our Mission
+        publisher: Garner Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Nick Reber is the Founder and CEO of Garner Health.
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The blog lists a post announcing the company's Series E funding round. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://garnerhealth.com/blog
+        title: Blog | Insights and articles from Garner
+        publisher: Garner Health
+        accessed: 2026-12-31
+        kind: company
+        quote: "AI Will Fix Healthcare, But It Needs Help: Announcing Garner's Series E"
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The blog lists a post announcing the company's Series E funding round. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://garnerhealth.com/blog
+        title: Blog | Insights and articles from Garner
+        publisher: Garner Health
+        accessed: 2026-12-31
+        kind: company
+        quote: "AI Will Fix Healthcare, But It Needs Help: Announcing Garner's Series E"
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - growth_culture
+      - people_commitment
+    status: verified
+    summary: The about page says the mission is to transform the healthcare economy with high-quality,
+      affordable care for all. The careers page commits to coaching staff to grow and lists time-off
+      benefits including a sabbatical and parental leave. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://garnerhealth.com/about
+        title: About Garner Health | Our Mission
+        publisher: Garner Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Garner’s mission is to transform the healthcare economy, delivering high-quality and
+          affordable care for all.
+      - url: https://garnerhealth.com/careers
+        title: Careers at Garner | Apply Today
+        publisher: Garner Health
+        accessed: 2026-12-31
+        kind: company
+        quote: You’ll be challenged to stretch beyond what you thought possible and receive consistent
+          coaching to help you grow.
+      - url: https://garnerhealth.com/careers
+        title: Careers at Garner | Apply Today
+        publisher: Garner Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We offer flexible PTO, a paid sabbatical after 5 years of service, 12 weeks of parental leave
+          and rest days around federal holidays.

@@ -1,0 +1,21 @@
+id: payscale
+name: Payscale
+country: US
+website: https://www.payscale.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to help organizations make pay decisions with confidence.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.payscale.com/careers
+        title: Careers | Payscale
+        publisher: Payscale
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to help organizations transform pay decisions from an uncertain compromise
+          to a confident commitment.

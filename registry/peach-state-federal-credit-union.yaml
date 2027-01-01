@@ -1,0 +1,71 @@
+id: peach-state-federal-credit-union
+name: Peach State Federal Credit Union
+country: US
+website: https://www.peachstatefcu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The membership page says becoming a member makes a person a part owner of the credit union.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.peachstatefcu.org/membership
+        title: A Smart Place to Bank in Georgia and South Carolina
+        publisher: Peach State Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Becoming a member means you are part owner of Peach State.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The credit union says it is a not-for-profit organization. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.peachstatefcu.org/membership
+        title: A Smart Place to Bank in Georgia and South Carolina
+        publisher: Peach State Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Peach State is a not-for-profit organization with a mission to meet the needs and exceed the
+          expectations of our member-owners.
+  market_pressure:
+    value: "low: member-owned"
+    tags:
+      - low
+    status: verified
+    summary: The page says members are part owners and that the goal is to serve members, not
+      stockholders. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.peachstatefcu.org/membership
+        title: A Smart Place to Bank in Georgia and South Carolina
+        publisher: Peach State Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: You can have the confidence in knowing that it's our goal to serve you, our members, not
+          stockholders.
+      - url: https://www.peachstatefcu.org/membership
+        title: A Smart Place to Bank in Georgia and South Carolina
+        publisher: Peach State Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Becoming a member means you are part owner of Peach State.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission of meeting the needs of member-owners. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.peachstatefcu.org/about-peach-state-federal-credit-union
+        title: About Peach State Federal Credit Union
+        publisher: Peach State Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a financial cooperative, it is our mission to meet the needs and exceed the expectations
+          of our member-owners.

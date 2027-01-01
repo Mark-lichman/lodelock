@@ -1,0 +1,21 @@
+id: specterops
+name: SpecterOps
+country: US
+website: https://specterops.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it is on a mission to demystify attacker tradecraft and help protect
+      critical assets. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://specterops.io/company/about/
+        title: About - SpecterOps
+        publisher: SpecterOps
+        accessed: 2026-12-31
+        kind: company
+        quote: As the makers of BloodHound and leaders in Identity Attack Path Management, we’re on a
+          mission to demystify tradecraft and help you protect your critical assets.

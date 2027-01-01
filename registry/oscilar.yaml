@@ -1,0 +1,39 @@
+id: oscilar
+name: Oscilar
+country: US
+website: https://oscilar.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company says its AI agents support risk teams, with human-guided governance over
+      decisions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://oscilar.com/
+        title: Agentic Risk Platform for Banks & Fintechs - Oscilar
+        publisher: Oscilar
+        accessed: 2026-12-31
+        kind: company
+        quote: Our AI agents work quietly behind the scenes, continuously unifying risk data, refining
+          assessments in real time, and providing actionable insights. Human-guided governance
+          ensures compliant decisions and seamless journeys for legitimate customers.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to change internet safety. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://oscilar.com/careers
+        title: Careers - Oscilar
+        publisher: Oscilar
+        accessed: 2026-12-31
+        kind: company
+        quote: At Oscilar, we're not just building a company – we're on a mission to revolutionize internet
+          safety.

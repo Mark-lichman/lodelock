@@ -1,0 +1,36 @@
+id: buildkite
+name: Buildkite
+country: AU
+website: https://buildkite.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page names the investors who led its Series A and Series B rounds. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://buildkite.com/about/company/
+        title: About Buildkite | The people behind the world's fastest CI platform | Buildkite
+        publisher: Buildkite
+        accessed: 2026-12-31
+        kind: company
+        quote: Under Keith’s leadership, Buildkite raised a $28M Series A in 2020, led by OpenView with
+          General Catalyst, followed by a $31M Series B in 2022 led by OneVentures and AirTree.
+  market_pressure:
+    value: venture backed
+    tags:
+      - medium
+    status: verified
+    summary: The company page reports venture funding rounds with named investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://buildkite.com/about/company/
+        title: About Buildkite | The people behind the world's fastest CI platform | Buildkite
+        publisher: Buildkite
+        accessed: 2026-12-31
+        kind: company
+        quote: Under Keith’s leadership, Buildkite raised a $28M Series A in 2020, led by OpenView with
+          General Catalyst, followed by a $31M Series B in 2022 led by OneVentures and AirTree.

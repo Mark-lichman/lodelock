@@ -1,0 +1,24 @@
+id: sauce-labs-inc
+name: Sauce Labs Inc.
+country: US
+website: https://saucelabs.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - qa_testing
+    status: verified
+    summary: The company says its testing platform uses autonomous agents with human oversight built in.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://saucelabs.com/
+        title: "Sauce Labs: Cross Browser, Mobile & AI Test Automation"
+        publisher: Sauce Labs Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: It's a continuous learning system that works across every stage of the lifecycle —
+          requirements, build, test, analyze, deploy, and monitor — with autonomous agents and human
+          oversight built in.

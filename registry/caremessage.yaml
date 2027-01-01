@@ -1,0 +1,135 @@
+id: caremessage
+name: Caremessage
+country: XX
+website: https://www.caremessage.org
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The home page says the company is a technology non-profit. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.caremessage.org/
+        title: Homepage - CareMessage
+        publisher: Caremessage
+        accessed: 2026-12-31
+        kind: company
+        quote: CareMessage is the technology non-profit building the largest patient engagement platform for
+          low-income populations in the United States.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The team page says a co-founder is the chief executive. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.caremessage.org/about-us/our-team/
+        title: Our Team - CareMessage
+        publisher: Caremessage
+        accessed: 2026-12-31
+        kind: company
+        quote: Vineet Singal is the co-founder and CEO of CareMessage, a nonprofit, tech-first platform that
+          helps safety-net clinics reach and support patients at scale.
+  capital_allocation:
+    value: reinvests revenue
+    tags:
+      - reinvest
+    status: verified
+    summary: The home page says the nonprofit model reinvests revenue into impact. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.caremessage.org/
+        title: Homepage - CareMessage
+        publisher: Caremessage
+        accessed: 2026-12-31
+        kind: company
+        quote: The team, many with lived experiences in these communities, leverages a nonprofit model to
+          reinvest revenue into impact.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - bold_goal
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The pages state a health equity mission, a numeric goal for 2028, equal pay for equal roles
+      and a workplace where staff have opportunities to learn and grow. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.caremessage.org/about-us/
+        title: About Us - CareMessage
+        publisher: Caremessage
+        accessed: 2026-12-31
+        kind: company
+        quote: Low-income populations need equitable access to tech-based solutions that combat, not
+          exacerbate, longstanding healthcare inequities.
+      - url: https://www.caremessage.org/about-us/
+        title: About Us - CareMessage
+        publisher: Caremessage
+        accessed: 2026-12-31
+        kind: company
+        quote: A world where people from low-income populations achieve health equity through increased
+          access to care, improved clinical outcomes, and addressed social drivers of health.
+      - url: https://www.caremessage.org/about-us/
+        title: About Us - CareMessage
+        publisher: Caremessage
+        accessed: 2026-12-31
+        kind: company
+        quote: By 2028, CareMessage aims to improve health equity for 5 million people from low-income
+          populations each year.
+      - url: https://www.caremessage.org/about-us/careers/
+        title: Careers - CareMessage
+        publisher: Caremessage
+        accessed: 2026-12-31
+        kind: company
+        quote: All team members performing the same role at the same level are paid the same regardless of
+          where they are in the world, benchmarked to competitive California pay
+      - url: https://www.caremessage.org/about-us/careers/
+        title: Careers - CareMessage
+        publisher: Caremessage
+        accessed: 2026-12-31
+        kind: company
+        quote: We strive to support an equitable workplace where all team members are provided with the
+          opportunities to learn and grow.
+      - url: https://www.caremessage.org/about-us/careers/
+        title: Careers - CareMessage
+        publisher: Caremessage
+        accessed: 2026-12-31
+        kind: company
+        quote: We value transparency, honesty, and integrity in everything we do. This is reflected in how
+          we measure our impact and how we interact with stakeholders—customers, partners, and
+          donors alike.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The home page says the AI-backed platform reduces staff effort while supporting human
+      decisions, and that staff can step in at any time. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.caremessage.org/
+        title: Homepage - CareMessage
+        publisher: Caremessage
+        accessed: 2026-12-31
+        kind: company
+        quote: Deliver personalized conversations to the right patient at the right time leveraging our
+          patented, AI-backed platform ultimately reducing staff effort by supporting human-driven
+          decision making.
+      - url: https://www.caremessage.org/
+        title: Homepage - CareMessage
+        publisher: Caremessage
+        accessed: 2026-12-31
+        kind: company
+        quote: Automation with a human touch. Step in at any time to provide the personalized touch that
+          keeps patients connected to care.

@@ -1,0 +1,25 @@
+id: bynder
+name: Bynder
+country: NL
+website: https://www.bynder.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - sells_headcount_cuts
+      helps:
+        - other
+    status: verified
+    summary: The product page says AI agents augment a team and scale content work without added
+      headcount. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bynder.com/en/solutions/company-sizes/enterprise/
+        title: Enterprise Digital Asset Management (DAM) Platform
+        publisher: Bynder
+        accessed: 2026-12-31
+        kind: company
+        quote: Optimize marketing budgets and augment your team with AI Agents to meet growing content
+          demands. Automate complex content workflows so you can scale markets and channels faster,
+          staying on-brand, without scaling budget or headcount.

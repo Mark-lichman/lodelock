@@ -1,0 +1,36 @@
+id: patelco-credit-union
+name: Patelco Credit Union
+country: US
+website: https://www.patelco.org
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The credit union says it is a not-for-profit financial cooperative. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.patelco.org/
+        title: Patelco Credit Union | Personalized Banking and Financial Services
+        publisher: Patelco Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Patelco Credit Union is a full-service, not-for-profit financial cooperative dedicated to
+          helping members and communities prosper.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The credit union states that it is dedicated to helping members and communities prosper.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.patelco.org/
+        title: Patelco Credit Union | Personalized Banking and Financial Services
+        publisher: Patelco Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Patelco Credit Union is a full-service, not-for-profit financial cooperative dedicated to
+          helping members and communities prosper.

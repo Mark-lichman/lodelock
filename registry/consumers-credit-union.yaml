@@ -1,0 +1,73 @@
+id: consumers-credit-union
+name: Consumers Credit Union
+country: US
+website: https://www.consumerscu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says credit unions are cooperatives in which each member becomes an owner.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.consumerscu.org/about
+        title: About | Consumers Credit Union
+        publisher: Consumers Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Credit unions are not-for-profit cooperatives—meaning, when you become a member, you become
+          an owner!
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The about page says credit unions are not-for-profit cooperatives. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.consumerscu.org/about
+        title: About | Consumers Credit Union
+        publisher: Consumers Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Credit unions are not-for-profit cooperatives—meaning, when you become a member, you become
+          an owner!
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The about page says members of the credit union are its owners. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.consumerscu.org/about
+        title: About | Consumers Credit Union
+        publisher: Consumers Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Credit unions are not-for-profit cooperatives—meaning, when you become a member, you become
+          an owner!
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The careers page states why the credit union exists and that it invests in its team's
+      development. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.consumerscu.org/about/careers
+        title: Jobs & Careers - View Openings | Consumers Credit Union
+        publisher: Consumers Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to make a positive difference in the lives of our members.
+      - url: https://www.consumerscu.org/about/careers
+        title: Jobs & Careers - View Openings | Consumers Credit Union
+        publisher: Consumers Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Consumers Credit Union invests greatly in the development of our most important asset-our
+          team!

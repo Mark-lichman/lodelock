@@ -1,0 +1,45 @@
+id: culina-health
+name: Culina Health
+country: US
+website: https://culinahealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The site says the company was co-founded by registered dietitians and healthcare leaders to
+      increase access to nutrition care, and states a mission to make expert nutrition care
+      accessible for everyone. It says each dietitian is paired with a clinical care manager who
+      provides mentorship and champions their growth. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://culinahealth.com/
+        title: Find A Virtual Registered Dietitian Nutritionist - Culina Health
+        publisher: Culina Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Culina Health was co-founded by registered dietitians and healthcare leaders who wanted to
+          increase access to nutrition care for people from all backgrounds.
+      - url: https://culinahealth.com/about-culina-health/
+        title: About Culina Health - Registered Dietitian Nutritionists
+        publisher: Culina Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to make expert nutrition care accessible for everyone.
+      - url: https://culinahealth.com/about-culina-health/
+        title: About Culina Health - Registered Dietitian Nutritionists
+        publisher: Culina Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Driven by their shared commitment to providing inclusive and accessible nutrition care, they
+          started Culina Health.
+      - url: https://culinahealth.com/about-culina-health/
+        title: About Culina Health - Registered Dietitian Nutritionists
+        publisher: Culina Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Each RD is paired with a dedicated CCM, who oversees their onboarding, provides regular
+          reviews, ongoing support, and mentorship, while championing their growth at Culina Health.

@@ -1,0 +1,69 @@
+id: cusanus-tragergesellschaft-trier
+name: Cusanus trägergesellschaft trier
+country: DE
+website: https://www.cusanus-traegergesellschaft-trier.de
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by a church foundation
+    tags:
+      - foundation
+    status: verified
+    summary: The site says the company's shareholder is the Hildegard-Stiftung Trier, a church
+      foundation with legal capacity. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.cusanus-traegergesellschaft-trier.de/organisation/ueber-uns
+        title: Alle Informationen über die cusanus trägergesellschaft trier mbh | Cusanus Trägergesellschaft
+          Trier
+        publisher: Cusanus trägergesellschaft trier
+        accessed: 2026-12-31
+        kind: company
+        quote: Gesellschafterin der ctt ist die Hildegard-Stiftung Trier, eine rechtsfähige kirchliche
+          Stiftung, die auf der Grundlage christlicher Nächstenliebe gegründet wurde.
+  legal_purpose:
+    value: pursues charitable and church purposes
+    tags:
+      - nonprofit
+    status: verified
+    summary: The site says the company directly pursues charitable and church purposes. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cusanus-traegergesellschaft-trier.de/organisation/ueber-uns
+        title: Alle Informationen über die cusanus trägergesellschaft trier mbh | Cusanus Trägergesellschaft
+          Trier
+        publisher: Cusanus trägergesellschaft trier
+        accessed: 2026-12-31
+        kind: company
+        quote: Die ctt ist eine Gesellschaft, die unmittelbar gemeinnützige und kirchliche Zwecke verfolgt.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company's shareholder is a church foundation. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.cusanus-traegergesellschaft-trier.de/organisation/ueber-uns
+        title: Alle Informationen über die cusanus trägergesellschaft trier mbh | Cusanus Trägergesellschaft
+          Trier
+        publisher: Cusanus trägergesellschaft trier
+        accessed: 2026-12-31
+        kind: company
+        quote: Gesellschafterin der ctt ist die Hildegard-Stiftung Trier, eine rechtsfähige kirchliche
+          Stiftung, die auf der Grundlage christlicher Nächstenliebe gegründet wurde.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The guiding principles say leaders treat staff with appreciation, care, support and
+      professional competence. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cusanus-traegergesellschaft-trier.de/werte-grundsaetze/unser-leitbild
+        title: Unser Leitbild | Cusanus Trägergesellschaft Trier
+        publisher: Cusanus trägergesellschaft trier
+        accessed: 2026-12-31
+        kind: company
+        quote: Wir begegnen den Mitarbeitenden mit Wertschätzung, Fürsorge, Förderung und fachlicher
+          Kompetenz.

@@ -1,0 +1,51 @@
+id: guidewheel
+name: Guidewheel
+country: US
+website: https://guidewheel.com
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: public benefit corporation (PBC)
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The privacy policy gives the legal entity as Safi Analytics PBC, doing business as
+      Guidewheel. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.guidewheel.com/privacy-policy
+        title: legal page
+        publisher: Guidewheel
+        accessed: 2026-12-31
+        kind: company
+        quote: "Legal entity: Safi Analytics PBC dba Guidewheel"
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the CEO founded the company. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.guidewheel.com/company/about-us
+        title: "Guidewheel | About Us: Practical Manufacturing Performance"
+        publisher: Guidewheel
+        accessed: 2026-12-31
+        kind: company
+        quote: Before founding the company, CEO Lauren Dunford worked in food production, seeing the
+          real-world challenges faced by those in manufacturing.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The company states a mission to help the world's 10 million factories reach sustainable
+      peak performance. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.guidewheel.com/company/about-us
+        title: "Guidewheel | About Us: Practical Manufacturing Performance"
+        publisher: Guidewheel
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help the world’s 10 million factories reach sustainable peak performance,
+          with the equipment and people they already have.

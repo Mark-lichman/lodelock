@@ -1,0 +1,51 @@
+id: arrive
+name: Arrive
+country: SE
+website: https://arrive.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by investment firms
+    tags:
+      - venture
+    status: verified
+    summary: The governance page lists three investment firms as the company's owners. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://arrive.com/en/about/leaders-and-governance
+        title: Leadership & Governance | Arrive
+        publisher: Arrive
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our owners Arrive is backed by three investment firms: Verdane, Vitruvian Partners, and
+          Searchlight Capital."
+  market_pressure:
+    value: backed by investment firms
+    tags:
+      - medium
+    status: verified
+    summary: The company says it is backed by three investment firms. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://arrive.com/en/about/leaders-and-governance
+        title: Leadership & Governance | Arrive
+        publisher: Arrive
+        accessed: 2026-12-31
+        kind: company
+        quote: "Arrive is backed by three investment firms: Verdane, Vitruvian Partners, and Searchlight
+          Capital."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to be a global urban mobility platform that makes cities
+      more livable. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://arrive.com/en/about/about-us
+        title: "About us: 70+ years in urban mobility | Arrive"
+        publisher: Arrive
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to be the leading global urban mobility platform connecting technology,
+          solutions, and decades of experience to make cities more livable.

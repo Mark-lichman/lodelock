@@ -1,0 +1,67 @@
+id: impossible-cloud
+name: Impossible Cloud
+country: DE
+website: https://www.impossiblecloud.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: owned by co-founders with other investors
+    tags:
+      - founders
+    status: verified
+    summary: The home page says the company is privately owned by its co-founders together with
+      investors. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.impossiblecloud.com/
+        title: Impossible Cloud - Managed Inference, Bare Metal GPU & AI-native Storage
+        publisher: Impossible Cloud
+        accessed: 2027-01-01
+        kind: company
+        quote: Impossible Cloud is privately owned by its co-founders, Dr. Kai Wawrzinek and Dr. Christian
+          Kaul, together with leading European venture capital firms and investors.
+  founder_control:
+    value: a founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page attributes a statement to a founder who is CEO. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.impossiblecloud.com/about-us
+        title: About Us | Impossible Cloud
+        publisher: Impossible Cloud
+        speaker: Christian Kaul, Founder & CEO
+        accessed: 2027-01-01
+        kind: leader
+        quote: We built Impossible Cloud so businesses can move faster without hidden trade‑offs offering
+          performance without lock‑in and sovereignty without complexity.” Christian Kaul, PhD -
+          Founder & CEO
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company says venture capital firms are among its owners. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.impossiblecloud.com/
+        title: Impossible Cloud - Managed Inference, Bare Metal GPU & AI-native Storage
+        publisher: Impossible Cloud
+        accessed: 2027-01-01
+        kind: company
+        quote: Impossible Cloud is privately owned by its co-founders, Dr. Kai Wawrzinek and Dr. Christian
+          Kaul, together with leading European venture capital firms and investors.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission about enterprise object storage. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.impossiblecloud.com/about-us
+        title: About Us | Impossible Cloud
+        publisher: Impossible Cloud
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to make enterprise object storage more secure, transparent, and future-proof.

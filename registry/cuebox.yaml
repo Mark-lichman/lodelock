@@ -1,0 +1,21 @@
+id: cuebox
+name: CueBox
+country: US
+website: https://getcuebox.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to empower arts and cultural organizations with software.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.getcuebox.com/about
+        title: About CueBox
+        publisher: CueBox
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe in the transformative power of arts and our mission is to empower arts & cultural
+          orgs with the best software to bring their creative visions to life.

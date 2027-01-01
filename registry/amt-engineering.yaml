@@ -1,0 +1,38 @@
+id: amt-engineering
+name: AMT Engineering
+country: US
+website: https://amtengineering.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: 100% employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The company says it is a 100% employee-owned firm with an ESOP. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://amtengineering.com/
+        title: Home - AMT Engineering
+        publisher: AMT Engineering
+        accessed: 2027-01-01
+        kind: company
+        quote: A. Morton Thomas and Associates, Inc. (AMT) is a 100% employee-owned multidisciplinary firm
+          with a track record of 70 years of success providing wide-ranging civil engineering,
+          surveying, environmental, landscape architecture and construction engineering inspection
+          services.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is 100% employee-owned. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://amtengineering.com/careers/
+        title: Careers - AMT Engineering
+        publisher: AMT Engineering
+        accessed: 2027-01-01
+        kind: company
+        quote: As an Employee Stock Option Plan (ESOP) managed and 100% employee-owned firm, each one of our
+          employees has a stake in our business.

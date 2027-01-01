@@ -1,0 +1,55 @@
+id: simscale
+name: SimScale
+country: DE
+website: https://simscale.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the CEO is one of the five co-founders. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.simscale.com/about-us/
+        title: About SimScale | The Cloud Engineering Simulation Company
+        publisher: SimScale
+        accessed: 2027-01-01
+        kind: company
+        quote: "CEO & Co-founder, SimScale One of the five engineers who co-founded SimScale in a Munich
+          flat in 2012, David has spent over a decade on a single mission: helping engineers
+          innovate faster."
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its AI workflows let any engineer on a team run expert simulations,
+      scaling expertise without scaling headcount. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://www.simscale.com/
+        title: Agentic Engineering AI & Simulation Platform | SimScale
+        publisher: SimScale
+        accessed: 2027-01-01
+        kind: company
+        quote: Engineering AI encodes your simulation experts' knowledge into agentic workflows any engineer
+          on the team can run, scaling expertise across the product org without scaling headcount.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to put engineering and physics AI in the hands of every
+      engineer. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.simscale.com/about-us/
+        title: About SimScale | The Cloud Engineering Simulation Company
+        publisher: SimScale
+        accessed: 2027-01-01
+        kind: company
+        quote: Just some of our people helping build SimScale's agentic engineering platform and driving the
+          mission to put Engineering AI and Physics AI in the hands of every engineer.

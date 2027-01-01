@@ -1,0 +1,22 @@
+id: obos
+name: OBOS
+country: XX
+website: https://www.obos.no
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: OBOS states that its goal is to fulfil housing dreams with help from its members. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.obos.no/om-obos/medlemsdemokratiet
+        title: Medlemsdemokratiet | OBOS
+        publisher: OBOS
+        accessed: 2026-12-31
+        kind: company
+        quote: Målet vårt er å oppfylle boligdrømmer – og det får vi til med hjelp fra medlemmene våre og
+          engasjerte mennesker.

@@ -1,0 +1,60 @@
+id: tandem-pv
+name: Tandem PV
+country: US
+website: https://tandempv.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says funding came from investors led by a venture firm. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tandempv.com/about
+        title: "Tandem PV: Our Journey, Leadership Team & Story to Commercialize Perovskite Solar
+          Technology"
+        publisher: Tandem PV
+        accessed: 2026-12-31
+        kind: company
+        quote: Supported by $100 million in funding from leading investors—led by Eclipse Ventures—and
+          strengthened through partnerships with U.S. government agencies and research institutions,
+          including the Department of Energy, National Science Foundation, California Energy
+          Commission, and Lawrence Berkeley National Laboratory, we are building the foundation for
+          America’s next era of solar leadership.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states that a venture firm led its funding. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.tandempv.com/about
+        title: "Tandem PV: Our Journey, Leadership Team & Story to Commercialize Perovskite Solar
+          Technology"
+        publisher: Tandem PV
+        accessed: 2026-12-31
+        kind: company
+        quote: Supported by $100 million in funding from leading investors—led by Eclipse Ventures—and
+          strengthened through partnerships with U.S. government agencies and research institutions,
+          including the Department of Energy, National Science Foundation, California Energy
+          Commission, and Lawrence Berkeley National Laboratory, we are building the foundation for
+          America’s next era of solar leadership.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states a mission to build a cleaner and more secure energy future. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tandempv.com/about
+        title: "Tandem PV: Our Journey, Leadership Team & Story to Commercialize Perovskite Solar
+          Technology"
+        publisher: Tandem PV
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a close-knit team united by a mission to build a cleaner, more secure energy future.

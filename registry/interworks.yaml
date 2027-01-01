@@ -1,0 +1,21 @@
+id: interworks
+name: InterWorks
+country: US
+website: https://interworks.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The story page is signed by the CEO, who writes about starting the company. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://interworks.com/our-story/
+        title: Our Story - InterWorks
+        publisher: InterWorks
+        speaker: Behfar Jahanshahi, CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: Why I started InterWorks, and why we’re based in Oklahoma. – Behfar Jahanshahi, CEO

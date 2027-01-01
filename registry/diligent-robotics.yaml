@@ -1,0 +1,69 @@
+id: diligent-robotics
+name: Diligent Robotics
+country: US
+website: https://www.diligentrobots.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The jobs page says the team is venture-backed. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://www.diligentrobots.com/join-our-team
+        title: Join Our Team. Careers at Diligent Robotics
+        publisher: Diligent Robotics
+        accessed: 2027-01-01
+        kind: company
+        quote: Join our mission-driven, venture-backed team as we seek to elevate the standards of
+          healthcare through robotics.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company says it is venture-backed. Found by Claude on the company's own pages. Not yet
+      read by a maintainer.
+    sources:
+      - url: https://www.diligentrobots.com/join-our-team
+        title: Join Our Team. Careers at Diligent Robotics
+        publisher: Diligent Robotics
+        accessed: 2027-01-01
+        kind: company
+        quote: Join our mission-driven, venture-backed team as we seek to elevate the standards of
+          healthcare through robotics.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its robot assistants help healthcare workers with routine tasks so they
+      can focus on patient care. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.diligentrobots.com/about
+        title: About Diligent Robotics | Robots for Hospital Logistics
+        publisher: Diligent Robotics
+        accessed: 2027-01-01
+        kind: company
+        quote: "We’re an A.I. company creating robot assistants that help healthcare workers with routine
+          tasks so they can focus on what they do best: patient care."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to restore focus to patient care in hospitals. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.diligentrobots.com/
+        title: Diligent Robotics | Moxi for Hospital Logistics
+        publisher: Diligent Robotics
+        accessed: 2027-01-01
+        kind: company
+        quote: Founded by roboticists trained at MIT and Georgia Tech and shaped by years of research at the
+          University of Texas at Austin, Diligent Robotics is a pioneer in seamless human-robot
+          interaction on a mission to restore focus to patient care in hospitals.

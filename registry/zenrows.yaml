@@ -1,0 +1,22 @@
+id: zenrows
+name: Zenrows
+country: ES
+website: https://zenrows.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make live web data dependable for every team that needs it.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.zenrows.com/careers
+        title: Careers at Zenrows · Build the hard part of the web
+        publisher: Zenrows
+        accessed: 2027-01-01
+        kind: company
+        quote: "Zenrows is on a mission to make live web data dependable for every team that needs it: the
+          platform for large-scale data collection and automation, backed by the most advanced
+          anti-bot bypass system available."

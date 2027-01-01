@@ -1,0 +1,68 @@
+id: norda-stelo
+name: Norda Stelo
+country: CA
+website: https://norda.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The about page says that since 2005 the company has again been a Quebec business held by
+      its employees. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://norda.com/a-propos/
+        title: À propos - Norda Stelo
+        publisher: Norda Stelo
+        accessed: 2026-12-31
+        kind: company
+        quote: Après avoir été la propriété d’entreprises américaines pendant quelques années, c’est en 2005
+          que Norda Stelo redevient une entreprise 100% québécoise détenue par ses employés.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is held by its employees. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://norda.com/a-propos/
+        title: À propos - Norda Stelo
+        publisher: Norda Stelo
+        accessed: 2026-12-31
+        kind: company
+        quote: Après avoir été la propriété d’entreprises américaines pendant quelques années, c’est en 2005
+          que Norda Stelo redevient une entreprise 100% québécoise détenue par ses employés.
+  b_corp:
+    value: Certified B Corp
+    tags:
+      - certified
+    status: verified
+    summary: The home page refers to the company's B Corp certification. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://norda.com/
+        title: Accueil - Norda Stelo
+        publisher: Norda Stelo
+        accessed: 2026-12-31
+        kind: company
+        quote: Bien plus qu’une simple volonté, l’impact se mesure dans tous nos projets ainsi que par notre
+          certification B Corp.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: extracted
+    summary: The about page says the company wants to be part of the solution to current climate and
+      social challenges. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://norda.com/a-propos/
+        title: À propos - Norda Stelo
+        publisher: Norda Stelo
+        accessed: 2026-12-31
+        kind: company
+        quote: La mise en œuvre de notre programme de responsabilité sociétale en entreprise (RSE) et le
+          développement de notre modèle d’affaires à impact démontrent la volonté intrinsèque et
+          sincère de Norda Stelo de faire partie de la solution devant les enjeux climatiques et
+          sociaux de notre époque.

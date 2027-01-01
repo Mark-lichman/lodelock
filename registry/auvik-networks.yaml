@@ -1,0 +1,38 @@
+id: auvik-networks
+name: Auvik Networks
+country: CA
+website: https://auvik.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The careers page says the company builds autonomous IT operations while keeping humans in
+      control. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.auvik.com/careers/
+        title: Auvik Careers - Come Join Us! | Auvik Networks
+        publisher: Auvik Networks
+        accessed: 2026-12-31
+        kind: company
+        quote: From AI-powered troubleshooting and intelligent automation to modern engineering practices,
+          we’re building the future of autonomous IT operations while keeping humans firmly in
+          control.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to simplify IT operations. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.auvik.com/careers/
+        title: Auvik Careers - Come Join Us! | Auvik Networks
+        publisher: Auvik Networks
+        accessed: 2026-12-31
+        kind: company
+        quote: Auvik is on a mission to simplify IT operations so teams can focus on what matters most.

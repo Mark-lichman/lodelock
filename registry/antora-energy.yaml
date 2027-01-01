@@ -1,0 +1,42 @@
+id: antora-energy
+name: Antora Energy
+country: US
+website: https://antora.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: A company announcement names the investors that back the company, including venture firms.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.antora.com/insights/big-stone-release
+        title: Antora – Antora and POET Commission 5 Gigawatt-Hour Thermal Battery Project to Power South
+          Dakota Industry with Affordable Energy
+        publisher: Antora Energy
+        accessed: 2026-12-31
+        kind: company
+        quote: The company is backed by leading investors, including Decarbonization Partners (a
+          BlackRock/Temasek joint venture), Trust Ventures, Lowercarbon Capital, Breakthrough Energy
+          Ventures, Emerson Collective, The Nature Conservancy, BHP Ventures, Grok Ventures, GS
+          Futures, Overture VC, and a subsidiary of NextEra Energy Resources, LLC.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: A company announcement says investors, including venture firms, back the company. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.antora.com/insights/big-stone-release
+        title: Antora – Antora and POET Commission 5 Gigawatt-Hour Thermal Battery Project to Power South
+          Dakota Industry with Affordable Energy
+        publisher: Antora Energy
+        accessed: 2026-12-31
+        kind: company
+        quote: The company is backed by leading investors, including Decarbonization Partners (a
+          BlackRock/Temasek joint venture), Trust Ventures, Lowercarbon Capital, Breakthrough Energy
+          Ventures, Emerson Collective, The Nature Conservancy, BHP Ventures, Grok Ventures, GS
+          Futures, Overture VC, and a subsidiary of NextEra Energy Resources, LLC.

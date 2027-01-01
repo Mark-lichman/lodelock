@@ -1,0 +1,49 @@
+id: sondermind
+name: Sondermind
+country: US
+website: https://www.sondermind.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: On the about page, the Chief Executive Officer says he co-founded the company. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.sondermind.com/about-us/
+        title: About Us
+        publisher: Sondermind
+        speaker: Mark Frank, Chief Executive Officer and co-founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: I know first hand what it’s like to need mental health support, but not be able to find it. I
+          co-founded SonderMind with a therapist, Sean Boyd, because we were ready to make a change
+          in a flawed system.
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page states a mission to improve mental health care and says everyone deserves
+      affordable, timely access to effective care. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.sondermind.com/about-us/
+        title: About Us
+        publisher: Sondermind
+        accessed: 2026-12-31
+        kind: company
+        quote: SonderMind is on a mission to improve mental health care – through easier access, use of
+          individualized care, and life-changing outcomes.
+      - url: https://www.sondermind.com/about-us/
+        title: About Us
+        publisher: Sondermind
+        speaker: Mark Frank, Chief Executive Officer and co-founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: Everyone deserves to have affordable and timely access to effective, high-quality, and
+          specialized care. At SonderMind, we know what it takes to make the system work better. And
+          we won’t stop until it works better for everyone.

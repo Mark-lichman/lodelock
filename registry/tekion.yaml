@@ -1,0 +1,20 @@
+id: tekion
+name: Tekion
+country: US
+website: https://tekion.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder has served as CEO and chairman since founding the company.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://tekion.com/about-us
+        title: About Tekion | Our Company, Vision & Industry Leadership
+        publisher: Tekion
+        accessed: 2026-12-31
+        kind: company
+        quote: Jay founded Tekion in 2016 and has served as its CEO and Chairman since then

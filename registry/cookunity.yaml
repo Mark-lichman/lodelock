@@ -1,0 +1,22 @@
+id: cookunity
+name: CookUnity
+country: US
+website: https://cookunity.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The sustainability page says the company wants to create a food model with a net positive
+      impact on the planet and people. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.cookunity.com/sustainability
+        title: Sustainability at CookUnity | Our Environmental Commitment
+        publisher: CookUnity
+        accessed: 2026-12-31
+        kind: company
+        quote: We want to create a new food model that has a net positive impact on our planet and our
+          people.

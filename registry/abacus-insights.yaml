@@ -1,0 +1,71 @@
+id: abacus-insights
+name: Abacus Insights
+country: US
+website: https://abacusinsights.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The site banner says the company raised a $28 million Series C financing round. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://abacusinsights.com/about/
+        title: "About Us: Health Plan Data Experts | Abacus Insights"
+        publisher: Abacus Insights
+        accessed: 2026-12-31
+        kind: company
+        quote: Abacus Insights, Leader in Health Plan Data Solutions, Raises $28 Million Series C Financing
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The site banner says the company raised a Series C financing round, which points to venture
+      investors. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://abacusinsights.com/about/
+        title: "About Us: Health Plan Data Experts | Abacus Insights"
+        publisher: Abacus Insights
+        accessed: 2026-12-31
+        kind: company
+        quote: Abacus Insights, Leader in Health Plan Data Solutions, Raises $28 Million Series C Financing
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists the founder as Founder & Chief Executive Officer. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://abacusinsights.com/about/
+        title: "About Us: Health Plan Data Experts | Abacus Insights"
+        publisher: Abacus Insights
+        accessed: 2026-12-31
+        kind: company
+        quote: Founder & Chief Executive Officer
+      - url: https://abacusinsights.com/about/
+        title: "About Us: Health Plan Data Experts | Abacus Insights"
+        publisher: Abacus Insights
+        accessed: 2026-12-31
+        kind: company
+        quote: Minal is a serial physician entrepreneur who founded Abacus Insights to serve payer needs
+          around data integration and insight generation.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the founder started the company to serve payer needs around data
+      integration and insight generation. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://abacusinsights.com/about/
+        title: "About Us: Health Plan Data Experts | Abacus Insights"
+        publisher: Abacus Insights
+        accessed: 2026-12-31
+        kind: company
+        quote: Minal is a serial physician entrepreneur who founded Abacus Insights to serve payer needs
+          around data integration and insight generation.

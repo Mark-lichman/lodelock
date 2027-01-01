@@ -1,0 +1,67 @@
+id: charta-health
+name: Charta Health
+country: US
+website: https://chartahealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says Insight Partners and Bain Capital led the company's funding rounds.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.chartahealth.com/about
+        title: About Us | Charta Health
+        publisher: Charta Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Insight Partners led our Series B, with Bain Capital doubling down after leading our Seed and
+          Series A.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page reports venture capital funding and names the lead investors. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.chartahealth.com/about
+        title: About Us | Charta Health
+        publisher: Charta Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Insight Partners led our Series B, with Bain Capital doubling down after leading our Seed and
+          Series A.
+  automation_stance:
+    product:
+      tags:
+        - sells_headcount_cuts
+    status: verified
+    summary: The site says the product scales pre-billing chart review without adding headcount. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.chartahealth.com/
+        title: Charta Health | Medical Chart Review AI Solutions for Healthcare Providers
+        publisher: Charta Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Reduce audit exposure by scaling pre-billing chart review across 100% of patient
+          encounters—without adding headcount or administrative burden.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make healthcare more affordable and accessible by cutting
+      administrative costs. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.chartahealth.com/about
+        title: About Us | Charta Health
+        publisher: Charta Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Charta’s mission is to make healthcare more affordable and accessible by cutting
+          administrative costs with AI built for every clinic, payer, and stakeholder in the U.S.
+          healthcare system.

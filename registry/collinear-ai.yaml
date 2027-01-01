@@ -1,0 +1,20 @@
+id: collinear-ai
+name: Collinear AI
+country: US
+website: https://www.collinear.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was created to solve the challenge of delivering quality data at the
+      speed AI development needs. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://collinear.ai/about-us
+        title: About Collinear AI | Models learn in the worlds we build
+        publisher: Collinear AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Solving the challenge of delivering quality data at AI speed is why we created Collinear.

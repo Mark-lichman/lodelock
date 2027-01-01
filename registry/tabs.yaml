@@ -1,0 +1,34 @@
+id: tabs
+name: Tabs
+country: US
+website: https://www.tabs.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page reports a Series A round led by a named venture firm. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tabs.com/about
+        title: About Us | Tabs
+        publisher: Tabs
+        accessed: 2026-12-31
+        kind: company
+        quote: Tabs Secures $25M Series A Funding Led by General Catalyst
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company reports venture funding from a named firm. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.tabs.com/about
+        title: About Us | Tabs
+        publisher: Tabs
+        accessed: 2026-12-31
+        kind: company
+        quote: Tabs Secures $25M Series A Funding Led by General Catalyst

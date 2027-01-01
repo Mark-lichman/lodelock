@@ -1,0 +1,23 @@
+id: contactmonkey
+name: ContactMonkey
+country: CA
+website: https://www.contactmonkey.com
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - writing
+    status: verified
+    summary: The company says its AI agent writes and designs internal emails that are then ready for
+      human review. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.contactmonkey.com/why-contactmonkey
+        title: Why ContactMonkey for Internal Communications Email
+        publisher: ContactMonkey
+        accessed: 2027-01-01
+        kind: company
+        quote: An AI agent that writes and designs fully on-brand internal emails, ready for human review in
+          seconds.

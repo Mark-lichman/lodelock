@@ -1,0 +1,21 @@
+id: klue
+name: Klue
+country: CA
+website: https://klue.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The careers page states a mission to help employees unlock what they are capable of.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://klue.com/careers
+        title: Careers at Klue | Innovate in Competitive Intelligence
+        publisher: Klue
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to help our employees unlock what they’re truly capable of.

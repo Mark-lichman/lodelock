@@ -1,0 +1,61 @@
+id: cellanome
+name: Cellanome
+country: US
+website: https://www.cellanome.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: investor-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The company page says the company is backed by top-tier investors and lists major investor
+      partners. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.cellanome.com/company
+        title: Cellanome | Reveal Cellular Choreography, See Biology in Motion.
+        publisher: Cellanome
+        accessed: 2026-12-31
+        kind: company
+        quote: Led by pioneers in life sciences and backed by top-tier investors, we are partnering with
+          leading academic labs and biopharma companies to advance research in oncology,
+          neuroscience, immunology, and aging.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company page says the company is backed by top-tier investors. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.cellanome.com/company
+        title: Cellanome | Reveal Cellular Choreography, See Biology in Motion.
+        publisher: Cellanome
+        accessed: 2026-12-31
+        kind: company
+        quote: Led by pioneers in life sciences and backed by top-tier investors, we are partnering with
+          leading academic labs and biopharma companies to advance research in oncology,
+          neuroscience, immunology, and aging.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The company page states a mission to create products that decipher the biology of cells to
+      improve human health. The careers page says hands-on learning and opportunities prepare staff
+      for new challenges. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cellanome.com/company
+        title: Cellanome | Reveal Cellular Choreography, See Biology in Motion.
+        publisher: Cellanome
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to create breakthrough products that decipher the biology of cells to improve
+          human health.
+      - url: https://www.cellanome.com/careers
+        title: Cellanome | Careers
+        publisher: Cellanome
+        accessed: 2026-12-31
+        kind: company
+        quote: Hands-on learning and meaningful opportunities prepare us to take on new challenges.

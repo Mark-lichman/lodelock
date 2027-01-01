@@ -1,0 +1,36 @@
+id: siriuspoint
+name: SiriusPoint
+country: BM
+website: https://www.siriuspt.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on the New York Stock Exchange
+    tags:
+      - public
+    status: verified
+    summary: The company says it is listed on the New York Stock Exchange. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.siriuspt.com/who-we-are/
+        title: Who We Are - SiriusPoint Ltd.
+        publisher: SiriusPoint
+        accessed: 2026-12-31
+        kind: company
+        quote: Bermuda-headquartered with offices in New York, London, Stockholm and other locations, we are
+          listed on the New York Stock Exchange (SPNT).
+  market_pressure:
+    value: listed on a stock exchange
+    tags:
+      - high
+    status: verified
+    summary: The company's shares are listed on the New York Stock Exchange. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.siriuspt.com/who-we-are/
+        title: Who We Are - SiriusPoint Ltd.
+        publisher: SiriusPoint
+        accessed: 2026-12-31
+        kind: company
+        quote: Bermuda-headquartered with offices in New York, London, Stockholm and other locations, we are
+          listed on the New York Stock Exchange (SPNT).

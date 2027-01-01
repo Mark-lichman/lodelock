@@ -1,0 +1,21 @@
+id: level
+name: Level
+country: US
+website: https://www.level.me
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it exists to help every student feel capable and curious as a learner.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.level.me/
+        title: Level - Good for the growth of us
+        publisher: Level
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe every student deserves the opportunity to feel capable, curious, and powerful as a
+          learner. Level exists to help make that possible.

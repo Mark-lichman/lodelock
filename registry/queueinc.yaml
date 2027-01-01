@@ -1,0 +1,67 @@
+id: queueinc
+name: queueinc
+country: US
+website: https://queue.inc
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company's page says it raised a seed round led by AlleyCorp. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://queue.inc/
+        title: Queue | A new way to pharmacy
+        publisher: queueinc
+        accessed: 2026-12-31
+        kind: company
+        quote: Queue, a Palo Alto, Calif.-headquartered startup building a fully autonomous robotic
+          pharmacy, closed a seed round led by AlleyCorp.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company's page says an investor led its seed round. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://queue.inc/
+        title: Queue | A new way to pharmacy
+        publisher: queueinc
+        accessed: 2026-12-31
+        kind: company
+        quote: Queue, a Palo Alto, Calif.-headquartered startup building a fully autonomous robotic
+          pharmacy, closed a seed round led by AlleyCorp.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its robotic system lets pharmacists spend their time counseling patients
+      and catching interactions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://queue.inc/
+        title: Queue | A new way to pharmacy
+        publisher: queueinc
+        accessed: 2026-12-31
+        kind: company
+        quote: Pharmacists get to practice pharmacy again — counseling patients, catching interactions,
+          doing the work only they can do.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it built its system because no one should have to wait in line for
+      medicines. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://queue.inc/
+        title: Queue | A new way to pharmacy
+        publisher: queueinc
+        accessed: 2026-12-31
+        kind: company
+        quote: We built Queue because no one should ever have to wait in line for the medicines they need.

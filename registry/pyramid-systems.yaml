@@ -1,0 +1,71 @@
+id: pyramid-systems
+name: Pyramid Systems
+country: US
+website: https://pyramidsystems.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The careers page says every employee is an owner through an employee stock ownership plan.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://pyramidsystems.com/careers/
+        title: Careers at Pyramid Systems | Employee-Owned Federal IT
+        publisher: Pyramid Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: Employee Stock Ownership Plan. Every Pyramid employee is an owner.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says its employees are its owners. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://pyramidsystems.com/careers/
+        title: Careers at Pyramid Systems | Employee-Owned Federal IT
+        publisher: Pyramid Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: Employee Stock Ownership Plan. Every Pyramid employee is an owner.
+  founder_control:
+    value: founder-led
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the company has been founder-led since 1995. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://pyramidsystems.com/about-us/
+        title: About Pyramid Systems | Employee-Owned Federal IT Since 1995
+        publisher: Pyramid Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: Founder-led since 1995
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The about page says why the founders built the company and states a mission that includes
+      taking care of its people, clients and community. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://pyramidsystems.com/about-us/
+        title: About Pyramid Systems | Employee-Owned Federal IT Since 1995
+        publisher: Pyramid Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: Sherry and Jeff Hwang built Pyramid Systems to pay forward the American dream .
+      - url: https://pyramidsystems.com/about-us/
+        title: About Pyramid Systems | Employee-Owned Federal IT Since 1995
+        publisher: Pyramid Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: Take care of our people, clients, and community so we can focus on delivering
+          mission-critical technology solutions to federal agencies.

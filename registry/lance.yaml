@@ -1,0 +1,36 @@
+id: lance
+name: Lance
+country: US
+website: https://lance.live
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The company says its AI agents streamline hotel operational work and help the hotel's team
+      deliver service. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lance.live/
+        title: Lance — AI for Hospitality | Collaborative AI Agents for Hotels
+        publisher: Lance
+        accessed: 2026-12-31
+        kind: company
+        quote: AI agents streamline the operational workload across your hotel, helping your team deliver
+          faster, more personalized service.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a vision of giving hotel teams the tools to focus on the guest. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lance.live/about
+        title: About Lance, the AI Operations Platform for Hotels | Lance
+        publisher: Lance
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our vision is to give every hotel team the tools to focus on what matters most: the guest in
+          front of them."

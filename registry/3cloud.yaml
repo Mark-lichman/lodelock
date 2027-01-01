@@ -1,0 +1,23 @@
+id: 3cloud
+name: 3Cloud
+country: US
+website: https://3cloudsolutions.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by Cognizant
+    tags:
+      - parent
+    status: verified
+    summary: The company's site says Cognizant completed its acquisition of the company effective
+      January 1, 2026. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://3cloudsolutions.com/resources/cognizant-completes-acquisition-of-3cloud-creating-one-of-the-worlds-most-credentialed-microsoft-azure-and-ai-partners/
+        title: Cognizant completes acquisition of 3Cloud, creating one of the world’s most credentialed
+          Microsoft Azure and AI partners - 3Cloud
+        publisher: 3Cloud
+        accessed: 2026-12-31
+        kind: company
+        quote: Cognizant has completed its acquisition of 3Cloud, one of the largest independent Microsoft
+          Azure services providers and a recognized leader in Azure-dedicated AI enablement,
+          effective January 1, 2026.

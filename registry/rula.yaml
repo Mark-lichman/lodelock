@@ -1,0 +1,40 @@
+id: rula
+name: Rula
+country: US
+website: https://www.rula.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The about page states a mission of access to high-quality mental health care for every
+      person, and the CEO says on the careers page that talent is the top priority. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rula.com/about-us/
+        title: About Us - Rula
+        publisher: Rula
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to create a world where every person can access high-quality mental health
+          care.
+      - url: https://www.rula.com/careers/
+        title: Careers - Rula
+        publisher: Rula
+        speaker: Josh Bruno, CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: "Our mission is to make mental healthcare work for everyone and we can only achieve this by
+          building, and nurturing, the strongest teams. Talent is my #1 priority, and I am grateful
+          for our employees who could work anywhere but chose to be a part of Rula."
+      - url: https://www.rula.com/careers/
+        title: Careers - Rula
+        publisher: Rula
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe setting healthy boundaries is part of caring for your mental well-being, which is
+          why work-life balance is so important at Rula.

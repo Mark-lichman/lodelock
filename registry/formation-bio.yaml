@@ -1,0 +1,82 @@
+id: formation-bio
+name: Formation Bio
+country: US
+website: https://www.formation.bio
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names venture capital firms among the company's investors. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.formation.bio/about-us
+        title: Formation Bio | About Us
+        publisher: Formation Bio
+        accessed: 2026-12-31
+        kind: company
+        quote: Formation Bio has raised capital from a range of technology and biosciences investors.
+          Investors include Sam Altman, Michael Moritz, Sequoia Capital, a16z, Thrive Capital,
+          Section 32, John Doerr and others.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.formation.bio/about-us
+        title: Formation Bio | About Us
+        publisher: Formation Bio
+        accessed: 2026-12-31
+        kind: company
+        quote: Ben Liu is the co-founder and CEO of Formation Bio.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page names venture capital investors in the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.formation.bio/about-us
+        title: Formation Bio | About Us
+        publisher: Formation Bio
+        accessed: 2026-12-31
+        kind: company
+        quote: Investors include Sam Altman, Michael Moritz, Sequoia Capital, a16z, Thrive Capital, Section
+          32, John Doerr and others.
+  automation_stance:
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: The careers page says AI is built into the company's workflows as a baseline and that
+      employees in every function are expected to build with it. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.formation.bio/careers
+        title: Formation Bio | Careers at Formation Bio
+        publisher: Formation Bio
+        accessed: 2026-12-31
+        kind: company
+        quote: We are building this generation’s AI-native company, which means AI is built into our
+          workflows as a baseline, and our employees are expected to be citizen builders –
+          regardless of department or function.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to bring new treatments to patients faster and more
+      efficiently. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.formation.bio/
+        title: Formation Bio
+        publisher: Formation Bio
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to bring new treatments to patients faster and more efficiently.

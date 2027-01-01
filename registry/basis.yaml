@@ -1,0 +1,22 @@
+id: basis
+name: Basis
+country: US
+website: https://basis.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page says its founder is the CEO. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://basis.com/company
+        title: About Basis | The Intelligent Operating System for Autonomous Advertising
+        publisher: Basis
+        accessed: 2027-01-01
+        kind: company
+        quote: Shawn Riegsecker is the CEO and Founder of Basis. He founded the company in 2001 intent on
+          developing the most comprehensive, automated and intelligent software platform for the
+          digital media industry.

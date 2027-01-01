@@ -1,0 +1,23 @@
+id: windborne-systems
+name: WindBorne Systems
+country: US
+website: https://windbornesystems.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The mission page states a mission to build a constellation of thousands of balloons
+      carrying weather sensors over the whole Earth. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://windbornesystems.com/mission
+        title: Our Mission | WindBorne Systems
+        publisher: WindBorne Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: "WindBorne's mission is to build a planetary nervous system : a constellation of thousands of
+          long-duration balloons that distribute weather sensors over 100% of Earth."

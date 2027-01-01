@@ -1,0 +1,29 @@
+id: cloudscaler
+name: Cloudscaler
+country: GB
+website: https://cloudscaler.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founders lead the company
+    tags:
+      - leads
+    status: verified
+    summary: The leadership section presents the founders and says others now also lead the company.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cloudscaler.com/about
+        title: About Cloudscaler — Cloudscaler
+        publisher: Cloudscaler
+        accessed: 2026-12-31
+        kind: company
+        quote: The founders, Jackie Keane, Neil Butler, and Andy Astley, built Cloudscaler to do things
+          differently.
+      - url: https://www.cloudscaler.com/about
+        title: About Cloudscaler — Cloudscaler
+        publisher: Cloudscaler
+        accessed: 2026-12-31
+        kind: company
+        quote: As we scale, so has our leadership team. Cloudscaler is now also led by Emily Toole, our
+          Chief Revenue Officer, Penny Cuthbert, our Chief Delivery Officer, and Martin Papadatos,
+          our Chief Operations Officer.

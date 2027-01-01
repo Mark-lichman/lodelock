@@ -1,0 +1,31 @@
+id: good-vibrations
+name: Good Vibrations
+country: US
+website: https://www.goodvibes.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page states a mission of spreading sex and pleasure positivity and a goal of
+      access to sex-positive information and products for all people. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.goodvibes.com/about/
+        title: About Good Vibrations - GoodVibes.com | Good Vibrations
+        publisher: Good Vibrations
+        accessed: 2026-12-31
+        kind: company
+        quote: Spreading sex and pleasure positivity is our mission, and we champion this belief through our
+          GiVe Program, which supports organizations with aligned goals.
+      - url: https://www.goodvibes.com/about/
+        title: About Good Vibrations - GoodVibes.com | Good Vibrations
+        publisher: Good Vibrations
+        accessed: 2026-12-31
+        kind: company
+        quote: We work toward a day when people (of all genders and all orientations) have access to safe,
+          non-judgmental, sex-positive information, products, and resources so they can cultivate
+          their own best sexual health and intimate choices.

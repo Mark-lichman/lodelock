@@ -1,0 +1,36 @@
+id: coast
+name: Coast
+country: US
+website: https://coastpay.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page reports a funding round led by a venture firm with other named investors.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://coastpay.com/
+        title: Coast | Fuel, Fleet, and Field Expenses All On One Card
+        publisher: Coast
+        accessed: 2026-12-31
+        kind: company
+        quote: Coast raised $35M led by Thomvest Ventures, with new investors including Intuit Ventures, to
+          build the financial platform for businesses that run in the field.
+  market_pressure:
+    value: venture backed
+    tags:
+      - medium
+    status: verified
+    summary: The company reports venture funding with named investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://coastpay.com/
+        title: Coast | Fuel, Fleet, and Field Expenses All On One Card
+        publisher: Coast
+        accessed: 2026-12-31
+        kind: company
+        quote: Coast raised $35M led by Thomvest Ventures, with new investors including Intuit Ventures, to
+          build the financial platform for businesses that run in the field.

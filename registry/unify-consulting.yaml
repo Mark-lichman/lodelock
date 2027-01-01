@@ -1,0 +1,21 @@
+id: unify-consulting
+name: Unify Consulting
+country: US
+website: https://www.unifyconsulting.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - growth_culture
+    status: verified
+    summary: The people page says the company invests in the personal and professional growth of its
+      staff and clients. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.unifyconsulting.com/people/
+        title: About Us I We lead with honesty and invention.
+        publisher: Unify Consulting
+        accessed: 2027-01-01
+        kind: company
+        quote: We are dedicated to supporting and investing in the personal and professional growth of all
+          Unifiers and our clients.

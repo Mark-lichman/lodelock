@@ -1,0 +1,20 @@
+id: sofar-ocean
+name: Sofar Ocean
+country: US
+website: https://www.sofarocean.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to connect the world's oceans to power a more sustainable
+      future. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.sofarocean.com/company/careers
+        title: Careers | Join the Global Ocean Data Platform | Sofar Ocean
+        publisher: Sofar Ocean
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to connect the world's oceans to power a more sustainable future.

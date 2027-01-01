@@ -1,0 +1,34 @@
+id: trinity-logistics
+name: Trinity Logistics
+country: US
+website: https://trinitylogistics.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: owned by a parent company (Burris Logistics)
+    tags:
+      - parent
+    status: verified
+    summary: The home page says Trinity Logistics is a Burris Logistics company. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://trinitylogistics.com/
+        title: Trinity Logistics - Delivering People-Centric Freight Solutions
+        publisher: Trinity Logistics
+        accessed: 2027-01-01
+        kind: company
+        quote: Trinity Logistics is a Burris Logistics Company , offering people-centric freight solutions®.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://trinitylogistics.com/
+        title: Trinity Logistics - Delivering People-Centric Freight Solutions
+        publisher: Trinity Logistics
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to deliver creative logistics solutions through a dynamic mix of human
+          ingenuity and innovative technology, enriching the lives of those we serve.

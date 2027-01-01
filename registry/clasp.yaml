@@ -1,0 +1,65 @@
+id: clasp
+name: Clasp
+country: US
+website: https://www.clasp.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The company says it is venture-backed. Found by Claude on the company's own pages. Not yet
+      read by a maintainer.
+    sources:
+      - url: https://www.clasp.com/about-us
+        title: About Clasp | The Missing Link to Lasting Talent
+        publisher: Clasp
+        accessed: 2026-12-31
+        kind: company
+        quote: Clasp is a venture-backed, mission-driven fintech headquartered in Boston, MA.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder is the CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.clasp.com/about-us
+        title: About Clasp | The Missing Link to Lasting Talent
+        publisher: Clasp
+        accessed: 2026-12-31
+        kind: company
+        quote: Tess Michaels is Clasp’s Founder and CEO.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company says it is venture-backed. Found by Claude on the company's own pages. Not yet
+      read by a maintainer.
+    sources:
+      - url: https://www.clasp.com/about-us
+        title: About Clasp | The Missing Link to Lasting Talent
+        publisher: Clasp
+        accessed: 2026-12-31
+        kind: company
+        quote: Clasp is a venture-backed, mission-driven fintech headquartered in Boston, MA.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company is building financial infrastructure to close the gap
+      that cost creates for people seeking careers. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.clasp.com/careers
+        title: Careers at Clasp | Join the Claspmates
+        publisher: Clasp
+        accessed: 2026-12-31
+        kind: company
+        quote: Too many people are held back from the careers they’re built for by the cost of getting
+          there. We’re building the financial infrastructure that helps close that gap, and we’re
+          looking for people who want to build it with us.

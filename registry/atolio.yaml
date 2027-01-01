@@ -1,0 +1,53 @@
+id: atolio
+name: Atolio
+country: US
+website: https://www.atolio.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names the Series A lead and other investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.atolio.com/about-atolio
+        title: About Atolio | The Sovereign Context Layer for Enterprise AI
+        publisher: Atolio
+        accessed: 2026-12-31
+        kind: company
+        quote: Total funding, Series A led by Translink Capital Prior investors Bloomberg Beta and ten
+          founders who've built and scaled their own unicorns were already on our cap table, and
+          this round added IBM and Acorn Pacific Ventures to help us bring the secure context layer
+          to enterprises around the world.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company reports a Series A led by a venture investor. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.atolio.com/about-atolio
+        title: About Atolio | The Sovereign Context Layer for Enterprise AI
+        publisher: Atolio
+        accessed: 2026-12-31
+        kind: company
+        quote: Total funding, Series A led by Translink Capital
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page identifies a co-founder as CEO who shapes the company's vision and strategy.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.atolio.com/about-atolio
+        title: About Atolio | The Sovereign Context Layer for Enterprise AI
+        publisher: Atolio
+        accessed: 2026-12-31
+        kind: company
+        quote: Co-founder and CEO David has spent two decades in engineering and sales leadership across
+          Splunk, PagerDuty, and Loggly. His background in both building software and solving
+          customer problems shapes Atolio's vision and strategy.

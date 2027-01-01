@@ -1,0 +1,67 @@
+id: first-milk
+name: First Milk
+country: GB
+website: https://www.firstmilk.co.uk
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by around 700 farming families
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says First Milk is a British dairy farmers' co-operative owned by around 700
+      farming families. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.firstmilk.co.uk/about/
+        title: About us - First Milk
+        publisher: First Milk
+        accessed: 2026-12-31
+        kind: company
+        quote: First Milk is a British dairy farmers’ co-operative, owned by around 700 farming families
+          across the UK.
+  market_pressure:
+    value: farmer-owned co-operative, low pressure
+    tags:
+      - low
+    status: verified
+    summary: The about page says First Milk is a British dairy farmers' co-operative owned by around 700
+      farming families. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.firstmilk.co.uk/about/
+        title: About us - First Milk
+        publisher: First Milk
+        accessed: 2026-12-31
+        kind: company
+        quote: First Milk is a British dairy farmers’ co-operative, owned by around 700 farming families
+          across the UK.
+  b_corp:
+    value: Certified B Corp
+    tags:
+      - certified
+    status: verified
+    summary: The about page says the company is a Certified B Corp. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.firstmilk.co.uk/about/
+        title: About us - First Milk
+        publisher: First Milk
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re proud to be a Certified B Corp, part of a global movement working to benefit people and
+          the planet, and to have received a King’s Award for Enterprise for Sustainable
+          Development, recognising the progress we’re making through our regenerative approach.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The careers page says the company is an accredited Living Wage employer. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.firstmilk.co.uk/join-us/careers/
+        title: Career opportunities - First Milk
+        publisher: First Milk
+        accessed: 2026-12-31
+        kind: company
+        quote: We are proud to be a Living Wage Employer, offering our colleagues a wage that reflects the
+          real cost of living.

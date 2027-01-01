@@ -1,0 +1,43 @@
+id: matic
+name: Matic
+country: US
+website: https://maticrobots.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder leads
+    tags:
+      - leads
+    status: verified
+    summary: The company's pages say it was founded by two former Google Nest engineers and that one of
+      them leads its mission. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://maticrobots.com/blog/vision-first-robotics-how-matic-is-reimagining-home-automation
+        title: Inside Matic's 7-Year Journey To Create… | Matic
+        publisher: Matic
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded by former Google Nest engineers Navneet Dalal and Mehul Nariyawala , Matic has spent
+          seven years developing a vision-only system that lets robots truly see and understand our
+          homes.
+      - url: https://maticrobots.com/careers
+        title: Careers | Matic
+        publisher: Matic
+        accessed: 2026-12-31
+        kind: company
+        quote: Navneet leads Matic’s mission to bring truly intelligent robots into homes.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it is on a mission to solve families' everyday problems with robots.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://maticrobots.com/
+        title: "Matic: The Floor-Cleaning Robot Rated 10/10 by WIRED"
+        publisher: Matic
+        accessed: 2026-12-31
+        kind: company
+        quote: With decades of engineering experience, we’re on a mission to solve families’ everyday
+          problems with elegant, delightful, and remarkable robots that just work.

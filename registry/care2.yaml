@@ -1,0 +1,37 @@
+id: care2
+name: Care2
+country: US
+website: https://www.care2.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: founder states why the company was started
+    tags:
+      - states_purpose
+      - founder_values
+      - values_trace
+    status: verified
+    summary: The about page states why the founder started the company and a belief that a company can
+      make money by making the world better, and ties that belief to how revenue is used. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.care2.com/aboutus/
+        title: About Us - Care2
+        publisher: Care2
+        accessed: 2026-12-31
+        kind: company
+        quote: I started Care2 because I wanted people to know, "You care. We Care2."
+      - url: https://www.care2.com/aboutus/
+        title: About Us - Care2
+        publisher: Care2
+        accessed: 2026-12-31
+        kind: company
+        quote: Fortunately, I was able to find a few crazy dreamers who shared my belief in a new model -
+          where a company could make money by actually making the world a better place.
+      - url: https://www.care2.com/aboutus/
+        title: About Us - Care2
+        publisher: Care2
+        accessed: 2026-12-31
+        kind: company
+        quote: Care2 is a network of millions of people around the globe, dedicated to building a better
+          world.

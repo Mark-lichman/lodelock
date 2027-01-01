@@ -1,0 +1,31 @@
+id: honesthealth
+name: Honesthealth
+country: US
+website: https://honesthealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The careers page commits to a supportive culture and to employees' professional growth
+      through development opportunities. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://honesthealth.com/careers/
+        title: Careers - Honest Health
+        publisher: Honesthealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We prioritize your professional growth and provide ample development opportunities to expand
+          your skills and advance your career with certification support, CAPC membership and
+          Expert-led Master Classes.
+      - url: https://honesthealth.com/careers/
+        title: Careers - Honest Health
+        publisher: Honesthealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We foster a culture of reliability, belonging, and support by acting with compassion,
+          advocating for others, and assuming positive intent.

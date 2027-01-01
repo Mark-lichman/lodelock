@@ -1,0 +1,21 @@
+id: distyl-ai
+name: Distyl AI
+country: US
+website: https://distyl.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded after seeing enterprise AI efforts repeatedly fail to
+      deliver. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.distyl.ai/about
+        title: About — Distyl
+        publisher: Distyl AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Spiraling costs, years-long projects, and nothing to show for it. Distyl was founded because
+          we kept watching this happen, and we knew exactly why.

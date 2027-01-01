@@ -1,0 +1,54 @@
+id: kizen
+name: Kizen
+country: US
+website: https://kizen.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page attributes a statement to the co-founder and CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://kizen.com/company/about-us
+        title: About Kizen | Powering A Brighter Future for Both Business and Humanity
+        publisher: Kizen
+        speaker: John Winner, Co-Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: “What if enterprise technology actually helped you get better at your job, not just do the
+          job of yesterday?” — John Winner, Co-Founder & CEO
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The about page says the technology works alongside teams and helps them focus on the work
+      that matters most. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://kizen.com/company/about-us
+        title: About Kizen | Powering A Brighter Future for Both Business and Humanity
+        publisher: Kizen
+        accessed: 2026-12-31
+        kind: company
+        quote: Our technology works alongside teams, helping them focus on the work that matters most and
+          get better at it every day.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a vision of helping people spend more time on what they love by
+      automating what they do not. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://kizen.com/careers
+        title: Build the Future of AI | Careers at Kizen
+        publisher: Kizen
+        accessed: 2026-12-31
+        kind: company
+        quote: At Kizen, our vision is to to pave the way to a more fulfilling future. Kizen wants to help
+          people spend more time doing what they love by automating what they don’t.

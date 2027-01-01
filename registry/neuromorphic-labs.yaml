@@ -1,0 +1,48 @@
+id: neuromorphic-labs
+name: Neuromorphic Labs
+country: US
+website: https://www.neuromorphiclabs.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page announces a seed funding round led by an investment firm. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://neuromorphiclabs.ai/
+        title: Neuromorphic Labs | The Trust Layer for Production AI
+        publisher: Neuromorphic Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: $5.1M seed led by Flying Fish.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company announces seed funding from investors. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://neuromorphiclabs.ai/
+        title: Neuromorphic Labs | The Trust Layer for Production AI
+        publisher: Neuromorphic Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: $5.1M seed led by Flying Fish.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: verified
+    summary: The company names a goal of enabling every organization to own its AI future. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://neuromorphiclabs.ai/
+        title: Neuromorphic Labs | The Trust Layer for Production AI
+        publisher: Neuromorphic Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: Enable every organization to own its AI future.

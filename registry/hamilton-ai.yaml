@@ -1,0 +1,67 @@
+id: hamilton-ai
+name: Hamilton AI
+country: US
+website: https://www.hamilton.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says venture capital firms back the company. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.hamilton.ai/about
+        title: About Hamilton AI - Modernizing Private Aviation
+        publisher: Hamilton AI
+        accessed: 2026-12-31
+        kind: company
+        quote: A few months later, we received backing from top-tier venture capital firms, successfully
+          raising a $2.3 million pre-seed round.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The about page quotes a person titled Founder and CEO. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.hamilton.ai/about
+        title: About Hamilton AI - Modernizing Private Aviation
+        publisher: Hamilton AI
+        speaker: Kevin Zhai, Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: Founder & CEO "Private aviation runs on speed, precision, and relationships. We’re building
+          AI that enhances all three, without getting in the way." Kevin Zhai
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company says venture capital firms back it. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://www.hamilton.ai/about
+        title: About Hamilton AI - Modernizing Private Aviation
+        publisher: Hamilton AI
+        accessed: 2026-12-31
+        kind: company
+        quote: A few months later, we received backing from top-tier venture capital firms, successfully
+          raising a $2.3 million pre-seed round.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to modernize private aviation operations. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hamilton.ai/about
+        title: About Hamilton AI - Modernizing Private Aviation
+        publisher: Hamilton AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to modernize private aviation operations, creating new efficiencies, enhancing
+          client satisfaction, and driving revenue growth.

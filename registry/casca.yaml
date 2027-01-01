@@ -1,0 +1,66 @@
+id: casca
+name: Casca
+country: US
+website: https://www.cascading.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page names venture investors that back it. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.cascading.ai/company/company
+        title: About Casca | AI Lending Built by Stanford & Banking Experts
+        publisher: Casca
+        accessed: 2026-12-31
+        kind: company
+        quote: We are backed by top-tier investors incl. Y Combinator, Canapi Ventures & Peterson Ventures.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says it is backed by venture investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.cascading.ai/company/company
+        title: About Casca | AI Lending Built by Stanford & Banking Experts
+        publisher: Casca
+        accessed: 2026-12-31
+        kind: company
+        quote: We are backed by top-tier investors incl. Y Combinator, Canapi Ventures & Peterson Ventures.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The company says its platform lets banks originate more loans with much less manual effort.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cascading.ai/careers
+        title: Careers | Casca
+        publisher: Casca
+        accessed: 2026-12-31
+        kind: company
+        quote: Casca is an AI-native platform transforming small business lending by enabling banks and
+          lenders to originate 10x more loans with 90% less manual effort.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The careers page says the company works to unlock affordable bank funding for small
+      businesses. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cascading.ai/careers
+        title: Careers | Casca
+        publisher: Casca
+        accessed: 2026-12-31
+        kind: company
+        quote: Many banks shy away from providing funding because of the manual effort. We change that —
+          unlocking affordable bank funding for the 30M+ small businesses in the US who would
+          otherwise be subject to predatory online lender rates.

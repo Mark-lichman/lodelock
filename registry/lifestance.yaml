@@ -1,0 +1,30 @@
+id: lifestance
+name: Lifestance
+country: US
+website: https://lifestance.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page states a mission to improve access to affordable mental healthcare and a
+      belief in unifying mental and physical healthcare. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://lifestance.com/about-us/
+        title: LifeStance Health | About Our Behavioral Health Company
+        publisher: Lifestance
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help people lead healthier, more fulfilling lives by improving access to
+          trusted, affordable, and personalized mental healthcare.
+      - url: https://lifestance.com/about-us/
+        title: LifeStance Health | About Our Behavioral Health Company
+        publisher: Lifestance
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe in a truly healthy society where mental and physical healthcare are unified to
+          make lives better.

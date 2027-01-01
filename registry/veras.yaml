@@ -1,0 +1,50 @@
+id: veras
+name: Veras
+country: US
+website: https://veras.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it is backed by NFX and by founders of other technology companies. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://veras.com/about
+        title: About Us — Veras | Veras
+        publisher: Veras
+        accessed: 2027-01-01
+        kind: company
+        quote: Backed by NFX + the creators of Zillow, Lyft, DoorDash & Trulia
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says it is backed by a venture firm and other investors. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://veras.com/about
+        title: About Us — Veras | Veras
+        publisher: Veras
+        accessed: 2027-01-01
+        kind: company
+        quote: Backed by NFX + the creators of Zillow, Lyft, DoorDash & Trulia
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it started to cut costs, improve retention and raise the quality of care
+      in post-acute care. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://veras.com/about
+        title: About Us — Veras | Veras
+        publisher: Veras
+        accessed: 2027-01-01
+        kind: company
+        quote: We started Veras because we believed one connected platform — built from day one for
+          post-acute care — could cut costs, improve retention, and elevate the quality of care for
+          residents.

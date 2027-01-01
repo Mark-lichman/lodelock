@@ -1,0 +1,36 @@
+id: act1-federal
+name: ACT1 Federal
+country: US
+website: https://act1federal.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: 100% employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The company says it is 100% employee-owned through an employee stock ownership plan.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://act1federal.com/employee-ownership/
+        title: Employee Ownership – ACT1 Federal
+        publisher: ACT1 Federal
+        accessed: 2026-12-31
+        kind: company
+        quote: As a 100% employee-owned company, ACT1’s workforce is personally invested in the success of
+          every program we support.
+  market_pressure:
+    value: "low: employee-owned"
+    tags:
+      - low
+    status: verified
+    summary: The company says it is 100% employee-owned. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://act1federal.com/employee-ownership/
+        title: Employee Ownership – ACT1 Federal
+        publisher: ACT1 Federal
+        accessed: 2026-12-31
+        kind: company
+        quote: As a 100% employee-owned company, ACT1’s workforce is personally invested in the success of
+          every program we support.

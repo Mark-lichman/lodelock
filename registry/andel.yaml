@@ -1,0 +1,36 @@
+id: andel
+name: Andel
+country: XX
+website: https://andel.dk
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: cooperative society
+    tags:
+      - cooperative
+    status: extracted
+    summary: The home page says Andel is a cooperative society and a group with subsidiaries. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://andel.dk/
+        title: Andel
+        publisher: Andel
+        accessed: 2026-12-31
+        kind: company
+        quote: Vi er også et andelsselskab og en koncern med datterselskaber.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The page states the company's mission as creating energy to live life and making energy
+      more than a delivery. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://andel.dk/
+        title: Andel
+        publisher: Andel
+        accessed: 2026-12-31
+        kind: company
+        quote: Vores mission er at skabe energi til at leve livet – og gøre energi til mere end blot en
+          leverance.

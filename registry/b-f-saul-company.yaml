@@ -1,0 +1,20 @@
+id: b-f-saul-company
+name: B.F. Saul Company
+country: US
+website: https://bfsaul.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to maximize the long term value of the enterprise.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://bfsaul.com/about-us/mission-vision-values/
+        title: Mission, Vision, &#038; Values | B.F. Saul Company
+        publisher: B.F. Saul Company
+        accessed: 2027-01-01
+        kind: company
+        quote: Our Mission is to maximize the long term value of the collective enterprise.

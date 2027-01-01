@@ -1,0 +1,67 @@
+id: bankjoy
+name: Bankjoy
+country: US
+website: https://bankjoy.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The people page names investors that back the company. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://bankjoy.com/people
+        title: About Bankjoy — Mission, Story, Leadership & Impact
+        publisher: Bankjoy
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Y Combinator, Bessemer Venture Partners, CheckAlt, and Curql, Bankjoy serves over
+          80 financial institutions nationwide, including credit unions, community banks, and
+          neobanks.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The people page says a founder is the company's CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://bankjoy.com/people
+        title: About Bankjoy — Mission, Story, Leadership & Impact
+        publisher: Bankjoy
+        accessed: 2026-12-31
+        kind: company
+        quote: Michael Duncan is the founder and CEO of Bankjoy, a leading digital banking platform.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says it is backed by venture investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://bankjoy.com/jobs
+        title: Careers at Bankjoy — Build the Future of Digital Banking
+        publisher: Bankjoy
+        accessed: 2026-12-31
+        kind: company
+        quote: "We're a Y Combinator and Bessemer Venture Partner backed tech company building technology
+          that helps these community-focused institutions compete digitally while staying true to
+          their mission: serving neighbors, not shareholders."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a vision of technology that helps people take control of their finances.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://bankjoy.com/people
+        title: About Bankjoy — Mission, Story, Leadership & Impact
+        publisher: Bankjoy
+        accessed: 2026-12-31
+        kind: company
+        quote: To provide technology that helps people take control of their finances and live with
+          confidence, purpose, and joy.

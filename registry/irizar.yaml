@@ -1,0 +1,48 @@
+id: irizar
+name: Irizar
+country: ES
+website: https://irizar.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: cooperative
+    tags:
+      - cooperative
+    status: extracted
+    summary: The history page says Irizar became a cooperative in 1963, giving members the right to take
+      part in its management; the contact page names it as S. Coop. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.irizar.com/irizar/historia
+        title: Historia - Irizar
+        publisher: Irizar
+        accessed: 2026-12-31
+        kind: company
+        quote: una filosofía que los hermanos Irizar adoptaron para involucrar al trabajador en el futuro de
+          la empresa otorgando al socio el derecho a participar en su gestión. En el año 1963,
+          Irizar se convirtió en una cooperativa formada por 60 cooperativistas
+      - url: https://www.irizar.com/contacto
+        title: Contacto - Irizar
+        publisher: Irizar
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          Irizar S, Coop.
+          Zumarraga Bidea 8, 20216 Ormaiztegi, Spain
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: extracted
+    summary: The company is a cooperative whose members take part in its management. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.irizar.com/irizar/historia
+        title: Historia - Irizar
+        publisher: Irizar
+        accessed: 2026-12-31
+        kind: company
+        quote: una filosofía que los hermanos Irizar adoptaron para involucrar al trabajador en el futuro de
+          la empresa otorgando al socio el derecho a participar en su gestión. En el año 1963,
+          Irizar se convirtió en una cooperativa formada por 60 cooperativistas

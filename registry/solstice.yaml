@@ -1,0 +1,48 @@
+id: solstice
+name: Solstice
+country: US
+website: https://www.solsticehealth.co
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says an investment firm led the company's Series A. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.solsticehealth.co/about
+        title: About Solstice | Solstice
+        publisher: Solstice
+        accessed: 2026-12-31
+        kind: company
+        quote: A $21M Series A led by Transformation Capital in May 2026.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says one of the founders is CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.solsticehealth.co/about
+        title: About Solstice | Solstice
+        publisher: Solstice
+        accessed: 2026-12-31
+        kind: company
+        quote: Aris Saxena and Yiwen Li founded Solstice. Aris is CEO and Yiwen is President.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page says an investment firm led the company's funding round. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.solsticehealth.co/about
+        title: About Solstice | Solstice
+        publisher: Solstice
+        accessed: 2026-12-31
+        kind: company
+        quote: A $21M Series A led by Transformation Capital in May 2026.

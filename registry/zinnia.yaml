@@ -1,0 +1,58 @@
+id: zinnia
+name: Zinnia
+country: US
+website: https://zinnia.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: an Eldridge business, also investor-backed
+    tags:
+      - parent
+      - venture
+    status: verified
+    summary: The company says it is an Eldridge business and is also backed by funds managed by KKR and
+      Vista Credit Partners. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://zinnia.com/news/everly-and-zinnia-recognized-with-datos-impact-award-in-technology
+        title: Everly and Zinnia Win a Datos Impact Award in Technology
+        publisher: Zinnia
+        accessed: 2027-01-01
+        kind: company
+        quote: Zinnia, an Eldridge business, simplifies L&A insurance by delivering comprehensive technology
+          solutions for the industry's most critical needs.
+      - url: https://zinnia.com/news/everly-and-zinnia-recognized-with-datos-impact-award-in-technology
+        title: Everly and Zinnia Win a Datos Impact Award in Technology
+        publisher: Zinnia
+        accessed: 2027-01-01
+        kind: company
+        quote: Zinnia is also backed by funds managed by KKR and Vista Credit Partners, leading global
+          investment firms.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says investment firm funds back it. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://zinnia.com/news/everly-and-zinnia-recognized-with-datos-impact-award-in-technology
+        title: Everly and Zinnia Win a Datos Impact Award in Technology
+        publisher: Zinnia
+        accessed: 2027-01-01
+        kind: company
+        quote: Zinnia is also backed by funds managed by KKR and Vista Credit Partners, leading global
+          investment firms.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its belief that financial longevity should be accessible to all. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://zinnia.com/about
+        title: About Zinnia | Insurance Technology with a Heart
+        publisher: Zinnia
+        accessed: 2027-01-01
+        kind: company
+        quote: At Zinnia, we believe financial longevity should be accessible to all.

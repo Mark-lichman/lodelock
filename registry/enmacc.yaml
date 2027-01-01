@@ -1,0 +1,34 @@
+id: enmacc
+name: enmacc
+country: DE
+website: https://enmacc.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: investor-backed
+    tags:
+      - venture
+    status: verified
+    summary: The site announces a Series C investment led by Sixth Street. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://enmacc.com/
+        title: Transform your trading with enmacc OTC energy trading platform
+        publisher: enmacc
+        accessed: 2027-01-01
+        kind: company
+        quote: enmacc announces €75 million strategic Series C investment led by Sixth Street
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company announced a Series C investment led by an investment firm. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://enmacc.com/
+        title: Transform your trading with enmacc OTC energy trading platform
+        publisher: enmacc
+        accessed: 2027-01-01
+        kind: company
+        quote: enmacc announces €75 million strategic Series C investment led by Sixth Street

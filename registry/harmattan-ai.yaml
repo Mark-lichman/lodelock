@@ -1,0 +1,22 @@
+id: harmattan-ai
+name: Harmattan AI
+country: US
+website: https://www.harmattan.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: A company post says the system runs the interception sequence with a person authorizing
+      engagement. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.harmattan.ai/blog/harmattan-ai-delivered-its-autonomous-vshorad-system-to-frances-armed-forces-for-immediate-deployment/
+        title: Harmattan AI delivered its autonomous VSHORAD system to France’s armed forces for immediate
+          deployment | Harmattan AI
+        publisher: Harmattan AI
+        accessed: 2026-12-31
+        kind: company
+        quote: It manages the entire operational sequence, from threat detection and classification to
+          interception, with a man-in-the-loop for engagement authorization.

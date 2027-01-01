@@ -1,0 +1,74 @@
+id: furtherai
+name: Furtherai
+country: US
+website: https://www.furtherai.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The site banner announces a Series A round from a venture firm. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.furtherai.com/
+        title: FurtherAI | AI for Insurance
+        publisher: Furtherai
+        accessed: 2026-12-31
+        kind: company
+        quote: $25M Series A from Andreessen Horowitz
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The site banner announces a Series A round from a venture firm. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.furtherai.com/
+        title: FurtherAI | AI for Insurance
+        publisher: Furtherai
+        accessed: 2026-12-31
+        kind: company
+        quote: $25M Series A from Andreessen Horowitz
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says the company exists to free insurance teams from busywork so they can
+      focus on judgment, relationships and decisions. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.furtherai.com/company
+        title: About FurtherAI | Building AI for Insurance Teams
+        publisher: Furtherai
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to free insurance teams from busywork so they can focus on judgment, relationships,
+          and decisions that shape the future.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company page says its AI works with people to free insurance teams from busywork so
+      they can focus on judgment, relationships and decisions. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.furtherai.com/company
+        title: About FurtherAI | Building AI for Insurance Teams
+        publisher: Furtherai
+        accessed: 2026-12-31
+        kind: company
+        quote: We build AI that works with people — it reads, reasons, and gets things done.
+      - url: https://www.furtherai.com/
+        title: FurtherAI | AI for Insurance
+        publisher: Furtherai
+        accessed: 2026-12-31
+        kind: company
+        quote: We think we can do more business more efficiently with less underwriters into the future by
+          having FurtherAI.

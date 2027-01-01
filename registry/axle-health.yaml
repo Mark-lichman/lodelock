@@ -1,0 +1,91 @@
+id: axle-health
+name: Axle Health
+country: US
+website: https://www.axlehealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: investor-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company is backed by investors, firms that specialize in healthcare
+      innovation and AI. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.axlehealth.com/about
+        title: About - Axle Health
+        publisher: Axle Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re backed by leading investors who believe in our mission
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The about page says outside investors back the company. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.axlehealth.com/about
+        title: About - Axle Health
+        publisher: Axle Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re proud to be supported by firms that specialize in healthcare innovation, operations
+          platforms, and AI-driven transformation
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The company states its mission of serving home health care providers, a goal of quality
+      care at home for anyone who needs it, equity for every team member, and daily skill growth.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.axlehealth.com/about
+        title: About - Axle Health
+        publisher: Axle Health
+        accessed: 2026-12-31
+        kind: company
+        quote: At Axle Health, our mission is to empower home health care providers with innovative
+          technology that drives operational excellence
+      - url: https://www.axlehealth.com/careers
+        title: Careers
+        publisher: Axle Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Join us and create a world where quality care is delivered at home to anyone who needs it.
+      - url: https://www.axlehealth.com/careers
+        title: Careers
+        publisher: Axle Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Every team member receives equity—so you benefit directly from the impact you help create in
+          transforming home healthcare.
+      - url: https://www.axlehealth.com/careers
+        title: Careers
+        publisher: Axle Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Join a fast-moving, tight-knit team where you’ll take on meaningful work and develop new
+          skills every day.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says its AI scheduling and routing raise clinician productivity and cut
+      manual scheduling work. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.axlehealth.com/
+        title: Home - Axle Health
+        publisher: Axle Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Axle Health increases clinician productivity by 17%+ through AI scheduling, route
+          optimization, and automated patient engagement

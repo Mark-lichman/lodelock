@@ -1,0 +1,54 @@
+id: t-rex-solutions
+name: T-Rex Solutions
+country: US
+website: https://trexsolutionsllc.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder leads the company
+    tags:
+      - leads
+    status: extracted
+    summary: The who-we-are page says the founder has led the company since founding it in 1999. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.trexsolutionsllc.com/who-we-are/
+        title: T-Rex Solutions, LLC What Qualifies T-Rex to Provide You With Innovative IT Solutions?
+        publisher: T-Rex Solutions
+        accessed: 2027-01-01
+        kind: company
+        quote: Trevor is a successful entrepreneur who founded T-Rex in 1999 and has been leading the
+          company ever since.
+  automation_stance:
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: The company says it runs an AI First initiative with a council, champions and governance
+      structures. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.trexsolutionsllc.com/building-the-foundation-for-responsible-ai-in-federal-mission-environments/
+        title: T-Rex Solutions, LLC Building the Foundation for Responsible AI in Federal Mission
+          Environments - T-Rex Solutions, LLC
+        publisher: T-Rex Solutions
+        accessed: 2027-01-01
+        kind: company
+        quote: T-Rex continues to build on this foundation through our AI First Initiative , including an
+          Enterprise AI Council , AI Champions , and governance structures designed to identify
+          opportunities, evaluate risks, strengthen workforce readiness, and promote responsible AI
+          adoption.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The who-we-are page states a mission of engineering solutions that protect government
+      clients' critical operations. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.trexsolutionsllc.com/who-we-are/
+        title: T-Rex Solutions, LLC What Qualifies T-Rex to Provide You With Innovative IT Solutions?
+        publisher: T-Rex Solutions
+        accessed: 2027-01-01
+        kind: company
+        quote: We relentlessly drive innovation to develop and integrate engineering solutions and protect
+          our government clients’ mission-critical operations.

@@ -1,0 +1,36 @@
+id: azx
+name: AZX
+country: US
+website: https://www.azx.io
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The company says it is a Public Benefit Corporation. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.azx.io/
+        title: AZX | Governed AI
+        publisher: AZX
+        accessed: 2026-12-31
+        kind: company
+        quote: A Public Benefit Corporation Our charter legally commits us to the customers you serve, so
+          our incentives line up with yours.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The company says its AI drafts and checks while the customer's people make the decisions.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.azx.io/
+        title: AZX | Governed AI
+        publisher: AZX
+        accessed: 2026-12-31
+        kind: company
+        quote: We build your rules, approvals and expertise into every workflow, so AI handles the routine
+          work and your people make the calls.

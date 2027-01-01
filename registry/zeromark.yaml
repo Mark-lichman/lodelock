@@ -1,0 +1,21 @@
+id: zeromark
+name: Zeromark
+country: US
+website: https://zeromark.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded to make the dismounted soldier dominant on the
+      ground. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.zeromark.com/about
+        title: About ZeroMark | Building the AI Targeting Layer
+        publisher: Zeromark
+        accessed: 2026-12-31
+        kind: company
+        quote: "Joel Anderson founded ZeroMark with a clear objective: make the dismounted soldier as
+          dominant on the ground as an F-22 is in the sky."

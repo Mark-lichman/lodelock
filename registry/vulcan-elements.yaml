@@ -1,0 +1,40 @@
+id: vulcan-elements
+name: Vulcan Elements
+country: US
+website: https://vulcanelements.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the Chief Executive Officer founded the company. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://vulcanelements.com/company/about
+        title: Company — Vulcan Elements
+        publisher: Vulcan Elements
+        accessed: 2027-01-01
+        kind: company
+        quote: John Maslin is Vulcan Elements’ Chief Executive Officer, leading the company’s mission to
+          rebuild resilient rare earth magnet manufacturing in the United States. Prior to founding
+          Vulcan Elements, John spent several years as a financial manager for the U.S. Navy’s
+          nuclear propulsion program (Naval Reactors), responsible for financing and procuring
+          sensitive materials and components for nuclear reactors on the Navy’s newest aircraft
+          carriers and submarines.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company's mission is described as rebuilding rare earth magnet manufacturing in the
+      United States. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://vulcanelements.com/company/about
+        title: Company — Vulcan Elements
+        publisher: Vulcan Elements
+        accessed: 2027-01-01
+        kind: company
+        quote: John Maslin is Vulcan Elements’ Chief Executive Officer, leading the company’s mission to
+          rebuild resilient rare earth magnet manufacturing in the United States.

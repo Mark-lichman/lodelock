@@ -1,0 +1,51 @@
+id: airco
+name: AIRCO
+country: US
+website: https://aircompany.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: A company press release names venture investors that took part in its Series B round.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.aircompany.com/news/series-b
+        title: "AIR COMPANY Series B Fundraising: $69M for CO₂-Derived Fuel"
+        publisher: AIRCO
+        accessed: 2026-12-31
+        kind: company
+        quote: Existing investors Carbon Direct Capital, JetBlue Ventures, and Toyota Ventures also
+          participated in the financing.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: A company press release names venture investors that took part in its Series B round.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.aircompany.com/news/series-b
+        title: "AIR COMPANY Series B Fundraising: $69M for CO₂-Derived Fuel"
+        publisher: AIRCO
+        accessed: 2026-12-31
+        kind: company
+        quote: Existing investors Carbon Direct Capital, JetBlue Ventures, and Toyota Ventures also
+          participated in the financing.
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: A company press release identifies a co-founder as CEO. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.aircompany.com/news/series-b
+        title: "AIR COMPANY Series B Fundraising: $69M for CO₂-Derived Fuel"
+        publisher: AIRCO
+        accessed: 2026-12-31
+        kind: company
+        quote: “Our technology is designed to be modular to facilitate adoption and scalability,” said
+          Gregory Constantine, Co-Founder and CEO of AIR COMPANY.

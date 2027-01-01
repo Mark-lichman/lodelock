@@ -1,0 +1,21 @@
+id: circleci
+name: CircleCI
+country: US
+website: https://circleci.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company's mission of helping software teams keep on top of
+      delivery. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://circleci.com/about/
+        title: About Us - CircleCI
+        publisher: CircleCI
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to keep you on top of it all, so you can deliver great products and enjoy the
+          process.

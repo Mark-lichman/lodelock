@@ -1,0 +1,21 @@
+id: hazel-health
+name: Hazel Health
+country: XX
+website: https://www.hazel.co
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states the company's aim of giving every young person the care they need.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hazel.co/
+        title: Hazel Health | K-12 Telehealth Proven to Impact Student Success
+        publisher: Hazel Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re giving every young person the care they need.

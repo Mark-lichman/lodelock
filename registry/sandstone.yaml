@@ -1,0 +1,34 @@
+id: sandstone
+name: Sandstone
+country: US
+website: https://sandstone.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is backed by Sequoia, Lightspeed and general counsel at
+      large companies. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://sandstone.com/about
+        title: About Sandstone | The Team Behind Legal AI
+        publisher: Sandstone
+        accessed: 2026-12-31
+        kind: company
+        quote: The company is backed by Sequoia, Lightspeed, and F500 GCs and is headquartered in New York.
+  market_pressure:
+    value: medium, venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it has venture investors. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://sandstone.com/about
+        title: About Sandstone | The Team Behind Legal AI
+        publisher: Sandstone
+        accessed: 2026-12-31
+        kind: company
+        quote: The company is backed by Sequoia, Lightspeed, and F500 GCs and is headquartered in New York.

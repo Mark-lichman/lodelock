@@ -1,0 +1,51 @@
+id: alvys
+name: Alvys
+country: US
+website: https://alvys.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page reports a Series B round with named investment firms. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://alvys.com/resources/about-us
+        title: TMS Software Company | Learn More About Us | Alvys
+        publisher: Alvys
+        accessed: 2026-12-31
+        kind: company
+        quote: RTP Global led the investment, which included participation from Titanium Ventures, Picus
+          Capital and Bonfire Ventures.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page reports a Series B round with named investment firms. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://alvys.com/resources/about-us
+        title: TMS Software Company | Learn More About Us | Alvys
+        publisher: Alvys
+        accessed: 2026-12-31
+        kind: company
+        quote: RTP Global led the investment, which included participation from Titanium Ventures, Picus
+          Capital and Bonfire Ventures.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to help small and mid-size trucking companies scale.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://alvys.com/resources/about-us
+        title: TMS Software Company | Learn More About Us | Alvys
+        publisher: Alvys
+        accessed: 2026-12-31
+        kind: company
+        quote: Alvys is born as a TMS on mission to help small to mid-size trucking companies scale with
+          ease.

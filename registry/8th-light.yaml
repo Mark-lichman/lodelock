@@ -1,0 +1,21 @@
+id: 8th-light
+name: 8th Light
+country: US
+website: https://8thlight.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to unlock human potential through technology. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://8thlight.com/about
+        title: 8th Light | About
+        publisher: 8th Light
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to unlock human potential through technology, ensuring organizations stay
+          ahead in an ever-evolving digital landscape.

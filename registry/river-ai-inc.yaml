@@ -1,0 +1,20 @@
+id: river-ai-inc
+name: River AI Inc.
+country: US
+website: https://river.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The vision page says the company works to make truly personal AI possible. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://river.ai/vision
+        title: Our vision — River AI
+        publisher: River AI Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re working across deep learning, systems, and hardware to make truly personal AI possible.

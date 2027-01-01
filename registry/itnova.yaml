@@ -1,0 +1,21 @@
+id: itnova
+name: ITnova
+country: US
+website: https://itnovaconsulting.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a mission of building technology solutions for transportation and
+      government sectors. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://itnovaconsulting.com/
+        title: Home | ITnova Consulting
+        publisher: ITnova
+        accessed: 2026-12-31
+        kind: company
+        quote: ITnova’s mission is to leverage technology to create tailored made solutions to support the
+          aviation, transportation, and state & local government sectors.

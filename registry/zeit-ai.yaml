@@ -1,0 +1,51 @@
+id: zeit-ai
+name: Zeit AI
+country: DE
+website: https://www.zeit-ai.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The home page says the company is backed by Y Combinator. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.zeit-ai.com/
+        title: Zeit AI
+        publisher: Zeit AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Y Combinator
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company has startup investor backing. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://www.zeit-ai.com/
+        title: Zeit AI
+        publisher: Zeit AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Y Combinator
+  automation_stance:
+    product:
+      tags:
+        - replaces_roles
+      replaces:
+        - software_engineering
+    status: verified
+    summary: The home page says the product does a data engineer's tasks without adding headcount.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.zeit-ai.com/
+        title: Zeit AI
+        publisher: Zeit AI
+        accessed: 2026-12-31
+        kind: company
+        quote: A data engineer connects the data, builds the application and keeps it running. ZeitMind does
+          all three, in natural language, without adding headcount.

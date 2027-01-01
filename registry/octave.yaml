@@ -1,0 +1,54 @@
+id: octave
+name: Octave
+country: US
+website: https://www.octavementalhealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page quotes the company's founder, credited as CEO and Founder, on why the
+      company was founded. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.octavementalhealth.com/about
+        title: "Octave Therapy: Online Therapy Covered by Insurance"
+        publisher: Octave
+        speaker: Sandeep Acharya, CEO and Founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: We founded Octave to help build the kind of mental health system that everyone deserves.
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The founder states the company was founded to help build a mental health system everyone
+      deserves, and the home page says it was founded to provide outcome-focused care. The careers
+      page says the company cares about the wellness and sustainability of its team members. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.octavementalhealth.com/about
+        title: "Octave Therapy: Online Therapy Covered by Insurance"
+        publisher: Octave
+        speaker: Sandeep Acharya, CEO and Founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: We founded Octave to help build the kind of mental health system that everyone deserves.
+      - url: https://www.octavementalhealth.com/
+        title: Affordable in-person and virtual therapy built around your schedule | Octave
+        publisher: Octave
+        accessed: 2026-12-31
+        kind: company
+        quote: Octave was founded to provide outcome-focused mental health care that measurably changes
+          lives.
+      - url: https://www.octavementalhealth.com/careers
+        title: Find Open Positions &amp; Join Our Team | Octave
+        publisher: Octave
+        accessed: 2026-12-31
+        kind: company
+        quote: We care deeply about the wellness and sustainability of our team members and offer a number
+          of attractive benefits to support that.

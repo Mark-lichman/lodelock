@@ -1,0 +1,63 @@
+id: new-hampshire-electric-cooperative
+name: New Hampshire Electric Cooperative
+country: US
+website: https://www.nhec.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by its customer-members
+    tags:
+      - cooperative
+    status: verified
+    summary: The cooperative says it is owned by its customer-members. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nhec.com/
+        title: New Hampshire Electric Co-op | Home
+        publisher: New Hampshire Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: We are nonprofit, owned by our customer-members and governed by the democratic process.
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The cooperative says it is a nonprofit. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.nhec.com/
+        title: New Hampshire Electric Co-op | Home
+        publisher: New Hampshire Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: We are nonprofit, owned by our customer-members and governed by the democratic process.
+  market_pressure:
+    value: owned by its members
+    tags:
+      - low
+    status: verified
+    summary: The cooperative says it is owned by its customer-members. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nhec.com/
+        title: New Hampshire Electric Co-op | Home
+        publisher: New Hampshire Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: We are nonprofit, owned by our customer-members and governed by the democratic process.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The cooperative states a purpose of empowering its members through service and partnership.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nhec.com/about/
+        title: About | New Hampshire Electric Co-Op
+        publisher: New Hampshire Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Our purpose is to empower our members by delivering the highest quality service and building
+          a trusted partnership.

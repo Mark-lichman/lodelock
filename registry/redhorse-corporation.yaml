@@ -1,0 +1,20 @@
+id: redhorse-corporation
+name: Redhorse Corporation
+country: US
+website: https://redhorsecorp.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to transform how government uses data and technology.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://redhorsecorp.com/about/origin-of-redhorse/
+        title: Origin of Redhorse – Redhorse Corporation
+        publisher: Redhorse Corporation
+        accessed: 2027-01-01
+        kind: company
+        quote: "Redhorse was founded with one goal: to transform how government uses data and technology."

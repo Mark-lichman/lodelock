@@ -1,0 +1,35 @@
+id: imagineart
+name: ImagineArt
+country: US
+website: https://www.imagine.art
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page lists a founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.imagine.art/careers
+        title: Careers at ImagineArt | AI Jobs in San Francisco & Islamabad
+        publisher: ImagineArt
+        speaker: Ahmed Abubakar, Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: Ahmed Abubakar Founder & CEO “This win isn't mine alone. It belongs to the team back home.”
+  market_pressure:
+    value: bootstrapped
+    tags:
+      - low
+    status: verified
+    summary: The careers page says the company was bootstrapped. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.imagine.art/careers
+        title: Careers at ImagineArt | AI Jobs in San Francisco & Islamabad
+        publisher: ImagineArt
+        accessed: 2026-12-31
+        kind: company
+        quote: Bootstrapped to $35M+ ARR with 50+ people.

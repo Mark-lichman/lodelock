@@ -1,0 +1,50 @@
+id: tillamook-county-creamery-association
+name: Tillamook County Creamery Association
+country: US
+website: https://www.tillamook.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: farmer-owned co-op
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the company is a farmer-owned co-op owned by farming families in
+      Tillamook County. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tillamook.com/about-us
+        title: "About Us: Learn about our company - Tillamook"
+        publisher: Tillamook County Creamery Association
+        accessed: 2026-12-31
+        kind: company
+        quote: Tillamook County Creamery Association (that’s us!) is a farmer-owned co-op. Always has been.
+          Always will be.
+  market_pressure:
+    value: low, owned by a co-op of farming families
+    tags:
+      - low
+    status: verified
+    summary: The page says a group of farming families owns the company as a co-op. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tillamook.com/about-us
+        title: "About Us: Learn about our company - Tillamook"
+        publisher: Tillamook County Creamery Association
+        accessed: 2026-12-31
+        kind: company
+        quote: This means that a group of farming families in Tillamook County, on the coast of Oregon, own
+          the company and benefit directly from its growth and success.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - long_term_intent
+    status: verified
+    summary: The homepage says the company has operated with care since 1909 and will continue for
+      generations to come. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tillamook.com/
+        title: Extraordinary Dairy products - Tillamook
+        publisher: Tillamook County Creamery Association
+        accessed: 2026-12-31
+        kind: company
+        quote: That’s how we’ve been doing things since 1909 and will be for generations to come.

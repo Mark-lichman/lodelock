@@ -1,0 +1,38 @@
+id: virtualitics-inc
+name: Virtualitics, Inc
+country: US
+website: https://virtualitics.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: a co-founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: A company announcement identifies a co-founder as CEO. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://virtualitics.com/silicon-valley-defense-group-names-virtualitics-to-natsec100-list-for-mission-critical-ai-innovation/
+        title: Silicon Valley Defense Group Names Virtualitics to NatSec100 List for Mission-Critical AI
+          Innovation - Virtualitics
+        publisher: Virtualitics, Inc
+        accessed: 2027-01-01
+        kind: company
+        quote: “In a defense landscape defined by complexity and constrained resources, IRO gives
+          commanders, planners, and maintainers the clarity to act decisively,” said Michael Amori,
+          CEO and co-founder of Virtualitics.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded to bring AI-native readiness to national
+      defense. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://virtualitics.com/about-us/
+        title: About Us - Virtualitics
+        publisher: Virtualitics, Inc
+        accessed: 2027-01-01
+        kind: company
+        quote: Founded at the intersection of Caltech research and national security need, Virtualitics is
+          purpose-built to bring AI-native readiness to those who defend the nation.

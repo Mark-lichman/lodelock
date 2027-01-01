@@ -1,0 +1,29 @@
+id: paytient
+name: Paytient
+country: US
+website: https://www.paytient.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page says the founders launched the company to provide access to care without
+      financial harm, and that it is building a Better Care Economy. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.paytient.com/about
+        title: About
+        publisher: Paytient
+        accessed: 2026-12-31
+        kind: company
+        quote: That’s why, in 2018, Brian and Daniel Lynn launched Paytient, with a goal to provide access
+          to care without financial harm.
+      - url: https://www.paytient.com/about
+        title: About
+        publisher: Paytient
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re building the Better Care Economy by changing how Americans make healthcare decisions.

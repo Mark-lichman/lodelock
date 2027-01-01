@@ -1,0 +1,51 @@
+id: compeer-financial
+name: Compeer Financial
+country: US
+website: https://compeer.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The company says it is a member-owned Farm Credit cooperative. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.compeer.com/about
+        title: About - Compeer
+        publisher: Compeer Financial
+        accessed: 2026-12-31
+        kind: company
+        quote: Compeer Financial is a member-owned, Farm Credit cooperative serving and supporting
+          agriculture and rural communities.
+  market_pressure:
+    value: "low: member-owned"
+    tags:
+      - low
+    status: verified
+    summary: The company says it is owned by its members as a cooperative. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.compeer.com/about
+        title: About - Compeer
+        publisher: Compeer Financial
+        accessed: 2026-12-31
+        kind: company
+        quote: Compeer Financial is a member-owned, Farm Credit cooperative serving and supporting
+          agriculture and rural communities.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it exists to champion the hopes and dreams of rural America. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.compeer.com/about
+        title: About - Compeer
+        publisher: Compeer Financial
+        accessed: 2026-12-31
+        kind: company
+        quote: Based in the upper Midwest, Compeer Financial exists to champion the hopes and dreams of
+          rural America.

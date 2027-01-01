@@ -1,0 +1,55 @@
+id: avepoint
+name: AvePoint
+country: US
+website: https://avepoint.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The site says the company is publicly traded and shows a Nasdaq ticker. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.avepoint.com/history
+        title: History | AvePoint
+        publisher: AvePoint
+        accessed: 2026-12-31
+        kind: company
+        quote: From a public library to publicly traded, AvePoint’s history is one of persistence and
+          innovation.
+      - url: https://www.avepoint.com/about
+        title: "Discover AvePoint: Leaders in AI-Driven Digital Solutions | AvePoint"
+        publisher: AvePoint
+        accessed: 2026-12-31
+        kind: company
+        quote: "Explore AvePoint Investor Relations NASDAQ: AVPT"
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The site identifies a co-founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.avepoint.com/corporate-responsibility
+        title: Corporate Responsibility | AvePoint
+        publisher: AvePoint
+        accessed: 2026-12-31
+        kind: company
+        quote: Dr. Tianyi Jiang (TJ) CEO & Co-Founder, AvePoint
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: verified
+    summary: The company's shares are listed on Nasdaq. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.avepoint.com/about
+        title: "Discover AvePoint: Leaders in AI-Driven Digital Solutions | AvePoint"
+        publisher: AvePoint
+        accessed: 2026-12-31
+        kind: company
+        quote: "Explore AvePoint Investor Relations NASDAQ: AVPT"

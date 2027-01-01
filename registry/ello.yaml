@@ -1,0 +1,20 @@
+id: ello
+name: Ello
+country: US
+website: https://www.ello.com
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The company states it is a Public Benefit Corporation. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.ello.com/our-teaching-approach
+        title: Ello | Science of Reading & Evidence-Based Math
+        publisher: Ello
+        accessed: 2026-12-31
+        kind: company
+        quote: Ello is a Public Benefit Corporation

@@ -1,0 +1,51 @@
+id: bitgo
+name: BitGo
+country: US
+website: https://bitgo.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on the New York Stock Exchange
+    tags:
+      - public
+    status: verified
+    summary: The about page says the company became public in 2026 on the New York Stock Exchange.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://bitgo.com/company/about-us/
+        title: About Us | BitGo
+        publisher: BitGo
+        accessed: 2026-12-31
+        kind: company
+        quote: BitGo transitioned to a public company in 2026, listing on the New York Stock Exchange.
+  market_pressure:
+    value: listed on the New York Stock Exchange
+    tags:
+      - high
+    status: verified
+    summary: The about page says the company became public in 2026 on the New York Stock Exchange.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://bitgo.com/company/about-us/
+        title: About Us | BitGo
+        publisher: BitGo
+        accessed: 2026-12-31
+        kind: company
+        quote: BitGo transitioned to a public company in 2026, listing on the New York Stock Exchange.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page states a mission to speed the move of the financial system to a digital
+      asset economy. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://bitgo.com/company/about-us/
+        title: About Us | BitGo
+        publisher: BitGo
+        accessed: 2026-12-31
+        kind: company
+        quote: The company's mission is to accelerate the transition of the existing financial system to a
+          digital asset economy through a commitment to transparency, monetary freedom, and
+          borderless, 24/7 markets.

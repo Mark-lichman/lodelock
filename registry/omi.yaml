@@ -1,0 +1,22 @@
+id: omi
+name: Omi
+country: US
+website: https://www.omi.me
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company hopes to bring people and machines closer and raise
+      quality of life. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.omi.me/pages/careers
+        title: Omi Careers – Omi AI
+        publisher: Omi
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe that enabling humans with smart consumer hardware unlocks our highest potential.
+          By bringing humans and machines closer together we hope to remove communication barrier
+          between the brain and machine, and raise everyone’s quality of life .

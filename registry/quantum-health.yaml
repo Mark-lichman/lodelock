@@ -1,0 +1,30 @@
+id: quantum-health
+name: Quantum Health
+country: US
+website: https://quantum-health.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The about page states a mission to make healthcare less complicated and more
+      cost-effective, and the careers page says staff care for each other as they care for members.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://quantum-health.com/about-us
+        title: Healthcare navigation made simple | Quantum Health
+        publisher: Quantum Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re big-hearted people on a mission to make healthcare less complicated and more
+          cost-effective.
+      - url: https://quantum-health.com/careers
+        title: Join the team changing healthcare | Quantum Health
+        publisher: Quantum Health
+        accessed: 2026-12-31
+        kind: company
+        quote: "Empathy drives everything we do. We care for each other the same way we care for our
+          members: with heart, respect and purpose."

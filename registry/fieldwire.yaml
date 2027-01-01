@@ -1,0 +1,21 @@
+id: fieldwire
+name: Fieldwire
+country: US
+website: https://fieldwire.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: part of Hilti
+    tags:
+      - parent
+    status: verified
+    summary: The company says it is part of the Hilti family. Checked against the company's page, read
+      in full on 2027-01-01.
+    sources:
+      - url: https://www.fieldwire.com/jobs/
+        title: Careers | Fieldwire by Hilti
+        publisher: Fieldwire
+        accessed: 2027-01-01
+        kind: company
+        quote: Fieldwire is proud to be part of the Hilti family, joining a global industry leader that
+          shares our vision for transforming construction productivity.

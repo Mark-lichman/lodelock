@@ -1,0 +1,49 @@
+id: shift5
+name: Shift5
+country: US
+website: https://shift5.io
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The company page reports venture capital funding. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://shift5.io/company/
+        title: Company - Shift5
+        publisher: Shift5
+        accessed: 2027-01-01
+        kind: company
+        quote: $185M in Venture Capital Funding.
+  market_pressure:
+    value: medium, venture funded
+    tags:
+      - medium
+    status: extracted
+    summary: The company page reports venture capital funding. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://shift5.io/company/
+        title: Company - Shift5
+        publisher: Shift5
+        accessed: 2027-01-01
+        kind: company
+        quote: $185M in Venture Capital Funding.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says it exists to protect service members and secure critical systems.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://shift5.io/company/
+        title: Company - Shift5
+        publisher: Shift5
+        accessed: 2027-01-01
+        kind: company
+        quote: We exist to protect the servicemembers who defend our nation and secure the critical systems
+          that keep our economy moving.

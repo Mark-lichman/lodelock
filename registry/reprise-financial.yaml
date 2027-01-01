@@ -1,0 +1,21 @@
+id: reprise-financial
+name: Reprise Financial
+country: US
+website: https://www.reprisefinancial.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded on the belief that people want a simple way to
+      control their finances. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.reprisefinancial.com/about-us
+        title: About Us | Reprise Financial
+        publisher: Reprise Financial
+        accessed: 2026-12-31
+        kind: company
+        quote: We were founded in 2012 with the belief that people want a simple, reliable way to take
+          control of their finances, and we are still committed to that belief today.

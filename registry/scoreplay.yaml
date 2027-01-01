@@ -1,0 +1,36 @@
+id: scoreplay
+name: ScorePlay
+country: US
+website: https://www.scoreplay.io
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page says a seed round included a named venture firm and other investors.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.scoreplay.io/company
+        title: About | ScorePlay
+        publisher: ScorePlay
+        accessed: 2026-12-31
+        kind: company
+        quote: Our vision caught the attention of major players, leading to a successful Seed round with
+          Seven Seven Six, Kevin Durant, Mario Götze, and other strategic investors.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company names its seed round investors. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.scoreplay.io/company
+        title: About | ScorePlay
+        publisher: ScorePlay
+        accessed: 2026-12-31
+        kind: company
+        quote: Our vision caught the attention of major players, leading to a successful Seed round with
+          Seven Seven Six, Kevin Durant, Mario Götze, and other strategic investors.

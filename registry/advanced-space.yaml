@@ -1,0 +1,22 @@
+id: advanced-space
+name: Advanced Space
+country: US
+website: https://advancedspace.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states it exists to enable the sustainable exploration, development and
+      settlement of space. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://advancedspace.com/
+        title: Advanced Space – Delivering Innovation to Orbit™
+        publisher: Advanced Space
+        accessed: 2026-12-31
+        kind: company
+        quote: Advanced Space exists to enable the sustainable exploration, development, and settlement of
+          space.

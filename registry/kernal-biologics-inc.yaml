@@ -1,0 +1,52 @@
+id: kernal-biologics-inc
+name: Kernal Biologics, Inc.
+country: US
+website: https://kernalbio.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page names venture investors that back the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://kernalbio.com/careers
+        title: Careers | Kernal Biologics
+        publisher: Kernal Biologics, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Based in Cambridge, MA, and backed by Hummingbird Ventures, Amgen Ventures, and NASA, Kernal
+          Bio is revolutionizing mRNA therapeutics by leveraging AI to deliver precision treatments
+          within the body.
+  founder_control:
+    value: a co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as Chief Executive Officer. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://kernalbio.com/about
+        title: About | Kernal Biologics
+        publisher: Kernal Biologics, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Yusuf Erkul MD, MBA Chief Executive Officer & Cofounder
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is backed by venture investors. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://kernalbio.com/careers
+        title: Careers | Kernal Biologics
+        publisher: Kernal Biologics, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Based in Cambridge, MA, and backed by Hummingbird Ventures, Amgen Ventures, and NASA, Kernal
+          Bio is revolutionizing mRNA therapeutics by leveraging AI to deliver precision treatments
+          within the body.

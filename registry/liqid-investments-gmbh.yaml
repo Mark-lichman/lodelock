@@ -1,0 +1,37 @@
+id: liqid-investments-gmbh
+name: LIQID Investments GmbH
+country: DE
+website: https://www.liqid.de
+last_reviewed: 2026-12-31
+signals:
+  b_corp:
+    value: certified B Corp
+    tags:
+      - certified
+    status: verified
+    summary: The security page says LIQID is a certified B Corp. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.liqid.de/ueber-uns/sicherheit
+        title: Sicherheit | LIQID
+        publisher: LIQID Investments GmbH
+        accessed: 2026-12-31
+        kind: company
+        quote: Als zertifizierte B Corp lässt LIQID seine soziale und ökologische Wirkung regelmäßig
+          unabhängig überprüfen.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company was founded to change the reservation of the best
+      investments for the ultra-wealthy and institutions. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.liqid.de/ueber-uns/karriere
+        title: Purposeful Work, High Standards | Careers at LIQID
+        publisher: LIQID Investments GmbH
+        accessed: 2026-12-31
+        kind: company
+        quote: For decades, the best investment opportunities were reserved for the ultra-wealthy and
+          institutional investors. We founded LIQID to change that.

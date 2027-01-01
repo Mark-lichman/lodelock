@@ -1,0 +1,80 @@
+id: texas-bay-credit-union
+name: Texas Bay Credit Union
+country: US
+website: https://texasbaycu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned
+    tags:
+      - cooperative
+    status: verified
+    summary: The page says the credit union is member-owned and members vote for the board. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.texasbaycu.org/about-us/become-a-member
+        title: Become a Member | Open A Bank Account | Texas Bay Credit Union
+        publisher: Texas Bay Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We're also member-owned. By joining, you can vote on who sits on the board of directors and
+          help shape the future of Texas Bay.
+  market_pressure:
+    value: "low: member-owned"
+    tags:
+      - low
+    status: verified
+    summary: The page says the credit union is member-owned. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.texasbaycu.org/about-us/become-a-member
+        title: Become a Member | Open A Bank Account | Texas Bay Credit Union
+        publisher: Texas Bay Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We're also member-owned. By joining, you can vote on who sits on the board of directors and
+          help shape the future of Texas Bay.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The page says credit unions are not-for-profit organizations. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.texasbaycu.org/about-us/become-a-member
+        title: Become a Member | Open A Bank Account | Texas Bay Credit Union
+        publisher: Texas Bay Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Credit unions are not-for-profit organizations.
+  capital_allocation:
+    value: profits reinvested in members
+    tags:
+      - reinvest
+    status: verified
+    summary: The page says profits are reinvested in members through lower fees and loan rates and
+      higher dividends. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.texasbaycu.org/about-us/become-a-member
+        title: Become a Member | Open A Bank Account | Texas Bay Credit Union
+        publisher: Texas Bay Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Our profits are reinvested in our members through reduced fees, reduced loan rates, and
+          higher dividends.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The page states a goal of benefiting the community and improving members' financial
+      wellness. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.texasbaycu.org/about-us/become-a-member
+        title: Become a Member | Open A Bank Account | Texas Bay Credit Union
+        publisher: Texas Bay Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Since 1936, our goal has been to benefit our community and help our members improve their
+          overall financial wellness.

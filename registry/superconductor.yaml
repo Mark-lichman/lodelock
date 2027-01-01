@@ -1,0 +1,23 @@
+id: superconductor
+name: Superconductor
+country: US
+website: https://www.superconductor.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - software_engineering
+    status: verified
+    summary: The documentation says AI agents still need experienced humans to finish and review their
+      code. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.superconductor.com/docs/implementations/review
+        title: Diff & Guided Review | Superconductor Docs
+        publisher: Superconductor
+        accessed: 2026-12-31
+        kind: company
+        quote: AI agents are great at writing code that is 90% perfect, but the last 10% still requires
+          experienced humans in the loop.

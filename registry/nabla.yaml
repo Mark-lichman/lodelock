@@ -1,0 +1,89 @@
+id: nabla
+name: Nabla
+country: FR
+website: https://nabla.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed (Series C)
+    tags:
+      - venture
+    status: extracted
+    summary: The careers page says the company has raised a Series C round. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://nabla.com/careers
+        title: Careers at Nabla
+        publisher: Nabla
+        accessed: 2026-12-31
+        kind: company
+        quote: And following our Series C raise, we're growing faster than ever.
+  market_pressure:
+    value: venture-backed (Series C)
+    tags:
+      - medium
+    status: extracted
+    summary: The careers page says the company has raised a Series C round. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://nabla.com/careers
+        title: Careers at Nabla
+        publisher: Nabla
+        accessed: 2026-12-31
+        kind: company
+        quote: And following our Series C raise, we're growing faster than ever.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The about page says AI should strengthen, not replace, the human connection in care, and
+      the home page says coding suggestions leave every final decision with the clinician. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://nabla.com/about-us
+        title: About Nabla | Building the Future of Clinical AI
+        publisher: Nabla
+        accessed: 2026-12-31
+        kind: company
+        quote: AI should strengthen—not replace—the human connection at the core of care.
+      - url: https://nabla.com/
+        title: Nabla | Clinical AI for Health Systems
+        publisher: Nabla
+        accessed: 2026-12-31
+        kind: company
+        quote: E/M and ICD-10 coding suggestions grounded in clinical documentation and AMA guidelines—with
+          every final decision in the clinician's hands.
+      - url: https://nabla.com/
+        title: Nabla | Clinical AI for Health Systems
+        publisher: Nabla
+        accessed: 2026-12-31
+        kind: company
+        quote: Captures the patient-clinician conversation and generates accurate, structured clinical notes
+          automatically—so clinicians can stay focused on the patient, not the screen.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+      - growth_culture
+    status: verified
+    summary: The about page describes a future where AI restores time and satisfaction to the practice
+      of medicine, and the careers page says the company fosters a culture that helps everyone grow.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://nabla.com/about-us
+        title: About Nabla | Building the Future of Clinical AI
+        publisher: Nabla
+        accessed: 2026-12-31
+        kind: company
+        quote: Nabla is building toward a future where AI works quietly in the background, improving
+          outcomes while restoring time, focus, and satisfaction to the practice of medicine.
+      - url: https://nabla.com/careers
+        title: Careers at Nabla
+        publisher: Nabla
+        accessed: 2026-12-31
+        kind: company
+        quote: We embrace feedback and foster a culture of trust and respect that helps everyone grow.

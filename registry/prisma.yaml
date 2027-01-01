@@ -1,0 +1,21 @@
+id: prisma
+name: PRISMA
+country: DE
+website: https://prisma-capacity.eu
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: "The company page states two goals: securing Europe's energy supply and enabling the green
+      transition. Checked against the company's page, read in full on 2026-12-31."
+    sources:
+      - url: https://www.prisma-capacity.eu/company
+        title: Company | Prisma
+        publisher: PRISMA
+        accessed: 2026-12-31
+        kind: company
+        quote: "We are committed to two main goals: (1) securing Europe’s energy supply and (2) enabling the
+          Green Transition for a sustainable energy future."

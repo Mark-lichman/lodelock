@@ -1,0 +1,44 @@
+id: danish-crown
+name: Danish Crown
+country: DK
+website: https://www.danishcrown.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by a farmers' cooperative society
+    tags:
+      - cooperative
+    status: verified
+    summary: The company says it is a public limited company owned by a cooperative society, and
+      describes itself as farmer-owned. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.danishcrown.com/global/job-and-career/about-danish-crown/
+        title: About Danish Crown | Global food company & careers - Danish Crown
+        publisher: Danish Crown
+        accessed: 2026-12-31
+        kind: company
+        quote: Danish Crown is a public limited company, but it is owned by the cooperative society
+          ‘Leverandørselskabet Danish Crown AmbA’.
+      - url: https://www.danishcrown.com/global/about-us/
+        title: About Danish Crown - Danish Crown
+        publisher: Danish Crown
+        accessed: 2026-12-31
+        kind: company
+        quote: Danish Crown is a farmer-owned global meat producer with a focus on high standards in food
+          safety and animal welfare.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is owned by a cooperative society. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.danishcrown.com/global/job-and-career/about-danish-crown/
+        title: About Danish Crown | Global food company & careers - Danish Crown
+        publisher: Danish Crown
+        accessed: 2026-12-31
+        kind: company
+        quote: Danish Crown is a public limited company, but it is owned by the cooperative society
+          ‘Leverandørselskabet Danish Crown AmbA’.
