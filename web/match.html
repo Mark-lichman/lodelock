@@ -202,11 +202,11 @@ async function getJson(url) {
 const ROLE_PAGES = 40;
 async function allOpenRoles() {
   const out = [];
-  let offset = 0;
-  for (let i = 0; i < ROLE_PAGES && offset != null; i++) {
-    const page = await getJson(`/api/lodelock/v1/roles?open=1&limit=5000&offset=${offset}`);
+  let after = "";
+  for (let i = 0; i < ROLE_PAGES && after != null; i++) {
+    const page = await getJson(`/api/lodelock/v1/roles?open=1&limit=5000${after && `&after=${encodeURIComponent(after)}`}`);
     out.push(...(page.roles ?? []));
-    offset = page.next ?? null;
+    after = page.after ?? null;
   }
   return out;
 }

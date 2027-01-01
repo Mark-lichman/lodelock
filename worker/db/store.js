@@ -269,15 +269,17 @@ export async function putGrowth(db, companyId, events, { writer, at = new Date()
 // - an evergreen role: open more than 60 days, closed or not.
 export async function hiringMomentum(db, { today = new Date() } = {}) {
   const day = (n) => new Date(today.getTime() - n * 86400000).toISOString().slice(0, 10);
-  const role = "lower(r.title) || '|' || coalesce(lower(r.location), '')";
+  // before: the last earlier day the same role was seen. A window finds it in one pass over the roles. A subquery per
+  // role read all the company's roles each time, and D1 counts each row read. 120 days back covers the 60 days before
+  // the last 30.
   return (await db.prepare(`SELECT r.company_id,
-      COUNT(DISTINCT CASE WHEN r.first_seen >= ? AND NOT EXISTS (SELECT 1 FROM roles p WHERE p.company_id = r.company_id
-        AND lower(p.title) = lower(r.title) AND coalesce(lower(p.location), '') = coalesce(lower(r.location), '')
-        AND p.first_seen < r.first_seen AND julianday(r.first_seen) - julianday(p.first_seen) <= 60) THEN ${role} END) AS last30,
-      COUNT(DISTINCT CASE WHEN r.first_seen < ? THEN ${role} END) AS prior90,
+      COUNT(DISTINCT CASE WHEN r.first_seen >= ? AND (r.before IS NULL OR julianday(r.first_seen) - julianday(r.before) > 60) THEN r.role END) AS last30,
+      COUNT(DISTINCT CASE WHEN r.first_seen < ? THEN r.role END) AS prior90,
       EXISTS (SELECT 1 FROM roles c WHERE c.company_id = r.company_id AND c.closed_at <= ?) AS watched
-    FROM roles r WHERE r.first_seen >= ?
-      AND julianday(coalesce(r.closed_at, ?)) - julianday(r.first_seen) <= 60
+    FROM (SELECT company_id, first_seen, closed_at, role,
+        MAX(first_seen) OVER (PARTITION BY company_id, role ORDER BY first_seen RANGE BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW EXCLUDE GROUP) AS before
+      FROM (SELECT company_id, first_seen, closed_at, lower(title) || '|' || coalesce(lower(location), '') AS role FROM roles WHERE first_seen >= ?)) r
+    WHERE julianday(coalesce(r.closed_at, ?)) - julianday(r.first_seen) <= 60
     GROUP BY r.company_id ORDER BY r.company_id`).bind(day(30), day(30), day(90), day(120), day(0)).all()).results;
 }
 
@@ -285,11 +287,17 @@ export async function listBoards(db) {
   return (await db.prepare("SELECT company_id, ats, board, last_ok FROM boards ORDER BY company_id, ats, board").all()).results;
 }
 
-// The most roles one listRoles call returns. A caller that needs more pages through with offset.
+// The most roles one listRoles call returns. A caller that needs more pages through with after (cheap) or offset.
 export const ROLES_PAGE_MAX = 5000;
 
+// The place after one role in the list: "<first_seen>|<id>". after takes it and returns the roles that follow.
+export const roleCursor = (r) => `${r.first_seen}|${r.id}`;
+const cursorOf = (v) => { const m = /^(\d{4}-\d{2}-\d{2})\|(.+)$/.exec(String(v ?? "")); return m ? { day: m[1], id: m[2] } : null; };
+
 // Roles, newest first. Each row carries checked_at: when the Worker last read its board's live list.
-export async function listRoles(db, { company, fn, level, open, since, limit = 1000, offset = 0 } = {}) {
+// Across companies it walks the first_seen index from the cursor, so a page reads about as many rows as it returns.
+// An offset makes SQLite read every row before it, and D1 counts each row read.
+export async function listRoles(db, { company, fn, level, open, since, limit = 1000, offset = 0, after = null } = {}) {
   const where = [];
   const params = [];
   if (company) { where.push("r.company_id = ?"); params.push(company); }
@@ -297,12 +305,16 @@ export async function listRoles(db, { company, fn, level, open, since, limit = 1
   if (level) { where.push("r.level = ?"); params.push(level); }
   if (open) where.push("r.closed_at IS NULL");
   if (since) { where.push("r.last_seen >= ?"); params.push(since); }
-  const sql = `SELECT r.*, b.checked_at FROM roles r
-    LEFT JOIN boards b ON b.company_id = r.company_id AND substr(r.id, 1, length(b.ats) + length(b.board) + 2) = b.ats || ':' || lower(b.board) || ':'
+  const from = cursorOf(after);
+  if (from) { where.push("r.first_seen <= ? AND (r.first_seen < ? OR r.id > ?)"); params.push(from.day, from.day, from.id); }
+  const sql = `SELECT r.* FROM roles r ${company ? "" : "INDEXED BY roles_first_seen"}
     ${where.length ? "WHERE " + where.join(" AND ") : ""} ORDER BY r.first_seen DESC, r.id LIMIT ? OFFSET ?`;
   const cap = Math.max(1, Math.min(ROLES_PAGE_MAX, limit));
   const skip = Math.max(0, Math.floor(Number(offset) || 0));
-  return (await db.prepare(sql).bind(...params, cap, skip).all()).results.map((r) => ({ ...r, remote: r.remote === null ? null : r.remote === 1 }));
+  const rows = (await db.prepare(sql).bind(...params, cap, skip).all()).results;
+  const boards = rows.length ? (await db.prepare(`SELECT company_id, ats, board, checked_at FROM boards${company ? " WHERE company_id = ?" : ""}`).bind(...(company ? [company] : [])).all()).results : [];
+  const checked = new Map(boards.map((b) => [`${b.company_id} ${b.ats}:${b.board.toLowerCase()}`, b.checked_at]));
+  return rows.map((r) => ({ ...r, remote: r.remote === null ? null : r.remote === 1, checked_at: checked.get(`${r.company_id} ${r.id.split(":", 2).join(":")}`) ?? null }));
 }
 
 // Roles seen since a date, counted by company, function and level. The fit page reads it as the hiring history.

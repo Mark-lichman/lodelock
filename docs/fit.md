@@ -203,7 +203,7 @@ The resume text comes from the profile if you kept it there. Otherwise the page 
 
 | Route | Returns |
 |---|---|
-| `GET /v1/roles?open=1&limit=&offset=` | Open roles across companies in pages of up to 5,000, each with its board's `checked_at`. The match page reads every page |
+| `GET /v1/roles?open=1&limit=&after=` | Open roles across companies in pages of up to 5,000, each with its board's `checked_at`. The match page reads every page |
 | `GET /v1/roles/history?since=YYYY-MM-DD` | Role counts by company, work and level since the date. Defaults to 12 months. |
 | `GET /v1/companies/<id>/roles?open=1&live=1` | One company's roles after a live board read, its 12-month history, and the boards read |
 | `GET /v1/growth?since=YYYY-MM-DD` | Fund raises and contracts since the date (default 12 months), and new roles by company: `last30` and `prior90` |
