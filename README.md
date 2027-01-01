@@ -74,6 +74,7 @@ flowchart LR
 | Every data source, with diagrams | [data-sources.md](docs/data-sources.md) |
 | The registry: every claim cited | [signals.md](docs/signals.md), [seed-list.md](docs/seed-list.md) |
 | How evidence grows, from the scout to a review | [evidence.md](docs/evidence.md) |
+| Next: AI evidence checks, human review and role alerts (approved design, not built) | [design/evidence-checks.md](docs/design/evidence-checks.md) |
 | The public database and its API | [database.md](docs/database.md) |
 | Your profile | [profile.md](docs/profile.md) |
 | The mission file | [mission-file.md](docs/mission-file.md) |
