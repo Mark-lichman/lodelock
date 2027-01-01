@@ -3,7 +3,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { makeD1 } from "./helpers/d1.mjs";
-import { putCompany } from "../worker/db/store.js";
+import { putCompany, hiringMomentum } from "../worker/db/store.js";
 import { handleApi } from "../worker/api.js";
 import { normName, nameMatch, formDFilings, formDAmount, formDEvent, contractEvents, contractRequest, MIN_CONTRACT } from "../scripts/growth/sources.mjs";
 import { growthEventError, growthIndex, soonSigns, pace, money, layoffCaution, soonRank } from "../web/growth.js";
@@ -201,4 +201,24 @@ test("the sign check compares hiring after each sign with companies that had non
   assert.deepEqual(results, [{ kind: "raise", n: 1, hired: 1, precision: 1, base: 0, lift: null, enough: false }]);
   const pace = paceSigns(dates, "2026-02-01", "2026-07-01");
   assert.deepEqual(pace, [{ company_id: "busy", kind: "pace", date: "2026-06-01" }]);
+});
+
+test("the pace of new roles equals a plain count of the rule, for many companies", async () => {
+  const db = makeD1();
+  const today = new Date("2026-12-31T00:00:00Z");
+  const day = (n) => new Date(today.getTime() - n * 86400000).toISOString().slice(0, 10);
+  let seed = 7;
+  const rnd = (n) => (seed = (seed * 48271) % 2147483647) % n;
+  const rows = [];
+  for (const id of ["a", "b", "c"]) await putCompany(db, { id, name: id, country: "US", last_reviewed: "2026-12-01", signals: {} }, { writer: "import" });
+  for (let i = 0; i < 400; i++) { const first = rnd(160); rows.push({ id: `gh:x:${i}`, c: "abc"[rnd(3)], title: ["Engineer", "ENGINEER", "Designer", "Analyst"][rnd(4)], loc: [null, "Paris", "paris"][rnd(3)], first, closed: rnd(2) ? null : rnd(first + 1) }); }
+  await db.batch(rows.map((r) => db.prepare("INSERT INTO roles (id, company_id, title, function, level, location, url, first_seen, last_seen, closed_at) VALUES (?, ?, ?, 'other', 'mid', ?, 'https://x.example', ?, ?, ?)").bind(r.id, r.c, r.title, r.loc, day(r.first), day(r.first), r.closed === null ? null : day(r.closed))));
+  const key = (r) => `${r.title}|${r.loc ?? ""}`.toLowerCase();
+  const want = ["a", "b", "c"].map((c) => {
+    const mine = rows.filter((r) => r.c === c);
+    const fresh = mine.filter((r) => r.first <= 120 && r.first - (r.closed ?? 0) <= 60);
+    const repost = (r) => mine.some((p) => key(p) === key(r) && p.first > r.first && p.first - r.first <= 60);
+    return { company_id: c, last30: new Set(fresh.filter((r) => r.first <= 30 && !repost(r)).map(key)).size, prior90: new Set(fresh.filter((r) => r.first > 30).map(key)).size, watched: mine.some((r) => r.closed >= 90) ? 1 : 0 };
+  });
+  assert.deepEqual(await hiringMomentum(db, { today }), want);
 });

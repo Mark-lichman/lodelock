@@ -95,6 +95,41 @@ test("the roles route pages with offset, so no open role is cut off", async () =
   assert.equal(capped.roles.length, 2, "a limit over the page size is held to it");
 });
 
+test("the roles route pages with after, and roles of one day stay in order", async () => {
+  const db = await seed();
+  const role = (n, day) => db.prepare(`INSERT INTO roles (id, company_id, title, function, level, url, first_seen, last_seen) VALUES (?, 'acme', 'Engineer', 'engineering', 'mid', 'https://x.example', ?, ?)`).bind(`greenhouse:acme:9${n}`, day, day);
+  await db.batch([1, 2, 3, 4, 5, 6, 7].map((n) => role(n, n < 6 ? "2026-12-11" : "2026-12-12")));
+  const all = (await listRoles(db, { open: true })).map((r) => r.id);
+  const walked = [];
+  let after = "";
+  while (after != null) {
+    const page = await (await get(db, `roles?open=1&limit=2&after=${encodeURIComponent(after)}`)).json();
+    walked.push(...page.roles.map((r) => r.id));
+    after = page.after;
+  }
+  assert.deepEqual(walked, all);
+});
+
+test("the edge keeps the match page's role list for three hours, and the role counts and growth signals for a day", async () => {
+  const db = await seed();
+  const kept = new Map();
+  const before = globalThis.caches;
+  globalThis.caches = { default: { match: async (k) => kept.get(k.url)?.clone(), put: async (k, r) => void kept.set(k.url, r) } };
+  try {
+    for (const [path, age] of [["roles?open=1&limit=5000", 10800], ["roles/history?since=2026-01-01", 86400], ["growth", 86400]]) {
+      const first = await get(db, path);
+      assert.equal(first.headers.get("Cache-Control"), `public, max-age=${age}`);
+      const body = await first.text();
+      await db.prepare("DELETE FROM roles").run();
+      assert.equal(await (await get(db, path)).text(), body, `${path} comes from the edge`);
+      assert.equal(await (await get(db, `${path}${path.includes("?") ? "&" : "?"}x=1`)).text(), body, "an unknown parameter does not skip the edge");
+    }
+    await get(db, "roles?open=1&limit=5000&function=design");
+    await get(db, "companies/acme/roles?open=1");
+    assert.equal(kept.size, 3, "a filtered list and a company's own roles are not kept");
+  } finally { globalThis.caches = before; }
+});
+
 test("the posting route reads the board, caches the text for 6 hours, and sends nothing but the role id", async () => {
   const db = await seed();
   const seen = [];

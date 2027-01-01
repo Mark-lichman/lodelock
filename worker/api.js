@@ -3,7 +3,7 @@
 // to its writer, for example {"9f86...": "maintainer:Mark-lichman", "2c26...": "fetcher:weekly"}.
 import validateCompany from "./db/validate-company.js";
 import { getCompany, getMeta, listCompanies, dumpAll, putCompany, setStale, listChanges, getChange, listRoles, ROLES_PAGE_MAX,
-  addCandidates, listCandidates, countSubmissions, roleHistory, listBoards, listGrowth, putGrowth, hiringMomentum,
+  roleCursor, addCandidates, listCandidates, countSubmissions, roleHistory, listBoards, listGrowth, putGrowth, hiringMomentum,
   savePages, getPages, countKeyCandidates, logUsage, listUsage } from "./db/store.js";
 import { growthEventError } from "../web/growth.js";
 import { enrich, signalsFrom, fetchPages, checkCandidates } from "./enrich.js";
@@ -34,12 +34,17 @@ const read = (data, status = 200) => send(data, status, { "Access-Control-Allow-
 // GET /registry reads every record, so the Worker keeps its answer at the edge for an hour. That bounds the database
 // reads and the CPU time, whatever the traffic. A review shows on the match page within that hour.
 const REGISTRY_SECONDS = 3600;
-async function cachedRegistry(url, db) {
+// The match page also reads every open role, the role counts and the growth signals. Those change slowly, and a company
+// page reads its own board live, so the edge keeps the role list for three hours, and the counts and signals for a day.
+const ROLES_SECONDS = 3 * 3600;
+const COUNTS_SECONDS = 24 * 3600;
+// path: the route and the query it answers, with only the parameters the route knows. An unknown one cannot skip the cache.
+async function cached(url, path, seconds, make) {
   const cache = globalThis.caches?.default;
-  const key = new Request(new URL(`${API_PREFIX}registry`, url.origin));
+  const key = new Request(new URL(`${API_PREFIX}${path}`, url.origin));
   const hit = cache ? await cache.match(key).catch(() => null) : null;
   if (hit) return hit;
-  const res = send(slimRegistry(await dumpAll(db)), 200, { "Access-Control-Allow-Origin": "*", "Cache-Control": `public, max-age=${REGISTRY_SECONDS}` });
+  const res = send(await make(), 200, { "Access-Control-Allow-Origin": "*", "Cache-Control": `public, max-age=${seconds}` });
   if (cache) await cache.put(key, res.clone()).catch(() => {});
   return res;
 }
@@ -178,8 +183,15 @@ export async function handleApi(req, env, deps = {}) {
       // Pages of at most ROLES_PAGE_MAX rows. next is the offset of the following page, or null after the last one.
       const limit = Math.min(ROLES_PAGE_MAX, Number.parseInt(q.get("limit") || "1000", 10) || 1000);
       const offset = Math.max(0, Number.parseInt(q.get("offset") || "0", 10) || 0);
-      const roles = await listRoles(db, { fn: q.get("function"), level: q.get("level"), open: q.get("open") === "1", since: dateParam(q.get("since")), limit, offset });
-      return read({ roles, next: roles.length === limit ? offset + limit : null });
+      const f = { fn: q.get("function"), level: q.get("level"), open: q.get("open") === "1", since: dateParam(q.get("since")), limit, offset, after: q.get("after") };
+      const page = async () => {
+        const roles = await listRoles(db, f);
+        const more = roles.length === limit;
+        return { roles, next: more ? offset + limit : null, after: more ? roleCursor(roles[roles.length - 1]) : null };
+      };
+      // The match page's own read: open roles, no filter.
+      if (f.open && !f.fn && !f.level && !f.since && !offset && limit === ROLES_PAGE_MAX) return cached(url, `roles?open=1&limit=${limit}&after=${encodeURIComponent(f.after ?? "")}`, ROLES_SECONDS, page);
+      return read(await page());
     }
     // GET /usage?days=N: what each AI step costs, from the token counts of the last N days (default 90), and the pass caps
     // those costs allow. Counts only: the rows hold no text, key or address.
@@ -195,14 +207,13 @@ export async function handleApi(req, env, deps = {}) {
     // GET /growth?since=YYYY-MM-DD: fund raises and contracts since the date (default 12 months), and the pace of
     // new roles by company. See docs/fit.md#likely-to-hire-soon.
     if (parts[0] === "growth" && parts.length === 1) {
-      return read({
-        growth: await listGrowth(db, { since: dateParam(q.get("since")) ?? yearBefore(new Date()) }),
-        momentum: await hiringMomentum(db),
-      });
+      const since = dateParam(q.get("since")) ?? yearBefore(new Date());
+      return cached(url, `growth?since=${since}`, COUNTS_SECONDS, async () => ({ growth: await listGrowth(db, { since }), momentum: await hiringMomentum(db) }));
     }
     // GET /roles/history?since=YYYY-MM-DD: counts by company, function and level. Defaults to the last 12 months.
     if (parts[0] === "roles" && parts[1] === "history" && parts.length === 2) {
-      return read({ history: await roleHistory(db, { since: dateParam(q.get("since")) ?? yearBefore(new Date()) }) });
+      const since = dateParam(q.get("since")) ?? yearBefore(new Date());
+      return cached(url, `roles/history?since=${since}`, COUNTS_SECONDS, async () => ({ history: await roleHistory(db, { since }) }));
     }
     // GET /roles/<id>/posting: the posting text from the company's job board, for the keyword check in the browser.
     if (parts[0] === "roles" && parts[2] === "posting" && parts.length === 3) {
@@ -219,7 +230,7 @@ export async function handleApi(req, env, deps = {}) {
       return change ? read({ change }) : read({ error: "No such change." }, 404);
     }
     // GET /registry: every company for the match page, with no quotes or summaries. See web/registry.js.
-    if (parts[0] === "registry" && parts.length === 1) return cachedRegistry(url, db);
+    if (parts[0] === "registry" && parts.length === 1) return cached(url, "registry", REGISTRY_SECONDS, async () => slimRegistry(await dumpAll(db)));
     if (parts[0] === "dump" && parts.length === 1) {
       return read({ format: "lodelock-dump/1", license: "CC-BY-4.0", generated: new Date().toISOString(), companies: await dumpAll(db) });
     }
