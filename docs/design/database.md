@@ -276,6 +276,8 @@ A company that passes gets `review = 'unreviewed'` and `depth = 'none'`, and ent
 | `reviewed` | Yes | A maintainer |
 | `hidden` | No | A maintainer, for a bad intake or a removal request |
 
+`hidden` keeps the record in the database and takes it off the public pages. It is never a judgment on a company's evidence. See [database.md](../database.md#review-states) for why it exists and how to set it.
+
 A maintainer review means: open each `extracted` evidence row, read the source, then set it to `verified`, `claimed` or `rejected`.
 
 ## Enrichment
