@@ -1,0 +1,34 @@
+id: genio
+name: Genio
+country: GB
+website: https://genio.co
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page refers to the founder as the company's CEO. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://genio.co/about/careers
+        title: Explore a career at Genio
+        publisher: Genio
+        accessed: 2026-12-31
+        kind: company
+        quote: Dave, our Founder & CEO would like to tell you a bit more about Genio and how we do things.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to unlock better learning for everyone. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://genio.co/about
+        title: "About Genio: Beautifully simple learning tools for Higher Education"
+        publisher: Genio
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to unlock better learning for everyone

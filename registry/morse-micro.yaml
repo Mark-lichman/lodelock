@@ -1,0 +1,55 @@
+id: morse-micro
+name: Morse Micro
+country: AU
+website: https://www.morsemicro.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The investors page lists investors backing the company, including funds managed by
+      Blackbird Ventures. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.morsemicro.com/investors
+        title: Investors | Morse Micro
+        publisher: Morse Micro
+        accessed: 2026-12-31
+        kind: company
+        quote: Telstra Super Investor - managed by Blackbird Ventures
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.morsemicro.com/about-us
+        title: About Us | Morse Micro
+        publisher: Morse Micro
+        accessed: 2026-12-31
+        kind: company
+        quote: Michael De Nil CEO, Co-Founder & Board Member
+      - url: https://www.morsemicro.com/about-us
+        title: About Us | Morse Micro
+        publisher: Morse Micro
+        accessed: 2026-12-31
+        kind: company
+        quote: The company was founded in Sydney in 2016 by former Broadcom engineers Michael De Nil and
+          Andrew Terry, who led the design of Wi-Fi chips for modern smartphones.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The investors page lists venture-managed investment in the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.morsemicro.com/investors
+        title: Investors | Morse Micro
+        publisher: Morse Micro
+        accessed: 2026-12-31
+        kind: company
+        quote: Telstra Super Investor - managed by Blackbird Ventures

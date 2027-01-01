@@ -1,0 +1,54 @@
+id: transcarent
+name: Transcarent
+country: US
+website: https://transcarent.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page refers to a Series C round from existing investors and health systems. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://transcarent.com/careers
+        title: Careers – Transcarent
+        publisher: Transcarent
+        accessed: 2026-12-31
+        kind: company
+        quote: Transcarent CEO Glen Tullman sits down with Jessica DaMassa from WTF Health to discuss
+          further details about our Series C funding announcement from existing investors and
+          leading health systems including Northwell Health, Intermountain Healthcare, and Rush
+          University Medical Center
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The page refers to a Series C round from investors that include health systems. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://transcarent.com/careers
+        title: Careers – Transcarent
+        publisher: Transcarent
+        accessed: 2026-12-31
+        kind: company
+        quote: Transcarent CEO Glen Tullman sits down with Jessica DaMassa from WTF Health to discuss
+          further details about our Series C funding announcement from existing investors and
+          leading health systems including Northwell Health, Intermountain Healthcare, and Rush
+          University Medical Center
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company exists to make health and care easier and better. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://transcarent.com/careers
+        title: Careers – Transcarent
+        publisher: Transcarent
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to make health and care easier and better for the people we serve.

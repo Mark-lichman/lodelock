@@ -1,0 +1,60 @@
+id: zenbusiness
+name: ZenBusiness
+country: US
+website: https://www.zenbusiness.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: acquired by ADP
+    tags:
+      - parent
+    status: verified
+    summary: The about page says ADP acquired the company on November 19, 2026, making it part of ADP.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.zenbusiness.com/about/
+        title: About ZenBusiness
+        publisher: ZenBusiness
+        accessed: 2026-12-31
+        kind: company
+        quote: ADP , a global leader in HR and payroll solutions, officially acquired ZenBusiness on
+          November 19, 2026.
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The about page says the company is led by a CEO who is also a co-founder. Found by Claude
+      on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.zenbusiness.com/about/
+        title: About ZenBusiness
+        publisher: ZenBusiness
+        accessed: 2026-12-31
+        kind: company
+        quote: ZenBusiness is led by CEO Ross Buhrdorf and an executive leadership team driven by a shared
+          purpose of making business ownership more accessible to any entrepreneur looking to start
+          and grow their businesss.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to make business ownership more accessible. It also says
+      the company was co-founded on a belief that people are happier and more successful working for
+      themselves. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.zenbusiness.com/about/
+        title: About ZenBusiness
+        publisher: ZenBusiness
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make business ownership more accessible for anyone ready to build something
+          of their own.
+      - url: https://www.zenbusiness.com/about/
+        title: About ZenBusiness
+        publisher: ZenBusiness
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2015, Ross Buhrdorf and Shanaz Hemmati co-founded ZenBusiness on a belief that people are
+          happier, more fulfilled, and more successful when they work for themselves.

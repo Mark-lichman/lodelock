@@ -1,0 +1,42 @@
+id: itf-therapeutics
+name: ITF Therapeutics
+country: US
+website: https://itftherapeutics.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: division of Italfarmaco
+    tags:
+      - parent
+    status: verified
+    summary: The site says ITF Therapeutics is a division of Italfarmaco S.p.A. and that the parent is a
+      private company. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://itftherapeutics.com/
+        title: Home - ITF Therapeutics LLC, a division of Italfarmaco S.p.A.
+        publisher: ITF Therapeutics
+        accessed: 2027-01-01
+        kind: company
+        quote: ITF Therapeutics LLC, a division of Italfarmaco S.p.A.
+      - url: https://itftherapeutics.com/about-us/our-approach/
+        title: Our Approach - ITF Therapeutics LLC, a division of Italfarmaco S.p.A.
+        publisher: ITF Therapeutics
+        accessed: 2027-01-01
+        kind: company
+        quote: Our parent company is a private, global company with a long history of developing innovative
+          medicines used by patients around the world.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to deliver therapies for rare disease communities. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://itftherapeutics.com/working-with-us/culture-and-values/
+        title: Culture and Values - ITF Therapeutics LLC, a division of Italfarmaco S.p.A.
+        publisher: ITF Therapeutics
+        accessed: 2027-01-01
+        kind: company
+        quote: Join us on our mission to deliver innovative and life-changing therapies with urgency,
+          ambition, and compassion for each rare disease community we serve.

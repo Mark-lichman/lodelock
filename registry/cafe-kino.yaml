@@ -1,0 +1,87 @@
+id: cafe-kino
+name: Cafe Kino
+country: GB
+website: https://www.cafekino.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: worker-owned cooperative
+    tags:
+      - cooperative
+      - employees
+    status: verified
+    summary: The site says the cafe is a co-operative owned and run by its workers. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cafekino.coop/
+        title: Cafe Kino
+        publisher: Cafe Kino
+        accessed: 2026-12-31
+        kind: company
+        quote: A vegan co-operative cafe in Stokes Croft, Bristol owned and run by its workers .
+  market_pressure:
+    value: low, owned by workers
+    tags:
+      - low
+    status: verified
+    summary: The cafe is owned by its workers. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.cafekino.coop/
+        title: Cafe Kino
+        publisher: Cafe Kino
+        accessed: 2026-12-31
+        kind: company
+        quote: A vegan co-operative cafe in Stokes Croft, Bristol owned and run by its workers .
+  legal_purpose:
+    value: non-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The site says Kino is a non-profit organisation. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.cafekino.coop/about
+        title: About — Cafe Kino
+        publisher: Cafe Kino
+        accessed: 2026-12-31
+        kind: company
+        quote: Kino is also a non-profit organisation and accordingly our legal structure means that any
+          money made by the co-op goes back into improving the cafe for both customers and staff.
+  capital_allocation:
+    value: reinvests money made into the cafe
+    tags:
+      - reinvest
+    status: verified
+    summary: The site says money made by the co-op goes back into improving the cafe. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cafekino.coop/about
+        title: About — Cafe Kino
+        publisher: Cafe Kino
+        accessed: 2026-12-31
+        kind: company
+        quote: Kino is also a non-profit organisation and accordingly our legal structure means that any
+          money made by the co-op goes back into improving the cafe for both customers and staff.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The site states an aim to provide a community resource and that the co-op is working
+      towards paying a living wage. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cafekino.coop/about
+        title: About — Cafe Kino
+        publisher: Cafe Kino
+        accessed: 2026-12-31
+        kind: company
+        quote: We strive to provide a community resource.
+      - url: https://www.cafekino.coop/about
+        title: About — Cafe Kino
+        publisher: Cafe Kino
+        accessed: 2026-12-31
+        kind: company
+        quote: We are working towards paying ourselves a living wage, whilst keeping the menu affordable and
+          delicious.

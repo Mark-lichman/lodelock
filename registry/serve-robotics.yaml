@@ -1,0 +1,20 @@
+id: serve-robotics
+name: Serve Robotics
+country: US
+website: https://www.serverobotics.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: states a mission
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission of delivering a sustainable future centered on people and
+      communities. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.serverobotics.com/careers/index.html
+        title: Careers | Join Serve Robotics
+        publisher: Serve Robotics
+        accessed: 2026-12-31
+        kind: company
+        quote: Serve is delivering a sustainable future, designed to center people and our communities.

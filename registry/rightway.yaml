@@ -1,0 +1,35 @@
+id: rightway
+name: Rightway
+country: US
+website: https://rightwayhealthcare.com
+last_reviewed: 2026-12-31
+signals:
+  mission_drive:
+    value: revenue from a single transparent fee
+    tags:
+      - present
+    status: extracted
+    summary: The home page says revenue comes from a single transparent fee rather than rebates or
+      partnerships. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.rightwayhealthcare.com/
+        title: Rightway Healthcare | Clinical Care Navigation | Effective Transparent PBM
+        publisher: Rightway
+        accessed: 2026-12-31
+        kind: company
+        quote: Unlike other PBMs that profit from misaligned partnerships and misleading rebates, our
+          revenue comes from a single transparent fee.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The careers page says the company puts people first, both members and its teams. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rightwayhealthcare.com/careers
+        title: Help Shape the Future of Healthcare at Rightway
+        publisher: Rightway
+        accessed: 2026-12-31
+        kind: company
+        quote: We put people first, from the members we serve to the teams that power everything we do.

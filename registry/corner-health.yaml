@@ -1,0 +1,62 @@
+id: corner-health
+name: Corner Health
+country: XX
+website: https://www.cornerhealth.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+      - founder_values
+      - values_trace
+    status: verified
+    summary: On the about page a co-founder describes growing up in a parent's independent practice and
+      states the mission of helping clinicians own their practices. The home page ties this to how
+      the company works. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cornerhealth.com/about
+        title: Corner Health | Bringing Back Primary Care
+        publisher: Corner Health
+        speaker: Lava Sunder, Co-founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: That’s why we started Corner Health. Our mission is to build the future of independent
+          healthcare by helping clinicians own their practices and make healthcare feel personal
+          again.
+      - url: https://www.cornerhealth.com/about
+        title: Corner Health | Bringing Back Primary Care
+        publisher: Corner Health
+        speaker: Lava Sunder, Co-founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: "I learned what an independent practice is by watching hers: a provider who knows your name,
+          has the time to listen, and the freedom to actually treat you."
+      - url: https://www.cornerhealth.com/
+        title: Corner Health | Primary Care That Actually Listens
+        publisher: Corner Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We built Corner Health to bring the independent practice back, and put the local provider who
+          actually knows you at the center of your care.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The careers page says the company gives independent nurse practitioners AI-powered
+      workflows so they can focus on patient care instead of paperwork. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cornerhealth.com/careers
+        title: Careers at Corner Health | Help Rebuild Primary Care
+        publisher: Corner Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We give independent Nurse Practitioners everything they need to launch and run thriving
+          practices, from billing, insurance, and credentialing infrastructure to AI-powered
+          workflows that let them focus on patient care instead of paperwork.

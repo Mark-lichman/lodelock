@@ -1,0 +1,50 @@
+id: hyliion
+name: Hyliion
+country: US
+website: https://hyliion.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on NYSE
+    tags:
+      - public
+    status: extracted
+    summary: The company states that its shares are listed on the New York Stock Exchange. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.hyliion.com/about-us/
+        title: About Us | Engineering the Electrified Future | Hyliion
+        publisher: Hyliion
+        accessed: 2026-12-31
+        kind: company
+        quote: "Hyliion lists on NYSE: $HYLN"
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: extracted
+    summary: The company is listed on a New York stock exchange. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.hyliion.com/about-us/
+        title: About Us | Engineering the Electrified Future | Hyliion
+        publisher: Hyliion
+        accessed: 2026-12-31
+        kind: company
+        quote: "Hyliion lists on NYSE: $HYLN"
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company started in order to reduce greenhouse gases through new
+      technology. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hyliion.com/about-us/
+        title: About Us | Engineering the Electrified Future | Hyliion
+        publisher: Hyliion
+        accessed: 2026-12-31
+        kind: company
+        quote: We’ve evolved to focus on energy demand holistically but our roots remind us of why we
+          started in the first place, to reduce greenhouse gases by developing ground breaking
+          technology.

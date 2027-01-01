@@ -1,0 +1,22 @@
+id: free-range-studios
+name: Free Range Studios
+country: XX
+website: https://freerange.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company helps clients find their story and use it to drive action
+      that creates change. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://freerange.com/about
+        title: About
+        publisher: Free Range Studios
+        accessed: 2026-12-31
+        kind: company
+        quote: We help our clients discover the story at the heart of what they do, and use that story to
+          drive meaningful action that creates change.

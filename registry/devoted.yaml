@@ -1,0 +1,22 @@
+id: devoted
+name: Devoted
+country: US
+website: https://www.devoted.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company's mission as improving members' health and well-being by
+      caring for every person like family. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.devoted.com/about-us/
+        title: Redefining Healthcare | Devoted Health
+        publisher: Devoted
+        accessed: 2026-12-31
+        kind: company
+        quote: To dramatically improve the health and well-being of our members by caring for every person
+          like family.

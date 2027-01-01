@@ -1,0 +1,65 @@
+id: i4-product-design
+name: i4 Product Design
+country: GB
+website: https://www.i4pd.co.uk
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The about page says the consultancy is employee owned. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.i4pd.co.uk/about-i4pd
+        title: i4 Product Design | Employee-Owned Design & Engineering
+        publisher: i4 Product Design
+        accessed: 2026-12-31
+        kind: company
+        quote: i4PD is an employee owned product design and engineering consultancy.
+  market_pressure:
+    value: low, owned by employees
+    tags:
+      - low
+    status: verified
+    summary: The about page says the consultancy is employee owned. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.i4pd.co.uk/about-i4pd
+        title: i4 Product Design | Employee-Owned Design & Engineering
+        publisher: i4 Product Design
+        accessed: 2026-12-31
+        kind: company
+        quote: i4PD is an employee owned product design and engineering consultancy.
+  founder_control:
+    value: founders stepped back
+    tags:
+      - none
+    status: verified
+    summary: The company timeline says the three founders stepped back in 2018 and the company became
+      employee owned. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.i4pd.co.uk/about-i4pd
+        title: i4 Product Design | Employee-Owned Design & Engineering
+        publisher: i4 Product Design
+        accessed: 2026-12-31
+        kind: company
+        quote: The 3 founders step back and the company becomes employee owned.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The careers page says staff have a voice in how the company is run, board representation
+      and a share in success through an Employee Trust. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.i4pd.co.uk/careers
+        title: Product Design Careers in Edinburgh, Flexible Work | i4PD
+        publisher: i4 Product Design
+        accessed: 2026-12-31
+        kind: company
+        quote: Our people have a genuine voice in how i4PD is run, with transparent business updates,
+          employee representation at board level and the opportunity to share in our success through
+          the Employee Trust.

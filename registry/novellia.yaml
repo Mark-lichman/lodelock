@@ -1,0 +1,38 @@
+id: novellia
+name: Novellia
+country: US
+website: https://novellia.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page says the company grew from a co-founder's family experience with fragmented
+      medical records. The home and careers pages state a mission to help every person reclaim
+      ownership of their health and to advance patient equity. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://novellia.com/about-us
+        title: About Us - Novellia | Healthcare Innovation Team
+        publisher: Novellia
+        accessed: 2026-12-31
+        kind: company
+        quote: Novellia was born from lived experience. When co-founder Shashi Shankar's grandfather was
+          diagnosed with cancer, his family struggled with fragmented records and a race against
+          time.
+      - url: https://novellia.com/
+        title: Novellia - Take Back Control of Your Health | Personal Health Records Platform
+        publisher: Novellia
+        accessed: 2026-12-31
+        kind: company
+        quote: We're on a mission to help every person reclaim ownership of their health — one medical
+          record at a time.
+      - url: https://novellia.com/careers
+        title: Careers at Novellia | Join Our Healthcare Innovation Team
+        publisher: Novellia
+        accessed: 2026-12-31
+        kind: company
+        quote: "Since 2023, our mission has been clear: to be the north star of patient equity."

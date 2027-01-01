@@ -1,0 +1,22 @@
+id: chronograph
+name: Chronograph
+country: US
+website: https://chronograph.pe
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to expand access to the private equity asset class by
+      giving investors better private information. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.chronograph.pe/about/
+        title: About Chronograph | Portfolio Monitoring Solution for Private Equity
+        publisher: Chronograph
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to expand access to the private equity asset class by empowering investors
+          with superior private information.

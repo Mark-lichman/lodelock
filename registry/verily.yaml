@@ -1,0 +1,20 @@
+id: verily
+name: Verily
+country: US
+website: https://verily.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states that the company exists to bring precision health to everyone.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://verily.com/about-us
+        title: About us
+        publisher: Verily
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to bring the promise of precision health to everyone, every day.

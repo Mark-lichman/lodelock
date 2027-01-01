@@ -1,0 +1,30 @@
+id: medtronic
+name: Medtronic
+country: XX
+website: https://www.medtronic.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  layoffs:
+    status: claimed
+    summary: 1 WARN notice names Medtronic. Matched by the exact company name, so check that each notice
+      is this company.
+    events:
+      - date: 2017-07-12
+        count: 185
+        summary: WARN notice (closure) for Medtronic, 3901 Rock Creek Blvd. Joliet, IL 60431, IL, filed
+          2017-07-12.
+        status: claimed
+        sources:
+          - url: https://github.com/biglocalnews/warn-github-flow/blob/transformer/data/warn-transformer/processed/consolidated.csv
+            title: WARN notices from state records (IL)
+            publisher: Big Local News, Stanford University
+            accessed: 2026-12-31
+            kind: primary
+    searched:
+      - California EDD WARN report, July 2026 to date
+      - Texas Workforce Commission WARN listings, 2024 to 2026
+      - Big Local News WARN notices from about 40 other states and DC
+    open_questions:
+      - The company name is one word, so the notice is likely another company with that name. Check
+        the place and the date.

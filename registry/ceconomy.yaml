@@ -1,0 +1,55 @@
+id: ceconomy
+name: Ceconomy
+country: DE
+website: https://www.ceconomy-mms.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: taken over by JD.com
+    tags:
+      - parent
+    status: extracted
+    summary: The site says JD.com and CECONOMY completed a voluntary public takeover. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.ceconomy-mms.com/de/ceconomy
+        title: Ceconomy AG und MediaMarktSaturn Experience Electronic | ceconomy
+        publisher: Ceconomy
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          JD.com und CECONOMY schließen freiwillige öffentliche Übernahme ab
+          Alle Bedingungen für den Vollzug der Übernahme erfüllt
+  market_pressure:
+    value: listed on the Frankfurt Stock Exchange
+    tags:
+      - high
+    status: extracted
+    summary: The history page says CECONOMY AG was listed on its own on the Frankfurt exchange from
+      2017. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.ceconomy-mms.com/de/article/geschichte
+        title: Geschichte | ceconomy News
+        publisher: Ceconomy
+        accessed: 2026-12-31
+        kind: company
+        quote: Im Zuge der Aufteilung der Metro Group in zwei unabhängige Unternehmen notiert die künftige
+          CECONOMY AG erstmals eigenständig unter dem neuen Kürzel CEC im MDAX an der Frankfurter
+          Börse.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The sustainability page says the company invests in its employees' development, promotes
+      diversity and builds a work environment where they can use their strengths. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ceconomy-mms.com/de/nachhaltigkeit
+        title: Nachhaltigkeit Ceconomy und MediaMarktSaturn Verantwortung | ceconomy
+        publisher: Ceconomy
+        accessed: 2026-12-31
+        kind: company
+        quote: Deshalb investieren wir in ihre Entwicklung, fördern Vielfalt und schaffen ein Arbeitsumfeld,
+          in dem sie ihre Stärken einbringen können.

@@ -1,0 +1,62 @@
+id: allbirds
+name: Allbirds
+country: US
+website: https://www.allbirds.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: brand and website owned by AB Dnam, LLC
+    tags:
+      - parent
+    status: verified
+    summary: The site's privacy policy says the Allbirds brand and website are now owned and operated by
+      AB Dnam, LLC. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.allbirds.com/pages/our-story
+        title: Our Story | Sustainable Shoes & Apparel | Allbirds
+        publisher: Allbirds
+        accessed: 2026-12-31
+        kind: company
+        quote: The Allbirds brand and the allbirds.com website are now owned and operated by AB Dnam, LLC, a
+          Florida limited liability company with its principal place of business at 8484 Wilshire
+          Blvd., Beverly Hills, CA 90211.
+  b_corp:
+    value: says it is a certified B Corp
+    tags:
+      - certified
+    status: extracted
+    summary: The story page calls the company a certified B Corp. The same page's privacy text says the
+      brand is now owned and operated by AB Dnam, LLC, so the statement may predate that change.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.allbirds.com/pages/our-story
+        title: Our Story | Sustainable Shoes & Apparel | Allbirds
+        publisher: Allbirds
+        accessed: 2026-12-31
+        kind: company
+        quote: As a certified B Corp, we use a data-driven approach to invest in projects, systems, and
+          tools that maximize our opportunity for positive impact, prioritizing progress over
+          perfection.
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The story page states that the company was founded to help nature recover and aims to
+      preserve the planet for future generations. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.allbirds.com/pages/our-story
+        title: Our Story | Sustainable Shoes & Apparel | Allbirds
+        publisher: Allbirds
+        speaker: Tim Brown, Co-Founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: “Allbirds was founded to help nature make a comeback. It’s really that simple.”
+      - url: https://www.allbirds.com/pages/our-story
+        title: Our Story | Sustainable Shoes & Apparel | Allbirds
+        publisher: Allbirds
+        accessed: 2026-12-31
+        kind: company
+        quote: "We innovate with a greater goal in mind: preserving our planet for future generations."

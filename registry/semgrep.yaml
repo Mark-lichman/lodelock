@@ -1,0 +1,50 @@
+id: semgrep
+name: Semgrep
+country: US
+website: https://semgrep.dev
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says a Series D round was led by a venture firm. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://semgrep.dev/about/
+        title: About | Semgrep
+        publisher: Semgrep
+        accessed: 2026-12-31
+        kind: company
+        quote: Fueling our next chapter of growth, we raised $100M in Series D funding, led by Menlo
+          Ventures and backed by all our steadfast investors.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company names a venture firm as lead investor. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://semgrep.dev/about/
+        title: About | Semgrep
+        publisher: Semgrep
+        accessed: 2026-12-31
+        kind: company
+        quote: Fueling our next chapter of growth, we raised $100M in Series D funding, led by Menlo
+          Ventures and backed by all our steadfast investors.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make software expensive to exploit. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://semgrep.dev/about/
+        title: About | Semgrep
+        publisher: Semgrep
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make it expensive to exploit software.

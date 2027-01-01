@@ -1,0 +1,20 @@
+id: integrate
+name: Integrate
+country: US
+website: https://integrate.co
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a podcast episode that names the company's CEO as its founder. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://integrate.co/about
+        title: About Integrate | Defense Program Management Company
+        publisher: Integrate
+        accessed: 2026-12-31
+        kind: company
+        quote: Ep. 91 - Integrate CEO and Founder, John Conafay

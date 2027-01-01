@@ -1,0 +1,54 @@
+id: affinity-credit-union
+name: Affinity Credit Union
+country: CA
+website: https://www.affinitycu.ca
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The membership page describes Affinity as a co-operative owned, controlled and operated by
+      its members. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.affinitycu.ca/meet-affinity/who-we-are/our-purpose/membership-benefits
+        title: Membership Benefits | Our Purpose | Affinity Credit Union
+        publisher: Affinity Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Unlike large corporations that are expected to deliver returns back to a few shareholders, at
+          Affinity, shareholders pool their resources together to help Affinity provide services
+          that all members can use. This is the very definition of a co-operative - a business
+          that’s owned, controlled and operated by its members.
+  market_pressure:
+    value: "low: member-owned"
+    tags:
+      - low
+    status: verified
+    summary: The membership page says the co-operative is owned by its members. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.affinitycu.ca/meet-affinity/who-we-are/our-purpose/membership-benefits
+        title: Membership Benefits | Our Purpose | Affinity Credit Union
+        publisher: Affinity Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: This is the very definition of a co-operative - a business that’s owned, controlled and
+          operated by its members.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The purpose page states a purpose of connecting people and communities to financial
+      possibilities. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.affinitycu.ca/meet-affinity/who-we-are/our-purpose
+        title: Our Purpose | Who We Are | Affinity Credit Union
+        publisher: Affinity Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          Connecting people and communities to financial possibilities.
+          Our purpose is the reason we exist.

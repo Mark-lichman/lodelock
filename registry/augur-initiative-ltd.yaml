@@ -1,0 +1,22 @@
+id: augur-initiative-ltd
+name: Augur Initiative Ltd
+country: GB
+website: https://augur.ml
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The careers page says the company exists to create a world where public safety is seamless.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://augur.ml/careers/
+        title: Careers | Augur
+        publisher: Augur Initiative Ltd
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to create a world where public safety is seamless, where outdated surveillance
+          becomes life-saving infrastructure, and where intelligence serves liberty.

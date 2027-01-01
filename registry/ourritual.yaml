@@ -1,0 +1,70 @@
+id: ourritual
+name: Ourritual
+country: US
+website: https://www.ourritual.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page names a co-founder as the company's CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.ourritual.com/about
+        title: About OurRitual | Our Mission, Team, and Goals
+        publisher: Ourritual
+        accessed: 2026-12-31
+        kind: company
+        quote: David Pruwer , Co-founder & CEO at OurRitual
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+      - founder_values
+    status: verified
+    summary: The about page states the company exists to help the world connect, and the co-founder and
+      CEO states the belief the company was founded on. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.ourritual.com/about
+        title: About OurRitual | Our Mission, Team, and Goals
+        publisher: Ourritual
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re here to help the world connect, one relationship at a time
+      - url: https://www.ourritual.com/about
+        title: About OurRitual | Our Mission, Team, and Goals
+        publisher: Ourritual
+        speaker: David Pruwer, Co-founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: "We founded OurRitual on a simple belief: the most treasured part of our lives deserve the
+          same ongoing care and investment we give everything else that truly matters."
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The about page says AI extends human care with experts guiding the way, and the careers
+      page says its technology eases workloads in human care. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.ourritual.com/about
+        title: About OurRitual | Our Mission, Team, and Goals
+        publisher: Ourritual
+        accessed: 2026-12-31
+        kind: company
+        quote: AI extends human care into everyday life, with experts guiding the way
+      - url: https://www.ourritual.com/careers
+        title: Careers &amp; Open Roles | OurRitual
+        publisher: Ourritual
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re constantly looking to innovate in human care with the latest tech—expanding access,
+          easing workloads and deepening connection.

@@ -1,0 +1,35 @@
+id: munich-electrification
+name: Munich Electrification
+country: DE
+website: https://www.munichelectrification.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: investment firm Ardian acquiring a majority stake
+    tags:
+      - venture
+    status: extracted
+    summary: The home page announces that Ardian is acquiring a majority stake in the company from its
+      founders. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.munichelectrification.com/
+        title: Munich Electrification
+        publisher: Munich Electrification
+        accessed: 2026-12-31
+        kind: company
+        quote: ARDIAN IS ACQUIRING A MAJORITY STAKE IN MUNICH ELECTRIFICATION FROM THE COMPANY’S FOUNDERS
+  market_pressure:
+    value: investor majority owner
+    tags:
+      - medium
+    status: extracted
+    summary: The home page announces a majority stake for the investor Ardian. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.munichelectrification.com/
+        title: Munich Electrification
+        publisher: Munich Electrification
+        accessed: 2026-12-31
+        kind: company
+        quote: ARDIAN IS ACQUIRING A MAJORITY STAKE IN MUNICH ELECTRIFICATION FROM THE COMPANY’S FOUNDERS

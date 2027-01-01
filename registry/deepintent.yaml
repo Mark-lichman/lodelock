@@ -1,0 +1,22 @@
+id: deepintent
+name: DeepIntent
+country: US
+website: https://deepintent.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded on the belief that healthcare advertising
+      should drive better patient outcomes. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://deepintent.com/about
+        title: About
+        publisher: DeepIntent
+        accessed: 2026-12-31
+        kind: company
+        quote: "DeepIntent was founded on a simple but powerful belief: healthcare advertising can and
+          should drive better patient outcomes."

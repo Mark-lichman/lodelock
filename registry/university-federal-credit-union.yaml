@@ -1,0 +1,25 @@
+id: university-federal-credit-union
+name: University Federal Credit Union
+country: US
+website: https://www.ufcu.org
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The benefits page states that the company aims for happy, healthy and engaged employees and
+      adjusts compensation regularly. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://ufcu.org/about/careers/benefits
+        title: Benefits | UFCU
+        publisher: University Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: >-
+          We aim for happy, healthy, and engaged employees.
+
+          Our total compensation package is adjusted regularly to stay competitive and ensure that
+          you, your partner, and your family have what you need to be well.

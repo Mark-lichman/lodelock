@@ -1,0 +1,21 @@
+id: gocardless
+name: GoCardless
+country: GB
+website: https://gocardless.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by a parent company (Mollie)
+    tags:
+      - parent
+    status: verified
+    summary: The about page describes GoCardless as a Mollie company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://gocardless.com/about
+        title: About us | GoCardless
+        publisher: GoCardless
+        accessed: 2026-12-31
+        kind: company
+        quote: At GoCardless, a Mollie company, we believe bank payments are the best way to pay and get
+          paid .

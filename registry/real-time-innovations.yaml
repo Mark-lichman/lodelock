@@ -1,0 +1,21 @@
+id: real-time-innovations
+name: Real-Time Innovations
+country: US
+website: https://rti.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The about page says the company has a responsibility to further every employee's career and
+      quality of life. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rti.com/company/about-rti
+        title: About Real-Time Innovations | Real-Time Data Streaming | RTI
+        publisher: Real-Time Innovations
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe the company has a fundamental responsibility to further the career and quality of
+          life of every employee.

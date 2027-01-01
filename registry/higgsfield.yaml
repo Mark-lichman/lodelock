@@ -1,0 +1,50 @@
+id: higgsfield
+name: Higgsfield
+country: US
+website: https://higgsfield.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says named investors back the company. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://higgsfield.ai/about
+        title: About Higgsfield AI • Higgsfield
+        publisher: Higgsfield
+        accessed: 2026-12-31
+        kind: company
+        quote: Higgsfield is backed by TCV and NVIDIA, whose investment extends our Series B — a $400M round
+          led by DST Global in August 2026 at a $5.4 billion valuation.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it is backed by venture firms. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://higgsfield.ai/about
+        title: About Higgsfield AI • Higgsfield
+        publisher: Higgsfield
+        accessed: 2026-12-31
+        kind: company
+        quote: Headquartered in San Francisco, backed by leading venture firms.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to make professional video and image creation accessible to
+      anyone with an idea. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://higgsfield.ai/about
+        title: About Higgsfield AI • Higgsfield
+        publisher: Higgsfield
+        accessed: 2026-12-31
+        kind: company
+        quote: Launched in 2025, Higgsfield is on a mission to make professional video and image creation
+          accessible to anyone with an idea.

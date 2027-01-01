@@ -1,0 +1,51 @@
+id: agfirst
+name: AgFirst
+country: US
+website: https://www.agfirst.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says AgFirst is a cooperative owned by its Association partners and their
+      customers. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.agfirst.com/about
+        title: About | AgFirst Farm Credit Bank
+        publisher: AgFirst
+        accessed: 2026-12-31
+        kind: company
+        quote: As a cooperative, our Association partners and their customers – the farmers and homeowners
+          of rural America – own AgFirst and share in its profits .
+  market_pressure:
+    value: low, owned by its members and customers
+    tags:
+      - low
+    status: verified
+    summary: The about page says the bank is owned by its Association partners and their customers.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.agfirst.com/about
+        title: About | AgFirst Farm Credit Bank
+        publisher: AgFirst
+        accessed: 2026-12-31
+        kind: company
+        quote: As a cooperative, our Association partners and their customers – the farmers and homeowners
+          of rural America – own AgFirst and share in its profits .
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of supporting rural communities and American agriculture.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.agfirst.com/about/farm-credit-system
+        title: The Farm Credit System | AgFirst Farm Credit Bank
+        publisher: AgFirst
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to deliver highly competitive services, funding and relationships that empower
+          our partners to support rural communities and American agriculture.

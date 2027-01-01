@@ -1,0 +1,22 @@
+id: iex-group
+name: IEX Group
+country: US
+website: https://iex.io
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its co-founders shared a vision for a more transparent system that better
+      protected investors. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.iex.io/about
+        title: About Us | IEX Group, Inc.
+        publisher: IEX Group
+        accessed: 2027-01-01
+        kind: company
+        quote: IEX’s co-founders Brad Katsuyama, Ronan Ryan, Rob Park and John Schwall meet at Royal Bank of
+          Canada (RBC), where they shared a vision for a more transparent system that better
+          protected investors.

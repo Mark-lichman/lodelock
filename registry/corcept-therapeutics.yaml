@@ -1,0 +1,22 @@
+id: corcept-therapeutics
+name: Corcept Therapeutics
+country: US
+website: https://corcept.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: a co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The team page says a co-founder has been Chief Executive Officer since the company's
+      inception. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://corcept.com/about/teams/
+        title: Corcept Leadership & Board of Directors
+        publisher: Corcept Therapeutics
+        accessed: 2027-01-01
+        kind: company
+        quote: Joseph K. Belanoff, M.D. is a co-founder of our company and has served as a member of our
+          Board and our Chief Executive Officer since Corcept’s inception in 1999, and as our
+          President since 2014.

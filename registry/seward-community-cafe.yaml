@@ -1,0 +1,35 @@
+id: seward-community-cafe
+name: Seward Community Cafe
+country: XX
+website: https://www.sewardcafe.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: worker-run cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The home page says the cafe is worker run and cooperatively owned. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.sewardcafe.com/
+        title: • Seward Café • &#8211; Collectively Run Since 1974
+        publisher: Seward Community Cafe
+        accessed: 2026-12-31
+        kind: company
+        quote: Worker Run, Cooperatively Owned, and Collectively Operated Since 1974
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The home page says the cafe is cooperatively owned, with no outside owners named. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.sewardcafe.com/
+        title: • Seward Café • &#8211; Collectively Run Since 1974
+        publisher: Seward Community Cafe
+        accessed: 2026-12-31
+        kind: company
+        quote: Worker Run, Cooperatively Owned, and Collectively Operated Since 1974

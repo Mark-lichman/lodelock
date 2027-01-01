@@ -1,0 +1,36 @@
+id: reonic
+name: Reonic
+country: DE
+website: https://reonic.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company raised funding from venture capital funds including
+      Northzone and Point Nine. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://reonic.com/en-gb/about/us/
+        title: Reonic · About us
+        publisher: Reonic
+        accessed: 2026-12-31
+        kind: company
+        quote: In early 2024, we raised another funding round of $12.5m from venture capital funds
+          Northzone, Point Nine and Puzzle Ventures.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states venture capital funds invested in it. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://reonic.com/en-gb/about/us/
+        title: Reonic · About us
+        publisher: Reonic
+        accessed: 2026-12-31
+        kind: company
+        quote: In early 2024, we raised another funding round of $12.5m from venture capital funds
+          Northzone, Point Nine and Puzzle Ventures.

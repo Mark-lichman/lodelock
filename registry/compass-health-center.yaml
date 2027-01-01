@@ -1,0 +1,39 @@
+id: compass-health-center
+name: Compass Health Center
+country: US
+website: https://compasshealthcenter.net
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the CEO and that the center is led by its founders.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://compasshealthcenter.net/about-us/
+        title: About Compass Health Center | PHP & IOP Programs
+        publisher: Compass Health Center
+        accessed: 2027-01-01
+        kind: company
+        quote: As the CEO and co-founder of Compass Health Center and Compass Virtual, he has expanded the
+          organization to become the largest provider of intensive non-hospital-based psychiatric
+          care in Illinois, with locations in Chicago, Northbrook, and Oak Brook.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to create safe environments that improve access to
+      treatment and achieve better outcomes. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://compasshealthcenter.net/about-us/
+        title: About Compass Health Center | PHP & IOP Programs
+        publisher: Compass Health Center
+        accessed: 2027-01-01
+        kind: company
+        quote: CHC’s mission is to create safe and caring environments that improve access to treatment,
+          keep people at home and out of higher level of care (e.g., emergency department and
+          inpatient or residential facilities), and attain better outcomes.

@@ -1,0 +1,21 @@
+id: ians
+name: IANS
+country: US
+website: https://www.ians.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the company's founder is its CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.ians.com/about
+        title: About IANS — who we are and what we believe | IANS
+        publisher: IANS
+        accessed: 2026-12-31
+        kind: company
+        quote: "As a US Navy strike fighter pilot, our founder and CEO, Phil Gardner, established the
+          principles that IANS is based on:"

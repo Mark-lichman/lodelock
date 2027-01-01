@@ -1,0 +1,50 @@
+id: radstock-co-operative-society
+name: Radstock Co-operative Society
+country: GB
+website: https://www.radstock.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned consumer co-operative
+    tags:
+      - cooperative
+    status: verified
+    summary: The home page says the business is owned by its members. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://radstock.coop/
+        title: Homepage - Radstock Coop
+        publisher: Radstock Co-operative Society
+        accessed: 2026-12-31
+        kind: company
+        quote: We are an independent co-operative business owned by our members, running community stores
+          and a dairy farm in the West of England.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The society is owned by its members. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://radstock.coop/
+        title: Homepage - Radstock Coop
+        publisher: Radstock Co-operative Society
+        accessed: 2026-12-31
+        kind: company
+        quote: We are an independent co-operative business owned by our members, running community stores
+          and a dairy farm in the West of England.
+  capital_allocation:
+    value: dividend to members
+    tags:
+      - returns
+    status: verified
+    summary: Members share in profits through a dividend scheme. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://radstock.coop/membership/
+        title: Membership - Radstock Coop
+        publisher: Radstock Co-operative Society
+        accessed: 2026-12-31
+        kind: company
+        quote: Members benefit from shared profits through a ‘Dividend’ scheme.

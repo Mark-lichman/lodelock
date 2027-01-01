@@ -1,0 +1,64 @@
+id: humaans
+name: Humaans
+country: GB
+website: https://humaans.io
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company lists its investors, including venture firms. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://humaans.io/about
+        title: About Us | Humaans
+        publisher: Humaans
+        accessed: 2026-12-31
+        kind: company
+        quote: Y Combinator Investor in Stripe, Coinbase, Airbnb Moonfire Investor in Faculty, Homerun,
+          Pento Frontline Ventures Investor in Lattice, Greenhouse
+      - url: https://humaans.io/careers
+        title: Careers | Humaans
+        publisher: Humaans
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by the Founders of Slack, Shopify, Figma, Notion, YC and more
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company lists venture firms among its investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://humaans.io/about
+        title: About Us | Humaans
+        publisher: Humaans
+        accessed: 2026-12-31
+        kind: company
+        quote: Y Combinator Investor in Stripe, Coinbase, Airbnb Moonfire Investor in Faculty, Homerun,
+          Pento Frontline Ventures Investor in Lattice, Greenhouse
+  automation_stance:
+    product:
+      tags:
+        - replaces_roles
+      replaces:
+        - other
+    status: verified
+    summary: The company says it is replacing the HR back office with autonomous agents that do work HR
+      teams do manually. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://humaans.io/careers
+        title: Careers | Humaans
+        publisher: Humaans
+        accessed: 2026-12-31
+        kind: company
+        quote: Humaans is replacing the HR back-office with autonomous agents.
+      - url: https://humaans.io/careers
+        title: Careers | Humaans
+        publisher: Humaans
+        accessed: 2026-12-31
+        kind: company
+        quote: We're building AI agents that do the work HR teams do manually today.

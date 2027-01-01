@@ -1,0 +1,47 @@
+id: tebra
+name: Tebra
+country: US
+website: https://www.tebra.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its name reflects its mission to be the backbone of healthcare success.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tebra.com/theintake/healthcare-reports/ambient-ai-report
+        title: "The Ambient AI Report: How Providers Really Feel About AI in the Exam Room | Tebra"
+        publisher: Tebra
+        accessed: 2026-12-31
+        kind: company
+        quote: Inspired by "vertebrae," our name embodies our mission to be the backbone of healthcare
+          success.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - clinical_documentation
+        - other
+    status: verified
+    summary: The company says its AI drafts clinical notes and takes repetitive billing work off staff
+      so they can focus on other work. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.tebra.com/
+        title: Tebra - EHR and practice management software built for private practices
+        publisher: Tebra
+        accessed: 2026-12-31
+        kind: company
+        quote: With AI Note Assist, your notes practically write themselves, freeing you up to focus on
+          patient care.
+      - url: https://www.tebra.com/billing-payments/for-billing-companies
+        title: Medical Billing Software for Billing Companies | Tebra
+        publisher: Tebra
+        accessed: 2026-12-31
+        kind: company
+        quote: Use AI and automation to take repetitive work off your team’s plate, so your staff can spend
+          more time on the work that requires their expertise.

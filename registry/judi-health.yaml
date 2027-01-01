@@ -1,0 +1,53 @@
+id: judi-health
+name: Judi Health
+country: US
+website: https://www.judi.health
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: investor-funded ($400M round)
+    tags:
+      - venture
+    status: extracted
+    summary: The homepage links an announcement of a $400M funding round under the company's former
+      name, Capital Rx. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.judi.health/
+        title: Unified Pharmacy &amp; Medical Benefit Management | Judi Health
+        publisher: Judi Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Capital Rx Announces Funding Round of $400M to Accelerate AI-Powered Health Benefits
+          Platform; Rebrands as “Judi Health” to Reflect Expansion Beyond Pharmacy
+  market_pressure:
+    value: investor-funded
+    tags:
+      - medium
+    status: extracted
+    summary: The company raised a $400M funding round from outside investors. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.judi.health/
+        title: Unified Pharmacy &amp; Medical Benefit Management | Judi Health
+        publisher: Judi Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Capital Rx Announces Funding Round of $400M to Accelerate AI-Powered Health Benefits
+          Platform; Rebrands as “Judi Health” to Reflect Expansion Beyond Pharmacy
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The homepage states the mission of giving the country the infrastructure needed for better
+      healthcare. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.judi.health/
+        title: Unified Pharmacy &amp; Medical Benefit Management | Judi Health
+        publisher: Judi Health
+        accessed: 2026-12-31
+        kind: company
+        quote: "What started as an ambitious goal to reduce drug prices and improve patient care has evolved
+          into a greater mission: to give our country the infrastructure we need for the healthcare
+          we deserve."

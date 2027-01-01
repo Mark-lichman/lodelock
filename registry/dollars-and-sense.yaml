@@ -1,0 +1,22 @@
+id: dollars-and-sense
+name: Dollars & Sense
+country: US
+website: https://www.dollarsandsense.org
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: non-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The about page calls the organization a non-profit, collectively-run publisher. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dollarsandsense.org/about/
+        title: About - Dollars &amp; Sense | Dollars &amp; SenseAbout4 - Dollars &amp; Sense
+        publisher: Dollars & Sense
+        accessed: 2026-12-31
+        kind: company
+        quote: Dollars & Sense is a non-profit, non-hierarchical, collectively-run organization that
+          publishes economic news and analysis, with the mission of explaining essential economic
+          concepts by placing them in their real-world context.

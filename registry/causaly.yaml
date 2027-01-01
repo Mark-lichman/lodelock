@@ -1,0 +1,65 @@
+id: causaly
+name: Causaly
+country: GB
+website: https://www.causaly.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company raised funding from venture and strategic investors. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.causaly.com/about
+        title: About Causaly | AI for Life Sciences R&D
+        publisher: Causaly
+        accessed: 2026-12-31
+        kind: company
+        quote: $93M Raised from leading venture and strategic investors
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company says venture and strategic investors funded it. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.causaly.com/about
+        title: About Causaly | AI for Life Sciences R&D
+        publisher: Causaly
+        accessed: 2026-12-31
+        kind: company
+        quote: $93M Raised from leading venture and strategic investors
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The company says it gives people a new way to interpret biomedical knowledge and automate
+      research workflows. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.causaly.com/about
+        title: About Causaly | AI for Life Sciences R&D
+        publisher: Causaly
+        accessed: 2026-12-31
+        kind: company
+        quote: We give humans a powerful new way to find, visualize and interpret biomedical knowledge and
+          automate critical research workflows, accelerating solutions for some of the greatest
+          health challenges we face.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to accelerate discovery in life sciences. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.causaly.com/about
+        title: About Causaly | AI for Life Sciences R&D
+        publisher: Causaly
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to accelerate discovery in life sciences through transformative AI
+          technologies

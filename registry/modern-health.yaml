@@ -1,0 +1,40 @@
+id: modern-health
+name: Modern Health
+country: US
+website: https://www.modernhealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The company states its mission and a vision of a world where mental health is a priority,
+      and describes a benefits package meant to protect employee health. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.modernhealth.com/about-us
+        title: "About Modern Health: Destigmatizing Mental Health Care at Work"
+        publisher: Modern Health
+        accessed: 2026-12-31
+        kind: company
+        quote: At Modern Health, we envision a world where mental health becomes a priority and strength for
+          all.
+      - url: https://www.modernhealth.com/about-us
+        title: "About Modern Health: Destigmatizing Mental Health Care at Work"
+        publisher: Modern Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to improve the lives of people and their communities by offering an inclusive
+          mental health solution that drives the best outcomes, is the most cost-effective, and is
+          the most engaging.
+      - url: https://www.modernhealth.com/careers
+        title: Careers with Modern Health
+        publisher: Modern Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Our incredible benefits package for full-time employees protects the mental and physical
+          health of our employees and their families, helps you save for now and later, and
+          encourages you to rest and recharge.

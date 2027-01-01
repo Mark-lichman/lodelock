@@ -1,0 +1,45 @@
+id: raylu-ai
+name: Raylu AI
+country: US
+website: https://raylu.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The home page says the product extends an investment team's reach while its investors still
+      make the decisions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://raylu.ai/
+        title: "Raylu: The AI origination engine for private markets"
+        publisher: Raylu AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Your investors still make the call.
+      - url: https://raylu.ai/
+        title: "Raylu: The AI origination engine for private markets"
+        publisher: Raylu AI
+        accessed: 2026-12-31
+        kind: company
+        quote: We don't think AI is smarter than the investor. But we know it gives your team reach no
+          number of hours could match.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to automate the hardest work in investing, starting with
+      private markets. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://raylu.ai/company/about
+        title: About - Raylu
+        publisher: Raylu AI
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission is to automate the hardest work in investing, beginning with the most demanding
+          frontier: private markets."

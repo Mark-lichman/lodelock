@@ -1,0 +1,21 @@
+id: gls-bank
+name: GLS Bank
+country: DE
+website: https://www.gls.de
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: states its purpose
+    tags:
+      - states_purpose
+    status: verified
+    summary: The bank says it directs money to where it is needed to build a future worth living in.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gls.de/
+        title: "Nachhaltige GLS Bank: Bank der Zukunft seit 1974 – Startseite - GLS Bank"
+        publisher: GLS Bank
+        accessed: 2026-12-31
+        kind: company
+        quote: Um eine positive Wirkung für alle zu erzielen, bringen wir Geld dahin, wo es heute gebraucht
+          wird, um eine lebenswerte Zukunft aufzubauen.

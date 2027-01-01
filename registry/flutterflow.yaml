@@ -1,0 +1,21 @@
+id: flutterflow
+name: FlutterFlow
+country: US
+website: https://flutterflow.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded to make it easier to build mobile apps. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://flutterflow.io/about-us
+        title: About Us
+        publisher: FlutterFlow
+        accessed: 2026-12-31
+        kind: company
+        quote: FlutterFlow was founded by two former Google engineers who wanted to make it easier for
+          designers, developers, and entrepreneurs to build mobile apps.

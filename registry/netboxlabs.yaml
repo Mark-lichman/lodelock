@@ -1,0 +1,61 @@
+id: netboxlabs
+name: Netboxlabs
+country: XX
+website: https://netboxlabs.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed (Series C)
+    tags:
+      - venture
+    status: extracted
+    summary: The blog announces an $85M Series C round. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://netboxlabs.com/blog/
+        title: NetBox Labs | Blog – Insights on Network Automation &amp; Infrastructure
+        publisher: Netboxlabs
+        accessed: 2026-12-31
+        kind: company
+        quote: Announcing our $85M Series C to reimagine modern network and infrastructure management, as
+          the world wakes up to technology infrastructure criticality and complexity
+  market_pressure:
+    value: venture-backed (Series C)
+    tags:
+      - medium
+    status: extracted
+    summary: The blog announces an $85M Series C round. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://netboxlabs.com/blog/
+        title: NetBox Labs | Blog – Insights on Network Automation &amp; Infrastructure
+        publisher: Netboxlabs
+        accessed: 2026-12-31
+        kind: company
+        quote: Announcing our $85M Series C to reimagine modern network and infrastructure management, as
+          the world wakes up to technology infrastructure criticality and complexity
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The about page says the company is making networks easier to operate, observe, automate and
+      secure, and the careers page says every employee shares in its success with equity. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://netboxlabs.com/about/
+        title: NetBox Labs | About Us – Building the Future of Network Management
+        publisher: Netboxlabs
+        accessed: 2026-12-31
+        kind: company
+        quote: As network infrastructures grow more complex — and spreadsheets remain a subpar stopgap —
+          NetBox Labs is making networks easier than ever to operate, observe, automate, and secure.
+      - url: https://netboxlabs.com/careers/
+        title: NetBox Labs | Careers – Join Us in Building the Future of Networks
+        publisher: Netboxlabs
+        accessed: 2026-12-31
+        kind: company
+        quote: Every employee helps build our equity value, so every employee shares in our success with
+          meaningful equity.

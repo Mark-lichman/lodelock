@@ -1,0 +1,24 @@
+id: proxima-fusion
+name: Proxima Fusion
+country: XX
+website: https://www.proximafusion.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - bold_goal
+    status: extracted
+    summary: A careers page states the company is developing what is needed to deliver the first
+      commercial stellarator fusion power plant. Found by Claude on the company's own pages. Not yet
+      read by a maintainer.
+    sources:
+      - url: https://www.proximafusion.com/careers/open-positions
+        title: Proxima Fusion | Open Positions
+        publisher: Proxima Fusion
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by over €650M and powered by a growing team across Munich, Zurich, and Oxford, we are
+          developing the hardware and infrastructure needed to deliver the world’s first commercial
+          stellarator fusion power plant.

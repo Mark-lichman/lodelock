@@ -1,0 +1,59 @@
+id: ninjatech-ai
+name: NinjaTech AI
+country: US
+website: https://ninjatech.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company facts page names the investors that back the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ninjatech.ai/company-facts
+        title: "NinjaTech AI Company Facts: Legal Name, HQ, Founders | Ninja AI"
+        publisher: NinjaTech AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 2023 and headquartered in Los Altos, California, NinjaTech AI is backed by SRI
+          International, DCVC, Candou Ventures and the Infosys Innovation Fund.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says leading venture firms support it. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.ninjatech.ai/about
+        title: About Ninja AI | Expanding Humanity's Productivity
+        publisher: NinjaTech AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Supported by leading venture firms and operators who believe in our mission.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - long_term_intent
+    status: verified
+    summary: The company states a shared aim of making people more productive with AI agents and says it
+      makes decisions that compound over decades. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.ninjatech.ai/about
+        title: About Ninja AI | Expanding Humanity's Productivity
+        publisher: NinjaTech AI
+        accessed: 2026-12-31
+        kind: company
+        quote: "We are a team of dreamers and builders who came together with a shared obsession: making
+          every person on earth more productive with AI agents."
+      - url: https://www.ninjatech.ai/about
+        title: About Ninja AI | Expanding Humanity's Productivity
+        publisher: NinjaTech AI
+        accessed: 2026-12-31
+        kind: company
+        quote: We make decisions that compound over decades, from our architecture choices to how we treat
+          our team.

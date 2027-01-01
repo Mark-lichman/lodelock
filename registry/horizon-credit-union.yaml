@@ -1,0 +1,70 @@
+id: horizon-credit-union
+name: Horizon Credit Union
+country: US
+website: https://www.yourhcu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The FAQ says a credit union is member-owned and that each user of its services is an owner.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.yourhcu.com/about/faq/
+        title: "FAQ :: Horizon Credit Union"
+        publisher: Horizon Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: It is member-owned and controlled through a board of directors elected by the membership.
+      - url: https://www.yourhcu.com/
+        title: Horizon Credit Union
+        publisher: Horizon Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: By becoming a member, you are more than that&#8230;you are an owner.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: extracted
+    summary: The FAQ says the credit union is member-owned rather than owned by stockholders. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.yourhcu.com/about/faq/
+        title: "FAQ :: Horizon Credit Union"
+        publisher: Horizon Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: It is member-owned and controlled through a board of directors elected by the membership.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: extracted
+    summary: The FAQ describes a credit union as a cooperative, not-for-profit financial institution.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.yourhcu.com/about/faq/
+        title: "FAQ :: Horizon Credit Union"
+        publisher: Horizon Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: A credit union is a cooperative, not-for-profit financial institution organized to promote
+          thrift and provide credit to members.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The credit union says its goal is to help enhance members' lives. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.yourhcu.com/
+        title: Horizon Credit Union
+        publisher: Horizon Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: At Horizon Credit Union, our goal is to help enhance your life. We strive to be a financial
+          partner rather than just a place to manage your money.

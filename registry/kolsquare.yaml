@@ -1,0 +1,64 @@
+id: kolsquare
+name: Kolsquare
+country: FR
+website: https://www.kolsquare.com
+last_reviewed: 2026-12-31
+signals:
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The site says the platform is B Corp certified. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.kolsquare.com/fr
+        title: "Kolsquare : révolutionnez votre marketing d'influence"
+        publisher: Kolsquare
+        accessed: 2026-12-31
+        kind: company
+        quote: Notre engagement pour une influence responsable, en tant que plateforme certifiée B Corp™.
+  legal_purpose:
+    value: mission-driven company (entreprise à mission), described as a Benefit Corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The site says the company became a Benefit Corporation and an entreprise à mission in 2020.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kolsquare.com/fr/a-propos
+        title: A propos de Kolsquare
+        publisher: Kolsquare
+        accessed: 2026-12-31
+        kind: company
+        quote: Et c’est par conviction que nous sommes devenus Benefit Corporation en 2020.
+      - url: https://www.kolsquare.com/fr/influence-responsable/entreprise-responsable
+        title: "Kolsquare : votre partenaire pour une entreprise responsable"
+        publisher: Kolsquare
+        accessed: 2026-12-31
+        kind: company
+        quote: En 2020, nous sommes devenus, officiellement, une entreprise à mission certifiée en déclarant
+          notre « raison d’être » à travers plusieurs objectifs sociaux et environnementaux.
+  founder_mission:
+    value: states its mission
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company's mission of giving brands and agencies the means to turn
+      their influence into measurable results. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.kolsquare.com/fr/a-propos
+        title: A propos de Kolsquare
+        publisher: Kolsquare
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          Chez Kolsquare, notre mission est simple : donner aux marques et agences
+          les moyens de transformer leur influence en résultats mesurables.
+      - url: https://www.kolsquare.com/fr/a-propos
+        title: A propos de Kolsquare
+        publisher: Kolsquare
+        accessed: 2026-12-31
+        kind: company
+        quote: Nous avons la modeste intention de changer le monde à notre échelle.

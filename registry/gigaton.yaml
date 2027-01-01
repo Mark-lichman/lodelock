@@ -1,0 +1,21 @@
+id: gigaton
+name: Gigaton
+country: GB
+website: https://gigaton.co
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a vision of building control systems for autonomous plants and
+      industrial decarbonisation. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://gigaton.co/about
+        title: About - Gigaton
+        publisher: Gigaton
+        accessed: 2026-12-31
+        kind: company
+        quote: To build the Self Learning Control system for autonomous plants and industrial
+          decarbonisation.

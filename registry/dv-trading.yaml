@@ -1,0 +1,22 @@
+id: dv-trading
+name: DV Trading
+country: US
+website: https://dvtrading.co
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founders lead the firm
+    tags:
+      - leads
+    status: verified
+    summary: The company page says its co-founders have overseen the operations and expansion of the
+      firm since it was founded. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://dvtrading.co/who-we-are/
+        title: Who We Are - DV Trading
+        publisher: DV Trading
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2006, Dino Verbrugge co-founded DV Trading as a proprietary trading division of a US based
+          futures commission merchant. Together with co-founder Jared Vegosen, he has since overseen
+          the operations and expansion of the firm and its affiliates.

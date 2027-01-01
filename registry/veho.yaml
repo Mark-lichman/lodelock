@@ -1,0 +1,21 @@
+id: veho
+name: Veho
+country: US
+website: https://www.shipveho.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to make shopping and shipping work seamlessly for
+      everybody. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.shipveho.com/about-us
+        title: About Us | Veho
+        publisher: Veho
+        accessed: 2026-12-31
+        kind: company
+        quote: Veho’s mission is to power the future of commerce by making shopping and shipping work
+          seamlessly for everybody.

@@ -1,0 +1,23 @@
+id: canopy
+name: Canopy
+country: US
+website: https://getcanopy.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - bookkeeping
+    status: verified
+    summary: The company says its AI takes on busywork for accounting firms and is not about replacing
+      their teams. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.getcanopy.com/
+        title: "Canopy | #1 Practice Management Software for Accounting & Tax Firms"
+        publisher: Canopy
+        accessed: 2026-12-31
+        kind: company
+        quote: And it isn’t about replacing your team; it’s about giving them back the time and headspace to
+          do the work that actually grows your business.

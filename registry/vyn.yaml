@@ -1,0 +1,21 @@
+id: vyn
+name: Vyn
+country: GB
+website: https://vyntelligence.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the business was started to solve problems its starters had faced and
+      to make working lives better. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://vyntelligence.com/about
+        title: About - Vyntelligence
+        publisher: Vyn
+        accessed: 2026-12-31
+        kind: company
+        quote: We started this business to solve problems we ourselves had faced in business life; to make
+          our own and others’ working lives better.

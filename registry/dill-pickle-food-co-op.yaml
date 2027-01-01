@@ -1,0 +1,55 @@
+id: dill-pickle-food-co-op
+name: Dill Pickle Food Co-op
+country: US
+website: https://dillpickle.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: community-owned food cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The ownership page says the grocery store is owned by over 4,000 friends and neighbors and
+      governed democratically. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://dillpickle.coop/ownership
+        title: Ownership — The Dill Pickle Food Co-op
+        publisher: Dill Pickle Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: The Dill Pickle Food Co-op is a democratically governed grocery store owned by over 4,000
+          friends and neighbors who are passionate about working together to build a vibrant,
+          thriving, and local food economy that supports our community.
+  market_pressure:
+    value: low (owned by its member-owners)
+    tags:
+      - low
+    status: verified
+    summary: The co-op says it is owned by over 4,000 friends and neighbors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://dillpickle.coop/ownership
+        title: Ownership — The Dill Pickle Food Co-op
+        publisher: Dill Pickle Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: The Dill Pickle Food Co-op is a democratically governed grocery store owned by over 4,000
+          friends and neighbors who are passionate about working together to build a vibrant,
+          thriving, and local food economy that supports our community.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: verified
+    summary: The ownership page describes the co-op as part of a movement for a more sustainable food
+      system that puts people and the planet over profit. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://dillpickle.coop/ownership
+        title: Ownership — The Dill Pickle Food Co-op
+        publisher: Dill Pickle Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: Joining our co-op means joining a movement dedicated to cultivating a more sustainable food
+          system that prioritizes people and our planet over profit, creating a brighter and
+          healthier future for all.

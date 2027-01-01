@@ -1,0 +1,39 @@
+id: brellium
+name: Brellium
+country: US
+website: https://brellium.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The company says its AI automates chart review so teams can focus on the charts that need
+      attention. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.brellium.com/
+        title: AI Chart Review for Providers & Health Plans | Brellium
+        publisher: Brellium
+        accessed: 2026-12-31
+        kind: company
+        quote: Brellium’s clinical AI automates chart review against the standards you set — documentation
+          requirements, coding guidelines, payor policies, and medical necessity criteria — so your
+          team can focus on the charts that need attention.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to improve the standard of care in the US healthcare system.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.brellium.com/careers
+        title: Careers at Brellium — Build What Matters — Brellium
+        publisher: Brellium
+        accessed: 2026-12-31
+        kind: company
+        quote: "We’re on a mission to improve the standard of care in the US healthcare system. That mission
+          shapes everything: who we hire, how we work, and what we build."

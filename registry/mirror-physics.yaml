@@ -1,0 +1,25 @@
+id: mirror-physics
+name: Mirror Physics
+country: US
+website: https://www.mirrorphysics.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The site says its product does not replace a scientific team and keeps domain experts in
+      control of decisions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mirrorphysics.com/
+        title: Mirror Physics — Accelerate Drug Discovery with Axon
+        publisher: Mirror Physics
+        accessed: 2026-12-31
+        kind: company
+        quote: No. Axon is a force multiplier for scientific judgment. It helps scientists move faster
+          through setup, execution, analysis, and reporting, while keeping domain experts in control
+          of decisions.

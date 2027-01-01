@@ -1,0 +1,36 @@
+id: absci
+name: Absci
+country: US
+website: https://www.absci.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company's story page attributes a statement to its founder and CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.absci.com/about/our-story/
+        title: Our Story | Absci
+        publisher: Absci
+        speaker: Sean McClain, Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: “Our bodies already know how to repair and renew themselves. Our work is to design medicines
+          that help them do it.” Sean McClain, Founder & CEO
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help people live fuller lives through regenerative health.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.absci.com/about/
+        title: About | Absci
+        publisher: Absci
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help people live fuller lives through the power of regenerative health.

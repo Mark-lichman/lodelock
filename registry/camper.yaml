@@ -1,0 +1,44 @@
+id: camper
+name: Camper
+country: XX
+website: https://www.camper.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  b_corp:
+    value: Certified B Corp
+    tags:
+      - certified
+    status: verified
+    summary: The sustainability page says the company has been part of the B Corp community since 2022
+      and recertified in 2025. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.camper.com/en_ES/content/sustainability
+        title: A Little Better, Never Perfect - Camper Spain
+        publisher: Camper
+        accessed: 2026-12-31
+        kind: company
+        quote: Since 2022, we’ve been part of the B Corp community, committed to high social, environmental,
+          and governance standards.
+      - url: https://www.camper.com/en_ES/content/sustainability
+        title: A Little Better, Never Perfect - Camper Spain
+        publisher: Camper
+        accessed: 2026-12-31
+        kind: company
+        quote: We recertify as a B Corp, with a significant improvement in our score.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The sustainability page states a mission of inspiring people with a playful, sustainable
+      and responsible walking experience. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.camper.com/en_ES/content/sustainability
+        title: A Little Better, Never Perfect - Camper Spain
+        publisher: Camper
+        accessed: 2026-12-31
+        kind: company
+        quote: We walk with purpose, inspiring people with a playful, sustainable, and responsible walking
+          experience.

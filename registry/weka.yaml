@@ -1,0 +1,36 @@
+id: weka
+name: WEKA
+country: US
+website: https://weka.io
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it is backed by investors including several investment firms and NVIDIA.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.weka.io/company/our-story
+        title: About WEKA | Data Infrastructure for the Age of Reasoning
+        publisher: WEKA
+        accessed: 2027-01-01
+        kind: company
+        quote: We’re backed by world-class investors, including Valor Equity Partners, Generation Investment
+          Management, Atreides Management, Norwest Venture Partners, and NVIDIA.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture and private investors that back it. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.weka.io/company/our-story
+        title: About WEKA | Data Infrastructure for the Age of Reasoning
+        publisher: WEKA
+        accessed: 2027-01-01
+        kind: company
+        quote: We’re backed by world-class investors, including Valor Equity Partners, Generation Investment
+          Management, Atreides Management, Norwest Venture Partners, and NVIDIA.

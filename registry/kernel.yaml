@@ -1,0 +1,20 @@
+id: kernel
+name: Kernel
+country: GB
+website: https://www.kernel.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was born with a mission to build trust into business data. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kernel.ai/careers
+        title: Careers | Kernel
+        publisher: Kernel
+        accessed: 2026-12-31
+        kind: company
+        quote: Kernel was born with a mission to build trust into business data.

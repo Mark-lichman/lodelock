@@ -1,0 +1,112 @@
+id: proceptbiorobotics
+name: Proceptbiorobotics
+country: US
+website: https://www.procept-biorobotics.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: publicly held shares
+    tags:
+      - public
+    status: extracted
+    summary: The site refers to stock information and to the company's shareholders. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.procept-biorobotics.com/
+        title: Robotic Treatments for Men&#039;s Health | PROCEPT BioRobotics
+        publisher: Proceptbiorobotics
+        accessed: 2026-12-31
+        kind: company
+        quote: See our corporate profile, stock information, press releases, and more.
+      - url: https://www.procept-biorobotics.com/careers/life-at-procept
+        title: Innovating BPH Solutions & Employee Growth | PROCEPT BioRobotics
+        publisher: Proceptbiorobotics
+        accessed: 2026-12-31
+        kind: company
+        quote: As our company succeeds and grows, we improve the quality of life of patients, provide more
+          effective treatment options for surgeons, uphold the trust of our shareholders, and
+          provide continuous career growth opportunities for our employees.
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: extracted
+    summary: The site refers to stock information and shareholders, which points to publicly traded
+      shares. No exchange is named. Found by Claude on the company's own pages. Not yet read by a
+      maintainer.
+    sources:
+      - url: https://www.procept-biorobotics.com/
+        title: Robotic Treatments for Men&#039;s Health | PROCEPT BioRobotics
+        publisher: Proceptbiorobotics
+        accessed: 2026-12-31
+        kind: company
+        quote: See our corporate profile, stock information, press releases, and more.
+      - url: https://www.procept-biorobotics.com/careers/life-at-procept
+        title: Innovating BPH Solutions & Employee Growth | PROCEPT BioRobotics
+        publisher: Proceptbiorobotics
+        accessed: 2026-12-31
+        kind: company
+        quote: As our company succeeds and grows, we improve the quality of life of patients, provide more
+          effective treatment options for surgeons, uphold the trust of our shareholders, and
+          provide continuous career growth opportunities for our employees.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - bold_goal
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The site says why the company was founded, states a mission to change BPH treatment
+      globally, and commits to employee growth. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.procept-biorobotics.com/about-us
+        title: Innovators in BPH Treatment | About PROCEPT BioRobotics
+        publisher: Proceptbiorobotics
+        accessed: 2026-12-31
+        kind: company
+        quote: PROCEPT BioRobotics® was founded on the belief that there’s a better way to treat BPH
+      - url: https://www.procept-biorobotics.com/careers
+        title: Careers & Future of Healthcare | PROCEPT BioRobotics
+        publisher: Proceptbiorobotics
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission: Revolutionize BPH treatment globally in partnership with urologists by
+          delivering best-in-class robotic solutions that positively impact patients and drive
+          value."
+      - url: https://www.procept-biorobotics.com/careers/development-learning
+        title: Career Development & Learning Opportunities | PROCEPT BioRobotics
+        publisher: Proceptbiorobotics
+        accessed: 2026-12-31
+        kind: company
+        quote: Our commitment to employee growth and development is unwavering because we know that by
+          investing in our team, we fuel our bold vision of becoming the BPH (benign prostatic
+          hyperplasia) treatment of choice worldwide.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The product page says AI software suggests a treatment plan and the robot executes the plan
+      the surgeon defines. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.procept-biorobotics.com/healthcare-providers/hydros-robotic-system
+        title: HYDROS Robotic System for BPH | PROCEPT BioRobotics®
+        publisher: Proceptbiorobotics
+        accessed: 2026-12-31
+        kind: company
+        quote: FirstAssist AI, built from a library of real-world Aquablation therapy procedures, uses
+          advanced image recognition software to identify critical anatomy on ultrasound and suggest
+          an optimal treatment plan for each patient.
+      - url: https://www.procept-biorobotics.com/healthcare-providers/hydros-robotic-system
+        title: HYDROS Robotic System for BPH | PROCEPT BioRobotics®
+        publisher: Proceptbiorobotics
+        accessed: 2026-12-31
+        kind: company
+        quote: The robotic-assisted heat-free waterjet executes the surgeon-defined treatment plan to resect
+          obstructive tissue while protecting critical anatomy.

@@ -1,0 +1,29 @@
+id: kyodo-news
+name: Kyodo News
+country: JP
+website: https://www.kyodonews.jp
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The company page states its purpose as providing accurate and fair news and contributing to
+      public opinion, society and international understanding. The president message says it adopted
+      a DEI declaration and runs the organization with diversity and fairness in mind. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kyodonews.jp/about/
+        title: 共同通信社とは - 共同通信社
+        publisher: Kyodo News
+        accessed: 2026-12-31
+        kind: company
+        quote: 2010年4月に公益法人制度改革に対応して社団法人から一般社団法人に移行し、「正確公平な内外ニュースその他の情報を提供し、公平な世論の形成と社会の健全な発展、国際相互理解の増進に寄与すること」を目的に強力な報道活動を続けています。
+      - url: https://www.kyodonews.jp/company/
+        title: 会社案内|共同通信社
+        publisher: Kyodo News
+        accessed: 2026-12-31
+        kind: company
+        quote: 新たな企画や事業のアイデアを、立場や年次を問わず、全ての職員から募るほか、メディア企業の中ではいち早く「ＤＥＩ宣言」を制定し、多様性や公平性を重視した組織運営を行っています。

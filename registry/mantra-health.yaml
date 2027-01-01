@@ -1,0 +1,22 @@
+id: mantra-health
+name: Mantra Health
+country: US
+website: https://mantrahealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the mission is to provide young adults with accessible, quality
+      mental health and wellness solutions. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://mantrahealth.com/about/
+        title: Mantra Health | About Us
+        publisher: Mantra Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to provide young adults with accessible and quality mental health and wellness
+          solutions.

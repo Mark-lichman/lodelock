@@ -1,0 +1,22 @@
+id: point-one-navigation-inc
+name: Point One Navigation Inc
+country: US
+website: https://pointonenav.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states a mission to give developers precision location data. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://pointonenav.com/company/
+        title: About Our Company | Point One Navigation
+        publisher: Point One Navigation Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: We are always looking to hire talented engineers, innovators, designers and sales people who
+          are excited about our mission to empower the next generation of developers with reliable,
+          easy to use precision location data.

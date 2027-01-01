@@ -1,0 +1,68 @@
+id: fonterra
+name: Fonterra
+country: NZ
+website: https://www.fonterra.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: farmer-owned co-operative
+    tags:
+      - cooperative
+    status: verified
+    summary: The governance page says the company is a co-operative owned by its farmer members. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fonterra.com/nz/en/our-co-operative/governance-and-management.html
+        title: Governance and Management
+        publisher: Fonterra
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re proudly a Co-operative. This means we’re owned by our farmers (our members) who buy
+          into Fonterra and agree to sell us milk.
+  mission_guardian:
+    value: weak
+    tags:
+      - weak
+    status: verified
+    summary: The page says an elected farmer council is joint guardian with the board of the
+      co-operative philosophy, and holds the board to account by seeking explanations. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fonterra.com/nz/en/our-co-operative/governance-and-management/fonterra-co-operative-council.html
+        title: Fonterra Co-operative Council
+        publisher: Fonterra
+        accessed: 2026-12-31
+        kind: company
+        quote: With the Board, acting as joint guardian of Fonterra’s Co-operative Philosophy, as expressed
+          in the Co-operative Principles, Purpose Statement and Values
+      - url: https://www.fonterra.com/nz/en/our-co-operative/governance-and-management/fonterra-co-operative-council.html
+        title: Fonterra Co-operative Council
+        publisher: Fonterra
+        accessed: 2026-12-31
+        kind: company
+        quote: Holding the Board to account on behalf of Co-op members, by seeking Board explanation of and
+          responsibility for Fonterra’s strategy and performance.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - long_term_intent
+      - bold_goal
+    status: verified
+    summary: The home page says the company aims to create goodness for generations to come and to be
+      the source of the world's most valued dairy. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.fonterra.com/nz/en.html
+        title: Fonterra
+        publisher: Fonterra
+        accessed: 2026-12-31
+        kind: company
+        quote: We are coming together to realise the full potential of New Zealand dairy nutrition, so we
+          can create goodness for generations to come.
+      - url: https://www.fonterra.com/nz/en.html
+        title: Fonterra
+        publisher: Fonterra
+        accessed: 2026-12-31
+        kind: company
+        quote: We're playing to our strengths to be the source of the world's most valued dairy

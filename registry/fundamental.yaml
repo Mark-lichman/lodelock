@@ -1,0 +1,36 @@
+id: fundamental
+name: Fundamental
+country: US
+website: https://fundamental.tech
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The home page names a co-founder as the company's CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://fundamental.tech/
+        title: Fundamental - The AI Built for Enterprise Predictions
+        publisher: Fundamental
+        accessed: 2026-12-31
+        kind: company
+        quote: Fundamental CEO and Co-Founder Jeremy Fraenkel speaks with Bloomberg's Tom Mackenzie from the
+          Founders Forum in Oxfordshire, UK.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to transform decision-making by giving humanity the power
+      to predict. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://fundamental.tech/about
+        title: About - Fundamental
+        publisher: Fundamental
+        accessed: 2026-12-31
+        kind: company
+        quote: Fundamental’s mission is to transform decision-making by giving humanity the power to
+          predict.

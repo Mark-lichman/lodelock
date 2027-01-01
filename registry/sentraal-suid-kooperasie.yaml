@@ -1,0 +1,39 @@
+id: sentraal-suid-kooperasie
+name: Sentraal-Suid Koöperasie
+country: ZA
+website: https://www.ssk.co.za
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned co-operative
+    tags:
+      - cooperative
+    status: verified
+    summary: The About page says the company has served its members as a co-operative since 1931 and
+      calls the co-operative form the most appropriate form of ownership. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ssk.co.za/en/about/
+        title: About - SSK
+        publisher: Sentraal-Suid Koöperasie
+        accessed: 2026-12-31
+        kind: company
+        quote: The company, founded in 1931, has been serving its loyal members as a co-operative for 90
+          years. The co-operative form, remains the most appropriate form of ownership to promote
+          the interests of our members.
+  market_pressure:
+    value: low, member-owned co-operative
+    tags:
+      - low
+    status: verified
+    summary: The About page says the company operates as a co-operative serving its members. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ssk.co.za/en/about/
+        title: About - SSK
+        publisher: Sentraal-Suid Koöperasie
+        accessed: 2026-12-31
+        kind: company
+        quote: The company, founded in 1931, has been serving its loyal members as a co-operative for 90
+          years. The co-operative form, remains the most appropriate form of ownership to promote
+          the interests of our members.

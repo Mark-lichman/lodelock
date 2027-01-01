@@ -1,0 +1,53 @@
+id: absher-construction
+name: Absher Construction
+country: US
+website: https://www.absherco.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The company says it is 100% employee-owned, after three generations of family ownership.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.absherco.com/who-we-are/
+        title: Who We Are — Absher
+        publisher: Absher Construction
+        accessed: 2027-01-01
+        kind: company
+        quote: Today, Absher is a 100% employee-owned company and maintains a healthy balance of
+          competitive-bid, negotiated, design-build and general contractor/construction manager
+          (GCCM) projects across the country.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is 100% employee-owned. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://www.absherco.com/who-we-are/
+        title: Who We Are — Absher
+        publisher: Absher Construction
+        accessed: 2027-01-01
+        kind: company
+        quote: Today, Absher is a 100% employee-owned company and maintains a healthy balance of
+          competitive-bid, negotiated, design-build and general contractor/construction manager
+          (GCCM) projects across the country.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a core purpose of building community. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.absherco.com/careers/
+        title: Careers — Absher
+        publisher: Absher Construction
+        accessed: 2027-01-01
+        kind: company
+        quote: Our Core Purpose is to create and build community through teamwork, leadership, and
+          experience.

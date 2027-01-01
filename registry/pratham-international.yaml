@@ -1,0 +1,22 @@
+id: pratham-international
+name: Pratham International
+country: XX
+website: https://prathaminternational.org
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: extracted
+    summary: The site says the organization is a US 501(c)(3) entity. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://prathaminternational.org/
+        title: Pratham International
+        publisher: Pratham International
+        accessed: 2026-12-31
+        kind: company
+        quote: Pratham International, a US 501(c)(3) entity within the Pratham network, champions education
+          and youth training initiatives across the globe.

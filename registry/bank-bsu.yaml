@@ -1,0 +1,29 @@
+id: bank-bsu
+name: Bank BSU
+country: CH
+website: https://www.bankbsu.ch
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The bank says it takes care of its employees and is committed to investing in education and
+      lifelong learning. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bankbsu.ch/ueber-uns/engagement/nachhaltigkeit
+        title: Nachhaltigkeit
+        publisher: Bank BSU
+        accessed: 2026-12-31
+        kind: company
+        quote: Wir tragen Sorge zu unseren Mitarbeiterinnen und Mitarbeitern und pflegen mit ihnen einen
+          partnerschaftlichen und verantwortungsvollen Umgang.
+      - url: https://www.bankbsu.ch/ueber-uns/engagement/nachhaltigkeit
+        title: Nachhaltigkeit
+        publisher: Bank BSU
+        accessed: 2026-12-31
+        kind: company
+        quote: Grundpfeiler sind ein modernes, auf Flexibilität abstützendes Arbeitszeitmodell und ein
+          klares Bekenntnis zur Investition in Bildung und lebenslanges Lernen.

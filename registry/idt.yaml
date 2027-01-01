@@ -1,0 +1,36 @@
+id: idt
+name: IDT
+country: US
+website: https://idt.net
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: listed on NYSE
+    tags:
+      - public
+    status: verified
+    summary: The about page says the company is listed on the New York Stock Exchange. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.idt.net/about-us/
+        title: "About IDT Corp: Calling and Payments Services"
+        publisher: IDT
+        accessed: 2027-01-01
+        kind: company
+        quote: IDT is a New York Stock Exchange listed company headquartered in Newark, New Jersey, with a
+          workforce of over 1,700 professionals on six continents.
+  market_pressure:
+    value: listed company
+    tags:
+      - high
+    status: verified
+    summary: The company is listed on the New York Stock Exchange. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.idt.net/about-us/
+        title: "About IDT Corp: Calling and Payments Services"
+        publisher: IDT
+        accessed: 2027-01-01
+        kind: company
+        quote: IDT is a New York Stock Exchange listed company headquartered in Newark, New Jersey, with a
+          workforce of over 1,700 professionals on six continents.

@@ -1,0 +1,52 @@
+id: bunkerhillhealth
+name: Bunkerhillhealth
+country: XX
+website: https://www.bunkerhillhealth.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company is backed by venture investors, naming two venture firms.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bunkerhillhealth.com/careers
+        title: Careers | Bunkerhill Health
+        publisher: Bunkerhillhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We're backed by the best investors in the world, including Sequoia Capital and Khosla
+          Ventures.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The careers page says the company is backed by venture capital firms. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bunkerhillhealth.com/careers
+        title: Careers | Bunkerhill Health
+        publisher: Bunkerhillhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We're backed by the best investors in the world, including Sequoia Capital and Khosla
+          Ventures.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states what the company exists to do for health systems. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bunkerhillhealth.com/
+        title: The Long-Horizon AI Agent for Health Systems | Bunkerhill Health
+        publisher: Bunkerhillhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Bunkerhill empowers health systems to imagine and realize care that’s never been possible
+          before.

@@ -1,0 +1,54 @@
+id: elation-health
+name: Elation Health
+country: US
+website: https://elationhealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The pages state why the company exists and the future for primary care it works toward.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.elationhealth.com/about-us/careers/
+        title: Careers at Elation Health
+        publisher: Elation Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Elation exists to enable every patient to experience the highest quality care wherever they
+          go into the healthcare system.
+      - url: https://www.elationhealth.com/
+        title: "Elation Health: An AI-Native EHR Platform for Primary Care"
+        publisher: Elation Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Creating a future where primary care owns its powerful role in healthcare through
+          technology-enabled primary care innovation.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The pages say the product's AI handles routine work and reduces documentation time for
+      clinicians. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.elationhealth.com/
+        title: "Elation Health: An AI-Native EHR Platform for Primary Care"
+        publisher: Elation Health
+        accessed: 2026-12-31
+        kind: company
+        quote: The all-in-one platform that brings your whole practice together, from EHR and charting to
+          patient engagement, billing, and more, with AI that does the busywork so you can focus on
+          patients.
+      - url: https://www.elationhealth.com/about-us/
+        title: About Us | Elation Health
+        publisher: Elation Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Elation Note Assist is an AI-powered ambient scribe , using proprietary technology that
+          enhances the patient-provider experience and reduces post-visit documentation time.

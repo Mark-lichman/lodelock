@@ -1,0 +1,50 @@
+id: rillet
+name: Rillet
+country: US
+website: https://www.rillet.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company raised money from Sequoia, a16z and ICONIQ. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rillet.com/about
+        title: About Rillet | The Agentic ERP
+        publisher: Rillet
+        accessed: 2026-12-31
+        kind: company
+        quote: The company has raised over $200M from Sequoia, a16z, and ICONIQ, and has partnerships with
+          leading firms like EY, KPMG, and RSM.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page says the company's founder is its CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.rillet.com/about/careers
+        title: Careers at Rillet | Join Our Team
+        publisher: Rillet
+        accessed: 2026-12-31
+        kind: company
+        quote: Hear it from Nic, our CEO and founder.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states it raised capital from venture investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rillet.com/about
+        title: About Rillet | The Agentic ERP
+        publisher: Rillet
+        accessed: 2026-12-31
+        kind: company
+        quote: The company has raised over $200M from Sequoia, a16z, and ICONIQ, and has partnerships with
+          leading firms like EY, KPMG, and RSM.

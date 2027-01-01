@@ -1,0 +1,36 @@
+id: dot-collective
+name: Dot Collective
+country: GB
+website: https://www.thedotcollective.co.uk
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founders lead
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the co-founders lead the consultancy. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.thedotcollective.co.uk/about
+        title: About us | Dot Collective
+        publisher: Dot Collective
+        accessed: 2026-12-31
+        kind: company
+        quote: "Alongside my co-founder Svetlana, we take huge pride in our positions of leading a true next
+          generation consultancy – put simply: we dare to be different."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states it was created to find a better way to run a modern engineering
+      consultancy. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.thedotcollective.co.uk/about
+        title: About us | Dot Collective
+        publisher: Dot Collective
+        accessed: 2026-12-31
+        kind: company
+        quote: The Dot Collective was created because its founders thought that there must be a better way
+          to run a modern engineering consultancy.

@@ -1,0 +1,45 @@
+id: element-critical
+name: Element Critical
+country: US
+website: https://elementcritical.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: backed by investment firms
+    tags:
+      - venture
+    status: verified
+    summary: The investors page says investment firms, some active in private equity, provide the
+      company's financial backing. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://elementcritical.com/investors/
+        title: Investors - Element Critical
+        publisher: Element Critical
+        accessed: 2027-01-01
+        kind: company
+        quote: Two of the strongest technology investors came together to provide the financial backing for
+          Element Critical to become the leader in essential data center services.
+      - url: https://elementcritical.com/investors/
+        title: Investors - Element Critical
+        publisher: Element Critical
+        accessed: 2027-01-01
+        kind: company
+        quote: 26North Partners LP is an integrated, multi-asset-class investment platform that provides
+          investment advice and opportunities to its clients across a variety of investment
+          strategies, including, but not limited to, private equity, credit, and insurance and
+          reinsurance solutions.
+  market_pressure:
+    value: medium, investor backed
+    tags:
+      - medium
+    status: verified
+    summary: The investors page says technology investors provide the company's financial backing.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://elementcritical.com/investors/
+        title: Investors - Element Critical
+        publisher: Element Critical
+        accessed: 2027-01-01
+        kind: company
+        quote: Two of the strongest technology investors came together to provide the financial backing for
+          Element Critical to become the leader in essential data center services.

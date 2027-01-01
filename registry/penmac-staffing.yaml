@@ -1,0 +1,55 @@
+id: penmac-staffing
+name: Penmac Staffing
+country: US
+website: https://www.penmac.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: 100% employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The company says it is a 100% employee-owned staffing company with an employee stock
+      ownership plan. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.penmac.com/
+        title: Home - Penmac Staffing
+        publisher: Penmac Staffing
+        accessed: 2026-12-31
+        kind: company
+        quote: America's Largest 100% Employee-Owned Staffing Company
+      - url: https://www.penmac.com/about/
+        title: About Us - Penmac Staffing
+        publisher: Penmac Staffing
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, Penmac is one of the largest employee-owned staffing companies in the United States.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is 100% employee-owned. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.penmac.com/
+        title: Home - Penmac Staffing
+        publisher: Penmac Staffing
+        accessed: 2026-12-31
+        kind: company
+        quote: America's Largest 100% Employee-Owned Staffing Company
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The about page says the company's motto of placing people first is its way of life. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.penmac.com/about/
+        title: About Us - Penmac Staffing
+        publisher: Penmac Staffing
+        accessed: 2026-12-31
+        kind: company
+        quote: Our motto of "We Place People First" is our way of life--with the emphasis solidly on
+          "People."

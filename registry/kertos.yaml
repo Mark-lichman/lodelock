@@ -1,0 +1,22 @@
+id: kertos
+name: Kertos
+country: DE
+website: https://www.kertos.io
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: A blog listing says the company became AI-first, reached full adoption in the team and
+      partly or fully automated about 70 percent of its processes. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kertos.io/blog
+        title: Compliance-Blog | Kertos
+        publisher: Kertos
+        accessed: 2026-12-31
+        kind: company
+        quote: "KI im Unternehmen einführen: Wie Kertos AI-first geworden ist Wie wir 100 Prozent Adoption
+          im Team erreicht und rund 70 Prozent unserer Prozesse (teil)automatisiert haben."

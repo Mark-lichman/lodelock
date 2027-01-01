@@ -1,0 +1,22 @@
+id: omni
+name: Omni
+country: US
+website: https://omni.co
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The site says its AI helps users answer their own questions and frees up time for data
+      teams. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://omni.co/
+        title: The AI analytics platform - Omni Analytics
+        publisher: Omni
+        accessed: 2026-12-31
+        kind: company
+        quote: Help users self-serve with AI they can trust, and free up time for your team.

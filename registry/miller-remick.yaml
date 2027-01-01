@@ -1,0 +1,23 @@
+id: miller-remick
+name: Miller-Remick
+country: US
+website: https://miller-remick.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to be a leading small business architecture and engineering
+      partner to the federal government. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.miller-remick.com/career-page/
+        title: Careers | Miller-Remick
+        publisher: Miller-Remick
+        accessed: 2026-12-31
+        kind: company
+        quote: Our Mission To be the premier small business A&E partner to the federal government — known
+          for design excellence, engineering integrity, on-time delivery, and mission-driven
+          service.

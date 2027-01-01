@@ -1,0 +1,77 @@
+id: helico-secours
+name: Helico Secours
+country: XX
+website: https://www.helicosecours.ca
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The site describes a solidarity cooperative with collective ownership, where each member
+      has one vote. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.helicosecours.ca/la-cooperative/pourquoi-choisir-helico-secours/cooperative-dediee
+        title: Coopérative dédiée - Helico Secours coopérative de solidarité
+        publisher: Helico Secours
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          Statut coopératif
+          Propriété collective qui en assure la pérennité
+      - url: https://www.helicosecours.ca/la-cooperative/structure
+        title: Structure - Helico Secours coopérative de solidarité
+        publisher: Helico Secours
+        accessed: 2026-12-31
+        kind: company
+        quote: Chaque membre a droit à un vote, peu importe le montant investi ou la catégorie à laquelle il
+          appartient, pour élire les membres du conseil d’administration.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The site says the cooperative is collectively owned. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.helicosecours.ca/la-cooperative/pourquoi-choisir-helico-secours/cooperative-dediee
+        title: Coopérative dédiée - Helico Secours coopérative de solidarité
+        publisher: Helico Secours
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          Statut coopératif
+          Propriété collective qui en assure la pérennité
+  capital_allocation:
+    value: surpluses reinvested
+    tags:
+      - reinvest
+    status: verified
+    summary: The site says surpluses are reinvested in the cooperative. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.helicosecours.ca/la-cooperative/pourquoi-choisir-helico-secours/cooperative-dediee
+        title: Coopérative dédiée - Helico Secours coopérative de solidarité
+        publisher: Helico Secours
+        accessed: 2026-12-31
+        kind: company
+        quote: Excédents réinvestis dans la coopérative
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to give Quebec residents fair access to emergency air
+      medical transport. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.helicosecours.ca/
+        title: Accueil - Helico Secours coopérative de solidarité
+        publisher: Helico Secours
+        accessed: 2026-12-31
+        kind: company
+        quote: La mission d’Helico Secours est d’offrir un accès équitable au transport médical aérien et
+          héliporté d’urgence aux Québécois(es) afin qu’ils puissent recevoir des soins de santé
+          avancés et d’augmenter leurs chances de survie, peu importe qu’ils habitent en milieu
+          urbain, rural ou en région éloignée.

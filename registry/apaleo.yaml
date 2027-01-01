@@ -1,0 +1,20 @@
+id: apaleo
+name: Apaleo
+country: DE
+website: https://apaleo.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to give every hospitality business the freedom to create its
+      vision. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://apaleo.com/about-us
+        title: About Apaleo & our Mission
+        publisher: Apaleo
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to give every hospitality business the freedom to create their vision

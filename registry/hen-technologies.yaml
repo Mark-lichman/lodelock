@@ -1,0 +1,21 @@
+id: hen-technologies
+name: HEN Technologies
+country: US
+website: https://www.hentechnologies.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says it exists to give fire crews better tools and intelligence. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hentechnologies.com/company
+        title: Company | HEN® Technologies
+        publisher: HEN Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to close that gap by empowering crews with high-precision suppression tools and the
+          real-time operational intelligence they need on the fireground.

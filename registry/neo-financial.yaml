@@ -1,0 +1,20 @@
+id: neo-financial
+name: Neo Financial
+country: CA
+website: https://www.neofinancial.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company aims to reshape the financial future for people in Canada.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.neofinancial.com/company/about
+        title: About Us | Neo Financial™
+        publisher: Neo Financial
+        accessed: 2026-12-31
+        kind: company
+        quote: We're on a journey to reshape the financial future for millions of people in Canada.

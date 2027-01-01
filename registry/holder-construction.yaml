@@ -1,0 +1,20 @@
+id: holder-construction
+name: Holder Construction
+country: US
+website: https://www.holderconstruction.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - growth_culture
+    status: verified
+    summary: The company says it gives its people opportunities to grow, develop and lead. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.holderconstruction.com/careers
+        title: Build your legacy with commercial construction careers at Holder Construction
+        publisher: Holder Construction
+        accessed: 2027-01-01
+        kind: company
+        quote: We give our people opportunities to grow, to develop, to lead.

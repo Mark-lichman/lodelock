@@ -1,0 +1,29 @@
+id: kinship
+name: Kinship
+country: GB
+website: https://kinship.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - long_term_intent
+      - states_purpose
+    status: verified
+    summary: The company says it is independent, decides for the long term, and was built to remove
+      complexity from BIM content management. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://kinship.io/
+        title: Kinship | The Best Revit Content Management Tool
+        publisher: Kinship
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re an independent company making decisions for our customers and the long term.
+      - url: https://kinship.io/about
+        title: About Kinship | Making BIM Simple, Scalable and Human
+        publisher: Kinship
+        accessed: 2026-12-31
+        kind: company
+        quote: Kinship was built to remove the pain and complexity from BIM content management, so your
+          team's creativity and collaboration can shine.

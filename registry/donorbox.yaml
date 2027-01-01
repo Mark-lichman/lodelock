@@ -1,0 +1,21 @@
+id: donorbox
+name: Donorbox
+country: US
+website: https://donorbox.org
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that its mission is to support nonprofit organizations. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://donorbox.org/explore/about-us
+        title: About Donorbox
+        publisher: Donorbox
+        accessed: 2026-12-31
+        kind: company
+        quote: "Since 2014, we’ve been on a simple mission: to do everything in our power to support
+          nonprofit organizations in their efforts to make a difference."

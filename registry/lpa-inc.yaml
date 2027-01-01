@@ -1,0 +1,22 @@
+id: lpa-inc
+name: LPA, Inc.
+country: US
+website: https://lpadesignstudios.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The firm says its mission since 1965 has been to deliver sustainable designs that benefit
+      the environment and people. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://lpadesignstudios.com/about-lpa-story
+        title: LPA Story - LPA
+        publisher: LPA, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Since LPA was founded in 1965, it’s been our mission to deliver timeless, sustainable designs
+          that benefit the environment, generate lasting value, enrich the human experience and
+          ensure a better future.

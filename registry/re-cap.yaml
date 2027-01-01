@@ -1,0 +1,21 @@
+id: re-cap
+name: re:cap
+country: DE
+website: https://www.re-cap.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to get companies and capital providers working from the
+      same picture of a business. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.re-cap.com/careers
+        title: We're hiring | re:cap
+        publisher: re:cap
+        accessed: 2026-12-31
+        kind: company
+        quote: We are looking for the brightest minds on our mission to get companies and capital providers
+          working from the same picture of a business.

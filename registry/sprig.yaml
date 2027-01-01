@@ -1,0 +1,66 @@
+id: sprig
+name: Sprig
+country: US
+website: https://www.sprig.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page names the company's venture investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.sprig.com/careers
+        title: "Careers: Build the Future of Surveys & Agents | Sprig"
+        publisher: Sprig
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by $85M from Andreessen Horowitz, Accel, and First Round Capital, we're building the
+          AI-native future of customer research and insight.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page identifies a founder as CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.sprig.com/company
+        title: About Sprig | Enterprise Surveys Powered by Agents
+        publisher: Sprig
+        speaker: Ryan Glasgow, Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: We’re building Sprig to fix that at the system level Ryan Glasgow Founder & CEO
+  market_pressure:
+    value: medium, venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it has venture investors. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.sprig.com/careers
+        title: "Careers: Build the Future of Surveys & Agents | Sprig"
+        publisher: Sprig
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by $85M from Andreessen Horowitz, Accel, and First Round Capital, we're building the
+          AI-native future of customer research and insight.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make deep customer understanding effortless and always on.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.sprig.com/careers
+        title: "Careers: Build the Future of Surveys & Agents | Sprig"
+        publisher: Sprig
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make deep customer understanding effortless and always on, so the best
+          teams in the world can build products their customers love.

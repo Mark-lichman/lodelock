@@ -1,0 +1,60 @@
+id: alignmenthealthcare
+name: Alignmenthealthcare
+country: US
+website: https://www.alignmenthealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The careers page gives a Nasdaq ticker for the company. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.alignmenthealth.com/careers
+        title: Careers | Alignment Health
+        publisher: Alignmenthealthcare
+        accessed: 2026-12-31
+        kind: company
+        quote: "A consumer brand name of Alignment Healthcare (NASDAQ: ALHC), Alignment Health's
+          mission-focused team makes high-quality, low-cost care a reality for its Medicare
+          Advantage members every day."
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: verified
+    summary: The company is listed on Nasdaq. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.alignmenthealth.com/careers
+        title: Careers | Alignment Health
+        publisher: Alignmenthealthcare
+        accessed: 2026-12-31
+        kind: company
+        quote: "A consumer brand name of Alignment Healthcare (NASDAQ: ALHC), Alignment Health's
+          mission-focused team makes high-quality, low-cost care a reality for its Medicare
+          Advantage members every day."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The company states a mission to put seniors first and a commitment to employee growth.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.alignmenthealth.com/careers
+        title: Careers | Alignment Health
+        publisher: Alignmenthealthcare
+        accessed: 2026-12-31
+        kind: company
+        quote: Alignment Health is united in our mission to put the senior first.
+      - url: https://www.alignmenthealth.com/careers
+        title: Careers | Alignment Health
+        publisher: Alignmenthealthcare
+        accessed: 2026-12-31
+        kind: company
+        quote: We're committed to your growth, offering continuous learning programs, mentorship, and career
+          development opportunities to help you achieve your full potential.

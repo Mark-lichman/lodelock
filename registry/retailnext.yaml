@@ -1,0 +1,73 @@
+id: retailnext
+name: RetailNext
+country: US
+website: https://retailnext.net
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: private equity majority investment
+    tags:
+      - venture
+    status: verified
+    summary: The company page says an investment firm made a majority growth investment in 2025. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://retailnext.net/about/who-we-are
+        title: Retail Analytics Company | Who We Are | RetailNext
+        publisher: RetailNext
+        accessed: 2027-01-01
+        kind: company
+        quote: A majority growth investment from Battery Ventures in 2025 then equipped RetailNext to
+          accelerate product innovation, expand its global team, and further develop AI-powered
+          capabilities at the core of the platform's next phase.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page lists a co-founder as Chief Executive Officer. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://retailnext.net/about/who-we-are
+        title: Retail Analytics Company | Who We Are | RetailNext
+        publisher: RetailNext
+        accessed: 2027-01-01
+        kind: company
+        quote: Alexei Agratchev Chief Executive Officer & Co-Founder
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company page says an investment firm made a majority growth investment. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://retailnext.net/about/who-we-are
+        title: Retail Analytics Company | Who We Are | RetailNext
+        publisher: RetailNext
+        accessed: 2027-01-01
+        kind: company
+        quote: A majority growth investment from Battery Ventures in 2025 then equipped RetailNext to
+          accelerate product innovation, expand its global team, and further develop AI-powered
+          capabilities at the core of the platform's next phase.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The company pages state a mission to make analytics accessible to retailers and a
+      commitment to employee growth. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://retailnext.net/about/who-we-are
+        title: Retail Analytics Company | Who We Are | RetailNext
+        publisher: RetailNext
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to make enterprise-grade analytics accessible to every retailer who needs it.
+      - url: https://retailnext.net/about/careers
+        title: Retail Careers | Join Our Team | RetailNext
+        publisher: RetailNext
+        accessed: 2027-01-01
+        kind: company
+        quote: We invest in the growth of our people.

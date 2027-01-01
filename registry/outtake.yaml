@@ -1,0 +1,22 @@
+id: outtake
+name: Outtake
+country: US
+website: https://www.outtake.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The mission page states a mission to build a high trust Internet. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.outtake.ai/our-mission
+        title: Our Mission | Outtake
+        publisher: Outtake
+        accessed: 2026-12-31
+        kind: company
+        quote: Outtake’s mission is to build a high trust Internet because we believe trusted agent & human
+          collaboration will unlock the next chapter of civilizational growth.

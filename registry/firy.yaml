@@ -1,0 +1,49 @@
+id: firy
+name: FIRY
+country: US
+website: https://firy.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on NYSE
+    tags:
+      - public
+    status: verified
+    summary: The company states that its shares are listed on the New York Stock Exchange. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://firy.com/about/
+        title: About FIRY | Founder-Led Technology Portfolio
+        publisher: FIRY
+        accessed: 2026-12-31
+        kind: company
+        quote: "Firy Inc. (NYSE: FIRY) is a founder-led holding company that builds, owns and grows
+          technology businesses."
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the company's founder is its CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://firy.com/about/
+        title: About FIRY | Founder-Led Technology Portfolio
+        publisher: FIRY
+        accessed: 2026-12-31
+        kind: company
+        quote: Andrew Paradise is the founder and CEO of FIRY (re-branded from Skillz Inc. in 2026).
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: verified
+    summary: The company is listed on the New York Stock Exchange. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://firy.com/about/
+        title: About FIRY | Founder-Led Technology Portfolio
+        publisher: FIRY
+        accessed: 2026-12-31
+        kind: company
+        quote: "FIRY (NYSE: FIRY) is part of the Russell 2000® Index and the Russell 3000® Index."

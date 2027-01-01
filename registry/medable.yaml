@@ -1,0 +1,39 @@
+id: medable
+name: Medable
+country: US
+website: https://www.medable.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The home page says its AI keeps critical decisions with the customer's team and that
+      clinical judgment is amplified, not replaced. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.medable.com/
+        title: Medable Clinical Trial Platform (Agentic AI, eCOA, and DCT solutions)
+        publisher: Medable
+        accessed: 2026-12-31
+        kind: company
+        quote: Autonomous where it can be, human-led where it must be. Clinical judgment, amplified, never
+          replaced.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - bold_goal
+    status: verified
+    summary: The home page names a specific timeline goal for clinical studies that the company says it
+      is building toward. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.medable.com/
+        title: Medable Clinical Trial Platform (Agentic AI, eCOA, and DCT solutions)
+        publisher: Medable
+        accessed: 2026-12-31
+        kind: company
+        quote: 1 day study start, 1 day patient enrollment, 1 year study conduct.

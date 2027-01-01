@@ -1,0 +1,21 @@
+id: alertmedia
+name: AlertMedia
+country: US
+website: https://alertmedia.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to help organizations protect their people and
+      operations. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.alertmedia.com/about/team/
+        title: Learn More About Our Team - AlertMedia
+        publisher: AlertMedia
+        accessed: 2026-12-31
+        kind: company
+        quote: "At AlertMedia, everything we do is in support of our mission: to help organizations protect
+          their people and operations."

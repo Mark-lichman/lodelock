@@ -1,0 +1,63 @@
+id: texas-dow-employees-credit-union
+name: Texas Dow Employees Credit Union
+country: US
+website: https://www.tdecu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned
+    tags:
+      - cooperative
+    status: verified
+    summary: The page says each member of the credit union is an owner. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tdecu.org/membership/why-join-tdecu/
+        title: Why Join TDECU? Start Your Financial Journey Today
+        publisher: Texas Dow Employees Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: At TDECU, you’re more than just a member—you’re an owner.
+  market_pressure:
+    value: "low: member-owned"
+    tags:
+      - low
+    status: verified
+    summary: The page says members are owners of the credit union. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.tdecu.org/membership/why-join-tdecu/
+        title: Why Join TDECU? Start Your Financial Journey Today
+        publisher: Texas Dow Employees Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: At TDECU, you’re more than just a member—you’re an owner.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The page calls TDECU a not-for-profit credit union. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.tdecu.org/membership/why-join-tdecu/
+        title: Why Join TDECU? Start Your Financial Journey Today
+        publisher: Texas Dow Employees Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a not-for-profit credit union, we prioritize you.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The page says the credit union was formed to give financial help to hourly workers and that
+      the mission continues. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tdecu.org/about-us/
+        title: "About TDECU: Serving Texas for 70 Years"
+        publisher: Texas Dow Employees Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: TDECU formed in 1955 when a group of Dow employees came together to provide financial help
+          for the hourly worker. That mission of people helping people continues today.

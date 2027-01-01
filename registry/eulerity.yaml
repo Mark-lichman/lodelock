@@ -1,0 +1,35 @@
+id: eulerity
+name: Eulerity
+country: US
+website: https://eulerity.ai
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - sells_headcount_cuts
+    status: verified
+    summary: The company says its AI agents let multi-location brands grow without adding tools or
+      headcount. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://eulerity.ai/
+        title: Eulerity | Marketing Simplified
+        publisher: Eulerity
+        accessed: 2027-01-01
+        kind: company
+        quote: Eulerity’s AI agents plan, launch, optimize and report across paid, social, listings, reviews
+          and calls, so multi-location brands grow without adding tools or headcount.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it set out to revolutionize and democratize digital marketing. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://eulerity.ai/company/careers/
+        title: Eulerity | Careers
+        publisher: Eulerity
+        accessed: 2027-01-01
+        kind: company
+        quote: We set out to revolutionize and democratize digital marketing for the masses.

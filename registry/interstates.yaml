@@ -1,0 +1,29 @@
+id: interstates
+name: Interstates
+country: US
+website: https://interstates.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that its reasons for existing include making a difference with clients
+      and providing opportunities for its people. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.interstates.com/about
+        title: About | Interstates
+        publisher: Interstates
+        accessed: 2026-12-31
+        kind: company
+        quote: Why Providing Opportunities for Our People Making a Difference with Our Clients and
+          Communities
+      - url: https://www.interstates.com/about/credentials
+        title: Credentials | Interstates
+        publisher: Interstates
+        accessed: 2026-12-31
+        kind: company
+        quote: We have many great partners, which allows us to live out one of our ‘why we exist’ statements
+          of making a difference with our clients.

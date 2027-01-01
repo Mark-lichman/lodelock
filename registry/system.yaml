@@ -1,0 +1,35 @@
+id: system
+name: System
+country: US
+website: https://system.com
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The company says it is incorporated as a Public Benefit Corporation. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.system.com/company/charter
+        title: Charter
+        publisher: System
+        accessed: 2026-12-31
+        kind: company
+        quote: To advance and protect System’s purpose, System Inc. is incorporated as a Public Benefit
+          Corporation.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to relate everything so the world can see and solve problems
+      as a system. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.system.com/company/charter
+        title: Charter
+        publisher: System
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to relate everything, to help the world see and solve anything, as a system.

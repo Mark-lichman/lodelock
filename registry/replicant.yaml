@@ -1,0 +1,21 @@
+id: replicant
+name: Replicant
+country: US
+website: https://www.replicant.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company set out to build AI that resolves customer issues. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://replicant.com/about
+        title: About | Replicant
+        publisher: Replicant
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded by Gadi Shamia and Benjamin Gleitzman, Replicant set out to build AI that resolves
+          customer issues—not just routes calls.

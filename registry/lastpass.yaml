@@ -1,0 +1,20 @@
+id: lastpass
+name: LastPass
+country: US
+website: https://lastpass.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company is building a safer digital world. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lastpass.com/company/careers
+        title: Join us to help people secure their digital lives - LastPass Careers
+        publisher: LastPass
+        accessed: 2026-12-31
+        kind: company
+        quote: At LastPass, we’re building more than products, we are building a safer digital world.

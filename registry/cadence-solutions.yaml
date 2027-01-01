@@ -1,0 +1,43 @@
+id: cadence-solutions
+name: Cadence Solutions
+country: US
+website: https://cadence.care
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page identifies the company's founder as its CEO. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.cadence.care/about
+        title: About | Cadence
+        publisher: Cadence Solutions
+        accessed: 2027-01-01
+        kind: company
+        quote: Chris Altchek CEO & Founder of Cadence
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The site says the company exists to make people healthier and aims to treat 1 million
+      people with chronic conditions by the end of the decade. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.cadence.care/about
+        title: About | Cadence
+        publisher: Cadence Solutions
+        accessed: 2027-01-01
+        kind: company
+        quote: We exist to make people healthier.
+      - url: https://www.cadence.care/
+        title: Clinical AI for Chronic Care | Cadence
+        publisher: Cadence Solutions
+        accessed: 2027-01-01
+        kind: company
+        quote: Cadence is on a mission to deliver life-changing treatment to 1 million people with chronic
+          conditions by the end of the decade.

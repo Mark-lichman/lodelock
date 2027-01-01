@@ -1,0 +1,20 @@
+id: gravie
+name: Gravie
+country: US
+website: https://www.gravie.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The story page says the company was started because its founders believe health benefits
+      plans can work for everyone. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gravie.com/story/
+        title: Gravie | Our Story | Meet the Team
+        publisher: Gravie
+        accessed: 2026-12-31
+        kind: company
+        quote: We started Gravie because we believe health benefits plans can work for everyone.

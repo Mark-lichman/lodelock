@@ -1,0 +1,21 @@
+id: tobogganlabs
+name: TobogganLabs
+country: CA
+website: https://tobogganlabs.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of creating lasting impact in healthcare delivery. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://tobogganlabs.com/en
+        title: Toboggan Labs - Healthcare technology solutions
+        publisher: TobogganLabs
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to challenge the status quo, embrace innovation, and create meaningful,
+          lasting impact in healthcare delivery.

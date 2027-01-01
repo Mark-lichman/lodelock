@@ -1,0 +1,21 @@
+id: medsender
+name: Medsender
+country: US
+website: https://www.medsender.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help providers streamline administrative processes and
+      deliver better patient care. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://medsender.com/about-us
+        title: "About Medsender: Fixing the Healthcare Front Office | Medsender"
+        publisher: Medsender
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is simple. Empower providers to streamline administrative processes and deliver
+          better patient care.

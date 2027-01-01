@@ -1,0 +1,21 @@
+id: 4d-molecular-therapeutics
+name: 4D Molecular Therapeutics
+country: US
+website: https://4dmoleculartherapeutics.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company's pages identify a co-founder as CEO. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://4dmoleculartherapeutics.com/about/
+        title: About | 4DMT
+        publisher: 4D Molecular Therapeutics
+        accessed: 2026-12-31
+        kind: company
+        quote: "VIDEO: David Kirn, Co-Founder &#038; CEO, 4DMT, provides an update on two candidates for
+          retinal diseases"

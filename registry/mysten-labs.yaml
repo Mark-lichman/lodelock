@@ -1,0 +1,21 @@
+id: mysten-labs
+name: Mysten Labs
+country: US
+website: https://mystenlabs.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company aims to lay the foundations for a decentralized web stack
+      suitable for mass adoption. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mystenlabs.com/about
+        title: About - Mysten Labs
+        publisher: Mysten Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: At Mysten, we are building a company that aims to address these problems (and many others) by
+          laying the foundations for a decentralized web stack suitable for mass adoption.

@@ -1,0 +1,48 @@
+id: zoominfo-technologies-llc
+name: ZoomInfo Technologies LLC
+country: US
+website: https://zoominfo.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The about page says the company is publicly traded on the Nasdaq. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.zoominfo.com/about
+        title: "About ZoomInfo: The All-in-One AI GTM Platform"
+        publisher: ZoomInfo Technologies LLC
+        accessed: 2027-01-01
+        kind: company
+        quote: Yes, ZoomInfo is publicly traded on the Nasdaq under the ticker symbol GTM.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the company's CEO. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.zoominfo.com/about
+        title: "About ZoomInfo: The All-in-One AI GTM Platform"
+        publisher: ZoomInfo Technologies LLC
+        accessed: 2027-01-01
+        kind: company
+        quote: Henry Schuck is the co-founder and CEO of ZoomInfo.
+  market_pressure:
+    value: "high: listed company"
+    tags:
+      - high
+    status: verified
+    summary: The company's shares are listed on the Nasdaq. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://www.zoominfo.com/about
+        title: "About ZoomInfo: The All-in-One AI GTM Platform"
+        publisher: ZoomInfo Technologies LLC
+        accessed: 2027-01-01
+        kind: company
+        quote: The company went public in 2020 and changed its Nasdaq ticker from ZI to GTM in 2025.

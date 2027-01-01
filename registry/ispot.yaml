@@ -1,0 +1,36 @@
+id: ispot
+name: iSpot
+country: US
+website: https://ispot.tv
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder is the company's CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.ispot.tv/about
+        title: About iSpot - iSpot
+        publisher: iSpot
+        accessed: 2026-12-31
+        kind: company
+        quote: iSpot Founder and CEO, Sean Muller, saw a big-production commercial air on TV and searched to
+          find any data on the ad, but was met with a severe lack of information.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to unify ad measurement across creative, audience and
+      outcomes. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ispot.tv/about
+        title: About iSpot - iSpot
+        publisher: iSpot
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission at iSpot is to unify ad measurement across creative, audience and outcomes to
+          drive optimal video advertising performance for our customers.

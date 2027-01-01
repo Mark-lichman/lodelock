@@ -1,0 +1,50 @@
+id: lawhive
+name: Lawhive
+country: GB
+website: https://lawhive.co.uk
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it raised funding from investors including Google Ventures, TQ Ventures
+      and Balderton Capital. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://lawhive.co.uk/about-us
+        title: About Us | Fixed Price Lawyers & Solicitors Online | Lawhive
+        publisher: Lawhive
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised over $100m in funding from world-class investors including Google Ventures,
+          Mitch Rales, TQ Ventures, and Balderton Capital.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture investors that funded it. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://lawhive.co.uk/about-us
+        title: About Us | Fixed Price Lawyers & Solicitors Online | Lawhive
+        publisher: Lawhive
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised over $100m in funding from world-class investors including Google Ventures,
+          Mitch Rales, TQ Ventures, and Balderton Capital.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to make legal services accessible to everyone. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://lawhive.co.uk/about-us
+        title: About Us | Fixed Price Lawyers & Solicitors Online | Lawhive
+        publisher: Lawhive
+        accessed: 2026-12-31
+        kind: company
+        quote: At Lawhive, our mission is to make legal services accessible to everyone.

@@ -1,0 +1,22 @@
+id: nex
+name: Nex
+country: US
+website: https://nex.inc
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the company believes physical play is essential and therefore creates
+      immersive games. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nex.inc/
+        title: Nex - Imagine a new world of play.
+        publisher: Nex
+        accessed: 2026-12-31
+        kind: company
+        quote: Nex believes that physical play is essential. It’s fun, social, and the most natural way to
+          be physically active. Which is why we create immersive games and experiences that
+          transform your world into play.

@@ -1,0 +1,22 @@
+id: allen-control-systems
+name: Allen Control Systems
+country: US
+website: https://www.allencontrolsystems.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states a mission of creating autonomous precision weapon systems to
+      safeguard the military and allies. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.allencontrolsystems.com/company
+        title: Company
+        publisher: Allen Control Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: Mission statement Creating autonomous precision weapon systems to safeguard our military and
+          allies, ensuring dominance on every battlefield.

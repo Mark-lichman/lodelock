@@ -1,0 +1,22 @@
+id: hexagon-bio
+name: Hexagon Bio
+country: US
+website: https://www.hexagonbio.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - bold_goal
+    status: verified
+    summary: The company states an ambition to become the world-leading developer of human therapeutics
+      from metagenomes. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hexagonbio.com/company/
+        title: Company - Hexagon
+        publisher: Hexagon Bio
+        accessed: 2026-12-31
+        kind: company
+        quote: We have assembled leading technology- and life science-focused investors who believe in and
+          support our ambition to become the world-leading company in developing human therapeutics
+          from metagenomes.

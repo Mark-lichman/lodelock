@@ -1,0 +1,36 @@
+id: wayflyer
+name: Wayflyer
+country: IE
+website: https://www.wayflyer.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the CEO co-founded the company. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://wayflyer.com/about-us
+        title: About Wayflyer | Purpose-Built Financing for Consumer Brands
+        publisher: Wayflyer
+        accessed: 2026-12-31
+        kind: company
+        quote: Aidan is Wayflyer's CEO. He co-founded the company in 2019 to help fast-growing businesses
+          access the working capital needed to scale.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded to solve access to working capital for growing
+      consumer brands. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://wayflyer.com/about-us
+        title: About Wayflyer | Purpose-Built Financing for Consumer Brands
+        publisher: Wayflyer
+        accessed: 2026-12-31
+        kind: company
+        quote: "Wayflyer was founded by Aidan Corbett and Jack Pierse to solve the biggest problem for
+          growing consumer brands: access to working capital."

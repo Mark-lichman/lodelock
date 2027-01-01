@@ -1,0 +1,75 @@
+id: tom-s-of-maine
+name: Tom's of Maine
+country: XX
+website: https://www.tomsofmaine.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The company says it is a Certified B Corporation. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.tomsofmaine.com/
+        title: Natural Toothpaste, Deodorant, and Body Care - Tom's of Maine
+        publisher: Tom's of Maine
+        accessed: 2026-12-31
+        kind: company
+        quote: Proud to be a Certified B Corporation®.
+      - url: https://www.tomsofmaine.com/pages/our-mission
+        title: Our Mission – Tom's of Maine
+        publisher: Tom's of Maine
+        accessed: 2026-12-31
+        kind: company
+        quote: Tom’s of Maine is a certified B Corp.
+  ownership:
+    value: part of Colgate-Palmolive
+    tags:
+      - parent
+    status: verified
+    summary: The company says it became part of Colgate-Palmolive in 2006. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tomsofmaine.com/pages/who-we-are
+        title: Who We Are – Tom's of Maine
+        publisher: Tom's of Maine
+        accessed: 2026-12-31
+        kind: company
+        quote: We became a part of the Colgate-Palmolive company in 2006, and we’re proud to say that, as
+          part of joining, our policies, culture, and values would never change.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The company says it was founded to make products good for people and the planet, names
+      protecting nature as its goal, and describes parental leave for employees. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tomsofmaine.com/pages/who-we-are
+        title: Who We Are – Tom's of Maine
+        publisher: Tom's of Maine
+        accessed: 2026-12-31
+        kind: company
+        quote: The Tom’s of Maine company was founded to make products that are good for people and good for
+          the planet, and we stand by it.
+      - url: https://www.tomsofmaine.com/pages/our-mission
+        title: Our Mission – Tom's of Maine
+        publisher: Tom's of Maine
+        accessed: 2026-12-31
+        kind: company
+        quote: "Today, we are focusing our journey on one vital goal: Protecting nature for future
+          generations ."
+      - url: https://www.tomsofmaine.com/pages/careers
+        title: Careers - Tom's of Maine
+        publisher: Tom's of Maine
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe that the birth or adoption of a new child calls for time away from work, for
+          mothers and fathers alike. Our benefit allows for up to three weeks of paid time off for
+          new parents, and an additional 12 weeks of unpaid leave.

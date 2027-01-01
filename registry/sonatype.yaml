@@ -1,0 +1,40 @@
+id: sonatype
+name: Sonatype
+country: US
+website: https://sonatype.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: private equity-owned
+    tags:
+      - venture
+    status: verified
+    summary: A leadership biography says Vista Equity Partners acquired the company in 2019. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.sonatype.com/company
+        title: About Sonatype | Our Company & Leadership
+        publisher: Sonatype
+        accessed: 2027-01-01
+        kind: company
+        quote: Dave brings over 30 years of accounting, financial and strategic planning experience,
+          including over ten years as Sonatype’s CFO where his efforts helped lead the company from
+          an early start up to a significant growth acquisition by Vista Equity Partners in late
+          2019.
+  market_pressure:
+    value: private equity-owned
+    tags:
+      - medium
+    status: verified
+    summary: The company page says a private equity firm acquired the company in 2019. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.sonatype.com/company
+        title: About Sonatype | Our Company & Leadership
+        publisher: Sonatype
+        accessed: 2027-01-01
+        kind: company
+        quote: Dave brings over 30 years of accounting, financial and strategic planning experience,
+          including over ten years as Sonatype’s CFO where his efforts helped lead the company from
+          an early start up to a significant growth acquisition by Vista Equity Partners in late
+          2019.

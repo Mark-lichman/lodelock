@@ -1,0 +1,37 @@
+id: condor-software
+name: Condor Software
+country: US
+website: https://condorsoftware.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page attributes a statement about the company to its CEO and founder. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://condorsoftware.com/about
+        title: About Condor Software | Built by R&D Operators
+        publisher: Condor Software
+        speaker: Jennifer Kyle, CEO & Founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: “We're not just selling software. We're helping sponsors run trials with the speed, accuracy,
+          and control science demands.” Jennifer Kyle, CEO & Founder
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to help bring life-saving treatments to patients faster.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://condorsoftware.com/about
+        title: About Condor Software | Built by R&D Operators
+        publisher: Condor Software
+        accessed: 2026-12-31
+        kind: company
+        quote: "At Condor, our mission is simple: help bring life-saving treatments to patients faster by
+          empowering the innovators behind clinical breakthroughs."

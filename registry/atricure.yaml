@@ -1,0 +1,49 @@
+id: atricure
+name: AtriCure
+country: US
+website: https://atricure.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: extracted
+    summary: The history timeline says the company was listed on NASDAQ. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.atricure.com/history-timeline
+        title: History of AtriCure | Medical Device Innovation | AtriCure
+        publisher: AtriCure
+        accessed: 2026-12-31
+        kind: company
+        quote: AtriCure listed on NASDAQ
+  market_pressure:
+    value: listed on a stock exchange
+    tags:
+      - high
+    status: extracted
+    summary: The company says it is listed on NASDAQ. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://www.atricure.com/history-timeline
+        title: History of AtriCure | Medical Device Innovation | AtriCure
+        publisher: AtriCure
+        accessed: 2026-12-31
+        kind: company
+        quote: AtriCure listed on NASDAQ
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it works to heal patients and reduce the burden of atrial fibrillation
+      worldwide. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.atricure.com/about-atricure
+        title: About Us | Innovative Cardiac Device Company | AtriCure
+        publisher: AtriCure
+        accessed: 2026-12-31
+        kind: company
+        quote: We work to heal the lives of Patients, empower our People, and collaborate with our Partners
+          to reduce the burden of Afib worldwide.

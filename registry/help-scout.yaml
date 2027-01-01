@@ -1,0 +1,37 @@
+id: help-scout
+name: Help Scout
+country: US
+website: https://helpscout.com
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The terms of service describe the company as a Delaware public benefit corporation. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.helpscout.com/company/legal/terms-of-service/
+        title: Terms of Service - Help Scout
+        publisher: Help Scout
+        accessed: 2026-12-31
+        kind: company
+        quote: Help Scout PBC, a Delaware public benefit corporation
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - customer_support
+    status: verified
+    summary: The company describes its Copilot as an assistant that speeds up support inbox work and
+      drafts replies. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.helpscout.com/
+        title: "Help Scout: The AI-driven support platform for customer-first brands"
+        publisher: Help Scout
+        accessed: 2026-12-31
+        kind: company
+        quote: Copilot speeds up the extra Inbox work that drags response time down. Generate drafts instead
+          of checking past replies.

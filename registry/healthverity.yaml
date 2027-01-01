@@ -1,0 +1,38 @@
+id: healthverity
+name: HealthVerity
+country: US
+website: https://healthverity.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+      - people_commitment
+    status: verified
+    summary: The about page says why the company was started; the careers page names career growth as a
+      company value and says each team member should feel heard. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://healthverity.com/about-us/
+        title: About Us - HealthVerity
+        publisher: HealthVerity
+        accessed: 2026-12-31
+        kind: company
+        quote: HealthVerity was started because the healthcare industry needed a more accurate and reliable
+          way to combine disparate datasets (in a HIPAA-compliant manner) to reveal patient insights
+          and power innovation.
+      - url: https://healthverity.com/careers/
+        title: HealthVerity Careers
+        publisher: HealthVerity
+        accessed: 2026-12-31
+        kind: company
+        quote: Personal career growth is a company value.
+      - url: https://healthverity.com/careers/
+        title: HealthVerity Careers
+        publisher: HealthVerity
+        accessed: 2026-12-31
+        kind: company
+        quote: We pride ourselves on ensuring each team member at HealthVerity feels connected, validated
+          and heard.

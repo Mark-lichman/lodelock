@@ -1,0 +1,22 @@
+id: mode-mobile
+name: Mode Mobile
+country: US
+website: https://modemobile.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make screen time a source of income for everyday people.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.modemobile.com/
+        title: Mode Mobile
+        publisher: Mode Mobile
+        accessed: 2026-12-31
+        kind: company
+        quote: We unify high-engagement consumer apps under  EarnOS , our proprietary rewards and
+          monetization engine, with a mission to make screen time a source of income for everyday
+          people .

@@ -1,0 +1,90 @@
+id: kawartha-credit-union
+name: Kawartha Credit Union
+country: XX
+website: https://www.kawarthacu.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: division of Libro Credit Union, a member co-operative
+    tags:
+      - parent
+      - cooperative
+    status: extracted
+    summary: The site says Kawartha now operates as a division of Libro Credit Union Limited, and that
+      it is a financial co-operative whose members buy membership shares. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.kawarthacu.com/contact-us
+        title: Contact Us | Kawartha Financial Services
+        publisher: Kawartha Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Kawartha Credit Union is now operating as Kawartha Financial Services, a division of Libro
+          Credit Union Limited.
+      - url: https://www.kawarthacu.com/about
+        title: About Us
+        publisher: Kawartha Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Kawartha is a financial co-operative, and when you bank with Kawartha you become a member by
+          purchasing membership shares.
+  market_pressure:
+    value: low; member co-operative
+    tags:
+      - low
+    status: extracted
+    summary: The about page says customers become members by buying membership shares in the
+      co-operative. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.kawarthacu.com/about
+        title: About Us
+        publisher: Kawartha Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Kawartha is a financial co-operative, and when you bank with Kawartha you become a member by
+          purchasing membership shares.
+  capital_allocation:
+    value: shares profits with members and reinvests in communities
+    tags:
+      - balanced
+    status: extracted
+    summary: The about page says profits are distributed to members and invested back into communities.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.kawarthacu.com/about
+        title: About Us
+        publisher: Kawartha Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Kawartha distributes profits to our members in the form of profit shares and investment share
+          dividends.
+      - url: https://www.kawarthacu.com/about
+        title: About Us
+        publisher: Kawartha Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Kawartha invests profits back into the people, businesses and communities we serve.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: extracted
+    summary: The site states a purpose of strengthening financial well-being and says it is a Living
+      Wage Employer. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.kawarthacu.com/about
+        title: About Us
+        publisher: Kawartha Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Kawartha strengthens financial well-being for a better tomorrow
+      - url: https://www.kawarthacu.com/about/careers
+        title: Careers | Kawartha Financial Services
+        publisher: Kawartha Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Being a Living Wage Employer helps us support our employees’ financial well-being and
+          reinforces how we treat our employees with respect, care and have their best interests at
+          heart.

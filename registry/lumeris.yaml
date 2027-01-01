@@ -1,0 +1,22 @@
+id: lumeris
+name: Lumeris
+country: US
+website: https://www.lumeris.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: "The home page states the belief the company was founded on: that physicians deliver their
+      best care when the system supports them. Checked against the company's page, read in full on
+      2026-12-31."
+    sources:
+      - url: https://www.lumeris.com/
+        title: Lumeris | AI-powered Primary Care Transformation
+        publisher: Lumeris
+        accessed: 2026-12-31
+        kind: company
+        quote: "Lumeris was founded on a simple belief: physicians deliver their best care when the system
+          supports them."

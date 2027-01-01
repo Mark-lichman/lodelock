@@ -1,0 +1,41 @@
+id: langdock
+name: Langdock
+country: DE
+website: https://www.langdock.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its products are designed to let users augment and automate their work as
+      colleagues leave the workforce. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://langdock.com/about-us
+        title: About Langdock | Our Mission
+        publisher: Langdock
+        accessed: 2026-12-31
+        kind: company
+        quote: What ties all these products together is that they are all designed to enable our users to
+          augment and automate their work, compensating for human colleagues leaving the workforce
+          in the decades to come.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The founders say they started the company to help solve the challenge of an aging
+      workforce. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://langdock.com/about-us
+        title: About Langdock | Our Mission
+        publisher: Langdock
+        accessed: 2026-12-31
+        kind: company
+        quote: We founded Langdock to build software that helps solve our aging problem and its
+          corresponding challenge of sustaining and improving our quality of life.

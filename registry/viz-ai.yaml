@@ -1,0 +1,77 @@
+id: viz-ai
+name: Viz.Ai
+country: US
+website: https://www.viz.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The story page says two people founded the company in 2016, and a blog byline names one of
+      those founders as CEO. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.viz.ai/our-story
+        title: A new vision for healthcare with AI | About Viz.ai
+        publisher: Viz.Ai
+        accessed: 2026-12-31
+        kind: company
+        quote: Dr. Mansi joined forces with machine learning post-doc Dr. David Golan and together they
+          founded Viz.ai, in 2016, with a goal of using artificial intelligence to make healthcare
+          work faster and smarter.
+      - url: https://www.viz.ai/blog
+        title: Latest blog posts on AI-powered healthcare | Viz.ai
+        publisher: Viz.Ai
+        accessed: 2026-12-31
+        kind: company
+        quote: By Chris Mansi, MD, CEO, Viz.ai and Andrew M. Ibrahim, Chief Clinical Officer, Viz.ai At a
+          recent closed-door session at...
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The story page states the company's mission of increasing access to life-saving treatments;
+      the careers page says business growth brings career growth opportunities. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.viz.ai/our-story
+        title: A new vision for healthcare with AI | About Viz.ai
+        publisher: Viz.Ai
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to increase access to life-saving treatments.
+      - url: https://www.viz.ai/careers
+        title: Build a career with Viz.ai
+        publisher: Viz.Ai
+        accessed: 2026-12-31
+        kind: company
+        quote: With our business growth comes new career growth and development opportunities.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says its AI summaries surface guideline considerations for the care team to
+      review, and that clinicians can spend less time in the chart. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.viz.ai/
+        title: The leading healthcare AI platform | Viz.ai
+        publisher: Viz.Ai
+        accessed: 2026-12-31
+        kind: company
+        quote: Context-aware summaries synthesize EHR records, imaging reports, and clinical notes, and
+          surface guideline-based considerations (such as NCCN, ACC/AHA, GOLD) for the care team to
+          review — designed to support consistent care across sites.
+      - url: https://www.viz.ai/
+        title: The leading healthcare AI platform | Viz.ai
+        publisher: Viz.Ai
+        accessed: 2026-12-31
+        kind: company
+        quote: Clinicians who want to spend less time in the chart and more with patients.

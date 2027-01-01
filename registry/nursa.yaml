@@ -1,0 +1,20 @@
+id: nursa
+name: Nursa
+country: US
+website: https://nursa.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of having a nurse at the bedside of every patient in need.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://nursa.com/careers
+        title: "Corporate Careers at Nursa: Join Our Team"
+        publisher: Nursa
+        accessed: 2026-12-31
+        kind: company
+        quote: Join our mission to a nurse at the bedside of every patient in need.

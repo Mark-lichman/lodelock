@@ -1,0 +1,21 @@
+id: dat
+name: DAT
+country: US
+website: https://dat.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: business unit of Roper Technologies
+    tags:
+      - parent
+    status: verified
+    summary: The site says the company is a business unit of Roper Technologies. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dat.com/company/history
+        title: History - DAT
+        publisher: DAT
+        accessed: 2026-12-31
+        kind: company
+        quote: "Founded in 1978, DAT is a business unit of Roper Technologies (Nasdaq: ROP), a constituent
+          of the Nasdaq 100, S&P 500, and Fortune 500."

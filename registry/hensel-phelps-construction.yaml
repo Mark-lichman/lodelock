@@ -1,0 +1,52 @@
+id: hensel-phelps-construction
+name: Hensel Phelps Construction
+country: US
+website: https://www.henselphelps.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The careers page says the company is employee-owned and that each team member shares in its
+      success. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.henselphelps.com/careers/
+        title: Construction Jobs &amp; Employee Ownership | Hensel Phelps
+        publisher: Hensel Phelps Construction
+        accessed: 2026-12-31
+        kind: company
+        quote: As an employee-owned company, each member of the Hensel Phelps team shares in every success,
+          and plays an important role in the future of the company.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company describes itself as employee-owned. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.henselphelps.com/careers/
+        title: Construction Jobs &amp; Employee Ownership | Hensel Phelps
+        publisher: Hensel Phelps Construction
+        accessed: 2026-12-31
+        kind: company
+        quote: As an employee-owned company, each member of the Hensel Phelps team shares in every success,
+          and plays an important role in the future of the company.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - growth_culture
+    status: verified
+    summary: The careers page says the company invests in employees' growth through experience,
+      mentorship and development. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.henselphelps.com/careers/
+        title: Construction Jobs &amp; Employee Ownership | Hensel Phelps
+        publisher: Hensel Phelps Construction
+        accessed: 2026-12-31
+        kind: company
+        quote: You’re not just starting a job, you’re building a fulfilling career. We invest in your growth
+          with hands-on experience, mentorship and career development opportunities that empower you
+          to transform the industry.

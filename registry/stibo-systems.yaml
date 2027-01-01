@@ -1,0 +1,61 @@
+id: stibo-systems
+name: Stibo Systems
+country: DK
+website: https://www.stibosystems.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: foundation-owned through Stibo Software Group
+    tags:
+      - foundation
+      - parent
+    status: verified
+    summary: The company says it is part of Stibo Software Group and is ultimately owned by the Stibo
+      Foundation. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.stibosystems.com/company
+        title: "About Stibo Systems: Leading master data management experts"
+        publisher: Stibo Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: Stibo Systems is a privately held company and part of Stibo Software Group A/S, alongside its
+          sister company Stibo DX. The Stibo Group traces its history back to 1794 and is ultimately
+          owned by the Stibo Foundation.
+  market_pressure:
+    value: low, foundation-owned
+    tags:
+      - low
+    status: verified
+    summary: The company says it is privately held and ultimately owned by a foundation. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.stibosystems.com/company
+        title: "About Stibo Systems: Leading master data management experts"
+        publisher: Stibo Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: The Stibo Group traces its history back to 1794 and is ultimately owned by the Stibo
+          Foundation.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - long_term_intent
+      - growth_culture
+    status: verified
+    summary: The company says its independence and foundation ownership support a long-term perspective,
+      and that it invests in employees' growth. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.stibosystems.com/company
+        title: "About Stibo Systems: Leading master data management experts"
+        publisher: Stibo Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: Its independence and foundation ownership support a long-term perspective focused on
+          innovation, customer success, and sustainable growth.
+      - url: https://www.stibosystems.com/company/careers
+        title: "Join Stibo Systems: Careers in a People-Centric Company"
+        publisher: Stibo Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: We want you to thrive, so we invest heavily in your growth.

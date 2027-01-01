@@ -1,0 +1,52 @@
+id: analysis-and-numbers
+name: Analysis & Numbers
+country: XX
+website: https://ogtall.no
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: employee partners
+    tags:
+      - employees
+    status: verified
+    summary: The home page says all permanent employees are partners with equal pay and equal influence
+      on decisions, on a one employee, one vote basis. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.ogtall.no/
+        title: Analyse & Tall
+        publisher: Analysis & Numbers
+        accessed: 2026-12-31
+        kind: company
+        quote: Hos oss er alle faste medarbeidere partnere, alle får det samme i lønn og vi har lik mulighet
+          for innflytelse på virksomhetens beslutninger. Én medarbeider – én stemme.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The home page says all permanent employees are partners with equal influence on decisions.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ogtall.no/
+        title: Analyse & Tall
+        publisher: Analysis & Numbers
+        accessed: 2026-12-31
+        kind: company
+        quote: Hos oss er alle faste medarbeidere partnere, alle får det samme i lønn og vi har lik mulighet
+          for innflytelse på virksomhetens beslutninger.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The home page says the company replaced bosses and hierarchy with democratic management and
+      a flat structure. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ogtall.no/
+        title: Analyse & Tall
+        publisher: Analysis & Numbers
+        accessed: 2026-12-31
+        kind: company
+        quote: Vi har byttet ut sjefer og hierarki med demokratisk ledelse og flat struktur.

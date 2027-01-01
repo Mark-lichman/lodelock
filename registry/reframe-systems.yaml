@@ -1,0 +1,38 @@
+id: reframe-systems
+name: Reframe Systems
+country: US
+website: https://www.reframe.systems
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: extracted
+    summary: The company says its augmentation lets new workers perform specialized trades faster. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.reframe.systems/microfactory
+        title: Microfactory | Robotic Home Construction | Reframe Systems
+        publisher: Reframe Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: With augmentation, new entrants to the workforce can perform specialized trades 30% faster.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: extracted
+    summary: The company says it is building a faster, smarter and more sustainable housing system.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.reframe.systems/about
+        title: About Reframe | Climate Resilient Homes for All
+        publisher: Reframe Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re building the future of housing — a faster, smarter, and more sustainable system that
+          empowers people to live better.

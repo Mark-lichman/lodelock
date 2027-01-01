@@ -1,0 +1,34 @@
+id: orthoclinical
+name: Orthoclinical
+country: US
+website: https://www.quidelortho.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: A press release headline on the home page refers to a Nasdaq listing rule, indicating the
+      company is listed on Nasdaq. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.quidelortho.com/
+        title: English | QuidelOrtho
+        publisher: Orthoclinical
+        accessed: 2026-12-31
+        kind: company
+        quote: QuidelOrtho Announces Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)
+  market_pressure:
+    value: listed on Nasdaq
+    tags:
+      - high
+    status: verified
+    summary: A press release headline on the home page refers to a Nasdaq listing rule, indicating the
+      company is listed on Nasdaq. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.quidelortho.com/
+        title: English | QuidelOrtho
+        publisher: Orthoclinical
+        accessed: 2026-12-31
+        kind: company
+        quote: QuidelOrtho Announces Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)

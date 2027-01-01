@@ -1,0 +1,22 @@
+id: buspatrol
+name: BusPatrol
+country: US
+website: https://buspatrol.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The careers page states a mission to make the journey to and from school safer for every
+      student. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://buspatrol.com/careers/
+        title: Careers and Job Openings | BusPatrol
+        publisher: BusPatrol
+        accessed: 2026-12-31
+        kind: company
+        quote: At BusPatrol, we’re on a mission to make the journey to and from school safer for every
+          student.

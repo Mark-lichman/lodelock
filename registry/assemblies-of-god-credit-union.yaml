@@ -1,0 +1,50 @@
+id: assemblies-of-god-credit-union
+name: Assemblies of God Credit Union
+country: US
+website: https://agcu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned credit union
+    tags:
+      - cooperative
+    status: verified
+    summary: The company says it is owned by its members, not outside shareholders. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://agcu.org/welcome-to-banking-with-a-purpose/
+        title: Welcome to Banking With A Purpose - AGCU
+        publisher: Assemblies of God Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a credit union, AGCU is owned by its members—not outside shareholders.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says members own it and it has no outside shareholders. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://agcu.org/welcome-to-banking-with-a-purpose/
+        title: Welcome to Banking With A Purpose - AGCU
+        publisher: Assemblies of God Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a credit union, AGCU is owned by its members—not outside shareholders.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a mission of improving members' lives through financial services for
+      people, ministries and businesses tied to the Assemblies of God fellowship. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://agcu.org/
+        title: Assemblies of God Credit Union in Springfield, MO - AGCU
+        publisher: Assemblies of God Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to improve the lives of our members by providing financial solutions for
+          individuals, ministries, and businesses related to the Assemblies of God fellowship.

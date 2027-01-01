@@ -1,0 +1,49 @@
+id: liberty-federal-credit-union
+name: Liberty Federal Credit Union
+country: US
+website: https://www.libertyfcu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the credit union is owned and operated by its members. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.libertyfcu.org/about-us
+        title: About Us
+        publisher: Liberty Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Liberty FCU is owned and operated by our members
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The about page says the credit union is owned by its members. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.libertyfcu.org/about-us
+        title: About Us
+        publisher: Liberty Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Liberty FCU is owned and operated by our members
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The credit union states a mission of giving its members the greatest financial return.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.libertyfcu.org/about-us
+        title: About Us
+        publisher: Liberty Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: To provide financial products and services with the greatest financial return to the
+          membership.

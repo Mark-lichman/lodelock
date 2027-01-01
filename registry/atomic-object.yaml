@@ -1,0 +1,34 @@
+id: atomic-object
+name: Atomic Object
+country: US
+website: https://atomicobject.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The homepage says Atomic is an employee-owned company. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://atomicobject.com/
+        title: Custom Software Development Firm | Atomic Object
+        publisher: Atomic Object
+        accessed: 2026-12-31
+        kind: company
+        quote: Atomic is an employee-owned company, and we’ve been helping our clients succeed since 2001.
+  market_pressure:
+    value: low, employee-owned
+    tags:
+      - low
+    status: verified
+    summary: The page says the company is employee-owned, so no outside investors are named as owners.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://atomicobject.com/
+        title: Custom Software Development Firm | Atomic Object
+        publisher: Atomic Object
+        accessed: 2026-12-31
+        kind: company
+        quote: Atomic is an employee-owned company, and we’ve been helping our clients succeed since 2001.

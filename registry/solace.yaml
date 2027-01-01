@@ -1,0 +1,29 @@
+id: solace
+name: Solace
+country: XX
+website: https://www.solace.health
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company says why it was started and states a mission to empower patients and improve
+      the U.S. healthcare system. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.solace.health/about
+        title: Solace | About Us
+        publisher: Solace
+        accessed: 2026-12-31
+        kind: company
+        quote: We started Solace to change the landscape of healthcare education in the US.
+      - url: https://www.solace.health/careers
+        title: Patient Advocate Careers & Jobs | Solace
+        publisher: Solace
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re an early-stage startup on a mission to empower patients, improve outcomes, and restore
+          the promise of the U.S. healthcare system.

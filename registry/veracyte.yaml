@@ -1,0 +1,36 @@
+id: veracyte
+name: Veracyte
+country: US
+website: https://veracyte.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The company says its shares trade on the Nasdaq Global Market. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.veracyte.com/company/about-veracyte/
+        title: About Veracyte – A Global Cancer Diagnostics Company
+        publisher: Veracyte
+        accessed: 2027-01-01
+        kind: company
+        quote: Investors can trade Veracyte publicly on the Nasdaq Global Market under the ticker symbol
+          VCYT. The company went public in October 2013.
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: verified
+    summary: The company is listed on Nasdaq. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.veracyte.com/company/about-veracyte/
+        title: About Veracyte – A Global Cancer Diagnostics Company
+        publisher: Veracyte
+        accessed: 2027-01-01
+        kind: company
+        quote: Investors can trade Veracyte publicly on the Nasdaq Global Market under the ticker symbol
+          VCYT.

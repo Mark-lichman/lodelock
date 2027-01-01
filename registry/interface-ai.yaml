@@ -1,0 +1,42 @@
+id: interface-ai
+name: interface.ai
+country: US
+website: https://interface.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The product page quotes a person titled Founder and CEO of the company. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://interface.ai/solutions/agentic-contact-center-nexus
+        title: Agentic AI Contact Center for Banking | interface.ai
+        publisher: interface.ai
+        speaker: Srinivas Njay, Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: It is the end of call routing as the industry knows it. ” Srinivas Njay Founder & CEO,
+          interface.ai
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - call_center
+    status: verified
+    summary: The company describes a contact center where a person steps in for judgement when AI leads,
+      and AI handles busywork when a person leads. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://interface.ai/solutions/agentic-contact-center-nexus
+        title: Agentic AI Contact Center for Banking | interface.ai
+        publisher: interface.ai
+        accessed: 2026-12-31
+        kind: company
+        quote: An AI-first contact center with a human in the loop on both sides. When AI leads, a person
+          steps in for seconds of judgment. When a person leads, AI handles the busywork behind the
+          scenes.

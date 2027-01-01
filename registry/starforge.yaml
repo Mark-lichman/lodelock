@@ -1,0 +1,24 @@
+id: starforge
+name: Starforge
+country: DE
+website: https://starforge.energy
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The home page says the remaining task is to make fusion reactors affordable, simple to
+      service and quick to deploy, so the world can run on abundant power. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.starforge.energy/
+        title: Starforge – Factory-made fusion reactors
+        publisher: Starforge
+        accessed: 2026-12-31
+        kind: company
+        quote: We build on that work. What remains is to make fusion reactors affordable to manufacture,
+          simple to service and quick to deploy, so the world can run on machines that produce
+          abundant power for decades.

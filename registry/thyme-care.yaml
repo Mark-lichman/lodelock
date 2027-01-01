@@ -1,0 +1,65 @@
+id: thyme-care
+name: Thyme Care
+country: US
+website: https://www.thymecare.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: under a parent company
+    tags:
+      - parent
+    status: verified
+    summary: The home page announces Thyme Companies as a new parent organization. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.thymecare.com/
+        title: Personalized cancer navigation and support | Thyme Care
+        publisher: Thyme Care
+        accessed: 2026-12-31
+        kind: company
+        quote: Thyme Care Closes $125M Series E and Announces Thyme Companies, new parent organization
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company announces a Series E funding round. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://www.thymecare.com/
+        title: Personalized cancer navigation and support | Thyme Care
+        publisher: Thyme Care
+        accessed: 2026-12-31
+        kind: company
+        quote: Thyme Care Closes $125M Series E and Announces Thyme Companies, new parent organization
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+      - values_trace
+      - people_commitment
+    status: verified
+    summary: The careers page states an aim of transforming cancer care, says company values anchor
+      business decisions and commits to parental leave. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.thymecare.com/company/careers
+        title: Careers | Thyme Care
+        publisher: Thyme Care
+        accessed: 2026-12-31
+        kind: company
+        quote: We're a startup that's transforming the cancer care journey and experience.
+      - url: https://www.thymecare.com/company/careers
+        title: Careers | Thyme Care
+        publisher: Thyme Care
+        accessed: 2026-12-31
+        kind: company
+        quote: They anchor our business decisions, including how we grow, the products we make, and the
+          paths we choose—or don’t choose.
+      - url: https://www.thymecare.com/company/careers
+        title: Careers | Thyme Care
+        publisher: Thyme Care
+        accessed: 2026-12-31
+        kind: company
+        quote: We encourage parents to take the time they need by offering a generous parental leave—16
+          weeks for either parent.

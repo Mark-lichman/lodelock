@@ -1,0 +1,22 @@
+id: vertex-service-partners
+name: Vertex Service Partners
+country: US
+website: https://vertexservicepartners.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to build a people-first platform for teams, customers and
+      communities. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://vertexservicepartners.com/careers/
+        title: Career Opportunities | Vertex Service Partners
+        publisher: Vertex Service Partners
+        accessed: 2027-01-01
+        kind: company
+        quote: Powered by a network of rapidly growing home service brands, we’re on a mission to build a
+          people-first platform that drives lasting value—for our teams, our customers, and our
+          communities.

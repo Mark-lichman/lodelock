@@ -1,0 +1,64 @@
+id: point-digital-finance-inc
+name: Point Digital Finance, Inc.
+country: US
+website: https://point.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company is backed by named investors. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://point.com/careers
+        title: Looking for Fintech job in a fast growth company? | Work at Point
+        publisher: Point Digital Finance, Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: We are a fast-growing startup backed by top investors like WestCap and Andreessen Horowitz.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the CEO. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://point.com/about
+        title: We're making homeownership more valuable for everyone | Meet Point
+        publisher: Point Digital Finance, Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: Lim, the CEO and cofounder of Point, wants to make it easier for people to tap into that
+          wealth.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The careers page says the company is backed by named investors. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://point.com/careers
+        title: Looking for Fintech job in a fast growth company? | Work at Point
+        publisher: Point Digital Finance, Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: We are a fast-growing startup backed by top investors like WestCap and Andreessen Horowitz.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a goal of making homeownership more valuable and accessible. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://point.com/about
+        title: We're making homeownership more valuable for everyone | Meet Point
+        publisher: Point Digital Finance, Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: "We’re working together towards one common goal: making homeownership more valuable and
+          accessible."

@@ -1,0 +1,52 @@
+id: serval
+name: Serval
+country: US
+website: https://www.serval.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company raised a Series C led by Sequoia. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.serval.com/careers
+        title: Careers at Serval
+        publisher: Serval
+        accessed: 2026-12-31
+        kind: company
+        quote: We just raised a $150M Series C at a $3B valuation, led by Sequoia. That brings our total
+          funding to $277M from the world's best investors.
+  market_pressure:
+    value: medium, venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it has venture investors. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.serval.com/careers
+        title: Careers at Serval
+        publisher: Serval
+        accessed: 2026-12-31
+        kind: company
+        quote: We just raised a $150M Series C at a $3B valuation, led by Sequoia.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its employee support platform gets people out of the ticket queue and back
+      to work they enjoy. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.serval.com/careers
+        title: Careers at Serval
+        publisher: Serval
+        accessed: 2026-12-31
+        kind: company
+        quote: We're building the AI platform for employee support. We help everyone get out of the ticket
+          queue and back to the work they enjoy.

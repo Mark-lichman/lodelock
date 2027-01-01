@@ -1,0 +1,37 @@
+id: chipagents
+name: ChipAgents
+country: US
+website: https://chipagents.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The home page refers to the company's Founder and CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://chipagents.ai/
+        title: ChipAgents | The agentic foundation for semiconductor design
+        publisher: ChipAgents
+        accessed: 2026-12-31
+        kind: company
+        quote: Hear how ChipAgents accelerates physical AI and custom silicon innovations from our Founder &
+          CEO, William Wang.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says its AI agents design, verify and debug chips alongside engineers.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://chipagents.ai/
+        title: ChipAgents | The agentic foundation for semiconductor design
+        publisher: ChipAgents
+        accessed: 2026-12-31
+        kind: company
+        quote: AI agents that design, verify, and debug chips alongside your engineers.

@@ -1,0 +1,37 @@
+id: equip-health
+name: Equip
+country: US
+website: https://equip.health
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page says a co-founder is the CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://equip.health/company
+        title: Our Company
+        publisher: Equip
+        accessed: 2026-12-31
+        kind: company
+        quote: Kristina Saffran is the CEO of Equip and co-founded Equip based on her previous experience
+          recovering from anorexia.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says it was built with a mission to provide effective eating disorder
+      treatment to everyone who needs it. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://equip.health/company
+        title: Our Company
+        publisher: Equip
+        accessed: 2026-12-31
+        kind: company
+        quote: "In 2019, they built Equip, doing so with a clear, ambitious, and urgent mission: to provide
+          eating disorder treatment that works to everyone who needs it."

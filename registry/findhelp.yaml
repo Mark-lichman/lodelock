@@ -1,0 +1,64 @@
+id: findhelp
+name: Findhelp
+country: US
+website: https://company.findhelp.com
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The footer says the company is a Public Benefit Corporation. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://company.findhelp.com/
+        title: Social Care Technology
+        publisher: Findhelp
+        accessed: 2026-12-31
+        kind: company
+        quote: Findhelp, a Public Benefit Corporation
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The company says it is a certified B Corp. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://company.findhelp.com/about/careers/
+        title: Careers at Findhelp - Findhelp
+        publisher: Findhelp
+        accessed: 2026-12-31
+        kind: company
+        quote: As a certified B Corp, we are driven to do good, powered by tech, and looking for passionate
+          people to join our team.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: A company page identifies the founder as CEO. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://company.findhelp.com/resources/storytelling/
+        title: Findhelp’s Storytelling Initiative - Findhelp
+        publisher: Findhelp
+        accessed: 2026-12-31
+        kind: company
+        quote: Erine Gray, Founder and CEO of Findhelp
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to connect all people and the programs that serve them.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://company.findhelp.com/about/
+        title: About - Findhelp
+        publisher: Findhelp
+        accessed: 2026-12-31
+        kind: company
+        quote: At Findhelp, our mission is to connect all people and the programs that serve them, with
+          dignity and ease .

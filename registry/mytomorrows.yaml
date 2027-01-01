@@ -1,0 +1,70 @@
+id: mytomorrows
+name: Mytomorrows
+country: NL
+website: https://mytomorrows.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: equity growth investors
+    tags:
+      - venture
+    status: extracted
+    summary: The blog says the company closed 25 million euros in equity growth funding. Found by Claude
+      on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://mytomorrows.com/blog/
+        title: Resources, insights, case studies &amp; more | myTomorrows
+        publisher: Mytomorrows
+        accessed: 2026-12-31
+        kind: company
+        quote: myTomorrows closes €25 million in equity growth funding to accelerate how emerging therapies
+          reach the patients who need them most.
+  market_pressure:
+    value: equity growth funded
+    tags:
+      - medium
+    status: extracted
+    summary: The blog says the company closed 25 million euros in equity growth funding. Found by Claude
+      on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://mytomorrows.com/blog/
+        title: Resources, insights, case studies &amp; more | myTomorrows
+        publisher: Mytomorrows
+        accessed: 2026-12-31
+        kind: company
+        quote: myTomorrows closes €25 million in equity growth funding to accelerate how emerging therapies
+          reach the patients who need them most.
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+      - founder_values
+    status: verified
+    summary: The founder says he started the company to create an easier and faster way for patients to
+      access treatments in development, and the company states its purpose as better and earlier
+      access to all treatment options. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://mytomorrows.com/about-mytomorrows/
+        title: About myTomorrows | Helping patients access treatments
+        publisher: Mytomorrows
+        speaker: Ronald Brus, MD, myTomorrows founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: I decided this had to change. I dedicated myself to creating an easier and faster way for
+          patients to access treatments in development.
+      - url: https://mytomorrows.com/about-mytomorrows/
+        title: About myTomorrows | Helping patients access treatments
+        publisher: Mytomorrows
+        speaker: Ronald Brus, MD, myTomorrows founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: "Our guiding principle remains the same: we believe every patient should have access to all
+          possible treatment options."
+      - url: https://mytomorrows.com/about-mytomorrows/
+        title: About myTomorrows | Helping patients access treatments
+        publisher: Mytomorrows
+        accessed: 2026-12-31
+        kind: company
+        quote: Our purpose is to enable better and earlier access to all possible treatment options.

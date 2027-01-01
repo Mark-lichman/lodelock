@@ -1,0 +1,104 @@
+id: healthleap
+name: Healthleap
+country: US
+website: https://healthleap.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is backed by two venture capital firms. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://healthleap.ai/about
+        title: About Healthleap
+        publisher: Healthleap
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed for the long term by Sequoia Capital and First Round Capital.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page names venture capital backers. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://healthleap.ai/about
+        title: About Healthleap
+        publisher: Healthleap
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed for the long term by Sequoia Capital and First Round Capital.
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://healthleap.ai/about
+        title: About Healthleap
+        publisher: Healthleap
+        accessed: 2026-12-31
+        kind: company
+        quote: Josiah Meyer Co-founder & CEO
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page says the company was started by a dietitian and her brother to build a
+      safety net for missed patients, and states a mission that no patient who could be helped slips
+      through unseen. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://healthleap.ai/about
+        title: About Healthleap
+        publisher: Healthleap
+        accessed: 2026-12-31
+        kind: company
+        quote: "Healthleap was started by a dietitian and her brother to build exactly that: a safety net
+          that catches the patients manual processes would otherwise miss."
+      - url: https://healthleap.ai/about
+        title: About Healthleap
+        publisher: Healthleap
+        accessed: 2026-12-31
+        kind: company
+        quote: Make sure no patient who could be helped slips through unseen.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its AI screening supports dietitians' assessments, leaves clinical
+      decisions with clinicians, and does not replace downstream documentation and coding workflows.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://healthleap.ai/
+        title: Healthleap | Inpatient Risk Screening
+        publisher: Healthleap
+        accessed: 2026-12-31
+        kind: company
+        quote: Its risk signals support registered dietitians' assessments. Clinicians remain responsible
+          for clinical decisions and patient care.
+      - url: https://healthleap.ai/
+        title: Healthleap | Inpatient Risk Screening
+        publisher: Healthleap
+        accessed: 2026-12-31
+        kind: company
+        quote: Healthleap identifies at-risk patients on day one, before CDI and coding workflows can
+          engage. We don't replace them; we feed them a cleaner, earlier signal.
+      - url: https://healthleap.ai/about
+        title: About Healthleap
+        publisher: Healthleap
+        accessed: 2026-12-31
+        kind: company
+        quote: We built Healthleap to carry the impossible reading task so clinical teams can spend their
+          judgment where it counts.

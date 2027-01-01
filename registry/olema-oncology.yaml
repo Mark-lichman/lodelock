@@ -1,0 +1,34 @@
+id: olema-oncology
+name: Olema Oncology
+country: US
+website: https://olema.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The company's release gives its Nasdaq ticker. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://olema.com/
+        title: Olema Oncology | Advancing Metastatic Breast Cancer Care
+        publisher: Olema Oncology
+        accessed: 2026-12-31
+        kind: company
+        quote: "Olema Oncology, Inc. (“Olema,” Nasdaq: OLMA), a clinical-stage biopharmaceutical company"
+  market_pressure:
+    value: listed on Nasdaq
+    tags:
+      - high
+    status: verified
+    summary: The company is listed on Nasdaq. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://olema.com/
+        title: Olema Oncology | Advancing Metastatic Breast Cancer Care
+        publisher: Olema Oncology
+        accessed: 2026-12-31
+        kind: company
+        quote: "Olema Oncology, Inc. (“Olema,” Nasdaq: OLMA), a clinical-stage biopharmaceutical company"

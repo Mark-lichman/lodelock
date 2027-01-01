@@ -1,0 +1,23 @@
+id: synaptrix-labs
+name: Synaptrix Labs
+country: US
+website: https://www.synaptrix-labs.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - bold_goal
+    status: verified
+    summary: The home page says the company believes its non-invasive brain-computer interface systems
+      will reach capabilities comparable to implants within this decade. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.synaptrix-labs.com/
+        title: Synaptrix | Advancing the Future of Neural Interfaces
+        publisher: Synaptrix Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: At Synaptrix, we are creating new kinds of AI to push the frontier of non-invasive
+          brain-computer interfaces. We believe that within this decade, our systems will reach
+          capabilities comparable to implants.

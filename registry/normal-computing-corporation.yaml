@@ -1,0 +1,49 @@
+id: normal-computing-corporation
+name: Normal Computing Corporation
+country: US
+website: https://normalcomputing.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company has raised funding, with a strategic round led by a named
+      investment fund. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://normalcomputing.com/about
+        title: About - Normal Computing
+        publisher: Normal Computing Corporation
+        accessed: 2026-12-31
+        kind: company
+        quote: funding raised. Strategic round led by Samsung Catalyst.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page says a strategic funding round was led by a named investment fund. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://normalcomputing.com/about
+        title: About - Normal Computing
+        publisher: Normal Computing Corporation
+        accessed: 2026-12-31
+        kind: company
+        quote: funding raised. Strategic round led by Samsung Catalyst.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to power human progress with new device physics. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://normalcomputing.com/about
+        title: About - Normal Computing
+        publisher: Normal Computing Corporation
+        accessed: 2026-12-31
+        kind: company
+        quote: Above all, we stay relentlessly focused on our mission to power human progress with new
+          device physics.

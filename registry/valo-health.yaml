@@ -1,0 +1,21 @@
+id: valo-health
+name: Valo Health
+country: US
+website: https://valohealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to transform drug discovery using AI. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.valohealth.com/company/careers
+        title: Valo | Careers
+        publisher: Valo Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to transform drug discovery through AI-enabled human causal biology and
+          predictive chemistry.

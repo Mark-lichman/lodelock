@@ -1,0 +1,63 @@
+id: roboflow
+name: Roboflow
+country: US
+website: https://roboflow.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is supported by investors and lists venture firms among
+      them. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://roboflow.com/about
+        title: About | Roboflow
+        publisher: Roboflow
+        accessed: 2026-12-31
+        kind: company
+        quote: Roboflow is proud to be supported by investors at the forefront of AI technology and
+          developer tools. Our investors include the co-founders of OpenAI, Stripe, Firebase,
+          Segment, and more.
+      - url: https://roboflow.com/about
+        title: About | Roboflow
+        publisher: Roboflow
+        accessed: 2026-12-31
+        kind: company
+        quote: Google Ventures Craft Ventures
+  market_pressure:
+    value: medium, venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it has outside investors, including venture firms. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://roboflow.com/about
+        title: About | Roboflow
+        publisher: Roboflow
+        accessed: 2026-12-31
+        kind: company
+        quote: Roboflow is proud to be supported by investors at the forefront of AI technology and
+          developer tools.
+      - url: https://roboflow.com/about
+        title: About | Roboflow
+        publisher: Roboflow
+        accessed: 2026-12-31
+        kind: company
+        quote: Google Ventures Craft Ventures
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make the world programmable. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://roboflow.com/about
+        title: About | Roboflow
+        publisher: Roboflow
+        accessed: 2026-12-31
+        kind: company
+        quote: We are on a mission to make the world programmable.

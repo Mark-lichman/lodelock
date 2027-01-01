@@ -1,0 +1,20 @@
+id: consumer-reports
+name: Consumer Reports
+country: US
+website: https://consumerreports.org
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The membership page says the organization is an independent nonprofit. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.consumerreports.org/membership/
+        title: Join Consumer Reports - Consumer Reports
+        publisher: Consumer Reports
+        accessed: 2026-12-31
+        kind: company
+        quote: As an independent, nonprofit organization, Consumer Reports is a trusted partner to millions.

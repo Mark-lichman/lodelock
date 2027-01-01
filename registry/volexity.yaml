@@ -1,0 +1,22 @@
+id: volexity
+name: Volexity
+country: US
+website: https://www.volexity.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded on the belief that cybersecurity's future depends on
+      mastering data in volatile memory. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.volexity.com/company/about-us/
+        title: About | Memory Forensics, Memory Analysis, Cybersecurity & DFIR | Volexity
+        publisher: Volexity
+        accessed: 2027-01-01
+        kind: company
+        quote: Volexity was founded on the belief that the future of cybersecurity will depend on the
+          industry’s ability to master the data found in volatile memory.

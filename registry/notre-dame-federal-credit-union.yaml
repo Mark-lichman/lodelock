@@ -1,0 +1,80 @@
+id: notre-dame-federal-credit-union
+name: Notre Dame Federal Credit Union
+country: US
+website: https://notredamefcu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned credit union
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says the credit union is owned by its members, not by stockholders. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://notredamefcu.com/
+        title: Home - Notre Dame Federal Credit Union
+        publisher: Notre Dame Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Unlike a traditional bank owned by stockholders, Notre Dame FCU is owned by members.
+  market_pressure:
+    value: low, owned by members
+    tags:
+      - low
+    status: verified
+    summary: The credit union is owned by its members rather than stockholders. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://notredamefcu.com/
+        title: Home - Notre Dame Federal Credit Union
+        publisher: Notre Dame Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Unlike a traditional bank owned by stockholders, Notre Dame FCU is owned by members.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The company describes itself as a not-for-profit cooperative. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://notredamefcu.com/
+        title: Home - Notre Dame Federal Credit Union
+        publisher: Notre Dame Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a not-for-profit cooperative, we reinvest our profits in our Members and in our
+          communities.
+  capital_allocation:
+    value: reinvests profits in members and communities
+    tags:
+      - reinvest
+    status: verified
+    summary: The site states that profits are reinvested in members and communities. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://notredamefcu.com/
+        title: Home - Notre Dame Federal Credit Union
+        publisher: Notre Dame Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a not-for-profit cooperative, we reinvest our profits in our Members and in our
+          communities.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The site states a mission of financial empowerment for members and betterment of
+      communities. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://notredamefcu.com/about/
+        title: About - Notre Dame Federal Credit Union
+        publisher: Notre Dame Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe that by providing our Members with access to a full array of financial resources,
+          combined with honest advice and education , we can provide them with financial empowerment
+          to enrich their lives and contribute to the betterment of the communities we serve.

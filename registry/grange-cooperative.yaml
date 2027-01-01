@@ -1,0 +1,21 @@
+id: grange-cooperative
+name: Grange Cooperative
+country: US
+website: https://www.grangecoop.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says farmers formed the cooperative to support local agriculture. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.grangecoop.com/about-us/
+        title: About Grange Co-op
+        publisher: Grange Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: "In 1934, ninety-nine Rogue Valley farmers each invested $10 to form a cooperative with a
+          simple goal: support local agriculture."

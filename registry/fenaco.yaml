@@ -1,0 +1,21 @@
+id: fenaco
+name: Fenaco
+country: XX
+website: https://www.fenaco.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: agricultural cooperative
+    tags:
+      - cooperative
+    status: extracted
+    summary: The home page says fenaco is an agricultural cooperative. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.fenaco.com/
+        title: "fenaco Genossenschaft: de la terre à la table"
+        publisher: Fenaco
+        accessed: 2026-12-31
+        kind: company
+        quote: Die fenaco ist eine Agrargenossenschaft mit 150-jähriger Idee.

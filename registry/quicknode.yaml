@@ -1,0 +1,48 @@
+id: quicknode
+name: Quicknode
+country: US
+website: https://www.quicknode.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names Y Combinator, Tiger Global, SoftBank and others as backers. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.quicknode.com/about
+        title: About Quicknode | Blockchain Data and Transaction Execution
+        publisher: Quicknode
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Y Combinator (W21), 50T, Tiger Global, SoftBank, 776, QED Investors
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the company's CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.quicknode.com/about
+        title: About Quicknode | Blockchain Data and Transaction Execution
+        publisher: Quicknode
+        accessed: 2026-12-31
+        kind: company
+        quote: Alex Nabutovsky is Co-Founder and CEO.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states venture investors back it. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.quicknode.com/about
+        title: About Quicknode | Blockchain Data and Transaction Execution
+        publisher: Quicknode
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Y Combinator (W21), 50T, Tiger Global, SoftBank, 776, QED Investors

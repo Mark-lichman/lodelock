@@ -1,0 +1,21 @@
+id: textlayer
+name: TextLayer
+country: CA
+website: https://textlayer.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company was started because it sees AI reliability and trust as
+      the central work. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.textlayer.ai/careers
+        title: Careers | TextLayer
+        publisher: TextLayer
+        accessed: 2026-12-31
+        kind: company
+        quote: While most companies treat AI reliability as an afterthought, we think it's the actual work.
+          That's why we started Textlayer.

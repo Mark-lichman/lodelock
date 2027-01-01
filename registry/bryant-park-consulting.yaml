@@ -1,0 +1,21 @@
+id: bryant-park-consulting
+name: Bryant Park Consulting
+country: US
+website: https://bryantparkconsulting.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The company says it committed at its founding to putting its people first. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.bryantparkconsulting.com/about-us
+        title: Bryant Park Consulting
+        publisher: Bryant Park Consulting
+        accessed: 2027-01-01
+        kind: company
+        quote: From the founding of Bryant Park Consulting in 2021, we committed to putting our people
+          first.

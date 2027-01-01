@@ -1,0 +1,21 @@
+id: oneoncology
+name: OneOncology
+country: US
+website: https://oneoncology.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help independent physicians transform specialty care and
+      remain independent. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.oneoncology.com/
+        title: "OneOncology: Oncologist Network for Community-Based Cancer Care"
+        publisher: OneOncology
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to empower independent physicians to transform specialty care, remain
+          independent and deliver world-class care close to where patients live and work.

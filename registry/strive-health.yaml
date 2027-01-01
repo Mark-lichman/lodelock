@@ -1,0 +1,102 @@
+id: strive-health
+name: Strive Health
+country: US
+website: https://strivehealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page says the company is backed by investors, including venture funds. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://strivehealth.com/company/
+        title: About Strive Health Company
+        publisher: Strive Health
+        accessed: 2026-12-31
+        kind: company
+        quote: With a team of 800 “Strivers,” Strive has been recognized as a best place to work and is
+          backed by top investors, including NEA, CapitalG (Alphabet), CVS Health Ventures and Town
+          Hall Ventures.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company page says the company is backed by venture investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://strivehealth.com/company/
+        title: About Strive Health Company
+        publisher: Strive Health
+        accessed: 2026-12-31
+        kind: company
+        quote: With a team of 800 “Strivers,” Strive has been recognized as a best place to work and is
+          backed by top investors, including NEA, CapitalG (Alphabet), CVS Health Ventures and Town
+          Hall Ventures.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page says a co-founder is the CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://strivehealth.com/company/
+        title: About Strive Health Company
+        publisher: Strive Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Chris is the co-founder and CEO of Strive Health.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The company says it is redefining care for people with kidney disease and describes paid
+      leave and professional development support for staff. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://strivehealth.com/
+        title: Transforming Kidney Care - Strive Health
+        publisher: Strive Health
+        accessed: 2026-12-31
+        kind: company
+        quote: At Strive, we’re redefining care and elevating life for people with kidney disease and
+          complex chronic conditions.
+      - url: https://strivehealth.com/
+        title: Transforming Kidney Care - Strive Health
+        publisher: Strive Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Our 12 weeks of paid birth giving leave and four weeks of paid bonding leave start day one.
+          We provide a four-week paid sabbatical after five years to return recharged.
+      - url: https://strivehealth.com/
+        title: Transforming Kidney Care - Strive Health
+        publisher: Strive Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Strive supports growth through annual professional development reimbursements, paid time off
+          for clinical licensure requirements and tuition discounts through CSU Global.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says its machine learning technology helps clinicians create care plans.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://strivehealth.com/
+        title: Transforming Kidney Care - Strive Health
+        publisher: Strive Health
+        accessed: 2026-12-31
+        kind: company
+        quote: A kidney disease-specific, machine learning technology that helps clinicians create
+          individualized care plans that optimize clinical outcomes.

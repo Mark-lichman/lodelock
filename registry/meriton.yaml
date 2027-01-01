@@ -1,0 +1,36 @@
+id: meriton
+name: Meriton
+country: US
+website: https://meriton.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by leaders and employees
+    tags:
+      - employees
+    status: verified
+    summary: The about page says the company is independently owned by its leaders and employees.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://meriton.com/about/
+        title: About - Meriton
+        publisher: Meriton
+        accessed: 2026-12-31
+        kind: company
+        quote: We are independently owned by Meriton leaders and employees who have a vested stake in our
+          shared success over the long-term.
+  market_pressure:
+    value: owned by leaders and employees
+    tags:
+      - low
+    status: verified
+    summary: The company says its leaders and employees own it. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://meriton.com/about/
+        title: About - Meriton
+        publisher: Meriton
+        accessed: 2026-12-31
+        kind: company
+        quote: We are independently owned by Meriton leaders and employees who have a vested stake in our
+          shared success over the long-term.

@@ -1,0 +1,21 @@
+id: ready
+name: Ready
+country: US
+website: https://www.ready.net
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The careers page commits to taking care of its people through benefits, pay and chances to
+      grow. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ready.net/careers
+        title: Ready.net | Careers
+        publisher: Ready
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe great work starts with taking care of our people through thoughtful benefits,
+          competitive compensation, and opportunities to grow.

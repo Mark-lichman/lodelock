@@ -1,0 +1,50 @@
+id: zable
+name: Zable
+country: GB
+website: https://zable.co.uk
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page names the founders and lists one of them as Chief Executive Officer. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://zable.co.uk/about-us
+        title: About Zable | Zable UK
+        publisher: Zable
+        accessed: 2026-12-31
+        kind: company
+        quote: Martin Kissinger Co-Founder & Chief Executive Officer
+      - url: https://zable.co.uk/about-us
+        title: About Zable | Zable UK
+        publisher: Zable
+        accessed: 2026-12-31
+        kind: company
+        quote: Founders Martin Kissinger, Victoria van Lennep, Jakob Schwarz and Paul Pamment saw too many
+          people being shut out of credit and loans by one-size-fits-all credit scoring.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the founders saw many people shut out of credit and built their own
+      technology in response. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://zable.co.uk/about-us
+        title: About Zable | Zable UK
+        publisher: Zable
+        accessed: 2026-12-31
+        kind: company
+        quote: Founders Martin Kissinger, Victoria van Lennep, Jakob Schwarz and Paul Pamment saw too many
+          people being shut out of credit and loans by one-size-fits-all credit scoring.
+      - url: https://zable.co.uk/about-us
+        title: About Zable | Zable UK
+        publisher: Zable
+        accessed: 2026-12-31
+        kind: company
+        quote: "So they started building something radically different: their own technology, using AI to
+          understand how people really manage their money, and drawing on more open banking data
+          than anyone else."

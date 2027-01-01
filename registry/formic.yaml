@@ -1,0 +1,48 @@
+id: formic
+name: Formic
+country: US
+website: https://formic.co
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - replaces_roles
+      replaces:
+        - other
+    status: verified
+    summary: The home page says the company's robots automate hard-to-fill roles without adding
+      headcount risk. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://formic.co/
+        title: Formic | Full Service Automation for Manufacturers
+        publisher: Formic
+        accessed: 2026-12-31
+        kind: company
+        quote: Mid-market CPG operators are losing 25–40% of their workforce annually on the
+          worst-positioned tasks. Formic automates exactly those roles, without adding headcount
+          risk.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - long_term_intent
+    status: verified
+    summary: The careers page states why the company exists and says it is building an organization
+      meant to last generations. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://formic.co/careers
+        title: Careers | Formic
+        publisher: Formic
+        accessed: 2026-12-31
+        kind: company
+        quote: Formic exists to create a world of abundance by outsourcing the drudgery of work to robots so
+          that humans can be unleashed to do the creative, imaginative, collaborative, satisfying,
+          society-advancing work we’re meant to do.
+      - url: https://formic.co/careers
+        title: Careers | Formic
+        publisher: Formic
+        accessed: 2026-12-31
+        kind: company
+        quote: We're building an organization meant to last generations, where the people here today become
+          the leaders of tomorrow.

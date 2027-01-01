@@ -1,0 +1,22 @@
+id: apollo
+name: Apollo
+country: US
+website: https://www.apollo.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The site states a mission of democratizing growth by giving businesses go-to-market
+      capabilities. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.apollo.io/llm-info
+        title: AI Sales Platform | AI for Sales Prospecting & Outreach
+        publisher: Apollo
+        accessed: 2026-12-31
+        kind: company
+        quote: Apollo's broader mission is to democratize growth by giving businesses access to go-to-market
+          capabilities that previously required multiple specialized tools, larger teams, or
+          significant budgets.

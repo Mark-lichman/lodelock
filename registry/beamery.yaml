@@ -1,0 +1,32 @@
+id: beamery
+name: Beamery
+country: GB
+website: https://www.beamery.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - recruiting
+    status: verified
+    summary: The responsible AI page says the AI handles repetitive HR tasks so teams can focus on what
+      matters, and that humans are kept in the loop. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://beamery.com/responsible-ai
+        title: Responsible AI | Beamery
+        publisher: Beamery
+        accessed: 2026-12-31
+        kind: company
+        quote: Beamery’s AI handles the repetitive tasks, so your team can focus on what matters most. From
+          drafting job descriptions to identifying candidates and personalising outreach, it saves
+          time without compromising quality or compliance.
+      - url: https://beamery.com/responsible-ai
+        title: Responsible AI | Beamery
+        publisher: Beamery
+        accessed: 2026-12-31
+        kind: company
+        quote: We always keep humans in the loop, so they can make better decisions.

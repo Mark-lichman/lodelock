@@ -1,0 +1,21 @@
+id: ro
+name: Ro
+country: US
+website: https://ro.co
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states the company's mission is to help patients achieve their health
+      goals. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ro.co/careers/
+        title: Careers | Ro
+        publisher: Ro
+        accessed: 2026-12-31
+        kind: company
+        quote: Ro's mission is to help patients achieve their health goals by delivering the easiest, most
+          effective care possible.

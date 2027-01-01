@@ -1,0 +1,20 @@
+id: storable
+name: Storable
+country: US
+website: https://storable.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to help storage, marine and campground operators run
+      better businesses. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.storable.com/about-us/culture/careers/
+        title: Explore Storable Careers | Storable Job Openings | Storable
+        publisher: Storable
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to help Storage, Marine and Campground operators run better businesses.

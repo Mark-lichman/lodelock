@@ -1,0 +1,22 @@
+id: azori
+name: Azori
+country: US
+website: https://azori.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: a co-founder leads the business
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder oversees overall business operations, financial strategy
+      and market expansion. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://azori.com/about/
+        title: About Us | Azori
+        publisher: Azori
+        accessed: 2026-12-31
+        kind: company
+        quote: Cofounder Shaun has always understood that a home is just a house until people begin to build
+          their lives inside. Shaun oversees overall business operations, financial strategy, and
+          market expansion.

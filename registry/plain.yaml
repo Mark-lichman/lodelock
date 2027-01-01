@@ -1,0 +1,38 @@
+id: plain
+name: Plain
+country: GB
+website: https://www.plain.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company is backed by investors and names Connect Ventures.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://plain.com/careers
+        title: Plain Careers — Come work with us!
+        publisher: Plain
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re fortunate to be backed by some of the world’s best investors, founders and operators —
+          including some of our customers. These are the people we have on speed dial for our
+          hardest problems. Connect Ventures
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company says investors, including a venture firm, back it. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://plain.com/careers
+        title: Plain Careers — Come work with us!
+        publisher: Plain
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re fortunate to be backed by some of the world’s best investors, founders and operators —
+          including some of our customers. These are the people we have on speed dial for our
+          hardest problems. Connect Ventures

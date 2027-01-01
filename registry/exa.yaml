@@ -1,0 +1,50 @@
+id: exa
+name: Exa
+country: US
+website: https://exa.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says venture firms and angel investors back the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://exa.ai/about
+        title: "Exa: The Search Engine for Developers & Custom AI Search Solution"
+        publisher: Exa
+        accessed: 2026-12-31
+        kind: company
+        quote: In May 2026, Exa reached a $2.2B valuation, backed by some of the world's leading venture
+          firms and angel investors.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says venture firms back it. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://exa.ai/about
+        title: "Exa: The Search Engine for Developers & Custom AI Search Solution"
+        publisher: Exa
+        accessed: 2026-12-31
+        kind: company
+        quote: In May 2026, Exa reached a $2.2B valuation, backed by some of the world's leading venture
+          firms and angel investors.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company describes a goal of changing how the world gets information. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://exa.ai/about
+        title: "Exa: The Search Engine for Developers & Custom AI Search Solution"
+        publisher: Exa
+        accessed: 2026-12-31
+        kind: company
+        quote: Before us lies an opportunity to reinvent how the world gets information.

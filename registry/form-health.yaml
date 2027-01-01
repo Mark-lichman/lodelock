@@ -1,0 +1,54 @@
+id: form-health
+name: Form Health
+country: US
+website: https://www.formhealth.co
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder co-leads the company's team
+    tags:
+      - leads
+    status: verified
+    summary: The about page names the person who founded the company and says that founder leads the
+      team together with the Chief Medical Officer. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.formhealth.co/about-us
+        title: About Us | Form Health
+        publisher: Form Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Evan Richardson founded Form Health to leverage technology and pharmacological innovations to
+          deliver evidence-based care that could meaningfully address the obesity epidemic.
+      - url: https://www.formhealth.co/about-us
+        title: About Us | Form Health
+        publisher: Form Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Evan and Dr. Halperin lead a team of dedicated professionals and expert clinicians who are
+          committed to helping patients achieve sustained weight loss and improved health so they
+          can live healthier and happier lives.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The site states a mission to change lives through science-based obesity care and says it
+      offers benefits because employees are its greatest asset. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.formhealth.co/about-us
+        title: About Us | Form Health
+        publisher: Form Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to change lives through science-based obesity care. It drives everything
+          we do, from our care model to our patient experience to the way we treat people.
+      - url: https://www.formhealth.co/careers
+        title: Careers | Form Health
+        publisher: Form Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe our employees are our greatest asset. That's why we offer a comprehensive benefits
+          package designed to support your well-being, professional growth, and work-life balance.

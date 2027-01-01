@@ -1,0 +1,69 @@
+id: the-new-leaf-co-op
+name: The New Leaf Co-op
+country: GB
+website: https://newleafcoop.co.uk
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: worker cooperative
+    tags:
+      - cooperative
+      - employees
+    status: verified
+    summary: The about page says the shop is owned and democratically managed by the people who work in
+      it. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://newleafcoop.co.uk/about/
+        title: The New Leaf Co-op - Edinburgh Wholefood Shop
+        publisher: The New Leaf Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: The New Leaf Co-op is a worker’s co-operative, meaning that we are owned and democratically
+          managed by the people you’ll meet working in the shop.
+  market_pressure:
+    value: low (owned by its workers)
+    tags:
+      - low
+    status: verified
+    summary: The shop says it is owned by the people who work in it. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://newleafcoop.co.uk/about/
+        title: The New Leaf Co-op - Edinburgh Wholefood Shop
+        publisher: The New Leaf Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: The New Leaf Co-op is a worker’s co-operative, meaning that we are owned and democratically
+          managed by the people you’ll meet working in the shop.
+  capital_allocation:
+    value: reinvests all profit
+    tags:
+      - reinvest
+    status: verified
+    summary: The about page says all profits go back into the shop and the local community. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://newleafcoop.co.uk/about/
+        title: The New Leaf Co-op - Edinburgh Wholefood Shop
+        publisher: The New Leaf Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: All of our profits are invested back into the shop and the local community—you can trust that
+          our prices are set to keep our doors open for our customers, not to line our pockets.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The values page says the co-op exists to provide the best possible work conditions and to
+      support its team and communities. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://newleafcoop.co.uk/our-values/
+        title: Affordable, healthy, ethically sourced vegetarian foods in Edinburgh
+        publisher: The New Leaf Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: As a worker cooperative, we exist to provide the best possible work conditions, continually
+          doing what we can to support our team and our communities.

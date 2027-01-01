@@ -1,0 +1,84 @@
+id: found
+name: Found
+country: US
+website: https://found.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company has partnered with leading investors and refers to its
+      Series C investment. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://found.com/careers
+        title: Careers
+        publisher: Found
+        accessed: 2026-12-31
+        kind: company
+        quote: Found has partnered with some of our industry’s leading investors. Read about the investment
+          on Lightspeed’s blog. Learn more about our Series C investment.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The careers page says the company is backed by investors through a Series C investment.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://found.com/careers
+        title: Careers
+        publisher: Found
+        accessed: 2026-12-31
+        kind: company
+        quote: Found has partnered with some of our industry’s leading investors. Read about the investment
+          on Lightspeed’s blog. Learn more about our Series C investment.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The careers page says the company is building Found so everyone can work for themselves,
+      and states commitments to employees on health benefits and equity. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://found.com/careers
+        title: Careers
+        publisher: Found
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re building Found so everyone has the support, structure, and confidence to work for
+          themselves.
+      - url: https://found.com/careers
+        title: Careers
+        publisher: Found
+        accessed: 2026-12-31
+        kind: company
+        quote: Comprehensive medical, dental, and vision benefits are always 100% covered for employees.
+      - url: https://found.com/careers
+        title: Careers
+        publisher: Found
+        accessed: 2026-12-31
+        kind: company
+        quote: Everyone on our team should feel and act like an owner, which is why Found offers
+          industry-competitive equity to all of our employees.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - bookkeeping
+    status: verified
+    summary: The home page describes automated bookkeeping in which transactions are categorized for the
+      customer to review, and an AI assistant that prepares bills and invoices for the customer to
+      review and send. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://found.com/
+        title: Found | Online Business Checking for Small Business Owners
+        publisher: Found
+        accessed: 2026-12-31
+        kind: company
+        quote: Transactions are categorized as you spend for you to review, emailed receipts are matched to
+          their transactions, and reports stay up to date.

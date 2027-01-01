@@ -1,0 +1,50 @@
+id: walrus
+name: Walrus
+country: US
+website: https://walrusfi.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is venture-funded, with investors led by Deciens Capital.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.walrusfi.com/about
+        title: About Us | Walrus Security
+        publisher: Walrus
+        accessed: 2026-12-31
+        kind: company
+        quote: We're venture-funded and grateful to have the support of fantastic investors, led by Deciens
+          Capital.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states it is venture-funded. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.walrusfi.com/about
+        title: About Us | Walrus Security
+        publisher: Walrus
+        accessed: 2026-12-31
+        kind: company
+        quote: We're venture-funded and grateful to have the support of fantastic investors, led by Deciens
+          Capital.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to authenticate and protect every payment. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.walrusfi.com/about
+        title: About Us | Walrus Security
+        publisher: Walrus
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to authenticate and protect every payment.

@@ -1,0 +1,21 @@
+id: kin-insurance
+name: Kin Insurance
+country: US
+website: https://www.kin.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to fix insurance for those who need it most. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kin.com/careers/
+        title: Career Opportunities with Kin Insurance
+        publisher: Kin Insurance
+        accessed: 2026-12-31
+        kind: company
+        quote: We are challengers. Innovators unwavering in our mission to fix insurance for those who need
+          it most.

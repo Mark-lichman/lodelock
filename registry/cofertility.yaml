@@ -1,0 +1,68 @@
+id: cofertility
+name: Cofertility
+country: XX
+website: https://www.cofertility.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The home page lists company news that it raised a Series A round. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.cofertility.com/
+        title: Family-Building Options That Put You First | Cofertility
+        publisher: Cofertility
+        accessed: 2026-12-31
+        kind: company
+        quote: Cofertility Raises Series A to Revolutionize Fertility and Family Building
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The home page lists company news that it raised a Series A round. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.cofertility.com/
+        title: Family-Building Options That Put You First | Cofertility
+        publisher: Cofertility
+        accessed: 2026-12-31
+        kind: company
+        quote: Cofertility Raises Series A to Revolutionize Fertility and Family Building
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The site states a mission to make egg freezing and third-party reproduction more accessible
+      and to give everyone access to family-building options. The careers page says team members
+      care for and support each other. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.cofertility.com/
+        title: Family-Building Options That Put You First | Cofertility
+        publisher: Cofertility
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to make egg freezing and third-party reproduction more human-centered,
+          accessible, and empowering.
+      - url: https://www.cofertility.com/about
+        title: About | Cofertility
+        publisher: Cofertility
+        accessed: 2026-12-31
+        kind: company
+        quote: We want to rewrite the family-building experience to give everyone access to the knowledge,
+          options, and support they need to grow their family on their own terms.
+      - url: https://www.cofertility.com/careers
+        title: Careers at Cofertility | Join Our Mission
+        publisher: Cofertility
+        accessed: 2026-12-31
+        kind: company
+        quote: We care about each other as coworkers and humans, and support each other while helping other
+          families grow.

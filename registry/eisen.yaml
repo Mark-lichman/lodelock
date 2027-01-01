@@ -1,0 +1,22 @@
+id: eisen
+name: Eisen
+country: US
+website: https://witheisen.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to help institutions holding other people's money meet
+      account obligations and stay connected to account owners. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.witheisen.com/company/about
+        title: About Eisen | The intelligent operating system for account operations
+        publisher: Eisen
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help institutions that hold other people’s money meet every account
+          obligation and stay connected to every account owner they serve.

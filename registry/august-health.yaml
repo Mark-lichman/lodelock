@@ -1,0 +1,48 @@
+id: august-health
+name: August Health
+country: US
+website: https://www.augusthealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page lists a news item saying the company raised $29M in Series B funding. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.augusthealth.com/about
+        title: About
+        publisher: August Health
+        accessed: 2026-12-31
+        kind: company
+        quote: August Health Raises $29M in Series B Funding to Expand, Launch New AI Platform
+  market_pressure:
+    value: venture-funded
+    tags:
+      - medium
+    status: extracted
+    summary: The about page lists a news item saying the company raised $29M in Series B funding. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.augusthealth.com/about
+        title: About
+        publisher: August Health
+        accessed: 2026-12-31
+        kind: company
+        quote: August Health Raises $29M in Series B Funding to Expand, Launch New AI Platform
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the mission as empowering the work of caring for elders. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.augusthealth.com/about
+        title: About
+        publisher: August Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to empower the essential work of caring for our elders.

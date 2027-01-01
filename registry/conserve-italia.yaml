@@ -1,0 +1,57 @@
+id: conserve-italia
+name: Conserve Italia
+country: IT
+website: https://www.conserveitalia.it
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: agricultural cooperative owned by member cooperatives
+    tags:
+      - cooperative
+    status: verified
+    summary: The history page says the company is an agricultural cooperative with 51 members, 48 of
+      them cooperatives that group about 14,000 farmers. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.conserveitalia.it/it/il-gruppo/la-storia
+        title: La Storia | Conserve Italia
+        publisher: Conserve Italia
+        accessed: 2026-12-31
+        kind: company
+        quote: Attualmente Conserve Italia ha assunto la forma giuridica di Cooperativa Agricola, la cui
+          base sociale è costituita da 51 soci di cui 48 cooperative a cui sono associati circa
+          14.000 produttori agricoli.
+  market_pressure:
+    value: low (member-owned cooperative)
+    tags:
+      - low
+    status: verified
+    summary: The company is a cooperative whose members are mainly farmer cooperatives. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.conserveitalia.it/it/il-gruppo/la-storia
+        title: La Storia | Conserve Italia
+        publisher: Conserve Italia
+        accessed: 2026-12-31
+        kind: company
+        quote: Attualmente Conserve Italia ha assunto la forma giuridica di Cooperativa Agricola, la cui
+          base sociale è costituita da 51 soci di cui 48 cooperative a cui sono associati circa
+          14.000 produttori agricoli.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The mission page says the company aims to lead in preserved fruit and vegetables, to get
+      the best value for members' farm products and to give consumers quality and food safety.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.conserveitalia.it/it/il-gruppo/la-missione
+        title: La Missione | Conserve Italia
+        publisher: Conserve Italia
+        accessed: 2026-12-31
+        kind: company
+        quote: La missione di Conserve Italia è quella di “ essere un'azienda leader in Europa nel settore
+          delle conserve ortofrutticole, per realizzare la miglior valorizzazione dei prodotti
+          agricoli dei soci cooperatori e per dare al consumatore, grazie alla filiera cooperativa e
+          ai propri marchi, garanzie di qualità e sicurezza alimentare ”.

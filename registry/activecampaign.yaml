@@ -1,0 +1,66 @@
+id: activecampaign
+name: ActiveCampaign
+country: US
+website: https://activecampaign.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed, privately held
+    tags:
+      - venture
+    status: verified
+    summary: The FAQ says the company is privately held and names its investors. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.activecampaign.com/about/faq
+        title: FAQ | ActiveCampaign
+        publisher: ActiveCampaign
+        accessed: 2027-01-01
+        kind: company
+        quote: ActiveCampaign is a privately held company, led by founder and CEO Jason VandeBoom. Its
+          investors include Silversmith Capital Partners, Susquehanna Growth Equity, Tiger Global,
+          and Dragoneer.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The FAQ says the founder is CEO and has led the company since founding it. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.activecampaign.com/about/faq
+        title: FAQ | ActiveCampaign
+        publisher: ActiveCampaign
+        accessed: 2027-01-01
+        kind: company
+        quote: Jason VandeBoom is the CEO of ActiveCampaign. He founded the company in Chicago in 2003 and
+          has led it since.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company names private investment firms among its investors. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.activecampaign.com/about/faq
+        title: FAQ | ActiveCampaign
+        publisher: ActiveCampaign
+        accessed: 2027-01-01
+        kind: company
+        quote: Its investors include Silversmith Capital Partners, Susquehanna Growth Equity, Tiger Global,
+          and Dragoneer.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to help small teams power big business. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.activecampaign.com/about
+        title: About Us | ActiveCampaign
+        publisher: ActiveCampaign
+        accessed: 2027-01-01
+        kind: company
+        quote: "Our mission: To help small teams power big business"

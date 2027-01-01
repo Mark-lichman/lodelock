@@ -1,0 +1,33 @@
+id: kos-ai
+name: kos.ai
+country: US
+website: https://www.kos.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page says it raised a seed round led by 8VC and XYZ Venture Capital, with MVP
+      Ventures. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kos.ai/company
+        title: About · Kos AI
+        publisher: kos.ai
+        accessed: 2026-12-31
+        kind: company
+        quote: Kos raised a $12M seed led by 8VC and XYZ Venture Capital, with MVP Ventures.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is venture backed. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kos.ai/company
+        title: About · Kos AI
+        publisher: kos.ai
+        accessed: 2026-12-31
+        kind: company
+        quote: Kos raised a $12M seed led by 8VC and XYZ Venture Capital, with MVP Ventures.

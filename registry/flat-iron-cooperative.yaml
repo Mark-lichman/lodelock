@@ -1,0 +1,36 @@
+id: flat-iron-cooperative
+name: Flat Iron Cooperative
+country: US
+website: https://flatiron.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: worker and consumer owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The membership page says worker members and consumer members together own and operate the
+      business. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://flatiron.coop/membership-in-co-ops/
+        title: Membership in Co-Ops - Flat Iron Co-Op
+        publisher: Flat Iron Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Flat Iron Co-Op operates as a hybrid co-op with worker members and consumer members working
+          together to own and operate their business.
+  market_pressure:
+    value: "low: owned by worker and consumer members"
+    tags:
+      - low
+    status: verified
+    summary: The membership page says the business is owned by its worker and consumer members. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://flatiron.coop/membership-in-co-ops/
+        title: Membership in Co-Ops - Flat Iron Co-Op
+        publisher: Flat Iron Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Flat Iron Co-Op operates as a hybrid co-op with worker members and consumer members working
+          together to own and operate their business.

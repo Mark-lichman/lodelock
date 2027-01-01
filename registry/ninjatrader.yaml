@@ -1,0 +1,20 @@
+id: ninjatrader
+name: NinjaTrader
+country: US
+website: https://ninjatrader.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states that the company's purpose is to build better futures for all
+      traders. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ninjatrader.com/about-ninjatrader/
+        title: About NinjaTrader
+        publisher: NinjaTrader
+        accessed: 2026-12-31
+        kind: company
+        quote: Our purpose is to build better futures for all traders.

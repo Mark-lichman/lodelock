@@ -1,0 +1,23 @@
+id: karat
+name: Karat
+country: US
+website: https://karat.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says why the founders created the company. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://karat.com/about/
+        title: About Us | Karat
+        publisher: Karat
+        accessed: 2027-01-01
+        kind: company
+        quote: Through their own experiences and research, the two friends came to recognize that improving
+          the interviewing and hiring process for software engineers, in particular, would connect
+          millions to opportunities and power economic growth. The technical interview itself must
+          be re-engineered. In 2014, they came together to create Karat.

@@ -1,0 +1,51 @@
+id: govwell
+name: GovWell
+country: US
+website: https://www.govwell.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company's news list reports a $25M Series A led by Insight Partners. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://govwell.com/careers
+        title: Careers | AI Operating System for Modern Government
+        publisher: GovWell
+        accessed: 2026-12-31
+        kind: company
+        quote: GovWell Raises $25M Series A Led by Insight Partners to Build the AI Operating System for
+          Modern Government
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company reports a Series A led by a named investor. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://govwell.com/careers
+        title: Careers | AI Operating System for Modern Government
+        publisher: GovWell
+        accessed: 2026-12-31
+        kind: company
+        quote: GovWell Raises $25M Series A Led by Insight Partners to Build the AI Operating System for
+          Modern Government
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make working with government easy. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://govwell.com/
+        title: GovWell | AI Operating System for Modern Government
+        publisher: GovWell
+        accessed: 2026-12-31
+        kind: company
+        quote: Together, we're united by our mission to make working with government as easy as calling an
+          Uber or shopping on Amazon.

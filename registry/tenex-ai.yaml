@@ -1,0 +1,37 @@
+id: tenex-ai
+name: TENEX.AI
+country: US
+website: https://tenex.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company says AI investigates alerts and a named analyst makes the decision. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://tenex.ai/
+        title: AI SOC & Agentic MDR | Human-Led Agentic SecOps | TENEX.AI
+        publisher: TENEX.AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Agentic AI investigates 100% of your alerts in seconds, builds the context, and hands a
+          complete case to a named analyst who makes the call.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to close the coverage gap in enterprise security. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://tenex.ai/company
+        title: About TENEX.AI | Agentic SecOps and AI SOC Company
+        publisher: TENEX.AI
+        accessed: 2026-12-31
+        kind: company
+        quote: "TENEX.AI was founded to solve the hardest problem in enterprise security: the coverage gap."

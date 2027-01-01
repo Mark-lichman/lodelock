@@ -1,0 +1,22 @@
+id: o2epcm
+name: O2EPCM
+country: US
+website: https://o2epcm.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the company was incorporated by its founder, who is President and Chief
+      Executive Officer. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://o2epcm.com/about/
+        title: About | Engineering Project Management at EP&CMLA
+        publisher: O2EPCM
+        accessed: 2027-01-01
+        kind: company
+        quote: O2EPCM, Inc. dba O2 Engineering, Projects and Construction Management was incorporated on
+          September 9, 2016 by Founder, President and Chief Executive Officer, Omoné O. Livingston,
+          MSCE, CCM, ENV SP.

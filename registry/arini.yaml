@@ -1,0 +1,54 @@
+id: arini
+name: Arini
+country: XX
+website: https://www.arini.ai
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  automation_stance:
+    product:
+      tags:
+        - replaces_roles
+        - sells_headcount_cuts
+      replaces:
+        - call_center
+        - bookkeeping
+    status: verified
+    summary: The about page says providers keep hiring administrative staff to answer phones and process
+      invoices and EOBs, and that the company believes healthcare organizations will scale with
+      software instead. The home page markets the product to practices that want growth without
+      adding headcount. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.arini.ai/about-us
+        title: Arini | Healthcare Agents at Scale
+        publisher: Arini
+        accessed: 2026-12-31
+        kind: company
+        quote: Healthcare accidentally built one of the largest administrative workforces in the world.
+          Every year, providers hire more people to answer phones, verify insurance, process
+          invoices, post EOBs, and manage paperwork. We believe the next generation of healthcare
+          organizations will scale with software instead.
+      - url: https://www.arini.ai/
+        title: Arini | Healthcare Agents at Scale
+        publisher: Arini
+        accessed: 2026-12-31
+        kind: company
+        quote: Built for practices that want growth without adding headcount.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The founders' section of the about page says they started the company because they believe
+      healthcare organizations will be built differently, with better operations leading to better
+      patient experiences and outcomes. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.arini.ai/about-us
+        title: Arini | Healthcare Agents at Scale
+        publisher: Arini
+        accessed: 2026-12-31
+        kind: company
+        quote: We started Arini because we believe the next generation of healthcare organizations will be
+          built differently. Better operations create better patient experiences, and better patient
+          experiences create better outcomes.

@@ -1,0 +1,37 @@
+id: smartling
+name: Smartling
+country: US
+website: https://www.smartling.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - translation
+    status: verified
+    summary: The company says its platform combines AI translation speed with expert human review.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.smartling.com/
+        title: Smartling | End-to-end localization & translation services for global growth
+        publisher: Smartling
+        accessed: 2026-12-31
+        kind: company
+        quote: Smartling is built to be both at once, so you get AI-first speed and expert human review in
+          the same platform, working side by side.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to make localization and translation seamless. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.smartling.com/about-us
+        title: About Our Global Translation Services - Smartling
+        publisher: Smartling
+        accessed: 2026-12-31
+        kind: company
+        quote: Smartling was founded to make localization and translation seamless.

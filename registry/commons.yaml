@@ -1,0 +1,35 @@
+id: commons
+name: Commons
+country: US
+website: https://www.thecommons.earth
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The privacy policy names the company as Joro Tech, PBC, doing business as Commons. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.thecommons.earth/privacy-policy
+        title: legal page
+        publisher: Commons
+        accessed: 2026-12-31
+        kind: company
+        quote: Thank you for choosing to be part of our community at Joro Tech, PBC dba Commons (“Commons”,
+          “Company”,“we”, “us”, or “our”).
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to align money with values. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.thecommons.earth/about-us
+        title: About Us | Commons
+        publisher: Commons
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to align our money with our values.

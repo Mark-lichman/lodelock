@@ -1,0 +1,20 @@
+id: ohio-university-credit-union
+name: Ohio University Credit Union
+country: US
+website: https://www.oucu.org
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The credit union states a mission of helping members live their best lives. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.oucu.org/about/why-oucu/our-story
+        title: Our Story - OUCU Financial
+        publisher: Ohio University Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We go above and beyond to help our members live their best lives.

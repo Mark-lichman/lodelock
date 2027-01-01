@@ -1,0 +1,21 @@
+id: speechify
+name: Speechify
+country: US
+website: https://speechify.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission of removing barriers to learning and productivity.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://speechify.com/careers/
+        title: "Speechify Careers: We'd Love To Meet You | Speechify"
+        publisher: Speechify
+        accessed: 2026-12-31
+        kind: company
+        quote: The mission of Speechify is to remove barriers to learning and productivity through its Voice
+          AI Assistant

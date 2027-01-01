@@ -1,0 +1,60 @@
+id: gallup-inc
+name: Gallup, Inc.
+country: US
+website: https://www.gallup.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The media center page says the company is private and employee-owned. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gallup.com/corporate/468077/media-center.aspx
+        title: Media Center - Gallup
+        publisher: Gallup, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Gallup, Inc. is a private, employee-owned analytics and advisory company based in Washington,
+          D.C.
+  market_pressure:
+    value: low (private, employee-owned)
+    tags:
+      - low
+    status: verified
+    summary: The company says it is private and employee-owned. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.gallup.com/corporate/468077/media-center.aspx
+        title: Media Center - Gallup
+        publisher: Gallup, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Gallup, Inc. is a private, employee-owned analytics and advisory company based in Washington,
+          D.C.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The pages state a mission to create impact through analytics and advice, and say the
+      company develops its people for their strengths. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.gallup.com/corporate/212117/global-offices.aspx
+        title: Global Offices
+        publisher: Gallup, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Gallup operates regional city centers around the globe and collects data in over 160
+          countries to achieve our mission to create extraordinary impact through analytics and
+          advice.
+      - url: https://www.gallup.com/corporate/212381/who-we-are.aspx
+        title: About - Gallup
+        publisher: Gallup, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: We hire for talent, develop for strengths and work with purpose.

@@ -1,0 +1,48 @@
+id: surgery-partners
+name: Surgery Partners
+country: US
+website: https://surgerypartners.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: extracted
+    summary: The about page says the company completed an initial public offering on Nasdaq in 2015.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://surgerypartners.com/about-us
+        title: About Us | Surgery Partners
+        publisher: Surgery Partners
+        accessed: 2026-12-31
+        kind: company
+        quote: "On October 1, 2015, Surgery Partners completed an Initial Public Offering (NASDAQ: SGRY)."
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: extracted
+    summary: The company states that its shares were offered publicly on Nasdaq. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://surgerypartners.com/about-us
+        title: About Us | Surgery Partners
+        publisher: Surgery Partners
+        accessed: 2026-12-31
+        kind: company
+        quote: "On October 1, 2015, Surgery Partners completed an Initial Public Offering (NASDAQ: SGRY)."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to enhance patient quality of life through partnership.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://surgerypartners.com/about-us
+        title: About Us | Surgery Partners
+        publisher: Surgery Partners
+        accessed: 2026-12-31
+        kind: company
+        quote: At Surgery Partners, our mission is to enhance patient quality of life through partnership.

@@ -1,0 +1,35 @@
+id: darkhorse-emergency
+name: Darkhorse Emergency
+country: CA
+website: https://darkhorseemergency.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder leads as President
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder is the President. Checked against the company's page, read
+      in full on 2027-01-01.
+    sources:
+      - url: https://darkhorseemergency.com/about-us
+        title: About Us | Darkhorse Emergency
+        publisher: Darkhorse Emergency
+        accessed: 2027-01-01
+        kind: company
+        quote: Dan is the President and Founder of Darkhorse Emergency.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to help public safety organizations run their own
+      continuous improvement. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://darkhorseemergency.com/careers
+        title: Careers | Darkhorse Emergency
+        publisher: Darkhorse Emergency
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to provide the tools and training for public safety organizations to become
+          self-sufficient at continuous improvement.

@@ -1,0 +1,51 @@
+id: conveo-ai
+name: Conveo.ai
+country: BE
+website: https://conveo.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page reports seed and Series A rounds led by named investment firms. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://conveo.ai/about
+        title: About Conveo
+        publisher: Conveo.ai
+        accessed: 2026-12-31
+        kind: company
+        quote: In February 2025 we raised a $5.3M seed round led by 6 Degrees Capital, and in 2026 a $50M
+          Series A led by DST Global, with YC, Balderton and Visionaries.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as CEO of the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://conveo.ai/about
+        title: About Conveo
+        publisher: Conveo.ai
+        accessed: 2026-12-31
+        kind: company
+        quote: Dieter De Mesmaeker Co-Founder & CEO Before Conveo Co-founder and CTO of DataCamp At Conveo
+          Many of the engineers he worked with at DataCamp now build Conveo with him.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page reports funding rounds led by named investment firms. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://conveo.ai/about
+        title: About Conveo
+        publisher: Conveo.ai
+        accessed: 2026-12-31
+        kind: company
+        quote: In February 2025 we raised a $5.3M seed round led by 6 Degrees Capital, and in 2026 a $50M
+          Series A led by DST Global, with YC, Balderton and Visionaries.

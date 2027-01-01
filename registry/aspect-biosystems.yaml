@@ -1,0 +1,36 @@
+id: aspect-biosystems
+name: Aspect Biosystems
+country: CA
+website: https://aspectbiosystems.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder serves as CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://aspectbiosystems.com/about
+        title: Our Story | Aspect Biosystems
+        publisher: Aspect Biosystems
+        accessed: 2026-12-31
+        kind: company
+        quote: Bioengineer, inventor, and entrepreneur Tamer Mohamed co-founded and serves as CEO of Aspect
+          Biosystems.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a mission to create bioengineered cellular medicines for patients.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://aspectbiosystems.com/
+        title: Aspect Biosystems | Bioengineered Cellular Medicines
+        publisher: Aspect Biosystems
+        accessed: 2026-12-31
+        kind: company
+        quote: Our bold team of innovators are powering our mission to create bioengineered cellular
+          medicines for patients in need.

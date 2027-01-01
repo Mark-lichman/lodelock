@@ -1,0 +1,36 @@
+id: samsara
+name: Samsara
+country: US
+website: https://samsara.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: listed on NYSE
+    tags:
+      - public
+    status: verified
+    summary: The news page gives the company's New York Stock Exchange ticker. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.samsara.com/company/news
+        title: Samsara Newsroom | The latest from Samsara
+        publisher: Samsara
+        accessed: 2027-01-01
+        kind: company
+        quote: "Samsara (NYSE: IOT) is the pioneer of the Connected Operations® Platform, an open system
+          connecting people, devices, and systems in complex operations."
+  market_pressure:
+    value: "high: listed company"
+    tags:
+      - high
+    status: verified
+    summary: The company's shares are listed on the New York Stock Exchange. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.samsara.com/company/news
+        title: Samsara Newsroom | The latest from Samsara
+        publisher: Samsara
+        accessed: 2027-01-01
+        kind: company
+        quote: "Samsara (NYSE: IOT) is the pioneer of the Connected Operations® Platform, an open system
+          connecting people, devices, and systems in complex operations."

@@ -1,0 +1,52 @@
+id: smartrent
+name: SmartRent
+country: US
+website: https://smartrent.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: listed on the New York Stock Exchange
+    tags:
+      - public
+    status: verified
+    summary: The company states that its shares are listed on the NYSE. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://smartrent.com/about-us/
+        title: About SmartRent | Smart Home Tech for Multifamily
+        publisher: SmartRent
+        accessed: 2027-01-01
+        kind: company
+        quote: Marked a major milestone by going public on the New York Stock Exchange (SMRT), showcasing
+          strong market confidence in our vision.
+  market_pressure:
+    value: listed company
+    tags:
+      - high
+    status: verified
+    summary: The company states that its shares are listed on the NYSE. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://smartrent.com/
+        title: SmartRent | Smart Home Solutions for Multifamily Communities
+        publisher: SmartRent
+        accessed: 2027-01-01
+        kind: company
+        quote: "Founded in 2017, SmartRent, Inc. (NYSE: SMRT) is a leading provider of smart communities
+          solutions and smart operations solutions to the rental housing industry."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states the company's purpose of better living and working through smart
+      technology. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://smartrent.com/careers/
+        title: SmartRent Careers | Join Our Smart Home Tech Team
+        publisher: SmartRent
+        accessed: 2027-01-01
+        kind: company
+        quote: We believe everyone deserves to live and work better through smart technology. That’s why we
+          pour our love for smart tech into powering homes that are more convenient and workplaces
+          that are more efficient.

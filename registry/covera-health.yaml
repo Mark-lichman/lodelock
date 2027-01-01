@@ -1,0 +1,49 @@
+id: covera-health
+name: Covera Health
+country: US
+website: https://www.coverahealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The about page says the company uses AI-powered quality insights to help providers and
+      payers deliver the highest standard of care, and works to raise the standard of care
+      nationwide. The careers page commits to a respectful, supportive workplace and to helping
+      staff grow. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.coverahealth.com/about
+        title: About Covera Health
+        publisher: Covera Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Covera Health is leading the way in the emerging science of quality, deploying AI-powered
+          quality insights to aid healthcare providers and payers in a shared quest to better
+          define, measure, and deliver the highest standard of care to patients everywhere.
+      - url: https://www.coverahealth.com/about
+        title: About Covera Health
+        publisher: Covera Health
+        accessed: 2026-12-31
+        kind: company
+        quote: The intelligence we collect helps us raise the standard of care nationwide.
+      - url: https://www.coverahealth.com/careers
+        title: Open Positions at Covera Health
+        publisher: Covera Health
+        accessed: 2026-12-31
+        kind: company
+        quote: At Covera, we believe that amazing things happen when everyone feels respected, supported,
+          and connected at work.
+      - url: https://www.coverahealth.com/careers
+        title: Open Positions at Covera Health
+        publisher: Covera Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re incredibly passionate about and committed to solving big problems to improve the world,
+          and today, that means helping doctors care for their patients; helping payers support
+          their members, employees and providers; and helping each other grow personally and
+          professionally.

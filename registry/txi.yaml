@@ -1,0 +1,41 @@
+id: txi
+name: TXI
+country: US
+website: https://txidigital.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: 100% employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The company says it is 100% employee-owned through an ESOP. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://txidigital.com/about
+        title: About | TXI
+        publisher: TXI
+        accessed: 2027-01-01
+        kind: company
+        quote: TXI is a 100% employee-owned ESOP company.
+      - url: https://txidigital.com/esop
+        title: ESOP | TXI
+        publisher: TXI
+        accessed: 2027-01-01
+        kind: company
+        quote: On December 31, 2022, TXI became 100% employee-owned.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says its incentives are not shaped by outside investors, and it is
+      employee-owned. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://txidigital.com/esop
+        title: ESOP | TXI
+        publisher: TXI
+        accessed: 2027-01-01
+        kind: company
+        quote: And because our incentives aren't shaped by outside investors or short-term financial
+          pressure, our interests stay aligned with yours.

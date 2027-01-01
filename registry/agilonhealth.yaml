@@ -1,0 +1,37 @@
+id: agilonhealth
+name: Agilonhealth
+country: US
+website: https://www.agilonhealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - growth_culture
+    status: verified
+    summary: The pages say the company was founded on a belief that healthcare was broken, names a
+      system built on value of care as its aim, and says it supports employee growth. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.agilonhealth.com/our-story/
+        title: Our Story - agilon health
+        publisher: Agilonhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We founded this company in 2016 on a belief that healthcare was structurally broken, and even
+          more importantly, that the consequences had become deeply personal.
+      - url: https://www.agilonhealth.com/
+        title: Primary Care Transformation with VBC
+        publisher: Agilonhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Through our platform and unique partnership model, agilon is leading the nation in creating
+          the system we need – one built on the value of care, not the volume of fees.
+      - url: https://www.agilonhealth.com/careers/
+        title: Careers - agilon health
+        publisher: Agilonhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We strive to promote and support employee growth and achievement.

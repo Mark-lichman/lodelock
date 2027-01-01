@@ -1,0 +1,21 @@
+id: coram-ai
+name: Coram AI
+country: US
+website: https://www.coram.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its team is united by the belief that world-class safety should be
+      accessible to everyone. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.coram.ai/about-us
+        title: About Us
+        publisher: Coram AI
+        accessed: 2026-12-31
+        kind: company
+        quote: "Engineers, designers, marketers, and innovators united by one belief: world-class safety
+          should be accessible to everyone."

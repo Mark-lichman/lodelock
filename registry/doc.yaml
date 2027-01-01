@@ -1,0 +1,23 @@
+id: doc
+name: DOC
+country: US
+website: https://doc.build
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: extracted
+    summary: The company says it was founded on the belief that caring for its people and doing right by
+      clients lead to lasting success. Found by Claude on the company's own pages. Not yet read by a
+      maintainer.
+    sources:
+      - url: https://www.doc.build/
+        title: Construction Management & General Contracting Services - DOC
+        publisher: DOC
+        accessed: 2026-12-31
+        kind: company
+        quote: DOC was founded on the belief that taking care of your people and always doing the right
+          thing for clients are the keys to lasting success.

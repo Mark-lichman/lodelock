@@ -1,0 +1,51 @@
+id: centralreach
+name: CentralReach
+country: US
+website: https://centralreach.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says that since its founding the company has been on a mission to provide
+      a platform that helps people with autism and related IDDs, and those who serve them, achieve
+      better outcomes. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://centralreach.com/about/company/
+        title: CentralReach - Leading Software &amp; Services Platform for ABA
+        publisher: CentralReach
+        accessed: 2026-12-31
+        kind: company
+        quote: Ever since CentralReach was founded, we’ve been on a mission to provide the leading software
+          and services platform to help children and adults diagnosed with autism and related IDDs –
+          and those who serve them – unlock potential, achieve better outcomes, and live more
+          independent lives.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The home page says its AI assistant empowers clinicians while keeping humans in control,
+      and that its note tool drafts session notes so providers save time. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://centralreach.com/
+        title: ABA Software for Autism &amp; IDD Care | CentralReach
+        publisher: CentralReach
+        accessed: 2026-12-31
+        kind: company
+        quote: Ethical AI for autism care. Built on our R.ai.B.A. framework, cari empowers clinicians with
+          secure, transparent, and accurate AI serving as a trusted advisor while keeping humans in
+          control.
+      - url: https://centralreach.com/
+        title: ABA Software for Autism &amp; IDD Care | CentralReach
+        publisher: CentralReach
+        accessed: 2026-12-31
+        kind: company
+        quote: NoteDraftAI™ generates real-time first drafts from session details so providers save time
+          without losing accuracy.

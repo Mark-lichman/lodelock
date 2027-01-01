@@ -1,0 +1,36 @@
+id: se3
+name: SE3
+country: DE
+website: https://se3.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page says the company raised a Series A round led by a venture firm. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://se3.ai/
+        title: SE3 | Spatial intelligence for autonomous systems
+        publisher: SE3
+        accessed: 2026-12-31
+        kind: company
+        quote: SE3 raises $30M Series A, led by Accel , to develop spatial intelligence for autonomous
+          systems .
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The home page says a venture firm led the company's funding round. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://se3.ai/
+        title: SE3 | Spatial intelligence for autonomous systems
+        publisher: SE3
+        accessed: 2026-12-31
+        kind: company
+        quote: SE3 raises $30M Series A, led by Accel , to develop spatial intelligence for autonomous
+          systems .

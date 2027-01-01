@@ -1,0 +1,44 @@
+id: parsley-health
+name: Parsley Health
+country: US
+website: https://www.parsleyhealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder continues to lead the company as CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.parsleyhealth.com/company
+        title: About Parsley Health | A Physician-Led Functional Medicine Practice
+        publisher: Parsley Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, Dr. Berzin continues to lead Parsley Health as CEO, advancing an innovative model of
+          functional medicine that can reach and impact more people every day.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page says the company was built to give clinicians time and tools for deeper
+      medicine, and states a mission to transform the health of everyone. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.parsleyhealth.com/company
+        title: About Parsley Health | A Physician-Led Functional Medicine Practice
+        publisher: Parsley Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Parsley Health was built to change that experience, by giving clinicians the time, tools, and
+          structure to practice deeper, more personalized medicine.
+      - url: https://www.parsleyhealth.com/company
+        title: About Parsley Health | A Physician-Led Functional Medicine Practice
+        publisher: Parsley Health
+        accessed: 2026-12-31
+        kind: company
+        quote: To transform the health of everyone, everywhere through the world's best possible medicine.

@@ -1,0 +1,20 @@
+id: verisign
+name: Verisign
+country: US
+website: https://verisign.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to keep the internet secure, stable and resilient. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.verisign.com/careers/
+        title: Careers Overview | Verisign
+        publisher: Verisign
+        accessed: 2027-01-01
+        kind: company
+        quote: Learn about our mission to keep the internet secure, stable, and resilient.

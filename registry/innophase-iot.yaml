@@ -1,0 +1,21 @@
+id: innophase-iot
+name: InnoPhase IoT
+country: US
+website: https://innophaseiot.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states a mission to deliver connectivity for battery-powered intelligent
+      devices. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://innophaseiot.com/company/
+        title: Ultra-Low-Power Wi-Fi IoT Semiconductors | InnoPhase IoT
+        publisher: InnoPhase IoT
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission: deliver the connectivity that lets intelligent devices live long on batteries
+          and connect seamlessly."

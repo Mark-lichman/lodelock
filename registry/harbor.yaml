@@ -1,0 +1,50 @@
+id: harbor
+name: Harbor
+country: US
+website: https://harbor.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page says it raised $10 million from three venture investors. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://harbor.ai/company
+        title: "About Us: Insuring the Agentic Economy · Harbor"
+        publisher: Harbor
+        accessed: 2026-12-31
+        kind: company
+        quote: We’ve raised $10 million from Base10, Abstract, and 8VC.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company page says it raised $10 million from venture investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://harbor.ai/company
+        title: "About Us: Insuring the Agentic Economy · Harbor"
+        publisher: Harbor
+        accessed: 2026-12-31
+        kind: company
+        quote: We’ve raised $10 million from Base10, Abstract, and 8VC.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: verified
+    summary: The company page says it is building infrastructure to manage and insure AI risks and align
+      incentives toward safer, more secure AI. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://harbor.ai/company
+        title: "About Us: Insuring the Agentic Economy · Harbor"
+        publisher: Harbor
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re building the infrastructure to manage and insure those risks, aligning incentives
+          towards safer, reliable, and more secure AI.

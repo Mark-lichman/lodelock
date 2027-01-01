@@ -1,0 +1,20 @@
+id: gostudent
+name: GoStudent
+country: AT
+website: https://gostudent.org
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - bold_goal
+    status: verified
+    summary: The German about page states a mission of building the leading global tutoring school.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gostudent.org/de-de/ueber-uns/
+        title: Erfahren Sie mehr über die GoStudent-Reise
+        publisher: GoStudent
+        accessed: 2026-12-31
+        kind: company
+        quote: "Unsere Mission: die globale Nachhilfeschule Nummer 1 aufbauen"

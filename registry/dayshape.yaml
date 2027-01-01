@@ -1,0 +1,52 @@
+id: dayshape
+name: Dayshape
+country: GB
+website: https://dayshape.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: investor backed
+    tags:
+      - venture
+    status: extracted
+    summary: The company page reports a major investment from Cow Corner in 2023. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://dayshape.com/company
+        title: Improving people's working lives | Dayshape
+        publisher: Dayshape
+        accessed: 2026-12-31
+        kind: company
+        quote: A major investment from Cow Corner in 2023 fueled further global expansion, particularly in
+          the US, while a leadership transition in 2024 set the stage for the next chapter.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company has a major outside investor. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://dayshape.com/company
+        title: Improving people's working lives | Dayshape
+        publisher: Dayshape
+        accessed: 2026-12-31
+        kind: company
+        quote: A major investment from Cow Corner in 2023 fueled further global expansion, particularly in
+          the US, while a leadership transition in 2024 set the stage for the next chapter.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states a purpose of improving people's working lives. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://dayshape.com/company
+        title: Improving people's working lives | Dayshape
+        publisher: Dayshape
+        accessed: 2026-12-31
+        kind: company
+        quote: "Dayshape's purpose is to improve people’s working lives, and the mission is clear: to
+          harness the power of AI and data to elevate resource management in professional services
+          firms to a strategic function."

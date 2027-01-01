@@ -1,0 +1,50 @@
+id: imply
+name: Imply
+country: US
+website: https://imply.io
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page names investors the company has raised money from. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.imply.io/
+        title: Imply | The data platform for the agentic SIEM
+        publisher: Imply
+        accessed: 2027-01-01
+        kind: company
+        quote: Founded in 2015 by the original creators of Apache Druid®, Imply has raised over $215 million
+          from a16z, Bessemer Venture Partners, Khosla Ventures, and Thoma Bravo.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page identifies a co-founder as CEO. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://www.imply.io/about
+        title: About Imply | The team behind Apache Druid
+        publisher: Imply
+        accessed: 2027-01-01
+        kind: company
+        quote: FJ is the co-founder and CEO of Imply and one of the original creators of Apache Druid®.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company has raised money from venture and private equity investors. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.imply.io/
+        title: Imply | The data platform for the agentic SIEM
+        publisher: Imply
+        accessed: 2027-01-01
+        kind: company
+        quote: Founded in 2015 by the original creators of Apache Druid®, Imply has raised over $215 million
+          from a16z, Bessemer Venture Partners, Khosla Ventures, and Thoma Bravo.

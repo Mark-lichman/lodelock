@@ -1,0 +1,50 @@
+id: aptera-motors
+name: Aptera Motors
+country: US
+website: https://aptera.us
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: A company press release describes Aptera Motors as listed on Nasdaq under the ticker SEV.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://aptera.us/updates/
+        title: News and Press Releases | Aptera Solar EVs
+        publisher: Aptera Motors
+        accessed: 2026-12-31
+        kind: company
+        quote: "Aptera Motors (NASDAQ: SEV) receives EPA Certificate of Conformity for its 2026 Launch
+          Edition, a key federal milestone toward U.S. deliveries."
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: verified
+    summary: A company press release describes Aptera Motors as listed on Nasdaq under the ticker SEV.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://aptera.us/updates/
+        title: News and Press Releases | Aptera Solar EVs
+        publisher: Aptera Motors
+        accessed: 2026-12-31
+        kind: company
+        quote: "Aptera Motors (NASDAQ: SEV) receives EPA Certificate of Conformity for its 2026 Launch
+          Edition, a key federal milestone toward U.S. deliveries."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The mission page states the company's mission. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://aptera.us/mission/
+        title: Our Mission and Team | Aptera Solar EVs
+        publisher: Aptera Motors
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to power every journey with sunlight.

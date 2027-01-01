@@ -1,0 +1,37 @@
+id: relocity
+name: Relocity
+country: US
+website: https://relocity.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder leads the company
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder has led the company since founding it in 2016. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.relocity.com/about
+        title: About Relocity | Our Story & Platform
+        publisher: Relocity
+        accessed: 2027-01-01
+        kind: company
+        quote: Klaus founded Relocity in 2016 and has led the company from a single relocation product to
+          the platform running mobility programs for a quarter of the Fortune 500.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to change global mobility for companies and employees.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.relocity.com/careers
+        title: Careers at Relocity | Open Roles & How We Work
+        publisher: Relocity
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to transform global mobility by combining innovative technology with expert
+          destination services, empowering companies and their employees to navigate relocations
+          seamlessly, anywhere in the world.

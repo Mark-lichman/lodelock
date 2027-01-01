@@ -1,0 +1,62 @@
+id: southern-co-op
+name: Southern Co-op
+country: XX
+website: https://southern.coop
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: subsidiary of Co-op Group, a member-owned cooperative
+    tags:
+      - parent
+      - cooperative
+    status: extracted
+    summary: The site says Southern Co-op was transferred to a wholly owned subsidiary of The
+      Co-operative Group, which it describes as owned by its members. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://southern.coop/membership/sgm2026
+        title: Joining Forces with Co-op Group - Southern Co-op
+        publisher: Southern Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: This is a key milestone with Southern Co-op now transferred to a wholly owned subsidiary of
+          the Group, ‘Siena Co-operative Limited’, but continuing to trade as Southern Co-op.
+      - url: https://southern.coop/membership/sgm2026
+        title: Joining Forces with Co-op Group - Southern Co-op
+        publisher: Southern Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: If approved, you will become an individual member of Co-op Group — one of the world’s largest
+          consumer co-operatives, owned by over 7 million member-owners.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: extracted
+    summary: The parent group is described as a consumer cooperative owned by its members. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://southern.coop/membership/sgm2026
+        title: Joining Forces with Co-op Group - Southern Co-op
+        publisher: Southern Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: If approved, you will become an individual member of Co-op Group — one of the world’s largest
+          consumer co-operatives, owned by over 7 million member-owners.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: extracted
+    summary: The company states a vision of using co-operation to create a fairer society and
+      sustainable world. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://southern.coop/who-we-are
+        title: Who We Are - Southern Co-op
+        publisher: Southern Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: Our vision is to use the power of co-operation to create a fairer society and sustainable
+          world.

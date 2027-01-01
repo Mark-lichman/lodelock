@@ -1,0 +1,36 @@
+id: materialize
+name: Materialize
+country: US
+website: https://materialize.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company is funded by three named investment firms. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://materialize.com/careers/
+        title: About | Careers | Materialize
+        publisher: Materialize
+        accessed: 2026-12-31
+        kind: company
+        quote: We are funded by Lightspeed, Kleiner Perkins, and Redpoint—firms with a proven track record
+          of success in the database space.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The careers page says the company is funded by three named investment firms. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://materialize.com/careers/
+        title: About | Careers | Materialize
+        publisher: Materialize
+        accessed: 2026-12-31
+        kind: company
+        quote: We are funded by Lightspeed, Kleiner Perkins, and Redpoint—firms with a proven track record
+          of success in the database space.

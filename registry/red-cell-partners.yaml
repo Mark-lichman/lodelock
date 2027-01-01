@@ -1,0 +1,55 @@
+id: red-cell-partners
+name: Red Cell Partners
+country: US
+website: https://www.redcellpartners.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The about page names the firm's founder as its CEO. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.redcellpartners.com/about/
+        title: About Us | Red Cell Partners
+        publisher: Red Cell Partners
+        accessed: 2026-12-31
+        kind: company
+        quote: Founder & CEO, Red Cell Partners
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+      - growth_culture
+    status: verified
+    summary: The founder says vital industries such as healthcare, defense and cyber need
+      reinvigoration. The firm states a mission to address the nation's most pressing problems and
+      commits to giving staff chances to learn and reach their goals. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.redcellpartners.com/
+        title: Red Cell Partners | Impact Through Innovation
+        publisher: Red Cell Partners
+        speaker: Grant Verstandig, Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: Yet our nation’s most vital industries have been left behind. The stark reality is that our
+          healthcare, defense, and cyber systems are overburdened, underprepared, and in desperate
+          need of once-in-a-generation reinvigoration.
+      - url: https://www.redcellpartners.com/about/
+        title: About Us | Red Cell Partners
+        publisher: Red Cell Partners
+        accessed: 2026-12-31
+        kind: company
+        quote: United by a shared sense of duty and deep belief in the power of innovation, we are
+          developing powerful tools and solutions to address our Nation’s most pressing problems.
+      - url: https://www.redcellpartners.com/careers/
+        title: Build With Us | Red Cell Careers
+        publisher: Red Cell Partners
+        accessed: 2026-12-31
+        kind: company
+        quote: We expect you to work (really) hard. In return, we will work just as hard to give you
+          opportunities to learn and to reach your professional goals.

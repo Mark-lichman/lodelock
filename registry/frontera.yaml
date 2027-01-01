@@ -1,0 +1,22 @@
+id: frontera
+name: Frontera
+country: US
+website: https://fronterahealth.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: A founder states that the AI is meant to give clinicians leverage, not replace them.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://fronterahealth.com/about/
+        title: About Frontera Health | The All-in-One ABA Platform
+        publisher: Frontera
+        speaker: Amol Deshpande, Founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: The goal of AI is not to replace clinicians, it’s to provide leverage to scarce clinical
+          resources so more kids can get critical interventions.

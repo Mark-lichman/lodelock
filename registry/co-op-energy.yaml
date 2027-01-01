@@ -1,0 +1,43 @@
+id: co-op-energy
+name: Co-op Energy
+country: GB
+website: https://energy.yourcoop.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: cooperative owned by its members
+    tags:
+      - cooperative
+      - parent
+    status: verified
+    summary: The site says the business is 100% owned by its Members and not by shareholders, and that
+      it is part of Central England Co-operative Limited. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://energy.yourcoop.coop/
+        title: Renewable Energy & Gas Supplier | EnergyCoop | UK
+        publisher: Co-op Energy
+        accessed: 2026-12-31
+        kind: company
+        quote: As a cooperative, We're 100% owned by our Members and 0% by shareholders .
+      - url: https://energy.yourcoop.coop/
+        title: Renewable Energy & Gas Supplier | EnergyCoop | UK
+        publisher: Co-op Energy
+        accessed: 2026-12-31
+        kind: company
+        quote: EnergyCoop, supplied by Octopus Energy is part of the Central England Co-operative Limited
+          2026
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The site says the business is owned by its Members and 0% by shareholders. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://energy.yourcoop.coop/
+        title: Renewable Energy & Gas Supplier | EnergyCoop | UK
+        publisher: Co-op Energy
+        accessed: 2026-12-31
+        kind: company
+        quote: As a cooperative, We're 100% owned by our Members and 0% by shareholders .

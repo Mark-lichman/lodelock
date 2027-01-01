@@ -1,0 +1,36 @@
+id: carwow
+name: Carwow
+country: GB
+website: https://www.carwow.co.uk
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the last funding round was led by the venture capital firm Bessemer
+      Venture Partners. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.carwow.co.uk/about-us
+        title: About Carwow - The smart way to buy your new car
+        publisher: Carwow
+        accessed: 2026-12-31
+        kind: company
+        quote: Our last funding round secured $52 million, led by global venture capital firm Bessemer
+          Venture Partners, an early backer of LinkedIn and Shopify.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states it raised a round led by a venture capital firm. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.carwow.co.uk/about-us
+        title: About Carwow - The smart way to buy your new car
+        publisher: Carwow
+        accessed: 2026-12-31
+        kind: company
+        quote: Our last funding round secured $52 million, led by global venture capital firm Bessemer
+          Venture Partners, an early backer of LinkedIn and Shopify.

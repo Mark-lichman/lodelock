@@ -1,0 +1,62 @@
+id: tomorrow-io
+name: Tomorrow.io
+country: US
+website: https://tomorrow.io
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company's site reports further investment from named investors in its Series F round.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.tomorrow.io/the-weather-company/
+        title: "Best Alternative to The Weather Company: Tomorrow.io"
+        publisher: Tomorrow.io
+        accessed: 2027-01-01
+        kind: company
+        quote: Tomorrow.io Expands Investment from Pitango and Harel Insurance, Increasing Series F to $210M
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company reports investor funding through a Series F round. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.tomorrow.io/the-weather-company/
+        title: "Best Alternative to The Weather Company: Tomorrow.io"
+        publisher: Tomorrow.io
+        accessed: 2027-01-01
+        kind: company
+        quote: Tomorrow.io Expands Investment from Pitango and Harel Insurance, Increasing Series F to $210M
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The company says a co-founder is its CEO. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://www.tomorrow.io/blog/operationalizing-resilience-from-intelligence-to-action-with-tomorrow-io/
+        title: "Operationalizing Resilience: From Intelligence to Action with Tomorrow.io"
+        publisher: Tomorrow.io
+        accessed: 2027-01-01
+        kind: company
+        quote: Shimon Elkabetz is the Co-founder and CEO of Tomorrow.io (formerly ClimaCell).
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a shared mission of creating a more resilient world. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.tomorrow.io/company/
+        title: "About Tomorrow.io : The Weather Intelligence Company"
+        publisher: Tomorrow.io
+        accessed: 2027-01-01
+        kind: company
+        quote: At Tomorrow.io, we are united by our shared mission of creating a more resilient world.

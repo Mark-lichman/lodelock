@@ -1,0 +1,34 @@
+id: singlestore
+name: SingleStore
+country: US
+website: https://singlestore.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: acquired by a private equity firm in a growth buyout
+    tags:
+      - venture
+    status: verified
+    summary: The company timeline says it was acquired by Vector Capital in a growth buyout. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.singlestore.com/company/
+        title: "About SingleStore: Our Team, History and Offices"
+        publisher: SingleStore
+        accessed: 2026-12-31
+        kind: company
+        quote: SingleStore is acquired by Vector Capital in growth buyout
+  market_pressure:
+    value: owned by private equity
+    tags:
+      - medium
+    status: verified
+    summary: The company says an investment firm acquired it in a growth buyout. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.singlestore.com/company/
+        title: "About SingleStore: Our Team, History and Offices"
+        publisher: SingleStore
+        accessed: 2026-12-31
+        kind: company
+        quote: SingleStore is acquired by Vector Capital in growth buyout

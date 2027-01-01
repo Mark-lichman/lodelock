@@ -1,0 +1,27 @@
+id: hydrite
+name: Hydrite
+country: US
+website: https://hydrite.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The company states a mission about safe food, clean water and thriving plants, and says it
+      puts its employees first. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hydrite.com/About-Hydrite-Chemical/Sustainability/Sustainable-Growth.htm
+        title: Sustainability at Hydrite
+        publisher: Hydrite
+        accessed: 2026-12-31
+        kind: company
+        quote: "MISSION: Our sustainable solutions keep food safe, water clean and plants thriving."
+      - url: https://www.hydrite.com/About-Hydrite-Chemical/Sustainability/Sustainable-Growth/Safety.htm
+        title: Safety Program at Hydrite
+        publisher: Hydrite
+        accessed: 2026-12-31
+        kind: company
+        quote: We put our employees first and work to empower them.

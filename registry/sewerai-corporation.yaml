@@ -1,0 +1,36 @@
+id: sewerai-corporation
+name: SewerAI Corporation
+country: US
+website: https://www.sewerai.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page identifies a co-founder as the company's CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.sewerai.com/careers
+        title: Careers | SewerAI
+        publisher: SewerAI Corporation
+        accessed: 2026-12-31
+        kind: company
+        quote: Hear from CEO and Co-Founder Billy Gilmartin on what drives SewerAI and the kind of people
+          who thrive here.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to modernize how utilities manage their underground assets.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.sewerai.com/careers
+        title: Careers | SewerAI
+        publisher: SewerAI Corporation
+        accessed: 2026-12-31
+        kind: company
+        quote: SewerAI is a fast-growing infrastructure tech company on a mission to modernize how utilities
+          manage their underground assets.

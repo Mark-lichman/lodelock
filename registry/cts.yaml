@@ -1,0 +1,21 @@
+id: cts
+name: CTS
+country: US
+website: https://charterts.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: A case study page says helping mission-driven organizations is the company's driving force.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://charterts.com/insights/case-study/where-systems-meet-purpose-cts-and-the-digital-backbone-of-classical-charter-schools-2/
+        title: "Where Systems Meet Purpose: CTS and the Digital Backbone of Classical Charter Schools |
+          Charter Technology Solutions"
+        publisher: CTS
+        accessed: 2027-01-01
+        kind: company
+        quote: Helping mission-driven organizations is our driving force.

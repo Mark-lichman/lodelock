@@ -1,0 +1,42 @@
+id: higharc
+name: Higharc
+country: US
+website: https://www.higharc.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page identifies the person who started the company as co-founder and CEO. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.higharc.com/company/about
+        title: Building Better Homes with Generative Design | About Higharc
+        publisher: Higharc
+        accessed: 2026-12-31
+        kind: company
+        quote: Marc Minor, Co-founder & CEO
+      - url: https://www.higharc.com/company/about
+        title: Building Better Homes with Generative Design | About Higharc
+        publisher: Higharc
+        accessed: 2026-12-31
+        kind: company
+        quote: He left 3D printing to start Higharc, with his failed home build as the backdrop.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to help builders create better homes and communities more
+      affordably. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.higharc.com/company/about
+        title: Building Better Homes with Generative Design | About Higharc
+        publisher: Higharc
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help builders create better homes and communities, more affordably. We
+          started Higharc to change that by automating architecture, sales, and construction
+          processes on the web.

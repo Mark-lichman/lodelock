@@ -1,0 +1,30 @@
+id: honeycomb-io
+name: Honeycomb.io
+country: US
+website: https://honeycomb.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The company states a mission to bring observability to every engineer and says it reserves
+      a board seat for a frontline employee. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.honeycomb.io/about/team
+        title: Honeycomb Leadership Team
+        publisher: Honeycomb.io
+        accessed: 2026-12-31
+        kind: company
+        quote: Learn about how Honeycomb pioneered the observability category and is fulfilling our mission
+          to bring observability to every engineer.
+      - url: https://www.honeycomb.io/careers
+        title: Honeycomb Careers
+        publisher: Honeycomb.io
+        accessed: 2026-12-31
+        kind: company
+        quote: That’s why we reserve a board seat for a frontline employee, to amplify real customer-centric
+          insights at the highest level.

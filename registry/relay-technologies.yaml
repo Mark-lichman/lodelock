@@ -1,0 +1,51 @@
+id: relay-technologies
+name: Relay Technologies
+country: GB
+website: https://www.relaytech.co
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company is backed by Plural with a $35M Series A. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.relaytech.co/careers
+        title: Careers — Relay
+        publisher: Relay Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Plural with a $35M Series A (Europe's largest logistics raise) , we're scaling
+          faster than 99.98% of venture-backed startups.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company names Plural as its Series A backer. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.relaytech.co/careers
+        title: Careers — Relay
+        publisher: Relay Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Plural with a $35M Series A (Europe's largest logistics raise) , we're scaling
+          faster than 99.98% of venture-backed startups.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - bold_goal
+    status: verified
+    summary: The company states a goal of rebuilding logistics for the AI era. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.relaytech.co/careers
+        title: Careers — Relay
+        publisher: Relay Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: "We're assembling the most technical team the logistics industry has ever seen, with one
+          goal: rebuild logistics for the AI era from first principles."

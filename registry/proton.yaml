@@ -1,0 +1,90 @@
+id: proton
+name: Proton
+country: CH
+website: https://proton.me
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: primary shareholder is a non-profit foundation
+    tags:
+      - foundation
+    status: verified
+    summary: The company says its primary shareholder is the non-profit Proton Foundation. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://proton.me/about
+        title: Learn about Proton and our vision for a better internet | Proton
+        publisher: Proton
+        accessed: 2026-12-31
+        kind: company
+        quote: Proton services are operated by Proton AG, a Swiss corporation whose primary shareholder is
+          the non-profit Proton Foundation based in Geneva, Switzerland.
+  mission_guardian:
+    value: non-profit foundation structure
+    tags:
+      - present
+    status: verified
+    summary: The company says its non-profit structure requires it to put people before profits and
+      protects against takeover attempts. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://proton.me/about
+        title: Learn about Proton and our vision for a better internet | Proton
+        publisher: Proton
+        accessed: 2026-12-31
+        kind: company
+        quote: We do not have venture capital investors, and our non-profit structure requires us to
+          permanently put people before profits while protecting against takeover attempts.
+      - url: https://proton.me/
+        title: "Proton: Privacy by default"
+        publisher: Proton
+        accessed: 2026-12-31
+        kind: company
+        quote: We also believe in people before profits, and our primary shareholder is the
+          nonprofit  Proton Foundation , whose mission is to fight for an open internet that
+          promotes freedom of speech and freedom of information.
+  market_pressure:
+    value: "low: no venture capital investors"
+    tags:
+      - low
+    status: verified
+    summary: The company says it has no venture capital investors and its primary shareholder is a
+      non-profit foundation. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://proton.me/about/team
+        title: Meet the team behind Proton | Proton
+        publisher: Proton
+        accessed: 2026-12-31
+        kind: company
+        quote: Proton is independent, neutral, and does not have venture capital investors. Our primary
+          shareholder is the non-profit Proton Foundation .
+  mission_drive:
+    value: revenue only from user subscriptions
+    tags:
+      - present
+    status: verified
+    summary: The company says its only source of revenue is subscriptions from users. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://proton.me/
+        title: "Proton: Privacy by default"
+        publisher: Proton
+        accessed: 2026-12-31
+        kind: company
+        quote: Our only source of revenue is subscriptions from users.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that it believes a better world begins with privacy and was created for
+      that reason. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://proton.me/
+        title: "Proton: Privacy by default"
+        publisher: Proton
+        accessed: 2026-12-31
+        kind: company
+        quote: At Proton, we believe that a better world begins with privacy, and this is at the heart of
+          everything we do. Privacy isn’t just something we talk about; it’s a core belief and the
+          reason Proton was created in the first place.

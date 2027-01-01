@@ -1,0 +1,22 @@
+id: neros-technologies
+name: Neros Technologies
+country: US
+website: https://neros.tech
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+    status: verified
+    summary: The company says its drone autonomy features extend warfighter capabilities while keeping
+      the operator in the loop. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.neros.tech/
+        title: Home - Neros
+        publisher: Neros Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Archer AI comes with Terminal Guidance and GPS-denied Position Hold extending warfighter
+          capabilities while keeping operator in the loop.

@@ -1,0 +1,24 @@
+id: ever-ag
+name: Ever.Ag
+country: US
+website: https://ever.ag
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states a mission to empower supply chains to feed a growing world. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ever.ag/company-news/press-release-news/ever-ag-new-leadership
+        title: Ever.Ag Names Rhonda Bassett-Spiers Chief Executive Officer to Lead Next Chapter of Growth -
+          Ever.Ag
+        publisher: Ever.Ag
+        accessed: 2026-12-31
+        kind: company
+        quote: Together, the appointments reflect Ever.Ag’s continued investment in its customers, people,
+          products, and technology as the company works to advance its mission to empower supply
+          chains to feed a growing world .

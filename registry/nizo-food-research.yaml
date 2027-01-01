@@ -1,0 +1,38 @@
+id: nizo-food-research
+name: NIZO food research
+country: NL
+website: https://www.nizo.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: majority held by a healthcare investor
+    tags:
+      - venture
+    status: verified
+    summary: The about page says an investor in healthcare technology and services companies took a
+      majority share in NIZO in 2016. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.nizo.com/about-us/
+        title: More information about us - NIZO
+        publisher: NIZO food research
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2016 Gilde Healthcare, a transatlantic investor in fast growing healthcare technology and
+          healthcare services companies, took a majority share in NIZO.
+  market_pressure:
+    value: investor-backed, medium pressure
+    tags:
+      - medium
+    status: verified
+    summary: The about page says an investor in healthcare technology and services companies took a
+      majority share in NIZO in 2016. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.nizo.com/about-us/
+        title: More information about us - NIZO
+        publisher: NIZO food research
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2016 Gilde Healthcare, a transatlantic investor in fast growing healthcare technology and
+          healthcare services companies, took a majority share in NIZO.

@@ -1,0 +1,51 @@
+id: octopus-deploy
+name: Octopus Deploy
+country: AU
+website: https://octopus.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page names a venture fund as its investor. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://octopus.com/company
+        title: The Octopus story and team - Octopus Deploy
+        publisher: Octopus Deploy
+        accessed: 2026-12-31
+        kind: company
+        quote: Our investors Insight Partners is one of the largest and most successful venture funds in the
+          world.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company page names a venture fund as its investor. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://octopus.com/company
+        title: The Octopus story and team - Octopus Deploy
+        publisher: Octopus Deploy
+        accessed: 2026-12-31
+        kind: company
+        quote: Our investors Insight Partners is one of the largest and most successful venture funds in the
+          world.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a vision for software teams to look forward to deployment time. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://octopus.com/company
+        title: The Octopus story and team - Octopus Deploy
+        publisher: Octopus Deploy
+        accessed: 2026-12-31
+        kind: company
+        quote: Our vision is for all software teams to look forward to deployment time; to be excited about
+          seeing their changes deployed and used by their customers.

@@ -1,0 +1,89 @@
+id: verifiable
+name: Verifiable
+country: US
+website: https://verifiable.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed (seed, Series A, Series B)
+    tags:
+      - venture
+    status: extracted
+    summary: The about page timeline lists a seed round, a $20M Series A and a $27M Series B. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://verifiable.com/about
+        title: About Verifiable
+        publisher: Verifiable
+        accessed: 2026-12-31
+        kind: company
+        quote: Raise $20M series A to excel growth, expand payer solutions and extend data infrastructure
+      - url: https://verifiable.com/about
+        title: About Verifiable
+        publisher: Verifiable
+        accessed: 2026-12-31
+        kind: company
+        quote: Raise $27M series B to continue growth.
+  market_pressure:
+    value: venture-backed (Series B)
+    tags:
+      - medium
+    status: extracted
+    summary: The about page timeline lists a $27M Series B. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://verifiable.com/about
+        title: About Verifiable
+        publisher: Verifiable
+        accessed: 2026-12-31
+        kind: company
+        quote: Raise $27M series B to continue growth.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to move credentialing from manual task management to a new
+      standard powered by agentic AI. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://verifiable.com/about
+        title: About Verifiable
+        publisher: Verifiable
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to rebuild the infrastructure of trust by transitioning the industry from
+          manual task management to a new standard in credentialing, powered by Agentic AI.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - sells_headcount_cuts
+      helps:
+        - other
+    status: verified
+    summary: The company describes its AI agent as scaling human expertise, and markets it as expanding
+      credentialing capacity without adding staff or growing headcount. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://verifiable.com/about
+        title: About Verifiable
+        publisher: Verifiable
+        accessed: 2026-12-31
+        kind: company
+        quote: Beyond simple automation, our platform is powered by CredAgent™—the industry’s first
+          autonomous agent designed to scale human expertise.
+      - url: https://verifiable.com/about
+        title: About Verifiable
+        publisher: Verifiable
+        accessed: 2026-12-31
+        kind: company
+        quote: CredAgent™ expands credentialing capacity and improves accuracy without adding staff, helping
+          organizations sustain network growth while supporting compliance and patient safety.
+      - url: https://verifiable.com/
+        title: The Future of AI Credentialing has Arrived | Verifiable
+        publisher: Verifiable
+        accessed: 2026-12-31
+        kind: company
+        quote: Expanding provider networks has traditionally meant expanding headcount proportionally, but
+          Verifiable changes that.

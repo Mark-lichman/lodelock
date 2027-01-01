@@ -1,0 +1,63 @@
+id: elements-financial-federal-credit-union
+name: Elements Financial Federal Credit Union
+country: US
+website: https://www.elements.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says the credit union is a not-for-profit institution owned by its members.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.elements.org/
+        title: Personal Banking | Checking, Savings & Loans | Elements Financial
+        publisher: Elements Financial Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: A credit union is a not-for-profit financial institution that's owned by its members.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The site says the credit union is owned by its members. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.elements.org/
+        title: Personal Banking | Checking, Savings & Loans | Elements Financial
+        publisher: Elements Financial Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: A credit union is a not-for-profit financial institution that's owned by its members.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The about page calls it a not-for-profit, member-owned credit union. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.elements.org/about-elements/
+        title: About Elements | Elements Financial
+        publisher: Elements Financial Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a not-for-profit, member-owned credit union, Elements Financial provides some pretty
+          amazing things for our members.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The site states a purpose of empowering members to achieve financial success. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.elements.org/about-elements/
+        title: About Elements | Elements Financial
+        publisher: Elements Financial Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Our purpose is to empower members to achieve financial success.

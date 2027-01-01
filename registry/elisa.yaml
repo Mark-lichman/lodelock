@@ -1,0 +1,51 @@
+id: elisa
+name: Elisa
+country: XX
+website: https://elisa.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: listed on Nasdaq Helsinki
+    tags:
+      - public
+    status: verified
+    summary: The company page says Elisa Corporation is listed on Nasdaq Helsinki and has around 180,000
+      shareholders. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://elisa.com/
+        title: About Elisa - Elisa
+        publisher: Elisa
+        accessed: 2026-12-31
+        kind: company
+        quote: Elisa Corporation is publicly listed on the Nasdaq Helsinki Large Cap and has around 180,000
+          shareholders.
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: verified
+    summary: The company page says Elisa is listed on a stock exchange. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://elisa.com/
+        title: About Elisa - Elisa
+        publisher: Elisa
+        accessed: 2026-12-31
+        kind: company
+        quote: Elisa Corporation is publicly listed on the Nasdaq Helsinki Large Cap and has around 180,000
+          shareholders.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states that Elisa's purpose is to make digital life better for everyone.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://elisa.com/
+        title: About Elisa - Elisa
+        publisher: Elisa
+        accessed: 2026-12-31
+        kind: company
+        quote: Elisa’s purpose is to make digital life better for everyone.

@@ -1,0 +1,63 @@
+id: red-canoe-credit-union
+name: Red Canoe Credit Union
+country: US
+website: https://www.redcanoecu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned credit union
+    tags:
+      - cooperative
+    status: verified
+    summary: The credit union says it is member-owned and each member becomes an equal owner. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.redcanoecu.com/about/membership-benefits
+        title: Membership Benefits | Red Canoe Credit Union | Become a Member
+        publisher: Red Canoe Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a member-owned credit union, we serve you. As soon as you deposit $5, you become an equal
+          owner who can enjoy lower rates and better value.
+  market_pressure:
+    value: member-owned
+    tags:
+      - low
+    status: verified
+    summary: The credit union says it is owned by its members. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.redcanoecu.com/about
+        title: About Red Canoe Credit Union | Banking in Washington & Oregon
+        publisher: Red Canoe Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: When you open an account with us, you’re an equal owner of our financial institution.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The credit union describes itself as not for profit. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.redcanoecu.com/
+        title: Red Canoe Credit Union | Everyday Banking in WA and OR
+        publisher: Red Canoe Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Not For Profit, But For People
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The credit union states its mission is to help members financially thrive. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.redcanoecu.com/about/community-impact
+        title: Community Impact | Red Canoe Credit Union | Become a Member
+        publisher: Red Canoe Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to Passionately Help our Members Financially Thrive.

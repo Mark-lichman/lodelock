@@ -1,0 +1,43 @@
+id: bowa
+name: BOWA
+country: US
+website: https://www.bowa.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The careers page says the company is employee-owned through an Employee Stock Ownership
+      Plan. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.bowa.com/our-story/about-bowa/careers/
+        title: Build Your Career | BOWA
+        publisher: BOWA
+        accessed: 2027-01-01
+        kind: company
+        quote: Through our Employee Stock Ownership Plan (ESOP), every eligible employee has a real
+          ownership stake in the business.
+      - url: https://www.bowa.com/our-story/about-bowa/careers/
+        title: Build Your Career | BOWA
+        publisher: BOWA
+        accessed: 2027-01-01
+        kind: company
+        quote: As an employee-owned company, we believe our people are our greatest strength, and that’s not
+          just something we say.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is employee-owned. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.bowa.com/our-story/about-bowa/careers/
+        title: Build Your Career | BOWA
+        publisher: BOWA
+        accessed: 2027-01-01
+        kind: company
+        quote: Being employee-owned means we’re invested in the long game — in the quality of our work, the
+          strength of our relationships, and the future of our company.

@@ -1,0 +1,20 @@
+id: dext
+name: Dext
+country: GB
+website: https://dext.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: part of IRIS Software Group
+    tags:
+      - parent
+    status: verified
+    summary: The careers page says the company is part of IRIS Software Group. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://dext.com/us/careers
+        title: Career & Opportunities | Dext
+        publisher: Dext
+        accessed: 2026-12-31
+        kind: company
+        quote: Dext, part of the IRIS Software Group, is the leading provider of bookkeeping automation.

@@ -1,0 +1,51 @@
+id: packagex
+name: PackageX
+country: US
+website: https://packagex.io
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is venture backed and names the firms. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://packagex.io/company/about
+        title: About PackageX | Physical Logistics Execution Platform
+        publisher: PackageX
+        accessed: 2027-01-01
+        kind: company
+        quote: Venture backed Bullpen Capital Pritzker Group VC Sierra Ventures MXV Capital Ludlow Ventures
+          Maccabee Ventures NSV Wolf Capital Pareto Holdings
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says it is venture backed. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://packagex.io/company/about
+        title: About PackageX | Physical Logistics Execution Platform
+        publisher: PackageX
+        accessed: 2027-01-01
+        kind: company
+        quote: Venture backed Bullpen Capital Pritzker Group VC Sierra Ventures MXV Capital Ludlow Ventures
+          Maccabee Ventures NSV Wolf Capital Pareto Holdings
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to automate logistics receiving. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://packagex.io/platform/vision-ai
+        title: AI Scanning for Fast & Accurate Data Extraction | PackageX
+        publisher: PackageX
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to automate logistics receiving with world class scanning and connected
+          workflows.

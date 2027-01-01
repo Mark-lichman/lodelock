@@ -1,0 +1,20 @@
+id: quorum
+name: Quorum
+country: US
+website: https://www.quorum.us
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the CEO of Quorum. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.quorum.us/about/
+        title: About Quorum | Government Affairs AI
+        publisher: Quorum
+        accessed: 2026-12-31
+        kind: company
+        quote: Alex Wirth is the Co-founder and CEO of Quorum.

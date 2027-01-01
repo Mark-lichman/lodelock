@@ -1,0 +1,21 @@
+id: reap
+name: Reap
+country: HK
+website: https://reap.global
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by a parent company
+    tags:
+      - parent
+    status: verified
+    summary: The media page reports that Payward completed its acquisition of the company in 2026.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://reap.global/resources/company/media
+        title: Media | Reap
+        publisher: Reap
+        accessed: 2026-12-31
+        kind: company
+        quote: Payward Completes Acquisition of Reap, Expanding B2B Offering with Global Payments
+          Infrastructure

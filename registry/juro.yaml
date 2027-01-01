@@ -1,0 +1,85 @@
+id: juro
+name: Juro
+country: GB
+website: https://juro.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company's page says it is backed by venture funding from named investors. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://juro.com/about-us
+        title: Juro | Meet the team helping the world to agree faster
+        publisher: Juro
+        accessed: 2026-12-31
+        kind: company
+        quote: Under his leadership, Juro has scaled rapidly, backed by $36 million in venture funding from
+          prominent investors including Eight Roads , USV , Point Nine Capital and Seedcamp , and
+          the founders of companies like Indeed , Gumtree and Wise .
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://juro.com/about-us
+        title: Juro | Meet the team helping the world to agree faster
+        publisher: Juro
+        accessed: 2026-12-31
+        kind: company
+        quote: Richard Mabey is the CEO and co-founder of Juro, the intelligent contract automation
+          platform.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company's page says it is backed by venture funding. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://juro.com/about-us
+        title: Juro | Meet the team helping the world to agree faster
+        publisher: Juro
+        accessed: 2026-12-31
+        kind: company
+        quote: Under his leadership, Juro has scaled rapidly, backed by $36 million in venture funding from
+          prominent investors including Eight Roads , USV , Point Nine Capital and Seedcamp , and
+          the founders of companies like Indeed , Gumtree and Wise .
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - paralegal
+    status: verified
+    summary: The home page says the AI platform does the contract work for the user and lets lawyers do
+      their legal work. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://juro.com/
+        title: Juro | Intelligent contracting
+        publisher: Juro
+        accessed: 2026-12-31
+        kind: company
+        quote: Unlike legacy CLMs, Juro's AI-native platform doesn’t just accelerate the work - it does it
+          for you. Get contracts agreed faster, keep control - and let your lawyers lawyer.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to help the world agree faster through accessible legal
+      contracts. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://juro.com/careers
+        title: Careers at Juro
+        publisher: Juro
+        accessed: 2026-12-31
+        kind: company
+        quote: Join us on our mission to help the world agree faster by making legal contracts frictionless,
+          collaborative, and accessible.

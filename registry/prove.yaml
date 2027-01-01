@@ -1,0 +1,23 @@
+id: prove
+name: Prove
+country: US
+website: https://prove.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company's mission is an equitable and convenient way to handle
+      digital transactions and identity verification. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.prove.com/company/about
+        title: Prove - About
+        publisher: Prove
+        accessed: 2026-12-31
+        kind: company
+        quote: Prove’s guiding mission is centered around creating an equitable and convenient solution to
+          digital transactions and identity verification processes, designed to open up access to
+          online services around the world and mitigate fraud.

@@ -1,0 +1,53 @@
+id: capitol-credit-union
+name: Capitol Credit Union
+country: US
+website: https://www.ccutx.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned credit union
+    tags:
+      - cooperative
+    status: verified
+    summary: The careers page says the credit union is a member-owned financial institution. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ccutx.org/about/connect/careers
+        title: Careers | CCU | Texas | Austin - Round Rock - Cedar Park
+        publisher: Capitol Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Capitol Credit Union (CCU) is a community oriented, member-owned financial institution
+          offering a full array of banking services.
+  market_pressure:
+    value: low (member-owned)
+    tags:
+      - low
+    status: verified
+    summary: The credit union says it is member-owned. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.ccutx.org/about/connect/careers
+        title: Careers | CCU | Texas | Austin - Round Rock - Cedar Park
+        publisher: Capitol Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Capitol Credit Union (CCU) is a community oriented, member-owned financial institution
+          offering a full array of banking services.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The mission statement says the credit union exists to provide convenience to members
+      through financial services at the best possible rates. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.ccutx.org/about/about-ccu/about-capitol-credit-union
+        title: About Capitol Credit Union | CCU | Texas | Austin - Round Rock - Cedar Park
+        publisher: Capitol Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Capitol Credit Union exists to provide convenience to its members through a range of quality
+          financial services and products offered at the best possible rates in a professional and
+          personalized manner.

@@ -1,0 +1,48 @@
+id: medallion
+name: Medallion
+country: US
+website: https://www.medallion.co
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The careers page says the company has raised funds to date and is backed by investors in AI
+      and healthcare. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.medallion.co/about-medallion/careers
+        title: Careers at Medallion | Join Our Team
+        publisher: Medallion
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by top investors in AI & healthcare
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The careers page says the company is backed by outside investors. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.medallion.co/about-medallion/careers
+        title: Careers at Medallion | Join Our Team
+        publisher: Medallion
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by top investors in AI & healthcare
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The home page says credentialing specialists step in when its AI flags an exception.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.medallion.co/
+        title: Automated provider credentialing and enrollment | Medallion
+        publisher: Medallion
+        accessed: 2026-12-31
+        kind: company
+        quote: When AI flags an exception, credentialing specialists step in — so applications don’t stall.

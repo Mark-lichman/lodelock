@@ -1,0 +1,49 @@
+id: vivenu-gmbh
+name: vivenu GmbH
+country: DE
+website: https://vivenu.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The careers page says the company is VC-backed. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://vivenu.com/careers
+        title: Careers at vivenu | Jobs for Live Event Enthusiasts
+        publisher: vivenu GmbH
+        accessed: 2027-01-01
+        kind: company
+        quote: We scale sustainably on a profitable, VC-backed foundation with true product-market fit
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The careers page says the company is VC-backed. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://vivenu.com/careers
+        title: Careers at vivenu | Jobs for Live Event Enthusiasts
+        publisher: vivenu GmbH
+        accessed: 2027-01-01
+        kind: company
+        quote: We scale sustainably on a profitable, VC-backed foundation with true product-market fit
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to build a ticketing platform that puts ticket sellers first.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://vivenu.com/about
+        title: About Us | vivenu
+        publisher: vivenu GmbH
+        accessed: 2027-01-01
+        kind: company
+        quote: We are on a mission to create a ticketing platform that puts ticket sellers first, so they’re
+          empowered to create experiences that people love.

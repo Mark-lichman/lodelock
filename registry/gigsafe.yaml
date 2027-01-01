@@ -1,0 +1,21 @@
+id: gigsafe
+name: GigSafe
+country: US
+website: https://www.gigsafe.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page shows a statement signed with the title Founder & CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gigsafe.com/about-us
+        title: "GigSafe | The #1 workforce management solution for delivery companies"
+        publisher: GigSafe
+        accessed: 2026-12-31
+        kind: company
+        quote: When faced with challenges, our team works to provide solutions quickly so you can keep your
+          business moving forward. David Pickerell, Founder & CEO

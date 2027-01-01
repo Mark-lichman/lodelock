@@ -1,0 +1,21 @@
+id: wisdom-ai
+name: Wisdom AI
+country: US
+website: https://wisdom.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a vision of making data insights accessible to everyone. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.wisdom.ai/about
+        title: About | WisdomAI
+        publisher: Wisdom AI
+        accessed: 2026-12-31
+        kind: company
+        quote: "Founded by experts in AI, data analytics, and enterprise software, we have one vision at
+          WisdomAI: making powerful data insights accessible to everyone."

@@ -1,0 +1,37 @@
+id: innogames
+name: InnoGames
+country: DE
+website: https://innogames.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: majority owned by Modern Times Group (stated for 2017)
+    tags:
+      - parent
+    status: verified
+    summary: The company history says MTG raised its share in the company to 51% in 2017. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.innogames.com/company/about-us/index.html
+        title: About us | InnoGames
+        publisher: InnoGames
+        accessed: 2027-01-01
+        kind: company
+        quote: In May, MTG invests another 82.6 million EUR to raise its share to 51%.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The careers page says the company does not hire on a project basis and aims for
+      long-lasting work relationships. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.innogames.com/career/index.html
+        title: InnoGames Careers | InnoGames
+        publisher: InnoGames
+        accessed: 2027-01-01
+        kind: company
+        quote: "We don't hire on a project basis. We believe in long-lasting work relationships where you
+          can build a real career, and our growth has always been about the long run: for the
+          company, for our people and for the planet ."

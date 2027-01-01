@@ -1,0 +1,55 @@
+id: hiverge-ltd
+name: Hiverge Ltd
+country: GB
+website: https://www.hiverge.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company announced a seed round led by a venture firm, with other named investors.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hiverge.ai/blog/introducing-hiverge-our-mission-and-early-results
+        title: "| Hiverge"
+        publisher: Hiverge Ltd
+        accessed: 2026-12-31
+        kind: company
+        quote: We are excited to announce that we have raised a $5M Seed led by Flying Fish Ventures, with
+          participation from Ahren Innnovation Capital, 10x Founders, Alpha Intelligence Capital,
+          1st Kind, StemAI, Vela Partners, Cur8 Capital and Jeff Dean.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says it raised a seed round led by a venture firm. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hiverge.ai/blog/introducing-hiverge-our-mission-and-early-results
+        title: "| Hiverge"
+        publisher: Hiverge Ltd
+        accessed: 2026-12-31
+        kind: company
+        quote: We are excited to announce that we have raised a $5M Seed led by Flying Fish Ventures, with
+          participation from Ahren Innnovation Capital, 10x Founders, Alpha Intelligence Capital,
+          1st Kind, StemAI, Vela Partners, Cur8 Capital and Jeff Dean.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of building algorithmic superintelligence to help engineers
+      with complex algorithmic challenges. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://hiverge.ai/blog/introducing-hiverge-our-mission-and-early-results
+        title: "| Hiverge"
+        publisher: Hiverge Ltd
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re just getting started in executing our mission of building algorithmic
+          superintelligence. With the Hive, we aim to empower engineers everywhere to tackle the
+          most complex algorithmic challenges.

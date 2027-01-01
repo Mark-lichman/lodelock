@@ -1,0 +1,37 @@
+id: learnupon
+name: LearnUpon
+country: IE
+website: https://learnupon.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+    status: verified
+    summary: The home page says AI agents do the heavy lifting while the customer's team stays in
+      control, and that the product is meant to amplify rather than replace human expertise. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.learnupon.com/
+        title: LearnUpon | Agentic LMS for Employees, Customers & Members
+        publisher: LearnUpon
+        accessed: 2026-12-31
+        kind: company
+        quote: LearnUpon amplifies human expertise—not replace it—giving your people the tools to do their
+          best work while staying firmly in control.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to revolutionize corporate learning. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.learnupon.com/about/
+        title: About - LearnUpon
+        publisher: LearnUpon
+        accessed: 2026-12-31
+        kind: company
+        quote: At LearnUpon, we’re on a mission to revolutionize corporate learning.

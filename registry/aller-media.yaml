@@ -1,0 +1,22 @@
+id: aller-media
+name: Aller Media
+country: DK
+website: https://www.aller.dk
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - growth_culture
+    status: extracted
+    summary: The jobs page says a career at the company is an opportunity to develop and grow with
+      colleagues. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://aller.dk/ledige-jobs/
+        title: Ledige jobs - Aller Media Denmark
+        publisher: Aller Media
+        accessed: 2026-12-31
+        kind: company
+        quote: En karriere i Aller Media er en mulighed for at udvikle sig sammen med andre talentfulde
+          kolleger, vokse og bidrage til en kreativ og energisk kultur.

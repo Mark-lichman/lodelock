@@ -1,0 +1,21 @@
+id: edgewise-therapeutics
+name: Edgewise Therapeutics
+country: US
+website: https://edgewisetx.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to invent medicines that make a difference for patients.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://edgewisetx.com/company/careers/
+        title: Careers at Edgewise Therapeutics - Biotech Careers
+        publisher: Edgewise Therapeutics
+        accessed: 2027-01-01
+        kind: company
+        quote: We are intensely focused on our mission to invent medicines that truly make a difference for
+          patients.

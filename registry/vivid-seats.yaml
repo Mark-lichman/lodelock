@@ -1,0 +1,20 @@
+id: vivid-seats
+name: Vivid Seats
+country: US
+website: https://vividseats.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission has been to remove anxiety from buying tickets online. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.vividseats.com/guarantee
+        title: Buyer Guarantee | Vivid Seats
+        publisher: Vivid Seats
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission has always been to remove any anxiety from buying tickets online.

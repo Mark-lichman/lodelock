@@ -1,0 +1,50 @@
+id: rosendin-electric
+name: Rosendin Electric
+country: US
+website: https://www.rosendin.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The who-we-are page says the company has been employee-owned since 1992. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rosendin.com/who-we-are/
+        title: Who We Are | Rosendin
+        publisher: Rosendin Electric
+        accessed: 2026-12-31
+        kind: company
+        quote: Rosendin has been employee-owned since 1992.
+  market_pressure:
+    value: employee-owned
+    tags:
+      - low
+    status: verified
+    summary: The careers page describes the company as 100% employee-owned. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rosendin.com/join-our-team/
+        title: Join Our Team | Rosendin
+        publisher: Rosendin Electric
+        accessed: 2026-12-31
+        kind: company
+        quote: As a 100% employee-owned company, we are committed to our mission of building people and
+          fostering an environment of growth and shared success.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The careers page states a commitment to building people and fostering growth. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rosendin.com/join-our-team/
+        title: Join Our Team | Rosendin
+        publisher: Rosendin Electric
+        accessed: 2026-12-31
+        kind: company
+        quote: As a 100% employee-owned company, we are committed to our mission of building people and
+          fostering an environment of growth and shared success.

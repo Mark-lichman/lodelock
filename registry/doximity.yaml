@@ -1,0 +1,44 @@
+id: doximity
+name: Doximity
+country: US
+website: https://www.doximity.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The home page says the company's clinical AI is built to support clinical judgment rather
+      than replace it, with physicians evaluating its answers. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.doximity.com/
+        title: AI for Doctors
+        publisher: Doximity
+        accessed: 2026-12-31
+        kind: company
+        quote: Doximity Ask is built to support clinical judgment, not replace it.
+      - url: https://www.doximity.com/
+        title: AI for Doctors
+        publisher: Doximity
+        accessed: 2026-12-31
+        kind: company
+        quote: PeerCheck experts continually evaluate and improve Ask’s answers.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says the team's goal is to make clinicians' lives easier. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.doximity.com/about/company
+        title: About Doximity
+        publisher: Doximity
+        accessed: 2026-12-31
+        kind: company
+        quote: "We're a passionate team of people driven by one goal: making clinicians' lives easier."

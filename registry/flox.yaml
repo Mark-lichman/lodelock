@@ -1,0 +1,55 @@
+id: flox
+name: Flox
+country: US
+website: https://flox.dev
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names venture investors that back the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://flox.dev/about/
+        title: Flox | About
+        publisher: Flox
+        accessed: 2026-12-31
+        kind: company
+        quote: Flox is backed by a set of investors focused on open source including DESCOvery (the D. E.
+          Shaw group's venture studio), NEA, Hetz Ventures, Addition Ventures, and angels including
+          Thomas Dohmke (former GitHub CEO), Guy Podjarny (Snyk founder), and James Turnbull (former
+          VP Docker, CTO Sotheby's).
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says venture investors back it. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://flox.dev/about/
+        title: Flox | About
+        publisher: Flox
+        accessed: 2026-12-31
+        kind: company
+        quote: Flox is backed by a set of investors focused on open source including DESCOvery (the D. E.
+          Shaw group's venture studio), NEA, Hetz Ventures, Addition Ventures, and angels including
+          Thomas Dohmke (former GitHub CEO), Guy Podjarny (Snyk founder), and James Turnbull (former
+          VP Docker, CTO Sotheby's).
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it exists to help organizations adopt the principles of the Nix open
+      source project. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://flox.dev/about/
+        title: Flox | About
+        publisher: Flox
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe we know what enterprises need, and we want to do our part. Flox exists to help
+          organizations adopt these principles, and we’re in fantastic company.

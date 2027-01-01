@@ -1,0 +1,36 @@
+id: outset-medical
+name: Outset Medical
+country: US
+website: https://www.outsetmedical.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - growth_culture
+    status: verified
+    summary: The about page says the company is driven by giving people their lives back so patients can
+      fit dialysis into their life. The careers page says it gives employees growth opportunities.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.outsetmedical.com/about-us/
+        title: About Outset Medical
+        publisher: Outset Medical
+        accessed: 2026-12-31
+        kind: company
+        quote: We are fueled by the opportunity to give people their lives back.
+      - url: https://www.outsetmedical.com/about-us/
+        title: About Outset Medical
+        publisher: Outset Medical
+        accessed: 2026-12-31
+        kind: company
+        quote: When we succeed, patients will be able to fit dialysis into their life instead of fitting
+          their life around dialysis.
+      - url: https://www.outsetmedical.com/opportunities/
+        title: Careers
+        publisher: Outset Medical
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe in giving our current employees incredible growth opportunities within Outset.

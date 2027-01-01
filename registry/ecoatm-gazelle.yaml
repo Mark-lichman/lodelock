@@ -1,0 +1,22 @@
+id: ecoatm-gazelle
+name: ecoATM | Gazelle
+country: US
+website: https://ecoatm.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states a mission to reduce the electronic waste that enters the environment.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.ecoatm.com/pages/environmental-sustainability
+        title: Environmental Sustainability – ecoATM
+        publisher: ecoATM | Gazelle
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to help reduce the amount of electronic waste (e-waste) that enters our
+          environment.

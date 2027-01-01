@@ -1,0 +1,21 @@
+id: simula-research-laboratory
+name: Simula Research Laboratory
+country: NO
+website: https://simula.no
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The organisation states a goal to create knowledge that benefits and advances society.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.simula.no/careers
+        title: Careers at Simula | Simula
+        publisher: Simula Research Laboratory
+        accessed: 2026-12-31
+        kind: company
+        quote: "Introverts and extroverts alike, we are curious searchers - thinkers and doers, who share
+          one ambitious goal: to create knowledge that truly benefits and advances society."

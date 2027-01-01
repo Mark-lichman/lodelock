@@ -1,0 +1,20 @@
+id: thorit
+name: Thorit
+country: DE
+website: https://www.thorit.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The company page says it augments people and decisions with intelligent automation rather
+      than replacing judgement. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.thorit.com/company/
+        title: Who we are and how we work | Thorit
+        publisher: Thorit
+        accessed: 2026-12-31
+        kind: company
+        quote: Augmenting people and decisions with intelligent automation, not replacing the judgement.

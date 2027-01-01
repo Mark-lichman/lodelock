@@ -1,0 +1,52 @@
+id: dublin-food-co-op
+name: Dublin Food Co-op
+country: IE
+website: https://dublinfood.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned co-operative
+    tags:
+      - cooperative
+    status: verified
+    summary: The home page says it is a democratic co-operative owned by its members. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://dublinfood.coop/
+        title: Join our vibrant organic food community – Dublin Food Co-op
+        publisher: Dublin Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a democratic member-owned co-operative supporting organic and local produce, reducing
+          waste and nurturing a community built on solidarity and participation since 1983.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The home page says the co-operative is owned by its members. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://dublinfood.coop/
+        title: Join our vibrant organic food community – Dublin Food Co-op
+        publisher: Dublin Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a democratic member-owned co-operative supporting organic and local produce, reducing
+          waste and nurturing a community built on solidarity and participation since 1983.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the co-operative supports organic and local produce, reduces waste and
+      nurtures a community built on solidarity and participation. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://dublinfood.coop/
+        title: Join our vibrant organic food community – Dublin Food Co-op
+        publisher: Dublin Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a democratic member-owned co-operative supporting organic and local produce, reducing
+          waste and nurturing a community built on solidarity and participation since 1983.

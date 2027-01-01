@@ -1,0 +1,67 @@
+id: sitetracker
+name: Sitetracker
+country: US
+website: https://www.sitetracker.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: investor-backed, including growth and venture firms
+    tags:
+      - venture
+    status: verified
+    summary: The investors page says the company is backed by investors and lists them. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.sitetracker.com/company/investors/
+        title: Investors - Sitetracker
+        publisher: Sitetracker
+        accessed: 2027-01-01
+        kind: company
+        quote: Sitetracker is backed by world class investors that put capital to work for today and for a
+          better tomorrow.
+      - url: https://www.sitetracker.com/company/investors/
+        title: Investors - Sitetracker
+        publisher: Sitetracker
+        accessed: 2027-01-01
+        kind: company
+        quote: H.I.G. Growth Partners is the dedicated growth capital investment affiliate of H.I.G.
+          Capital, a leading global alternative investment firm.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says investors back it. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.sitetracker.com/company/investors/
+        title: Investors - Sitetracker
+        publisher: Sitetracker
+        accessed: 2027-01-01
+        kind: company
+        quote: Sitetracker is backed by world class investors that put capital to work for today and for a
+          better tomorrow.
+      - url: https://www.sitetracker.com/company/investors/
+        title: Investors - Sitetracker
+        publisher: Sitetracker
+        accessed: 2027-01-01
+        kind: company
+        quote: National Grid Partners is the utility industry’s first Silicon Valley-based VC & innovation
+          firm.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to solve the management of critical infrastructure
+      projects. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.sitetracker.com/company/careers-opportunities/
+        title: Careers Opportunities - Sitetracker
+        publisher: Sitetracker
+        accessed: 2027-01-01
+        kind: company
+        quote: Sitetracker was founded ten years ago with the singular focus of solving a problem that was
+          first recognized within the telecommunications industry; how to effectively manage the
+          volume, variety, and velocity of critical infrastructure projects needed to meet the
+          demand of expanding wireless and cellular service.

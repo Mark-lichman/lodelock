@@ -1,0 +1,51 @@
+id: everquote
+name: EverQuote
+country: US
+website: https://everquote.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The home page says the company's stock trades on the Nasdaq under the symbol EVER. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.everquote.com/
+        title: Fast, Free Insurance Quotes | EverQuote.com
+        publisher: EverQuote
+        accessed: 2026-12-31
+        kind: company
+        quote: Yes, EverQuote, Inc. stock is publicly traded on the Nasdaq Global Market under the symbol
+          EVER.
+  market_pressure:
+    value: listed on a stock exchange
+    tags:
+      - high
+    status: verified
+    summary: The company's stock is listed on the Nasdaq. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.everquote.com/
+        title: Fast, Free Insurance Quotes | EverQuote.com
+        publisher: EverQuote
+        accessed: 2026-12-31
+        kind: company
+        quote: Yes, EverQuote, Inc. stock is publicly traded on the Nasdaq Global Market under the symbol
+          EVER.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of helping consumers protect their families, property and
+      future. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.everquote.com/blog/home-insurance/what-does-homeowners-insurance-cover/
+        title: What Does Homeowners Insurance Cover and Not Cover?
+        publisher: EverQuote
+        accessed: 2026-12-31
+        kind: company
+        quote: "We're on a mission to help consumers better protect life's most important assets: their
+          families, property and future."

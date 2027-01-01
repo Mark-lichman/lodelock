@@ -1,0 +1,51 @@
+id: agile-robots-se
+name: Agile Robots SE
+country: DE
+website: https://agile-robots.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says SoftBank, described as a tech investor, is the company's anchor
+      investor. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.agile-robots.com/en/about-us/
+        title: About Agile Robots | How we transform industries | Agile Robots SE
+        publisher: Agile Robots SE
+        accessed: 2026-12-31
+        kind: company
+        quote: Together, Agile Robots and SoftBank, by now the anchor investor, push the boundaries of
+          artificial intelligence and rethink industrial automation.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page presents the company's CEO as its founder. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.agile-robots.com/en/about-us/
+        title: About Agile Robots | How we transform industries | Agile Robots SE
+        publisher: Agile Robots SE
+        accessed: 2026-12-31
+        kind: company
+        quote: Meet our CEO and founder Inspired by science fiction classics, Dr. Zhaopeng Chen has been
+          passionate about robotics since childhood.
+  market_pressure:
+    value: investor backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company names an anchor investor. Found by Claude on the company's own pages. Not yet
+      read by a maintainer.
+    sources:
+      - url: https://www.agile-robots.com/en/about-us/
+        title: About Agile Robots | How we transform industries | Agile Robots SE
+        publisher: Agile Robots SE
+        accessed: 2026-12-31
+        kind: company
+        quote: Together, Agile Robots and SoftBank, by now the anchor investor, push the boundaries of
+          artificial intelligence and rethink industrial automation.

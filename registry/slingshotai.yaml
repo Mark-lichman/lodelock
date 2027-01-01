@@ -1,0 +1,78 @@
+id: slingshotai
+name: Slingshotai
+country: XX
+website: https://slingshotai.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company is a Series A company that raised $93M from venture firms
+      and other tech investors. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://slingshotai.com/careers
+        title: Slingshot AI - Careers
+        publisher: Slingshotai
+        accessed: 2026-12-31
+        kind: company
+        quote: We're a well-funded Series A company, having raised $93M from Andreessen Horowitz, Radical
+          Ventures, Forerunner Ventures, plus top-tier tech investors involved in ElevenLabs,
+          Captions, Shopify, Plaid, Notion, Canva, Twitch, Airtable, and many others.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The careers page says the company raised a Series A from venture investors. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://slingshotai.com/careers
+        title: Slingshot AI - Careers
+        publisher: Slingshotai
+        accessed: 2026-12-31
+        kind: company
+        quote: We're a well-funded Series A company, having raised $93M from Andreessen Horowitz, Radical
+          Ventures, Forerunner Ventures, plus top-tier tech investors involved in ElevenLabs,
+          Captions, Shopify, Plaid, Notion, Canva, Twitch, Airtable, and many others.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page describes a founder of the company as its CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://slingshotai.com/careers
+        title: Slingshot AI - Careers
+        publisher: Slingshotai
+        accessed: 2026-12-31
+        kind: company
+        quote: Sundeep Peechu, Managing Partner at Felicis, hosts a conversation with Daniel Cahn, founder
+          and CEO of Slingshot AI, a company building the foundation model for mental health.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - bold_goal
+    status: verified
+    summary: The careers page states a mission to make mental healthcare more accessible and says the
+      company aims to help a billion people. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://slingshotai.com/careers
+        title: Slingshot AI - Careers
+        publisher: Slingshotai
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make mental healthcare more accessible and help people change their lives
+          in the ways they want.
+      - url: https://slingshotai.com/careers
+        title: Slingshot AI - Careers
+        publisher: Slingshotai
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re helping a billion people change the way they think and act in the ways they want to.

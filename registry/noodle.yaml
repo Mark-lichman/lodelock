@@ -1,0 +1,20 @@
+id: noodle
+name: Noodle
+country: US
+website: https://noodle.com
+last_reviewed: 2027-01-01
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The privacy policy gives the company's legal name as Noodle Partners, PBC. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.noodle.com/privacy-policy/
+        title: legal page
+        publisher: Noodle
+        accessed: 2027-01-01
+        kind: company
+        quote: Welcome to Noodle Partners, PBC (“Noodle” or “we” or “us”).

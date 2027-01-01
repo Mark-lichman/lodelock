@@ -1,0 +1,66 @@
+id: alto
+name: Alto
+country: GB
+website: https://www.altosoftware.co.uk
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: part of Alto Software Group
+    tags:
+      - parent
+    status: verified
+    summary: The about page says the company is part of Alto Software Group, a network of property
+      software brands. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.altosoftware.co.uk/about-us/
+        title: "About Alto: The Leading Estate Agency Software | Alto Software"
+        publisher: Alto
+        accessed: 2026-12-31
+        kind: company
+        quote: "Alto is part of the Alto Software Group: a network of leading property software brands."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that its mission is to make life easier for estate agents. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.altosoftware.co.uk/about-us/
+        title: "About Alto: The Leading Estate Agency Software | Alto Software"
+        publisher: Alto
+        accessed: 2026-12-31
+        kind: company
+        quote: "As part of Alto Software Group (ASG), our mission is simple: to make life easier for estate
+          agents and to be the last CRM they’ll ever need."
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+        - sells_headcount_cuts
+      helps:
+        - writing
+    status: verified
+    summary: The company says its AI does agency jobs and hands them back for approval, and handles
+      admin that usually needs another hire. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.altosoftware.co.uk/
+        title: Estate agent software and CRM for UK agencies | Alto
+        publisher: Alto
+        accessed: 2026-12-31
+        kind: company
+        quote: The jobs your agency runs on, done for you and handed back to approve.
+      - url: https://www.altosoftware.co.uk/
+        title: Estate agent software and CRM for UK agencies | Alto
+        publisher: Alto
+        accessed: 2026-12-31
+        kind: company
+        quote: The admin that usually needs another hire is handled before you open the office.
+      - url: https://www.altosoftware.co.uk/
+        title: Estate agent software and CRM for UK agencies | Alto
+        publisher: Alto
+        accessed: 2026-12-31
+        kind: company
+        quote: Writes the vendor and landlord updates that would otherwise wait until Friday, in your voice,
+          waiting for your approval.

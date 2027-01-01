@@ -1,0 +1,63 @@
+id: brighton-jones
+name: Brighton Jones
+country: US
+website: https://www.brightonjones.com
+last_reviewed: 2027-01-01
+signals:
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The company says it has joined the community of Certified B Corporations. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.brightonjones.com/
+        title: Your Personal CFO | Brighton Jones Wealth Management
+        publisher: Brighton Jones
+        accessed: 2027-01-01
+        kind: company
+        quote: Proud to Be a Certified B Corporation
+  ownership:
+    value: 100% employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The careers page says the company is independently owned and 100% employee-owned. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.brightonjones.com/careers/
+        title: Careers | Brighton Jones Wealth Management
+        publisher: Brighton Jones
+        accessed: 2027-01-01
+        kind: company
+        quote: We're proud to be independently owned, and even prouder to be 100% employee-owned.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is 100% employee-owned. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://www.brightonjones.com/careers/
+        title: Careers | Brighton Jones Wealth Management
+        publisher: Brighton Jones
+        accessed: 2027-01-01
+        kind: company
+        quote: We're proud to be independently owned, and even prouder to be 100% employee-owned.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that its mission is to help clients, colleagues and the global community
+      live a richer life. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.brightonjones.com/careers/
+        title: Careers | Brighton Jones Wealth Management
+        publisher: Brighton Jones
+        accessed: 2027-01-01
+        kind: company
+        quote: At Brighton Jones, our mission is to help our clients, colleagues, and the global community
+          Live a Richer Life®.

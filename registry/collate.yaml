@@ -1,0 +1,40 @@
+id: collate
+name: Collate
+country: US
+website: https://collate.com
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - writing
+    status: verified
+    summary: The company story says staff should be freed from filling out records to work on products.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://collate.com/company/about
+        title: Collate – About Us
+        publisher: Collate
+        accessed: 2027-01-01
+        kind: company
+        quote: I decided that my industry deserved the best of the best, and that every function of every
+          life sciences company should be freed from the monotonous work of filling out records so
+          they can get back to what they love—working on life-saving products.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company story states an aim of freeing life sciences companies from record work.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://collate.com/company/about
+        title: Collate – About Us
+        publisher: Collate
+        accessed: 2027-01-01
+        kind: company
+        quote: I decided that my industry deserved the best of the best, and that every function of every
+          life sciences company should be freed from the monotonous work of filling out records so
+          they can get back to what they love—working on life-saving products.

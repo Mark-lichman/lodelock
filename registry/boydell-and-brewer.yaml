@@ -1,0 +1,68 @@
+id: boydell-and-brewer
+name: Boydell & Brewer
+country: XX
+website: https://boydellandbrewer.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The about page says the company is an employee-owned publisher. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://boydellandbrewer.com/about-us/
+        title: About Us – Boydell & Brewer
+        publisher: Boydell & Brewer
+        accessed: 2026-12-31
+        kind: company
+        quote: We are an independent, employee-owned publisher driven by our mission to bring high-quality
+          academic content to a worldwide audience.
+  market_pressure:
+    value: employee-owned
+    tags:
+      - low
+    status: verified
+    summary: The about page says the company is employee-owned and independent. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://boydellandbrewer.com/about-us/
+        title: About Us – Boydell & Brewer
+        publisher: Boydell & Brewer
+        accessed: 2026-12-31
+        kind: company
+        quote: We are an independent, employee-owned publisher driven by our mission to bring high-quality
+          academic content to a worldwide audience.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - long_term_intent
+      - people_commitment
+    status: verified
+    summary: The company states a mission to bring academic content to a worldwide audience, says it
+      became employee-owned to secure long-term independence, and says it develops its team. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://boydellandbrewer.com/about-us/
+        title: About Us – Boydell & Brewer
+        publisher: Boydell & Brewer
+        accessed: 2026-12-31
+        kind: company
+        quote: We are an independent, employee-owned publisher driven by our mission to bring high-quality
+          academic content to a worldwide audience.
+      - url: https://boydellandbrewer.com/about-us/
+        title: About Us – Boydell & Brewer
+        publisher: Boydell & Brewer
+        accessed: 2026-12-31
+        kind: company
+        quote: "2015:  become  employee-owned , to ensure our long-term independence"
+      - url: https://boydellandbrewer.com/about-us/
+        title: About Us – Boydell & Brewer
+        publisher: Boydell & Brewer
+        accessed: 2026-12-31
+        kind: company
+        quote: We nurture and develop our community helping our team and our authors to deliver their best
+          work.

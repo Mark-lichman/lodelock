@@ -1,0 +1,35 @@
+id: morpho
+name: Morpho
+country: FR
+website: https://morpho.org
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The jobs page carries a statement signed by a cofounder as CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://morpho.org/jobs
+        title: Jobs | Join Morpho and build the open credit network
+        publisher: Morpho
+        accessed: 2026-12-31
+        kind: company
+        quote: Paul Frambot CEO & Cofounder Morpho
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make financial infrastructure a public good. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://morpho.org/jobs
+        title: Jobs | Join Morpho and build the open credit network
+        publisher: Morpho
+        accessed: 2026-12-31
+        kind: company
+        quote: If you’re passionate about our mission to make financial infrastructure of public good,
+          explore our open roles.

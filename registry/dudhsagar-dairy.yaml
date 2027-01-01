@@ -1,0 +1,30 @@
+id: dudhsagar-dairy
+name: Dudhsagar Dairy
+country: IN
+website: https://www.dudhsagardairy.coop
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The site says the union was established to ensure a fair return to milk producers and
+      states a vision of empowering them and strengthening India's dairy self-reliance. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://dudhsagardairy.coop/about-us/overview/
+        title: Overview - Dudhsagar Dairy - India Largest Co-operative Milk Dairy in Gujarat, India
+        publisher: Dudhsagar Dairy
+        accessed: 2026-12-31
+        kind: company
+        quote: MDCMPU Ltd was established in 1960 with the noble intention of ensuring a fair return to the
+          milk producers.
+      - url: https://dudhsagardairy.coop/about-us/vision-mission/
+        title: Vision and Mission - Dudhsagar Dairy
+        publisher: Dudhsagar Dairy
+        accessed: 2026-12-31
+        kind: company
+        quote: To empower milk producers through a strong co-operative, raising incomes and strengthening
+          India’s dairy self-reliance.

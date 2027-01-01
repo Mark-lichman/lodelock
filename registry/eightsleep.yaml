@@ -1,0 +1,20 @@
+id: eightsleep
+name: Eightsleep
+country: US
+website: https://www.eightsleep.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states the mission as fueling human potential through optimal sleep.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.eightsleep.com/careers
+        title: Eight Sleep | Careers
+        publisher: Eightsleep
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to fuel human potential through optimal sleep.

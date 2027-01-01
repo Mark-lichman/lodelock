@@ -1,0 +1,55 @@
+id: wheel
+name: Wheel
+country: US
+website: https://www.wheel.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The blog names the company's CEO as a co-founder. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.wheel.com/blog
+        title: Wheel | Telehealth Blog for Virtual Care Companies
+        publisher: Wheel
+        accessed: 2026-12-31
+        kind: company
+        quote: Michelle Davey, Wheel CEO & Co-Founder
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded in 2018 to put the right care within everyone's
+      reach. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.wheel.com/about-us
+        title: Wheel | About Us
+        publisher: Wheel
+        accessed: 2026-12-31
+        kind: company
+        quote: We set out to put the right care within everyone's reach.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The pages say its AI prepares information and coordinates work while clinicians make the
+      clinical decisions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.wheel.com/
+        title: Wheel | Enterprise Care Orchestration &amp; Virtual Care
+        publisher: Wheel
+        accessed: 2026-12-31
+        kind: company
+        quote: AI prepares information. Clinicians apply judgment.
+      - url: https://www.wheel.com/about-us
+        title: Wheel | About Us
+        publisher: Wheel
+        accessed: 2026-12-31
+        kind: company
+        quote: Horizon uses AI to turn context into coordinated action, with clinicians owning clinical
+          decisions.

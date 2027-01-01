@@ -1,0 +1,60 @@
+id: noble-machines-inc
+name: Noble Machines, Inc
+country: US
+website: https://www.noblemachines.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: a co-founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: A company announcement identifies a co-founder as CEO. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.noblemachines.ai/blog/noble-machines-and-schaeffler-collaborate-to-advance-general-purpose-robots-realism-with-newton
+        title: Noble Machines and Schaeffler collaborate to advance general-purpose robots’ realism with
+          Newton | Noble Machines
+        publisher: Noble Machines, Inc
+        speaker: Wei Ding, Co-founder and CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: "\"Working with Schaeffler and utilizing NVIDIA's simulation technology allows us to quickly
+          iterate on our whole body control technology despite the complexity of physical
+          actuators,\" said Wei Ding, Co-founder and CEO of Noble Machines."
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company states its robots make work safer and more productive for people in industrial
+      sectors. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.noblemachines.ai/blog/noble-machines-and-schaeffler-collaborate-to-advance-general-purpose-robots-realism-with-newton
+        title: Noble Machines and Schaeffler collaborate to advance general-purpose robots’ realism with
+          Newton | Noble Machines
+        publisher: Noble Machines, Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: Noble Machines enables customers to redefine the future of work, making work safer, more
+          efficient, and more productive for people in manufacturing, construction, logistics, and
+          energy.
+  founder_mission:
+    value: states its mission
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to build general purpose robots that take on hazardous and
+      physically demanding industrial tasks. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.noblemachines.ai/company
+        title: Company | Noble Machines
+        publisher: Noble Machines, Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a team of engineers on a mission to build general purpose robots that take on hazardous
+          and physically-demanding industrial tasks — enabling a safer, more efficient, and more
+          productive world.

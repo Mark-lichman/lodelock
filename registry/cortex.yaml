@@ -1,0 +1,36 @@
+id: cortex
+name: Cortex
+country: US
+website: https://cortex.io
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page names the company's venture investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.cortex.io/careers
+        title: Careers | Cortex
+        publisher: Cortex
+        accessed: 2026-12-31
+        kind: company
+        quote: We're remote-first, backed by Y Combinator, Sequoia, IVP and Scale Venture Partners, and
+          we're hiring.
+  market_pressure:
+    value: venture backed
+    tags:
+      - medium
+    status: verified
+    summary: The company is backed by named venture investors. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.cortex.io/careers
+        title: Careers | Cortex
+        publisher: Cortex
+        accessed: 2026-12-31
+        kind: company
+        quote: We're remote-first, backed by Y Combinator, Sequoia, IVP and Scale Venture Partners, and
+          we're hiring.

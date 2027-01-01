@@ -1,0 +1,87 @@
+id: happyco
+name: HappyCo
+country: US
+website: https://happy.co
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page names the investors in its funding rounds. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://happy.co/company
+        title: About HappyCo | Built for Multifamily Maintenance. Happy Buildings Start Here.
+        publisher: HappyCo
+        accessed: 2027-01-01
+        kind: company
+        quote: HappyCo raises its Series B with Camber Creek leading the round.
+      - url: https://happy.co/company
+        title: About HappyCo | Built for Multifamily Maintenance. Happy Buildings Start Here.
+        publisher: HappyCo
+        accessed: 2027-01-01
+        kind: company
+        quote: HappyCo raises its first seed round from 500 Startups and leading angel investors.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: A press page identifies the founder as CEO. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://happy.co/company/press
+        title: Press & Media | HappyCo
+        publisher: HappyCo
+        accessed: 2027-01-01
+        kind: company
+        quote: At HappyCo, we’re proud to give maintenance operations and teams the attention and innovation
+          they deserve," said Jindou Lee, Founder and CEO at HappyCo.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company page says it raised a Series B led by a named investor. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://happy.co/company
+        title: About HappyCo | Built for Multifamily Maintenance. Happy Buildings Start Here.
+        publisher: HappyCo
+        accessed: 2027-01-01
+        kind: company
+        quote: HappyCo raises its Series B with Camber Creek leading the round.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - call_center
+    status: verified
+    summary: The home page says its AI answers and routes calls and escalates to humans when needed.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://happy.co/
+        title: Property Maintenance Management Software and AI Platform
+        publisher: HappyCo
+        accessed: 2027-01-01
+        kind: company
+        quote: JoyAI answers, routes, and logs calls instantly, keeping residents informed and escalating to
+          humans when needed.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to raise the quality of living in residential
+      communities. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://happy.co/company/careers
+        title: About HappyCo | Let's Build Together
+        publisher: HappyCo
+        accessed: 2027-01-01
+        kind: company
+        quote: HappyCo is on a mission – raising the quality of living – and transforming the lives of
+          people living and working in residential communities for the better.

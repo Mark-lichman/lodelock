@@ -1,0 +1,25 @@
+id: mindbody
+name: Mindbody
+country: US
+website: https://www.mindbodyonline.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - customer_support
+    status: verified
+    summary: The company page says its AI Concierge answers client calls and chats, books appointments
+      and frees up staff. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mindbodyonline.com/company
+        title: About Us | Mindbody
+        publisher: Mindbody
+        accessed: 2026-12-31
+        kind: company
+        quote: Mindbody's AI Concierge is included in the Ultimate plan (add-on for Accelerate) and answers
+          client calls and chats 24/7, books classes and appointments, and frees up your
+          staff—businesses can save up to 25 hours every month (results may vary based on business
+          type, message volume, and usage).

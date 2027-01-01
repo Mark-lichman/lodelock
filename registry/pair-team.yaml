@@ -1,0 +1,119 @@
+id: pair-team
+name: Pair Team
+country: US
+website: https://pairteam.com
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: says it is a benefit corporation
+    tags:
+      - benefit_corp
+    status: extracted
+    summary: The company's own site says it is a benefit corporation. A free word match found it, so
+      confirm it in the state's business records.
+    sources:
+      - url: https://pairteam.com/terms
+        title: Terms of Service | Pair Team
+        publisher: Pair Team
+        accessed: 2026-12-31
+        kind: company
+        quote: "How to Contact Us: These terms of service (“ Terms of Service ” or “ Terms ”) govern your
+          use of Pair Team, PBC’s (“ Pair Team ,” “ we ,” “ us ,” and “ our ”) website located at
+          https://www.pairteam.com (the “ Site ”) as well as the services available to You through
+          the Site (“ Services ”)."
+    open_questions:
+      - Check the charter or the state business search to confirm the benefit corporation status.
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page lists a Series A round led by a venture firm. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://pairteam.com/careers
+        title: Careers | Pair Team
+        publisher: Pair Team
+        accessed: 2026-12-31
+        kind: company
+        quote: Our Series A, led by Next Ventures.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The careers page lists a Series A round led by a venture firm. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://pairteam.com/careers
+        title: Careers | Pair Team
+        publisher: Pair Team
+        accessed: 2026-12-31
+        kind: company
+        quote: Our Series A, led by Next Ventures.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page names the company's founder as its CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://pairteam.com/about
+        title: About Pair Team | Whole-Person Care for Medicare and Medicaid | Pair Team
+        publisher: Pair Team
+        accessed: 2026-12-31
+        kind: company
+        quote: Founder & CEO, Pair Team
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page says the company exists to change how care shows up for people the system
+      has failed, and the founder and CEO describes building more connected and accessible
+      healthcare. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://pairteam.com/about
+        title: About Pair Team | Whole-Person Care for Medicare and Medicaid | Pair Team
+        publisher: Pair Team
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to transform how care shows up for people who've historically been failed by the
+          system.
+      - url: https://pairteam.com/careers
+        title: Careers | Pair Team
+        publisher: Pair Team
+        speaker: Neil Batlivala, Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: At Pair Team, we're building a future where healthcare is more connected, compassionate, and
+          accessible for everyone.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The home page says its AI advocate lets nurses and social workers spend more time with
+      patients and escalates to a nurse practitioner when needed. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://pairteam.com/
+        title: Whole Person Care for Medicare and Medicaid | Pair Team
+        publisher: Pair Team
+        accessed: 2026-12-31
+        kind: company
+        quote: Our AI health advocate Flora and care platform work together so nurses and social workers
+          spend less time in portals and more time with patients — giving you faster support and
+          smarter care, around the clock.
+      - url: https://pairteam.com/
+        title: Whole Person Care for Medicare and Medicaid | Pair Team
+        publisher: Pair Team
+        accessed: 2026-12-31
+        kind: company
+        quote: She helps coordinate your care, connects you to food and housing resources, and escalates to
+          a nurse practitioner when you need one.

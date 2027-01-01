@@ -1,0 +1,37 @@
+id: kepler
+name: Kepler
+country: US
+website: https://www.kepler.ai
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: backed by outside investors
+    tags:
+      - venture
+    status: extracted
+    summary: The careers page says the company is backed by the founders of several technology companies
+      and labs. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://kepler.ai/careers/
+        title: Careers at Kepler | Join the Founding Team
+        publisher: Kepler
+        accessed: 2026-12-31
+        kind: company
+        quote: We're backed by the founders of Meta AI Research, OpenAI, dbt Labs, MotherDuck, and
+          Square/Block.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The careers page says the company has outside backers. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://kepler.ai/careers/
+        title: Careers at Kepler | Join the Founding Team
+        publisher: Kepler
+        accessed: 2026-12-31
+        kind: company
+        quote: We're backed by the founders of Meta AI Research, OpenAI, dbt Labs, MotherDuck, and
+          Square/Block.

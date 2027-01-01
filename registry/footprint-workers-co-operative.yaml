@@ -1,0 +1,57 @@
+id: footprint-workers-co-operative
+name: Footprint Workers Co-operative
+country: GB
+website: https://www.footprinters.co.uk
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: worker-owned co-operative
+    tags:
+      - cooperative
+      - employees
+    status: verified
+    summary: The company says its employees are all members with equal joint ownership. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.footprinters.co.uk/why-were-a-workers-co-operative/
+        title: Why We&#039;re a Workers Co-operative | Footprint | Riso Printing
+        publisher: Footprint Workers Co-operative
+        accessed: 2026-12-31
+        kind: company
+        quote: The employees are all members of the cooperative, and thus have equal joint ownership of it.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says its workers own it and there are no shareholders. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.footprinters.co.uk/why-were-a-workers-co-operative/
+        title: Why We&#039;re a Workers Co-operative | Footprint | Riso Printing
+        publisher: Footprint Workers Co-operative
+        accessed: 2026-12-31
+        kind: company
+        quote: The employees are all members of the cooperative, and thus have equal joint ownership of it.
+      - url: https://www.footprinters.co.uk/why-were-a-workers-co-operative/
+        title: Why We&#039;re a Workers Co-operative | Footprint | Riso Printing
+        publisher: Footprint Workers Co-operative
+        accessed: 2026-12-31
+        kind: company
+        quote: There are no shareholders, so it cannot be bought out or taken over without the members’
+          consent.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it operates as a worker co-op out of belief in non-hierarchy, collective
+      ownership and useful work. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.footprinters.co.uk/why-were-a-workers-co-operative/
+        title: Why We&#039;re a Workers Co-operative | Footprint | Riso Printing
+        publisher: Footprint Workers Co-operative
+        accessed: 2026-12-31
+        kind: company
+        quote: We operate as a workers co-op because we believe in non-hierarchy, collective ownership and
+          useful work.

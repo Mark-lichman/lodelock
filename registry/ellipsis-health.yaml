@@ -1,0 +1,58 @@
+id: ellipsis-health
+name: Ellipsis Health
+country: US
+website: https://ellipsishealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists the founder as CEO of Ellipsis Health on both the board and the
+      executive team. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ellipsishealth.com/about-us/
+        title: About Us - Ellipsis Health
+        publisher: Ellipsis Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Founder &#038; CEO, Ellipsis Health
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The about page describes its AI voice agent as built to expand capacity and support
+      clinicians' time. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ellipsishealth.com/about-us/
+        title: About Us - Ellipsis Health
+        publisher: Ellipsis Health
+        accessed: 2026-12-31
+        kind: company
+        quote: That’s why we built Sage, an emotionally intelligent AI voice agent, designed to expand
+          capacity and elevate patient care.
+      - url: https://ellipsishealth.com/about-us/
+        title: About Us - Ellipsis Health
+        publisher: Ellipsis Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Every clinician is supported by technology that extends their time and compassion.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: verified
+    summary: The about page names the future the company says it is building with its partners. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ellipsishealth.com/about-us/
+        title: About Us - Ellipsis Health
+        publisher: Ellipsis Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Together with our healthcare partners, we are building a future where technology returns time
+          to clinicians, consistency to operations, and dignity to every patient interaction.

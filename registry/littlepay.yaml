@@ -1,0 +1,21 @@
+id: littlepay
+name: Littlepay
+country: AU
+website: https://littlepay.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a purpose of moving more people through better payment experiences.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://littlepay.com/careers/
+        title: Careers – Littlepay
+        publisher: Littlepay
+        accessed: 2026-12-31
+        kind: company
+        quote: Living our values helps us advance our purpose of moving more people through better payment
+          experiences.

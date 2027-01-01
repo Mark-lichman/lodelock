@@ -1,0 +1,21 @@
+id: wheely
+name: Wheely
+country: GB
+website: https://wheely.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company's mission is to protect customers' time. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://wheely.com/en/careers
+        title: Working at Wheely | Innovate, build and grow with us
+        publisher: Wheely
+        accessed: 2027-01-01
+        kind: company
+        quote: Focused on our mission to protect customers' time, we don’t compromise when it comes to
+          customer comfort, privacy and satisfaction.

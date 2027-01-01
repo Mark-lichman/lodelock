@@ -1,0 +1,35 @@
+id: clarasight
+name: Clarasight
+country: US
+website: https://clarasight.com
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The terms of service name the company as Clarasight PBC. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://clarasight.com/terms-of-service
+        title: legal page
+        publisher: Clarasight
+        accessed: 2026-12-31
+        kind: company
+        quote: Clarasight PBC (“ Clarasight ”, “ we ”, “ our ”, “ us ”) is an online platform
+  automation_stance:
+    product:
+      tags:
+        - sells_headcount_cuts
+    status: verified
+    summary: The company says its customers cut reporting overhead and act faster without adding
+      headcount. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://clarasight.com/
+        title: Clarasight | The AI Platform for Trusted Travel Data, Decisions & Automation
+        publisher: Clarasight
+        accessed: 2026-12-31
+        kind: company
+        quote: Clarasight's customers reduce reporting overhead, close spend visibility gaps, and execute
+          program decisions faster—without adding headcount.

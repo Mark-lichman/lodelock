@@ -1,0 +1,77 @@
+id: campus-usa-credit-union
+name: Campus USA Credit Union
+country: US
+website: https://campuscu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the credit union is a cooperative owned by its members. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://campuscu.com/about/
+        title: About | CAMPUS USA Credit Union
+        publisher: Campus USA Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a not-for-profit cooperative, we are owned by our members.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The credit union says it is a not-for-profit cooperative. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://campuscu.com/about/
+        title: About | CAMPUS USA Credit Union
+        publisher: Campus USA Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a not-for-profit cooperative, we are owned by our members.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The credit union says its members own it. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://campuscu.com/about/
+        title: About | CAMPUS USA Credit Union
+        publisher: Campus USA Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a not-for-profit cooperative, we are owned by our members.
+  governance_fortress:
+    value: cannot be bought; mergers need member approval
+    tags:
+      - some
+    status: verified
+    summary: The about page says the credit union cannot be bought and cannot merge without member
+      approval. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://campuscu.com/about/
+        title: About | CAMPUS USA Credit Union
+        publisher: Campus USA Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Since our members own CAMPUS, we can never be bought, nor can we merge with another
+          institution without our members’ approval.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The careers page says the credit union must first support its employees in order to empower
+      members. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://campuscu.com/careers/
+        title: Career Opportunities | CAMPUS USA Credit Union
+        publisher: Campus USA Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe that to empower our members, we must first support and uplift our employees.

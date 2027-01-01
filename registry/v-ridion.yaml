@@ -1,0 +1,72 @@
+id: v-ridion
+name: VÆRIDION
+country: DE
+website: https://vaeridion.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company announcement names the investors in its equity round, including venture funds.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://vaeridion.com/2026/11/05/vaeridion-attracts-over-e124-million-investment-in-equity-and-grant-funding-to-scale-electric-aviation/
+        title: VÆRIDION attracts over €124 million investment in equity and grant funding to scale electric
+          aviation - VAERIDION
+        publisher: VÆRIDION
+        accessed: 2026-12-31
+        kind: company
+        quote: The equity round was led by SHIFT Invest and Invest-NL, with participation from existing
+          investors World Fund, Project A and Vsquared Ventures, alongside PAYBACK founder and
+          deep-tech investor Alexander Rittweger, among others.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The announcement identifies a founder of the company as its CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://vaeridion.com/2026/11/05/vaeridion-attracts-over-e124-million-investment-in-equity-and-grant-funding-to-scale-electric-aviation/
+        title: VÆRIDION attracts over €124 million investment in equity and grant funding to scale electric
+          aviation - VAERIDION
+        publisher: VÆRIDION
+        accessed: 2026-12-31
+        kind: company
+        quote: "Ivor van Dartel, Founder and CEO of VÆRIDION , said:"
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is backed by venture investors. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://vaeridion.com/2026/11/05/vaeridion-attracts-over-e124-million-investment-in-equity-and-grant-funding-to-scale-electric-aviation/
+        title: VÆRIDION attracts over €124 million investment in equity and grant funding to scale electric
+          aviation - VAERIDION
+        publisher: VÆRIDION
+        accessed: 2026-12-31
+        kind: company
+        quote: The equity round was led by SHIFT Invest and Invest-NL, with participation from existing
+          investors World Fund, Project A and Vsquared Ventures, alongside PAYBACK founder and
+          deep-tech investor Alexander Rittweger, among others.
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The founder says the company's mission is to make regional flying commercially viable and
+      accessible again. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://vaeridion.com/2026/11/05/vaeridion-attracts-over-e124-million-investment-in-equity-and-grant-funding-to-scale-electric-aviation/
+        title: VÆRIDION attracts over €124 million investment in equity and grant funding to scale electric
+          aviation - VAERIDION
+        publisher: VÆRIDION
+        speaker: Ivor van Dartel, Founder and CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: Building out of Europe, our mission is to make regional flying commercially viable and
+          accessible again, in Europe and for operators worldwide.

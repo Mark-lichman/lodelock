@@ -1,0 +1,55 @@
+id: celigo
+name: Celigo
+country: US
+website: https://celigo.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The leadership page says the founder is the company's CEO. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.celigo.com/about-us/leadership/
+        title: Celigo leadership – Celigo
+        publisher: Celigo
+        accessed: 2026-12-31
+        kind: company
+        quote: Jan Arendtsz is the Founder and CEO of Celigo and a veteran of the software industry with
+          more than 25 years of experience in product development, business development, sales,
+          customer success, and marketing.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The company says its automation platform lets teams choose where AI adds value and keeps
+      people in the loop where judgment is required. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.celigo.com/
+        title: "#1 rated iPaaS for enterprise automation | Celigo"
+        publisher: Celigo
+        accessed: 2026-12-31
+        kind: company
+        quote: Rather than bolting AI onto point integrations, Celigo lets teams build automations, run them
+          reliably at scale, and govern them centrally, choosing where AI adds value and keeping
+          people in the loop wherever judgment is required.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The leadership page says the company was founded to simplify how companies integrate,
+      automate and optimize business processes. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.celigo.com/about-us/leadership/
+        title: Celigo leadership – Celigo
+        publisher: Celigo
+        accessed: 2026-12-31
+        kind: company
+        quote: He founded Celigo with the goal of simplifying how companies integrate, automate, and
+          optimize business processes across the enterprise.

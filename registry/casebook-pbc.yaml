@@ -1,0 +1,38 @@
+id: casebook-pbc
+name: Casebook PBC
+country: US
+website: https://www.casebook.net
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The pages state the company is guided by core beliefs to improve lives through software,
+      aims to help accelerate an end to poverty, and says it takes care of its team. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.casebook.net/about-us/
+        title: About us - Casebook
+        publisher: Casebook PBC
+        accessed: 2026-12-31
+        kind: company
+        quote: As a public benefit corporation, we are led by a set of core beliefs that are meant to help
+          us improve lives through software solutions.
+      - url: https://www.casebook.net/about-us/
+        title: About us - Casebook
+        publisher: Casebook PBC
+        accessed: 2026-12-31
+        kind: company
+        quote: By centralizing tracking, communication, and faster reporting, Casebook PBC reduces
+          operational costs, fosters internal collaboration, and helps the helpers accelerate an end
+          to poverty.
+      - url: https://www.casebook.net/careers/
+        title: Careers - Casebook
+        publisher: Casebook PBC
+        accessed: 2026-12-31
+        kind: company
+        quote: The company takes care of our team so the team can take care of the world.

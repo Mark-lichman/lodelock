@@ -1,0 +1,22 @@
+id: wrike
+name: Wrike
+country: US
+website: https://wrike.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to enable everyone to do the best work of their lives
+      through collaborative work management. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.wrike.com/jobs/
+        title: "Wrike Jobs: we are hiring! See all open positions | Careers"
+        publisher: Wrike
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to enable everyone to do the best work of their lives through collaborative
+          work management, and we're living that every day alongside our 20,000 happy customers.

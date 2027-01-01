@@ -1,0 +1,35 @@
+id: kiddom
+name: Kiddom
+country: US
+website: https://www.kiddom.co
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder of the company is its CEO. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kiddom.co/about-kiddom
+        title: About Kiddom - Our Story and Mission
+        publisher: Kiddom
+        accessed: 2026-12-31
+        kind: company
+        quote: Ahsan Rizvi, CEO and co-founder of Kiddom, has spent nearly a decade advancing education
+          through technology.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to unlock the potential of every teacher and learner.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kiddom.co/about-kiddom
+        title: About Kiddom - Our Story and Mission
+        publisher: Kiddom
+        accessed: 2026-12-31
+        kind: company
+        quote: Kiddom's mission is to unlock the potential of every teacher and learner.

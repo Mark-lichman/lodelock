@@ -1,0 +1,21 @@
+id: teero
+name: Teero
+country: US
+website: https://www.teero.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The story page names a co-founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.teero.com/our-story
+        title: "About Teero: Founded 2022 by Nate Anderson & Christian Wicks"
+        publisher: Teero
+        accessed: 2026-12-31
+        kind: company
+        quote: Teero was founded in 2022 by Nate Anderson (Co-founder & CEO) and Christian Wicks (Co-founder
+          & COO).

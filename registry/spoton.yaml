@@ -1,0 +1,38 @@
+id: spoton
+name: SpotOn
+country: US
+website: https://www.spoton.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: privately held, venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page says the company is privately held and backed by named investment firms.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.spoton.com/
+        title: Restaurant Technology | SpotOn
+        publisher: SpotOn
+        accessed: 2026-12-31
+        kind: company
+        quote: SpotOn is a privately held company, founded in 2017 and backed by top investment firms,
+          including Dragoneer Investment Group, Andreessen Horowitz (a16z), 01 Advisors, DST Global,
+          and Franklin Templeton.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The home page says investment firms back the company. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.spoton.com/
+        title: Restaurant Technology | SpotOn
+        publisher: SpotOn
+        accessed: 2026-12-31
+        kind: company
+        quote: SpotOn is a privately held company, founded in 2017 and backed by top investment firms,
+          including Dragoneer Investment Group, Andreessen Horowitz (a16z), 01 Advisors, DST Global,
+          and Franklin Templeton.

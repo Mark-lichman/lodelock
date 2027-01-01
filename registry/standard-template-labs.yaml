@@ -1,0 +1,43 @@
+id: standard-template-labs
+name: Standard Template Labs
+country: US
+website: https://stlabs.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists the founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://stlabs.com/about
+        title: "About STLabs: The Team Building AI-Native ITSM | STLabs"
+        publisher: Standard Template Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: Amit Agarwal Founder & CEO
+      - url: https://stlabs.com/about
+        title: "About STLabs: The Team Building AI-Native ITSM | STLabs"
+        publisher: Standard Template Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: Before founding STLabs he was a General Partner at ICONIQ, where the company was incubated.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company says its agent resolves routine requests and brings in a person when one is
+      needed. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://stlabs.com/faq
+        title: "FAQ: STLabs, Axiom and AI-Native Service Management | STLabs"
+        publisher: Standard Template Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: Our agent answers employee questions, runs approved workflows and brings in your team when a
+          person needs to step in, using context from Axiom.

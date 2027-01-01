@@ -1,0 +1,51 @@
+id: access-communications
+name: Access Communications
+country: CA
+website: https://www.myaccess.ca
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: community-owned cooperative
+    tags:
+      - cooperative
+    status: extracted
+    summary: The about page says the company operates as a community-owned service co-operative. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.myaccess.ca/about-access
+        title: "Access Communications: About Access Communications"
+        publisher: Access Communications
+        accessed: 2026-12-31
+        kind: company
+        quote: Incorporated in 1974, Access Communications operates as a not-for-profit, community-owned
+          service co-operative.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The company says it operates as a not-for-profit co-operative. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.myaccess.ca/about-access
+        title: "Access Communications: About Access Communications"
+        publisher: Access Communications
+        accessed: 2026-12-31
+        kind: company
+        quote: Incorporated in 1974, Access Communications operates as a not-for-profit, community-owned
+          service co-operative.
+  market_pressure:
+    value: "low: community-owned co-op"
+    tags:
+      - low
+    status: extracted
+    summary: The about page says the company is a community-owned co-operative. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.myaccess.ca/about-access
+        title: "Access Communications: About Access Communications"
+        publisher: Access Communications
+        accessed: 2026-12-31
+        kind: company
+        quote: Incorporated in 1974, Access Communications operates as a not-for-profit, community-owned
+          service co-operative.

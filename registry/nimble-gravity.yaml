@@ -1,0 +1,20 @@
+id: nimble-gravity
+name: Nimble Gravity
+country: US
+website: https://nimblegravity.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as Chief Executive Officer. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://nimblegravity.com/about
+        title: About Nimble Gravity | Data & AI Consultancy
+        publisher: Nimble Gravity
+        accessed: 2026-12-31
+        kind: company
+        quote: Chief Executive Officer, Co-Founder Tony co-founded Nimble Gravity in 2019.

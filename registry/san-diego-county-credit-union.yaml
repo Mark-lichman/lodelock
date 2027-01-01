@@ -1,0 +1,67 @@
+id: san-diego-county-credit-union
+name: San Diego County Credit Union
+country: US
+website: https://www.sdccu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the credit union is wholly owned and operated by its members. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.sdccu.com/about
+        title: "San Diego County Credit Union: San Diego, Riverside and Orange County &#xA;"
+        publisher: San Diego County Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: SDCCU is a not-for-profit credit union wholly owned and operated by its members.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The about page says the credit union is not-for-profit. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.sdccu.com/about
+        title: "San Diego County Credit Union: San Diego, Riverside and Orange County &#xA;"
+        publisher: San Diego County Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: SDCCU is a not-for-profit credit union wholly owned and operated by its members.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The about page says members own it and it issues no stock to outside stockholders. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.sdccu.com/about
+        title: "San Diego County Credit Union: San Diego, Riverside and Orange County &#xA;"
+        publisher: San Diego County Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: SDCCU is a not-for-profit credit union wholly owned and operated by its members. Unlike most
+          other financial institutions, like big banks, SDCCU does not issue stock or pay dividends
+          to outside stockholders.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The careers page states a commitment to retaining staff and encouraging their growth.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.sdccu.com/about/careers
+        title: Work for San Diego&#x2019;s BEST Credit Union and BEST Place to Work | SDCCU
+        publisher: San Diego County Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: SDCCU cares about its people and is committed to hiring and retaining top talent. We are big
+          advocates for career advancement and we do everything we can to encourage the personal and
+          professional growth of our team.

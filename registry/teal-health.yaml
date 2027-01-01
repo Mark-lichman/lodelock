@@ -1,0 +1,46 @@
+id: teal-health
+name: Teal Health
+country: US
+website: https://www.getteal.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the company was founded by two people and that one of the founders
+      leads it as CEO. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.getteal.com/about-us
+        title: About Teal Health | At-Home Cervical Cancer Screening
+        publisher: Teal Health
+        accessed: 2026-12-31
+        kind: company
+        quote: "Teal Health was founded by Kara Egan and Dr. Avnesh Thakor, uniting Dr. Thakor's medical
+          research with Kara's two decades of health-tech leadership to solve a glaring problem:
+          cervical cancer screening hasn't changed in 80+ years. Kara, as CEO, has built Teal Health
+          to deliver the modern, equitable healthcare experience women deserve."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - bold_goal
+    status: verified
+    summary: The pages state a mission to get all people with a cervix screened and to eliminate
+      cervical cancer. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.getteal.com/about-us
+        title: About Teal Health | At-Home Cervical Cancer Screening
+        publisher: Teal Health
+        accessed: 2026-12-31
+        kind: company
+        quote: To get all women and people with a cervix screened for cervical cancer.
+      - url: https://www.getteal.com/about-us
+        title: About Teal Health | At-Home Cervical Cancer Screening
+        publisher: Teal Health
+        accessed: 2026-12-31
+        kind: company
+        quote: A women's health company on a mission to eliminate cervical cancer through comfortable,
+          accurate at-home screening.

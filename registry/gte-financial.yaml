@@ -1,0 +1,66 @@
+id: gte-financial
+name: GTE Financial
+country: US
+website: https://www.gtefinancial.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The overview page says GTE is a financial cooperative in which each member-owner has a
+      stake. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gtefinancial.org/about/overview
+        title: GTE Financial | Overview
+        publisher: GTE Financial
+        accessed: 2026-12-31
+        kind: company
+        quote: This means we make decisions for the benefit of all our customers, whom we call
+          member-owners, because each one has a stake, or ownership, in our cooperative.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The company says it is a not-for-profit financial cooperative. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gtefinancial.org/about/overview
+        title: GTE Financial | Overview
+        publisher: GTE Financial
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a not-for-profit financial cooperative.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is owned by its members and does not make a profit to pass to outside
+      shareholders. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gtefinancial.org/about/overview
+        title: GTE Financial | Overview
+        publisher: GTE Financial
+        accessed: 2026-12-31
+        kind: company
+        quote: This means we make decisions for the benefit of all our customers, whom we call
+          member-owners, because each one has a stake, or ownership, in our cooperative.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The careers page says the company strives to give employees a challenging and financially
+      rewarding environment. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gtefinancial.org/about/career-center/gte-careers
+        title: GTE Careers
+        publisher: GTE Financial
+        accessed: 2026-12-31
+        kind: company
+        quote: We firmly believe that our employees drive the success of the organization. We strive to
+          create an environment that offers challenging, stimulating, and financially rewarding
+          opportunities.

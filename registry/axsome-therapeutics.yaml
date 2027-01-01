@@ -1,0 +1,36 @@
+id: axsome-therapeutics
+name: Axsome Therapeutics
+country: US
+website: https://axsome.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The governance page says the founder has been CEO and board chairman since 2012. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.axsome.com/investors/corporate-governance
+        title: Corporate governance | Axsome
+        publisher: Axsome Therapeutics
+        accessed: 2027-01-01
+        kind: company
+        quote: Dr. Tabuteau has served as our founder, Chief Executive Officer, President and Chairman of
+          our Board of Directors since our founding in January 2012.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company is on a mission to solve major problems of the brain for
+      patients. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.axsome.com/about
+        title: About Axsome
+        publisher: Axsome Therapeutics
+        accessed: 2027-01-01
+        kind: company
+        quote: Together, we are on a mission to solve some of the brain’s biggest problems so patients and
+          their loved ones can flourish.

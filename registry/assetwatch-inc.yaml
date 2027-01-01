@@ -1,0 +1,74 @@
+id: assetwatch-inc
+name: AssetWatch, Inc.
+country: US
+website: https://www.assetwatch.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company names the investors that led its Series A and Series B funding rounds. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.assetwatch.com/sustainability
+        title: Sustainable Manufacturing Solutions | AssetWatch
+        publisher: AssetWatch, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: AssetWatch’s commitment to sustainability is backed by key investors who share our vision for
+          a greener future such as G2 Venture Partners who led our Series A funding round and
+          Wellington Management who led our Series B funding round.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company says investors, including a venture firm, led its funding rounds. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.assetwatch.com/sustainability
+        title: Sustainable Manufacturing Solutions | AssetWatch
+        publisher: AssetWatch, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: AssetWatch’s commitment to sustainability is backed by key investors who share our vision for
+          a greener future such as G2 Venture Partners who led our Series A funding round and
+          Wellington Management who led our Series B funding round.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company says it combines an AI risk engine with recommendations from certified human
+      experts to support manufacturing professionals. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.assetwatch.com/sustainability
+        title: Sustainable Manufacturing Solutions | AssetWatch
+        publisher: AssetWatch, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: That’s why AssetWatch combines the power of an AI-risk engine with the actionable and precise
+          maintenance recommendations of real humans—certified vibration and lubrication experts—to
+          empower manufacturing professionals to truly optimize their reliability-centered
+          maintenance programs and increase sustainability.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help customers become more proactive and eliminate
+      unplanned downtime. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.assetwatch.com/careers
+        title: Careers in Industrial AI Technology | AssetWatch
+        publisher: AssetWatch, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to provide solutions that empower them to become more proactive and eliminate
+          unplanned downtime forever.

@@ -1,0 +1,52 @@
+id: firecrawl
+name: Firecrawl
+country: US
+website: https://www.firecrawl.dev
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says an investment firm led the company's Series B round. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.firecrawl.dev/about
+        title: About Firecrawl | Knowledge infrastructure
+        publisher: Firecrawl
+        accessed: 2026-12-31
+        kind: company
+        quote: In September 2026 we raised a $75M Series B led by Smash Capital to build Firecrawl
+          Alexandria.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company reports a funding round led by an investment firm. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.firecrawl.dev/about
+        title: About Firecrawl | Knowledge infrastructure
+        publisher: Firecrawl
+        accessed: 2026-12-31
+        kind: company
+        quote: In September 2026 we raised a $75M Series B led by Smash Capital to build Firecrawl
+          Alexandria.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states a mission to build an open knowledge economy for AI in which creators
+      are credited and paid. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.firecrawl.dev/about
+        title: About Firecrawl | Knowledge infrastructure
+        publisher: Firecrawl
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to build the open knowledge economy for AI, so any agent can reach primary
+          knowledge and the people who create it get credited and paid.

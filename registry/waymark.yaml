@@ -1,0 +1,97 @@
+id: waymark
+name: Waymark
+country: US
+website: https://www.waymarkcare.com
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: says it is a benefit corporation
+    tags:
+      - benefit_corp
+    status: extracted
+    summary: The company's own site says it is a benefit corporation. A free word match found it, so
+      confirm it in the state's business records.
+    sources:
+      - url: https://www.waymarkcare.com/about
+        title: About Us | Waymark
+        publisher: Waymark
+        accessed: 2026-12-31
+        kind: company
+        quote: We're a public benefit corporation, which means we succeed when the communities we serve are
+          healthier.
+    open_questions:
+      - Check the charter or the state business search to confirm the benefit corporation status.
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists the CEO as a co-founder, and his bio says he leads the team at the
+      company. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.waymarkcare.com/about
+        title: About Us | Waymark
+        publisher: Waymark
+        accessed: 2026-12-31
+        kind: company
+        quote: Rajaie Batniji, MD, PhD is a physician and entrepreneur passionate about improving care
+          delivery. At Waymark, he leads a team that is catalyzing improvement in access and
+          outcomes for people with Medicaid  benefits through technology-enabled community care.
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The home page lists a news headline saying the company raised $42M in funding, including
+      investment from CVS. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.waymarkcare.com/
+        title: Community-based care for people receiving Medicaid | Waymark
+        publisher: Waymark
+        accessed: 2026-12-31
+        kind: company
+        quote: Waymark scores $42M in fresh funding, including investment from CVS
+  market_pressure:
+    value: investor-funded
+    tags:
+      - medium
+    status: extracted
+    summary: The home page lists a news headline saying the company raised outside funding. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.waymarkcare.com/
+        title: Community-based care for people receiving Medicaid | Waymark
+        publisher: Waymark
+        accessed: 2026-12-31
+        kind: company
+        quote: Waymark scores $42M in fresh funding, including investment from CVS
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states the company's mission of helping people on Medicaid reach better
+      health through community-based care. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.waymarkcare.com/careers
+        title: Jobs at Waymark
+        publisher: Waymark
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to help people enrolled in Medicaid programs find their way to better
+          health with community-based care.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The home page says its predictive technology for patient outreach is physician-supervised.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.waymarkcare.com/
+        title: Community-based care for people receiving Medicaid | Waymark
+        publisher: Waymark
+        accessed: 2026-12-31
+        kind: company
+        quote: All physician-supervised and validated through peer-reviewed research.

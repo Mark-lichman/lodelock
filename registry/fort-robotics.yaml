@@ -1,0 +1,70 @@
+id: fort-robotics
+name: FORT Robotics
+country: US
+website: https://www.fortrobotics.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says investors including named investment and venture firms back it. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fortrobotics.com/news/fort-robotics-announces-new-board-members-ahead-of-public-listing
+        title: FORT Robotics Announces New Board Members Ahead of Public Listing
+        publisher: FORT Robotics
+        accessed: 2026-12-31
+        kind: company
+        quote: "Backed by leading strategic and financial investors including Tiger Global, Mark Cuban
+          Companies, and Prologis Ventures, FORT is pursuing a Nasdaq listing through its business
+          combination with Newbury Street II Acquisition Corp (Nasdaq: NTWO)."
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: A company release names the founder as CEO. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://www.fortrobotics.com/news/fort-robotics-reports-strong-2026-momentum-as-company-progresses-towards-a-public-listing-in-partnership-with-newbury-street-ii-acquisition-corp
+        title: FORT Robotics Reports Strong 2026 Momentum as Company Progresses Towards a Public Listing in
+          Partnership with Newbury Street II Acquisition Corp
+        publisher: FORT Robotics
+        accessed: 2026-12-31
+        kind: company
+        quote: “The first nine months of 2026 show tremendous momentum at FORT, which mirrors the phenomenal
+          advances in physical AI,” said Samuel Reeves, Founder and CEO of FORT Robotics.
+  market_pressure:
+    value: venture-backed, pursuing a listing
+    tags:
+      - medium
+    status: verified
+    summary: The company says investment and venture firms back it and that it is pursuing a Nasdaq
+      listing. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fortrobotics.com/news/fort-robotics-announces-new-board-members-ahead-of-public-listing
+        title: FORT Robotics Announces New Board Members Ahead of Public Listing
+        publisher: FORT Robotics
+        accessed: 2026-12-31
+        kind: company
+        quote: "Backed by leading strategic and financial investors including Tiger Global, Mark Cuban
+          Companies, and Prologis Ventures, FORT is pursuing a Nasdaq listing through its business
+          combination with Newbury Street II Acquisition Corp (Nasdaq: NTWO)."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded to let autonomous machines operate reliably and
+      act safely. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fortrobotics.com/about
+        title: About FORT Robotics
+        publisher: FORT Robotics
+        accessed: 2026-12-31
+        kind: company
+        quote: FORT Robotics was founded to fill that gap with a first-of-its-kind platform designed to
+          enable autonomous machines to operate reliably, communicate securely, and act safely at
+          scale.

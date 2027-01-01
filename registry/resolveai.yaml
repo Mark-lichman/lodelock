@@ -1,0 +1,37 @@
+id: resolveai
+name: ResolveAI
+country: US
+website: https://www.resolve.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - software_engineering
+    status: verified
+    summary: The company says its AI agents handle on-call and incident work so engineers get back to
+      building. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://resolve.ai/about-us
+        title: About | ResolveAI
+        publisher: ResolveAI
+        accessed: 2026-12-31
+        kind: company
+        quote: AI agents handle on-call, incidents, and daily production work. Engineers get back to
+          building.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help every engineer run software effortlessly. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://resolve.ai/about-us
+        title: About | ResolveAI
+        publisher: ResolveAI
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help every engineer run software effortlessly.

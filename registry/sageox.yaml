@@ -1,0 +1,37 @@
+id: sageox
+name: SageOx
+country: US
+website: https://sageox.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says AI agents carry the execution while people get back to deciding and
+      creating. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://sageox.ai/about
+        title: "About us: the Seattle team making AI multiplayer | SageOx"
+        publisher: SageOx
+        accessed: 2026-12-31
+        kind: company
+        quote: Agents carry the execution, and people get back to imagining, deciding, and creating
+          together.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it is building a future of work that is faster and more human. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://sageox.ai/about
+        title: "About us: the Seattle team making AI multiplayer | SageOx"
+        publisher: SageOx
+        accessed: 2026-12-31
+        kind: company
+        quote: We're building a future of work that's not only faster, but more human.

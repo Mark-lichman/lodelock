@@ -1,0 +1,22 @@
+id: salma-health
+name: Salma Health
+country: US
+website: https://salmahealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to transform brain health. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.salmahealth.com/careers
+        title: Join Our Team | Careers at Salma Health
+        publisher: Salma Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to transform brain health, combining advanced diagnostics, rapid acting
+          interventions and compassionate, continuous care to help people feel and function at their
+          best.

@@ -1,0 +1,37 @@
+id: lovelytics
+name: Lovelytics
+country: US
+website: https://lovelytics.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by CDW
+    tags:
+      - parent
+    status: verified
+    summary: The about page says the company became a CDW company in 2026. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://lovelytics.com/about-us/
+        title: About Us - Lovelytics
+        publisher: Lovelytics
+        accessed: 2026-12-31
+        kind: company
+        quote: Becoming a CDW company in 2026, Lovelytics has the expertise in data & AI, now with the power
+          and reach of a Fortune 200 technology provider behind us.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The company says it pairs a client-first mindset with an employee-first commitment. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://lovelytics.com/careers-culture/
+        title: Careers & Culture
+        publisher: Lovelytics
+        accessed: 2026-12-31
+        kind: company
+        quote: We not only bring a deep client focus to everything we do, but we intentionally balance our
+          client-first mindset with an employee-first commitment, because we believe the best client
+          outcomes come from investing in and supporting our people.

@@ -1,0 +1,31 @@
+id: pager-health
+name: Pager Health
+country: US
+website: https://pagerhealth.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The pages say AI guides member conversations, clinicians make the care decisions, and the
+      product extends a team's capacity. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.pagerhealth.com/
+        title: Pager Health | Clinically validated AI care navigation
+        publisher: Pager Health
+        accessed: 2026-12-31
+        kind: company
+        quote: AI guides the member conversations. Clinicians own the care decisions.
+      - url: https://www.pagerhealth.com/solutions/care-navigation/
+        title: AI care navigation and nurse triage | Pager Health
+        publisher: Pager Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Guide patients to the right care setting with a solution that fits the systems you already
+          use, extending your team’s capacity

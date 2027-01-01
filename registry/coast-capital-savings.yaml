@@ -1,0 +1,68 @@
+id: coast-capital-savings
+name: Coast Capital Savings
+country: CA
+website: https://www.coastcapitalsavings.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says members own a share of the credit union, have a vote, and are its only
+      shareholders. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.coastcapitalsavings.com/campaigns/unstuck
+        title: Get Unstuck | Coast Capital Savings
+        publisher: Coast Capital Savings
+        accessed: 2026-12-31
+        kind: company
+        quote: And just like that, you own a piece of Coast Capital and have a vote in how we do business.
+          Our members are our only shareholders, so the success of our members really is our top
+          priority, and we actually care how things turn out for them.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The site says members are the only shareholders. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.coastcapitalsavings.com/campaigns/unstuck
+        title: Get Unstuck | Coast Capital Savings
+        publisher: Coast Capital Savings
+        accessed: 2026-12-31
+        kind: company
+        quote: Our members are our only shareholders, so the success of our members really is our top
+          priority, and we actually care how things turn out for them.
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The social purpose page says the company is a Certified B Corporation. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.coastcapitalsavings.com/about-us/social-purpose/social-purpose
+        title: Social Purpose | Coast Capital Savings
+        publisher: Coast Capital Savings
+        accessed: 2026-12-31
+        kind: company
+        quote: As a Certified B Corporation®, we’re part of a global movement advocating for a more
+          inclusive, equitable and regenerative economic system.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a purpose of unlocking financial opportunities and growing incomes.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.coastcapitalsavings.com/about-us/social-purpose/social-purpose
+        title: Social Purpose | Coast Capital Savings
+        publisher: Coast Capital Savings
+        accessed: 2026-12-31
+        kind: company
+        quote: We are building better futures by unlocking financial opportunities and growing incomes for
+          our members, employees and communities. Our purpose is our reason for being and informs
+          every decision we make.

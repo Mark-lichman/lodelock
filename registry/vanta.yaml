@@ -1,0 +1,65 @@
+id: vanta
+name: Vanta
+country: US
+website: https://vanta.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is backed by named venture investors and other financial
+      firms. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.vanta.com/company/about
+        title: "Vanta: About us"
+        publisher: Vanta
+        accessed: 2026-12-31
+        kind: company
+        quote: Christina Cacioppo is the CEO and co-founder of Vanta, the leading Trust Platform backed by
+          Sequoia Capital, Craft Ventures, Y Combinator, J.P. Morgan and Goldman Sachs.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.vanta.com/company/about
+        title: "Vanta: About us"
+        publisher: Vanta
+        accessed: 2026-12-31
+        kind: company
+        quote: Christina Cacioppo is the CEO and co-founder of Vanta, the leading Trust Platform backed by
+          Sequoia Capital, Craft Ventures, Y Combinator, J.P. Morgan and Goldman Sachs.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page names venture investors that back the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.vanta.com/company/about
+        title: "Vanta: About us"
+        publisher: Vanta
+        accessed: 2026-12-31
+        kind: company
+        quote: Christina Cacioppo is the CEO and co-founder of Vanta, the leading Trust Platform backed by
+          Sequoia Capital, Craft Ventures, Y Combinator, J.P. Morgan and Goldman Sachs.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to help businesses earn and prove trust. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.vanta.com/company/careers
+        title: Careers
+        publisher: Vanta
+        accessed: 2026-12-31
+        kind: company
+        quote: Vanta’s mission is to help businesses earn and prove trust.

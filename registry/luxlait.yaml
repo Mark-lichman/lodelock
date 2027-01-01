@@ -1,0 +1,51 @@
+id: luxlait
+name: Luxlait
+country: LU
+website: https://www.luxlait.lu
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: farmer cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The page says Luxlait belongs entirely to its member farmers in Luxembourg. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.luxlait.lu/a-propos-de-nous/cooperative-agricole/
+        title: Coopérative agricole - Luxlait
+        publisher: Luxlait
+        accessed: 2026-12-31
+        kind: company
+        quote: Luxlait appartient intégralement aux agriculteurs luxembourgeois adhérents qui sont à la fois
+          propriétaires, clients et fournisseurs de l’entreprise.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The page says the company is owned entirely by its member farmers. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.luxlait.lu/a-propos-de-nous/cooperative-agricole/
+        title: Coopérative agricole - Luxlait
+        publisher: Luxlait
+        accessed: 2026-12-31
+        kind: company
+        quote: Luxlait appartient intégralement aux agriculteurs luxembourgeois adhérents qui sont à la fois
+          propriétaires, clients et fournisseurs de l’entreprise.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The page states the cooperative's mission of acting with its members in a market-oriented
+      way. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.luxlait.lu/a-propos-de-nous/cooperative-agricole/
+        title: Coopérative agricole - Luxlait
+        publisher: Luxlait
+        accessed: 2026-12-31
+        kind: company
+        quote: La mission de la coopérative est d’agir en coordination avec ses membres d’une manière
+          entrepreneuriale et orientée vers le marché afin d’offrir à tous une performance optimale.

@@ -1,0 +1,65 @@
+id: cleerly
+name: Cleerly
+country: XX
+website: https://cleerly.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - bold_goal
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The pages state a mission to eliminate heart attacks, a commitment to putting people first,
+      and stipends for professional growth. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://cleerly.com/about-us
+        title: Seeing more of what matters
+        publisher: Cleerly
+        accessed: 2026-12-31
+        kind: company
+        quote: Cleerly is the company on a mission to eliminate heart attacks by creating a new standard of
+          care for heart disease.
+      - url: https://cleerly.com/careers
+        title: Careers | Cleerly, Inc
+        publisher: Cleerly
+        accessed: 2026-12-31
+        kind: company
+        quote: We put people first, challenge the status quo, and deliver remarkable results that change
+          lives.
+      - url: https://cleerly.com/careers
+        title: Careers | Cleerly, Inc
+        publisher: Cleerly
+        accessed: 2026-12-31
+        kind: company
+        quote: We also support your professional growth with annual stipends for learning and development,
+          plus home office support.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The pages describe an AI-driven heart scan analysis that helps doctors assess risk and
+      decide on treatment. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cleerly.com/about-us
+        title: Seeing more of what matters
+        publisher: Cleerly
+        accessed: 2026-12-31
+        kind: company
+        quote: Contact us for a one-on-one software demonstration with a Cleerly expert to see how bringing
+          Cleerly’s AI‑driven CCTA analysis to your organization can empower you to provide
+          personalized treatment decisions for your patients.
+      - url: https://cleerly.com/
+        title: Personalized Analysis and Treatment of Heart Disease | Cleerly
+        publisher: Cleerly
+        accessed: 2026-12-31
+        kind: company
+        quote: Cleerly’s innovative solution may help your doctor assess your risk of CAD more accurately.

@@ -1,0 +1,21 @@
+id: csci-consulting
+name: CSCI Consulting
+country: US
+website: https://csciconsulting.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - growth_culture
+    status: verified
+    summary: The company says it encourages each team member to grow, learn and succeed. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.csciconsulting.com/
+        title: Homepage | CSCI Consulting
+        publisher: CSCI Consulting
+        accessed: 2027-01-01
+        kind: company
+        quote: That’s why we empower and encourage each and every member of the CSCI team to grow, learn,
+          and succeed here.

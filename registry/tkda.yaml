@@ -1,0 +1,35 @@
+id: tkda
+name: TKDA
+country: US
+website: https://tkda.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: 100% employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The company says it is 100 percent employee-owned through an ESOP. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.tkda.com/about/careers/
+        title: Careers - TKDA
+        publisher: TKDA
+        accessed: 2027-01-01
+        kind: company
+        quote: At TKDA, we’re proud to be a 100 percent employee-owned company, which means that from the
+          front desk to the executive suite, every team member plays a critical role as an owner.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is 100% employee owned. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://www.tkda.com/about/our-history/
+        title: Our History - TKDA
+        publisher: TKDA
+        accessed: 2027-01-01
+        kind: company
+        quote: Soon after, in 2001, TKDA became 100% employee owned through its ESOP.

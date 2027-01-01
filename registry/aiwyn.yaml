@@ -1,0 +1,24 @@
+id: aiwyn
+name: Aiwyn
+country: US
+website: https://www.aiwyn.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - bookkeeping
+    status: verified
+    summary: The home page says the product automates invoicing and reconciliation to free the
+      customer's team for other work. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.aiwyn.ai/
+        title: The First Complete Platform for Modern Accounting Firms | Aiwyn
+        publisher: Aiwyn
+        accessed: 2026-12-31
+        kind: company
+        quote: Automate invoicing, reminders, and reconciliation. Free your team for the work that actually
+          moves the firm.

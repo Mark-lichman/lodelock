@@ -1,0 +1,20 @@
+id: chakra-labs
+name: Chakra Labs
+country: US
+website: https://www.chakra.dev
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The mission page states a mission to maximize access to useful intelligence. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.chakra.dev/mission
+        title: "Mission: Maximizing Useful Intelligence | Chakra"
+        publisher: Chakra Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: Chakra’s mission is to maximize access to useful intelligence.

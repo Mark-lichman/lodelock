@@ -1,0 +1,49 @@
+id: pointone
+name: PointOne
+country: US
+website: https://pointone.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company names Y Combinator and venture firms as its backers. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://pointone.com/careers
+        title: Careers at PointOne
+        publisher: PointOne
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re backed by Y Combinator, 8VC, Bessemer Venture Partners, and General Catalyst.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states venture investors back it. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://pointone.com/careers
+        title: Careers at PointOne
+        publisher: PointOne
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re backed by Y Combinator, 8VC, Bessemer Venture Partners, and General Catalyst.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a goal of helping organizations that track time to keep improving their
+      work. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://pointone.com/about
+        title: About PointOne
+        publisher: PointOne
+        accessed: 2026-12-31
+        kind: company
+        quote: Our goal is to help every organization that tracks its people’s time continuously improve its
+          work.

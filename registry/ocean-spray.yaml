@@ -1,0 +1,35 @@
+id: ocean-spray
+name: Ocean Spray
+country: XX
+website: https://www.oceanspray.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: agricultural cooperative of family farmers
+    tags:
+      - cooperative
+    status: extracted
+    summary: The about page says Ocean Spray is an agricultural cooperative of around 700 family
+      farmers. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.oceanspray.com/about-us
+        title: About Us
+        publisher: Ocean Spray
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, we’re a vibrant agricultural cooperative of around 700 family farmers.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: extracted
+    summary: The page says the company is a cooperative of family farmers. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.oceanspray.com/about-us
+        title: About Us
+        publisher: Ocean Spray
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, we’re a vibrant agricultural cooperative of around 700 family farmers.

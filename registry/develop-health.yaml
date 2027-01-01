@@ -1,0 +1,48 @@
+id: develop-health
+name: Develop Health
+country: US
+website: https://www.develophealth.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states its mission as closing the gap between prescribed and received
+      medication. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.develophealth.ai/about-us
+        title: About Us | Develop Health
+        publisher: Develop Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Closing the gap between prescribed and received
+      - url: https://www.develophealth.ai/about-us
+        title: About Us | Develop Health
+        publisher: Develop Health
+        accessed: 2026-12-31
+        kind: company
+        quote: One system, connecting the people who need care to the treatments built for them.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says its prescription AI takes on prior authorization paperwork so providers
+      can focus on medicine. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.develophealth.ai/
+        title: Develop Health - Insurance AI for Prescribers
+        publisher: Develop Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Reclaim time. We master the prescription paperwork so you can master the medicine.
+      - url: https://www.develophealth.ai/
+        title: Develop Health - Insurance AI for Prescribers
+        publisher: Develop Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Eliminate manual burden by automating the medication access journey.

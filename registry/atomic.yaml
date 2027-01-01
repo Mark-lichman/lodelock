@@ -1,0 +1,23 @@
+id: atomic
+name: Atomic
+country: XX
+website: https://www.atomic.vc
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the company brings ideas, capital and talent together and partners with
+      co-founders to build companies. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.atomic.vc/
+        title: Atomic | Come build the next great company
+        publisher: Atomic
+        accessed: 2026-12-31
+        kind: company
+        quote: Atomic brings ideas, capital, and talent together, partnering with co-founders to build the
+          best ideas into great companies.

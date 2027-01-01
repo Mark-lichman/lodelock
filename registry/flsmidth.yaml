@@ -1,0 +1,76 @@
+id: flsmidth
+name: FLSmidth
+country: DK
+website: https://www.fls.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq Copenhagen
+    tags:
+      - public
+    status: verified
+    summary: The site says FLSmidth & Co. A/S is listed on the Nasdaq exchange in Copenhagen. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fls.com/en
+        title: FLS | Empowering the future of mining
+        publisher: FLSmidth
+        accessed: 2026-12-31
+        kind: company
+        quote: FLSmidth & Co. A/S is listed on Nasdaq OMX Exchange Copenhagen and provides innovative
+          engineering, equipment and service solutions to the global mining and cement industries.
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: verified
+    summary: The company's shares are listed on a stock exchange. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.fls.com/en
+        title: FLS | Empowering the future of mining
+        publisher: FLSmidth
+        accessed: 2026-12-31
+        kind: company
+        quote: FLSmidth & Co. A/S is listed on Nasdaq OMX Exchange Copenhagen and provides innovative
+          engineering, equipment and service solutions to the global mining and cement industries.
+  capital_allocation:
+    value: share buy-back programme
+    tags:
+      - returns
+    status: verified
+    summary: An announcement listed on the site states an intention to start a share buy-back programme
+      of up to DKK 1.0 billion. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fls.com/en/investors/company-announcements
+        title: Company announcements | FLSmidth Investors
+        publisher: FLSmidth
+        accessed: 2026-12-31
+        kind: company
+        quote: FLSmidth announces intention to initiate a new share buy-back programme of up to DKK 1.0
+          billion
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - bold_goal
+    status: verified
+    summary: The company states its mission is to transform the mining industry, with a goal of mines
+      operating with zero emissions and zero waste. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.fls.com/en/company/about-us
+        title: About us | FLS - Empowering the future of mining
+        publisher: FLSmidth
+        accessed: 2026-12-31
+        kind: company
+        quote: At FLS, our mission is to transform the mining industry through innovation and
+          sustainability.
+      - url: https://www.fls.com/en
+        title: FLS | Empowering the future of mining
+        publisher: FLSmidth
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our MissionZero initiative sets an ambitious goal: enabling mines to operate with zero
+          emissions and zero waste."

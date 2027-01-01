@@ -1,0 +1,37 @@
+id: beyond-bank
+name: Beyond Bank
+country: XX
+website: https://www.beyondbank.com.au
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: owned by its members
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the bank's members are its owners and it does not answer to external
+      shareholders. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.beyondbank.com.au/about-us/
+        title: Learn About Our Member-Owned Bank | Discover How We Change Lives | Beyond Bank
+        publisher: Beyond Bank
+        accessed: 2026-12-31
+        kind: company
+        quote: Our members are our owners. That means we don't answer to external shareholders, so we can
+          focus on delivering value for you, and supporting what matters to you most.
+  market_pressure:
+    value: no external shareholders
+    tags:
+      - low
+    status: verified
+    summary: The about page says the bank has no external shareholders to answer to because its members
+      own it. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.beyondbank.com.au/about-us/
+        title: Learn About Our Member-Owned Bank | Discover How We Change Lives | Beyond Bank
+        publisher: Beyond Bank
+        accessed: 2026-12-31
+        kind: company
+        quote: Our members are our owners. That means we don't answer to external shareholders, so we can
+          focus on delivering value for you, and supporting what matters to you most.

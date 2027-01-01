@@ -1,0 +1,22 @@
+id: monei
+name: MONEI
+country: ES
+website: https://monei.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to simplify electronic payments for businesses. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://monei.com/about-us/
+        title: About MONEI
+        publisher: MONEI
+        accessed: 2026-12-31
+        kind: company
+        quote: The company's mission is to simplify electronic payments for businesses by offering an
+          integrated system that supports a wide range of payment methods, including local and
+          alternative options like Bizum, Apple Pay, Google Pay, and more.

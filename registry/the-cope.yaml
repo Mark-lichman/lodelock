@@ -1,0 +1,65 @@
+id: the-cope
+name: The Cope
+country: XX
+website: https://www.thecope.ie
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: community-owned co-operative
+    tags:
+      - cooperative
+    status: extracted
+    summary: The about page says The Cope is a community-owned co-operative with members and shared
+      ownership. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.thecope.ie/pages/about-the-cope
+        title: About The Cope | West Donegal Co-operative Since 1906
+        publisher: The Cope
+        accessed: 2026-12-31
+        kind: company
+        quote: Co-operation is fundamental to the fabric of our community-owned co-operative, nurturing
+          trust and collaboration among our members. By embracing co-operative principles such as
+          shared ownership, we aim to empower our team to contribute to the success and resilience
+          of the community we serve.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: extracted
+    summary: The about page says The Cope is a community-owned co-operative. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.thecope.ie/pages/about-the-cope
+        title: About The Cope | West Donegal Co-operative Since 1906
+        publisher: The Cope
+        accessed: 2026-12-31
+        kind: company
+        quote: As a community-owned co-operative, we have an economic and social responsibility to the
+          community in which we operate.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+      - long_term_intent
+    status: verified
+    summary: The about page states a mission centred on people, customers and the Society's long-term
+      success, and a focus on remaining a local employer for generations. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.thecope.ie/pages/about-the-cope
+        title: About The Cope | West Donegal Co-operative Since 1906
+        publisher: The Cope
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission places our people, our customers and the long-term success of the Society at the
+          heart of the business.
+      - url: https://www.thecope.ie/pages/about-the-cope
+        title: About The Cope | West Donegal Co-operative Since 1906
+        publisher: The Cope
+        accessed: 2026-12-31
+        kind: company
+        quote: From first jobs and training to careers spanning decades, our people have always been central
+          to our success – and we’re focused on keeping The Cope a strong local employer for the
+          generations ahead.

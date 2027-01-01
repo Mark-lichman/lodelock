@@ -1,0 +1,66 @@
+id: front
+name: Front
+country: US
+website: https://front.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page reports venture funding from named investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://front.com/about
+        title: About Page | Front
+        publisher: Front
+        accessed: 2026-12-31
+        kind: company
+        quote: $204M venture funding from Sequoia, Salesforce Ventures, Battery
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company reports venture funding. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://front.com/about
+        title: About Page | Front
+        publisher: Front
+        accessed: 2026-12-31
+        kind: company
+        quote: $204M venture funding from Sequoia, Salesforce Ventures, Battery
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - customer_support
+    status: verified
+    summary: The company says its AI agents bring in a person when human judgment is required. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://front.com/
+        title: Front | Customer service platform, powered by AI
+        publisher: Front
+        accessed: 2026-12-31
+        kind: company
+        quote: They'll bring in a person when human judgment is required, so handoffs and escalations run
+          smoothly.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make work happier. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://front.com/jobs
+        title: Jobs at Front | Work happier at Front | Front
+        publisher: Front
+        accessed: 2026-12-31
+        kind: company
+        quote: Front is on a mission to make work happier by powering exceptional service at scale — and
+          streamlining how teams work together to make that happen.

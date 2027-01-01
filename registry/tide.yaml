@@ -1,0 +1,21 @@
+id: tide
+name: Tide
+country: GB
+website: https://tide.co
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company's mission is to save small businesses time and money.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.tide.co/about/
+        title: About Tide | Tide Business
+        publisher: Tide
+        accessed: 2027-01-01
+        kind: company
+        quote: Supporting a community of over 1 million small businesses worldwide, our mission is to save
+          small businesses time and money – so you can get back to doing what you love.

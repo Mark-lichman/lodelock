@@ -1,0 +1,36 @@
+id: nexus-engineering-group
+name: Nexus Engineering Group
+country: US
+website: https://nexusegroup.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: employee-owned (ESOP)
+    tags:
+      - employees
+    status: verified
+    summary: The careers page says the company is employee-owned through an ESOP. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://nexusegroup.com/careers
+        title: Engineering Careers | Nexus Engineering
+        publisher: Nexus Engineering Group
+        accessed: 2027-01-01
+        kind: company
+        quote: We’re proud to be an employee-owned company through our Employee Stock Ownership Plan (ESOP)
+          — a model that reflects how deeply we value the team behind our success.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is employee-owned. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://nexusegroup.com/careers
+        title: Engineering Careers | Nexus Engineering
+        publisher: Nexus Engineering Group
+        accessed: 2027-01-01
+        kind: company
+        quote: We’re proud to be an employee-owned company through our Employee Stock Ownership Plan (ESOP)
+          — a model that reflects how deeply we value the team behind our success.

@@ -1,0 +1,70 @@
+id: permutive
+name: Permutive
+country: GB
+website: https://permutive.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names venture investors that have invested in the company. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://permutive.com/about-permutive
+        title: About Permutive | Reimagining Privacy-First Advertising
+        publisher: Permutive
+        accessed: 2026-12-31
+        kind: company
+        quote: This innovation caught the attention of global investors, including EQT Ventures, Octopus
+          Ventures, ACE & Company, and SoftBank Investment Advisers, who have invested $105 million
+          to date.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says one of the founders serves as CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://permutive.com/about-permutive
+        title: About Permutive | Reimagining Privacy-First Advertising
+        publisher: Permutive
+        accessed: 2026-12-31
+        kind: company
+        quote: "Permutive was founded in 2014 by Joe Root and Tim Spratt, alumni of Entrepreneur First and Y
+          Combinator, with a bold vision: to create a world where data privacy and effective digital
+          advertising coexist. Joe serves as CEO, and Tim as CTO of Permutive."
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page says venture investors have invested $105 million. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://permutive.com/about-permutive
+        title: About Permutive | Reimagining Privacy-First Advertising
+        publisher: Permutive
+        accessed: 2026-12-31
+        kind: company
+        quote: This innovation caught the attention of global investors, including EQT Ventures, Octopus
+          Ventures, ACE & Company, and SoftBank Investment Advisers, who have invested $105 million
+          to date.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page states a mission to rebuild data in advertising to protect privacy and keep
+      the open web thriving. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://permutive.com/about-permutive
+        title: About Permutive | Reimagining Privacy-First Advertising
+        publisher: Permutive
+        accessed: 2026-12-31
+        kind: company
+        quote: "Even as we grow, our mission remains unchanged: to rebuild data in advertising to protect
+          privacy and ensure the open web thrives."

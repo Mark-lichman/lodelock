@@ -1,0 +1,37 @@
+id: folia-health
+name: Folia Health
+country: US
+website: https://www.foliahealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company's story page lists a co-founder as its CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.foliahealth.com/ourstory
+        title: We started Folia because of our personal experiences with health care. — Folia Health
+        publisher: Folia Health
+        accessed: 2026-12-31
+        kind: company
+        quote: "Nell and Dan Co-founders of Folia Health Nell Meosky Luo: Founder & CEO"
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says family caregivers founded it with a mission to use patient data to better
+      understand needs and treatment for rare and chronic conditions. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.foliahealth.com/
+        title: "Folia Health App: Gain Insights & Join At-Home Research in 90 Seconds"
+        publisher: Folia Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded by family caregivers, our mission is to build a platform where this traditionally
+          underutilized data can instead help to better understand future needs and treatment for
+          rare and chronic conditions.

@@ -1,0 +1,37 @@
+id: junior-ai
+name: Junior AI
+country: US
+website: https://junior.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its product records calls so teams can stop taking notes and do other
+      work. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://junior.ai/about
+        title: About us | Junior AI
+        publisher: Junior AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Junior records the ones your policy allows, so your team can stop taking notes and start
+          doing the work that AI can't.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was started to use AI to streamline investment research. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://junior.ai/about
+        title: About us | Junior AI
+        publisher: Junior AI
+        accessed: 2026-12-31
+        kind: company
+        quote: We started Junior with the goal of using AI to streamline investment research.

@@ -1,0 +1,83 @@
+id: mia-labs-inc
+name: Mia Labs, Inc.
+country: US
+website: https://www.mia.inc
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names the venture firms that back the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mia.inc/about
+        title: About Us | Mia
+        publisher: Mia Labs, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Permanent Capital Ventures, Norwest Venture Partners, Vine Ventures, Eniac, Analog
+          Ventures, and Logos.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: A company blog post identifies the CEO as a co-founder. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.mia.inc/blog/mia-approved-as-turnkey-gm-dealer-digital-solution
+        title: Mia Labs, Inc. Approved as Turnkey GM Dealer Digital Solution in New AI Category for GM
+          Dealer Co-Op Program | Mia
+        publisher: Mia Labs, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: "\"Being named the first approved vendor in GM's new AI Communication & Intel category is a
+          significant moment for Mia and the dealers we serve,\" said Brian Hoang, CEO and
+          co-founder."
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page names venture firms that back the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mia.inc/about
+        title: About Us | Mia
+        publisher: Mia Labs, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Permanent Capital Ventures, Norwest Venture Partners, Vine Ventures, Eniac, Analog
+          Ventures, and Logos.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - call_center
+    status: verified
+    summary: A company blog post says its view is that AI is designed to support dealership staff, not
+      replace them. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mia.inc/blog/conversational-ai-myth-busting
+        title: "Conversational AI for Dealerships: 6 Myths Busted | Mia"
+        publisher: Mia Labs, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: "Truth: AI is designed to support, not replace."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to modernize dealership operations. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mia.inc/about
+        title: About Us | Mia
+        publisher: Mia Labs, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to modernize dealership operations and the automotive consumer experience.

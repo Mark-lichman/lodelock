@@ -1,0 +1,23 @@
+id: oddball
+name: Oddball
+country: XX
+website: https://oddball.io
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  automation_stance:
+    inside:
+      tags:
+        - ai_first_policy
+    status: extracted
+    summary: The careers page says the company is AI-first on purpose and that learning to use AI well
+      is part of every role. Found by Claude on the company's own pages. Not yet read by a
+      maintainer.
+    sources:
+      - url: https://oddball.io/company/careers/
+        title: "Careers: Come be odd with us - Oddball"
+        publisher: Oddball
+        accessed: 2026-12-31
+        kind: company
+        quote: AI-first, on purpose. AI here is a tool for raising the baseline of the work, never for
+          cutting corners, and learning to use it well is part of the job, whatever your role.

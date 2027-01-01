@@ -1,0 +1,36 @@
+id: myers-holum
+name: Myers-Holum
+country: US
+website: https://myersholum.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The company says its ERP implementation agents do the heavy lifting under expert
+      supervision. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://myersholum.com/
+        title: Myers-Holum Solutions - Leaders in NetSuite, Stripe, Celigo, Boomi, and GCP.
+        publisher: Myers-Holum
+        accessed: 2026-12-31
+        kind: company
+        quote: Myers-Holum's ERP implementation  agents do the heavy lifting under expert supervision,
+          drawing on 10+ years of industry best-practices
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a purpose of empowering clients to succeed with technology. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://myersholum.com/who-we-are
+        title: Who We Are at Myers-Holum
+        publisher: Myers-Holum
+        accessed: 2026-12-31
+        kind: company
+        quote: Our purpose is to empower our clients to achieve greater success leveraging the best
+          technology solutions.

@@ -1,0 +1,35 @@
+id: world-relief
+name: World Relief
+country: US
+website: https://worldrelief.org
+last_reviewed: 2027-01-01
+signals:
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The site says the organisation is a registered 501(c)3 nonprofit. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://worldrelief.org/
+        title: World Relief | Christian Humanitarian Organization | Join Us
+        publisher: World Relief
+        accessed: 2027-01-01
+        kind: company
+        quote: World Relief is a registered 501(c)3 nonprofit organization
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to engage the world's greatest crises in partnership with
+      the church. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://worldrelief.org/about-us/
+        title: About Us
+        publisher: World Relief
+        accessed: 2027-01-01
+        kind: company
+        quote: At World Relief, our mission is to boldly engage the world’s greatest crises in partnership
+          with the church.

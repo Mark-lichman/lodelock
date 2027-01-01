@@ -1,0 +1,49 @@
+id: east-of-england-co-operative-society
+name: East of England Co-operative Society
+country: GB
+website: https://www.eastofengland.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned co-operative
+    tags:
+      - cooperative
+    status: verified
+    summary: The company says it has been owned by its members since 1868. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.eastofengland.coop/food
+        title: Award-Winning Local Food | East of England Co-op
+        publisher: East of England Co-operative Society
+        accessed: 2026-12-31
+        kind: company
+        quote: Proudly independent and owned by our members since 1868.
+  market_pressure:
+    value: low, owned by its members
+    tags:
+      - low
+    status: verified
+    summary: The company says it is independent and owned by its members. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.eastofengland.coop/food
+        title: Award-Winning Local Food | East of England Co-op
+        publisher: East of England Co-operative Society
+        accessed: 2026-12-31
+        kind: company
+        quote: Proudly independent and owned by our members since 1868.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the society was started to work together, trade fairly and give back to
+      the community. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.eastofengland.coop/about-us
+        title: About East of England Co-op | Community, Values & Local Impact
+        publisher: East of England Co-operative Society
+        accessed: 2026-12-31
+        kind: company
+        quote: "In 1861, a group of local people in Colchester had a bold idea: work together, trade fairly
+          and give back to the community."

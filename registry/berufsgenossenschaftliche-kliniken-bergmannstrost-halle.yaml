@@ -1,0 +1,70 @@
+id: berufsgenossenschaftliche-kliniken-bergmannstrost-halle
+name: Berufsgenossenschaftliche Kliniken Bergmannstrost Halle
+country: XX
+website: https://www.bg-kliniken.de
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: part of the BG Kliniken group
+    tags:
+      - parent
+    status: extracted
+    summary: The site says the parent company of the BG Kliniken group, which lists the Halle clinic
+      among its facilities, is BG Kliniken – Klinikverbund der gesetzlichen Unfallversicherung
+      gGmbH. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.bg-kliniken.de/ueber-uns/das-unternehmen/organisation/
+        title: Organisation | BG Kliniken
+        publisher: Berufsgenossenschaftliche Kliniken Bergmannstrost Halle
+        accessed: 2026-12-31
+        kind: company
+        quote: Mutter­gesellschaft der BG Kliniken ist die BG Kliniken – Klinikverbund der gesetzlichen
+          Unfallversicherung gGmbH mit Sitz in Berlin.
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: extracted
+    summary: The site says the BG Kliniken operate on a nonprofit basis. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.bg-kliniken.de/ueber-uns/unser-auftrag/
+        title: BG Kliniken - Unser gesetzlicher Auftrag | BG Kliniken
+        publisher: Berufsgenossenschaftliche Kliniken Bergmannstrost Halle
+        accessed: 2026-12-31
+        kind: company
+        quote: Wir arbeiten gemeinnützig und investieren sämtliche Gewinne in den Ausbau unserer
+          medizinischen Leistungsangebote .
+  capital_allocation:
+    value: reinvests all profit
+    tags:
+      - reinvest
+    status: extracted
+    summary: The site says all profits are invested in expanding medical services. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.bg-kliniken.de/ueber-uns/unser-auftrag/
+        title: BG Kliniken - Unser gesetzlicher Auftrag | BG Kliniken
+        publisher: Berufsgenossenschaftliche Kliniken Bergmannstrost Halle
+        accessed: 2026-12-31
+        kind: company
+        quote: Wir arbeiten gemeinnützig und investieren sämtliche Gewinne in den Ausbau unserer
+          medizinischen Leistungsangebote .
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: extracted
+    summary: The site says the mission is to treat insured people after work or commuting accidents or
+      with occupational diseases and help them return to life. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.bg-kliniken.de/ueber-uns/unser-auftrag/
+        title: BG Kliniken - Unser gesetzlicher Auftrag | BG Kliniken
+        publisher: Berufsgenossenschaftliche Kliniken Bergmannstrost Halle
+        accessed: 2026-12-31
+        kind: company
+        quote: Unser Auftrag ist es, Versicherte nach einem Arbeits- oder Wegeunfall oder mit einer
+          Berufs­krankheit medizinisch zu versorgen und ihnen eine bestmögliche Rückkehr ins Leben
+          zu ermöglichen.

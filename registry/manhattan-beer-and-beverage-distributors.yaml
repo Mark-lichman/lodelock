@@ -1,0 +1,21 @@
+id: manhattan-beer-and-beverage-distributors
+name: Manhattan Beer & Beverage Distributors
+country: US
+website: https://manhattanbeer.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page refers to the founder as the company's CEO. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.manhattanbeer.com/about
+        title: About | Manhattan Beer Distributors
+        publisher: Manhattan Beer & Beverage Distributors
+        accessed: 2026-12-31
+        kind: company
+        quote: When our founder and CEO, Simon Bergson, started the business, he had 1 truck, 4,000 square
+          feet of warehouse space, the distribution rights to 2 brands, and a lot of determination.

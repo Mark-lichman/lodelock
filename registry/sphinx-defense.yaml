@@ -1,0 +1,22 @@
+id: sphinx-defense
+name: Sphinx Defense
+country: US
+website: https://sphinxdefense.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its founders saw that conventional approaches were not keeping up with
+      modern satellite operations. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://sphinxdefense.com/who-we-are/
+        title: Who We Are - Sphinx Defense
+        publisher: Sphinx Defense
+        accessed: 2027-01-01
+        kind: company
+        quote: Sphinx was founded by a team of highly experienced software engineers who recognized that
+          conventional approaches weren’t keeping up with the complexity or urgency of modern
+          satellite operations.

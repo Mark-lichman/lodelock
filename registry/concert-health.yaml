@@ -1,0 +1,29 @@
+id: concert-health
+name: Concert Health
+country: US
+website: https://concerthealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The careers page states a belief in access to behavioral health care and calls staff
+      learning and development a top priority. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://concerthealth.com/careers
+        title: Concert Health Careers
+        publisher: Concert Health
+        accessed: 2026-12-31
+        kind: company
+        quote: At Concert Health, we believe that everyone deserves access to high-quality behavioral health
+          services alongside their trusted health care provider.
+      - url: https://concerthealth.com/careers
+        title: Concert Health Careers
+        publisher: Concert Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Our top priority is fostering the learning and development of each team member.

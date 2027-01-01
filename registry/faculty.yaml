@@ -1,0 +1,41 @@
+id: faculty
+name: Faculty
+country: GB
+website: https://faculty.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page lists a co-founder as Chief Executive Officer. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://faculty.ai/en-gb/company
+        title: About Faculty | Faculty
+        publisher: Faculty
+        accessed: 2026-12-31
+        kind: company
+        quote: Dr Marc Warner Chief Executive Officer & Co-Founder
+      - url: https://faculty.ai/en-gb/company
+        title: About Faculty | Faculty
+        publisher: Faculty
+        accessed: 2026-12-31
+        kind: company
+        quote: Marc founded Faculty to help organisations make better decisions using human-led AI.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its purpose is to make AI useful to the world. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://faculty.ai/en-gb/company
+        title: About Faculty | Faculty
+        publisher: Faculty
+        accessed: 2026-12-31
+        kind: company
+        quote: We set Faculty up in 2014 because we thought that AI would be the most important technology
+          of our time. Our sole purpose is to make it useful to the world.

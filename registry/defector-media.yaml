@@ -1,0 +1,59 @@
+id: defector-media
+name: Defector Media
+country: US
+website: https://defector.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The about page says the company is an employee-owned website. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://defector.com/about-us
+        title: About Us | Defector
+        publisher: Defector Media
+        accessed: 2026-12-31
+        kind: company
+        quote: Defector is an employee-owned sports and culture website.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is employee-owned. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://defector.com/about-us
+        title: About Us | Defector
+        publisher: Defector Media
+        accessed: 2026-12-31
+        kind: company
+        quote: Defector is an employee-owned sports and culture website.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - long_term_intent
+    status: verified
+    summary: The company says why it was started and that its goal is a stable, independent publication
+      that is not built up for an acquisition. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://defector.com/about-us
+        title: About Us | Defector
+        publisher: Defector Media
+        accessed: 2026-12-31
+        kind: company
+        quote: We started this company because media is fucked now. We want to be a website that you will
+          actually  want  to read.
+      - url: https://defector.com/about-us
+        title: About Us | Defector
+        publisher: Defector Media
+        accessed: 2026-12-31
+        kind: company
+        quote: Our goal is to create a financially stable and independent publication that exists for
+          reasons beyond squeezing out profits for some people in a boardroom, or fattening itself
+          up for an acquisition.

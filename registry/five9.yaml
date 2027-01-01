@@ -1,0 +1,22 @@
+id: five9
+name: Five9
+country: US
+website: https://five9.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help contact centers meet customer expectations and empower
+      their agents. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.five9.com/company/about
+        title: Contact Center Providers - Contact Center System - Five9 San Ramon | Five9
+        publisher: Five9
+        accessed: 2027-01-01
+        kind: company
+        quote: At Five9, we are on a mission to help transform your contact center to meet customers’
+          heightened expectations while engaging and empowering your agents to deliver more human
+          experiences.

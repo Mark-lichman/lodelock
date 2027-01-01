@@ -1,0 +1,42 @@
+id: ocean-atomics
+name: Ocean Atomics
+country: US
+website: https://oceanatomics.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The home page lists a co-founder as Chief Executive Officer. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://oceanatomics.com/
+        title: Ocean Atomics
+        publisher: Ocean Atomics
+        accessed: 2026-12-31
+        kind: company
+        quote: Chief Executive Officer, Co-Founder William R. Cahill
+      - url: https://oceanatomics.com/
+        title: Ocean Atomics
+        publisher: Ocean Atomics
+        accessed: 2026-12-31
+        kind: company
+        quote: Will co-founded Ocean Atomics to turn that insight and experience into action, building civil
+          maritime nuclear power into an anchoring technology for the country and a benefit to the
+          world.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a mission to scale nuclear energy. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://oceanatomics.com/
+        title: Ocean Atomics
+        publisher: Ocean Atomics
+        accessed: 2026-12-31
+        kind: company
+        quote: Our Mission Scale nuclear energy.

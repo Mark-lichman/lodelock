@@ -1,0 +1,53 @@
+id: aledade
+name: Aledade
+country: US
+website: https://aledade.com
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The company's story page says it became a Public Benefit Corporation. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://aledade.com/our-story
+        title: Our Story | Aledade
+        publisher: Aledade
+        accessed: 2026-12-31
+        kind: company
+        quote: Aledade becomes a Public Benefit Corporation (PBC), a deliberate legal step that binds our
+          decisions to the interests of patients, practices and society.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The company states a mission to improve healthcare for patients, practices and society, and
+      commits to supporting staff and their professional development. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://aledade.com/our-story
+        title: Our Story | Aledade
+        publisher: Aledade
+        accessed: 2026-12-31
+        kind: company
+        quote: Driven by a mission to improve healthcare for patients, practices and society
+      - url: https://aledade.com/careers
+        title: Careers | Aledade
+        publisher: Aledade
+        accessed: 2026-12-31
+        kind: company
+        quote: At Aledade, we are committed to providing the resources and support you need to reach your
+          full potential.
+      - url: https://aledade.com/careers
+        title: Careers | Aledade
+        publisher: Aledade
+        accessed: 2026-12-31
+        kind: company
+        quote: Aledade not only fosters a rich learning environment through our ERGs, but we also place a
+          strong emphasis on professional development to facilitate growth.

@@ -1,0 +1,65 @@
+id: backblaze
+name: Backblaze
+country: US
+website: https://www.backblaze.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: publicly traded
+    tags:
+      - public
+    status: verified
+    summary: The site says the company is publicly traded under the ticker BLZE. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.backblaze.com/
+        title: High-Performance Cloud Storage for AI Workloads | Backblaze
+        publisher: Backblaze
+        accessed: 2026-12-31
+        kind: company
+        quote: A Publicly Traded Company (BLZE)
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder has been chief executive officer since 2007. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.backblaze.com/company/about
+        title: About Backblaze | Cloud Storage & Data Protection Company
+        publisher: Backblaze
+        accessed: 2026-12-31
+        kind: company
+        quote: Gleb Budman is a co-founder and has served as our chief executive officer since 2007, guiding
+          the business from its inception in a Palo Alto apartment to a company serving customers in
+          more than 175 countries with over an exabyte of data under management.
+  market_pressure:
+    value: listed company
+    tags:
+      - high
+    status: verified
+    summary: The site says the company is publicly traded. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.backblaze.com/
+        title: High-Performance Cloud Storage for AI Workloads | Backblaze
+        publisher: Backblaze
+        accessed: 2026-12-31
+        kind: company
+        quote: A Publicly Traded Company (BLZE)
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to solve customers' data storage challenges. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.backblaze.com/company/jobs
+        title: "Careers at Backblaze: Join Our Team"
+        publisher: Backblaze
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make customers unstoppable by solving their toughest data storage
+          challenges.

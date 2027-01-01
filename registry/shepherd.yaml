@@ -1,0 +1,20 @@
+id: shepherd
+name: Shepherd
+country: US
+website: https://shepherdinsurance.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company exists to protect progress and the industries that rely on
+      it. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.shepherdinsurance.com/about
+        title: About Shepherd | Shepherd
+        publisher: Shepherd
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to protect progress and the industries that rely on it.

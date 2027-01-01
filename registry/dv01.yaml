@@ -1,0 +1,24 @@
+id: dv01
+name: dv01
+country: US
+website: https://www.dv01.co
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: subsidiary of Fitch Group
+    tags:
+      - parent
+    status: verified
+    summary: The about page says Fitch Group acquired the company in September 2022 and that it operates
+      as a subsidiary of FitchSolutions. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.dv01.co/company/about-us/
+        title: About Us
+        publisher: dv01
+        accessed: 2026-12-31
+        kind: company
+        quote: dv01 was acquired by Fitch Group, a leader in financial information services, in September
+          2022. dv01 operates as a subsidiary of FitchSolutions, a division of Fitch Group that
+          fuels better informed credit risk and strategy decisions with reliable data, insightful
+          research, and powerful analytics.

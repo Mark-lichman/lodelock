@@ -1,0 +1,21 @@
+id: everfield
+name: Everfield
+country: XX
+website: https://www.everfield.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - long_term_intent
+    status: extracted
+    summary: The company says it is a long-term investor that does not want to sell the businesses it
+      acquires. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://everfield.com/
+        title: Everfield home - Accelerating ambition, one acquisition at a time
+        publisher: Everfield
+        accessed: 2026-12-31
+        kind: company
+        quote: We don’t want to disrupt your progress by selling your business at any point in the future.

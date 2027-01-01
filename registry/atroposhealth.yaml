@@ -1,0 +1,62 @@
+id: atroposhealth
+name: Atroposhealth
+country: US
+website: https://www.atroposhealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists the chief executive as a co-founder of the company. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.atroposhealth.com/about-us/
+        title: About Us - Atropos Health
+        publisher: Atroposhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Chief Executive Officer & co-Founder of Atropos Health
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+      - growth_culture
+      - people_commitment
+    status: verified
+    summary: The about page states a mission to improve healthcare outcomes for everyone, a co-founder
+      says the company aims to address an evidence gap for understudied patients, and the values and
+      careers pages describe investing in staff growth and remote work so everyone can do their
+      best. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.atroposhealth.com/about-us/
+        title: About Us - Atropos Health
+        publisher: Atroposhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: To accelerate the generation of actionable evidence to improve healthcare outcomes for
+          everyone.
+      - url: https://www.atroposhealth.com/about-us/
+        title: About Us - Atropos Health
+        publisher: Atroposhealth
+        speaker: Saurabh Gombar, MD PhD, Chief Medical Officer & co-Founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: We are trying to solve this healthcare inequity by making it possible to personalize evidence
+          for patients like these.
+      - url: https://www.atroposhealth.com/careers/
+        title: Careers - Atropos Health
+        publisher: Atroposhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We approach all interactions with an empathetic understanding, actively investing in the
+          growth of each other and our customers.
+      - url: https://www.atroposhealth.com/careers/
+        title: Careers - Atropos Health
+        publisher: Atroposhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Atropos has been fully remote since inception to help us attract the best talent regardless
+          of location, and to ensure everyone on the team can deliver their best.

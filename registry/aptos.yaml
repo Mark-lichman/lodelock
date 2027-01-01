@@ -1,0 +1,55 @@
+id: aptos
+name: Aptos
+country: US
+website: https://aptoslabs.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page says the company raised seed funding led by a16z crypto and a Series A with
+      named investors. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://aptoslabs.com/
+        title: Aptos Labs | Accelerating the Future of Web3
+        publisher: Aptos
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised seed funding led by a16z crypto.
+      - url: https://aptoslabs.com/
+        title: Aptos Labs | Accelerating the Future of Web3
+        publisher: Aptos
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised Series A with participation from Dragonfly, Apollo, Franklin Templeton and others.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company has raised venture funding from named investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://aptoslabs.com/
+        title: Aptos Labs | Accelerating the Future of Web3
+        publisher: Aptos
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised seed funding led by a16z crypto.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states it was founded to bring fair access to decentralization to all. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://aptoslabs.com/
+        title: Aptos Labs | Accelerating the Future of Web3
+        publisher: Aptos
+        accessed: 2026-12-31
+        kind: company
+        quote: Aptos Labs was founded to fulfill the vision of bringing fair access to decentralization to
+          all.

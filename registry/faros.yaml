@@ -1,0 +1,23 @@
+id: faros
+name: Faros
+country: US
+website: https://www.faros.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says the founders built it to give engineering organizations data and
+      insights to improve operations. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.faros.ai/company
+        title: Company vision and mission | Faros
+        publisher: Faros
+        accessed: 2026-12-31
+        kind: company
+        quote: Recognizing this as a problem plaguing most software engineering organizations today, the
+          founders built Faros to empower engineering organizations with the data and insights they
+          need to optimize their operations and drive better business outcomes.

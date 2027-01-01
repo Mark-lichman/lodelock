@@ -1,0 +1,20 @@
+id: compass-pathways
+name: Compass Pathways
+country: GB
+website: https://compasspathways.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: founded to change mental health
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded with a conviction to change the course of mental health.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.compasspathways.com/who-we-are
+        title: Who We Are | Compass Pathways — Purpose-Driven Mental Health
+        publisher: Compass Pathways
+        accessed: 2027-01-01
+        kind: company
+        quote: Founded with a conviction—and a necessity—to change the course of mental health.

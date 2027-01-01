@@ -1,0 +1,50 @@
+id: foxhole-technology
+name: Foxhole Technology
+country: US
+website: https://www.foxholetechnology.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The company says it became an ESOP company in 2021 and is employee-owned. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.foxholetechnology.com/careers
+        title: Careers | Foxhole Technology
+        publisher: Foxhole Technology
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2021, Foxhole became an ESOP company. Because we are employee-owned, every eligible
+          employee owns a piece of the Foxhole pie.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page lists the founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.foxholetechnology.com/company
+        title: Company | Foxhole Technology
+        publisher: Foxhole Technology
+        accessed: 2026-12-31
+        kind: company
+        quote: CEO Wes He ster Wes founded Foxhole Technology in 2007.
+  market_pressure:
+    value: "low: employee-owned"
+    tags:
+      - low
+    status: verified
+    summary: The company says it is employee-owned. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.foxholetechnology.com/company
+        title: Company | Foxhole Technology
+        publisher: Foxhole Technology
+        accessed: 2026-12-31
+        kind: company
+        quote: Foxhole Technology is an employee-owned federal technology company that operates, secures,
+          and modernizes mission-critical environments across Defense and Federal Civilian agencies.

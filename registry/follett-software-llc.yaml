@@ -1,0 +1,21 @@
+id: follett-software-llc
+name: Follett Software, LLC
+country: US
+website: https://follettsoftware.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a belief that helping educators can change the world. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://follettsoftware.com/about-us/
+        title: About Follett Software | Follett Software
+        publisher: Follett Software, LLC
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe that by empowering educators to amplify their impact on students’ lives, we can
+          change the world.

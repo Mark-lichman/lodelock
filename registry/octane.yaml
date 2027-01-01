@@ -1,0 +1,21 @@
+id: octane
+name: Octane
+country: US
+website: https://octane.co
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The help page says the company is on a mission to make vehicle research and buying easier.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://octane.co/o/who-we-are/help-faq/
+        title: A1 2025 FAQ Page | Octane
+        publisher: Octane
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a finance platform founded and staffed by powersports enthusiasts on a mission to make
+          the research and buying process easier!

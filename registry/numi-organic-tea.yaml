@@ -1,0 +1,44 @@
+id: numi-organic-tea
+name: Numi Organic Tea
+country: US
+website: https://numitea.com
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The page footer names the company as Numi, Inc. P.B.C. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://numitea.com/pages/pure-tea
+        title: Pure Tea – Numi Tea
+        publisher: Numi Organic Tea
+        accessed: 2026-12-31
+        kind: company
+        quote: "&copy; 2005-2026, Numi, Inc. P.B.C. - All Rights Reserved"
+  founder_mission:
+    value: states a vision and commits to staff growth
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The about page states the company's vision and says it provides a learning culture that
+      encourages personal enrichment and expects professional growth. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://numitea.com/pages/about-us
+        title: Numi Tea'm
+        publisher: Numi Organic Tea
+        accessed: 2026-12-31
+        kind: company
+        quote: Our vision is to activate a chain of positivity and possibility that radiates far and wide.
+          Through our products and practices, we create lasting positive change.
+      - url: https://numitea.com/pages/about-us
+        title: Numi Tea'm
+        publisher: Numi Organic Tea
+        accessed: 2026-12-31
+        kind: company
+        quote: Numi provides a learning culture and supportive environment that encourages personal
+          enrichment and expects professional growth as we collectively strive for excellence.

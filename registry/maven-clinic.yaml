@@ -1,0 +1,50 @@
+id: maven-clinic
+name: Maven Clinic
+country: US
+website: https://www.mavenclinic.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the company's founder is its CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.mavenclinic.com/about
+        title: About us | Maven Clinic - The next generation of care for women and families
+        publisher: Maven Clinic
+        accessed: 2026-12-31
+        kind: company
+        quote: Kate Ryder, the founder and CEO of Maven, was early to telehealth.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+      - people_commitment
+    status: verified
+    summary: The about page states a mission to make healthcare work for all. The careers page lists a
+      learning stipend, career coaching and 16 weeks of paid parental leave. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mavenclinic.com/about
+        title: About us | Maven Clinic - The next generation of care for women and families
+        publisher: Maven Clinic
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to make healthcare work for all of us
+      - url: https://www.mavenclinic.com/careers
+        title: Careers | Maven Clinic - The next generation of care for women and families
+        publisher: Maven Clinic
+        accessed: 2026-12-31
+        kind: company
+        quote: Annual learning stipend, unlimited career coaching, and manager training to build skills and
+          grow expertise.
+      - url: https://www.mavenclinic.com/careers
+        title: Careers | Maven Clinic - The next generation of care for women and families
+        publisher: Maven Clinic
+        accessed: 2026-12-31
+        kind: company
+        quote: 16 weeks fully paid parental leave and return-to-work support.

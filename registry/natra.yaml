@@ -1,0 +1,21 @@
+id: natra
+name: Natra
+country: ES
+website: https://natra.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company exists to spread its passion for chocolate around the
+      world. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://natra.com/about-us/
+        title: About us &#8211; Natra
+        publisher: Natra
+        accessed: 2026-12-31
+        kind: company
+        quote: "We do what we do because we know what we want: to spread our passion for chocolate around
+          the world."

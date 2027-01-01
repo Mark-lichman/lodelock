@@ -1,0 +1,39 @@
+id: rhythmx-ai
+name: RhythmX AI
+country: US
+website: https://rhythmx.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by SAI Group
+    tags:
+      - parent
+    status: verified
+    summary: The about page says the company is owned by SAI Group, an investment firm in enterprise AI.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://rhythmx.ai/about-us/
+        title: About RhythmX AI | AI-Native Healthcare Company
+        publisher: RhythmX AI
+        accessed: 2026-12-31
+        kind: company
+        quote: RhythmX AI is owned by SAI Group, one of the largest, fastest-growing investment firms in
+          enterprise AI.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page describes the platform as pairing AI with doctors, and says it frees
+      physicians to focus on patient care. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://rhythmx.ai/
+        title: RhythmX AI | Generative AI Precision Care Platform for Physicians
+        publisher: RhythmX AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Intelligent workflow integration frees physicians to focus more on patient care and
+          interactions

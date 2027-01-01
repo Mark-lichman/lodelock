@@ -1,0 +1,59 @@
+id: caixa-d-enginyers
+name: Caixa d'Enginyers
+country: XX
+website: https://www.caixaenginyers.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The page says the members are also the owners of the entity. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.caixaenginyers.com/soci-cooperatiu
+        title: Soci cooperatiu - Caixa Enginyers - webpublica
+        publisher: Caixa d'Enginyers
+        accessed: 2026-12-31
+        kind: company
+        quote: Més de 220.000 socis i sòcies són també propietaris i propietàries de l'Entitat.
+  market_pressure:
+    value: "low: owned by its members"
+    tags:
+      - low
+    status: verified
+    summary: The page says members are clients and owners and that the group has no shareholders seeking
+      only short-term annual results. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.caixaenginyers.com/web/grupo/10-principis-banca-cooperativa
+        title: Principis de la Banca Cooperativa - grupo
+        publisher: Caixa d'Enginyers
+        accessed: 2026-12-31
+        kind: company
+        quote: Els nostres socis són, alhora, clients i propietaris de Caixa Enginyers.
+      - url: https://www.caixaenginyers.com/web/grupo/10-principis-banca-cooperativa
+        title: Principis de la Banca Cooperativa - grupo
+        publisher: Caixa d'Enginyers
+        accessed: 2026-12-31
+        kind: company
+        quote: El Grup Caixa Enginyers no té accionistes que sols busquen resultats anuals a curt termini,
+          sinó que busca, amb una mirada en el llarg termini, cuidar la seva salut financera i
+          generar valor social compartit.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The page states the group's purpose, to humanise members' finances. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.caixaenginyers.com/web/grupo/10-principis-banca-cooperativa
+        title: Principis de la Banca Cooperativa - grupo
+        publisher: Caixa d'Enginyers
+        accessed: 2026-12-31
+        kind: company
+        quote: El nostre propòsit, “Humanitzem les teves finances”, respon a l'objectiu d'estar a prop de
+          les persones i tenir cura de la salut financera i del planeta.

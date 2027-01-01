@@ -1,0 +1,22 @@
+id: kaigentic
+name: kAIgentic
+country: SG
+website: https://www.kaigentic.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it exists to unlock hidden knowledge, reimagine enterprise workflows and
+      help organizations evolve faster. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://kaigentic.com/about-us/
+        title: About us – kAIgentic
+        publisher: kAIgentic
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to unlock hidden knowledge, reimagine enterprise workflows, and build organizations
+          that evolve faster than technology itself.

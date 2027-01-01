@@ -1,0 +1,84 @@
+id: ascertain
+name: Ascertain
+country: US
+website: https://www.ascertain.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The resource hub lists a news item saying the company raised Series A funding. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.ascertain.com/blog
+        title: Resource Hub
+        publisher: Ascertain
+        accessed: 2026-12-31
+        kind: company
+        quote: Ascertain raises $10 Million in series A funding to scale agentic AI platform
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company says it raised Series A funding, which places it among venture-backed firms.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.ascertain.com/blog
+        title: Resource Hub
+        publisher: Ascertain
+        accessed: 2026-12-31
+        kind: company
+        quote: Ascertain raises $10 Million in series A funding to scale agentic AI platform
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says the product embeds human review in every process and relieves
+      administrative burden so care teams can focus on patients. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.ascertain.com/
+        title: Ascertain - Automating healthcare
+        publisher: Ascertain
+        accessed: 2026-12-31
+        kind: company
+        quote: Ascertain embeds human review in every process, delivering visibility and control over
+          operational outcomes.
+      - url: https://www.ascertain.com/
+        title: Ascertain - Automating healthcare
+        publisher: Ascertain
+        accessed: 2026-12-31
+        kind: company
+        quote: Through seamless integration, Ascertain relieves administrative burden so care teams can
+          focus on patients.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company page states a mission to eliminate administrative burden in healthcare and a
+      vision of a healthcare system with automated administrative workflows. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ascertain.com/company
+        title: Company
+        publisher: Ascertain
+        accessed: 2026-12-31
+        kind: company
+        quote: We build agentic AI tools to eliminate the administrative burden in healthcare so clinicians
+          can practice at the top of their license.
+      - url: https://www.ascertain.com/company
+        title: Company
+        publisher: Ascertain
+        accessed: 2026-12-31
+        kind: company
+        quote: A healthcare system where administrative workflows are automated, connected, and intelligent
+          – freeing human teams to focus on people, not paperwork.

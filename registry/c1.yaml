@@ -1,0 +1,20 @@
+id: c1
+name: C1
+country: US
+website: https://www.c1.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to secure the agentic workforce. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.c1.ai/about-us
+        title: About C1 | Securing the agentic workforce | C1.ai
+        publisher: C1
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to secure the agentic workforce.

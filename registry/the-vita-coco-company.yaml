@@ -1,0 +1,22 @@
+id: the-vita-coco-company
+name: The Vita Coco Company
+country: US
+website: https://vitacoco.com
+last_reviewed: 2026-12-31
+signals:
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The company's story page says it became a Certified B Corporation, in an entry dated 2021.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://vitacoco.com/pages/our-story
+        title: Our Story
+        publisher: The Vita Coco Company
+        accessed: 2026-12-31
+        kind: company
+        quote: After years of engaging communities along our supply chain, The Vita Coco Company became a
+          Certified B Corporation, meeting rigorous standards for social and environmental
+          performance, accountability, and transparency.

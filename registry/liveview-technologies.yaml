@@ -1,0 +1,42 @@
+id: liveview-technologies
+name: LiveView Technologies
+country: US
+website: https://www.lvt.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder led
+    tags:
+      - leads
+    status: verified
+    summary: The careers page says the company is founder led. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.lvt.com/careers
+        title: Join the Crew | LVT
+        publisher: LiveView Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Founder led, privately held
+      - url: https://www.lvt.com/about
+        title: About LVT Security Solutions | LVT
+        publisher: LiveView Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: From humble beginnings in 2005, CEO Ryan Porter's idea to revolutionize construction site
+          monitoring led to the founding of LiveView Technologies (LVT).
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission of making the world a safer place. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lvt.com/careers
+        title: Join the Crew | LVT
+        publisher: LiveView Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: We're on a mission to make the world a safer place, and we need passionate, driven
+          individuals like you.

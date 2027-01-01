@@ -1,0 +1,87 @@
+id: corti
+name: Corti
+country: XX
+website: https://corti.ai
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The blog lists a company post about raising a $60M Series B. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://corti.ai/blog
+        title: Blog | Corti
+        publisher: Corti
+        accessed: 2026-12-31
+        kind: company
+        quote: Corti Raises $60M in Series B Funding to Accelerate Healthcare AI Innovation and Expand Work
+          in Public Safety
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The blog lists a company post about raising a $60M Series B. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://corti.ai/blog
+        title: Blog | Corti
+        publisher: Corti
+        accessed: 2026-12-31
+        kind: company
+        quote: Corti Raises $60M in Series B Funding to Accelerate Healthcare AI Innovation and Expand Work
+          in Public Safety
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - clinical_documentation
+        - other
+    status: verified
+    summary: The site says its agents draft clinical documentation for review, coders review coding
+      suggestions, and agents can pause for human approval. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://corti.ai/
+        title: Corti | Clinical AI models, APIs, and agents for healthcare
+        publisher: Corti
+        accessed: 2026-12-31
+        kind: company
+        quote: Ambient notes, dictation, discharge letters, and forms, drafted from the visit and the record
+          in your templates for review.
+      - url: https://corti.ai/
+        title: Corti | Clinical AI models, APIs, and agents for healthcare
+        publisher: Corti
+        accessed: 2026-12-31
+        kind: company
+        quote: Coders review the suggestions instead of starting from a blank claim.
+      - url: https://corti.ai/about
+        title: About Corti | The AI Company for Healthcare
+        publisher: Corti
+        accessed: 2026-12-31
+        kind: company
+        quote: Agents can pause for human approval and resume only after consent. AI should let people be
+          people.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The careers page says everyone should have access to clinical expertise and that the
+      company has spent ten years building AI toward that. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://corti.ai/careers
+        title: Careers at Corti | The AI Lab for Healthcare
+        publisher: Corti
+        accessed: 2026-12-31
+        kind: company
+        quote: Everyone should have access to clinical expertise. We have spent ten years building AI to
+          make that real, in the one place where a wrong answer reaches a patient.

@@ -1,0 +1,54 @@
+id: spektr
+name: spektr
+country: DK
+website: https://www.spektr.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page carries an investor statement saying several earlier investors invested
+      again. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.spektr.com/about
+        title: About spektr | AI Compliance Platform Company
+        publisher: spektr
+        accessed: 2027-01-01
+        kind: company
+        quote: GP in PSV Tech01 “Their execution power and strategic understanding of the financial
+          compliance market are profoundly impressive. This makes spektr one of the best bets on a
+          future unicorn out of Denmark. It’s a true testament to that, that we’re several investors
+          from the first journey who decided to invest again.”
+  market_pressure:
+    value: "medium: venture-backed"
+    tags:
+      - medium
+    status: verified
+    summary: The about page says investors have invested in the company. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.spektr.com/about
+        title: About spektr | AI Compliance Platform Company
+        publisher: spektr
+        accessed: 2027-01-01
+        kind: company
+        quote: It’s a true testament to that, that we’re several investors from the first journey who
+          decided to invest again.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The company says its AI agents run manual compliance work while the customer's team makes
+      the decisions. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.spektr.com/
+        title: Compliance, built like product | spektr
+        publisher: spektr
+        accessed: 2027-01-01
+        kind: company
+        quote: "AI agents run the manual work: gathering evidence, resolving routine events and preparing
+          cases for review. Your team stays on what's mission-critical, the decisions that need
+          human judgment."

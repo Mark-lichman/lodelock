@@ -1,0 +1,39 @@
+id: anchor
+name: Anchor
+country: NZ
+website: https://www.anchordairy.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: part of the Lactalis Group
+    tags:
+      - parent
+    status: extracted
+    summary: The site's footer attributes it to the Lactalis Group of companies. The About Us page
+      separately still says the brand is owned by a co-operative of farmers, so the pages conflict.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.anchordairy.com/
+        title: Dairy Goodness | Anchor Dairy New Zealand
+        publisher: Anchor
+        accessed: 2026-12-31
+        kind: company
+        quote: © 2026 the Lactalis Group of companies
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The About Us page states that the brand strives to champion human potential. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.anchordairy.com/about-us
+        title: About Us | Anchor New Zealand
+        publisher: Anchor
+        accessed: 2026-12-31
+        kind: company
+        quote: >-
+          We believe that goodness feeds greatness.
+
+          This is why we strive to champion human potential, drop by drop, glass by glass, day by
+          day.

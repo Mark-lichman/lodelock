@@ -1,0 +1,39 @@
+id: rebuild
+name: Rebuild
+country: US
+website: https://www.rebuild.work
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says it believes AI is a tool rather than an alternative and that it helps
+      estimators add more value. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rebuild.work/about
+        title: About | Rebuild
+        publisher: Rebuild
+        accessed: 2026-12-31
+        kind: company
+        quote: At Rebuild, we believe AI is a valuable tool, not an alternative. We’re committed to helping
+          estimators add more value for their business.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it is building an operating system for restoration contractors so they can
+      run resilient businesses and help more homeowners facing disaster. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rebuild.work/careers
+        title: Careers | Rebuild
+        publisher: Rebuild
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re building the operating system for restoration contractors so they can run more
+          resilient, efficient businesses and help more homeowners facing disaster.

@@ -1,0 +1,37 @@
+id: credit-union-of-texas
+name: Credit Union of Texas
+country: US
+website: https://www.cutx.org
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The credit union says it is a nonprofit. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.cutx.org/
+        title: Credit Union of Texas | Better Banking, Auto Loans, Mortgage, Refinancing
+        publisher: Credit Union of Texas
+        accessed: 2026-12-31
+        kind: company
+        quote: As a nonprofit, we're solely focused on building a better modern banking experience for our
+          members and enriching the communities we serve.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The credit union states a mission to create opportunity for members and their community.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cutx.org/
+        title: Credit Union of Texas | Better Banking, Auto Loans, Mortgage, Refinancing
+        publisher: Credit Union of Texas
+        accessed: 2026-12-31
+        kind: company
+        quote: Credit Union of Texas is on a mission to create opportunity for you and your community by
+          providing responsible financial products and services, and actively giving back through
+          substantial donations, volunteering, and support.

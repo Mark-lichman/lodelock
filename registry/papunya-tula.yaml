@@ -1,0 +1,24 @@
+id: papunya-tula
+name: Papunya Tula
+country: AU
+website: https://papunyatula.com.au
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: "The history page states the company's aim: to promote artists, provide economic
+      development for their communities and help maintain cultural heritage. Checked against the
+      company's page, read in full on 2026-12-31."
+    sources:
+      - url: https://papunyatula.com.au/pages/history
+        title: History – Papunya Tula Artists
+        publisher: Papunya Tula
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          The aim of the company is to promote individual artists, provide
+          economic development for the communities to which they belong, and
+          assist in the maintenance of a rich cultural heritage.

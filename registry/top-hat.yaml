@@ -1,0 +1,23 @@
+id: top-hat
+name: Top Hat
+country: CA
+website: https://tophat.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states a mission to make higher education more engaging, affordable and
+      equitable. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://tophat.com/company/meet-the-team/
+        title: Meet the Team | Top Hat
+        publisher: Top Hat
+        accessed: 2026-12-31
+        kind: company
+        quote: The leadership team at Top Hat, like all of our employees, is driven by our mission to use
+          innovative thinking to make higher education more engaging, affordable, and equitable—each
+          day they guide us closer to making that a reality for every student.

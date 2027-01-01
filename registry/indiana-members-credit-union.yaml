@@ -1,0 +1,73 @@
+id: indiana-members-credit-union
+name: Indiana Members Credit Union
+country: US
+website: https://www.imcu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned credit union
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the credit union is member-owned and every member has an equal vote.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.imcu.com/connect/about-us
+        title: About Us | Central & Southern IN Local Credit Union | IMCU
+        publisher: Indiana Members Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a member-owned credit union, your voice matters here. Every member has an equal vote in
+          shaping the direction of our organization.
+  market_pressure:
+    value: "low: member-owned"
+    tags:
+      - low
+    status: verified
+    summary: The about page says the credit union is member-owned. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.imcu.com/connect/about-us
+        title: About Us | Central & Southern IN Local Credit Union | IMCU
+        publisher: Indiana Members Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a member-owned credit union, your voice matters here. Every member has an equal vote in
+          shaping the direction of our organization.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: extracted
+    summary: The about page says the institution was founded as member-owned and not-for-profit. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.imcu.com/connect/about-us
+        title: About Us | Central & Southern IN Local Credit Union | IMCU
+        publisher: Indiana Members Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded as a member‑owned, not‑for‑profit financial institution, IMCU remains headquartered
+          in Indianapolis and continues to serve members at our IU Indianapolis campus branch.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The site says the mission is to better the lives of those served, and that the company aims
+      to promote from within. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.imcu.com/
+        title: Indiana Members Credit Union | Accounts and Loans | Mortgages
+        publisher: Indiana Members Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: IMCU’s mission and values have long been to better the lives of those we serve, through our
+          credit union philosophy of People Helping People.
+      - url: https://www.imcu.com/connect/careers
+        title: Careers | Central & Southern IN Credit Union Job Openings | IMCU
+        publisher: Indiana Members Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We strive to promote from within and give our employees the chance to grow in their career.

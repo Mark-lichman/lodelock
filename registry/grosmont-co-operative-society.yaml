@@ -1,0 +1,66 @@
+id: grosmont-co-operative-society
+name: Grosmont Co-operative Society
+country: GB
+website: https://www.grosmontcoop.co.uk
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says members own a part of the co-op and have a say in how it is run. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://grosmontcoop.co.uk/get-involved/become-a-member/
+        title: Become a member - Grosmont Cooperative Society
+        publisher: Grosmont Co-operative Society
+        accessed: 2026-12-31
+        kind: company
+        quote: Being a member means you own a part of the co-op and have a say in how it’s run.
+  market_pressure:
+    value: low, owned by its members
+    tags:
+      - low
+    status: verified
+    summary: The site says the co-op is owned by its members. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://grosmontcoop.co.uk/get-involved/become-a-member/
+        title: Become a member - Grosmont Cooperative Society
+        publisher: Grosmont Co-operative Society
+        accessed: 2026-12-31
+        kind: company
+        quote: Being a member means you own a part of the co-op and have a say in how it’s run.
+  legal_purpose:
+    value: not-for-profit society
+    tags:
+      - nonprofit
+    status: verified
+    summary: The about page says the society is a not-for-profit organisation registered under the
+      Co-operative and Community Benefit Societies Act 2014. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://grosmontcoop.co.uk/about-us/
+        title: About us - Grosmont Cooperative Society
+        publisher: Grosmont Co-operative Society
+        accessed: 2026-12-31
+        kind: company
+        quote: Grosmont Co-op Shop is run by the Grosmont Co-operative Society Ltd, a not-for-profit
+          organisation registered under the Co-operative and Community Benefit Societies Act 2014
+          with the Financial Conduct Authority (FCA).
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The history page says local residents formed the society to provide fair prices and
+      reliable goods. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://grosmontcoop.co.uk/about-us/our-history/
+        title: Our History - Grosmont Cooperative Society
+        publisher: Grosmont Co-operative Society
+        accessed: 2026-12-31
+        kind: company
+        quote: Formed by local residents to provide fair prices and reliable goods, the Society quickly
+          became a cornerstone of the community.

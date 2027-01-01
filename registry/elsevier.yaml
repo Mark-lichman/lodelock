@@ -1,0 +1,49 @@
+id: elsevier
+name: Elsevier
+country: NL
+website: https://www.elsevier.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The about page states the company's purpose of advancing human progress, and the careers
+      page says staff are supported to develop new skills. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.elsevier.com/about
+        title: About Elsevier | Advancing human progress, together
+        publisher: Elsevier
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe that by working together with the communities we serve, we can shape human
+          progress to go further, happen faster, and benefit all.
+      - url: https://www.elsevier.com/about/careers
+        title: Elsevier careers
+        publisher: Elsevier
+        accessed: 2026-12-31
+        kind: company
+        quote: In a flexible environment where your well-being is prioritized, you will be supported and
+          encouraged to develop new skills and build your expertise as part of a dedicated team.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The homepage says its AI tutor adds capacity to nursing programs and frees up faculty time.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.elsevier.com/
+        title: Elsevier | A global leader for advanced information and decision support in science and
+          healthcare
+        publisher: Elsevier
+        accessed: 2026-12-31
+        kind: company
+        quote: Elsevier’s Sherpath AI is adding capacity to stretched nursing programs amid a growing
+          workforce shortage, giving students trusted, always-on support and freeing up faculty
+          time.

@@ -1,0 +1,48 @@
+id: ouster
+name: Ouster
+country: US
+website: https://ouster.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: extracted
+    summary: A careers page gives the company's Nasdaq ticker. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://ouster.com/company/careers
+        title: Join us! Open roles in engineering, operations, business teams | Ouster
+        publisher: Ouster
+        accessed: 2026-12-31
+        kind: company
+        quote: "At Ouster (NASDAQ: OUST), we are powering the era of Physical AI."
+  market_pressure:
+    value: listed on a stock exchange
+    tags:
+      - high
+    status: extracted
+    summary: The company's shares are listed on Nasdaq. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://ouster.com/company/careers
+        title: Join us! Open roles in engineering, operations, business teams | Ouster
+        publisher: Ouster
+        accessed: 2026-12-31
+        kind: company
+        quote: "At Ouster (NASDAQ: OUST), we are powering the era of Physical AI."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to build a safer, more sustainable future. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ouster.com/company/about-us
+        title: About us - a team of experts in lidar sensors, optics, and perception | Ouster
+        publisher: Ouster
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to build a safer, more sustainable future.

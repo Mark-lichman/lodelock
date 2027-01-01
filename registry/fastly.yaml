@@ -1,0 +1,21 @@
+id: fastly
+name: Fastly
+country: US
+website: https://fastly.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company's mission is to upgrade the internet experience. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fastly.com/about/careers
+        title: Jobs at Fastly | Fastly
+        publisher: Fastly
+        accessed: 2026-12-31
+        kind: company
+        quote: "We’re on a mission to upgrade the internet experience: we give people and organizations more
+          control, faster content, and more dynamic applications."

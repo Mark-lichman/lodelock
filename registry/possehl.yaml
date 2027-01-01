@@ -1,0 +1,85 @@
+id: possehl
+name: Possehl
+country: DE
+website: https://www.possehl.de
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: solely owned by a charitable foundation
+    tags:
+      - foundation
+    status: verified
+    summary: The site says the charitable Possehl-Stiftung is the sole shareholder and receives the
+      earnings. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.possehl.de/uber-uns
+        title: Über uns
+        publisher: Possehl
+        accessed: 2026-12-31
+        kind: company
+        quote: Unsere Erträge fließen an die Possehl-Stiftung als alleinige Gesellschafterin und
+          unterstützen ausschließlich gemeinnützige Zwecke in Lübeck.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The group says a foundation is its sole owner. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.possehl.de/uber-uns/possehl-stiftung
+        title: Possehl Stiftung
+        publisher: Possehl
+        accessed: 2026-12-31
+        kind: company
+        quote: Gleichzeitig schafft die von Emil Possehl gewählte Konstruktion der Possehl-Stiftung als
+          alleinige Eigentümerin der Possehl Group die Voraussetzung für eine auf Dauer angelegte
+          Unternehmensführung.
+  capital_allocation:
+    value: pays a dividend to the foundation and reinvests
+    tags:
+      - balanced
+    status: verified
+    summary: The company states it aims to pay its foundation owner a stable dividend and that earnings
+      serve the common good or strengthen the group. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.possehl.de/uber-uns
+        title: Über uns
+        publisher: Possehl
+        accessed: 2026-12-31
+        kind: company
+        quote: Wir wollen unserer Eigentümerin, der gemeinnützigen Possehl-Stiftung, eine stabile, am
+          Unternehmenserfolg orientierte Dividende zahlen.
+      - url: https://www.possehl.de/uber-uns
+        title: Über uns
+        publisher: Possehl
+        accessed: 2026-12-31
+        kind: company
+        quote: Sämtliche durch die Gruppe erwirtschafteten Erträge dienen dem Gemeinwohl oder der Stärkung
+          der Gruppe.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - long_term_intent
+      - growth_culture
+    status: verified
+    summary: The site says the foundation ownership supports management built to last, and that the
+      company puts weight on developing its staff. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.possehl.de/uber-uns/possehl-stiftung
+        title: Possehl Stiftung
+        publisher: Possehl
+        accessed: 2026-12-31
+        kind: company
+        quote: Gleichzeitig schafft die von Emil Possehl gewählte Konstruktion der Possehl-Stiftung als
+          alleinige Eigentümerin der Possehl Group die Voraussetzung für eine auf Dauer angelegte
+          Unternehmensführung.
+      - url: https://www.possehl.de/karriere
+        title: Karriere
+        publisher: Possehl
+        accessed: 2026-12-31
+        kind: company
+        quote: Deshalb legen wir großen Wert auf ihre fachliche und persönliche Weiterentwicklung und
+          schaffen Freiräume, die ihre Potenziale voll zur Entfaltung bringen.

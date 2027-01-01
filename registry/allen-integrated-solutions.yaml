@@ -1,0 +1,30 @@
+id: allen-integrated-solutions
+name: Allen Integrated Solutions
+country: US
+website: https://www.allenintegratedsolutions.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The company says it was established to support complex government missions, and that it
+      invests in its employees' growth. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.allenintegratedsolutions.com/
+        title: Allen Integrated Solutions - Certified Government Contracting
+        publisher: Allen Integrated Solutions
+        accessed: 2027-01-01
+        kind: company
+        quote: "AIS was established with a clear purpose: to support complex government missions through
+          experienced professionals and disciplined execution."
+      - url: https://www.allenintegratedsolutions.com/careers/
+        title: Careers - Allen Integrated Solutions
+        publisher: Allen Integrated Solutions
+        accessed: 2027-01-01
+        kind: company
+        quote: We are committed to investing in our employees’ growth—offering opportunities to learn,
+          develop, and take on new challenges as our company continues to expand.

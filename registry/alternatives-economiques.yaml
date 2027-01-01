@@ -1,0 +1,56 @@
+id: alternatives-economiques
+name: Alternatives économiques
+country: FR
+website: https://www.alternatives-economiques.fr
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: worker cooperative, majority employee-owned
+    tags:
+      - employees
+      - cooperative
+    status: verified
+    summary: The about page says it is a Scop cooperative whose employees hold most of the capital, with
+      the rest held by readers and former employees. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.alternatives-economiques.fr/qui-sommes-nous
+        title: À propos | Alternatives économiques
+        publisher: Alternatives économiques
+        accessed: 2026-12-31
+        kind: company
+        quote: "Alternatives Economiques, c’est aussi un projet d’entreprise alternatif : nous sommes
+          organisés en coopérative (Scop), dont les salariés détiennent la majorité du capital, et
+          qui fonctionne de façon démocratique. Le reste du capital est détenu par nos lecteurs et
+          d’anciens salariés."
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is a cooperative owned by its employees and readers. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.alternatives-economiques.fr/
+        title: Accueil | Alternatives économiques
+        publisher: Alternatives économiques
+        accessed: 2026-12-31
+        kind: company
+        quote: Entreprise de presse 100 % indépendante, Alternatives Economiques est une coopérative qui
+          appartient à ses salariés et à ses lecteurs.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the outlet exists to support democratic debate on economic, social and
+      environmental questions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.alternatives-economiques.fr/qui-sommes-nous
+        title: À propos | Alternatives économiques
+        publisher: Alternatives économiques
+        accessed: 2026-12-31
+        kind: company
+        quote: Fondé en 1980, Alternatives Economiques est un média qui défend un journalisme d’analyse
+          critique, pédagogique et pluraliste, afin de favoriser le débat démocratique sur les
+          questions économiques, sociales et environnementales.

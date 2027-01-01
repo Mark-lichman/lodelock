@@ -1,0 +1,21 @@
+id: patientpoint
+name: PatientPoint
+country: US
+website: https://patientpoint.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company's mission is to improve health outcomes through behavior
+      change at the point of care. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://patientpoint.com/about/
+        title: About PatientPoint | Powering Change at the Point of Care
+        publisher: PatientPoint
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to improve health outcomes through behavior change at the point of care and
+          beyond.

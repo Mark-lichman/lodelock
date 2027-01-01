@@ -1,0 +1,49 @@
+id: nous
+name: Nous
+country: GB
+website: https://www.nous.co
+last_reviewed: 2026-12-31
+signals:
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The company says it is a certified B Corp. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.nous.co/pricing
+        title: Free and Premium plans | Nous
+        publisher: Nous
+        accessed: 2026-12-31
+        kind: company
+        quote: As a certified B Corp, we’re committed to balancing profit with people and the planet.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.nous.co/about-us
+        title: About Nous | The team taking care of household admin
+        publisher: Nous
+        accessed: 2026-12-31
+        kind: company
+        quote: Greg Marsh Co-founder & CEO
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make life simpler, fairer and cheaper for everyone. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nous.co/
+        title: Life after admin | Nous
+        publisher: Nous
+        accessed: 2026-12-31
+        kind: company
+        quote: Run by a UK-based team who believes in the power of technology to improve everyday life,
+          we’re on a mission to make life simpler, fairer and cheaper for everyone.

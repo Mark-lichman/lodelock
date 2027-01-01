@@ -1,0 +1,59 @@
+id: duna
+name: Duna
+country: NL
+website: https://duna.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed; a foundation holds a third of shares
+    tags:
+      - venture
+      - foundation
+    status: verified
+    summary: The company says it raised money from venture investors and allocated one third of its
+      shares to a non-profit foundation. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://duna.com/customers/how-bol-is-building-a-trusted-marketplace-through-customer-due-diligence
+        title: How bol closes 81% of partner onboardings on the first submission - Duna
+        publisher: Duna
+        accessed: 2026-12-31
+        kind: company
+        quote: Duna is headquartered in Amsterdam and has raised more than €40 million from Index Ventures
+          and CapitalG.
+      - url: https://duna.com/careers
+        title: Careers - Duna
+        publisher: Duna
+        accessed: 2026-12-31
+        kind: company
+        quote: "That’s why we allocated one third of our shares to the Duna Foundation: a non-profit is now
+          one of our largest owners."
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company reports funding from venture investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://duna.com/customers/how-bol-is-building-a-trusted-marketplace-through-customer-due-diligence
+        title: How bol closes 81% of partner onboardings on the first submission - Duna
+        publisher: Duna
+        accessed: 2026-12-31
+        kind: company
+        quote: Duna is headquartered in Amsterdam and has raised more than €40 million from Index Ventures
+          and CapitalG.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to redefine identity for the global economy. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://duna.com/about
+        title: About us - Duna
+        publisher: Duna
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to redefine identity for the global economy.

@@ -1,0 +1,46 @@
+id: elevenlabs
+name: Elevenlabs
+country: XX
+website: https://elevenlabs.io
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_control:
+    value: a co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: A company blog post identifies the CEO as a co-founder of the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://elevenlabs.io/blog/elevenlabs-welcomes-matthew-mcconaughey-as-new-investor
+        title: Matthew McConaughey Brings His Newsletter To Spanish Audio
+        publisher: Elevenlabs
+        accessed: 2026-12-31
+        kind: company
+        quote: “When I first met Matthew, I was struck by how genuinely he connected with our vision and
+          what we’re trying to do at ElevenLabs,” added Mati Staniszewski, CEO and Co-Founder of
+          ElevenLabs .
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company says it wants to make communication and creation seamless and to put voice AI
+      in the hands of people improving their communities. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://elevenlabs.io/about
+        title: AI Research And Products That Reimagine Human-technology
+        publisher: Elevenlabs
+        accessed: 2026-12-31
+        kind: company
+        quote: We want to make communication and creation seamless.
+      - url: https://elevenlabs.io/about
+        title: AI Research And Products That Reimagine Human-technology
+        publisher: Elevenlabs
+        accessed: 2026-12-31
+        kind: company
+        quote: Our goal is to put state-of-the-art voice AI in the hands of those using it to improve their
+          communities.

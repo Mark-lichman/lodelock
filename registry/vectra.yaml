@@ -1,0 +1,21 @@
+id: vectra
+name: Vectra
+country: US
+website: https://vectra.ai
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its vision since its founding has been to make the world a safer and
+      fairer place with AI. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.vectra.ai/about
+        title: "About Vectra AI: AI Driven Cybersecurity Company"
+        publisher: Vectra
+        accessed: 2027-01-01
+        kind: company
+        quote: "Since our founding in 2011, our vision has been simple: make the world a safer and fairer
+          place with AI."

@@ -1,0 +1,21 @@
+id: inceptive
+name: Inceptive
+country: US
+website: https://inceptive.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a mission of using AI models to learn the mechanisms of life and
+      design new therapies. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://inceptive.com/
+        title: Inceptive | Foundation models of life, for life.
+        publisher: Inceptive
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe AI models can do the greatest good for humanity by learning the mechanisms of life
+          and designing novel therapies.

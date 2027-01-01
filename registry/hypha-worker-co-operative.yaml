@@ -1,0 +1,80 @@
+id: hypha-worker-co-operative
+name: Hypha Worker Co-operative
+country: CA
+website: https://hypha.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: worker-owned co-operative
+    tags:
+      - cooperative
+      - employees
+    status: verified
+    summary: The home page says the co-operative is worker-owned and employee-controlled. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hypha.coop/
+        title: Home | Hypha
+        publisher: Hypha Worker Co-operative
+        accessed: 2026-12-31
+        kind: company
+        quote: >-
+          Worker-owned. Employee-controlled.
+
+          We're a co-operative because we believe it changes the equation: long-term relationships
+          over quick wins, quality over moving fast and breaking things.
+  legal_purpose:
+    value: non-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The people page describes Hypha as a non-profit worker co-operative. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hypha.coop/people/
+        title: People | Hypha
+        publisher: Hypha Worker Co-operative
+        accessed: 2026-12-31
+        kind: company
+        quote: As a non-profit worker co-operative, Hypha strives to cultivate collective growth and
+          meaningful livelihoods through learning and building digital technologies together.
+  market_pressure:
+    value: low, owned by its workers
+    tags:
+      - low
+    status: verified
+    summary: The home page says the co-operative is worker-owned. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://hypha.coop/
+        title: Home | Hypha
+        publisher: Hypha Worker Co-operative
+        accessed: 2026-12-31
+        kind: company
+        quote: Worker-owned. Employee-controlled.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - growth_culture
+    status: verified
+    summary: The site says the co-operative aims to build a web of sovereignty and trust and to
+      cultivate collective growth and meaningful livelihoods. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://hypha.coop/
+        title: Home | Hypha
+        publisher: Hypha Worker Co-operative
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          Work with us to escape the web of extraction and build a web of
+          sovereignty and trust.
+      - url: https://hypha.coop/people/
+        title: People | Hypha
+        publisher: Hypha Worker Co-operative
+        accessed: 2026-12-31
+        kind: company
+        quote: As a non-profit worker co-operative, Hypha strives to cultivate collective growth and
+          meaningful livelihoods through learning and building digital technologies together.

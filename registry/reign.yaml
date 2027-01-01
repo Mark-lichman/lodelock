@@ -1,0 +1,22 @@
+id: reign
+name: Reign
+country: US
+website: https://reign.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company exists to serve direct response merchants with one
+      platform. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://reign.com/about
+        title: Our Team | Reign
+        publisher: Reign
+        accessed: 2027-01-01
+        kind: company
+        quote: "Direct response is the most entrepreneurial segment of ecommerce, and the most underserved.
+          Reign exists to change that: one AI-native platform where landing pages, checkout,
+          payments, and billing work as a single revenue engine."

@@ -1,0 +1,53 @@
+id: qualytics
+name: Qualytics
+country: US
+website: https://qualytics.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: A company article names a co-founder as the CEO. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://qualytics.ai/resources/in/gorkem-sevinc-data-quality-ownership-ai-governance
+        title: CEO Gorkem Sevinc on Data Quality, Ownership, and AI Governance
+        publisher: Qualytics
+        accessed: 2026-12-31
+        kind: company
+        quote: Our co-founder and CEO, Gorkem Sevinc , sat in that room for years—first as a CTO, then as a
+          CDO—and kept answering with one fix at a time, until the fixes stopped scaling.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The about page says the company set out to use AI and ML to augment people in data quality
+      work. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://qualytics.ai/about-us
+        title: About Us | Qualytics
+        publisher: Qualytics
+        accessed: 2026-12-31
+        kind: company
+        quote: They knew that utilizing AI & ML methods in a human-augmentation manner could shoulder most
+          of the heavy lifting of DQ, and that business and data teams should have a co-ownership
+          model to manage DQ at enterprise scale.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission of a world where enterprises can trust their data by
+      default. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://qualytics.ai/about-us
+        title: About Us | Qualytics
+        publisher: Qualytics
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re building a world where enterprises can trust their data by default.

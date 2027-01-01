@@ -1,0 +1,23 @@
+id: lithosquare
+name: Lithosquare
+country: FR
+website: https://www.lithosquare.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+    status: verified
+    summary: The company says its AI is designed to augment human decisions, with geoscientists driving
+      the final reasoning. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lithosquare.com/company
+        title: Lithosquare | Company
+        publisher: Lithosquare
+        accessed: 2026-12-31
+        kind: company
+        quote: AI designed to augment human decision. We understand that complex geology requires human
+          judgment. Our AI accelerates data synthesis and scenario generation, but seasoned
+          geoscientists drive the final reasoning.

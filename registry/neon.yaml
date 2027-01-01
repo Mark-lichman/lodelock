@@ -1,0 +1,29 @@
+id: neon
+name: Neon
+country: US
+website: https://www.neonpay.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it believes publishers and developers should own commerce and that it was
+      founded to fix the problems with existing tools. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.neonpay.com/company
+        title: About | Neon Commerce - DTC Platform for Games
+        publisher: Neon
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe commerce should be owned by the publishers and developers.
+      - url: https://www.neonpay.com/company
+        title: About | Neon Commerce - DTC Platform for Games
+        publisher: Neon
+        accessed: 2026-12-31
+        kind: company
+        quote: Neon was founded to fix that. We provide the infrastructure for games to sell direct to
+          players at global scale, including webshops, checkout, global payments, and full merchant
+          of record services.

@@ -1,0 +1,29 @@
+id: zencoder
+name: Zencoder
+country: US
+website: https://zencoder.ai
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - software_engineering
+    status: verified
+    summary: The company says its agents write and verify code that people then review, under
+      human-in-the-loop policies. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://zencoder.ai/zenflow
+        title: Zenflow by Zencoder - The AI Coding Agent
+        publisher: Zencoder
+        accessed: 2027-01-01
+        kind: company
+        quote: AI agents follow your specs, execute tasks in parallel, and verify code before you review it.
+      - url: https://zencoder.ai/
+        title: Zencoder | The AI Coding Agent
+        publisher: Zencoder
+        accessed: 2027-01-01
+        kind: company
+        quote: Approval gates, role-based permissions, and human-in-the-loop policies. Define who can deploy
+          what and when.

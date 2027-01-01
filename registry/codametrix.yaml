@@ -1,0 +1,65 @@
+id: codametrix
+name: Codametrix
+country: US
+website: https://www.codametrix.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The pages say professional coders act as the human in the loop for complex cases in the
+      near term, and that human review is retained where needed. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.codametrix.com/
+        title: CodaMetrix — Code For Better, Autonomous Medical Coding
+        publisher: Codametrix
+        accessed: 2026-12-31
+        kind: company
+        quote: Touchlessly code and bill cases with no human intervention
+      - url: https://www.codametrix.com/about
+        title: CodaMetrix—Made By Providers. For Providers.
+        publisher: Codametrix
+        accessed: 2026-12-31
+        kind: company
+        quote: In the not-too-distant future, machines will code most cases autonomously and with greater
+          accuracy.
+      - url: https://www.codametrix.com/about
+        title: CodaMetrix—Made By Providers. For Providers.
+        publisher: Codametrix
+        accessed: 2026-12-31
+        kind: company
+        quote: In the near term, however, professional coders will be the human-in-the-loop to code complex
+          and unique cases.
+      - url: https://www.codametrix.com/
+        title: CodaMetrix — Code For Better, Autonomous Medical Coding
+        publisher: Codametrix
+        accessed: 2026-12-31
+        kind: company
+        quote: Coders remain in their native environment with human review retained where needed.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The about page states the company's belief that doctors should spend more time on medicine
+      than coding. The careers page says it works with employees on their individual growth. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.codametrix.com/about
+        title: CodaMetrix—Made By Providers. For Providers.
+        publisher: Codametrix
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe doctors should spend more time practicing medicine—not coding it—and coders should
+          have technology that helps them focus where their expertise is needed most.
+      - url: https://www.codametrix.com/careers
+        title: CodaMetrix — Made By Providers. For Providers.
+        publisher: Codametrix
+        accessed: 2026-12-31
+        kind: company
+        quote: We provide annual performance evaluations and prioritize working with employees on what their
+          individual growth looks like.

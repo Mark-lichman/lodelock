@@ -1,0 +1,23 @@
+id: resource-environmental-solutions-llc
+name: Resource Environmental Solutions LLC
+country: US
+website: https://res.us
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The sustainability page states a vision of restoring a resilient Earth and a mission that
+      includes stewardship of natural resources. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://res.us/home/about-us/sustainability/
+        title: Sustainability - Resource Environmental Solutions, LLC
+        publisher: Resource Environmental Solutions LLC
+        accessed: 2026-12-31
+        kind: company
+        quote: At RES, our vision is to restore a resilient Earth for a modern world. Our mission includes
+          supporting the rehabilitation and stewardship of nature’s resources alongside responsible
+          human progress.

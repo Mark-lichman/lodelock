@@ -1,0 +1,49 @@
+id: energyunited
+name: EnergyUnited
+country: US
+website: https://www.energyunited.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned electric cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The cooperative says its members are owners. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.energyunited.com/
+        title: "EnergyUnited: Electric Energy Services NC"
+        publisher: EnergyUnited
+        accessed: 2026-12-31
+        kind: company
+        quote: When you're an EnergyUnited member, you're more than a customer. You're an owner.
+  market_pressure:
+    value: member-owned
+    tags:
+      - low
+    status: verified
+    summary: The cooperative says its members are owners. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.energyunited.com/
+        title: "EnergyUnited: Electric Energy Services NC"
+        publisher: EnergyUnited
+        accessed: 2026-12-31
+        kind: company
+        quote: When you're an EnergyUnited member, you're more than a customer. You're an owner.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The company says it is a not-for-profit electric cooperative. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.energyunited.com/
+        title: "EnergyUnited: Electric Energy Services NC"
+        publisher: EnergyUnited
+        accessed: 2026-12-31
+        kind: company
+        quote: As a not-for-profit electric cooperative, we return money to eligible members through capital
+          credits.

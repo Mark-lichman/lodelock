@@ -1,0 +1,20 @@
+id: eola-power
+name: EOLA Power
+country: US
+website: https://eolapower.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it exists to power and protect the systems that America depends on.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://eolapower.com/about-us/
+        title: About Us | Critical Power & UPS Experts | Nationwide | EOLA Power
+        publisher: EOLA Power
+        accessed: 2027-01-01
+        kind: company
+        quote: EOLA Power exists to power and protect the systems that America depends on.

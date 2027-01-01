@@ -1,0 +1,37 @@
+id: ferryhealth
+name: Ferryhealth
+country: US
+website: https://ferry.health
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The careers page states the problem the company exists to address and says it makes space
+      for staff lives outside the office. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://ferry.health/careers
+        title: Careers at Ferry Health
+        publisher: Ferryhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: For too long, patients and medical staff have wasted hours navigating phone calls, complex
+          insurance, and outdated scheduling systems. Ferry’s AI platform changes that, offering an
+          SMS-based concierge that finds and books care for patients, at no cost to them.
+      - url: https://ferry.health/careers
+        title: Careers at Ferry Health
+        publisher: Ferryhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We prioritize collaboration, work hard, and care deeply about what we do while also making
+          space for full lives outside of the office.
+      - url: https://ferry.health/careers
+        title: Careers at Ferry Health
+        publisher: Ferryhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Autonomy and growth are built into how we work.

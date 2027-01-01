@@ -1,0 +1,71 @@
+id: nevis-wealth
+name: Nevis Wealth
+country: GB
+website: https://www.neviswealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company announced a Series B round and named its venture and strategic investors.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.neviswealth.com/blog/nevis-raises-70m-series-b/
+        title: Nevis Raises $70M Series B Led by EQT Ventures – Nevis
+        publisher: Nevis Wealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, I’m excited to announce that Nevis has raised a $70 million Series B, led by EQT
+          Ventures, with participation from Charles Schwab, Sequoia Capital, ICONIQ, QuantumLight
+          and Ribbit Capital.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it is funded by named venture investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.neviswealth.com/blog/nevis-raises-70m-series-b/
+        title: Nevis Raises $70M Series B Led by EQT Ventures – Nevis
+        publisher: Nevis Wealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, I’m excited to announce that Nevis has raised a $70 million Series B, led by EQT
+          Ventures, with participation from Charles Schwab, Sequoia Capital, ICONIQ, QuantumLight
+          and Ribbit Capital.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its AI agents complete operational work so financial advisors can focus on
+      clients. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.neviswealth.com/blog/nevis-raises-70m-series-b/
+        title: Nevis Raises $70M Series B Led by EQT Ventures – Nevis
+        publisher: Nevis Wealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We set out to build one integrated platform connecting a firm’s data, systems and workflows,
+          allowing AI agents to complete operational work and freeing advisors to focus on clients,
+          advice and growth.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help financial advisors spend more time with clients.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.neviswealth.com/blog/nevis-raises-70m-series-b/
+        title: Nevis Raises $70M Series B Led by EQT Ventures – Nevis
+        publisher: Nevis Wealth
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission is simple: empower financial advisors to spend more time with clients, deliver
+          better advice and grow their businesses."

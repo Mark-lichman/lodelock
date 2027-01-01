@@ -1,0 +1,24 @@
+id: investorflow
+name: InvestorFlow
+country: US
+website: https://investorflow.com
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The private equity page says AI-assisted workflows help investor relations teams give
+      service without adding headcount. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.investorflow.com/solutions/industry-clouds/private-equity/
+        title: Private Equity CRM & Fundraising Software | InvestorFlow
+        publisher: InvestorFlow
+        accessed: 2027-01-01
+        kind: company
+        quote: AI-assisted workflows help IR teams stay ahead of inquiries, manage DDQs, and provide
+          white-glove service without increasing headcount.

@@ -1,0 +1,50 @@
+id: progyny
+name: Progyny
+country: US
+website: https://progyny.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - values_trace
+      - world_mission
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The company states a belief in access to care for people starting a family, says that
+      mission drives how it works, and states commitments to employee well-being and development.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://progyny.com/
+        title: Your partner in life's pivotal moments - Women's health, family building, fertility benefits
+          & insurance | Progyny
+        publisher: Progyny
+        accessed: 2026-12-31
+        kind: company
+        quote: "Progyny was built on a simple belief: everyone deserves access to the best possible care
+          when starting or growing their family. That mission drives everything—from how we build
+          our provider network to how we support every member."
+      - url: https://progyny.com/careers
+        title: Careers | Progyny
+        publisher: Progyny
+        accessed: 2026-12-31
+        kind: company
+        quote: We invite you to explore our open positions and help us build a world where everyone can
+          realize dreams of family and ideal health.
+      - url: https://progyny.com/careers
+        title: Careers | Progyny
+        publisher: Progyny
+        accessed: 2026-12-31
+        kind: company
+        quote: We prioritize the well-being and growth of our employees by providing comprehensive benefits
+          that support every stage of life.
+      - url: https://progyny.com/careers
+        title: Careers | Progyny
+        publisher: Progyny
+        accessed: 2026-12-31
+        kind: company
+        quote: Our commitment extends to professional development through mentorship programs and learning
+          initiatives, ensuring every employee has the tools and support to succeed both personally
+          and professionally.

@@ -1,0 +1,53 @@
+id: first-florida-credit-union
+name: First Florida Credit Union
+country: US
+website: https://www.firstflorida.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: extracted
+    summary: The history page says the credit union was established as a member-owned cooperative. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.firstflorida.org/about/organizational/our-history
+        title: Our History | Learn About First Florida Credit Union
+        publisher: First Florida Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: "These charter members came together with one common goal: to establish a member-owned
+          cooperative that would provide a safe place to grow their savings and a source for
+          affordable financing."
+  market_pressure:
+    value: "low: member-owned"
+    tags:
+      - low
+    status: extracted
+    summary: The history page says the credit union was established as a member-owned cooperative. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.firstflorida.org/about/organizational/our-history
+        title: Our History | Learn About First Florida Credit Union
+        publisher: First Florida Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: "These charter members came together with one common goal: to establish a member-owned
+          cooperative that would provide a safe place to grow their savings and a source for
+          affordable financing."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The page states a mission of supporting members' financial aspirations with affordable
+      products. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.firstflorida.org/about/organizational/our-history
+        title: Our History | Learn About First Florida Credit Union
+        publisher: First Florida Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: The organization's guiding mission is to support its members' financial aspirations by
+          providing affordable financial products and services with outstanding member service.

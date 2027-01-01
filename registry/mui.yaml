@@ -1,0 +1,20 @@
+id: mui
+name: MUI
+country: FR
+website: https://mui.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to make building better user interfaces effortless. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://mui.com/about/
+        title: About us - MUI
+        publisher: MUI
+        accessed: 2026-12-31
+        kind: company
+        quote: We're on a mission to make building better UIs effortless

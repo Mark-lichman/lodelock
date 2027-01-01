@@ -1,0 +1,36 @@
+id: par-technology
+name: PAR Technology
+country: US
+website: https://partech.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on the New York Stock Exchange
+    tags:
+      - public
+    status: verified
+    summary: The investor relations page says the company's stock trades on the New York Stock Exchange.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://partech.com/investor-relations/
+        title: Investor Relations - PAR Technology
+        publisher: PAR Technology
+        accessed: 2026-12-31
+        kind: company
+        quote: PAR Technology Corporation’s stock is traded on the New York Stock Exchange under the symbol
+          PAR.
+  market_pressure:
+    value: listed on a stock exchange
+    tags:
+      - high
+    status: verified
+    summary: The company's shares are listed on the New York Stock Exchange. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://partech.com/investor-relations/
+        title: Investor Relations - PAR Technology
+        publisher: PAR Technology
+        accessed: 2026-12-31
+        kind: company
+        quote: PAR Technology Corporation’s stock is traded on the New York Stock Exchange under the symbol
+          PAR.

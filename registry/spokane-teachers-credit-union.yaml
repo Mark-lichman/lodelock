@@ -1,0 +1,51 @@
+id: spokane-teachers-credit-union
+name: Spokane Teachers Credit Union
+country: US
+website: https://www.stcu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The company says it is a member-owned cooperative. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://stcu.org/
+        title: Home | STCU
+        publisher: Spokane Teachers Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: STCU is a not-for-proﬁt, member-owned cooperative helping members serve the community since
+          1934.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The company says it is not-for-profit. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://stcu.org/
+        title: Home | STCU
+        publisher: Spokane Teachers Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: STCU is a not-for-proﬁt, member-owned cooperative helping members serve the community since
+          1934.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company is owned by its members. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://stcu.org/
+        title: Home | STCU
+        publisher: Spokane Teachers Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: STCU is a not-for-proﬁt, member-owned cooperative helping members serve the community since
+          1934.

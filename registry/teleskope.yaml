@@ -1,0 +1,85 @@
+id: teleskope
+name: Teleskope
+country: US
+website: https://www.teleskope.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company closed a Series A led by M13, with Primary Venture Partners
+      and Lerer Hippeau taking part. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.teleskope.ai/company/about
+        title: About Teleskope | Data Security & AI Protection Platform
+        publisher: Teleskope
+        accessed: 2026-12-31
+        kind: company
+        quote: Strong early customer traction across fintech, healthcare, hospitality, and media led to an
+          oversubscribed Series A led by M13, with repeat participation from Primary Venture
+          Partners and Lerer Hippeau.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The news page identifies the founder of the company as its CEO. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.teleskope.ai/company/in-the-news
+        title: Press & News | Teleskope AI Data Security Platform
+        publisher: Teleskope
+        accessed: 2026-12-31
+        kind: company
+        quote: Elizabeth Nammour, CEO & Founder of Teleskope – Interview Series
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company has raised a Series A from venture investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.teleskope.ai/company/about
+        title: About Teleskope | Data Security & AI Protection Platform
+        publisher: Teleskope
+        accessed: 2026-12-31
+        kind: company
+        quote: Strong early customer traction across fintech, healthcare, hospitality, and media led to an
+          oversubscribed Series A led by M13, with repeat participation from Primary Venture
+          Partners and Lerer Hippeau.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says automated remediation frees customer teams from alert triage so they can
+      work on tasks that need human judgment. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.teleskope.ai/
+        title: Teleskope | Automated Data Security for the AI World
+        publisher: Teleskope
+        accessed: 2026-12-31
+        kind: company
+        quote: Automated remediation frees your team from alert triage and maintenance work, so they focus
+          on investigation and advisory work that actually requires human judgment.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission of keeping information secure as technology accelerates.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.teleskope.ai/company/about
+        title: About Teleskope | Data Security & AI Protection Platform
+        publisher: Teleskope
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to ensure that as technology accelerates, the security of information is never
+          left behind.

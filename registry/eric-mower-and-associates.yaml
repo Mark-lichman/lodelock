@@ -1,0 +1,49 @@
+id: eric-mower-and-associates
+name: Eric Mower and Associates
+country: US
+website: https://www.mower.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: 100% employee owned
+    tags:
+      - employees
+    status: verified
+    summary: The careers page says the agency is fully employee owned. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mower.com/careers/
+        title: Marketing Agency Careers | Join Mower
+        publisher: Eric Mower and Associates
+        accessed: 2026-12-31
+        kind: company
+        quote: At Mower, we are 100% employee owned.
+  market_pressure:
+    value: "low: owned by its employees"
+    tags:
+      - low
+    status: verified
+    summary: The careers page says the agency is fully employee owned. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mower.com/careers/
+        title: Marketing Agency Careers | Join Mower
+        publisher: Eric Mower and Associates
+        accessed: 2026-12-31
+        kind: company
+        quote: At Mower, we are 100% employee owned.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The about page says caring for employees, communities and environment goes together with
+      caring for clients. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mower.com/about-us/
+        title: About Mower | Integrated Marketing Agency
+        publisher: Eric Mower and Associates
+        accessed: 2026-12-31
+        kind: company
+        quote: Caring for our employees, communities and environment go hand in hand with caring for our
+          clients.

@@ -1,0 +1,39 @@
+id: flagstone
+name: Flagstone
+country: GB
+website: https://www.flagstoneim.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: investor-backed
+    tags:
+      - venture
+    status: extracted
+    summary: A company page names institutional investors that back it. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.flagstoneim.com/business/why-has-flagstone-contacted-me
+        title: Why has Flagstone contacted me? | Savings platform for high interest accounts
+        publisher: Flagstone
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by investors including BlackRock and OMERS, our team continues to grow as we expand
+          our panel of 50+ banks and strengthen partnerships with respected wealth management firms
+          like St. James's Place.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company says outside investors back it. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://www.flagstoneim.com/business/why-has-flagstone-contacted-me
+        title: Why has Flagstone contacted me? | Savings platform for high interest accounts
+        publisher: Flagstone
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by investors including BlackRock and OMERS, our team continues to grow as we expand
+          our panel of 50+ banks and strengthen partnerships with respected wealth management firms
+          like St. James's Place.

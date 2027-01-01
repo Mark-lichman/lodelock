@@ -1,0 +1,66 @@
+id: the-mobile-first-company
+name: The Mobile-First Company
+country: US
+website: https://www.themobilefirstcompany.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company's announcement says it is backed by two named investment firms. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.themobilefirstcompany.com/seed-round
+        title: The Mobile-First Company Raises $12M to Build AI Tools for Small Teams
+        publisher: The Mobile-First Company
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded by CEO Jérémy Goillot and CTO Franco Pinto, the company is backed by Base10 and
+          Lightspeed.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The announcement names a founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.themobilefirstcompany.com/seed-round
+        title: The Mobile-First Company Raises $12M to Build AI Tools for Small Teams
+        publisher: The Mobile-First Company
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded by CEO Jérémy Goillot and CTO Franco Pinto, the company is backed by Base10 and
+          Lightspeed.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states a seed round led by named investment firms. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.themobilefirstcompany.com/seed-round
+        title: The Mobile-First Company Raises $12M to Build AI Tools for Small Teams
+        publisher: The Mobile-First Company
+        accessed: 2026-12-31
+        kind: company
+        quote: The Mobile-First Company closed a €10M Seed round led by Base10 Partners and Lightspeed
+          Venture Partners, with support from senior operators across top AI companies under
+          confidentiality terms.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to create tools that entrepreneurs love. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.themobilefirstcompany.com/
+        title: The Mobile-First Company
+        publisher: The Mobile-First Company
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission is simple: create tools entrepreneurs love."

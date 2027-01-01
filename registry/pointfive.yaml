@@ -1,0 +1,51 @@
+id: pointfive
+name: PointFive
+country: IL
+website: https://www.pointfive.co
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is backed by Accel, Salesforce Ventures, Index Ventures and
+      others. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pointfive.co/about
+        title: About Us | PointFive
+        publisher: PointFive
+        accessed: 2026-12-31
+        kind: company
+        quote: $100M+ Raised, with backing from Accel, Salesforce Ventures, Index Ventures and other leading
+          investors.
+  founder_control:
+    value: led by co-founders
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the company is led by its three co-founders. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pointfive.co/about
+        title: About Us | PointFive
+        publisher: PointFive
+        accessed: 2026-12-31
+        kind: company
+        quote: PointFive is led by its three co-founders, with a leadership team across people, operations
+          and revenue.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page names venture investors in the company. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.pointfive.co/about
+        title: About Us | PointFive
+        publisher: PointFive
+        accessed: 2026-12-31
+        kind: company
+        quote: $100M+ Raised, with backing from Accel, Salesforce Ventures, Index Ventures and other leading
+          investors.

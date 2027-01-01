@@ -1,0 +1,21 @@
+id: topstep
+name: Topstep
+country: US
+website: https://topstep.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to turn market access into a safer opportunity to learn,
+      trade and earn. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.topstep.com/about-us
+        title: About Us | Topstep
+        publisher: Topstep
+        accessed: 2027-01-01
+        kind: company
+        quote: We’re on a mission to turn market access into opportunity to learn, trade, and earn profits
+          more safely whether you trade our money or your own.

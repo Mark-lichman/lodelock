@@ -1,0 +1,55 @@
+id: seekout
+name: SeekOut
+country: US
+website: https://seekout.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names venture capital investors in the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.seekout.com/about-us/
+        title: About SeekOut - Our Mission, Team & Agentic AI Vision
+        publisher: SeekOut
+        accessed: 2026-12-31
+        kind: company
+        quote: Investors include Tiger Global Management, Madrona Venture Group, and other leading venture
+          capital firms that back AI and enterprise technology companies.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company says it has raised funding from venture capital firms. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.seekout.com/about-us/
+        title: About SeekOut - Our Mission, Team & Agentic AI Vision
+        publisher: SeekOut
+        accessed: 2026-12-31
+        kind: company
+        quote: Investors include Tiger Global Management, Madrona Venture Group, and other leading venture
+          capital firms that back AI and enterprise technology companies.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - recruiting
+    status: verified
+    summary: The company says its AI screens candidates, people decide who moves forward, and it
+      augments recruiters and does not replace them. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.seekout.com/about-us/
+        title: About SeekOut - Our Mission, Team & Agentic AI Vision
+        publisher: SeekOut
+        accessed: 2026-12-31
+        kind: company
+        quote: AI screens and your team decides who moves forward. We augment your recruiters’ judgment,
+          never replace it.

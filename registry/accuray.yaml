@@ -1,0 +1,55 @@
+id: accuray
+name: Accuray
+country: US
+website: https://www.accuray.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The company page lists Accuray as Nasdaq listed under the ticker ARAY. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.accuray.com/company/
+        title: "Accuray: Innovators of Radiation Therapy for Cancer"
+        publisher: Accuray
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          NASDAQ
+          LISTED AS
+          ARAY
+  market_pressure:
+    value: listed on a stock exchange
+    tags:
+      - high
+    status: verified
+    summary: The company page says its shares trade on Nasdaq. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.accuray.com/company/
+        title: "Accuray: Innovators of Radiation Therapy for Cancer"
+        publisher: Accuray
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          NASDAQ
+          LISTED AS
+          ARAY
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states its vision and mission as expanding the curative power of radiation
+      therapy. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.accuray.com/company/
+        title: "Accuray: Innovators of Radiation Therapy for Cancer"
+        publisher: Accuray
+        accessed: 2026-12-31
+        kind: company
+        quote: We work passionately to expand the curative power of radiation therapy to improve as many
+          lives as possible.

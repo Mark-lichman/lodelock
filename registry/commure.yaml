@@ -1,0 +1,89 @@
+id: commure
+name: Commure
+country: US
+website: https://www.commure.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The company page lists a press release about raising $70M at a $7B valuation and has an
+      'Our Investors' section. Found by Claude on the company's own pages. Not yet read by a
+      maintainer.
+    sources:
+      - url: https://www.commure.com/company
+        title: Company | Commure
+        publisher: Commure
+        accessed: 2026-12-31
+        kind: company
+        quote: Commure Raises $70M at $7B Valuation to Transform Healthcare Operations Using AI
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company page lists a press release about raising outside funding at a $7B valuation.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.commure.com/company
+        title: Company | Commure
+        publisher: Commure
+        accessed: 2026-12-31
+        kind: company
+        quote: Commure Raises $70M at $7B Valuation to Transform Healthcare Operations Using AI
+  automation_stance:
+    product:
+      tags:
+        - replaces_roles
+        - augments_workers
+      helps:
+        - clinical_documentation
+      replaces:
+        - call_center
+        - other
+    status: verified
+    summary: The home page describes the product as turning labor into software across calling, intake,
+      documentation, coding and claims. The company page says providers no longer have to fight
+      mountains of documentation. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.commure.com/
+        title: Commure - The Agentic Platform for Every Voice, Note, and Claim
+        publisher: Commure
+        accessed: 2026-12-31
+        kind: company
+        quote: Turn labor into software with AI-powered inbound and outbound calling, intake, documentation,
+          coding, claims, and payment solutions.
+      - url: https://www.commure.com/company
+        title: Company | Commure
+        publisher: Commure
+        accessed: 2026-12-31
+        kind: company
+        quote: Providers no longer have to fight mountains of documentation, administrators aren’t chasing
+          endless denial queues, and security teams have the infrastructure they need to manage
+          staff safety.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The careers page says the company builds technology to simplify every step in the delivery
+      of healthcare and reimburses employees' education and training expenses. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.commure.com/careers
+        title: Careers | Commure
+        publisher: Commure
+        accessed: 2026-12-31
+        kind: company
+        quote: At Commure, we develop cutting-edge technology with leading health systems to simplify every
+          step in the delivery of healthcare.
+      - url: https://www.commure.com/careers
+        title: Careers | Commure
+        publisher: Commure
+        accessed: 2026-12-31
+        kind: company
+        quote: We invest in your learning and growth by reimbursing you for educational and training
+          expenses.

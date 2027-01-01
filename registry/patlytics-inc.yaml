@@ -1,0 +1,82 @@
+id: patlytics-inc
+name: Patlytics, Inc.
+country: US
+website: https://www.patlytics.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The brand page says the company raised a Series B led by SignalFire. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.patlytics.ai/brand
+        title: Brand and press kit | Patlytics
+        publisher: Patlytics, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Patlytics is FedRAMP®, SOC 2 Type 2, ISO 27001, and ISO 42001 certified, and has raised $65M,
+          including a $40M Series B led by SignalFire.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.patlytics.ai/about
+        title: About Patlytics | Built by IP practitioners
+        publisher: Patlytics, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Co-founders Arthur Jen, CTO (left), and Paul Lee, CEO (right)
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The brand page says investors led by SignalFire funded the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.patlytics.ai/brand
+        title: Brand and press kit | Patlytics
+        publisher: Patlytics, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Patlytics is FedRAMP®, SOC 2 Type 2, ISO 27001, and ISO 42001 certified, and has raised $65M,
+          including a $40M Series B led by SignalFire.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - paralegal
+    status: verified
+    summary: The brand page says outputs are verifiable and attorneys keep oversight and control at
+      every stage. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.patlytics.ai/brand
+        title: Brand and press kit | Patlytics
+        publisher: Patlytics, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Every output is citation-backed and verifiable, with attorney oversight and control at every
+          stage.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was started to give IP professionals a platform built for
+      how patent work is done. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.patlytics.ai/about
+        title: About Patlytics | Built by IP practitioners
+        publisher: Patlytics, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: "They started Patlytics to close that gap, with one goal from day one: give IP professionals
+          a platform built for how patent work actually gets done."

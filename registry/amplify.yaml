@@ -1,0 +1,22 @@
+id: amplify
+name: Amplify
+country: US
+website: https://amplify.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states a purpose of ensuring all students and teachers have access to high
+      quality instructional materials. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://amplify.com/company/
+        title: Leading the way in high-quality, next-generation curriculum and assessments | Amplify
+        publisher: Amplify
+        accessed: 2026-12-31
+        kind: company
+        quote: At Amplify, we are dedicated to ensuring that all students and teachers have access to the
+          highest quality instructional materials. This purpose informs everything we do every day.

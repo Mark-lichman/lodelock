@@ -1,0 +1,80 @@
+id: billiontoone
+name: Billiontoone
+country: US
+website: https://www.billiontoone.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: publicly traded after an IPO
+    tags:
+      - public
+    status: extracted
+    summary: The home page lists news that the company went public in an IPO and press releases
+      reporting quarterly results and revenue guidance. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://www.billiontoone.com/
+        title: Home - BillionToOne
+        publisher: Billiontoone
+        accessed: 2026-12-31
+        kind: company
+        quote: A year after it kicked off a biotech IPO boom, BillionToOne is expanding
+      - url: https://www.billiontoone.com/
+        title: Home - BillionToOne
+        publisher: Billiontoone
+        accessed: 2026-12-31
+        kind: company
+        quote: BillionToOne Reports Third Quarter 2026 Results and Raises 2026 Revenue Guidance
+  market_pressure:
+    value: public company
+    tags:
+      - high
+    status: extracted
+    summary: The home page lists news of the company's IPO and a press release responding to a short
+      seller report. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.billiontoone.com/
+        title: Home - BillionToOne
+        publisher: Billiontoone
+        accessed: 2026-12-31
+        kind: company
+        quote: A year after it kicked off a biotech IPO boom, BillionToOne is expanding
+      - url: https://www.billiontoone.com/
+        title: Home - BillionToOne
+        publisher: Billiontoone
+        accessed: 2026-12-31
+        kind: company
+        quote: BillionToOne Responds to Inaccurate and Misleading Short Seller Report
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - growth_culture
+    status: verified
+    summary: The about page states the mission to remove the fear of the unknown through accessible
+      diagnostics and a vision of challenging costly, opaque healthcare; the careers page says its
+      programs invest in employee growth. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.billiontoone.com/about
+        title: About - BillionToOne
+        publisher: Billiontoone
+        accessed: 2026-12-31
+        kind: company
+        quote: We strive to remove the fear of the unknown by providing molecular diagnostics that are
+          accurate, fast, and accessible.
+      - url: https://www.billiontoone.com/about
+        title: About - BillionToOne
+        publisher: Billiontoone
+        accessed: 2026-12-31
+        kind: company
+        quote: We challenge the status quo that makes healthcare expensive, opaque, and out of reach for the
+          majority.
+      - url: https://www.billiontoone.com/careers
+        title: Careers - BillionToOne
+        publisher: Billiontoone
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission demands growth from everyone, in every role. Our career programs invest in that
+          growth — developing new talent, skills, and capabilities.

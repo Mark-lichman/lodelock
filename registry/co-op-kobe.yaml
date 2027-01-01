@@ -1,0 +1,20 @@
+id: co-op-kobe
+name: Co-op Kobe
+country: JP
+website: https://www.kobe.coop.or.jp
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: verified
+    summary: The page says the co-operative aims for a society where everyone can live vibrantly through
+      mutual help and support. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kobe.coop.or.jp/
+        title: 生活協同組合コープこうべ
+        publisher: Co-op Kobe
+        accessed: 2026-12-31
+        kind: company
+        quote: 助け合い支えあって、だれもがいきいきとくらせる 社会をめざします。

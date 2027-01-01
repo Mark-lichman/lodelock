@@ -1,0 +1,38 @@
+id: footprint
+name: Footprint
+country: US
+website: https://onefootprint.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page quotes a person identified as co-founder and CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.onefootprint.com/company
+        title: Company | Footprint
+        publisher: Footprint
+        speaker: Eli Wachs, Co-founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: “We’ve built Footprint to arm risk teams with the time to investigate every case and the
+          ability to remember every one.” Eli Wachs Co-founder & CEO, from our Series B letter
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: A co-founder states the company was built to give risk teams time to investigate every
+      case. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.onefootprint.com/company
+        title: Company | Footprint
+        publisher: Footprint
+        speaker: Eli Wachs, Co-founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: “We’ve built Footprint to arm risk teams with the time to investigate every case and the
+          ability to remember every one.” Eli Wachs Co-founder & CEO, from our Series B letter

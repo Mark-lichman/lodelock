@@ -1,0 +1,21 @@
+id: deposco
+name: Deposco
+country: US
+website: https://deposco.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to make the world a better place by joining commerce and
+      technology. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://deposco.com/careers/
+        title: Careers and Job Openings - Deposco
+        publisher: Deposco
+        accessed: 2026-12-31
+        kind: company
+        quote: Our team has gathered around a mission to make the world a better place through the marriage
+          of commerce and technology.

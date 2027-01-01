@@ -1,0 +1,36 @@
+id: cais
+name: CAIS
+country: US
+website: https://caisgroup.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page identifies the founder as chairman and chief executive officer. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.caisgroup.com/our-company/careers
+        title: "Careers at CAIS: Great Company Culture and Personal Success - CAIS"
+        publisher: CAIS
+        accessed: 2026-12-31
+        kind: company
+        quote: Matt Brown , Founder, Chairman, & Chief Executive Officer , CAIS
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states a mission to open access to alternative asset managers for
+      independent financial advisors. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.caisgroup.com/our-company
+        title: Our Company - CAIS
+        publisher: CAIS
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to democratize access for independent financial advisors by breaking down
+          barriers that prevent them from connecting with experienced alternative asset managers.

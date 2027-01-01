@@ -1,0 +1,20 @@
+id: chamber-cardio
+name: Chamber Cardio
+country: US
+website: https://www.chambercardio.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the company exists to bring clarity to the complexity care teams face.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.chambercardio.com/
+        title: Where Care Comes Together | Chamber Cardio
+        publisher: Chamber Cardio
+        accessed: 2026-12-31
+        kind: company
+        quote: Chamber exists to bring clarity to that complexity.

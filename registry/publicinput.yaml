@@ -1,0 +1,21 @@
+id: publicinput
+name: PublicInput
+country: US
+website: https://publicinput.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was started to give the average citizen a voice. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://publicinput.com/wp/our-story/
+        title: Our Story | PublicInput
+        publisher: PublicInput
+        accessed: 2026-12-31
+        kind: company
+        quote: PublicInput was started with the goal of giving the average citizen a voice, on their
+          schedule.

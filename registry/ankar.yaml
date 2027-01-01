@@ -1,0 +1,38 @@
+id: ankar
+name: Ankar
+country: GB
+website: https://ankar.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it has raised money from investors including Atomico and Index Ventures.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ankar.ai/careers
+        title: Ankar
+        publisher: Ankar
+        accessed: 2026-12-31
+        kind: company
+        quote: We’ve raised $24M to date From the best investors in the world like Atomico, Index Ventures,
+          Norrsken, Daphni, and angels like the Founder of Hugging Face, CEO from Datadog, and
+          Leaders from DeepMind and OpenAI.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is backed by venture investors. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://ankar.ai/careers
+        title: Ankar
+        publisher: Ankar
+        accessed: 2026-12-31
+        kind: company
+        quote: We’ve raised $24M to date From the best investors in the world like Atomico, Index Ventures,
+          Norrsken, Daphni, and angels like the Founder of Hugging Face, CEO from Datadog, and
+          Leaders from DeepMind and OpenAI.

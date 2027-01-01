@@ -1,0 +1,44 @@
+id: corporate-knights
+name: Corporate Knights
+country: CA
+website: https://corporateknights.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: a co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a founder of the company as its CEO and board chair. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://corporateknights.com/about-us/
+        title: About Us | Corporate Knights
+        publisher: Corporate Knights
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 2002 by Toby A. Heaps, Paul Fengler and Peter Diplaros, Corporate Knights is
+          committed to advancing an economic system in which both people and the planet can thrive.
+      - url: https://corporateknights.com/about-us/
+        title: About Us | Corporate Knights
+        publisher: Corporate Knights
+        accessed: 2026-12-31
+        kind: company
+        quote: Toby Heaps, CEO, Corporate Knights (Chair)
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page says the company is committed to advancing an economic system in which
+      people and the planet can thrive. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://corporateknights.com/about-us/
+        title: About Us | Corporate Knights
+        publisher: Corporate Knights
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 2002 by Toby A. Heaps, Paul Fengler and Peter Diplaros, Corporate Knights is
+          committed to advancing an economic system in which both people and the planet can thrive.

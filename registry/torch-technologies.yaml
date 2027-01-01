@@ -1,0 +1,59 @@
+id: torch-technologies
+name: Torch Technologies
+country: US
+website: https://www.torchtechnologies.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: 100% employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The about page describes the company as 100% employee-owned. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.torchtechnologies.com/about-us/
+        title: About Us - Torch Technologies
+        publisher: Torch Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Torch Technologies is a 100% employee-owned, Public Benefit, Evergreen® company that provides
+          advanced research, development, test, evaluation, and engineering solutions and services
+          for the Department of War.
+  market_pressure:
+    value: employee-owned
+    tags:
+      - low
+    status: verified
+    summary: The about page says the company is 100% employee-owned and committed to remaining private.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.torchtechnologies.com/about-us/
+        title: About Us - Torch Technologies
+        publisher: Torch Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Torch has committed to finding ways to make 100 percent employee ownership sustainable
+          enabling the company to remain private forever.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - long_term_intent
+    status: verified
+    summary: The about page says the company aims to stay private and lists a commitment to sustain
+      profitable growth for over 100 years. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.torchtechnologies.com/about-us/
+        title: About Us - Torch Technologies
+        publisher: Torch Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Torch has committed to finding ways to make 100 percent employee ownership sustainable
+          enabling the company to remain private forever.
+      - url: https://www.torchtechnologies.com/about-us/
+        title: About Us - Torch Technologies
+        publisher: Torch Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Sustain profitable growth for over 100 years, ensuring long-term stability.

@@ -1,0 +1,54 @@
+id: data-driven-detroit
+name: Data Driven Detroit
+country: US
+website: https://datadrivendetroit.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: worker-owned cooperative
+    tags:
+      - employees
+      - cooperative
+    status: verified
+    summary: The about page says the organization is owned equally and entirely by the participating
+      employees. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://datadrivendetroit.org/about/
+        title: About | Data Driven Detroit
+        publisher: Data Driven Detroit
+        accessed: 2026-12-31
+        kind: company
+        quote: To best fulfill our mission, Data Driven Detroit is owned equally and entirely by the
+          participating employees, who have an equal vote and collectively make decisions together
+          about the organization.
+  market_pressure:
+    value: low, owned by its workers
+    tags:
+      - low
+    status: verified
+    summary: The about page says the participating employees own the organization entirely. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://datadrivendetroit.org/about/
+        title: About | Data Driven Detroit
+        publisher: Data Driven Detroit
+        accessed: 2026-12-31
+        kind: company
+        quote: To best fulfill our mission, Data Driven Detroit is owned equally and entirely by the
+          participating employees, who have an equal vote and collectively make decisions together
+          about the organization.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission of providing accessible, high-quality information for
+      decision-making. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://datadrivendetroit.org/about/
+        title: About | Data Driven Detroit
+        publisher: Data Driven Detroit
+        accessed: 2026-12-31
+        kind: company
+        quote: To provide accessible, high-quality information and analysis to drive informed
+          decision-making.

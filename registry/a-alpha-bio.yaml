@@ -1,0 +1,21 @@
+id: a-alpha-bio
+name: A-Alpha Bio
+country: US
+website: https://aalphabio.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to improve human health through protein-protein
+      interactions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.aalphabio.com/careers/
+        title: Careers | A-Alpha Bio
+        publisher: A-Alpha Bio
+        accessed: 2026-12-31
+        kind: company
+        quote: Join us on our mission to improve human health by unlocking the potential of protein-protein
+          interactions.

@@ -1,0 +1,35 @@
+id: subq
+name: SubQ
+country: US
+website: https://subq.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the company is led by a co-founder who is CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://subq.ai/about
+        title: About | Subquadratic
+        publisher: SubQ
+        accessed: 2026-12-31
+        kind: company
+        quote: Led by Co-founder and CEO, Alex Whedon, Subquadratic is a team of radical researchers and
+          builders with a diverse mix of experience across the sciences and tech industry.
+  founder_mission:
+    value: states a mission
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to build a more intelligent world that augments human
+      potential. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://subq.ai/about
+        title: About | Subquadratic
+        publisher: SubQ
+        accessed: 2026-12-31
+        kind: company
+        quote: Our Mission Build a radically more intelligent world to augment human potential.

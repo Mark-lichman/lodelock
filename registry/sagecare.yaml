@@ -1,0 +1,56 @@
+id: sagecare
+name: Sagecare
+country: XX
+website: https://www.sage.care
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The site says its AI tools support patient access and operations teams by handling routine
+      tasks, and support staff with triage guidance and automated documentation. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.sage.care/
+        title: Sage Care
+        publisher: Sagecare
+        accessed: 2026-12-31
+        kind: company
+        quote: Our AI tools support patient access and operations teams by handling routine tasks,
+          streamlining care navigation, and improving utilization across the system.
+      - url: https://www.sage.care/
+        title: Sage Care
+        publisher: Sagecare
+        accessed: 2026-12-31
+        kind: company
+        quote: Support staff with protocol-based triage, real-time decision recommendations, and automated
+          documentation for safe, fast care.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+      - growth_culture
+    status: verified
+    summary: The about page describes a vision of AI removing healthcare's operational inefficiencies
+      and says the team invests in each other's growth. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.sage.care/about-us
+        title: Sage Care
+        publisher: Sagecare
+        accessed: 2026-12-31
+        kind: company
+        quote: We envision a future where AI eliminates the operational inefficiencies that frustrate
+          patients and providers alike.
+      - url: https://www.sage.care/about-us
+        title: Sage Care
+        publisher: Sagecare
+        accessed: 2026-12-31
+        kind: company
+        quote: We invest in each other's growth, give feedback with care, and take the time to work through
+          hard problems as a team.

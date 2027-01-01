@@ -1,0 +1,48 @@
+id: regard
+name: Regard
+country: US
+website: https://regard.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page states the mission of bringing world-class healthcare to everyone, and the
+      CEO explains why the company was started. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://regard.com/about-us
+        title: Clinical AI Leaders for Health Systems | Regard
+        publisher: Regard
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to bring world-class healthcare to everyone
+      - url: https://regard.com/about-us
+        title: Clinical AI Leaders for Health Systems | Regard
+        publisher: Regard
+        speaker: Eli Ben-Joseph, Co-Founder and CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: We started Regard with the concept that if you can create a system that allows 100% of that
+          data to be reviewed, you can really amplify the clinical abilities of the doctor and
+          everything downstream benefits.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The home page says its clinical AI reviews the chart while the physician makes every
+      decision. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://regard.com/
+        title: "Regard: AI-Powered Clinical Diagnosis &amp; Documentation"
+        publisher: Regard
+        accessed: 2026-12-31
+        kind: company
+        quote: Clinical AI that reads the whole chart. You make every call.

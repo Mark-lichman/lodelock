@@ -1,0 +1,35 @@
+id: enercoop
+name: Enercoop
+country: XX
+website: https://www.enercoop.fr
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: cooperative
+    tags:
+      - cooperative
+    status: extracted
+    summary: The home page says Enercoop is a network of cooperatives covering France. Found by Claude
+      on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.enercoop.fr/
+        title: Fournisseur d&#39;électricité renouvelable et citoyenne | Enercoop
+        publisher: Enercoop
+        accessed: 2026-12-31
+        kind: company
+        quote: Enercoop est un réseau de coopératives qui couvre tout le territoire français.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: extracted
+    summary: The company describes itself as a network of cooperatives, a form of ownership without
+      outside investors. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.enercoop.fr/
+        title: Fournisseur d&#39;électricité renouvelable et citoyenne | Enercoop
+        publisher: Enercoop
+        accessed: 2026-12-31
+        kind: company
+        quote: Enercoop est un réseau de coopératives qui couvre tout le territoire français.

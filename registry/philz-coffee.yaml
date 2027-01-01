@@ -1,0 +1,20 @@
+id: philz-coffee
+name: Philz Coffee
+country: US
+website: https://philzcoffee.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to better days for everyone, every day. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://philzcoffee.com/our-story
+        title: Our Story - Philz Coffee
+        publisher: Philz Coffee
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission at Philz is to Better Days for everyone, every day.

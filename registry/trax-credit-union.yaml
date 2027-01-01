@@ -1,0 +1,48 @@
+id: trax-credit-union
+name: Trax Credit Union
+country: US
+website: https://www.traxcu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned credit union
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says the credit union is owned by its members, not shareholders. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.traxcu.com/our-story
+        title: Our Story | Trax Credit Union
+        publisher: Trax Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a credit union, we’re owned by our members — not shareholders.
+  market_pressure:
+    value: low, owned by members
+    tags:
+      - low
+    status: verified
+    summary: The credit union is owned by its members and not by shareholders. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.traxcu.com/our-story
+        title: Our Story | Trax Credit Union
+        publisher: Trax Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a credit union, we’re owned by our members — not shareholders.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The site states that the credit union exists to move people forward. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.traxcu.com/
+        title: Home | Trax Credit Union
+        publisher: Trax Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to move people forward

@@ -1,0 +1,67 @@
+id: kerv
+name: Kerv
+country: GB
+website: https://kerv.com
+last_reviewed: 2026-12-31
+signals:
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The company says it is now a Certified B Corporation. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://kerv.com/about-kerv/
+        title: About Kerv – Kerv
+        publisher: Kerv
+        accessed: 2026-12-31
+        kind: company
+        quote: Kerv is Now a Certified B Corporation™
+  ownership:
+    value: investment from Bridgepoint DC
+    tags:
+      - venture
+    status: verified
+    summary: The company mentions securing investment from Bridgepoint DC. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://kerv.com/about-kerv/sustainability/
+        title: Sustainability at Kerv – Kerv
+        publisher: Kerv
+        accessed: 2026-12-31
+        kind: company
+        quote: Every day, we live our mission from attracting top talent and winning new customers to
+          securing investment from Bridgepoint DC and receiving Great Place to Work certifications
+          in both the UK and India.
+  market_pressure:
+    value: "medium: investor-backed"
+    tags:
+      - medium
+    status: verified
+    summary: The company mentions securing investment from Bridgepoint DC. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://kerv.com/about-kerv/sustainability/
+        title: Sustainability at Kerv – Kerv
+        publisher: Kerv
+        accessed: 2026-12-31
+        kind: company
+        quote: Every day, we live our mission from attracting top talent and winning new customers to
+          securing investment from Bridgepoint DC and receiving Great Place to Work certifications
+          in both the UK and India.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to use technology for the good of people, customers, society
+      and the planet. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://kerv.com/about-kerv/
+        title: About Kerv – Kerv
+        publisher: Kerv
+        accessed: 2026-12-31
+        kind: company
+        quote: At Kerv, our mission is to harness the power of technology for the good of our people, our
+          customers, our society, and our planet.

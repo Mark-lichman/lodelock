@@ -1,0 +1,21 @@
+id: coveo
+name: Coveo
+country: CA
+website: https://coveo.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to help enterprises become business-to-person and thrive
+      in the experience economy. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.coveo.com/en/company/about-us
+        title: About Us | Coveo Composable AI Search & Generative Experiences
+        publisher: Coveo
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to help enterprises become business-to-person and thrive in the experience
+          economy.

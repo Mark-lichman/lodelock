@@ -1,0 +1,66 @@
+id: relling
+name: Relling
+country: US
+website: https://rellingsystems.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The careers page says the company is backed by Y Combinator. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://rellingsystems.com/about/careers
+        title: Careers — Relling
+        publisher: Relling
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 2025, backed by Y Combinator, in person in San Francisco.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company says an investment accelerator backs it. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://rellingsystems.com/about/careers
+        title: Careers — Relling
+        publisher: Relling
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 2025, backed by Y Combinator, in person in San Francisco.
+  automation_stance:
+    product:
+      tags:
+        - replaces_roles
+        - sells_headcount_cuts
+      replaces:
+        - other
+    status: verified
+    summary: The company says its vision-guided cells take over part handling without the headcount the
+      stations required. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://rellingsystems.com/capabilities/bin-picking
+        title: Bin Picking & Sortation — Relling
+        publisher: Relling
+        accessed: 2026-12-31
+        kind: company
+        quote: A vision-guided cell absorbs that work directly, holding throughput steady across shifts
+          without the headcount these stations have always required.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the company was started to help American manufacturers make more.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://rellingsystems.com/
+        title: Relling — Deploy intelligent robots
+        publisher: Relling
+        accessed: 2026-12-31
+        kind: company
+        quote: We started Relling to help American manufacturers make more of what this country needs.

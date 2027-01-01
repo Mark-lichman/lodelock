@@ -1,0 +1,23 @@
+id: kincell-bio
+name: Kincell Bio
+country: XX
+website: https://www.kincellis.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: extracted
+    summary: The company states a mission to help innovators turn cell therapy discoveries into
+      commercially available treatments. Found by Claude on the company's own pages. Not yet read by
+      a maintainer.
+    sources:
+      - url: https://www.kincellis.com/about/why-kincellis/
+        title: USA CDMO Cell Therapy | Kincellis
+        publisher: Kincell Bio
+        accessed: 2026-12-31
+        kind: company
+        quote: Kincellis Advanced Therapies’ mission is to help innovators transform promising cell therapy
+          discoveries into commercially available treatments for patients.

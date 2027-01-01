@@ -1,0 +1,39 @@
+id: xsolis
+name: Xsolis, Inc
+country: US
+website: https://www.xsolis.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says its workflows free utilization review nurses, utilization managers and
+      case managers to focus on complex cases. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.xsolis.com/
+        title: Healthcare AI and Utilization Management Software Vendor | Xsolis
+        publisher: Xsolis, Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: Streamlined workflows free UR nurses, utilization managers, and case managers to focus on
+          complex cases, maximizing staff capacity and high-value work.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company's mission is to break down silos between healthcare
+      providers and payers using AI. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.xsolis.com/about/
+        title: About Xsolis | Healthcare Analytics &amp; AI Solutions Improving Efficiency
+        publisher: Xsolis, Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: We break down healthcare silos through purpose-built solutions and industry-leading AI,
+          accelerating data-driven decision making.

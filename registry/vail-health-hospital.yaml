@@ -1,0 +1,20 @@
+id: vail-health-hospital
+name: Vail Health Hospital
+country: US
+website: https://vailhealth.org
+last_reviewed: 2027-01-01
+signals:
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The company says it is a nonprofit 501(c)(3) organization. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.vailhealth.org/
+        title: Vail Health | Elevating Health
+        publisher: Vail Health Hospital
+        accessed: 2027-01-01
+        kind: company
+        quote: Vail Health is a nonprofit 501(c)(3) organization.

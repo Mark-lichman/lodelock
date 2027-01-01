@@ -1,0 +1,38 @@
+id: cockroach-labs
+name: Cockroach Labs
+country: US
+website: https://cockroachlabs.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names venture investors that back the company. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.cockroachlabs.com/about/
+        title: About Cockroach Labs
+        publisher: Cockroach Labs
+        accessed: 2027-01-01
+        kind: company
+        quote: Cockroach Labs is backed by investors including Benchmark, Sequoia, GV, Index Ventures,
+          Greenoaks, Redpoint, Coatue, BOND, Tiger Global, JPMorgan, FirstMark, Work-Bench, and Lone
+          Pine.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says it is backed by venture investors. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.cockroachlabs.com/about/
+        title: About Cockroach Labs
+        publisher: Cockroach Labs
+        accessed: 2027-01-01
+        kind: company
+        quote: Cockroach Labs is backed by investors including Benchmark, Sequoia, GV, Index Ventures,
+          Greenoaks, Redpoint, Coatue, BOND, Tiger Global, JPMorgan, FirstMark, Work-Bench, and Lone
+          Pine.

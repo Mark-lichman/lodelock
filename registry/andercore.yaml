@@ -1,0 +1,53 @@
+id: andercore
+name: Andercore
+country: DE
+website: https://www.andercore.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company profile says the company is backed by named venture investors. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.andercore.com/company-profile
+        title: Andercore Company Profile
+        publisher: Andercore
+        accessed: 2026-12-31
+        kind: company
+        quote: The company is backed by Atomico, Project A, Inven Capital, and Target Global, holds a €30M
+          revolving credit facility from UniCredit and KfW, serves more than 4,500 customers, and
+          works with more than 2,000 international suppliers and manufacturers.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page reports a funding round with named venture investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.andercore.com/about-us
+        title: About Andercore | Europe’s AI-Native Supplier of Industrial Materials
+        publisher: Andercore
+        accessed: 2026-12-31
+        kind: company
+        quote: Participating investors include long-term partners Atomico and Project A, with Inven Capital
+          joining this round, alongside institutional financing from Commerzbank and KfW.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: verified
+    summary: The home page says the company is building a world where buyers get firm quotes instantly,
+      prices are balanced and deliveries are predictable. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.andercore.com/
+        title: Andercore – Industrial Materials Supplier | Instant Quotes & Delivery Across Europe
+        publisher: Andercore
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re building a world where buyers receive firm quotes instantly, prices become balanced,
+          deliveries are predictable, and suppliers access stable, repeat demand across Europe.

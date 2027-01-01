@@ -1,0 +1,20 @@
+id: carbon-robotics
+name: Carbon Robotics
+country: US
+website: https://carbonrobotics.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page says the founder is CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://carbonrobotics.com/company
+        title: Company | Explore Innovative Solutions — Carbon Robotics
+        publisher: Carbon Robotics
+        accessed: 2026-12-31
+        kind: company
+        quote: Carbon Robotics with Founder & CEO Paul Mikesell

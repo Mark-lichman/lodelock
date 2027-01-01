@@ -1,0 +1,21 @@
+id: outpost-technologies
+name: Outpost Technologies
+country: GB
+website: https://www.outpost.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page attributes a statement to the company's founder and CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://outpost.ai/about/
+        title: About us — Outpost
+        publisher: Outpost Technologies
+        speaker: Will Mahon-Heap, Founder and CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: Now we’re making it true for everyone else.” Will Mahon-Heap Founder and CEO

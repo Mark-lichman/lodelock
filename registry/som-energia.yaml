@@ -1,0 +1,64 @@
+id: som-energia
+name: Som Energia
+country: XX
+website: https://www.somenergia.coop
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  legal_purpose:
+    value: non-profit cooperative
+    tags:
+      - nonprofit
+    status: verified
+    summary: The home page says the company is a non-profit cooperative. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.somenergia.coop/es
+        title: Som Energia | La cooperativa energética más grande de la Unión Europea
+        publisher: Som Energia
+        accessed: 2026-12-31
+        kind: company
+        quote: Somos una cooperativa sin ánimo de lucro
+  ownership:
+    value: cooperative
+    tags:
+      - cooperative
+    status: extracted
+    summary: The home page says the company is a cooperative of renewable energy members. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.somenergia.coop/es
+        title: Som Energia | La cooperativa energética más grande de la Unión Europea
+        publisher: Som Energia
+        accessed: 2026-12-31
+        kind: company
+        quote: Somos una cooperativa de energías 100% renovables para quienes creen que un mundo más
+          sostenible es posible.
+  market_pressure:
+    value: low, cooperative
+    tags:
+      - low
+    status: extracted
+    summary: The home page says the company is a non-profit cooperative. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.somenergia.coop/es
+        title: Som Energia | La cooperativa energética más grande de la Unión Europea
+        publisher: Som Energia
+        accessed: 2026-12-31
+        kind: company
+        quote: Somos una cooperativa sin ánimo de lucro
+  capital_allocation:
+    value: reinvests earnings in clean energy
+    tags:
+      - reinvest
+    status: verified
+    summary: The home page says earnings are reinvested in clean energy projects. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.somenergia.coop/es
+        title: Som Energia | La cooperativa energética más grande de la Unión Europea
+        publisher: Som Energia
+        accessed: 2026-12-31
+        kind: company
+        quote: Reinvertimos los rendimientos económicos en proyectos de energía limpia.

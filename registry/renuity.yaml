@@ -1,0 +1,21 @@
+id: renuity
+name: Renuity
+country: US
+website: https://renuityhome.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to transform the home improvement industry. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://renuityhome.com/about-us/
+        title: About Renuity | Redefining Home Remodeling Nationwide
+        publisher: Renuity
+        accessed: 2026-12-31
+        kind: company
+        quote: Renuity is on a mission to transform the home improvement industry. Homeowners everywhere
+          deserve fast, easy, stress-free home enhancements, remodels and repairs.

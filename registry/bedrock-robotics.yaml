@@ -1,0 +1,46 @@
+id: bedrock-robotics
+name: Bedrock Robotics
+country: US
+website: https://bedrockrobotics.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The about page says skilled operators are in short supply and the autonomous fleets
+      multiply what skilled crews can accomplish. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://bedrockrobotics.com/about
+        title: Bedrock Robotics | Autonomous Heavy Equipment Technology
+        publisher: Bedrock Robotics
+        accessed: 2026-12-31
+        kind: company
+        quote: By multiplying what skilled crews can accomplish, we’re laying the foundation for a future
+          where nothing essential goes unbuilt.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page says the company aims to expand what can be built so that nothing essential
+      goes unbuilt. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://bedrockrobotics.com/about
+        title: Bedrock Robotics | Autonomous Heavy Equipment Technology
+        publisher: Bedrock Robotics
+        accessed: 2026-12-31
+        kind: company
+        quote: Bedrock is delivering fully autonomous fleets to expand what we can build.
+      - url: https://bedrockrobotics.com/about
+        title: Bedrock Robotics | Autonomous Heavy Equipment Technology
+        publisher: Bedrock Robotics
+        accessed: 2026-12-31
+        kind: company
+        quote: By multiplying what skilled crews can accomplish, we’re laying the foundation for a future
+          where nothing essential goes unbuilt.

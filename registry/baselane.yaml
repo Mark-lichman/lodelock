@@ -1,0 +1,20 @@
+id: baselane
+name: Baselane
+country: US
+website: https://baselane.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as CEO. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://www.baselane.com/about
+        title: About | Baselane
+        publisher: Baselane
+        accessed: 2027-01-01
+        kind: company
+        quote: Meet the founders Mathias Korder Co-Founder & CEO

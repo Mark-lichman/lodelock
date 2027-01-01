@@ -1,0 +1,36 @@
+id: bvnk
+name: BVNK
+country: GB
+website: https://www.bvnk.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: part of Mastercard
+    tags:
+      - parent
+    status: verified
+    summary: The about page's timeline says the company joined Mastercard in 2026. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bvnk.com/about-us
+        title: BVNK | Enterprise payments platform
+        publisher: BVNK
+        accessed: 2026-12-31
+        kind: company
+        quote: Joined Mastercard and launched the Global Money Platform, connecting BVNK’s enterprise
+          stablecoin infrastructure to Mastercard’s global payments network.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states it was founded to solve cross-border payment bottlenecks with
+      stablecoins. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bvnk.com/about-us
+        title: BVNK | Enterprise payments platform
+        publisher: BVNK
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded by Jesse Hemson-Struthers, Donald Jackson and Chris Harmse to solve cross-border
+          payment bottlenecks with stablecoins.

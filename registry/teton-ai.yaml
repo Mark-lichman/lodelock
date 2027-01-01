@@ -1,0 +1,68 @@
+id: teton-ai
+name: Teton.ai
+country: DK
+website: https://www.teton.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page says the company raised $26M led by Plural VC. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.teton.ai/
+        title: Teton - Advanced Resident Monitoring
+        publisher: Teton.ai
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised $26M led by Plural VC
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The home page says the company raised $26M led by Plural VC. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.teton.ai/
+        title: Teton - Advanced Resident Monitoring
+        publisher: Teton.ai
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised $26M led by Plural VC
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The about page says automating routine tasks lets nurses focus on patient care. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.teton.ai/company/about-us
+        title: About Us | Teton
+        publisher: Teton.ai
+        accessed: 2026-12-31
+        kind: company
+        quote: "By automating routine tasks and providing real-time insights, we believe our technology has
+          the potential to transform the healthcare landscape, enabling nurses to focus on what
+          matters most: delivering high-quality, compassionate care to every patient."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company started with a mission to support nurses and caregivers
+      facing shortages and heavy workloads. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.teton.ai/company/about-us
+        title: About Us | Teton
+        publisher: Teton.ai
+        accessed: 2026-12-31
+        kind: company
+        quote: We started in 2020 with the mission of supporting nurses and caregivers who are facing a
+          global shortage and overwhelming workloads.

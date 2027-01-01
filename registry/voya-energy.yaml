@@ -1,0 +1,23 @@
+id: voya-energy
+name: Voya Energy
+country: US
+website: https://www.voya.energy
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the Chief Executive Officer co-founded the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.voya.energy/about
+        title: About Voya Energy | Aluminum-Fueled Power Systems
+        publisher: Voya Energy
+        accessed: 2026-12-31
+        kind: company
+        quote: Richard Wang is Chief Executive Officer of Voya Energy and a repeat founder in advanced
+          energy. Before co-founding Voya, he founded and led Cuberg, the lithium-metal battery
+          company spun out of Stanford and later acquired by Northvolt, scaling the business to 225
+          employees and establishing Northvolt’s Silicon Valley advanced technology center.

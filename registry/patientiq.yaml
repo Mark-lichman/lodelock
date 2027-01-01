@@ -1,0 +1,51 @@
+id: patientiq
+name: PatientIQ
+country: US
+website: https://www.patientiq.io
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The company's information page lists its founder as CEO. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.patientiq.io/info
+        title: PatientIQ | Official Information
+        publisher: PatientIQ
+        accessed: 2026-12-31
+        kind: company
+        quote: Matthew Gitelis (Founder & CEO)
+      - url: https://www.patientiq.io/about
+        title: About Us | PatientIQ
+        publisher: PatientIQ
+        accessed: 2026-12-31
+        kind: company
+        quote: Matthew Gitelis, CEO of PatientIQ, began his career as a financial analyst in Chicago, New
+          York and Toronto.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company says it aims to help healthcare organizations use patient outcomes data, and to
+      make that data essential to improving clinical care. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.patientiq.io/about
+        title: About Us | PatientIQ
+        publisher: PatientIQ
+        accessed: 2026-12-31
+        kind: company
+        quote: We strive to be a single, easy-to-use solution that enables healthcare organizations to
+          systematically collect and analyze patient outcomes data to drive medicine forward.
+      - url: https://www.patientiq.io/about
+        title: About Us | PatientIQ
+        publisher: PatientIQ
+        accessed: 2026-12-31
+        kind: company
+        quote: Join our team and help us create a world where leveraging patient outcomes data is essential
+          for the improvement of clinical care.

@@ -1,0 +1,36 @@
+id: ex-libris
+name: Ex Libris
+country: CH
+website: https://www.exlibris.ch
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: subsidiary of Migros
+    tags:
+      - parent
+    status: verified
+    summary: The portrait page says the company is a subsidiary of Migros. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.exlibris.ch/de/ueber-uns/portrait/
+        title: Zahlen & Fakten über Ex Libris erfahren | Ex Libris
+        publisher: Ex Libris
+        accessed: 2026-12-31
+        kind: company
+        quote: Als Tochtergesellschaft der Migros gehören wir zum Departement Handel und sind ein
+          eigenständiges Unternehmen.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is that more people read more. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.exlibris.ch/de/ueber-uns/engagements-nachhaltigkeit/
+        title: "Nachhaltigkeit: Unser Engagement | Ex Libris"
+        publisher: Ex Libris
+        accessed: 2026-12-31
+        kind: company
+        quote: "Unsere Mission lautet: «Mehr Menschen lesen mehr.» Denn Lesen verbindet, Lesen macht Spass
+          und Lesen bildet."

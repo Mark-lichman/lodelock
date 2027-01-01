@@ -1,0 +1,23 @@
+id: datavations
+name: Datavations
+country: US
+website: https://www.datavations.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states a mission to provide prescriptive data analytics to building
+      materials and home improvement manufacturers. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.datavations.ai/who-we-are
+        title: Who We Are | Datavations
+        publisher: Datavations
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to provide prescriptive data analytics to the Building Materials and Home
+          Improvement Manufacturers that enables optimization at the store, local market, and SKU
+          level to drive growth and profitability.

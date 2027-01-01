@@ -1,0 +1,53 @@
+id: outreach
+name: Outreach
+country: US
+website: https://outreach.ai
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names the investors backing the company. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.outreach.ai/company/about
+        title: About | Outreach
+        publisher: Outreach
+        accessed: 2027-01-01
+        kind: company
+        quote: Backed by Sands Capital, Salesforce Ventures, Lone Pine Capital, Spark, DFJ, Trinity,
+          Mayfield and more.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page names venture investors backing the company. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.outreach.ai/company/about
+        title: About | Outreach
+        publisher: Outreach
+        accessed: 2027-01-01
+        kind: company
+        quote: Backed by Sands Capital, Salesforce Ventures, Lone Pine Capital, Spark, DFJ, Trinity,
+          Mayfield and more.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - sales_development
+    status: verified
+    summary: The home page says its AI agents act as teammates that take on work across the revenue
+      cycle. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.outreach.ai/
+        title: Agentic AI Platform for Revenue Teams | Outreach
+        publisher: Outreach
+        accessed: 2027-01-01
+        kind: company
+        quote: Outreach AI agents act as teammates that take on real work across the full revenue lifecycle
+          to generate more pipeline and close more revenue.

@@ -1,0 +1,38 @@
+id: matter-intelligence
+name: Matter Intelligence
+country: US
+website: https://matter.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The team page lists named investors, including venture firms, that back the company.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.matter.com/team.html
+        title: Team | Matter Intelligence
+        publisher: Matter Intelligence
+        accessed: 2026-12-31
+        kind: company
+        quote: "Backed by: Lowercarbon Capital , Bezos Expeditions , Mark Cuban , Toyota Ventures ,
+          B-Squared Capital, Pear VC , State Farm Ventures , E2MC Ventures , Cubit Capital , Terra
+          Nova Ventures ."
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The team page lists named investors, including venture firms, that back the company.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.matter.com/team.html
+        title: Team | Matter Intelligence
+        publisher: Matter Intelligence
+        accessed: 2026-12-31
+        kind: company
+        quote: "Backed by: Lowercarbon Capital , Bezos Expeditions , Mark Cuban , Toyota Ventures ,
+          B-Squared Capital, Pear VC , State Farm Ventures , E2MC Ventures , Cubit Capital , Terra
+          Nova Ventures ."

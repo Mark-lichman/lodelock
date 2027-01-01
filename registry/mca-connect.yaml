@@ -1,0 +1,21 @@
+id: mca-connect
+name: MCA Connect
+country: US
+website: https://mcaconnect.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: a Grant Thornton US company
+    tags:
+      - parent
+    status: verified
+    summary: The site says the company is a Grant Thornton US company. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://mcaconnect.com/microsoft/
+        title: Microsoft Partnership - MCA Connect
+        publisher: MCA Connect
+        accessed: 2027-01-01
+        kind: company
+        quote: "MCA Connect , a Grant Thornton US company, has been named a 2026 Microsoft Partner of the
+          Year Finalist in two categories: Agentic ERP and Agentic Sales & CRM."

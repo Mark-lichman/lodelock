@@ -1,0 +1,91 @@
+id: educators-credit-union
+name: Educators Credit Union
+country: US
+website: https://www.ecu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The site calls members member-owners and says the credit union is a financial cooperative.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ecu.com/personal-banking/member-perks/
+        title: Our Member Perks | Educators Credit Union, Wisconsin
+        publisher: Educators Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          Perks Fit for Member-Owners
+          Here’s a look at a few benefits available to Educators members.
+      - url: https://www.ecu.com/
+        title: Home | Achieving More Together | Educators CU, Wisconsin
+        publisher: Educators Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Educators Credit Union is a not-for-profit financial cooperative serving southeast Wisconsin
+          since 1937.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The site says the credit union is a not-for-profit financial cooperative. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ecu.com/
+        title: Home | Achieving More Together | Educators CU, Wisconsin
+        publisher: Educators Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Educators Credit Union is a not-for-profit financial cooperative serving southeast Wisconsin
+          since 1937.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The site describes a member-owned financial cooperative. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ecu.com/personal-banking/member-perks/
+        title: Our Member Perks | Educators Credit Union, Wisconsin
+        publisher: Educators Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          Perks Fit for Member-Owners
+          Here’s a look at a few benefits available to Educators members.
+      - url: https://www.ecu.com/
+        title: Home | Achieving More Together | Educators CU, Wisconsin
+        publisher: Educators Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Educators Credit Union is a not-for-profit financial cooperative serving southeast Wisconsin
+          since 1937.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The careers page states commitments to a diverse workforce and to training staff. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ecu.com/community-about/careers/
+        title: Careers with Us | Educators Credit Union, Wisconsin
+        publisher: Educators Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We are committed to having a diverse workforce complete with creative, driven, and supportive
+          people working together to achieve more.
+      - url: https://www.ecu.com/community-about/careers/
+        title: Careers with Us | Educators Credit Union, Wisconsin
+        publisher: Educators Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: By applying our strategic drivers and five core values — honesty, integrity, fairness,
+          respect, and excellence — we will continue to train and empower all staff to maximize
+          every employee’s skill set and talent to benefit each individual and the credit union.

@@ -1,0 +1,21 @@
+id: oklo
+name: Oklo
+country: US
+website: https://oklo.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The leadership page says a co-founder has served as Chief Executive Officer since the
+      company's inception. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://oklo.com/about/leadership
+        title: Leadership | Oklo
+        publisher: Oklo
+        accessed: 2026-12-31
+        kind: company
+        quote: Jacob DeWitte co-founded Oklo and has served as its Chief Executive Officer and a member of
+          the Oklo Board since its inception in July 2013.

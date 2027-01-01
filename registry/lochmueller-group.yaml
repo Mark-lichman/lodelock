@@ -1,0 +1,36 @@
+id: lochmueller-group
+name: Lochmueller Group
+country: US
+website: https://www.lochgroup.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: 100% ESOP
+    tags:
+      - employees
+    status: verified
+    summary: The company says it has been a 100% ESOP since 2019. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.lochgroup.com/careers
+        title: "Lochmueller Group : Careers"
+        publisher: Lochmueller Group
+        accessed: 2027-01-01
+        kind: company
+        quote: Lochmueller Group has proudly been a 100% ESOP since 2019 and offers ownership to all
+          employees that meet eligibility.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is owned through a 100% employee stock ownership plan. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.lochgroup.com/careers
+        title: "Lochmueller Group : Careers"
+        publisher: Lochmueller Group
+        accessed: 2027-01-01
+        kind: company
+        quote: Lochmueller Group has proudly been a 100% ESOP since 2019 and offers ownership to all
+          employees that meet eligibility.

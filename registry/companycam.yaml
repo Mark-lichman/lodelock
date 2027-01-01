@@ -1,0 +1,21 @@
+id: companycam
+name: CompanyCam
+country: US
+website: https://companycam.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company is on a mission to transform how contractors work.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://companycam.com/careers
+        title: CompanyCam Careers | We&#039;re Hiring!
+        publisher: CompanyCam
+        accessed: 2026-12-31
+        kind: company
+        quote: We're on a mission to transform how contractors work, and recruiting the most kick-ass people
+          from around the country to help us do it.

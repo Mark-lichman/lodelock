@@ -1,0 +1,48 @@
+id: vertice
+name: Vertice
+country: GB
+website: https://www.vertice.one
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company has raised money and is backed by Bessemer, 83North and
+      Lakestar. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.vertice.one/careers
+        title: Careers | Join the Team | Vertice
+        publisher: Vertice
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised, backed by Bessemer, 83North and Lakestar
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company names investors that back it. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.vertice.one/careers
+        title: Careers | Join the Team | Vertice
+        publisher: Vertice
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised, backed by Bessemer, 83North and Lakestar
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company's mission is to help businesses buy smarter. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.vertice.one/about
+        title: About Us | Vertice | AI Procurement Platform
+        publisher: Vertice
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to help businesses buy smarter.

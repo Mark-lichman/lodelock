@@ -1,0 +1,48 @@
+id: tony-s-chocolonely
+name: Tony's Chocolonely
+country: NL
+website: https://tonyschocolonely.com
+last_reviewed: 2026-12-31
+signals:
+  mission_guardian:
+    value: golden share held by an independent Mission Lock
+    tags:
+      - present
+    status: verified
+    summary: The mission lock page says an independent structure holds a golden share and that the
+      mission articles cannot be amended without the approval of its Mission Guardians. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://tonyschocolonely.com/pages/mission-lock
+        title: Tony's Mission Lock – Tony’s Chocolonely Global
+        publisher: Tony's Chocolonely
+        accessed: 2026-12-31
+        kind: company
+        quote: As an independent legal structure, however, Tony’s Mission Lock has a ‘golden share’ (aka a
+          non-economic stake) in the company, which gives them the power to prevent any legal
+          changes to the definition of Tony’s mission, Tony’s Sourcing Principles or any other
+          mission-related articles.
+      - url: https://tonyschocolonely.com/pages/mission-lock
+        title: Tony's Mission Lock – Tony’s Chocolonely Global
+        publisher: Tony's Chocolonely
+        accessed: 2026-12-31
+        kind: company
+        quote: This means that Tony’s mission and Tony’s Sourcing Principles in Tony’s Articles of
+          Association cannot be amended without the Mission Guardians’ approval – effectively
+          locking Tony’s mission as long as the company exists.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The home page says the company exists to end exploitation in the cocoa industry. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://tonyschocolonely.com/
+        title: Fighting exploitation in cocoa – Tony’s Chocolonely Global
+        publisher: Tony's Chocolonely
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to end exploitation in the cocoa industry – fighting poverty, child labor and
+          deforestation.

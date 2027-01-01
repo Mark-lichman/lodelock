@@ -1,0 +1,56 @@
+id: burns-and-mcdonnell
+name: Burns & McDonnell
+country: XX
+website: https://www.burnsmcd.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: 100% employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: A company news release says the firm is 100% employee-owned. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.burnsmcd.com/news/tony-chase-associate-corporate-safey-health-specialist-for-mining-team
+        title: Tony Chase Joins Burns & McDonnell as Associate Corporate Safety & Health Specialist
+        publisher: Burns & McDonnell
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 1898, Burns & McDonnell is 100% employee-owned.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: A company news release says the firm is 100% employee-owned. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.burnsmcd.com/news/tony-chase-associate-corporate-safey-health-specialist-for-mining-team
+        title: Tony Chase Joins Burns & McDonnell as Associate Corporate Safety & Health Specialist
+        publisher: Burns & McDonnell
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 1898, Burns & McDonnell is 100% employee-owned.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states that the company's mission since 1898 has been to make its clients
+      successful. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.burnsmcd.com/
+        title: Burns & McDonnell | Home
+        publisher: Burns & McDonnell
+        accessed: 2026-12-31
+        kind: company
+        quote: Since 1898, our mission has been to make our clients successful.
+      - url: https://www.burnsmcd.com/careers
+        title: Careers | Burns & McDonnell
+        publisher: Burns & McDonnell
+        accessed: 2026-12-31
+        kind: company
+        quote: Here, there's a seat saved just for you — where your ideas matter, your growth is supported,
+          and your impact is real.

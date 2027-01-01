@@ -1,0 +1,37 @@
+id: prendio-bioprocure
+name: Prendio - BioProcure
+country: US
+website: https://prendio.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company history page names a co-founder as CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.prendio.com/who-we-are
+        title: Our Mission | Prendio's Procurement Management System
+        publisher: Prendio - BioProcure
+        accessed: 2026-12-31
+        kind: company
+        quote: Cofounder and CEO Vincent Bologna began working at Biogen, where he would launch his career
+          in purchasing and procurement management.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it exists to speed up discovery and time to market by streamlining
+      procure-to-pay. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.prendio.com/
+        title: Prendio | The Best Life Sciences Procurement Software for Biotech
+        publisher: Prendio - BioProcure
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission is your mission: We exist to accelerate discovery and decrease time to market by
+          streamlining the procure-to-pay process, coming alongside our clients as they work to make
+          the world a better, healthier place."

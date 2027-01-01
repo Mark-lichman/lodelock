@@ -1,0 +1,28 @@
+id: eloquent-ai
+name: Eloquent AI
+country: US
+website: https://www.eloquentai.co
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - sells_headcount_cuts
+        - human_in_loop
+    status: verified
+    summary: The company pitches scaling operations without adding headcount, with high-value actions
+      approved by a person. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://eloquentai.co/
+        title: Eloquent AI — AI Operators for Customer Service in Financial Services
+        publisher: Eloquent AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Fintech Scale operations with volume, without scaling headcount alongside it.
+      - url: https://eloquentai.co/security
+        title: Security and Compliance for AI in Financial Services — Eloquent AI
+        publisher: Eloquent AI
+        accessed: 2026-12-31
+        kind: company
+        quote: A second person approves high-value actions before they run, and anything outside the
+          procedure goes to a person.

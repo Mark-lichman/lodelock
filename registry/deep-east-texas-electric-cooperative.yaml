@@ -1,0 +1,68 @@
+id: deep-east-texas-electric-cooperative
+name: Deep East Texas Electric Cooperative
+country: US
+website: https://www.deepeast.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by its members
+    tags:
+      - cooperative
+    status: verified
+    summary: The cooperative's page says it is owned and operated by its member patrons. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.deepeast.com/your-cooperative
+        title: Your Cooperative | Deep East Texas Electric Cooperative
+        publisher: Deep East Texas Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Since its establishment, DETEC has operated as a non-profit business owned and operated by
+          its member patrons.
+  market_pressure:
+    value: low; owned by members
+    tags:
+      - low
+    status: verified
+    summary: The cooperative states it is owned by its member patrons. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.deepeast.com/your-cooperative
+        title: Your Cooperative | Deep East Texas Electric Cooperative
+        publisher: Deep East Texas Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Since its establishment, DETEC has operated as a non-profit business owned and operated by
+          its member patrons.
+  legal_purpose:
+    value: non-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The cooperative says it has operated as a non-profit business since it was established.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.deepeast.com/your-cooperative
+        title: Your Cooperative | Deep East Texas Electric Cooperative
+        publisher: Deep East Texas Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Since its establishment, DETEC has operated as a non-profit business owned and operated by
+          its member patrons.
+  capital_allocation:
+    value: returns excess margins to members
+    tags:
+      - returns
+    status: verified
+    summary: The by-laws provide that amounts received above the cost of doing business are returned to
+      members over a period of years. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.deepeast.com/your-cooperative
+        title: Your Cooperative | Deep East Texas Electric Cooperative
+        publisher: Deep East Texas Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: The by-laws of the Cooperative provide that amounts received by the Co-op from its members
+          for electric services in excess of the cost of transacting business will be returned to
+          its members over a period of years.

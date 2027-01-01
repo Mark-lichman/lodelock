@@ -1,0 +1,23 @@
+id: pandektes
+name: Pandektes
+country: DK
+website: https://pandektes.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The careers page states a mission to build the leading global legal research platform and
+      the largest AI-powered legal database. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://pandektes.com/careers
+        title: Careers - Pandektes
+        publisher: Pandektes
+        accessed: 2026-12-31
+        kind: company
+        quote: Join us on our mission to build the leading global platform for legal research and the
+          largest AI-powered legal database.

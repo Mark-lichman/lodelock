@@ -1,0 +1,22 @@
+id: sls-consultants-llc
+name: SLS Consultants LLC
+country: US
+website: https://www.sls-consultants.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company's mission is to provide innovative and sustainable
+      solutions to clients' real estate development and construction challenges. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.sls-consultants.com/about
+        title: About Us | SLS Consultants
+        publisher: SLS Consultants LLC
+        accessed: 2026-12-31
+        kind: company
+        quote: At SLS Consultants, our mission is to provide innovative and sustainable solutions to our
+          clients' Real Estate Development & Construction challenges.

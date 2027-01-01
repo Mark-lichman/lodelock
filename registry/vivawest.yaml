@@ -1,0 +1,31 @@
+id: vivawest
+name: Vivawest
+country: DE
+website: https://www.vivawest.de
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The company states a vision of being the first address for good housing and a goal of a
+      greenhouse-gas-neutrally supplied building stock by 2045. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.vivawest.de/nachhaltigkeitsmanagement
+        title: Nachhaltigkeitsmanagement | VIVAWEST - Vivawest GmbH
+        publisher: Vivawest
+        accessed: 2026-12-31
+        kind: company
+        quote: Mit der Vision, die erste Adresse für gutes Wohnen zu sein, verfolgt VIVAWEST daher ein
+          nachhaltiges Geschäftsmodell, das erfolgreich ökonomische und ökologische Effizienz mit
+          sozialer Verantwortung verbindet.
+      - url: https://www.vivawest.de/ueber-vivawest/nachhaltigkeit/oekologie
+        title: Ökologie | VIVAWEST - Vivawest GmbH
+        publisher: Vivawest
+        accessed: 2026-12-31
+        kind: company
+        quote: VIVAWEST ist sich ihrer Verantwortung im Sinne des nachhaltigen Geschäftsmodells bewusst und
+          verfolgt das Ziel, den Gebäudebestand bis zum Jahr 2045 treibhausgasneutral zu versorgen.

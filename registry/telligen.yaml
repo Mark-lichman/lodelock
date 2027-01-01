@@ -1,0 +1,55 @@
+id: telligen
+name: Telligen
+country: US
+website: https://telligen.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The about page says the company was launched as a 100% employee-owned company. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.telligen.com/about-us/
+        title: About Us | Telligen
+        publisher: Telligen
+        accessed: 2027-01-01
+        kind: company
+        quote: Created and launched a new 100% employee-owned company – Telligen
+      - url: https://www.telligen.com/about-us/
+        title: About Us | Telligen
+        publisher: Telligen
+        accessed: 2027-01-01
+        kind: company
+        quote: Our employee-owners are committed to finding innovative solutions to make a difference in the
+          lives of people and in the world of healthcare.
+  market_pressure:
+    value: employee-owned
+    tags:
+      - low
+    status: verified
+    summary: The company says it is 100% employee-owned. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://www.telligen.com/about-us/
+        title: About Us | Telligen
+        publisher: Telligen
+        accessed: 2027-01-01
+        kind: company
+        quote: Created and launched a new 100% employee-owned company – Telligen
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to transform lives and economies. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.telligen.com/about-us/
+        title: About Us | Telligen
+        publisher: Telligen
+        accessed: 2027-01-01
+        kind: company
+        quote: Telligen is on a mission to transform lives and economies.

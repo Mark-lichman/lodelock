@@ -1,0 +1,37 @@
+id: alector
+name: Alector
+country: US
+website: https://alector.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company says a co-founder has served as its CEO since 2013. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://alector.com/about-us/leadership/
+        title: Our Executive Leadership & Board of Directors - Alector
+        publisher: Alector
+        accessed: 2026-12-31
+        kind: company
+        quote: Dr. Rosenthal co-founded Alector in 2013 and has served as a member of our Board of Directors
+          and as Chief Executive Officer since 2013.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states a mission to slow neurodegenerative diseases and one day prevent them.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://alector.com/about-us/our-mission/
+        title: Our Mission - Alector
+        publisher: Alector
+        accessed: 2026-12-31
+        kind: company
+        quote: At Alector, we are on a mission to slow the progression of neurodegenerative diseases and to
+          one day prevent their occurrence.

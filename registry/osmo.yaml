@@ -1,0 +1,78 @@
+id: osmo
+name: Osmo
+country: US
+website: https://www.osmo.ai
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The privacy notice names the company as Osmo Labs, PBC. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.osmo.ai/privacy-policy
+        title: legal page
+        publisher: Osmo
+        accessed: 2026-12-31
+        kind: company
+        quote: This Privacy Notice explains how Osmo Labs, PBC (collectively referred to as “ Osmo ”, “ we
+          ”, “ us ” or “ our ”) collects, uses, discloses, and otherwise processes personal data
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is backed by Lux Capital, GV and The Alexa Fund. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.osmo.ai/about
+        title: About - Osmo
+        publisher: Osmo
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Lux Capital, GV, and The Alexa Fund, Osmo raised a $60 million Series A.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The page presents a message from the company's founder and CEO. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.osmo.ai/blog/truth-and-beauty-a-vision-for-the-future-of-scent
+        title: "Truth and Beauty: A vision for the future of scent - Osmo"
+        publisher: Osmo
+        accessed: 2026-12-31
+        kind: company
+        quote: A message from Osmo's founder & CEO, Alex Wiltschko
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page names venture investors backing the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.osmo.ai/about
+        title: About - Osmo
+        publisher: Osmo
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Lux Capital, GV, and The Alexa Fund, Osmo raised a $60 million Series A.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The founder and CEO states that the mission is to digitize the sense of smell to improve
+      human health and happiness. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.osmo.ai/blog/truth-and-beauty-a-vision-for-the-future-of-scent
+        title: "Truth and Beauty: A vision for the future of scent - Osmo"
+        publisher: Osmo
+        accessed: 2026-12-31
+        kind: company
+        quote: Osmo’s mission is to digitize our sense of smell to improve human health and happiness.

@@ -1,0 +1,52 @@
+id: float
+name: Float
+country: CA
+website: https://floatfinancial.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page says the company is backed by named venture and financial investors. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://floatfinancial.com/
+        title: Expense Management & Corporate Cards for Canada | Float Financial
+        publisher: Float
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by world-class investors, including Inovia Capital, Goldman Sachs Alternatives, OMERS
+          Ventures, Silicon Valley Bank, BDC Capital
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The home page names venture investors that back the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://floatfinancial.com/
+        title: Expense Management & Corporate Cards for Canada | Float Financial
+        publisher: Float
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by world-class investors, including Inovia Capital, Goldman Sachs Alternatives, OMERS
+          Ventures, Silicon Valley Bank, BDC Capital
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was started because Canadian businesses deserved better
+      financial tools. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://floatfinancial.com/about-us
+        title: About Float Company | Our Story, Mission & Team
+        publisher: Float
+        accessed: 2026-12-31
+        kind: company
+        quote: We started Float because Canadian businesses deserved better. Faster access to funds,
+          real-time control and visibility on spend, and tools built for how teams actually work
+          today.

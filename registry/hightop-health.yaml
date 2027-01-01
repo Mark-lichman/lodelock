@@ -1,0 +1,36 @@
+id: hightop-health
+name: Hightop Health
+country: US
+website: https://hightophealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page identifies the founder as CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://hightophealth.com/about-us/careers/
+        title: Careers - Hightop Health | Premier Mental Health Group
+        publisher: Hightop Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Rob Butler Founder and CEO, Hightop Health
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a purpose of connecting people with specialist clinicians. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hightophealth.com/
+        title: Homepage - Hightop Health | Premier Mental Health Group
+        publisher: Hightop Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Our purpose is to connect individuals with expert clinicians who specialize in their unique
+          needs, ensuring that each patient receives the most effective and personalized treatment
+          possible.

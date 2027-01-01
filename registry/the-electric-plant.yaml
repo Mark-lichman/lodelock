@@ -1,0 +1,23 @@
+id: the-electric-plant
+name: The Electric Plant
+country: US
+website: https://www.electricplant.co
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it is building tools to translate plant signals into insights, toward a
+      future where technology works more closely with the living world. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.electricplant.co/careers
+        title: Careers
+        publisher: The Electric Plant
+        accessed: 2026-12-31
+        kind: company
+        quote: At Electric Plant, we’re building the hardware, models, and tools to translate those signals
+          into useful insights — starting with better plant and tree care, and building toward a
+          future where technology works more closely with the living world.

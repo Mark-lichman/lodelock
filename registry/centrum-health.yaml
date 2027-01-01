@@ -1,0 +1,45 @@
+id: centrum-health
+name: Centrum Health
+country: US
+website: https://centrumhealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: part of NeueHealth (parent company)
+    tags:
+      - parent
+    status: verified
+    summary: The site footer says Centrum Health is a part of NeueHealth. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://centrumhealth.com/
+        title: Centrum Health | Your Primary Choice in Care
+        publisher: Centrum Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Centrum Health is a part of NeueHealth.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The careers page says the team is committed to making high-quality healthcare accessible
+      and affordable, and describes a commitment to a culture that promotes growth and development.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://centrumhealth.com/careers
+        title: Join Our Team | Centrum Health
+        publisher: Centrum Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Our team is committed to making high-quality healthcare accessible and affordable to all
+          populations across the ACA Marketplace, Medicare, and Medicaid.
+      - url: https://centrumhealth.com/careers
+        title: Join Our Team | Centrum Health
+        publisher: Centrum Health
+        accessed: 2026-12-31
+        kind: company
+        quote: This recognition reflects Centrum Health’s ongoing commitment to fostering a culture that
+          promotes growth and development, values the contributions of all team members, and
+          encourages collaboration across the company.

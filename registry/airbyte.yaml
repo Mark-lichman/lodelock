@@ -1,0 +1,20 @@
+id: airbyte
+name: Airbyte
+country: US
+website: https://airbyte.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to make data available and actionable to everyone. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://airbyte.com/company/about-us
+        title: "We're Airbyte | The #1 Context Layer Platform for AI Agents"
+        publisher: Airbyte
+        accessed: 2026-12-31
+        kind: company
+        quote: "The mission is the same: make data available and actionable to everyone, everywhere."

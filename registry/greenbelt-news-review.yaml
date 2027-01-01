@@ -1,0 +1,36 @@
+id: greenbelt-news-review
+name: Greenbelt News Review
+country: US
+website: https://www.greenbeltnewsreview.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: worker cooperative owned by its members
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the paper is a worker cooperative staffed and owned by its members.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.greenbeltnewsreview.com/about-us/
+        title: About Us - Greenbelt News Review
+        publisher: Greenbelt News Review
+        accessed: 2026-12-31
+        kind: company
+        quote: Organized as a worker cooperative, it is staffed and owned by its members who are eligible to
+          receive dividends for their participation.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The page says the paper is owned by its member workers. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.greenbeltnewsreview.com/about-us/
+        title: About Us - Greenbelt News Review
+        publisher: Greenbelt News Review
+        accessed: 2026-12-31
+        kind: company
+        quote: Organized as a worker cooperative, it is staffed and owned by its members who are eligible to
+          receive dividends for their participation.

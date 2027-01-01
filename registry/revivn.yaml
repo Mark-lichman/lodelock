@@ -1,0 +1,37 @@
+id: revivn
+name: Revivn
+country: US
+website: https://www.revivn.com
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: Public Benefit Corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The company says it is a Public Benefit Corporation. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.revivn.com/our-story
+        title: Revivn - About Revivn
+        publisher: Revivn
+        accessed: 2026-12-31
+        kind: company
+        quote: "Revivn is a Public Benefit Corporation: a for-profit enterprise that has a public benefit
+          mission in addition to our ultimate purpose: to provide the world access to a computer."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states that its ultimate purpose is to provide the world access to a computer.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.revivn.com/our-story
+        title: Revivn - About Revivn
+        publisher: Revivn
+        accessed: 2026-12-31
+        kind: company
+        quote: "Revivn is a Public Benefit Corporation: a for-profit enterprise that has a public benefit
+          mission in addition to our ultimate purpose: to provide the world access to a computer."

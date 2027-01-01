@@ -1,0 +1,22 @@
+id: members-1st-federal-credit-union
+name: Members 1st Federal Credit Union
+country: US
+website: https://www.members1st.org
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the mission is to serve members, associates and communities through
+      support, empowerment and relationships. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.members1st.org/about-us/meet-members-1st
+        title: Meet Members 1st | Members 1st Federal Credit Union
+        publisher: Members 1st Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We serve our members, associates and communities through support, empowerment and meaningful
+          relationships.

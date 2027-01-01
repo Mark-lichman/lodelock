@@ -1,0 +1,21 @@
+id: bis-safety-software
+name: BIS Safety Software
+country: CA
+website: https://bissafety.ca
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to make workplaces safer and more efficient. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://bissafety.ca/careers/
+        title: Careers | BIS Safety Software Canada
+        publisher: BIS Safety Software
+        accessed: 2027-01-01
+        kind: company
+        quote: For 20+ years , we’ve been on a mission to make workplaces safer and more efficient with
+          cutting-edge technology.

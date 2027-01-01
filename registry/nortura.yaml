@@ -1,0 +1,48 @@
+id: nortura
+name: Nortura
+country: NO
+website: https://www.nortura.no
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: farmer-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The home page says Nortura is a cooperative owned by about 15,200 Norwegian farmers.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nortura.no/
+        title: Nortura | Home
+        publisher: Nortura
+        accessed: 2026-12-31
+        kind: company
+        quote: Nortura er bondens eget selskap og et samvirke som eies av omlag 15 200 norske bønder.
+  market_pressure:
+    value: "low: owned by farmers"
+    tags:
+      - low
+    status: verified
+    summary: The home page says the cooperative is owned by Norwegian farmers. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nortura.no/
+        title: Nortura | Home
+        publisher: Nortura
+        accessed: 2026-12-31
+        kind: company
+        quote: Nortura er bondens eget selskap og et samvirke som eies av omlag 15 200 norske bønder.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the company works together to create good lives and an even better
+      tomorrow. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nortura.no/
+        title: Nortura | Home
+        publisher: Nortura
+        accessed: 2026-12-31
+        kind: company
+        quote: Vi jobber i lag - for å skape gode liv og en enda bedre morgendag

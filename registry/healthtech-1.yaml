@@ -1,0 +1,100 @@
+id: healthtech-1
+name: Healthtech 1
+country: XX
+website: https://www.healthtech1.uk
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  ownership:
+    value: investor-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about and careers pages say investors have backed the company. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.healthtech1.uk/about
+        title: About - Healthtech-1
+        publisher: Healthtech 1
+        accessed: 2026-12-31
+        kind: company
+        quote: The world's most influential investors have placed their bet on us.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The about page says outside investors have backed the company. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.healthtech1.uk/about
+        title: About - Healthtech-1
+        publisher: Healthtech 1
+        accessed: 2026-12-31
+        kind: company
+        quote: The world's most influential investors have placed their bet on us.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The about page states a mission to unlock access to healthcare and says the company was
+      founded as a place for people to do their best work; the careers page offers a learning
+      budget. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.healthtech1.uk/about
+        title: About - Healthtech-1
+        publisher: Healthtech 1
+        accessed: 2026-12-31
+        kind: company
+        quote: We're on a mission to unlock access to healthcare by navigating patients to the right place,
+          first time.
+      - url: https://www.healthtech1.uk/about
+        title: About - Healthtech-1
+        publisher: Healthtech 1
+        accessed: 2026-12-31
+        kind: company
+        quote: Healthtech-1 was founded to be a place where exceptional people can do their life’s best
+          work.
+      - url: https://www.healthtech1.uk/careers
+        title: Careers - Healthtech-1
+        publisher: Healthtech 1
+        accessed: 2026-12-31
+        kind: company
+        quote: Everyone has the budget they need for learning and development annually.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - data_entry
+    status: verified
+    summary: The product pages say its AI routes patient requests so clinicians spend less time on
+      admin, automates registrations to cut admin, and sends requests to an inbox for staff review.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.healthtech1.uk/bookable
+        title: Bookable - Healthtech-1
+        publisher: Healthtech 1
+        accessed: 2026-12-31
+        kind: company
+        quote: Bookable Navigator is powered by the Brain – doctor-developed AI that intelligently routes
+          requests so clinicians spend less time on admin and more on care.
+      - url: https://www.healthtech1.uk/bookable
+        title: Bookable - Healthtech-1
+        publisher: Healthtech 1
+        accessed: 2026-12-31
+        kind: company
+        quote: Bookable Search is powered by Automated Registrations – less admin, fewer errors, and more
+          time for what matters.
+      - url: https://www.healthtech1.uk/bookable
+        title: Bookable - Healthtech-1
+        publisher: Healthtech 1
+        accessed: 2026-12-31
+        kind: company
+        quote: All conversations land in your customisable inbox, sorted by AI, so you can keep track of
+          requests that require your review and control care.

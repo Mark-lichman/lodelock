@@ -1,0 +1,22 @@
+id: citig
+name: CITIG
+country: US
+website: https://citig.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder leads the company
+    tags:
+      - leads
+    status: verified
+    summary: The about page has the founder saying they founded the company and are its technology
+      leader. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://citig.com/about-us/
+        title: About Us – CITIG
+        publisher: CITIG
+        accessed: 2026-12-31
+        kind: company
+        quote: Twenty years ago, I founded CITIG to help people and businesses better utilize technology to
+          improve their personal and professional lives. I have over 25 years of experience in the
+          IT Services industry. I am the technology leader behind CITIG.

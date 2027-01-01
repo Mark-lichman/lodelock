@@ -1,0 +1,69 @@
+id: betterhelp
+name: BetterHelp
+country: US
+website: https://www.betterhelp.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: part of Teladoc Health
+    tags:
+      - parent
+    status: verified
+    summary: The careers page says the company is a part of Teladoc Health. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.betterhelp.com/careers/
+        title: Careers | Betterhelp
+        publisher: BetterHelp
+        accessed: 2026-12-31
+        kind: company
+        quote: BetterHelp (a part of Teladoc Health) respects your privacy and is committed to maintaining
+          the confidentiality and security of your personal information.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The pages state why the company was founded, commit to expanding access to therapy
+      globally, and describe leave for staff and their families. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.betterhelp.com/about/
+        title: About Us - The Largest Online Therapy Provider | BetterHelp
+        publisher: BetterHelp
+        accessed: 2026-12-31
+        kind: company
+        quote: BetterHelp was founded in 2013 to remove the traditional barriers to therapy and make mental
+          health care more accessible to everyone.
+      - url: https://www.betterhelp.com/about/
+        title: About Us - The Largest Online Therapy Provider | BetterHelp
+        publisher: BetterHelp
+        accessed: 2026-12-31
+        kind: company
+        quote: As the unmet need for mental health services continues to grow, BetterHelp is committed to
+          expanding access to therapy globally.
+      - url: https://www.betterhelp.com/careers/
+        title: Careers | Betterhelp
+        publisher: BetterHelp
+        accessed: 2026-12-31
+        kind: company
+        quote: Family comes first. Our ultra-flexible PTO and generous parental leave ensure your whole
+          family is welcome and supported.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The therapist page says AI-supported tools help reduce documentation time. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.betterhelp.com/counselor_application/
+        title: Find Online Therapy Jobs With The Leader In Online Therapy | BetterHelp
+        publisher: BetterHelp
+        accessed: 2026-12-31
+        kind: company
+        quote: Streamlined workflows and AI-supported tools help reduce documentation time.

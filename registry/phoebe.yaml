@@ -1,0 +1,34 @@
+id: phoebe
+name: Phoebe
+country: US
+website: https://phoebe.work
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page lists venture firms as the company's investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.phoebe.work/about
+        title: About Us | Phoebe
+        publisher: Phoebe
+        accessed: 2026-12-31
+        kind: company
+        quote: Our Investors Quiet Capital Slow Ventures Moxxie
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company lists venture firms among its investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.phoebe.work/about
+        title: About Us | Phoebe
+        publisher: Phoebe
+        accessed: 2026-12-31
+        kind: company
+        quote: Our Investors Quiet Capital Slow Ventures Moxxie

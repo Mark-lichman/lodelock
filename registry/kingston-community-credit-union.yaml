@@ -1,0 +1,67 @@
+id: kingston-community-credit-union
+name: Kingston Community Credit Union
+country: CA
+website: https://www.kccu.ca
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The credit union says it is a member-owned, democratically operated financial cooperative.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://kccu.ca/about/our-history/
+        title: Our History - Kingston Community Credit Union
+        publisher: Kingston Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Kingston Community Credit Union Ltd. (KCCU) is a full-service, member-owned, and
+          democratically operated financial cooperative open to those who work or reside in Ontario.
+  market_pressure:
+    value: member-owned
+    tags:
+      - low
+    status: verified
+    summary: The credit union says it is owned by its members. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://kccu.ca/about/our-history/
+        title: Our History - Kingston Community Credit Union
+        publisher: Kingston Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Kingston Community Credit Union Ltd. (KCCU) is a full-service, member-owned, and
+          democratically operated financial cooperative open to those who work or reside in Ontario.
+  capital_allocation:
+    value: pays dividends to members from profits
+    tags:
+      - returns
+    status: verified
+    summary: The credit union says it pays dividends to members based on the previous year's profits.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://kccu.ca/about/member-benefits/
+        title: Member Benefits - Kingston Community Credit Union
+        publisher: Kingston Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: KCCU shares its profits with its members. Each year, members have been paid above average
+          dividends (6% in 2024) on their member shares, a service charge rebate (5% in 2024) and
+          access to service-charge free accounts for all ages.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The credit union states its mission is to foster members' financial health using
+      co-operative principles. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://kccu.ca/about/become-a-member/mission-vision-values/
+        title: Mission | Vision | Values - Kingston Community Credit Union
+        publisher: Kingston Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Kingston Community Credit Union's mission is to foster the financial health of members by
+          delivering outstanding and affordable financial services using co-operative principles

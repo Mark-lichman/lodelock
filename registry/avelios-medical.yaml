@@ -1,0 +1,36 @@
+id: avelios-medical
+name: Avelios Medical
+country: DE
+website: https://www.avelios.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company reports a 30 million euro Series A led by Sequoia Capital with Revent and HTGF.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.avelios.com/about
+        title: Über uns – Avelios
+        publisher: Avelios Medical
+        accessed: 2026-12-31
+        kind: company
+        quote: 30 Mio. € Series-A-Finanzierung unter der Führung von Sequoia Capital, gemeinsam mit Revent
+          und HTGF.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company reports a Series A led by a venture investor. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.avelios.com/about
+        title: Über uns – Avelios
+        publisher: Avelios Medical
+        accessed: 2026-12-31
+        kind: company
+        quote: 30 Mio. € Series-A-Finanzierung unter der Führung von Sequoia Capital, gemeinsam mit Revent
+          und HTGF.

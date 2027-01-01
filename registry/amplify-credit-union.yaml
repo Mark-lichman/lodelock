@@ -1,0 +1,34 @@
+id: amplify-credit-union
+name: Amplify Credit Union
+country: US
+website: https://www.goamplify.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned credit union
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the credit union is owned and controlled by its members. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.goamplify.com/about/
+        title: About Amplify - Community-Focused Credit Union | Amplify
+        publisher: Amplify Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Amplify Credit Union is owned and controlled by its members.
+  market_pressure:
+    value: low, owned by its members
+    tags:
+      - low
+    status: verified
+    summary: The about page says the credit union is owned and controlled by its members. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.goamplify.com/about/
+        title: About Amplify - Community-Focused Credit Union | Amplify
+        publisher: Amplify Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Amplify Credit Union is owned and controlled by its members.

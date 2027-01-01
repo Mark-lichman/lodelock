@@ -1,0 +1,22 @@
+id: revecore
+name: Revecore
+country: US
+website: https://revecore.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to help hospitals and health systems manage complexity and
+      protect earned revenue. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.revecore.com/company/about-revecore
+        title: About Revecore — Healthcare Revenue Cycle Experts | Revecore
+        publisher: Revecore
+        accessed: 2026-12-31
+        kind: company
+        quote: "Revecore’s leadership combines the knowledge and expertise necessary to fulfill our mission:
+          to help hospitals and health systems master complexity and protect every dollar of earned
+          revenue."

@@ -1,0 +1,73 @@
+id: demco
+name: DEMCO
+country: US
+website: https://demco.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned electric cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says the cooperative is owned by the people it serves. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://demco.org/cooperative-difference
+        title: The Cooperative Difference | DEMCO
+        publisher: DEMCO
+        accessed: 2026-12-31
+        kind: company
+        quote: As a not-for-profit electric distribution cooperative, we deliver electricity to homes and
+          businesses across our service area, and we’re owned by the people we serve.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: DEMCO says it is a not-for-profit electric distribution cooperative. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://demco.org/cooperative-difference
+        title: The Cooperative Difference | DEMCO
+        publisher: DEMCO
+        accessed: 2026-12-31
+        kind: company
+        quote: We are, and always will be, a locally owned not-for-profit electric distribution cooperative.
+  market_pressure:
+    value: "low: member-owned"
+    tags:
+      - low
+    status: verified
+    summary: The site says members own the cooperative and rates are not set to profit outside
+      investors. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://demco.org/cooperative-difference
+        title: The Cooperative Difference | DEMCO
+        publisher: DEMCO
+        accessed: 2026-12-31
+        kind: company
+        quote: As a not-for-profit cooperative, DEMCO does not set rates to generate profits for outside
+          investors or shareholders.
+      - url: https://demco.org/cooperative-difference
+        title: The Cooperative Difference | DEMCO
+        publisher: DEMCO
+        accessed: 2026-12-31
+        kind: company
+        quote: As a not-for-profit electric distribution cooperative, we deliver electricity to homes and
+          businesses across our service area, and we’re owned by the people we serve.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The site states a mission of enhancing quality of life for members, employees and
+      communities through energy service. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://demco.org/cooperative-difference
+        title: The Cooperative Difference | DEMCO
+        publisher: DEMCO
+        accessed: 2026-12-31
+        kind: company
+        quote: DEMCO’s mission is to enhance the quality of life for our members, employees, and communities
+          by safely providing reliable and competitively priced energy services.

@@ -1,0 +1,87 @@
+id: finite-state
+name: Finite State
+country: US
+website: https://finitestate.io
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company lists a Series C round with named investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://finitestate.io/media-inquiries
+        title: Press & Media Inquiries | Finite State Product Security Platform | Finite State
+        publisher: Finite State
+        accessed: 2026-12-31
+        kind: company
+        quote: "Funding: $27 million Series C (November 2026), led by private funds managed by The O.H.I.O.
+          Fund, with participation from CIBC Innovation Banking, Energy Impact Partners, Energize
+          Capital and National Grid Partners."
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company facts list a founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://finitestate.io/media-inquiries
+        title: Press & Media Inquiries | Finite State Product Security Platform | Finite State
+        publisher: Finite State
+        accessed: 2026-12-31
+        kind: company
+        quote: "Headquarters: Columbus, Ohio Founder & CEO: Matt Wyckhouse"
+  market_pressure:
+    value: investor backed
+    tags:
+      - medium
+    status: verified
+    summary: The company names outside investors in its latest funding round. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://finitestate.io/media-inquiries
+        title: Press & Media Inquiries | Finite State Product Security Platform | Finite State
+        publisher: Finite State
+        accessed: 2026-12-31
+        kind: company
+        quote: "Funding: $27 million Series C (November 2026), led by private funds managed by The O.H.I.O.
+          Fund, with participation from CIBC Innovation Banking, Energy Impact Partners, Energize
+          Capital and National Grid Partners."
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The company says agents do the work and the customer's people keep the decision. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://finitestate.io/
+        title: Finite State - The Autonomous Product Security OS for Connected Devices | Finite State
+        publisher: Finite State
+        accessed: 2026-12-31
+        kind: company
+        quote: Agents do the work. Your people own the decision.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: "The company states why it exists: to turn product security burdens into an automated,
+      evidence-backed workflow. Checked against the company's page, read in full on 2026-12-31."
+    sources:
+      - url: https://finitestate.io/about
+        title: About Finite State – Secure Every Device | Finite State
+        publisher: Finite State
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to turn that burden into an automated, evidence-backed workflow.
+      - url: https://finitestate.io/about
+        title: About Finite State – Secure Every Device | Finite State
+        publisher: Finite State
+        accessed: 2026-12-31
+        kind: company
+        quote: To help the teams building the world’s connected devices secure every release and
+          continuously prove it—without scaling manual effort.

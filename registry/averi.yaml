@@ -1,0 +1,35 @@
+id: averi
+name: AVERI
+country: US
+website: https://www.averi.org
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The site says AVERI is a 501(c)(3) non-profit organization. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.averi.org/
+        title: AVERI | Making frontier AI auditing effective and universal
+        publisher: AVERI
+        accessed: 2026-12-31
+        kind: company
+        quote: The AI Verification and Evaluation Research Institut e® ( AVERI, which rhymes with bravery)
+          is a 501(c)(3) US-based non-profit organization.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The organization states that its mission is to make frontier AI auditing effective and
+      universal. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.averi.org/about
+        title: About — AVERI
+        publisher: AVERI
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make frontier AI auditing effective and universal.

@@ -1,0 +1,34 @@
+id: pliant-therapeutics-inc
+name: Pliant Therapeutics, Inc.
+country: US
+website: https://pliantrx.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: A company announcement headline refers to a grant made under a Nasdaq listing rule. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://pliantrx.com/
+        title: Pliant Therapeutics
+        publisher: Pliant Therapeutics, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Pliant Therapeutics Announces Inducement Grant Under Nasdaq Listing Rule 5635(c)(4)
+  market_pressure:
+    value: listed on Nasdaq
+    tags:
+      - high
+    status: verified
+    summary: The company's announcement shows it is subject to Nasdaq listing rules. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://pliantrx.com/
+        title: Pliant Therapeutics
+        publisher: Pliant Therapeutics, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Pliant Therapeutics Announces Inducement Grant Under Nasdaq Listing Rule 5635(c)(4)

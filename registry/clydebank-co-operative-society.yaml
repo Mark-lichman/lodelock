@@ -1,0 +1,51 @@
+id: clydebank-co-operative-society
+name: Clydebank Co-operative Society
+country: GB
+website: https://www.realco-op.co.uk
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by its members
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the co-operative is locally owned by its members in the community.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://realco-op.co.uk/about-us/
+        title: About Us | Clydebank Co-op
+        publisher: Clydebank Co-operative Society
+        accessed: 2026-12-31
+        kind: company
+        quote: Clydebank Co-operative locally owned by its members in the community, are committed to
+          offering quality goods and services at affordable prices to its customers.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The about page says the co-operative is owned by its members. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://realco-op.co.uk/about-us/
+        title: About Us | Clydebank Co-op
+        publisher: Clydebank Co-operative Society
+        accessed: 2026-12-31
+        kind: company
+        quote: Clydebank Co-operative locally owned by its members in the community, are committed to
+          offering quality goods and services at affordable prices to its customers.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the co-operative strives to enhance the lives of employees, members and
+      local families. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://realco-op.co.uk/about-us/
+        title: About Us | Clydebank Co-op
+        publisher: Clydebank Co-operative Society
+        accessed: 2026-12-31
+        kind: company
+        quote: By embracing the traditional values and principles of a real co-op we strive to enhance the
+          lives of our employees, members and families residing in the community we trade.

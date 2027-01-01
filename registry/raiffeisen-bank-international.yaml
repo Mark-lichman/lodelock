@@ -1,0 +1,50 @@
+id: raiffeisen-bank-international
+name: Raiffeisen Bank International
+country: AT
+website: https://www.rbinternational.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: majority held by Raiffeisen regional banks, rest listed shares
+    tags:
+      - cooperative
+      - public
+    status: verified
+    summary: The company page states that 61.17% is held by the Raiffeisen regional banks, whose
+      ownership chain leads to about 1.4 million members, and 38.83% is free float. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rbinternational.com/de/raiffeisen/rbi-group/ueber-uns.html
+        title: Über Raiffeisen Bank International
+        publisher: Raiffeisen Bank International
+        accessed: 2026-12-31
+        kind: company
+        quote: "38,83% der Raiffeisen Bank international sind im Streubesitz, 61,17% der Raiffeisen Bank
+          International sind im Besitz der Raiffeisen Landesbanken:"
+      - url: https://www.rbinternational.com/de/raiffeisen/rbi-group/ueber-uns.html
+        title: Über Raiffeisen Bank International
+        publisher: Raiffeisen Bank International
+        accessed: 2026-12-31
+        kind: company
+        quote: >-
+          8 Regionalbanken sind im Besitz von 270 Raiffeisenbanken
+
+          270 Raiffeisenbanken sind im Besitz von ca. 1,4 Mio. Mitgliedern (vor allem
+          Privatpersonen)
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: verified
+    summary: The company states that it is a listed company. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.rbinternational.com/de/investoren/governance.html
+        title: Corporate governance & Vergütungen
+        publisher: Raiffeisen Bank International
+        accessed: 2026-12-31
+        kind: company
+        quote: Als börsenotiertes Unternehmen bekennt sich die Raiffeisen Bank International zu den
+          Grundsätzen der guten und verantwortungsvollen Unternehmensführung, wie sie im
+          Österreichischen Corporate Governance Kodex niedergelegt sind, und verpflichtet sich zu
+          deren Einhaltung.

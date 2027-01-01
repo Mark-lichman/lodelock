@@ -1,0 +1,55 @@
+id: conduit-health
+name: Conduit Health
+country: US
+website: https://www.conduithealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the chief executive officer. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.conduithealth.com/about
+        title: About Conduit Health | The Easy Button for Home Healthcare Benefits
+        publisher: Conduit Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Natan Wise Chief Executive Officer & Co-founder Brings deep expertise in M&A and post-acute
+          benefits, having run 30+ acquisitions at JPMorgan and Essor before founding Conduit.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The about page says one clinician using the company's system clears many more
+      authorizations than a standard clinician. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.conduithealth.com/about
+        title: About Conduit Health | The Easy Button for Home Healthcare Benefits
+        publisher: Conduit Health
+        accessed: 2026-12-31
+        kind: company
+        quote: A standard clinician can clear a handful of these a day. One Conduit clinician with Care.OS
+          clears hundreds.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to make essential medical supplies accessible and
+      affordable for patients on Medicare or Medicaid. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.conduithealth.com/careers
+        title: Careers
+        publisher: Conduit Health
+        accessed: 2026-12-31
+        kind: company
+        quote: At Conduit Health, our mission is to make essential medical supplies accessible, affordable,
+          and effortless for every patient who relies on Medicare or Medicaid.

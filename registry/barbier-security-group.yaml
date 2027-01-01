@@ -1,0 +1,21 @@
+id: barbier-security-group
+name: Barbier Security Group
+country: US
+website: https://barbiersecuritygroup.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: family-owned
+    tags:
+      - family
+    status: verified
+    summary: The company describes itself as a family-owned regional security provider. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://barbiersecuritygroup.com/
+        title: Barbier Security Group
+        publisher: Barbier Security Group
+        accessed: 2026-12-31
+        kind: company
+        quote: As a family-owned, regional security provider, we combine the resources of a substantial
+          security organization with the personal attention and accountability our clients deserve.

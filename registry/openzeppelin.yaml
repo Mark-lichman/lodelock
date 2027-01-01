@@ -1,0 +1,21 @@
+id: openzeppelin
+name: OpenZeppelin
+country: GB
+website: https://openzeppelin.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: part of S&P Global
+    tags:
+      - parent
+    status: verified
+    summary: A company news release says OpenZeppelin is now a part of S&P Global. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.openzeppelin.com/news/openzeppelin-and-bitmine-to-launch-open-source-solutions-for-tokenized-deposits-and-funds-on-ethereum
+        title: OpenZeppelin and Bitmine to Launch Open Source Tokenization Solutions on Ethereum
+        publisher: OpenZeppelin
+        accessed: 2027-01-01
+        kind: company
+        quote: "OpenZeppelin, the security standard for onchain finance and now a part of S&P Global (NYSE:
+          SPGI), today announced it is partnering with Bitmine Immersion Technologies, Inc."

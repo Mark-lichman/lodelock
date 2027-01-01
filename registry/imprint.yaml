@@ -1,0 +1,36 @@
+id: imprint
+name: Imprint
+country: US
+website: https://www.imprint.co
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company raised money from named venture firms. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://imprint.co/about
+        title: Imprint - Modern co-branded credit cards
+        publisher: Imprint
+        accessed: 2026-12-31
+        kind: company
+        quote: We have raised over $200M from the best investors in the world, including Thrive Capital,
+          Kleiner Perkins, Ribbit Capital, and Khosla Ventures.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it has raised money from venture firms. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://imprint.co/about
+        title: Imprint - Modern co-branded credit cards
+        publisher: Imprint
+        accessed: 2026-12-31
+        kind: company
+        quote: We have raised over $200M from the best investors in the world, including Thrive Capital,
+          Kleiner Perkins, Ribbit Capital, and Khosla Ventures.

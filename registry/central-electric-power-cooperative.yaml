@@ -1,0 +1,53 @@
+id: central-electric-power-cooperative
+name: Central Electric Power Cooperative
+country: US
+website: https://cepc.net
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by its member distribution cooperatives
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says Central is owned by eight distribution cooperatives it delivers power to.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cepc.net/about-us
+        title: About Us | Central Electric Power Cooperative
+        publisher: Central Electric Power Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Central is owned by and delivers power to eight distribution cooperatives covering a 22,000
+          square mile area in central Missouri.
+  market_pressure:
+    value: "low: owned by member cooperatives"
+    tags:
+      - low
+    status: verified
+    summary: The site says Central is owned by the distribution cooperatives it serves. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cepc.net/about-us
+        title: About Us | Central Electric Power Cooperative
+        publisher: Central Electric Power Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Central is owned by and delivers power to eight distribution cooperatives covering a 22,000
+          square mile area in central Missouri.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The site states a mission to serve member cooperatives with generation and transmission
+      systems and long-term rate stability. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://cepc.net/about-us
+        title: About Us | Central Electric Power Cooperative
+        publisher: Central Electric Power Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Central Electric Power Cooperative exists to serve the needs of its member cooperatives by
+          providing excellent electric generation and transmission systems and long-term rate
+          stability in a competitive environment.

@@ -1,0 +1,87 @@
+id: instride-health
+name: InStride Health
+country: US
+website: https://www.instride.health
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: Two co-founders say why they founded the company. The careers page says how it supports its
+      staff and commits to career growth through InStride Academy and promoting from within. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.instride.health/our-story
+        title: About InStride Health
+        publisher: InStride Health
+        speaker: Mona Potter, Chief Medical Strategy Officer and Co-founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: As a clinician and parent, I co-founded InStride to make sure we are doing right by kids and
+          families struggling with anxiety and OCD.
+      - url: https://www.instride.health/our-story
+        title: About InStride Health
+        publisher: InStride Health
+        speaker: Kathryn Boger, Chief Clinical Officer and Co-founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: I was tired of watching families sit on long treatment waitlists while their child’s symptoms
+          worsened. InStride provides children and families with the right care when they need it
+          most.
+      - url: https://www.instride.health/about-us/careers
+        title: InStride Health Careers
+        publisher: InStride Health
+        accessed: 2026-12-31
+        kind: company
+        quote: To be the nation’s most trusted provider of anxiety and OCD care for young people.
+      - url: https://www.instride.health/about-us/careers
+        title: InStride Health Careers
+        publisher: InStride Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Real support, meaningful benefits, and room to grow, because how we support you shapes how
+          you show up for patients.
+      - url: https://www.instride.health/our-story
+        title: About InStride Health
+        publisher: InStride Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Career growth is built in through InStride Academy and a commitment to promoting from within.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+        - augments_workers
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The story page says all clinical decisions are made by clinicians and that technology,
+      including AI, supports the care team. The careers page says its AI tools support coordination
+      and documentation so clinicians can focus on care, and that AI in hiring does not replace
+      human judgment. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.instride.health/our-story
+        title: About InStride Health
+        publisher: InStride Health
+        accessed: 2026-12-31
+        kind: company
+        quote: All clinical decisions at InStride are made by a therapist, an exposure coach, or a
+          psychiatrist. That doesn't change as the program grows.
+      - url: https://www.instride.health/about-us/careers
+        title: InStride Health Careers
+        publisher: InStride Health
+        accessed: 2026-12-31
+        kind: company
+        quote: InStride's purpose-built platform and AI tools support coordination, documentation, and
+          operations so clinicians and staff can focus on what matters.
+      - url: https://www.instride.health/about-us/careers
+        title: InStride Health Careers
+        publisher: InStride Health
+        accessed: 2026-12-31
+        kind: company
+        quote: All hiring decisions are made by our recruiting and hiring teams, and we do not use AI to
+          replace human judgment or to autonomously disqualify candidates.

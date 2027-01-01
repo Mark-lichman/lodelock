@@ -1,0 +1,21 @@
+id: lineate
+name: Lineate
+country: US
+website: https://lineate.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that it was founded to help companies manage large amounts of data and
+      user growth. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lineate.com/who-we-are
+        title: About Lineate | AI-Ready Data Engineering
+        publisher: Lineate
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2002, Lineate was founded with a mission to help companies manage vast amounts of data and
+          user growth.

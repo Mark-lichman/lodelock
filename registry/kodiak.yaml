@@ -1,0 +1,83 @@
+id: kodiak
+name: Kodiak
+country: US
+website: https://kodiak.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The company page says its shares trade on Nasdaq. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://kodiak.ai/company
+        title: "Kodiak AI: the Physical AI company, leaders and history"
+        publisher: Kodiak
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 2018 as Kodiak Robotics, we’re based in Mountain View, California, and trade on
+          Nasdaq as KDK.
+  market_pressure:
+    value: listed on Nasdaq
+    tags:
+      - high
+    status: verified
+    summary: The company's shares are listed on Nasdaq. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://kodiak.ai/company
+        title: "Kodiak AI: the Physical AI company, leaders and history"
+        publisher: Kodiak
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 2018 as Kodiak Robotics, we’re based in Mountain View, California, and trade on
+          Nasdaq as KDK.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page says the founder has been CEO since founding the company. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://kodiak.ai/company
+        title: "Kodiak AI: the Physical AI company, leaders and history"
+        publisher: Kodiak
+        accessed: 2026-12-31
+        kind: company
+        quote: Don Burnette has served as Kodiak AI’s CEO since he founded the company in April 2018.
+  automation_stance:
+    product:
+      tags:
+        - replaces_roles
+      replaces:
+        - driving
+    status: verified
+    summary: The company says its driverless system runs trucking routes without a human in the cab.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://kodiak.ai/news/kodiak-launches-driverless-highway-service-ikea
+        title: Kodiak Launches Daily Driverless Highway Service | Kodiak AI
+        publisher: Kodiak
+        accessed: 2026-12-31
+        kind: company
+        quote: Inter IKEA Group (“IKEA”) is Kodiak’s first driverless customer and with this launch, Kodiak
+          now conducts driverless operations for them every day between Dallas and Houston, without
+          a human inside the cab.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: A founder's post states why the company was founded. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://kodiak.ai/news/interstate-2-0-driverless-trucking
+        title: "Welcome to Interstate 2.0: Driverless Trucking | Kodiak AI"
+        publisher: Kodiak
+        accessed: 2026-12-31
+        kind: company
+        quote: I founded Kodiak in 2018 because I saw a massive opportunity for autonomous driving
+          technology to improve road safety and solve some of America’s most urgent economic needs.

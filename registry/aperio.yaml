@@ -1,0 +1,22 @@
+id: aperio
+name: Aperio
+country: US
+website: https://aperioglobal.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to unite people committed to solving difficult problems
+      through technological innovation. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://aperioglobal.com/career/
+        title: Careers | Aperio Global
+        publisher: Aperio
+        accessed: 2026-12-31
+        kind: company
+        quote: “Aperio Global was founded to unite individuals committed to solving difficult problems with
+          a dedication to technological innovation.”

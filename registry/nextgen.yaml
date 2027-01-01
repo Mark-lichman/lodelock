@@ -1,0 +1,36 @@
+id: nextgen
+name: Nextgen
+country: US
+website: https://www.nextgen.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company's purpose. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.nextgen.com/company/about-us
+        title: About Us | NextGen Healthcare
+        publisher: Nextgen
+        accessed: 2026-12-31
+        kind: company
+        quote: To simplify the business of ambulatory care.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The home page describes clinical AI aimed at ending after-hours charting for clinicians.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nextgen.com/
+        title: Cloud EHR &amp; PM for Specialty Practices | NextGen
+        publisher: Nextgen
+        accessed: 2026-12-31
+        kind: company
+        quote: End after-hours charting with powerful clinical AI.

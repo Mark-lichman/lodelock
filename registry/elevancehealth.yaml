@@ -1,0 +1,40 @@
+id: elevancehealth
+name: Elevancehealth
+country: US
+website: https://www.elevancehealth.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - customer_support
+    status: verified
+    summary: The page says AI is used to help service teams access information and gives them time to
+      relate to the people they serve, rather than replacing the human touch. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.elevancehealth.com/
+        title: Elevance Health | Advancing Health Beyond Healthcare
+        publisher: Elevancehealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Rather than replacing the human touch in the customer experience, at Elevance Health, AI
+          strengthens it. By helping service teams more easily access information, AI also gives
+          them the time to better relate to the health situations of the people they serve.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The page states the company's purpose as improving the health of humanity. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.elevancehealth.com/
+        title: Elevance Health | Advancing Health Beyond Healthcare
+        publisher: Elevancehealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Elevance Health brings together the concepts of elevate and advance, exemplified by our bold
+          purpose of improving the health of humanity.

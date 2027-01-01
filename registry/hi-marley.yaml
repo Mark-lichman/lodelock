@@ -1,0 +1,22 @@
+id: hi-marley
+name: Hi Marley
+country: US
+website: https://himarley.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The story page says the company was founded to transform the insurance industry and to
+      create a strong workplace culture. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.himarley.com/company/our-story
+        title: Our Story — Hi Marley
+        publisher: Hi Marley
+        accessed: 2027-01-01
+        kind: company
+        quote: "Hi Marley was founded with two goals: to transform the insurance industry and create the
+          best workplace culture team members have ever experienced."

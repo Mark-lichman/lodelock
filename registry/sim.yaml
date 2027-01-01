@@ -1,0 +1,40 @@
+id: sim
+name: Sim
+country: US
+website: https://www.sim.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says a venture investor led the company's Series A. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.sim.ai/about
+        title: About | Sim
+        publisher: Sim
+        accessed: 2026-12-31
+        kind: company
+        quote: Standard Capital led our $7.5M Series A in November 2025.
+      - url: https://www.sim.ai/careers
+        title: Careers | Sim
+        publisher: Sim
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 2025 and backed by Standard Capital and Y Combinator.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says it is backed by named investors. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.sim.ai/careers
+        title: Careers | Sim
+        publisher: Sim
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 2025 and backed by Standard Capital and Y Combinator.

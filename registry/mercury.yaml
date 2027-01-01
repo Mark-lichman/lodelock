@@ -1,0 +1,48 @@
+id: mercury
+name: Mercury
+country: US
+website: https://mercury.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company is backed by venture capitalists, angel investors and
+      community members. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://mercury.com/about
+        title: About Mercury | The art of simplified finances
+        publisher: Mercury
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re backed by top-tier venture capitalists, angel investors, and 2,500+ community members.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company says venture capitalists back it. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://mercury.com/about
+        title: About Mercury | The art of simplified finances
+        publisher: Mercury
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re backed by top-tier venture capitalists, angel investors, and 2,500+ community members.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to make banking better for ambitious endeavors. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://mercury.com/about
+        title: About Mercury | The art of simplified finances
+        publisher: Mercury
+        accessed: 2026-12-31
+        kind: company
+        quote: So Mercury was founded with the idea of making banking better for ambitious endeavors.

@@ -1,0 +1,22 @@
+id: metalenz
+name: Metalenz
+country: US
+website: https://metalenz.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The company states a mission to make new information in light accessible to billions of
+      devices. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://metalenz.com/about-us/
+        title: About Metalenz | New Perception for People and Machines
+        publisher: Metalenz
+        accessed: 2026-12-31
+        kind: company
+        quote: Metalenz is a fabless semiconductor optics company on a mission to make new information in
+          light accessible to billions of devices.

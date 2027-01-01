@@ -1,0 +1,37 @@
+id: neuroscale-ai
+name: Neuroscale AI
+country: US
+website: https://neuroscale.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - recruiting
+    status: verified
+    summary: The company says its product runs and scores video interviews so the customer's team meets
+      only the strongest candidates. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.neuroscale.ai/
+        title: Arbi | AI infrastructure for hiring
+        publisher: Neuroscale AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Arbi schedules and runs structured video interviews, then scores every answer, so your team
+          only meets the strongest candidates.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states it is on a mission to fill the world's most important roles. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.neuroscale.ai/careers
+        title: Careers | Arbi
+        publisher: Neuroscale AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Neuroscale is on a mission to fill the world’s most important roles.

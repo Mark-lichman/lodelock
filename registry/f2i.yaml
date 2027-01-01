@@ -1,0 +1,23 @@
+id: f2i
+name: F2i
+country: IT
+website: https://www.f2isgr.it
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of turning investors' money into real economy projects that
+      create sustainable value and promote economic and social progress. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.f2isgr.it/en/about-us.html
+        title: About us - F2i Sgr
+        publisher: F2i
+        accessed: 2026-12-31
+        kind: company
+        quote: F2i's mission is to transform the financial resources entrusted by investors into real
+          economy projects, capable of generating sustainable value over time and promoting economic
+          growth and social progress in the territories in which the investee companies operate.

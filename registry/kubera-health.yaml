@@ -1,0 +1,40 @@
+id: kubera-health
+name: Kubera Health
+country: US
+website: https://www.kuberahealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the mission is to improve the financial health and decision-making of
+      organizations that work on human health. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.kuberahealth.com/about
+        title: Meet the Team Behind Kubera Health
+        publisher: Kubera Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to improve the financial health and decision-making of organizations dedicated
+          to improving human health.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: extracted
+    summary: The company says it builds its product AI-natively and uses AI to better the human
+      experience rather than to replace it. Found by Claude on the company's own pages. Not yet read
+      by a maintainer.
+    sources:
+      - url: https://www.kuberahealth.com/about
+        title: Meet the Team Behind Kubera Health
+        publisher: Kubera Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We are building every part of our product AI-natively and believe in using AI to better the
+          human experience rather than as a replacement for it.

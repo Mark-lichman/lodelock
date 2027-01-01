@@ -1,0 +1,21 @@
+id: redgate
+name: Redgate
+country: GB
+website: https://www.red-gate.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - growth_culture
+    status: verified
+    summary: The benefits page says the company invests in learning and progression for its employees.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.red-gate.com/our-company/careers/benefits/
+        title: Careers At Redgate - Benefits
+        publisher: Redgate
+        accessed: 2026-12-31
+        kind: company
+        quote: "At Redgate, your career growth is incredibly important to us and we invest in opportunities
+          for learning and progression while providing support for you to reach your goals:"

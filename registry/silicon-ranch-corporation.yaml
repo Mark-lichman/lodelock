@@ -1,0 +1,21 @@
+id: silicon-ranch-corporation
+name: Silicon Ranch Corporation
+country: US
+website: https://www.siliconranch.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page identifies a co-founder as President and CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.siliconranch.com/company/
+        title: Company – Silicon Ranch
+        publisher: Silicon Ranch Corporation
+        accessed: 2026-12-31
+        kind: company
+        quote: Silicon Ranch Co-Founder, President, and CEO Reagan Farr is named a finalist for the Chief
+          Trailblazer of the Year Award at the 2026 Platts Global Energy Awards

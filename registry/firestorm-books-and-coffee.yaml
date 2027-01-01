@@ -1,0 +1,55 @@
+id: firestorm-books-and-coffee
+name: Firestorm Books & Coffee
+country: XX
+website: https://firestorm.coop
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: worker-owned collective
+    tags:
+      - cooperative
+      - employees
+    status: verified
+    summary: The about page says the store opened as a worker-owned, self-managed business. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://firestorm.coop/about
+        title: About Us | Firestorm Books
+        publisher: Firestorm Books & Coffee
+        accessed: 2026-12-31
+        kind: company
+        quote: We opened Firestorm Books in May of 2008 as a worker-owned and self-managed business.
+  capital_allocation:
+    value: reinvest all earnings
+    tags:
+      - reinvest
+    status: verified
+    summary: The about page says the collective will reinvest 100% of its earnings in the community once
+      it can sustain its labor at a livable wage. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://firestorm.coop/about
+        title: About Us | Firestorm Books
+        publisher: Firestorm Books & Coffee
+        accessed: 2026-12-31
+        kind: company
+        quote: The ownership structure we require precludes us from applying for 501(c)3 nonprofit status;
+          however, we are committed to a not-for-profit model and we will reinvest 100% of our
+          earnings in the community once we are able to sustain our labor at the equivalent of a
+          livable wage.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the collective's mission. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://firestorm.coop/about
+        title: About Us | Firestorm Books
+        publisher: Firestorm Books & Coffee
+        accessed: 2026-12-31
+        kind: company
+        quote: Firestorm's mission is to demonstrate the feasibility and desirability of a workplace based
+          on free cooperation.

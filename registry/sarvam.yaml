@@ -1,0 +1,21 @@
+id: sarvam
+name: Sarvam
+country: IN
+website: https://www.sarvam.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page says the company is building toward AI that is widely accessible to everyone
+      in India. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.sarvam.ai/about-us
+        title: About us | Sarvam AI
+        publisher: Sarvam
+        accessed: 2026-12-31
+        kind: company
+        quote: We're building toward a future where AI is widely accessible to everyone in India.

@@ -1,0 +1,20 @@
+id: black-forest-labs
+name: Black Forest Labs
+country: DE
+website: https://bfl.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page refers to a co-founder who is the CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://bfl.ai/careers
+        title: Careers | Black Forest Labs
+        publisher: Black Forest Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: Our co-founder and CEO urges G7 leaders to back open innovation.

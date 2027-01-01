@@ -1,0 +1,51 @@
+id: greenlite
+name: GreenLite
+country: US
+website: https://www.greenlite.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The company says it is backed by industry leaders and venture firms. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://greenlite.com/careers
+        title: Careers | GreenLite
+        publisher: GreenLite
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by industry leaders and top venture firms, we combine powerful software with deep
+          regulatory expertise to deliver faster, smarter building approvals.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company says venture firms back it. Found by Claude on the company's own pages. Not yet
+      read by a maintainer.
+    sources:
+      - url: https://greenlite.com/careers
+        title: Careers | GreenLite
+        publisher: GreenLite
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by industry leaders and top venture firms, we combine powerful software with deep
+          regulatory expertise to deliver faster, smarter building approvals.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a goal of letting builders and developers build without permitting
+      delays. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://greenlite.com/who-we-are
+        title: Who We Are | GreenLite
+        publisher: GreenLite
+        accessed: 2026-12-31
+        kind: company
+        quote: Our goal is for builders, developers and businesses to get back to the fundamental task of
+          building and developing, not get bogged down by permitting delays and endless waiting.

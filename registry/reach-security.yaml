@@ -1,0 +1,37 @@
+id: reach-security
+name: Reach Security
+country: US
+website: https://reach.security
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the company's CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.reach.security/company/about-us
+        title: About Reach Security | AI-Native Exposure Management
+        publisher: Reach Security
+        accessed: 2026-12-31
+        kind: company
+        quote: As CEO and Co-Founder of Reach Security, he draws on his experience at industry leaders like
+          Palo Alto Networks, where he guided the WildFire product from launch to over 60,000
+          customers.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help organizations close defensive gaps before attackers
+      use them. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.reach.security/company/about-us
+        title: About Reach Security | AI-Native Exposure Management
+        publisher: Reach Security
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help organizations close defensive gaps faster than attackers can exploit
+          them.

@@ -1,0 +1,20 @@
+id: openart-ai
+name: OpenArt AI
+country: US
+website: https://openart.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission of unlocking the world's creativity. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://openart.ai/about/
+        title: "About OpenArt: Our Story and Creators"
+        publisher: OpenArt AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Our Mission Unlocking the world’s creativity.

@@ -1,0 +1,51 @@
+id: federato
+name: Federato
+country: US
+website: https://federato.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is backed by investors, most recently in a Series D led by
+      Goldman Sachs. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.federato.ai/about
+        title: "About Federato: The AI-native platform that changes the way insurance work gets done"
+        publisher: Federato
+        accessed: 2026-12-31
+        kind: company
+        quote: Federato is backed by leading investors in finance and technology, most recently with Goldman
+          Sachs leading a $100M Series D investment .
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company has raised venture-stage funding from investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.federato.ai/about
+        title: "About Federato: The AI-native platform that changes the way insurance work gets done"
+        publisher: Federato
+        accessed: 2026-12-31
+        kind: company
+        quote: Federato is backed by leading investors in finance and technology, most recently with Goldman
+          Sachs leading a $100M Series D investment .
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to change the way insurance work gets done. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.federato.ai/about
+        title: "About Federato: The AI-native platform that changes the way insurance work gets done"
+        publisher: Federato
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to change the way insurance work gets done in order to drive more efficient,
+          equitable outcomes.

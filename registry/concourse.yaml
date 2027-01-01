@@ -1,0 +1,20 @@
+id: concourse
+name: Concourse
+country: US
+website: https://concoursetech.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to help government better serve all Americans. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.concoursetech.com/about
+        title: About Concourse — Government Software Built by People Who Served
+        publisher: Concourse
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help government better serve all Americans.

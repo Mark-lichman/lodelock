@@ -1,0 +1,51 @@
+id: digital-federal-credit-union
+name: Digital Federal Credit Union
+country: XX
+website: https://www.dcu.org
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: extracted
+    summary: The eligibility page says DCU is a cooperative owned and operated by and for its members.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.dcu.org/membership/member-eligibility.html
+        title: Member Eligibility | DCU
+        publisher: Digital Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: DCU is a not-for-profit cooperative owned and operated by and for our members.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: extracted
+    summary: The company says it is a not-for-profit cooperative. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.dcu.org/membership/member-eligibility.html
+        title: Member Eligibility | DCU
+        publisher: Digital Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: DCU is a not-for-profit cooperative owned and operated by and for our members.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: extracted
+    summary: The company says it is member owned and has no shareholders. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.dcu.org/membership/employer-partnership.html
+        title: Employer Partnership | DCU
+        publisher: Digital Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As DCU is member owned, has no shareholders for whom to drive a profit, we are able to give
+          everything we can back to your employees in the way of cutting edge technology,
+          competitive deposit and loan rates and low fees.

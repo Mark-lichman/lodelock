@@ -1,0 +1,20 @@
+id: runpod
+name: Runpod
+country: US
+website: https://www.runpod.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to build a launchpad for AI applications. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.runpod.io/
+        title: The AI Developer Cloud | Runpod
+        publisher: Runpod
+        accessed: 2026-12-31
+        kind: company
+        quote: Join our mission to build the launchpad for AI apps.

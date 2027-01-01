@@ -1,0 +1,51 @@
+id: actively-ai
+name: Actively AI
+country: US
+website: https://actively.ai
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company raised money from several venture investors. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.actively.ai/careers
+        title: Careers | Actively
+        publisher: Actively AI
+        accessed: 2027-01-01
+        kind: company
+        quote: $68M raised from Bain Capital Ventures, TCV, First Round Capital and First Harmonic.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture investors that funded it. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.actively.ai/careers
+        title: Careers | Actively
+        publisher: Actively AI
+        accessed: 2027-01-01
+        kind: company
+        quote: $68M raised from Bain Capital Ventures, TCV, First Round Capital and First Harmonic.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - sales_development
+    status: verified
+    summary: The company says its agents work accounts alongside sales staff and leaders. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.actively.ai/
+        title: Actively | AI lab building models and agents for GTM
+        publisher: Actively AI
+        accessed: 2027-01-01
+        kind: company
+        quote: Agents work every account around the clock, alongside your AEs, SDRs, AMs and leaders, in one
+          multiplayer interface.

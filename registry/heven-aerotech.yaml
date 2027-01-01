@@ -1,0 +1,52 @@
+id: heven-aerotech
+name: Heven AeroTech
+country: US
+website: https://hevenaerotech.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page names a venture firm as an early investor whose founder serves on the
+      board. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://hevenaerotech.com/company/
+        title: About Heven AeroTech | US Hydrogen Drone Manufacturer
+        publisher: Heven AeroTech
+        accessed: 2027-01-01
+        kind: company
+        quote: Founder of Texas Venture Partners, an early Heven investor who now serves on the
+          company&#039;s board, supporting its growth strategy and capital planning.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page lists the person who founded the company in 2019 as Founder and CEO.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://hevenaerotech.com/company/
+        title: About Heven AeroTech | US Hydrogen Drone Manufacturer
+        publisher: Heven AeroTech
+        accessed: 2027-01-01
+        kind: company
+        quote: Founder & CEO Former IDF combat officer and Stanford Graduate School of Business alum who
+          founded Heven in 2019 after witnessing Israel&#039;s struggle to counter low-tech aerial
+          threats, building the company into the world&#039;s first hydrogen-powered UAS unicorn.
+  market_pressure:
+    value: medium, venture investors
+    tags:
+      - medium
+    status: verified
+    summary: The company page names a venture firm as an early investor. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://hevenaerotech.com/company/
+        title: About Heven AeroTech | US Hydrogen Drone Manufacturer
+        publisher: Heven AeroTech
+        accessed: 2027-01-01
+        kind: company
+        quote: Founder of Texas Venture Partners, an early Heven investor who now serves on the
+          company&#039;s board, supporting its growth strategy and capital planning.

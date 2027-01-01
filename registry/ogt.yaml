@@ -1,0 +1,37 @@
+id: ogt
+name: OGT
+country: GB
+website: https://www.ogt.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: a Sysmex Group company
+    tags:
+      - parent
+    status: verified
+    summary: A news page says the company is part of the Sysmex Group. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ogt.com/about-us/news/ogt-announces-ivdr-certified-cytocell-fish-probes-for-chronic-lymphocytic-leukaemia-and-multiple-myeloma/
+        title: New IVDR FISH Probes for CLL and Multiple Myeloma
+        publisher: OGT
+        accessed: 2026-12-31
+        kind: company
+        quote: OGT, a Sysmex Group company, is a leading global provider of clinical and diagnostic genomic
+          solutions
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company exists to help genetic based medicine progress and improve
+      patients' lives. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ogt.com/about-us/
+        title: Find out about OGT
+        publisher: OGT
+        accessed: 2026-12-31
+        kind: company
+        quote: Our philosophy is simple – we exist so that genetic based medicine can continue to progress
+          and improve the lives of patients through the application of effective, accurate and
+          simple to use genetic analysis products; created for scientists, by scientists.

@@ -1,0 +1,50 @@
+id: helm-ai
+name: Helm.ai
+country: US
+website: https://helm.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says investment institutions back it and names A.Capital Ventures. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://helm.ai/about
+        title: AI software provider for automotive OEMs, Tier 1s, and robotics companies
+        publisher: Helm.ai
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re backed by leading investment institutions. A.CAPITAL VENTURES
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company says it is backed by investment institutions, including a venture firm. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://helm.ai/about
+        title: AI software provider for automotive OEMs, Tier 1s, and robotics companies
+        publisher: Helm.ai
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re backed by leading investment institutions. A.CAPITAL VENTURES
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make scalable autonomous driving a reality. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://helm.ai/careers
+        title: "Join our team: Advance autonomous driving technology at Helm.ai"
+        publisher: Helm.ai
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make scalable autonomous driving a reality by creating the most reliable
+          self-driving AI software and partnering with global automakers to deploy it in mass
+          production.

@@ -1,0 +1,20 @@
+id: turion-space
+name: Turion Space
+country: US
+website: https://turionspace.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a goal of hastening a self-sustaining space economy. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.turionspace.com/about
+        title: Turion Space
+        publisher: Turion Space
+        accessed: 2026-12-31
+        kind: company
+        quote: Our goal is to accelerate the day the space economy sustains itself.

@@ -1,0 +1,51 @@
+id: european-sleeper
+name: European Sleeper
+country: NL
+website: https://www.europeansleeper.eu
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: cooperative
+    tags:
+      - cooperative
+    status: extracted
+    summary: The home page says the company is run as a cooperative. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.europeansleeper.eu/
+        title: Discover Europe by Night Train with European Sleeper | European Sleeper
+        publisher: European Sleeper
+        accessed: 2026-12-31
+        kind: company
+        quote: European Sleeper is bringing night trains back to Europe, proudly run as a cooperative and
+          powered by passionate night train enthusiasts.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: extracted
+    summary: The page says the company is run as a cooperative. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.europeansleeper.eu/
+        title: Discover Europe by Night Train with European Sleeper | European Sleeper
+        publisher: European Sleeper
+        accessed: 2026-12-31
+        kind: company
+        quote: European Sleeper is bringing night trains back to Europe, proudly run as a cooperative and
+          powered by passionate night train enthusiasts.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states the company's mission is to bring night trains back to Europe. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.europeansleeper.eu/
+        title: Discover Europe by Night Train with European Sleeper | European Sleeper
+        publisher: European Sleeper
+        accessed: 2026-12-31
+        kind: company
+        quote: European Sleeper is bringing night trains back to Europe, proudly run as a cooperative and
+          powered by passionate night train enthusiasts.

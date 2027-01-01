@@ -1,0 +1,65 @@
+id: material-security
+name: Material Security
+country: US
+website: https://material.security
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is backed by a named venture investor. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://material.security/about
+        title: About Us and Leadership | Material Security
+        publisher: Material Security
+        accessed: 2026-12-31
+        kind: company
+        quote: We are backed by Andreesen Horowitz and protect the world’s fastest-growing and agile
+          companies like OpenAI, Figma, Mars, Lyft, MassMutual and more.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://material.security/about
+        title: About Us and Leadership | Material Security
+        publisher: Material Security
+        accessed: 2026-12-31
+        kind: company
+        quote: CO-FOUNDER & CEO Abhishek co-founded Material in 2017.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says a named venture investor backs it. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://material.security/about
+        title: About Us and Leadership | Material Security
+        publisher: Material Security
+        accessed: 2026-12-31
+        kind: company
+        quote: We are backed by Andreesen Horowitz and protect the world’s fastest-growing and agile
+          companies like OpenAI, Figma, Mars, Lyft, MassMutual and more.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it is on a mission to fight fundamental problems in email security.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://material.security/love
+        title: Security Community Love | Material Security
+        publisher: Material Security
+        accessed: 2026-12-31
+        kind: company
+        quote: We're on a mission to fight the most fundamental problems in email security and we're
+          grateful for the support of creative security leaders across the world.

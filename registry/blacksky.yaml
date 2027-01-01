@@ -1,0 +1,21 @@
+id: blacksky
+name: BlackSky
+country: US
+website: https://blacksky.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says why the company was founded. Checked against the company's page, read
+      in full on 2027-01-01.
+    sources:
+      - url: https://blacksky.com/company/
+        title: Company - BlackSky
+        publisher: BlackSky
+        accessed: 2027-01-01
+        kind: company
+        quote: BlackSky was founded to dramatically accelerate Earth observation from space for real-time
+          monitoring.

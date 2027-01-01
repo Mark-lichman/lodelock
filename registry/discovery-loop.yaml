@@ -1,0 +1,53 @@
+id: discovery-loop
+name: Discovery Loop
+country: XX
+website: https://www.discoveryloop.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - bold_goal
+    status: verified
+    summary: The page states a mission to build AI that automatically solves problems in machine
+      learning, science and engineering, and names the NAE Grand Challenges as a target. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.discoveryloop.com/
+        title: Discovery Loop — Continuous Exploration
+        publisher: Discovery Loop
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission is straightforward: we are building AI solutions that can automatically solve
+          important problems in machine learning, science, and engineering."
+      - url: https://www.discoveryloop.com/
+        title: Discovery Loop — Continuous Exploration
+        publisher: Discovery Loop
+        accessed: 2026-12-31
+        kind: company
+        quote: Ultimately, we are building systems capable of taking on National Academy of Engineering
+          (NAE) Grand Challenges—such as engineering better medicines, advancing health informatics,
+          making solar energy economical, providing access to clean water, securing cyberspace, and
+          engineering the tools of scientific discovery.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The page describes a future where a handful of people do research and engineering faster
+      and better than large teams do today. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.discoveryloop.com/
+        title: Discovery Loop — Continuous Exploration
+        publisher: Discovery Loop
+        accessed: 2026-12-31
+        kind: company
+        quote: Imagine a future where a handful of people can conduct scientific research and engineering
+          tasks much more rapidly, and with higher quality, than massive teams of scientists and
+          engineers do today.

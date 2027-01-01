@@ -1,0 +1,76 @@
+id: hived
+name: HIVED
+country: GB
+website: https://www.hived.space
+last_reviewed: 2026-12-31
+signals:
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The company says it is a B Corp certified business. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.hived.space/about-us
+        title: About HIVED | Modern delivery built for ecommerce brands
+        publisher: HIVED
+        accessed: 2026-12-31
+        kind: company
+        quote: HIVED is on the path of explosive growth, as one of the fastest growing startups in Europe
+          and a B Corp certified business.
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it is backed by climate and logistics investors and names them. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hived.space/about-us
+        title: About HIVED | Modern delivery built for ecommerce brands
+        publisher: HIVED
+        accessed: 2026-12-31
+        kind: company
+        quote: We are backed by leading global climate and logistics investors Planet A
+      - url: https://www.hived.space/careers
+        title: HIVED | Build your career at HIVED
+        publisher: HIVED
+        accessed: 2026-12-31
+        kind: company
+        quote: HIVED raised a $42m Series B, expanded into eight new UK cities along the South Coast
+  market_pressure:
+    value: "medium: investor backed"
+    tags:
+      - medium
+    status: verified
+    summary: The company says outside investors back it and it raised a Series B. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hived.space/about-us
+        title: About HIVED | Modern delivery built for ecommerce brands
+        publisher: HIVED
+        accessed: 2026-12-31
+        kind: company
+        quote: We are backed by leading global climate and logistics investors Planet A
+      - url: https://www.hived.space/careers
+        title: HIVED | Build your career at HIVED
+        publisher: HIVED
+        accessed: 2026-12-31
+        kind: company
+        quote: HIVED raised a $42m Series B, expanded into eight new UK cities along the South Coast
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a vision to move the delivery industry towards sustainable methods.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hived.space/about-us
+        title: About HIVED | Modern delivery built for ecommerce brands
+        publisher: HIVED
+        accessed: 2026-12-31
+        kind: company
+        quote: Our vision is to provide the best delivery experience around and accelerate the industry
+          transition towards innovative, tech-enabled and sustainable delivery methods.

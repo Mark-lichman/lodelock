@@ -1,0 +1,98 @@
+id: neon-health
+name: Neon Health
+country: US
+website: https://neonhealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The careers page says the company is funded by Silicon Valley venture capital firms and
+      strategic healthcare investors. Found by Claude on the company's own pages. Not yet read by a
+      maintainer.
+    sources:
+      - url: https://neonhealth.com/careers
+        title: Careers at Neon Health | Join Our Healthcare AI Team
+        publisher: Neon Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re funded by elite Silicon Valley VCs who've backed unicorns like DoorDash, Lyft, and
+          Mammoth Biosciences.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The careers page says the company is funded by Silicon Valley venture capital firms. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://neonhealth.com/careers
+        title: Careers at Neon Health | Join Our Healthcare AI Team
+        publisher: Neon Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re funded by elite Silicon Valley VCs who've backed unicorns like DoorDash, Lyft, and
+          Mammoth Biosciences.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - bold_goal
+      - world_mission
+    status: verified
+    summary: The careers page states a goal of building a $200B+ company and says that when the company
+      succeeds, patients access life-saving treatments without financial ruin. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://neonhealth.com/careers
+        title: Careers at Neon Health | Join Our Healthcare AI Team
+        publisher: Neon Health
+        accessed: 2026-12-31
+        kind: company
+        quote: On a mission to build a $200B+ company – on the scale of Palantir or ServiceNow – serving the
+          largest healthcare enterprises.
+      - url: https://neonhealth.com/careers
+        title: Careers at Neon Health | Join Our Healthcare AI Team
+        publisher: Neon Health
+        accessed: 2026-12-31
+        kind: company
+        quote: When Neon succeeds, patients access life-saving treatments without bankrupting their
+          families.
+  automation_stance:
+    product:
+      tags:
+        - replaces_roles
+        - sells_headcount_cuts
+        - human_in_loop
+      replaces:
+        - call_center
+    status: verified
+    summary: The home page sells AI workers that replace manual patient access workflows and calls,
+      cites a 70% reduction in human labor costs, and escalates complex cases to the customer's
+      team. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://neonhealth.com/
+        title: Neon Health | AI-powered patient access
+        publisher: Neon Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Replace your resource-intensive manual workflows with Neon’s AI workers.
+      - url: https://neonhealth.com/
+        title: Neon Health | AI-powered patient access
+        publisher: Neon Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Conversations that sound and reason like a trained agent—automating up to 98% of calls.
+      - url: https://neonhealth.com/
+        title: Neon Health | AI-powered patient access
+        publisher: Neon Health
+        accessed: 2026-12-31
+        kind: company
+        quote: 70% reduction in human labor costs
+      - url: https://neonhealth.com/
+        title: Neon Health | AI-powered patient access
+        publisher: Neon Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Complex cases escalate to your team, who tag outcomes to train the system further.

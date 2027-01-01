@@ -1,0 +1,21 @@
+id: hanwha-data-centers
+name: Hanwha Data Centers
+country: US
+website: https://www.hanwhadatacenters.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: backed by Hanwha Group
+    tags:
+      - parent
+    status: extracted
+    summary: The home page says the company is backed by Hanwha Group. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.hanwhadatacenters.com/
+        title: Hanwha Data Centers
+        publisher: Hanwha Data Centers
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Hanwha Group, we bring global innovation to every project

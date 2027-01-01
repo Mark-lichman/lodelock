@@ -1,0 +1,51 @@
+id: vitalize
+name: Vitalize
+country: US
+website: https://vitalize.care
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The blog says the company raised a Series A round led by an investment firm. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://vitalize.care/blog
+        title: Vitalize
+        publisher: Vitalize
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised a $31M Series A led by Oak HC/FT.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The blog says the company raised a venture Series A round. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://vitalize.care/blog
+        title: Vitalize
+        publisher: Vitalize
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised a $31M Series A led by Oak HC/FT.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says its AI scheduling product cuts the time clinical leaders spend on manual
+      staffing and scheduling tasks. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://vitalize.care/
+        title: Vitalize
+        publisher: Vitalize
+        accessed: 2026-12-31
+        kind: company
+        quote: Clinical leaders across the enterprise spend 70% less time on manual staffing and scheduling
+          tasks.

@@ -1,0 +1,51 @@
+id: versemedical
+name: Versemedical
+country: XX
+website: https://versemedical.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  ownership:
+    value: investor-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company is backed by investors in technology and healthcare. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://versemedical.com/about
+        title: About Verse Medical
+        publisher: Versemedical
+        accessed: 2026-12-31
+        kind: company
+        quote: Verse is backed by leading investors in technology and healthcare.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The about page says the company is backed by investors in technology and healthcare. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://versemedical.com/about
+        title: About Verse Medical
+        publisher: Versemedical
+        accessed: 2026-12-31
+        kind: company
+        quote: Verse is backed by leading investors in technology and healthcare.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company exists to bring a fragmented hospital-to-home process
+      together so care moves forward. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://versemedical.com/about
+        title: About Verse Medical
+        publisher: Versemedical
+        accessed: 2026-12-31
+        kind: company
+        quote: Verse is the AI system of action that brings those pieces together so care moves forward, and
+          the most critical days of recovery aren’t spent waiting for the system to catch up.

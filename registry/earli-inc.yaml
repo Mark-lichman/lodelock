@@ -1,0 +1,20 @@
+id: earli-inc
+name: Earli, Inc.
+country: US
+website: https://earli.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company's mission concerning cancer. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.earli.com/about
+        title: About
+        publisher: Earli, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Earli’s mission is to make cancer a benign experience, by turning cancer against itself.

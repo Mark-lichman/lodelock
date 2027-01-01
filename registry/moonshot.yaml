@@ -1,0 +1,21 @@
+id: moonshot
+name: Moonshot
+country: US
+website: https://www.moonshot.money
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it believes transformative financial opportunities should be accessible to
+      everyone. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.moonshot.money/about
+        title: About Moonshot | Moonshot
+        publisher: Moonshot
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe that transformative opportunities shouldn't be reserved for institutional
+          investors or the technologically elite, they should be accessible to everyone.

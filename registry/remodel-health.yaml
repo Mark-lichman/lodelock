@@ -1,0 +1,36 @@
+id: remodel-health
+name: Remodel Health
+country: US
+website: https://remodelhealth.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: investor-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company history says it raised more than $100 million from Oak HC/FT. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://remodelhealth.com/our-story
+        title: Our Story - Remodel Health
+        publisher: Remodel Health
+        accessed: 2027-01-01
+        kind: company
+        quote: At the end of 2024, Remodel Health raised more than $100 million to continue expanding in the
+          ICHRA market from Oak HC/FT.
+  market_pressure:
+    value: "medium: investor-backed"
+    tags:
+      - medium
+    status: verified
+    summary: The company reports a large raise from a named investment firm. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://remodelhealth.com/our-story
+        title: Our Story - Remodel Health
+        publisher: Remodel Health
+        accessed: 2027-01-01
+        kind: company
+        quote: At the end of 2024, Remodel Health raised more than $100 million to continue expanding in the
+          ICHRA market from Oak HC/FT.

@@ -1,0 +1,50 @@
+id: hempel-a-s
+name: Hempel A/S
+country: DK
+website: https://www.hempel.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: foundation-owned
+    tags:
+      - foundation
+    status: verified
+    summary: The career page says the company is owned by the Hempel Foundation. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hempel.com/about-us/career
+        title: Career | Hempel
+        publisher: Hempel A/S
+        accessed: 2026-12-31
+        kind: company
+        quote: Proudly owned by Hempel Foundation
+  market_pressure:
+    value: low, owned by a foundation
+    tags:
+      - low
+    status: verified
+    summary: The career page says the company is owned by a foundation. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hempel.com/about-us/career
+        title: Career | Hempel
+        publisher: Hempel A/S
+        accessed: 2026-12-31
+        kind: company
+        quote: Proudly owned by Hempel Foundation
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states the company's purpose of making the world last longer. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hempel.com/
+        title: We help protect your most valuable assets | Hempel
+        publisher: Hempel A/S
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          At Hempel we are guided by a bold purpose and shared call to action:
+          Make our world last longer, beautifully

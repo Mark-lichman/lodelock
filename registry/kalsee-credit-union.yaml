@@ -1,0 +1,90 @@
+id: kalsee-credit-union
+name: Kalsee Credit Union
+country: XX
+website: https://www.kalsee.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: member-owned
+    tags:
+      - cooperative
+    status: verified
+    summary: The join page says the credit union is member-owned. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.kalsee.com/connect/membership/how-to-join
+        title: Join | Michigan | Kalsee Credit Union
+        publisher: Kalsee Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a credit union, Kalsee is not-for-profit and member-owned, which means our focus is on
+          people, not profits.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The credit union says it is not-for-profit. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.kalsee.com/connect/membership/how-to-join
+        title: Join | Michigan | Kalsee Credit Union
+        publisher: Kalsee Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a credit union, Kalsee is not-for-profit and member-owned, which means our focus is on
+          people, not profits.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The credit union says it is owned by its members. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.kalsee.com/connect/membership/how-to-join
+        title: Join | Michigan | Kalsee Credit Union
+        publisher: Kalsee Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a credit union, Kalsee is not-for-profit and member-owned, which means our focus is on
+          people, not profits.
+  capital_allocation:
+    value: earnings go back to members
+    tags:
+      - reinvest
+    status: verified
+    summary: The credit union says its earnings go back into rates, fees and services for members.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kalsee.com/connect/membership/how-to-join
+        title: Join | Michigan | Kalsee Credit Union
+        publisher: Kalsee Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Every dollar we earn goes back into better rates, lower fees, and enhanced services that
+          directly benefit you.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The credit union states a mission of financial wellness and says it invests in its team.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kalsee.com/connect/about/careers
+        title: Careers & Hiring | Kalsee Credit Union | Michigan
+        publisher: Kalsee Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: To build relationships and cultivate financial wellness, empowering people to focus on what
+          matters.
+      - url: https://www.kalsee.com/connect/about/who-we-are
+        title: Who We Are | Kalsee Credit Union | Michigan
+        publisher: Kalsee Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We invest in our team with exceptional health coverage, low employee costs, comprehensive
+          wellness programs, and a culture that values every individual.

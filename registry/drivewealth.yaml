@@ -1,0 +1,20 @@
+id: drivewealth
+name: DriveWealth
+country: US
+website: https://www.drivewealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company's mission centres on democratizing access to financial
+      independence. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.drivewealth.com/company/careers/
+        title: Careers – DriveWealth
+        publisher: DriveWealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Democratizing access to financial independence is at the heart of DriveWealth’s mission.

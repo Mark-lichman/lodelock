@@ -1,0 +1,21 @@
+id: gooddata-ai
+name: GoodData.AI
+country: US
+website: https://www.gooddata.ai
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The company's page identifies its founder as its CEO. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.gooddata.ai/platform/agentic-analytics/
+        title: Agentic Analytics | GoodData.AI
+        publisher: GoodData.AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Roman Stanek , CEO and Founder of GoodData.AI

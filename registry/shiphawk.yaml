@@ -1,0 +1,21 @@
+id: shiphawk
+name: ShipHawk
+country: US
+website: https://shiphawk.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it is driven by a mission to make enterprise-grade fulfillment accessible
+      to every business. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://shiphawk.com/about/
+        title: ShipHawk | About Us | Shipping Software for eCommerce
+        publisher: ShipHawk
+        accessed: 2027-01-01
+        kind: company
+        quote: We continue to grow, driven by a mission to make enterprise-grade fulfillment accessible to
+          every business.

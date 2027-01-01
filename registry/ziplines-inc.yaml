@@ -1,0 +1,21 @@
+id: ziplines-inc
+name: Ziplines, Inc.
+country: US
+website: https://www.ziplines.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help individuals gain digital skills and experience for
+      their careers. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ziplines.com/about-us
+        title: Our Student First Approach | Ziplines Education
+        publisher: Ziplines, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help individuals gain the digital skills and experience they need to thrive
+          in careers they love.

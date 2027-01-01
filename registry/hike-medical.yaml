@@ -1,0 +1,93 @@
+id: hike-medical
+name: Hike Medical
+country: US
+website: https://www.hikemedical.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed (Series A)
+    tags:
+      - venture
+    status: extracted
+    summary: The careers page describes the company as a Series A company that has raised $22.5M. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.hikemedical.com/careers
+        title: Careers at Hike Medical | Build the Future of O&amp;P
+        publisher: Hike Medical
+        accessed: 2026-12-31
+        kind: company
+        quote: Early equity in a Series A company ($22.5M raised) building the platform device-based care
+          runs on.
+  market_pressure:
+    value: venture-backed (Series A)
+    tags:
+      - medium
+    status: extracted
+    summary: The careers page says the company has raised a Series A round. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.hikemedical.com/careers
+        title: Careers at Hike Medical | Build the Future of O&amp;P
+        publisher: Hike Medical
+        accessed: 2026-12-31
+        kind: company
+        quote: Early equity in a Series A company ($22.5M raised) building the platform device-based care
+          runs on.
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: On the careers page the co-founders say why they founded the company, and the page names a
+      goal of bionics by 2040. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hikemedical.com/careers
+        title: Careers at Hike Medical | Build the Future of O&amp;P
+        publisher: Hike Medical
+        speaker: Aadi Bhanti and Steven Chacko, co-founders
+        accessed: 2026-12-31
+        kind: leader
+        quote: We founded Hike because three generations of operators watched patients wait on tools that
+          were never built for device care.
+      - url: https://www.hikemedical.com/careers
+        title: Careers at Hike Medical | Build the Future of O&amp;P
+        publisher: Hike Medical
+        accessed: 2026-12-31
+        kind: company
+        quote: Insoles today. Full DME tomorrow. Bionics by 2040.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+        - clinical_documentation
+    status: verified
+    summary: The home page says its AI handles referral intake, document requests and draft notes so the
+      customer's team has less follow-up, with human review of the results and clinician review of
+      notes. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hikemedical.com/
+        title: Hike Medical | One System from Referral to Dispense
+        publisher: Hike Medical
+        accessed: 2026-12-31
+        kind: company
+        quote: Hike’s AI requests missing documents by fax and follows up by phone when a fax goes
+          unanswered, so your team has less follow-up to manage.
+      - url: https://www.hikemedical.com/
+        title: Hike Medical | One System from Referral to Dispense
+        publisher: Hike Medical
+        accessed: 2026-12-31
+        kind: company
+        quote: Hike checks the required documents before the visit. A human review team confirms the
+          results.
+      - url: https://www.hikemedical.com/
+        title: Hike Medical | One System from Referral to Dispense
+        publisher: Hike Medical
+        accessed: 2026-12-31
+        kind: company
+        quote: A guided workflow with AI Scribe generates Medicare-compliant documentation for you to review
+          before you leave the room.

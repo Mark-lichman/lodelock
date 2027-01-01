@@ -1,0 +1,22 @@
+id: houston-county-electric-cooperative
+name: Houston County Electric Cooperative
+country: US
+website: https://www.houstoncountyelec.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The cooperative's mission statement is to provide power in rural east Texas. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://houstoncountyelec.com/about-your-cooperative
+        title: About Your Cooperative | Houston County Electric Cooperative
+        publisher: Houston County Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          Houston County Electric Cooperative's Mission Statement:
+          Providing power for your way of life in rural east Texas.

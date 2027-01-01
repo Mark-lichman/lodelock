@@ -1,0 +1,20 @@
+id: cedar
+name: Cedar
+country: US
+website: https://cedar.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to let people easily and affordably pursue the care they need.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cedar.com/careers
+        title: Careers | Cedar
+        publisher: Cedar
+        accessed: 2026-12-31
+        kind: company
+        quote: Cedar’s mission is to empower us all to easily and affordably pursue the care we need.

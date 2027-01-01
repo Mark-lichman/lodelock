@@ -1,0 +1,21 @@
+id: envelio
+name: envelio
+country: DE
+website: https://envelio.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its goal since its founding is to change the energy system sustainably.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://envelio.com/career
+        title: Career at envelio - become part of our team!
+        publisher: envelio
+        accessed: 2027-01-01
+        kind: company
+        quote: As a software start-up in the energy industry , we were founded in 2017 and have been
+          pursuing a common goal ever since, we want to change the energy system sustainably .

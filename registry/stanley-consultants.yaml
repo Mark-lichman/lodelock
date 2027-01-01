@@ -1,0 +1,53 @@
+id: stanley-consultants
+name: Stanley Consultants
+country: US
+website: https://stanleyconsultants.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The about page says the firm is employee-owned. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://stanleyconsultants.com/about
+        title: About Us | Stanley Consultants
+        publisher: Stanley Consultants
+        accessed: 2027-01-01
+        kind: company
+        quote: Founded in 1913, Stanley Consultants is an employee-owned engineering and consulting firm
+          with a rich history of helping clients across the globe solve complex engineering,
+          architecture and design challenges.
+  market_pressure:
+    value: employee-owned
+    tags:
+      - low
+    status: verified
+    summary: The firm says it is employee-owned. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://stanleyconsultants.com/about
+        title: About Us | Stanley Consultants
+        publisher: Stanley Consultants
+        accessed: 2027-01-01
+        kind: company
+        quote: Founded in 1913, Stanley Consultants is an employee-owned engineering and consulting firm
+          with a rich history of helping clients across the globe solve complex engineering,
+          architecture and design challenges.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the firm was founded to improve lives in the communities where it works.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://stanleyconsultants.com/
+        title: Engineering Consultants | Stanley Consultants
+        publisher: Stanley Consultants
+        accessed: 2027-01-01
+        kind: company
+        quote: Stanley Consultants was founded over 110 years ago with the purpose of improving lives in the
+          communities where we live and work.

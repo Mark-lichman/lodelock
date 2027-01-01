@@ -1,0 +1,86 @@
+id: five-star-credit-union
+name: Five Star Credit Union
+country: US
+website: https://www.fivestarcu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page describes a credit union as a member-owned financial cooperative and says
+      Five Star is run by its members. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.fivestarcu.com/connect/about-five-star
+        title: About Us | AL & GA Credit Union History | Five Star Credit Union
+        publisher: Five Star Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: A credit union is a not-for-profit, member-owned, financial cooperative that serves its
+          members' needs.
+      - url: https://www.fivestarcu.com/connect/about-five-star
+        title: About Us | AL & GA Credit Union History | Five Star Credit Union
+        publisher: Five Star Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Five Star is a not-for-profit financial cooperative run by its members, not a bank.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The about page says credit unions are member-owned and have no shareholders seeking profit.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fivestarcu.com/connect/about-five-star
+        title: About Us | AL & GA Credit Union History | Five Star Credit Union
+        publisher: Five Star Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: A credit union is a not-for-profit, member-owned, financial cooperative that serves its
+          members' needs.
+      - url: https://www.fivestarcu.com/connect/about-five-star
+        title: About Us | AL & GA Credit Union History | Five Star Credit Union
+        publisher: Five Star Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Credit unions do not have shareholders that are looking for a profit every year.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The site says Five Star is a not-for-profit financial cooperative. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fivestarcu.com/connect/about-five-star
+        title: About Us | AL & GA Credit Union History | Five Star Credit Union
+        publisher: Five Star Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Five Star is a not-for-profit financial cooperative run by its members, not a bank.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The credit union states its purpose is to brighten the financial future of its communities
+      and says each employee gets a development plan. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.fivestarcu.com/jobs
+        title: Credit Union Career | AL GA Banking Job | Five Star Credit Union
+        publisher: Five Star Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: "At Five Star Credit Union, our purpose is simple: to brighten the financial future of the
+          communities we serve."
+      - url: https://www.fivestarcu.com/
+        title: Five Star Credit Union | AL GA Accounts & Loans | Online Banking
+        publisher: Five Star Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Each employee is given a professional development plan.

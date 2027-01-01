@@ -1,0 +1,21 @@
+id: inflection-ai
+name: Inflection AI
+country: US
+website: https://inflection.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company's public benefit mission. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://inflection.ai/about
+        title: Inflection AI | About
+        publisher: Inflection AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Our public benefit mission is to harness the power of AI to improve human well-being and
+          productivity.

@@ -1,0 +1,36 @@
+id: wade-trim
+name: Wade Trim
+country: US
+website: https://wadetrim.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The employee ownership page says the firm has been 100% employee owned since its beginning.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.wadetrim.com/about-us/employee-ownership/
+        title: Employee Ownership - Wade Trim
+        publisher: Wade Trim
+        accessed: 2027-01-01
+        kind: company
+        quote: Since our beginning, our firm has been 100% employee owned through a program that has grown
+          to include over 500 stockholders.
+  market_pressure:
+    value: employee-owned
+    tags:
+      - low
+    status: verified
+    summary: The firm says it is 100% employee owned. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://www.wadetrim.com/about-us/employee-ownership/
+        title: Employee Ownership - Wade Trim
+        publisher: Wade Trim
+        accessed: 2027-01-01
+        kind: company
+        quote: Since our beginning, our firm has been 100% employee owned through a program that has grown
+          to include over 500 stockholders.

@@ -1,0 +1,29 @@
+id: avride
+name: Avride
+country: US
+website: https://avride.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company is committed to making roads safer and more accessible and
+      has a vision of a safer, more sustainable world. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.avride.ai/about
+        title: Avride | About Us
+        publisher: Avride
+        accessed: 2026-12-31
+        kind: company
+        quote: At Avride, we are committed to making the roads safer and more accessible for everyone.
+      - url: https://www.avride.ai/about
+        title: Avride | About Us
+        publisher: Avride
+        accessed: 2026-12-31
+        kind: company
+        quote: Every product we develop, every test we conduct, and every service we launch is anchored in
+          our vision of creating a safer and more sustainable world with help of cutting-edge
+          technologies and breakthrough solutions.

@@ -1,0 +1,20 @@
+id: numerixs-quant
+name: NumerixS Quant
+country: CA
+website: https://numerixsquant.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make finance and technology more inclusive. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://numerixsquant.com/
+        title: NumerixS Quant -- Quant Strategies
+        publisher: NumerixS Quant
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to impact the world by making finance and technology more inclusive.

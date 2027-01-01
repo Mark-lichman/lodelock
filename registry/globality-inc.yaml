@@ -1,0 +1,21 @@
+id: globality-inc
+name: Globality, Inc.
+country: US
+website: https://globality.com
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The company says its AI makes decisions and negotiates while the customer's team reviews
+      and approves the final call. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.globality.com/negotiation/
+        title: Negotiation - Globality
+        publisher: Globality, Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: This is AI that makes decisions and negotiates, with your team reviewing award scenarios and
+          approving the final call.

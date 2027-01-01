@@ -1,0 +1,21 @@
+id: influxdata
+name: InfluxData
+country: US
+website: https://www.influxdata.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of helping developers work with time series data at any scale.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.influxdata.com/about/
+        title: About Us
+        publisher: InfluxData
+        accessed: 2026-12-31
+        kind: company
+        quote: "That's why we've spent more than ten years focused on a single mission: helping developers
+          collect, store, analyze, and act on time series data at any scale."

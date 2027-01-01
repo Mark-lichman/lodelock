@@ -1,0 +1,34 @@
+id: terminal
+name: Terminal
+country: CA
+website: https://withterminal.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page says the company raised a Series A led by Battery Ventures. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.withterminal.com/
+        title: Telematics Data Infrastructure | Terminal
+        publisher: Terminal
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised a $20M Series A led by Battery Ventures
+  market_pressure:
+    value: medium, venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it has venture investors. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.withterminal.com/
+        title: Telematics Data Infrastructure | Terminal
+        publisher: Terminal
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised a $20M Series A led by Battery Ventures

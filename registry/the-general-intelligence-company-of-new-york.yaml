@@ -1,0 +1,56 @@
+id: the-general-intelligence-company-of-new-york
+name: The General Intelligence Company of New York
+country: US
+website: https://generalintelligencecompany.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is backed by two named investment firms. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.generalintelligencecompany.com/about
+        title: General Intelligence Company | About
+        publisher: The General Intelligence Company of New York
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Compound & Acrew Capital
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture investors that back it. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.generalintelligencecompany.com/about
+        title: General Intelligence Company | About
+        publisher: The General Intelligence Company of New York
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Compound & Acrew Capital
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states a mission to enable one-person billion-dollar companies and a world
+      where anyone with an idea can start a business. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.generalintelligencecompany.com/about
+        title: General Intelligence Company | About
+        publisher: The General Intelligence Company of New York
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to enable the one-person one-billion dollar company.
+      - url: https://www.generalintelligencecompany.com/about
+        title: General Intelligence Company | About
+        publisher: The General Intelligence Company of New York
+        accessed: 2026-12-31
+        kind: company
+        quote: We're building a world where anyone with an idea can start a business.

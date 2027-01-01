@@ -1,0 +1,22 @@
+id: 9fin
+name: 9fin
+country: GB
+website: https://9fin.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - bold_goal
+    status: verified
+    summary: The company states a goal of becoming the top global provider of AI, data and analytics for
+      debt capital markets this decade. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://9fin.com/about
+        title: About us
+        publisher: 9fin
+        accessed: 2026-12-31
+        kind: company
+        quote: "We’re building toward a single goal: becoming the #1 global provider of AI , data, and
+          analytics for the debt capital markets — this decade!"

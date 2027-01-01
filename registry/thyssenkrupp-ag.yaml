@@ -1,0 +1,83 @@
+id: thyssenkrupp-ag
+name: thyssenkrupp AG
+country: DE
+website: https://www.thyssenkrupp.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on the Frankfurt stock exchange
+    tags:
+      - public
+    status: verified
+    summary: The company says it is a listed company in the MDAX, with shares traded in Frankfurt.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.thyssenkrupp.com/de/unternehmen
+        title: Das Unternehmen thyssenkrupp im Überblick
+        publisher: thyssenkrupp AG
+        accessed: 2026-12-31
+        kind: company
+        quote: "Als börsennotiertes Unternehmen ist thyssenkrupp im MDAX gelistet. Die thyssenkrupp Aktien
+          werden an der Börse in Frankfurt (Kürzel: TKA) sowie als American Depositary Receipts
+          (Kürzel: TKAMY) in den USA gehandelt."
+  market_pressure:
+    value: "high: listed on a stock exchange"
+    tags:
+      - high
+    status: verified
+    summary: The company's shares are listed in the MDAX and traded on the Frankfurt exchange. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.thyssenkrupp.com/de/unternehmen
+        title: Das Unternehmen thyssenkrupp im Überblick
+        publisher: thyssenkrupp AG
+        accessed: 2026-12-31
+        kind: company
+        quote: "Als börsennotiertes Unternehmen ist thyssenkrupp im MDAX gelistet. Die thyssenkrupp Aktien
+          werden an der Börse in Frankfurt (Kürzel: TKA) sowie als American Depositary Receipts
+          (Kürzel: TKAMY) in den USA gehandelt."
+  capital_allocation:
+    value: aims for reliable dividends alongside investment
+    tags:
+      - balanced
+    status: verified
+    summary: The company states that reliable dividend payment is a priority goal and forecasts
+      investments of 1.4 to 1.6 billion euros. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.thyssenkrupp.com/de/investor-relations/unternehmensstrategie/ziele
+        title: Ziele I thyssenkrupp
+        publisher: thyssenkrupp AG
+        accessed: 2026-12-31
+        kind: company
+        quote: Die verlässliche Zahlung einer Dividende bleibt ebenfalls ein vorrangiges Ziel.
+      - url: https://www.thyssenkrupp.com/de/investor-relations/unternehmensstrategie/prognose
+        title: Prognose I thyssenkrupp
+        publisher: thyssenkrupp AG
+        accessed: 2026-12-31
+        kind: company
+        quote: Die Investitionen werden voraussichtlich zwischen 1.400 und 1.600 Mio. € liegen.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The company states a mission of shaping the future with its customers and says it supports
+      its employees' professional and personal development. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.thyssenkrupp.com/de/unternehmen/mission-und-unternehmenskultur
+        title: Mission & Unternehmenskultur I thyssenkrupp
+        publisher: thyssenkrupp AG
+        accessed: 2026-12-31
+        kind: company
+        quote: Unsere Mission ist es, die Zukunft gemeinsam mit unseren Kund:innen aktiv zu gestalten.
+      - url: https://www.thyssenkrupp.com/de/unternehmen/mission-und-unternehmenskultur
+        title: Mission & Unternehmenskultur I thyssenkrupp
+        publisher: thyssenkrupp AG
+        accessed: 2026-12-31
+        kind: company
+        quote: Wir fördern die fachliche und persönliche Entwicklung unserer Mitarbeitenden gezielt und
+          schaffen verlässliche Rahmenbedingungen, die Wachstum, Eigenverantwortung und
+          kontinuierliches Lernen ermöglichen.

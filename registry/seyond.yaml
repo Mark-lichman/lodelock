@@ -1,0 +1,36 @@
+id: seyond
+name: Seyond
+country: US
+website: https://seyond.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The investor page says a co-founder has been chairman and chief executive officer since
+      2016. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://seyond.com/investor/
+        title: Investor - Seyond
+        publisher: Seyond
+        accessed: 2026-12-31
+        kind: company
+        quote: Dr. Bao Junwei is the co-founder of Seyond Ltd. and has been the Director, the chairman of
+          the Board and the chief executive officer of the company since November 2016,
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to design and mass produce high-performing LiDAR systems.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://seyond.com/about/
+        title: About Us | Seyond, a Leading Global LiDAR Company
+        publisher: Seyond
+        accessed: 2026-12-31
+        kind: company
+        quote: "Seyond™ is a LiDAR company defined by devotion to its mission: to design, build, and mass
+          produce the world’s highest-performing state-of-the-art LiDAR systems."

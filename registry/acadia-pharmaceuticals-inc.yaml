@@ -1,0 +1,37 @@
+id: acadia-pharmaceuticals-inc
+name: Acadia Pharmaceuticals Inc.
+country: US
+website: https://acadia.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: extracted
+    summary: The history page says the company completed an IPO and began trading on the Nasdaq under
+      the symbol ACAD. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://acadia.com/en-us/about/history
+        title: Our History | Acadia Pharmaceuticals
+        publisher: Acadia Pharmaceuticals Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Acadia completes its initial public offering (IPO) and begins trading on the NASDAQ Stock
+          Market under the symbol &#x201c;ACAD.&#x201d;
+  market_pressure:
+    value: listed on a stock exchange
+    tags:
+      - high
+    status: extracted
+    summary: The history page says the company's shares began trading on the Nasdaq. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://acadia.com/en-us/about/history
+        title: Our History | Acadia Pharmaceuticals
+        publisher: Acadia Pharmaceuticals Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Acadia completes its initial public offering (IPO) and begins trading on the NASDAQ Stock
+          Market under the symbol &#x201c;ACAD.&#x201d;

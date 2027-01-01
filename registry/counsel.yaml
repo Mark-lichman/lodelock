@@ -1,0 +1,55 @@
+id: counsel
+name: Counsel
+country: US
+website: https://www.counselhealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - world_mission
+      - founder_values
+      - people_commitment
+    status: verified
+    summary: The about page states the mission is to multiply the world's clinical capacity. A value
+      statement signed by the founder and CEO describes a culture of kindness, respect and
+      intellectual honesty and promises staff the best work of their lives. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.counselhealth.com/about
+        title: About Us | Counsel Health
+        publisher: Counsel
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to multiply the world's clinical capacity
+      - url: https://www.counselhealth.com/about
+        title: About Us | Counsel Health
+        publisher: Counsel
+        speaker: Dr. Muthu Alagappan, CEO and Founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: "It’s the company I’ve always wanted to work at: one where kindness and respect reign
+          supreme, and where your peers are among the most talented people you will will ever meet."
+      - url: https://www.counselhealth.com/about
+        title: About Us | Counsel Health
+        publisher: Counsel
+        speaker: Dr. Muthu Alagappan, CEO and Founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: At Counsel, we promise that you will do the best work of your life.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The home page says its medical AI works under physician oversight and that a physician
+      joins the conversation when treatment decisions are needed. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.counselhealth.com/
+        title: Chat With Medical AI and a Doctor Online | Counsel Health
+        publisher: Counsel
+        accessed: 2026-12-31
+        kind: company
+        quote: With Counsel, you get medical AI backed by physician oversight, ensuring safe, high-quality
+          care.

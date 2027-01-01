@@ -1,0 +1,28 @@
+id: nylas
+name: Nylas
+country: US
+website: https://www.nylas.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The company states why it exists and says it aims to support employee well-being. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nylas.com/company/about/
+        title: About Us | Nylas
+        publisher: Nylas
+        accessed: 2026-12-31
+        kind: company
+        quote: Nylas exists to be the infrastructure behind the next wave of intelligent SaaS -turning
+          communication data into context that AI agents can understand and act on.
+      - url: https://www.nylas.com/company/jobs/
+        title: Careers | Nylas
+        publisher: Nylas
+        accessed: 2026-12-31
+        kind: company
+        quote: At Nylas, we aim to support the safety, comfort, and well-being of our employees.

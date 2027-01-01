@@ -1,0 +1,34 @@
+id: le-chemiseur
+name: Le Chemiseur
+country: FR
+website: https://lechemiseur.fr
+last_reviewed: 2026-12-31
+signals:
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The site states that the company is B Corp certified. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://lechemiseur.fr/
+        title: Chemise sur mesure dès 99 € | IA & Garantie 100 jours
+        publisher: Le Chemiseur
+        accessed: 2026-12-31
+        kind: company
+        quote: LE CHEMISEUR® est certifié B Corp !
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: extracted
+    summary: The about page states the aim of enabling customers to be the best version of themselves.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://lechemiseur.fr/a-propos
+        title: À propos de LE CHEMISEUR®, certifié B Corp
+        publisher: Le Chemiseur
+        accessed: 2026-12-31
+        kind: company
+        quote: Vous permettre d’être la meilleure version de vous-même.

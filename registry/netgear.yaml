@@ -1,0 +1,21 @@
+id: netgear
+name: NETGEAR
+country: US
+website: https://www.netgear.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to unleash the full potential of connectivity. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.netgear.com/about/
+        title: What is NETGEAR | Company Info | NETGEAR
+        publisher: NETGEAR
+        accessed: 2026-12-31
+        kind: company
+        quote: At NETGEAR, our mission is to unleash the full potential of connectivity with intelligent
+          solutions that delight and protect.

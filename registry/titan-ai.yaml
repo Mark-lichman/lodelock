@@ -1,0 +1,64 @@
+id: titan-ai
+name: Titan AI
+country: US
+website: https://www.titanbanking.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says Entropy Ventures backs the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.titanbanking.ai/careers
+        title: "Careers: build the future of banking AI | Titan"
+        publisher: Titan AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Entropy Ventures. Named 2026 AI Startup of the Year by Tearsheet.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The careers page says Entropy Ventures backs the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.titanbanking.ai/careers
+        title: "Careers: build the future of banking AI | Titan"
+        publisher: Titan AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Entropy Ventures. Named 2026 AI Startup of the Year by Tearsheet.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The home page says its banking agents handle repetitive workflows with humans in the loop.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.titanbanking.ai/
+        title: Titan | AI purpose-built for banking
+        publisher: Titan AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Banking Agents for repetitive workflows. Always with humans in the loop.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to bring secure, banking-native AI to the financial system.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.titanbanking.ai/about
+        title: "About: AI built by and for bankers | Titan"
+        publisher: Titan AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to bring secure, banking-native AI to the financial system

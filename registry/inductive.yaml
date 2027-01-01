@@ -1,0 +1,40 @@
+id: inductive
+name: Inductive
+country: US
+website: https://inductive.bio
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it is supported by investors including a16z and Lux. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.inductive.bio/careers
+        title: Careers at Inductive | Join Our Drug Discovery Team
+        publisher: Inductive
+        accessed: 2026-12-31
+        kind: company
+        quote: Supported by leading investors at the intersection of technology and biotechnology—including
+          a16z and Lux—and with a world-class team of experts in drug discovery, machine learning
+          and software, Inductive Bio is quickly becoming the partner of choice for innovative
+          biopharma companies.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture investors that support it. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.inductive.bio/careers
+        title: Careers at Inductive | Join Our Drug Discovery Team
+        publisher: Inductive
+        accessed: 2026-12-31
+        kind: company
+        quote: Supported by leading investors at the intersection of technology and biotechnology—including
+          a16z and Lux—and with a world-class team of experts in drug discovery, machine learning
+          and software, Inductive Bio is quickly becoming the partner of choice for innovative
+          biopharma companies.

@@ -1,0 +1,65 @@
+id: charlottetown-farmers-market
+name: Charlottetown Farmers' Market
+country: CA
+website: https://charlottetownfarmersmarket.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: cooperative owned by its selling members
+    tags:
+      - cooperative
+    status: verified
+    summary: The home page says the co-operative is owned and run by the people who sell at the market.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://charlottetownfarmersmarket.com/
+        title: Charlottetown Farmers' Market
+        publisher: Charlottetown Farmers' Market
+        accessed: 2026-12-31
+        kind: company
+        quote: It is owned and run by the people who sell here.
+  market_pressure:
+    value: low, owned by its members
+    tags:
+      - low
+    status: verified
+    summary: The home page says the market is owned by the people who sell there. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://charlottetownfarmersmarket.com/
+        title: Charlottetown Farmers' Market
+        publisher: Charlottetown Farmers' Market
+        accessed: 2026-12-31
+        kind: company
+        quote: It is owned and run by the people who sell here.
+  legal_purpose:
+    value: not-for-profit co-operative
+    tags:
+      - nonprofit
+    status: verified
+    summary: The site says the market is a not-for-profit co-operative established under provincial law.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://charlottetownfarmersmarket.com/about/
+        title: About — Charlottetown Farmers' Market
+        publisher: Charlottetown Farmers' Market
+        accessed: 2026-12-31
+        kind: company
+        quote: The Charlottetown Farmers' Market is a not-for-profit co-operative established under the
+          Co-operative Associations Act of Prince Edward Island.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The site states the co-op's mission of offering a market where local farmers, makers and
+      artisans can sell their work. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://charlottetownfarmersmarket.com/
+        title: Charlottetown Farmers' Market
+        publisher: Charlottetown Farmers' Market
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to offer a market where local farmers, makers and artisans can sell what they
+          create, in a community-oriented, sustainable and forward-thinking environment for members,
+          vendors and customers alike.

@@ -1,0 +1,21 @@
+id: stride-build
+name: Stride Build
+country: XX
+website: https://www.stride.build
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: extracted
+    summary: The home page says the company builds autonomous agent workflows with human in the loop
+      points. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.stride.build/
+        title: Agentic AI Consulting for Regulated Industries | Stride
+        publisher: Stride Build
+        accessed: 2026-12-31
+        kind: company
+        quote: We build autonomous, production Agentic workflows with thoughtful human in the loop points.

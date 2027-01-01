@@ -1,0 +1,34 @@
+id: cerebras-systems
+name: Cerebras Systems
+country: US
+website: https://www.cerebras.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The company page says its shares began trading on Nasdaq. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cerebras.ai/company
+        title: About Cerebras | AI Inference and Wafer-Scale Computing
+        publisher: Cerebras Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: In May, Cerebras begins trading on Nasdaq under the ticker CBRS.
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: verified
+    summary: The company is listed on a stock exchange. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.cerebras.ai/company
+        title: About Cerebras | AI Inference and Wafer-Scale Computing
+        publisher: Cerebras Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: In May, Cerebras begins trading on Nasdaq under the ticker CBRS.

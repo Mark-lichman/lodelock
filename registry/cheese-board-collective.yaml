@@ -1,0 +1,28 @@
+id: cheese-board-collective
+name: Cheese Board Collective
+country: US
+website: https://cheeseboardcollective.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: worker-owned cooperative
+    tags:
+      - cooperative
+      - employees
+    status: verified
+    summary: The about page says the business is worker owned and a worker-owned cooperative. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cheeseboardcollective.coop/about-us/about-main/
+        title: Cheeseboard Collective
+        publisher: Cheese Board Collective
+        accessed: 2026-12-31
+        kind: company
+        quote: The Cheese Board Collective is a worker-owned cooperative.
+      - url: https://cheeseboardcollective.coop/about-us/about-main/
+        title: Cheeseboard Collective
+        publisher: Cheese Board Collective
+        accessed: 2026-12-31
+        kind: company
+        quote: In 1971, the two original owners sold their business to their employees and created a 100%
+          worker owned business of which they remained a part.

@@ -1,0 +1,43 @@
+id: leighton-media
+name: Leighton Media
+country: US
+website: https://www.leighton.media
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: family and employee owned
+    tags:
+      - family
+      - employees
+    status: verified
+    summary: The about page says the company is family and employee owned, with an employee stock
+      ownership plan. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.leighton.media/about/
+        title: About Leighton Media | Radio, Events & Branding Experts
+        publisher: Leighton Media
+        accessed: 2026-12-31
+        kind: company
+        quote: Family and Employee Owned
+      - url: https://www.leighton.media/about/
+        title: About Leighton Media | Radio, Events & Branding Experts
+        publisher: Leighton Media
+        accessed: 2026-12-31
+        kind: company
+        quote: Leighton Media is proud to be a certified employee-owned organization. Through our employee
+          stock ownership plan, our team members have a real stake in your success.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is employee owned through a stock ownership plan. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.leighton.media/about/
+        title: About Leighton Media | Radio, Events & Branding Experts
+        publisher: Leighton Media
+        accessed: 2026-12-31
+        kind: company
+        quote: Leighton Media is proud to be a certified employee-owned organization. Through our employee
+          stock ownership plan, our team members have a real stake in your success.

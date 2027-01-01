@@ -1,0 +1,20 @@
+id: spotter
+name: Spotter
+country: US
+website: https://spotter.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says creator growth is the company's mission. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.spotter.com/
+        title: "Spotter: Connect Brands with Top Creators for Real Impact"
+        publisher: Spotter
+        accessed: 2026-12-31
+        kind: company
+        quote: Creator growth is our mission.

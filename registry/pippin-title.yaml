@@ -1,0 +1,22 @@
+id: pippin-title
+name: Pippin Title
+country: US
+website: https://pippintitle.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded to change the way title search works using
+      technology and process management. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.pippintitle.com/about/
+        title: About Us | National Title Service Company | Pippin Title
+        publisher: Pippin Title
+        accessed: 2027-01-01
+        kind: company
+        quote: Pippin Title was founded with the mission to leverage advance technologies and process
+          management to change the way title search works.

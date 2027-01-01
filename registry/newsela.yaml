@@ -1,0 +1,21 @@
+id: newsela
+name: Newsela
+country: US
+website: https://newsela.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that it launched in 2013 with a mission of meaningful classroom learning
+      for every student. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://newsela.com/
+        title: Newsela | Content and assessment platform
+        publisher: Newsela
+        accessed: 2026-12-31
+        kind: company
+        quote: "Newsela launched in 2013 with a bold mission: Meaningful classroom learning for every
+          student, every day."

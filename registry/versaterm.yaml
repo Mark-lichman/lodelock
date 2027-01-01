@@ -1,0 +1,20 @@
+id: versaterm
+name: Versaterm
+country: CA
+website: https://versaterm.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it partners with agencies to advance safer communities through technology.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.versaterm.com/about/
+        title: About Versaterm
+        publisher: Versaterm
+        accessed: 2027-01-01
+        kind: company
+        quote: We partner with agencies to advance safer communities through technology that earns trust.

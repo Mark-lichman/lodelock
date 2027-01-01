@@ -1,0 +1,23 @@
+id: noah-medical
+name: Noah Medical
+country: XX
+website: https://www.noahmed.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to deliver clinical solutions through endoluminal
+      technologies that enhance patients' quality of life. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.noahmed.com/early-lung-cancer-diagnosis-with-precision-robotics-noah-medical
+        title: About
+        publisher: Noah Medical
+        accessed: 2026-12-31
+        kind: company
+        quote: Deliver adoptable clinical solutions through innovative endoluminal technologies, enhancing
+          quality of life for patients globally.

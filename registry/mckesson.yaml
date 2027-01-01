@@ -1,0 +1,144 @@
+id: mckesson
+name: Mckesson
+country: US
+website: https://www.mckesson.com
+last_reviewed: 2026-12-31
+signals:
+  layoffs:
+    status: claimed
+    summary: 7 WARN notices name Mckesson. Matched by the exact company name, so check that each notice
+      is this company.
+    events:
+      - date: 2016-12-31
+        count: 80
+        summary: WARN notice (closure) for McKesson Corporation, La Vista, NE, filed 2016-12-31.
+        status: claimed
+        sources:
+          - url: https://github.com/biglocalnews/warn-github-flow/blob/transformer/data/warn-transformer/processed/consolidated.csv
+            title: WARN notices from state records (NE)
+            publisher: Big Local News, Stanford University
+            accessed: 2026-12-31
+            kind: primary
+      - date: 2017-03-31
+        count: 67
+        summary: WARN notice for McKesson Corporation, La Crosse, WI, filed 2017-01-17.
+        status: claimed
+        sources:
+          - url: https://github.com/biglocalnews/warn-github-flow/blob/transformer/data/warn-transformer/processed/consolidated.csv
+            title: WARN notices from state records (WI)
+            publisher: Big Local News, Stanford University
+            accessed: 2026-12-31
+            kind: primary
+      - date: 2018-03-31
+        count: 102
+        summary: WARN notice for McKesson Corporation, Delran, NJ.
+        status: claimed
+        sources:
+          - url: https://github.com/biglocalnews/warn-github-flow/blob/transformer/data/warn-transformer/processed/consolidated.csv
+            title: WARN notices from state records (NJ)
+            publisher: Big Local News, Stanford University
+            accessed: 2026-12-31
+            kind: primary
+      - date: 2018-07-31
+        count: 126
+        summary: WARN notice for McKesson, Orlando, FL, filed 2018-05-29.
+        status: claimed
+        sources:
+          - url: https://github.com/biglocalnews/warn-github-flow/blob/transformer/data/warn-transformer/processed/consolidated.csv
+            title: WARN notices from state records (FL)
+            publisher: Big Local News, Stanford University
+            accessed: 2026-12-31
+            kind: primary
+      - date: 2019-06-07
+        count: 67
+        summary: WARN notice (closure) for McKesson, Everett, WA, filed 2019-06-07.
+        status: claimed
+        sources:
+          - url: https://github.com/biglocalnews/warn-github-flow/blob/transformer/data/warn-transformer/processed/consolidated.csv
+            title: WARN notices from state records (WA)
+            publisher: Big Local News, Stanford University
+            accessed: 2026-12-31
+            kind: primary
+      - date: 2023-06-01
+        count: 135
+        summary: WARN notice (closure) for McKesson Corporation, Lawrence, PA.
+        status: claimed
+        sources:
+          - url: https://github.com/biglocalnews/warn-github-flow/blob/transformer/data/warn-transformer/processed/consolidated.csv
+            title: WARN notices from state records (PA)
+            publisher: Big Local News, Stanford University
+            accessed: 2026-12-31
+            kind: primary
+      - date: 2026-05-18
+        count: 78
+        summary: WARN notice (closure) for McKesson, Erie, NY, filed 2026-02-10.
+        status: claimed
+        sources:
+          - url: https://github.com/biglocalnews/warn-github-flow/blob/transformer/data/warn-transformer/processed/consolidated.csv
+            title: WARN notices from state records (NY)
+            publisher: Big Local News, Stanford University
+            accessed: 2026-12-31
+            kind: primary
+    searched:
+      - California EDD WARN report, July 2026 to date
+      - Texas Workforce Commission WARN listings, 2024 to 2026
+      - Big Local News WARN notices from about 40 other states and DC
+    open_questions:
+      - The company name is one word, so the notice is likely another company with that name. Check
+        the place and the date.
+  ownership:
+    value: listed on the New York Stock Exchange
+    tags:
+      - public
+    status: verified
+    summary: The governance pages refer to New York Stock Exchange governance requirements and to
+      shareholders. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mckesson.com/about-us/corporate-governance/board-of-directors/
+        title: Board of Directors
+        publisher: Mckesson
+        accessed: 2026-12-31
+        kind: company
+        quote: McKesson's Board of Directors continues to diligently exercise its oversight responsibilities
+          of McKesson's business and affairs consistent with the highest principles of business
+          ethics, while meeting corporate governance requirements under applicable laws and the New
+          York Stock Exchange.
+      - url: https://www.mckesson.com/about-us/corporate-governance/
+        title: "McKesson: Governance, Careers & Business Insights"
+        publisher: Mckesson
+        accessed: 2026-12-31
+        kind: company
+        quote: We are committed to leading corporate governance practices, which we believe are essential to
+          delivering long-term value to our shareholders and other key stakeholders.
+  market_pressure:
+    value: high (listed company)
+    tags:
+      - high
+    status: verified
+    summary: The board page says the company meets New York Stock Exchange governance requirements.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mckesson.com/about-us/corporate-governance/board-of-directors/
+        title: Board of Directors
+        publisher: Mckesson
+        accessed: 2026-12-31
+        kind: company
+        quote: McKesson's Board of Directors continues to diligently exercise its oversight responsibilities
+          of McKesson's business and affairs consistent with the highest principles of business
+          ethics, while meeting corporate governance requirements under applicable laws and the New
+          York Stock Exchange.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the company is an organization that improves care in every setting.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mckesson.com/
+        title: McKesson | Medical Supplies, Pharmaceuticals Healthcare Solutions
+        publisher: Mckesson
+        accessed: 2026-12-31
+        kind: company
+        quote: Guided by our values, we are an impact-driven organization that improves care in every
+          setting – one product, one partner, one patient at a time.

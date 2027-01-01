@@ -1,0 +1,23 @@
+id: geo-browser
+name: Geo Browser
+country: US
+website: https://www.geobrowser.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The home page says the company is building its product so more people can question what
+      they hear, understand one another and build knowledge everyone can use. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.geobrowser.io/
+        title: Geo | Knowledge built together
+        publisher: Geo Browser
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re building Geo so more people can question what they hear, understand one another, and
+          build knowledge everyone can use.

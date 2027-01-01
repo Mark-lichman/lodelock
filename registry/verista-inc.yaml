@@ -1,0 +1,22 @@
+id: verista-inc
+name: Verista, Inc.
+country: US
+website: https://verista.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to enable life sciences clients to improve lives. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://verista.com/about-verista/socialresponsibility/
+        title: Social Responsibility | Life Sciences Solutions | Verista
+        publisher: Verista, Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: We live our mission to enable life sciences clients to improve lives; and our values of
+          integrity, client focus, colleagues, diversity and continuous improvement every day, in
+          everything we do.

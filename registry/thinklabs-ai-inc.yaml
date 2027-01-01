@@ -1,0 +1,39 @@
+id: thinklabs-ai-inc
+name: ThinkLabs AI, Inc.
+country: US
+website: https://thinklabs.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The home page lists the founder as CEO. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://thinklabs.ai/
+        title: ThinkLabs – AI that Powers the World
+        publisher: ThinkLabs AI, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Founder and CEO Josh founded ThinkLabs after more than 20 years in clean tech and grid
+          modernization.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The transmission planning page says the product lets planners clear more work and scale
+      throughput without scaling headcount. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://thinklabs.ai/transmission-planning
+        title: Transmission Planning | ThinkLabs
+        publisher: ThinkLabs AI, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Scale planning throughput without scaling headcount. Every planner clears more work, with
+          full 8760 analysis behind each study instead of an approximation.

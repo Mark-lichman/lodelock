@@ -1,0 +1,65 @@
+id: harmonic
+name: Harmonic
+country: US
+website: https://harmonic.fun
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page lists funding rounds led by named venture firms. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.harmonic.fun/about/
+        title: About | Harmonic
+        publisher: Harmonic
+        accessed: 2026-12-31
+        kind: company
+        quote: Ribbit Capital leads Harmonic's Series C funding, with significant participation from Emerson
+          Collective and continued support from Sequoia Capital, Index Ventures, and Kleiner
+          Perkins.
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.harmonic.fun/about/
+        title: About | Harmonic
+        publisher: Harmonic
+        accessed: 2026-12-31
+        kind: company
+        quote: Co-Founder and CEO Before Harmonic, Tudor co-founded Helm.ai and was its CTO.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it has raised rounds from venture firms. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.harmonic.fun/about/
+        title: About | Harmonic
+        publisher: Harmonic
+        accessed: 2026-12-31
+        kind: company
+        quote: Sequoia Capital leads Harmonic's Series A fundraise, with significant participation from
+          Index Ventures.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to explore the frontiers of human understanding. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.harmonic.fun/about/
+        title: About | Harmonic
+        publisher: Harmonic
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to explore the frontiers of human understanding

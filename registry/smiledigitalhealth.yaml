@@ -1,0 +1,75 @@
+id: smiledigitalhealth
+name: Smiledigitalhealth
+country: CA
+website: https://www.smiledigitalhealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists one of the initial founders as Chief Executive Officer. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.smiledigitalhealth.com/about-us
+        title: About Smile Digital Health | FHIR Platform and Standards Leaders
+        publisher: Smiledigitalhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          Duncan Weatherston
+          Chief Executive Officer
+      - url: https://www.smiledigitalhealth.com/about-us
+        title: About Smile Digital Health | FHIR Platform and Standards Leaders
+        publisher: Smiledigitalhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: James Agnew and Duncan Weatherston, two of our initial founders, met while working on health
+          integration and data repository projects in 2011.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The site states a mission of better global health and commits to diverse, valued teams and
+      to staff development. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.smiledigitalhealth.com/about-us
+        title: About Smile Digital Health | FHIR Platform and Standards Leaders
+        publisher: Smiledigitalhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: As a health technology company, Smile Digital Health's goal is to reduce barriers between
+          information and care, and accelerate delivery of high-quality care.
+      - url: https://www.smiledigitalhealth.com/careers
+        title: Careers at Smile Digital Health | Help Shape Health IT
+        publisher: Smiledigitalhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Because our people are the foundation of our success, we’re committed to building diverse
+          teams where everyone feels seen, heard, and valued.
+      - url: https://www.smiledigitalhealth.com/careers
+        title: Careers at Smile Digital Health | Help Shape Health IT
+        publisher: Smiledigitalhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We invest in your growth by embedding learning into the work you do.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The about page says the company uses a human-in-the-loop approach to AI. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.smiledigitalhealth.com/about-us
+        title: About Smile Digital Health | FHIR Platform and Standards Leaders
+        publisher: Smiledigitalhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We use a human-in-the-loop approach to ensure clinically verifiable information, and deploy
+          deterministic AI models when possible.

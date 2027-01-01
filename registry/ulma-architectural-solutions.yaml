@@ -1,0 +1,54 @@
+id: ulma-architectural-solutions
+name: ULMA Architectural Solutions
+country: XX
+website: https://www.ulmaarchitectural.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: cooperative owned by its workers
+    tags:
+      - cooperative
+      - employees
+    status: verified
+    summary: The about page says 80% of the people working at the company are its members and that they
+      own the business. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ulmaarchitectural.com/es-es/quienes-somos
+        title: Quiénes Somos | ULMA Architectural Solutions
+        publisher: ULMA Architectural Solutions
+        accessed: 2026-12-31
+        kind: company
+        quote: Esto significa que el 80% de las personas que trabajamos en ULMA somos socias de la empresa.
+          Somos propietarios y propietarias de nuestro propio negocio.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The about page says the company is a cooperative in which 80% of the people working there
+      are members and own the business. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.ulmaarchitectural.com/es-es/quienes-somos
+        title: Quiénes Somos | ULMA Architectural Solutions
+        publisher: ULMA Architectural Solutions
+        accessed: 2026-12-31
+        kind: company
+        quote: Esto significa que el 80% de las personas que trabajamos en ULMA somos socias de la empresa.
+          Somos propietarios y propietarias de nuestro propio negocio.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The about page says the company looks after working conditions and equal opportunities
+      between women and men. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ulmaarchitectural.com/es-es/quienes-somos
+        title: Quiénes Somos | ULMA Architectural Solutions
+        publisher: ULMA Architectural Solutions
+        accessed: 2026-12-31
+        kind: company
+        quote: Y lo hacemos de puertas para fuera y de puertas adentro, cuidando también las condiciones
+          laborales y la igualdad de oportunidades entre mujeres y hombres.

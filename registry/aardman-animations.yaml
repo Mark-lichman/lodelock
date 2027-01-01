@@ -1,0 +1,51 @@
+id: aardman-animations
+name: Aardman Animations
+country: GB
+website: https://www.aardman.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The about page says the company became employee owned in 2018. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.aardman.com/about
+        title: About | Aardman
+        publisher: Aardman Animations
+        accessed: 2026-12-31
+        kind: company
+        quote: Aardman became Employee Owned in 2018, securing our ethos, creative values and independence
+          for the future.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is employee owned, which keeps it free of outside investor pressure.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.aardman.com/about
+        title: About | Aardman
+        publisher: Aardman Animations
+        accessed: 2026-12-31
+        kind: company
+        quote: Aardman became Employee Owned in 2018, securing our ethos, creative values and independence
+          for the future.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - long_term_intent
+    status: verified
+    summary: The page links employee ownership to securing the company's independence for the future.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.aardman.com/about
+        title: About | Aardman
+        publisher: Aardman Animations
+        accessed: 2026-12-31
+        kind: company
+        quote: Aardman became Employee Owned in 2018, securing our ethos, creative values and independence
+          for the future.

@@ -1,0 +1,21 @@
+id: savvymoney
+name: SavvyMoney
+country: US
+website: https://www.savvymoney.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to empower financial well-being through innovation and
+      partnership. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.savvymoney.com/company/about-us/
+        title: About SavvyMoney | Empowering 1,700+ Financial Institutions | SavvyMoney
+        publisher: SavvyMoney
+        accessed: 2026-12-31
+        kind: company
+        quote: At SavvyMoney, our mission is to empower financial well-being through innovation and
+          partnership.

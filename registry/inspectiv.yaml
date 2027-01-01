@@ -1,0 +1,22 @@
+id: inspectiv
+name: Inspectiv
+country: US
+website: https://www.inspectiv.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to make security testing accessible to organizations of
+      every size. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.inspectiv.com/about
+        title: About Us
+        publisher: Inspectiv
+        accessed: 2026-12-31
+        kind: company
+        quote: "Inspectiv was founded with a bold idea: make world-class security testing accessible to
+          organizations of every size using researchers from around the world, building on the early
+          success of bug bounty models in the 2000s."

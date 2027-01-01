@@ -1,0 +1,77 @@
+id: dmk-deutsches-milchkontor
+name: DMK Deutsches Milchkontor
+country: DE
+website: https://dmk.de
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: subsidiary of Arla Foods, a farmer-owned co-operative
+    tags:
+      - parent
+      - cooperative
+    status: verified
+    summary: The merger release says DMK GmbH becomes a subsidiary of Arla Foods. A later release says
+      the former DMK farmers are direct members of Arla, in one co-operative. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://dmk.de/de/einblicke/artikel/arla-foods-und-die-dmk-group-fusionieren-offiziell-zu-europas-fuehrender-molkereigenossenschaft
+        title: Arla Foods und die DMK Group fusionieren offiziell zu Europas führender
+          Molkereigenossenschaft - DMK.de
+        publisher: DMK Deutsches Milchkontor
+        accessed: 2026-12-31
+        kind: company
+        quote: Die DMK GmbH und ihre Töchter werden zu einer Tochtergesellschaft von Arla Foods und behalten
+          somit ihren rechtlichen Status.
+      - url: https://dmk.de/de/einblicke/artikel/ueber-11000-milchbauern-unter-einem-genossenschaftlichen-dach/news-layer
+        title: /de/einblicke/artikel/ueber-11000-milchbauern-unter-einem-genossenschaftlichen-dach/news-layer
+        publisher: DMK Deutsches Milchkontor
+        accessed: 2026-12-31
+        kind: company
+        quote: Seit Inkrafttreten der Fusion am 1. Juni 2026 wurde daran gearbeitet, die Landwirtinnen und
+          Landwirte als Eigentümer von Arla, DMK eG und DOC Kaas U.A. in einer gemeinsamen
+          Eigentümerstruktur zusammenzuführen.
+      - url: https://dmk.de/de/unternehmen
+        title: Unternehmen - DMK.de
+        publisher: DMK Deutsches Milchkontor
+        accessed: 2026-12-31
+        kind: company
+        quote: Als Unternehmen im Eigentum unserer Landwirte sind wir stolz auf unsere Wurzeln und die
+          Regionen, aus denen sie stammen.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company page says the business is owned by its farmers. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://dmk.de/de/unternehmen
+        title: Unternehmen - DMK.de
+        publisher: DMK Deutsches Milchkontor
+        accessed: 2026-12-31
+        kind: company
+        quote: Als Unternehmen im Eigentum unserer Landwirte sind wir stolz auf unsere Wurzeln und die
+          Regionen, aus denen sie stammen.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+      - growth_culture
+    status: verified
+    summary: The careers page says the company wants to help make the world a bit better and lets every
+      employee pursue individual further training. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://dmk.de/de/karriere
+        title: Karriere - DMK.de
+        publisher: DMK Deutsches Milchkontor
+        accessed: 2026-12-31
+        kind: company
+        quote: Wir setzen uns aktiv für eine bessere Zukunft ein und möchten unseren Beitrag dazu leisten,
+          die Welt ein Stückchen besser zu machen.
+      - url: https://dmk.de/de/karriere
+        title: Karriere - DMK.de
+        publisher: DMK Deutsches Milchkontor
+        accessed: 2026-12-31
+        kind: company
+        quote: Das Unternehmen ermöglicht es jedem Mitarbeiter, sich individuell weiterzubilden.

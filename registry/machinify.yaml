@@ -1,0 +1,20 @@
+id: machinify
+name: Machinify
+country: US
+website: https://www.machinify.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The about page describes its AI as under human oversight, with expert review and validation
+      of AI-driven outcomes. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.machinify.com/about
+        title: About Machinify | AI Healthcare Payment Integrity Solutions | Machinify
+        publisher: Machinify
+        accessed: 2026-12-31
+        kind: company
+        quote: "Human oversight: Expert review and validation of AI-driven outcomes"

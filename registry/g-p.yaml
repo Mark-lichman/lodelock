@@ -1,0 +1,21 @@
+id: g-p
+name: G-P
+country: US
+website: https://globalization-partners.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to break down barriers to global business. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.globalization-partners.com/about-us/
+        title: About G-P (Globalization Partners) Global Employment Leader
+        publisher: G-P
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to break down barriers to global business to unlock new opportunities for
+          growing companies and great talent alike .

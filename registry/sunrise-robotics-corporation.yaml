@@ -1,0 +1,38 @@
+id: sunrise-robotics-corporation
+name: Sunrise Robotics Corporation
+country: SI
+website: https://sunriserobotics.co
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says the company's robotic cells let manufacturers redeploy operators to more
+      valuable tasks. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://sunriserobotics.co/
+        title: Sunrise Robotics - Intelligent robotics transforming manufacturing.
+        publisher: Sunrise Robotics Corporation
+        accessed: 2026-12-31
+        kind: company
+        quote: Our intelligent, autonomous robotic cells transform existing manufacturing processes,
+          effortlessly scale capacity, and empower manufacturers to redeploy their operators to the
+          most valuable tasks.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a mission to augment humanity through intelligent robotics. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://sunriserobotics.co/
+        title: Sunrise Robotics - Intelligent robotics transforming manufacturing.
+        publisher: Sunrise Robotics Corporation
+        accessed: 2026-12-31
+        kind: company
+        quote: Sunrise is on a mission to augment humanity through intelligent robotics.

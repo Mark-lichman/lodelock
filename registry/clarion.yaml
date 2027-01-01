@@ -1,0 +1,31 @@
+id: clarion
+name: Clarion
+country: US
+website: https://www.clarionhealth.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its AI agents handle calls and workflows, giving staff more time, and that
+      the aim is not to replace people. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.clarionhealth.com/company
+        title: The first system built to run the whole practice - Clarion
+        publisher: Clarion
+        accessed: 2026-12-31
+        kind: company
+        quote: The future of healthcare isn’t about replacing people. It’s about removing the work that
+          keeps them from caring for patients.
+      - url: https://www.clarionhealth.com/company
+        title: The first system built to run the whole practice - Clarion
+        publisher: Clarion
+        accessed: 2026-12-31
+        kind: company
+        quote: Our AI agents handle the conversations and workflows that keep practices running, giving
+          staff more time for the moments where people matter most.

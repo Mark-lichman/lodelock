@@ -1,0 +1,34 @@
+id: ideogram
+name: Ideogram
+country: CA
+website: https://ideogram.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://ideogram.ai/features/about/
+        title: "About Ideogram: company facts and model release dates"
+        publisher: Ideogram
+        accessed: 2026-12-31
+        kind: company
+        quote: Mohammad Norouzi is a co-founder and the CEO.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to help people become more creative. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ideogram.ai/features/about/
+        title: "About Ideogram: company facts and model release dates"
+        publisher: Ideogram
+        accessed: 2026-12-31
+        kind: company
+        quote: The company's mission is to help people become more creative.

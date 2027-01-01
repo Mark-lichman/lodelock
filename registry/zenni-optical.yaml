@@ -1,0 +1,20 @@
+id: zenni-optical
+name: Zenni Optical
+country: US
+website: https://zennioptical.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it started with the idea of making quality eyewear affordable and
+      accessible. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.zennioptical.com/about-us
+        title: Award-Winning Customer Service by Chat, Email or Phone | Zenni Optical
+        publisher: Zenni Optical
+        accessed: 2027-01-01
+        kind: company
+        quote: "We started with a bold idea: Make quality eyewear affordable & accessible."

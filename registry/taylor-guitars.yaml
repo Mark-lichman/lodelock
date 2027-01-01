@@ -1,0 +1,93 @@
+id: taylor-guitars
+name: Taylor Guitars
+country: US
+website: https://www.taylorguitars.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: 100% employee owned
+    tags:
+      - employees
+    status: verified
+    summary: The about page says ownership was transitioned to employees through an ESOP and the company
+      is 100% employee owned. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.taylorguitars.com/about
+        title: About Taylor Guitars | Taylor Guitars
+        publisher: Taylor Guitars
+        accessed: 2026-12-31
+        kind: company
+        quote: Looking to preserve Taylor’s culture and values for the long-term future, Bob, Kurt and Andy
+          announced in 2021 that they had transitioned ownership of the company to Taylor’s
+          employees through an ESOP (Employee Stock Ownership Plan).
+      - url: https://www.taylorguitars.com/about
+        title: About Taylor Guitars | Taylor Guitars
+        publisher: Taylor Guitars
+        accessed: 2026-12-31
+        kind: company
+        quote: Taylor Guitars is now proudly 100% employee owned.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The about page says the company is 100% employee owned and was not sold to an outside
+      investor. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.taylorguitars.com/about
+        title: About Taylor Guitars | Taylor Guitars
+        publisher: Taylor Guitars
+        accessed: 2026-12-31
+        kind: company
+        quote: Taylor Guitars is now proudly 100% employee owned.
+      - url: https://www.taylorguitars.com/about
+        title: About Taylor Guitars | Taylor Guitars
+        publisher: Taylor Guitars
+        accessed: 2026-12-31
+        kind: company
+        quote: Rather than selling the company to another guitar company or outside investor, they felt the
+          best way to position the company for future success was to entrust it to the people within
+          who are the lifeblood of its innovative culture and have directly contributed to its
+          growth and success.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the two founders continue to lead the company as President and Chief
+      Executive Officer. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.taylorguitars.com/about
+        title: About Taylor Guitars | Taylor Guitars
+        publisher: Taylor Guitars
+        accessed: 2026-12-31
+        kind: company
+        quote: Bob and Kurt continue to steward the company as President and Chief Executive Officer,
+          respectively, Andy Powers continues as the creative wellspring of guitar development, and
+          Taylor’s established leadership team, comprised of seasoned Taylor managers, continues to
+          oversee day-to-day operations.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - long_term_intent
+    status: verified
+    summary: The about page says a passion for improving the guitar-playing experience guided the
+      company's growth, and that ownership moved to employees to preserve its culture and values for
+      the long term. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.taylorguitars.com/about
+        title: About Taylor Guitars | Taylor Guitars
+        publisher: Taylor Guitars
+        accessed: 2026-12-31
+        kind: company
+        quote: A burning passion for improving the guitar-playing experience has guided our growth from a
+          small shop to an industry-leading manufacturer — now 100% employee owned.
+      - url: https://www.taylorguitars.com/about
+        title: About Taylor Guitars | Taylor Guitars
+        publisher: Taylor Guitars
+        accessed: 2026-12-31
+        kind: company
+        quote: Looking to preserve Taylor’s culture and values for the long-term future, Bob, Kurt and Andy
+          announced in 2021 that they had transitioned ownership of the company to Taylor’s
+          employees through an ESOP (Employee Stock Ownership Plan).

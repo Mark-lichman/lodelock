@@ -1,0 +1,35 @@
+id: unusual-machines
+name: Unusual Machines
+country: US
+website: https://www.unusualmachines.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: listed on NYSE American
+    tags:
+      - public
+    status: verified
+    summary: The careers page says the company is a public company listed on the NYSE American. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.unusualmachines.com/careers/
+        title: Careers - Unusual Machines
+        publisher: Unusual Machines
+        accessed: 2027-01-01
+        kind: company
+        quote: A chance to own a stake in what you help build, at a public company listed on the NYSE
+          American (UMAC).
+  market_pressure:
+    value: listed company
+    tags:
+      - high
+    status: verified
+    summary: The company's shares are listed on the NYSE American. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.unusualmachines.com/about/overview/
+        title: Overview - Unusual Machines
+        publisher: Unusual Machines
+        accessed: 2027-01-01
+        kind: company
+        quote: Unusual Machines goes public as ticker UMAC on the NYSE American.

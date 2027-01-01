@@ -1,0 +1,22 @@
+id: kailera-therapeutics-inc
+name: Kailera Therapeutics, Inc.
+country: US
+website: https://www.kailera.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a vision to deliver obesity management medications that help people
+      restore their health. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.kailera.com/about-us/
+        title: Kailera | GLP-1 Therapies for Obesity Care | About Us
+        publisher: Kailera Therapeutics, Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: Since obesity is the driving factor for more than 200 comorbidities, our vision is to deliver
+          category-leading obesity management medications that give people the power to restore
+          their health and transform their lives.

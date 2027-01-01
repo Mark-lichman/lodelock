@@ -1,0 +1,46 @@
+id: twin-health
+name: Twin Health
+country: US
+website: https://usa.twinhealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The careers page says the company is changing how chronic conditions are treated, and that
+      it offers pay, flexibility and benefits to support its staff. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://usa.twinhealth.com/careers
+        title: Careers and Open Roles | Twin Health
+        publisher: Twin Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We're changing how chronic conditions are treated with continuous precision care.
+      - url: https://usa.twinhealth.com/careers
+        title: Careers and Open Roles | Twin Health
+        publisher: Twin Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We offer competitive pay, flexible work hours, the ability to work remotely, and
+          comprehensive benefits to support life at work and beyond.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The home page says the product combines an AI model with a human care team that uses its
+      insights to guide care. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://usa.twinhealth.com/
+        title: Digital Twin Care Platform for Metabolic Health | Twin Health
+        publisher: Twin Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Twin combines an AI model of each member’s metabolism with a human Care Team. The model
+          learns from health data and daily life; the team uses those insights to guide
+          individualized care.

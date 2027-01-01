@@ -1,0 +1,83 @@
+id: avante
+name: Avante
+country: US
+website: https://www.avante.ai
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page shows an investment announcement naming venture investors in its Series A.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.avante.ai/company
+        title: About Avante | Enterprise AI for Benefits Teams
+        publisher: Avante
+        accessed: 2027-01-01
+        kind: company
+        quote: We’re proud to announce Sorenson Capital’s investment in Avante’s $30 million Series A
+          alongside First Cressey Ventures and Hearst Ventures!
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company's information page lists a co-founder as CEO. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.avante.ai/ai-info
+        title: AI Info | Avante
+        publisher: Avante
+        accessed: 2027-01-01
+        kind: company
+        quote: Founders Rohan D’Souza (Co-Founder and CEO), Dr. Carly Eckert (Co-Founder and Head of
+          Innovation and Impact), Kabir Shahani (Executive Chairman and Founder)
+  market_pressure:
+    value: "medium: venture-backed"
+    tags:
+      - medium
+    status: verified
+    summary: The company page names venture investors in its Series A. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.avante.ai/company
+        title: About Avante | Enterprise AI for Benefits Teams
+        publisher: Avante
+        accessed: 2027-01-01
+        kind: company
+        quote: We’re proud to announce Sorenson Capital’s investment in Avante’s $30 million Series A
+          alongside First Cressey Ventures and Hearst Ventures!
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says customers' benefits teams spend time on strategic work instead of
+      repetitive questions. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.avante.ai/
+        title: Avante | Enterprise AI Platform for Benefits Teams
+        publisher: Avante
+        accessed: 2027-01-01
+        kind: company
+        quote: Customers also report a 40% reduction in benefits-related workload and 3x lower HR ticket
+          volume, with 97% of employee inquiries resolved, so teams spend their time on strategic
+          work instead of repetitive questions.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states a mission to turn confusion about benefits into confidence. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.avante.ai/company
+        title: About Avante | Enterprise AI for Benefits Teams
+        publisher: Avante
+        accessed: 2027-01-01
+        kind: company
+        quote: On a mission to turn benefits confusion into confidence

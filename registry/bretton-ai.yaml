@@ -1,0 +1,40 @@
+id: bretton-ai
+name: Bretton AI
+country: US
+website: https://bretton.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - sells_headcount_cuts
+      helps:
+        - other
+    status: verified
+    summary: The home page says customers can handle more compliance review volume without growing their
+      team. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bretton.com/
+        title: Bretton | AI-native operations for the financial back office
+        publisher: Bretton AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Bretton completes your AML investigations, KYC reviews, and sanctions alert reviews with AI
+          agents and experienced investigators. Clear backlogs, meet deadlines, and handle more
+          volume without growing your team.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help financial services move faster while protecting
+      against financial crimes. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bretton.com/company
+        title: Our Company | Bretton
+        publisher: Bretton AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help the $30T financial services market move faster while protecting
+          against financial crimes, those seeking to commit fraud, instititutional risk, and many
+          other vital back-office operational tasks.

@@ -1,0 +1,21 @@
+id: ip-fabric
+name: IP Fabric
+country: US
+website: https://ipfabric.io
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to make network assurance ubiquitous. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://ipfabric.io/company/about-us/
+        title: About us - IP Fabric
+        publisher: IP Fabric
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to make network assurance ubiquitous to create a stable, secure, agile, and
+          resource-conscious digital future.

@@ -1,0 +1,52 @@
+id: orbithealth
+name: Orbithealth
+country: US
+website: https://www.orbithealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder leads the company
+    tags:
+      - leads
+    status: extracted
+    summary: The about page presents the founder as CEO, says he leads the company, and says the company
+      is founded and run by doctors. Found by Claude on the company's own pages. Not yet read by a
+      maintainer.
+    sources:
+      - url: https://www.orbithealth.com/about-telepsychiatry/
+        title: About Orbit Health | California Telepsychiatry Leadership
+        publisher: Orbithealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Before leading Orbit Health, Edward Kaftarian, M.D., held executive-level roles within
+          California’s mental-health system.
+      - url: https://www.orbithealth.com/about-telepsychiatry/
+        title: About Orbit Health | California Telepsychiatry Leadership
+        publisher: Orbithealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Because we are founded and run by doctors, our clinical leadership directly drives how we
+          recruit physicians, evaluate performance, respond to clients, and approach patient care.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page states a mission to provide best-in-class telepsychiatry for California
+      counties. The careers page states a mission to make high-quality mental health care available
+      for everyone. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.orbithealth.com/about-telepsychiatry/
+        title: About Orbit Health | California Telepsychiatry Leadership
+        publisher: Orbithealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Orbit Health’s mission is to provide best-in-class telepsychiatry for California counties.
+      - url: https://www.orbithealth.com/careers/
+        title: Careers - Orbit Health
+        publisher: Orbithealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Join us on our mission to make high-quality mental health care available for everyone -
+          anytime, anywhere.

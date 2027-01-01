@@ -1,0 +1,36 @@
+id: forge-biologics
+name: Forge Biologics
+country: US
+website: https://forgebiologics.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: part of Ajinomoto Bio-Pharma Services
+    tags:
+      - parent
+    status: verified
+    summary: The about page says the company is part of Ajinomoto Bio-Pharma Services. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://forgebiologics.com/about/
+        title: About - Forge Biologics
+        publisher: Forge Biologics
+        accessed: 2026-12-31
+        kind: company
+        quote: As part of Ajinomoto Bio-Pharma Services, Forge brings a dedicated gene therapy manufacturing
+          service built on specialized expertise
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission of enabling access to life-changing therapies. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://forgebiologics.com/about/
+        title: About - Forge Biologics
+        publisher: Forge Biologics
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to enable access to life-changing therapies by helping to bring them from
+          concept to reality.

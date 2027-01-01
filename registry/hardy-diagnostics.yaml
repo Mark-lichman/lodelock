@@ -1,0 +1,69 @@
+id: hardy-diagnostics
+name: Hardy Diagnostics
+country: US
+website: https://hardydiagnostics.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: 100% employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The company page says Hardy Diagnostics is 100% employee-owned. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hardydiagnostics.com/our-company
+        title: Our Company - Hardy Diagnostics
+        publisher: Hardy Diagnostics
+        accessed: 2026-12-31
+        kind: company
+        quote: From pouring the first plates in 1980 in a modest Santa Barbara suite, the organization has
+          evolved into a 100% employee-owned enterprise, licensed by the FDA and ISO 13485
+          certified.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company page says the business is 100% employee-owned. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://hardydiagnostics.com/our-company
+        title: Our Company - Hardy Diagnostics
+        publisher: Hardy Diagnostics
+        accessed: 2026-12-31
+        kind: company
+        quote: From pouring the first plates in 1980 in a modest Santa Barbara suite, the organization has
+          evolved into a 100% employee-owned enterprise, licensed by the FDA and ISO 13485
+          certified.
+  founder_mission:
+    value: states a purpose; fairness and development for staff
+    tags:
+      - states_purpose
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The company page states a vision of a healthier world through microbiology solutions for
+      laboratories, and commits to fair treatment and continuing education for staff. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hardydiagnostics.com/our-company
+        title: Our Company - Hardy Diagnostics
+        publisher: Hardy Diagnostics
+        accessed: 2026-12-31
+        kind: company
+        quote: Creating a Healthier World by providing trusted microbiology solutions to laboratorians,
+          driven by innovation, partnership, and employee ownership.
+      - url: https://hardydiagnostics.com/our-company
+        title: Our Company - Hardy Diagnostics
+        publisher: Hardy Diagnostics
+        accessed: 2026-12-31
+        kind: company
+        quote: Respect and treat all co-workers with fairness and equal opportunity, while recognizing that
+          skills and abilities vary.
+      - url: https://hardydiagnostics.com/our-company
+        title: Our Company - Hardy Diagnostics
+        publisher: Hardy Diagnostics
+        accessed: 2026-12-31
+        kind: company
+        quote: Provide continuing education and advancement opportunities to stimulate personal development.

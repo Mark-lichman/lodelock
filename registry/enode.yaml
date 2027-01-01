@@ -1,0 +1,48 @@
+id: enode
+name: Enode
+country: NO
+website: https://enode.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page says climate and technology investors, including investment firms, back
+      the company. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://enode.com/company
+        title: Company | Enode
+        publisher: Enode
+        accessed: 2026-12-31
+        kind: company
+        quote: Enode is backed by leading climate and technology investors who share our conviction that the
+          energy transition is, at its core, a software problem.
+      - url: https://enode.com/company
+        title: Company | Enode
+        publisher: Enode
+        accessed: 2026-12-31
+        kind: company
+        quote: Sabina Wizander , Creandum Chris Sacca , Lowercarbon Capital
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states that technology and climate investors back it. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://enode.com/company
+        title: Company | Enode
+        publisher: Enode
+        accessed: 2026-12-31
+        kind: company
+        quote: Enode is backed by leading climate and technology investors who share our conviction that the
+          energy transition is, at its core, a software problem.
+      - url: https://enode.com/company
+        title: Company | Enode
+        publisher: Enode
+        accessed: 2026-12-31
+        kind: company
+        quote: Sabina Wizander , Creandum Chris Sacca , Lowercarbon Capital

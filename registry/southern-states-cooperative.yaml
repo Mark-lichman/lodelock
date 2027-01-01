@@ -1,0 +1,57 @@
+id: southern-states-cooperative
+name: Southern States Cooperative
+country: US
+website: https://southernstates.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: farmer-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The corporate information page says the cooperative is owned by the farmers it serves.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://southernstates.com/pages/corporate-information
+        title: Corporate Information
+        publisher: Southern States Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: We're proud to be owned by the farmers we serve each day.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is owned by the farmers it serves. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://southernstates.com/pages/corporate-information
+        title: Corporate Information
+        publisher: Southern States Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: We're proud to be owned by the farmers we serve each day.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The company states a mission of serving customers for farms and around the home, and a core
+      value of trusting, developing and valuing one another. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://southernstates.com/pages/careers
+        title: Careers
+        publisher: Southern States Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to be customer-focused, providing superior products and services with
+          expertise for farms and around the home.
+      - url: https://southernstates.com/pages/our-mission
+        title: Our Mission
+        publisher: Southern States Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: "One Team: We trust, develop, and value one another."

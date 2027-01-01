@@ -1,0 +1,21 @@
+id: sol-systems
+name: Sol Systems
+country: US
+website: https://solsystems.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: verified
+    summary: The company says it works to speed the transition to clean energy and invest in local
+      communities. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.solsystems.com/the-sol-purpose/
+        title: The Sol Purpose - Sol Systems
+        publisher: Sol Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: At Sol Systems, we work with our clients and partners to accelerate the transition to a clean
+          energy future and invest in local communities.

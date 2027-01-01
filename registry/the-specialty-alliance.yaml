@@ -1,0 +1,35 @@
+id: the-specialty-alliance
+name: The Specialty Alliance
+country: US
+website: https://thespecialtyalliance.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: part of Cardinal Health
+    tags:
+      - parent
+    status: verified
+    summary: The site says the company was formed as part of Cardinal Health. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://thespecialtyalliance.com/about-us/
+        title: About The Specialty Alliance | Physician-Led Specialty Medicine
+        publisher: The Specialty Alliance
+        accessed: 2027-01-01
+        kind: company
+        quote: Formed as part of Cardinal Health, The Specialty Alliance combines the strength of a Fortune
+          15 healthcare leader with the agility and values of physician governance.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it exists to support physicians in caring for patients. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://thespecialtyalliance.com/about-us/
+        title: About The Specialty Alliance | Physician-Led Specialty Medicine
+        publisher: The Specialty Alliance
+        accessed: 2027-01-01
+        kind: company
+        quote: "We exist to support physicians in doing what they do best: caring for patients."

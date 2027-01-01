@@ -1,0 +1,84 @@
+id: withwisdom
+name: Withwisdom
+country: US
+website: https://www.withwisdom.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder is the company's CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.withwisdom.com/about
+        title: About | Wisdom
+        publisher: Withwisdom
+        accessed: 2026-12-31
+        kind: company
+        quote: Stoyan is Founder and CEO of Wisdom.
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is funded by an investment company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.withwisdom.com/about
+        title: About | Wisdom
+        publisher: Withwisdom
+        accessed: 2026-12-31
+        kind: company
+        quote: We're funded by leading technology and service investment company Juxtapose, which partners
+          with experienced entrepreneurs to build category-defining technology companies.
+  market_pressure:
+    value: investor-funded
+    tags:
+      - medium
+    status: verified
+    summary: The about page says the company is funded by an outside investment company. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.withwisdom.com/about
+        title: About | Wisdom
+        publisher: Withwisdom
+        accessed: 2026-12-31
+        kind: company
+        quote: We're funded by leading technology and service investment company Juxtapose, which partners
+          with experienced entrepreneurs to build category-defining technology companies.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: "The about page states why the company exists: to make dentistry stronger and more
+      sustainable. Checked against the company's page, read in full on 2026-12-31."
+    sources:
+      - url: https://www.withwisdom.com/about
+        title: About | Wisdom
+        publisher: Withwisdom
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe that dentistry is about people and we exist to make the future of dentistry
+          stronger and more sustainable for dentists, their teams, and the patients they serve.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says its service pairs US-based billing specialists with AI tools and reduces
+      administrative work so practice staff can focus on patients. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.withwisdom.com/
+        title: Dental Billing Services &amp; Outsourcing Company | Wisdom
+        publisher: Withwisdom
+        accessed: 2026-12-31
+        kind: company
+        quote: Wisdom combines US-based billing specialists with AI-powered tools to manage claims, payment
+          posting, and follow-up. Our dental billing services help your practice recover revenue and
+          reduce administrative work so your team can focus on patients.

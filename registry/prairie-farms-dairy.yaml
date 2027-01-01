@@ -1,0 +1,54 @@
+id: prairie-farms-dairy
+name: Prairie Farms Dairy
+country: US
+website: https://www.prairiefarms.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: farmer-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the company is a cooperative owned and operated by over 500 farm
+      families. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.prairiefarms.com/about/
+        title: About - Prairie Farms Dairy, Inc.
+        publisher: Prairie Farms Dairy
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a farmer-owned cooperative. This means we are owned and operated by over 500 farm
+          families who are critical members of society.
+  market_pressure:
+    value: low, owned by its farmer members
+    tags:
+      - low
+    status: verified
+    summary: The company says it is owned by the farm families of the cooperative. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.prairiefarms.com/about/
+        title: About - Prairie Farms Dairy, Inc.
+        publisher: Prairie Farms Dairy
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a farmer-owned cooperative. This means we are owned and operated by over 500 farm
+          families who are critical members of society.
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The CEO says the company has for 85 years followed the principle of doing right for farm
+      families, employees, customers and communities. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.prairiefarms.com/about/sustainability/
+        title: Sustainability - Prairie Farms Dairy, Inc.
+        publisher: Prairie Farms Dairy
+        speaker: Matt McClelland, CEO & EVP
+        accessed: 2026-12-31
+        kind: leader
+        quote: “Prairie Farms is a trusted and beloved brand, and for 85 years, we have followed the
+          essential principle to "do right" for our farm families, employees, customers, and
+          communities.

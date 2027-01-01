@@ -1,0 +1,21 @@
+id: credigy
+name: Credigy
+country: US
+website: https://www.credigy.net
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: subsidiary of National Bank of Canada
+    tags:
+      - parent
+    status: verified
+    summary: The home page says the company is a wholly owned subsidiary of National Bank of Canada.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.credigy.net/
+        title: Credigy
+        publisher: Credigy
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 2001 and headquartered in Atlanta, Georgia, Credigy is a wholly-owned subsidiary
+          of National Bank of Canada.

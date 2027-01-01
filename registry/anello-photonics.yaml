@@ -1,0 +1,49 @@
+id: anello-photonics
+name: Anello Photonics
+country: US
+website: https://anellophotonics.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The careers page says the company is funded by venture capital firms. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.anellophotonics.com/careers
+        title: Current Job Openings — ANELLO
+        publisher: Anello Photonics
+        accessed: 2027-01-01
+        kind: company
+        quote: The company is headquartered in Silicon Valley and funded by leading venture capital firms.
+  market_pressure:
+    value: "medium: venture-backed"
+    tags:
+      - medium
+    status: extracted
+    summary: The company says venture capital firms fund it. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://www.anellophotonics.com/careers
+        title: Current Job Openings — ANELLO
+        publisher: Anello Photonics
+        accessed: 2027-01-01
+        kind: company
+        quote: The company is headquartered in Silicon Valley and funded by leading venture capital firms.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The team page states a mission to make high-performance navigation sensors accessible.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.anellophotonics.com/team
+        title: Our Team — ANELLO
+        publisher: Anello Photonics
+        accessed: 2027-01-01
+        kind: company
+        quote: We believe that access to high-performance sensors can and should be democratized for every
+          possible application. Our mission is to fill this void.

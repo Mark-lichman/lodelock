@@ -1,0 +1,21 @@
+id: cams-texas
+name: CAMS - Texas
+country: US
+website: https://camstex.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to create value for customers through management and
+      operations services. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://camstex.com/about/
+        title: Energy Asset Management | CAMS | About Us
+        publisher: CAMS - Texas
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to create value for our customers through innovative management and operations
+          services.

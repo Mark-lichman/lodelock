@@ -1,0 +1,45 @@
+id: euphoric
+name: Euphoric
+country: XX
+website: https://www.euphoric.global
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  automation_stance:
+    inside:
+      tags:
+        - ai_first_policy
+    status: extracted
+    summary: The careers page lists AI-first as a culture point and says anything that can be automated
+      will be. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.euphoric.global/careers
+        title: Careers
+        publisher: Euphoric
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re slick, lean, efficient and allergic to repetitive tasks. If it can be automated, it
+          will be
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The company states its mission on its why page and says on its careers page that staff get
+      real growth and promotion from within. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.euphoric.global/why-euphoric
+        title: Why Choose Euphoric for Employee Benefits | Euphoric
+        publisher: Euphoric
+        accessed: 2026-12-31
+        kind: company
+        quote: To help people everywhere get the support they deserve — by making benefits visible,
+          personal, and genuinely good to use.
+      - url: https://www.euphoric.global/careers
+        title: Careers
+        publisher: Euphoric
+        accessed: 2026-12-31
+        kind: company
+        quote: Euphs get real responsibility, real ownership, and real growth.

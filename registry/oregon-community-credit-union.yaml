@@ -1,0 +1,81 @@
+id: oregon-community-credit-union
+name: Oregon Community Credit Union
+country: US
+website: https://www.myoccu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned credit union
+    tags:
+      - cooperative
+    status: verified
+    summary: The membership page says each member is an owner of the credit union. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://myoccu.org/membership
+        title: Membership | OCCU
+        publisher: Oregon Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a member of OCCU, you are an owner of OCCU. You are a part of a not-for-profit cooperative
+          that follows the philosophy of people helping people .
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The about page says it is a not-for-profit credit union. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://myoccu.org/about-occu
+        title: About OCCU | OCCU credit union
+        publisher: Oregon Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re OCCU, a member-owned, not-for-profit credit union located in Oregon and Washington.
+  market_pressure:
+    value: low, owned by its members
+    tags:
+      - low
+    status: verified
+    summary: The about page says the credit union is member-owned. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://myoccu.org/about-occu
+        title: About OCCU | OCCU credit union
+        publisher: Oregon Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re OCCU, a member-owned, not-for-profit credit union located in Oregon and Washington.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The careers pages say the credit union works to enrich lives, commits to an engaging work
+      environment and helps employees develop. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://myoccu.org/about-occu/careers/why-work-here
+        title: Why work at OCCU | OCCU
+        publisher: Oregon Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: OCCU works to enrich lives.
+      - url: https://myoccu.org/about-occu/careers/why-work-here
+        title: Why work at OCCU | OCCU
+        publisher: Oregon Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: In exchange for high levels of work performance, dedication, collaboration,
+          service-mindedness and innovative thinking, we are committed to providing our employees
+          with a challenging, open and engaging work environment that motivates them to stay with us
+          over the long haul.
+      - url: https://myoccu.org/about-occu/careers/current-opportunities
+        title: Career Opportunities | OCCU
+        publisher: Oregon Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We pride ourselves on helping our employees grow and develop in their careers.

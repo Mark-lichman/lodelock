@@ -1,0 +1,52 @@
+id: red-emma-s
+name: Red Emma's
+country: XX
+website: https://redemmas.org
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: worker cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says the business is a worker cooperative owned and democratically managed by its
+      workers. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://redemmas.org/
+        title: -- Red Emma&#x27;s --
+        publisher: Red Emma's
+        accessed: 2026-12-31
+        kind: company
+        quote: Red Emma's is a worker cooperative, owned and democratically managed by its workers.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The site says it is a worker cooperative owned by its workers, so it has no outside owners
+      named. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://redemmas.org/
+        title: -- Red Emma&#x27;s --
+        publisher: Red Emma's
+        accessed: 2026-12-31
+        kind: company
+        quote: Red Emma's is a worker cooperative, owned and democratically managed by its workers.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the project's two-part mission. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://redemmas.org/about/
+        title: -- Red Emma&#x27;s --
+        publisher: Red Emma's
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission is twofold: first, to demonstrate, concretely, that it’s possible to build
+          institutions that directly put values like sustainability and democracy to work, and
+          second, in doing so, to build a resource for movements for social justice here in
+          Baltimore."

@@ -1,0 +1,36 @@
+id: synthetic
+name: Synthetic
+country: US
+website: https://synthetic.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page says the company is backed by a venture firm. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://synthetic.ai/
+        title: Synthetic — Autonomous accounting for startups
+        publisher: Synthetic
+        accessed: 2026-12-31
+        kind: company
+        quote: Synthetic is backed by Khosla Ventures and headquartered in San Francisco, where we work in
+          person, six days a week to make our aspiration a reality.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The home page says a venture firm backs the company. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://synthetic.ai/
+        title: Synthetic — Autonomous accounting for startups
+        publisher: Synthetic
+        accessed: 2026-12-31
+        kind: company
+        quote: Synthetic is backed by Khosla Ventures and headquartered in San Francisco, where we work in
+          person, six days a week to make our aspiration a reality.

@@ -1,0 +1,65 @@
+id: clover-health
+name: Clover Health
+country: US
+website: https://www.cloverhealth.com
+last_reviewed: 2026-12-31
+signals:
+  layoffs:
+    status: verified
+    summary: 1 WARN notice names Clover Health. Matched by the exact company name, so check that each
+      notice is this company.
+    events:
+      - date: 2019-05-28
+        count: 64
+        summary: WARN notice for Clover Health, Jersey City, NJ.
+        status: verified
+        sources:
+          - url: https://github.com/biglocalnews/warn-github-flow/blob/transformer/data/warn-transformer/processed/consolidated.csv
+            title: WARN notices from state records (NJ)
+            publisher: Big Local News, Stanford University
+            accessed: 2026-12-31
+            kind: primary
+    searched:
+      - California EDD WARN report, July 2026 to date
+      - Texas Workforce Commission WARN listings, 2024 to 2026
+      - Big Local News WARN notices from about 40 other states and DC
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The careers page says the company is on a mission to improve lives and to improve
+      healthcare, and that it values its employees' quality of life and funds their professional
+      development. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cloverhealth.com/about-us/careers
+        title: Careers | Clover Health
+        publisher: Clover Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We're a health insurance company on a mission to improve lives .
+      - url: https://www.cloverhealth.com/about-us/careers
+        title: Careers | Clover Health
+        publisher: Clover Health
+        accessed: 2026-12-31
+        kind: company
+        quote: "At Clover Health, we’re working to solve the country’s most complex and expensive problem:
+          improving healthcare."
+      - url: https://www.cloverhealth.com/about-us/careers
+        title: Careers | Clover Health
+        publisher: Clover Health
+        accessed: 2026-12-31
+        kind: company
+        quote: As a company dedicated to improving our members’ quality of life, we similarly value doing
+          the same for our employees.
+      - url: https://www.cloverhealth.com/about-us/careers
+        title: Careers | Clover Health
+        publisher: Clover Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We offer paid parental leave for all new parents, learning programs and professional
+          development funding to support your continued growth, and Affinity Groups and Employee
+          Resource Groups to foster a diverse and inclusive workforce.

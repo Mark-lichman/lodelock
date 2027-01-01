@@ -1,0 +1,50 @@
+id: the-bot-company
+name: The Bot Company
+country: US
+website: https://www.bot.co
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it is backed by Greenoaks, Spark, Eclipse, Kleiner Perkins, Y Combinator
+      and others. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bot.co/
+        title: The Bot Company
+        publisher: The Bot Company
+        accessed: 2026-12-31
+        kind: company
+        quote: We are backed by Greenoaks, NFDG, Spark, Eclipse, Kleiner Perkins, Y Combinator, and many
+          others who share our belief that robots belong in our everyday lives.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture investors that back it. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.bot.co/
+        title: The Bot Company
+        publisher: The Bot Company
+        accessed: 2026-12-31
+        kind: company
+        quote: We are backed by Greenoaks, NFDG, Spark, Eclipse, Kleiner Perkins, Y Combinator, and many
+          others who share our belief that robots belong in our everyday lives.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - bold_goal
+    status: verified
+    summary: The company says it is building a helpful robot for every home. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bot.co/
+        title: The Bot Company
+        publisher: The Bot Company
+        accessed: 2026-12-31
+        kind: company
+        quote: We're building a helpful robot for every home.

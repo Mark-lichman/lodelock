@@ -1,0 +1,73 @@
+id: acadian-ambulance
+name: Acadian Ambulance
+country: US
+website: https://acadian.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The company says its employees own its stock through an employee stock ownership plan. One
+      page gives the share as 100% and another as 80%. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://acadian.com/our-company/
+        title: Our Company | Acadian Companies
+        publisher: Acadian Ambulance
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, Acadian employees own 100% of the company’s stock.
+      - url: https://acadian.com/our-company/our-history/
+        title: Our History | Acadian Companies
+        publisher: Acadian Ambulance
+        accessed: 2026-12-31
+        kind: company
+        quote: Acadian employees currently own 80% of the company stock.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is owned by its employees. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://acadian.com/our-company/
+        title: Our Company | Acadian Companies
+        publisher: Acadian Ambulance
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, Acadian employees own 100% of the company’s stock.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The company states a mission of improving lives, says it considers its employees family and
+      describes a team that fosters development. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://acadian.com/our-company/company-culture/
+        title: Company Culture | Acadian Companies
+        publisher: Acadian Ambulance
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to improve the lives of our patients, customers and employees through our
+          innovative spirit and diversity in medical, safety, transportation, security and
+          educational services.
+      - url: https://acadian.com/our-company/
+        title: Our Company | Acadian Companies
+        publisher: Acadian Ambulance
+        accessed: 2026-12-31
+        kind: company
+        quote: At Acadian, we consider our more than 6,000 employees family.
+      - url: https://acadian.com/
+        title: Acadian Companies | Knowing Life Matters Since 1971
+        publisher: Acadian Ambulance
+        accessed: 2026-12-31
+        kind: company
+        quote: Are you ready to join a dynamic, employee-owned team that fosters development and
+          advancement?

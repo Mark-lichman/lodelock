@@ -1,0 +1,34 @@
+id: almetra
+name: Almetra
+country: DE
+website: https://www.almetra.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page lists investors backing the company, including venture capital firms.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.almetra.ai/about
+        title: About Almetra — Built for the Factories That Keep the World Running
+        publisher: Almetra
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by blisce/, NAP, Merantix Capital, Robin Capital, Underline and Critical Ventures.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The about page lists venture investors backing the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.almetra.ai/about
+        title: About Almetra — Built for the Factories That Keep the World Running
+        publisher: Almetra
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by blisce/, NAP, Merantix Capital, Robin Capital, Underline and Critical Ventures.

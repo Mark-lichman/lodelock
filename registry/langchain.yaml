@@ -1,0 +1,20 @@
+id: langchain
+name: LangChain
+country: US
+website: https://www.langchain.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to enable every company to own its intelligence. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.langchain.com/about
+        title: "About LangChain: an open platform to own your intelligence"
+        publisher: LangChain
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to enable every company to own their intelligence.

@@ -1,0 +1,21 @@
+id: january
+name: January
+country: US
+website: https://january.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: The company says it runs AI-first, with most interactions handled by AI and humans stepping
+      in where judgment matters. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.january.com/our-story
+        title: Our Story | January — The AI for Consumer Credit
+        publisher: January
+        accessed: 2026-12-31
+        kind: company
+        quote: "AI-first, humans where they matter. We scaled service with technology: 95% of interactions
+          run through AI, with humans stepping in where judgment matters most."

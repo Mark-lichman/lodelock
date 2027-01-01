@@ -1,0 +1,36 @@
+id: cell-signaling-technology
+name: Cell Signaling Technology
+country: US
+website: https://cellsignal.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: led by its scientist founders
+    tags:
+      - leads
+    status: extracted
+    summary: The company says it was founded and is led by active research scientists. Found by Claude
+      on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.cellsignal.com/about-us/our-approach-process
+        title: Our Approach/Process | Cell Signaling Technology
+        publisher: Cell Signaling Technology
+        accessed: 2027-01-01
+        kind: company
+        quote: As a privately held company founded and led by active research scientists, we understand your
+          needs as a researcher.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its main mission is helping researchers find new solutions. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.cellsignal.com/about-us
+        title: About Us | Cell Signaling Technology
+        publisher: Cell Signaling Technology
+        accessed: 2027-01-01
+        kind: company
+        quote: Helping researchers find new solutions is our main mission every day—but it's not our only
+          mission.

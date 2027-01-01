@@ -1,0 +1,64 @@
+id: neuralink
+name: Neuralink
+country: XX
+website: https://neuralink.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed (Series E)
+    tags:
+      - venture
+    status: verified
+    summary: The updates page announces a $650M Series E and a $280M Series D round led by a venture
+      firm. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://neuralink.com/updates/
+        title: Updates | Neuralink
+        publisher: Neuralink
+        accessed: 2026-12-31
+        kind: company
+        quote: Our $650M Series E will expand patient access to our technology and push the boundaries of
+          what’s possible with brain interfaces.
+      - url: https://neuralink.com/updates/
+        title: Updates | Neuralink
+        publisher: Neuralink
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re happy to announce our $280M Series D round led by Founders Fund.
+  market_pressure:
+    value: venture-backed (Series E)
+    tags:
+      - medium
+    status: verified
+    summary: The updates page announces a $650M Series E and a $280M Series D round led by a venture
+      firm. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://neuralink.com/updates/
+        title: Updates | Neuralink
+        publisher: Neuralink
+        accessed: 2026-12-31
+        kind: company
+        quote: Our $650M Series E will expand patient access to our technology and push the boundaries of
+          what’s possible with brain interfaces.
+      - url: https://neuralink.com/updates/
+        title: Updates | Neuralink
+        publisher: Neuralink
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re happy to announce our $280M Series D round led by Founders Fund.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: verified
+    summary: The home page says its technology will restore autonomy to people with unmet medical needs.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://neuralink.com/
+        title: Neuralink — Pioneering Brain Computer Interfaces
+        publisher: Neuralink
+        accessed: 2026-12-31
+        kind: company
+        quote: This technology will restore autonomy to those with unmet medical needs and unlock new
+          dimensions of human potential.

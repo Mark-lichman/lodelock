@@ -1,0 +1,50 @@
+id: conduct
+name: Conduct
+country: GB
+website: https://www.conduct.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says ICONIQ and Index Ventures led its funding rounds. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://conduct.ai/about
+        title: About Conduct
+        publisher: Conduct
+        accessed: 2026-12-31
+        kind: company
+        quote: ICONIQ led our $100M Series B at a $1.35B valuation in December 2026. Index Ventures and
+          ICONIQ co-led our $60M Series A in June 2026, with SAP as a strategic investor, after a
+          seed led by Creandum.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page names venture investors that led its funding rounds. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://conduct.ai/about
+        title: About Conduct
+        publisher: Conduct
+        accessed: 2026-12-31
+        kind: company
+        quote: ICONIQ led our $100M Series B at a $1.35B valuation in December 2026.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to increase the speed of innovation for the largest
+      companies. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://conduct.ai/about
+        title: About Conduct
+        publisher: Conduct
+        accessed: 2026-12-31
+        kind: company
+        quote: Conduct’s mission is to increase the speed of innovation for the world’s largest companies.

@@ -1,0 +1,21 @@
+id: ffe-inc
+name: FFE Inc.
+country: US
+website: https://ffeinc.us
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: the founder is President
+    tags:
+      - leads
+    status: verified
+    summary: A statement on the about page is signed with the title of Founder and President. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ffeinc.us/about-6-1-1
+        title: About — FFE Inc.
+        publisher: FFE Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Our team has always put the mission first, demonstrating the ability to adapt quickly and go
+          the extra mile to ensure success.” Clint Weekley, Founder & President

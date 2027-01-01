@@ -1,0 +1,69 @@
+id: partners-federal-credit-union
+name: Partners Federal Credit Union
+country: US
+website: https://www.partnersfcu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The home page describes the credit union as member-owned. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.partnersfcu.org/
+        title: Partners Federal Credit Union
+        publisher: Partners Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a Member-owned, not-for-profit credit union serving eligible Disney employees, retirees,
+          and their families, we return value through competitive rates, fewer fees, and resources
+          that support financial wellbeing.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The home page describes the credit union as not-for-profit. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.partnersfcu.org/
+        title: Partners Federal Credit Union
+        publisher: Partners Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a Member-owned, not-for-profit credit union serving eligible Disney employees, retirees,
+          and their families, we return value through competitive rates, fewer fees, and resources
+          that support financial wellbeing.
+  market_pressure:
+    value: low, owned by its members
+    tags:
+      - low
+    status: verified
+    summary: The home page says the credit union is member-owned. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.partnersfcu.org/
+        title: Partners Federal Credit Union
+        publisher: Partners Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a Member-owned, not-for-profit credit union serving eligible Disney employees, retirees,
+          and their families, we return value through competitive rates, fewer fees, and resources
+          that support financial wellbeing.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to serve as members' financial partner for life. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.partnersfcu.org/about-partners/about-us/who-we-are
+        title: Who We Are - Partners Federal Credit Union
+        publisher: Partners Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: No matter where you are on your financial journey, at Partners Federal Credit Union, it is
+          our mission to serve as your financial Partners for life.

@@ -1,0 +1,56 @@
+id: neural-concept
+name: Neural Concept
+country: CH
+website: https://www.neuralconcept.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: investor-backed, including venture firms
+    tags:
+      - venture
+    status: verified
+    summary: The company says it is backed by named investors. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.neuralconcept.com/newsroom/company-news
+        title: Company News | Neural Concept
+        publisher: Neural Concept
+        accessed: 2026-12-31
+        kind: company
+        quote: Headquartered in Switzerland, the company has a growing global presence including offices in
+          Munich, New York and the Asia-Pacific region, and is backed by global investors, including
+          Goldman Sachs, Forestay Capital and D. E. Shaw Ventures.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company names the investors that back it. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.neuralconcept.com/newsroom/company-news
+        title: Company News | Neural Concept
+        publisher: Neural Concept
+        accessed: 2026-12-31
+        kind: company
+        quote: Headquartered in Switzerland, the company has a growing global presence including offices in
+          Munich, New York and the Asia-Pacific region, and is backed by global investors, including
+          Goldman Sachs, Forestay Capital and D. E. Shaw Ventures.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its platform helps engineering teams make AI-augmented design decisions.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.neuralconcept.com/newsroom/company-news
+        title: Company News | Neural Concept
+        publisher: Neural Concept
+        accessed: 2026-12-31
+        kind: company
+        quote: Its AI-native platform embeds physics-aware intelligence directly into design and simulation
+          workflows, empowering engineering teams to make continuous, AI-augmented decisions at
+          every stage of product design.

@@ -1,0 +1,22 @@
+id: linqia
+name: Linqia
+country: US
+website: https://www.linqia.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page presents a co-founder as CEO. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://www.linqia.com/about-us/
+        title: About Linqia – Linqia
+        publisher: Linqia
+        accessed: 2027-01-01
+        kind: company
+        quote: As CEO, Nader is responsible for setting and executing on Linqia’s strategic footprint. Prior
+          to founding Linqia, Nader was Senior Vice President and Co-Founder at Lithium Technologies
+          where he was responsible for driving and managing revenue growth for the business.

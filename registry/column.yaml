@@ -1,0 +1,49 @@
+id: column
+name: Column
+country: US
+website: https://column.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: founder and employee owned
+    tags:
+      - founders
+      - employees
+    status: verified
+    summary: The company page says the company is 100% founder and employee owned. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://column.com/company/
+        title: Company | Column
+        publisher: Column
+        accessed: 2026-12-31
+        kind: company
+        quote: We are 100% founder and employee owned , profitable, and we don't hire a lot .
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page introduces the founder as CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://column.com/company/
+        title: Company | Column
+        publisher: Column
+        accessed: 2026-12-31
+        kind: company
+        quote: Meet the founder William Hockey is the CEO of Column.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is owned entirely by its founder and employees. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://column.com/company/
+        title: Company | Column
+        publisher: Column
+        accessed: 2026-12-31
+        kind: company
+        quote: We are 100% founder and employee owned , profitable, and we don't hire a lot .

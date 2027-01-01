@@ -1,0 +1,37 @@
+id: artera
+name: Artera
+country: US
+website: https://artera.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The home page states the company's mission of mission-critical infrastructure for customers
+      and communities, and says safety comes first for its team members. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://artera.com/
+        title: Home - Artera
+        publisher: Artera
+        accessed: 2026-12-31
+        kind: company
+        quote: Artera Companies enable exceptional, mission-critical infrastructure to serve our customers
+          and communities to build their tomorrow.
+      - url: https://artera.com/
+        title: Home - Artera
+        publisher: Artera
+        accessed: 2026-12-31
+        kind: company
+        quote: Safety is first-and-foremost for our team members, customers and communities, wherever we
+          work, nationwide.
+      - url: https://artera.com/careers/
+        title: Careers - Artera
+        publisher: Artera
+        accessed: 2026-12-31
+        kind: company
+        quote: "Growth at Every Level: With over 9,000 employees and multiple operating companies, career
+          paths are diverse and upward"

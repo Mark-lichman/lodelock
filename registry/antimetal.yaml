@@ -1,0 +1,22 @@
+id: antimetal
+name: Antimetal
+country: US
+website: https://antimetal.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - software_engineering
+    status: verified
+    summary: The home page says the product automates production engineering so the customer's team can
+      focus on building. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://antimetal.com/
+        title: Antimetal
+        publisher: Antimetal
+        accessed: 2026-12-31
+        kind: company
+        quote: Antimetal automates production engineering so your team can focus on building.

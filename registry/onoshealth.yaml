@@ -1,0 +1,86 @@
+id: onoshealth
+name: Onoshealth
+country: US
+website: https://www.onoshealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The home page says the company raised a Series A round. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://onoshealth.com/
+        title: Onos — Turning behavioral health noise into clarity and action
+        publisher: Onoshealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Onos Health Raises $17 Million Series A to Accelerate Adoption of its Behavioral Health AI
+          Platform for Health Plans
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The home page says the company raised a Series A round. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://onoshealth.com/
+        title: Onos — Turning behavioral health noise into clarity and action
+        publisher: Onoshealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Onos Health Raises $17 Million Series A to Accelerate Adoption of its Behavioral Health AI
+          Platform for Health Plans
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The about page lists a co-founder as CEO. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://onoshealth.com/company/about/
+        title: About — Onos
+        publisher: Onoshealth
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          More about Akshay Agrawal
+          Co-Founder, CEO at Onos Health
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The careers page says the company exists to improve care quality and make healthcare more
+      affordable. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://onoshealth.com/company/careers/
+        title: Careers — Onos
+        publisher: Onoshealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Onos exists to improve care quality and make healthcare more affordable.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company says its product is built to enhance clinical decision-making rather than
+      automate it, with clinician oversight at every step. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://onoshealth.com/
+        title: Onos — Turning behavioral health noise into clarity and action
+        publisher: Onoshealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Onos is built to enhance clinical decision-making, never to automate it. Clinician oversight
+          is layered in at every step, with the enterprise-grade security standards you require.

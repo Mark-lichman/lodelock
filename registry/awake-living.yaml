@@ -1,0 +1,37 @@
+id: awake-living
+name: Awake Living
+country: XX
+website: https://www.awakeliving.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The sustainability page states that the company is part of the global B Corp community.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.awakeliving.com/pages/sustainability
+        title: 永續承諾 – 覺醒家居 Awake Living
+        publisher: Awake Living
+        accessed: 2026-12-31
+        kind: company
+        quote: 覺醒家居是全球 B Corp™ 共益企業 的一份子。
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a belief that sleep is key to a good life and that everyone deserves
+      good sleep. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.awakeliving.com/pages/about
+        title: 關於覺醒家居 – 覺醒家居 Awake Living
+        publisher: Awake Living
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          睡眠是美好生活的關鍵
+          每個人都值得擁有良好的睡眠，在早晨覺醒的時刻精神飽滿，才能更健康、更愉快，更有創造力，以自己的最佳狀態去享受熱愛的生活。

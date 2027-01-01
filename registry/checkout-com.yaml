@@ -1,0 +1,21 @@
+id: checkout-com
+name: Checkout.com
+country: GB
+website: https://www.checkout.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The mission page says the company's sole purpose is to help its customers win. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.checkout.com/mission
+        title: Global payments processing for the digital economy
+        publisher: Checkout.com
+        accessed: 2026-12-31
+        kind: company
+        quote: We are born competitors; our sole purpose is to help our customers win in their respective
+          categories.

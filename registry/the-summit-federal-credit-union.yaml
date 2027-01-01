@@ -1,0 +1,31 @@
+id: the-summit-federal-credit-union
+name: The Summit Federal Credit Union
+country: US
+website: https://www.summitfcu.org
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The careers page says the credit union fosters a caring, balanced workplace and has a
+      department dedicated to employee training and development. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.summitfcu.org/about-us/careers/
+        title: Careers | The Summit Federal Credit Union
+        publisher: The Summit Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Not only do we foster a caring, friendly and team-oriented workplace that values balance but
+          we also take pride in regularly elevating and celebrating our employees’ successes.
+      - url: https://www.summitfcu.org/about-us/careers/
+        title: Careers | The Summit Federal Credit Union
+        publisher: The Summit Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We have a department dedicated to the training and development of Summit employees and our
+          training professionals deliver high quality sessions that regularly receive accolades from
+          employees.

@@ -1,0 +1,71 @@
+id: il-manifesto
+name: Il manifesto
+country: IT
+website: https://ilmanifesto.it
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: cooperative owned by the people who work there
+    tags:
+      - cooperative
+      - employees
+    status: verified
+    summary: The cooperative page says the publisher is only those who work there, who also own the
+      masthead, and that employees are members of the cooperative. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://ilmanifesto.it/mdm/cooperativa
+        title: Il manifesto del manifesto - Cooperativa
+        publisher: Il manifesto
+        accessed: 2026-12-31
+        kind: company
+        quote: L'editore del manifesto è solo chi ci lavora, che è anche "proprietario" della testata.
+          L'assemblea dei soci è sovrana.
+      - url: https://ilmanifesto.it/mdm/cooperativa
+        title: Il manifesto del manifesto - Cooperativa
+        publisher: Il manifesto
+        accessed: 2026-12-31
+        kind: company
+        quote: I dipendenti sono anche soci della cooperativa, e quindi "editori" in prima persona del
+          giornale.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The cooperative page says the publisher and owner of the masthead is only those who work
+      there. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ilmanifesto.it/mdm/cooperativa
+        title: Il manifesto del manifesto - Cooperativa
+        publisher: Il manifesto
+        accessed: 2026-12-31
+        kind: company
+        quote: L'editore del manifesto è solo chi ci lavora, che è anche "proprietario" della testata.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - values_trace
+      - people_commitment
+    status: verified
+    summary: The cooperative page states why the cooperative exists, says its values guide its work and
+      internal rules, and commits to equal pay for equal hours. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://ilmanifesto.it/mdm/cooperativa
+        title: Il manifesto del manifesto - Cooperativa
+        publisher: Il manifesto
+        accessed: 2026-12-31
+        kind: company
+        quote: La cooperativa il manifesto intende essere una forma originale della politica, per
+          interpretare criticamente le contraddizioni del capitalismo contemporaneo e dare voce alle
+          istanze di chi lo subisce.
+      - url: https://ilmanifesto.it/mdm/cooperativa
+        title: Il manifesto del manifesto - Cooperativa
+        publisher: Il manifesto
+        accessed: 2026-12-31
+        kind: company
+        quote: Parità di salario a parità di orario di lavoro a prescindere dalle differenze dei contratti
+          collettivi. Tutti i dipendenti sono assunti a tempo indeterminato secondo i contratti
+          collettivi nazionali.

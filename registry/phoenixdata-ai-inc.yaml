@@ -1,0 +1,64 @@
+id: phoenixdata-ai-inc
+name: PhoenixData AI, Inc.
+country: US
+website: https://www.phoenixdata.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page reports a Series B led by Sky9 Capital. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.phoenixdata.ai/
+        title: PhoenixAI — The real-time analytical database for AI agents.
+        publisher: PhoenixData AI, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: PhoenixAI Raises $80M Series B Led by Sky9 Capital
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is CEO and leads the company's strategy. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.phoenixdata.ai/about
+        title: About Us | PhoenixAI — Real-Time Analytics at Scale
+        publisher: PhoenixData AI, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Co-Founder & CEO James is a co-founder of PhoenixAI and leads the company’s overall strategy,
+          vision, and execution.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company has raised a Series B from venture investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.phoenixdata.ai/
+        title: PhoenixAI — The real-time analytical database for AI agents.
+        publisher: PhoenixData AI, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: PhoenixAI Raises $80M Series B Led by Sky9 Capital
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission of giving AI agents, applications and teams instant access
+      to fresh data. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.phoenixdata.ai/about
+        title: About Us | PhoenixAI — Real-Time Analytics at Scale
+        publisher: PhoenixData AI, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission Give every AI agent, application, and team instant access to the freshest data —
+          without the infrastructure complexity that slows them down.

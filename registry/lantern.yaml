@@ -1,0 +1,22 @@
+id: lantern
+name: Lantern
+country: US
+website: https://lanterncare.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company's mission is to guide members to the best specialty care
+      for them. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://lanterncare.com/about-us/
+        title: "About Us: Our Mission &amp; Team - Lantern"
+        publisher: Lantern
+        accessed: 2026-12-31
+        kind: company
+        quote: At Lantern, our name reflects our mission. Whether someone needs care from a top-quality
+          surgeon, resources after a cancer diagnosis or infusion therapy, we guide members to the
+          best specialty care for them and back to feeling like themselves.

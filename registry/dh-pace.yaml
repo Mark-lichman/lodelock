@@ -1,0 +1,21 @@
+id: dh-pace
+name: DH Pace
+country: US
+website: https://dhpace.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to improve the safety, security and convenience of
+      buildings in its communities. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.dhpace.com/about-us/
+        title: About Us | DH Pace
+        publisher: DH Pace
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to improve the safety, security and convenience of buildings in the
+          communities we serve.

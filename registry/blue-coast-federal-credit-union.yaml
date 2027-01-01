@@ -1,0 +1,21 @@
+id: blue-coast-federal-credit-union
+name: Blue Coast Federal Credit Union
+country: US
+website: https://mybcfcu.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The history page states a mission of helping members toward financial wellness. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://mybcfcu.com/history/
+        title: HISTORY - BCFCU
+        publisher: Blue Coast Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: In addition, the revised Mission is to Navigate the Journey with Our Members to Financial
+          Wellness.

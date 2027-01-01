@@ -1,0 +1,54 @@
+id: workleap
+name: Workleap
+country: CA
+website: https://workleap.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page names the co-founders and says one of them is CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://workleap.com/about
+        title: Get to know us | Workleap
+        publisher: Workleap
+        accessed: 2026-12-31
+        kind: company
+        quote: Workleap was co-founded by Simon De Baene, Guillaume Roy, and Sébastien Leduc. The three of
+          them started building together more than twenty years ago, first as a services firm, then
+          as a product company. Simon De Baene is the CEO.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is bootstrapped and independent. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://workleap.com/about
+        title: Get to know us | Workleap
+        publisher: Workleap
+        accessed: 2026-12-31
+        kind: company
+        quote: Workleap is bootstrapped and independent. We grew without chasing venture-scale growth at the
+          expense of our customers or our product.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its AI agent does managers' recurring work so they can spend time leading
+      people. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://workleap.com/about
+        title: Get to know us | Workleap
+        publisher: Workleap
+        accessed: 2026-12-31
+        kind: company
+        quote: It is an AI agent that does the recurring work of managing, so managers can spend their time
+          actually leading people.

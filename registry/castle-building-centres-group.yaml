@@ -1,0 +1,21 @@
+id: castle-building-centres-group
+name: Castle Building Centres Group
+country: CA
+website: https://castle.ca
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned buying group
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page describes the company as a Canadian member-owned buying group serving
+      independent member locations. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://castle.ca/about/
+        title: About Us | Castle Building Centres
+        publisher: Castle Building Centres Group
+        accessed: 2026-12-31
+        kind: company
+        quote: Castle Building Centres Group Ltd. is a Canadian member-owned, Lumber, Building Materials and
+          Hardware buying group.

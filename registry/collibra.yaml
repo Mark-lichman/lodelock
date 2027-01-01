@@ -1,0 +1,21 @@
+id: collibra
+name: Collibra
+country: BE
+website: https://collibra.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to empower people to take command of data and AI. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.collibra.com/company/careers
+        title: "Collibra Careers: Powering Possibility Through Data and AI | Collibra"
+        publisher: Collibra
+        accessed: 2027-01-01
+        kind: company
+        quote: At Collibra, our mission is to empower Data Citizens to take command of data and AI,
+          transforming possibility into progress.

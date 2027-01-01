@@ -1,0 +1,51 @@
+id: dhi-group-inc
+name: DHI Group, Inc.
+country: US
+website: https://dhigroupinc.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on NYSE
+    tags:
+      - public
+    status: verified
+    summary: The company states its NYSE listing under the symbol DHX. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://dhigroupinc.com/overview/default.aspx
+        title: DHI Group, Inc. - Investor Relations
+        publisher: DHI Group, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: "DHI Group, Inc. (NYSE: DHX) is a family of purpose-built talent platforms - each built for a
+          specific professional community, not a one-size-fits-all marketplace."
+  market_pressure:
+    value: listed on NYSE
+    tags:
+      - high
+    status: verified
+    summary: The company is listed on the New York Stock Exchange. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://dhigroupinc.com/overview/default.aspx
+        title: DHI Group, Inc. - Investor Relations
+        publisher: DHI Group, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: "DHI Group, Inc. (NYSE: DHX) is a family of purpose-built talent platforms - each built for a
+          specific professional community, not a one-size-fits-all marketplace."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to connect employers with technology professionals. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://dhigroupinc.com/overview/default.aspx
+        title: DHI Group, Inc. - Investor Relations
+        publisher: DHI Group, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: "At DHI, our mission is simple: connect employers with the technology professionals equipped
+          to solve their hardest problems."

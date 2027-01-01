@@ -1,0 +1,22 @@
+id: kafene
+name: Kafene
+country: US
+website: https://www.kafene.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to use overlooked data to unlock buying power for consumers
+      shut out of traditional credit. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.kafene.com/careers
+        title: Careers | Kafene
+        publisher: Kafene
+        accessed: 2026-12-31
+        kind: company
+        quote: "Kafene was founded to solve that problem: to harness the data that no one else was using and
+          unlock buying power for more consumers."

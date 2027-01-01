@@ -1,0 +1,52 @@
+id: wispr-flow
+name: Wispr Flow
+country: US
+website: https://wisprflow.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company's backers include venture firms. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://wisprflow.ai/about
+        title: About | Wispr Flow
+        publisher: Wispr Flow
+        accessed: 2026-12-31
+        kind: company
+        quote: We are fortunate to work with some of the best investors in the industry. Our backers include
+          the top venture firms and some of the world’s most exceptional founders and product
+          builders.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company states that venture firms are among its backers. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://wisprflow.ai/about
+        title: About | Wispr Flow
+        publisher: Wispr Flow
+        accessed: 2026-12-31
+        kind: company
+        quote: Our backers include the top venture firms and some of the world’s most exceptional founders
+          and product builders.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make interacting with devices as effortless as talking to a
+      friend. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://wisprflow.ai/about
+        title: About | Wispr Flow
+        publisher: Wispr Flow
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make interacting with your devices as effortless as talking to a close
+          friend.

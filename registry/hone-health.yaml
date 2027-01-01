@@ -1,0 +1,60 @@
+id: hone-health
+name: Hone Health
+country: US
+website: https://honehealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The about page gives a title of founder and CEO of Hone Health. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://honehealth.com/about/
+        title: "Hone Health: About Us"
+        publisher: Hone Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Hone Health Founder and CEO
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company says why it built Hone and names a world where people live longer, healthier,
+      happier lives. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://honehealth.com/careers/
+        title: "Hone Health: Careers"
+        publisher: Hone Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We built Hone to help people understand that age should not be a limit.
+      - url: https://honehealth.com/about/
+        title: "Hone Health: About Us"
+        publisher: Hone Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re searching for smart, passionate people to join us in building a more fulfilling world
+          where people live longer, healthier, happier lives.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The about page says AI supports the company's doctors while humans make treatment decisions
+      and deliver care. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://honehealth.com/about/
+        title: "Hone Health: About Us"
+        publisher: Hone Health
+        accessed: 2026-12-31
+        kind: company
+        quote: AI supports our doctors in making decisions, but humans make treatment decisions and deliver
+          care.

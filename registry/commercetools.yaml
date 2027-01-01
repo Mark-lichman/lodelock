@@ -1,0 +1,23 @@
+id: commercetools
+name: commercetools
+country: DE
+website: https://commercetools.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says teams delegate routine commerce work to AI agents and direct them.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://commercetools.com/
+        title: The Digital Commerce AI Company | commercetools
+        publisher: commercetools
+        accessed: 2026-12-31
+        kind: company
+        quote: Run your commerce with AI agents. Your team, amplified. Delegate routine work to intelligent
+          agents and direct them in plain words.

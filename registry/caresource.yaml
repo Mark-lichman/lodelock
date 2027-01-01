@@ -1,0 +1,22 @@
+id: caresource
+name: Caresource
+country: XX
+website: https://www.caresource.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company's mission as making a lasting difference in members'
+      lives by improving their health and well-being. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.caresource.com/about-us/
+        title: "About Us: The CareSource Difference | CareSource"
+        publisher: Caresource
+        accessed: 2026-12-31
+        kind: company
+        quote: To make a lasting difference in our members’ lives by improving their health and well-being.

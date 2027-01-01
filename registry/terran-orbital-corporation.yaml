@@ -1,0 +1,20 @@
+id: terran-orbital-corporation
+name: Terran Orbital Corporation
+country: US
+website: https://terranorbital.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: owned by Lockheed Martin
+    tags:
+      - parent
+    status: verified
+    summary: The company history says Lockheed Martin Corporation acquired the company in 2024. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://terranorbital.com/who-we-are/
+        title: History - Terran Orbital
+        publisher: Terran Orbital Corporation
+        accessed: 2027-01-01
+        kind: company
+        quote: Terran Orbital acquired by Lockheed Martin Corporation

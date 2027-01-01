@@ -1,0 +1,60 @@
+id: graybar
+name: Graybar
+country: US
+website: https://www.graybar.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The careers page says ownership is available only to Graybar employees and retirees.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.graybar.com/careers
+        title: Careers | Graybar
+        publisher: Graybar
+        accessed: 2026-12-31
+        kind: company
+        quote: Employee ownership is a privilege available only to Graybar employees and retirees.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The careers page says ownership is limited to employees and retirees. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.graybar.com/careers
+        title: Careers | Graybar
+        publisher: Graybar
+        accessed: 2026-12-31
+        kind: company
+        quote: Employee ownership is a privilege available only to Graybar employees and retirees.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - long_term_intent
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The company says it puts long-term success ahead of short-term gains and commits to
+      treating people with respect and giving employees room to grow. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.graybar.com/about-us
+        title: About Us | Graybar
+        publisher: Graybar
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe that long-term success is more important than short-term gains. We work to keep
+          Graybar strong and healthy for future generations.
+      - url: https://www.graybar.com/careers
+        title: Careers | Graybar
+        publisher: Graybar
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe that everyone should be treated with dignity and respect, and we work to build a
+          collaborative environment where our employees have the opportunity to grow, learn and make
+          a difference, both as individuals and as part of the team.

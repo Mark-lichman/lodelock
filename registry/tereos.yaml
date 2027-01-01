@@ -1,0 +1,37 @@
+id: tereos
+name: Tereos
+country: XX
+website: https://tereos.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: cooperative
+    tags:
+      - cooperative
+    status: extracted
+    summary: The governance page says the board is elected from among the group's cooperative members.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://tereos.com/en/governance/
+        title: Governance - Tereos - Tereos
+        publisher: Tereos
+        accessed: 2026-12-31
+        kind: company
+        quote: The Board of Directors comprises nine members elected from among Tereos’ 11,200 cooperative
+          members.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: extracted
+    summary: The page describes a cooperative whose board is elected from its cooperative members. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://tereos.com/en/governance/
+        title: Governance - Tereos - Tereos
+        publisher: Tereos
+        accessed: 2026-12-31
+        kind: company
+        quote: The Board of Directors comprises nine members elected from among Tereos’ 11,200 cooperative
+          members.

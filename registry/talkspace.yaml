@@ -1,0 +1,61 @@
+id: talkspace
+name: Talkspace
+country: US
+website: https://talkspace.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: a UHS company
+    tags:
+      - parent
+    status: verified
+    summary: The about page says the company is a UHS company. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.talkspace.com/about-us
+        title: About Us - Online Therapy & Psychiatry | Talkspace
+        publisher: Talkspace
+        accessed: 2026-12-31
+        kind: company
+        quote: Talkspace, a UHS company, is the leading provider of virtual mental health care, leveraging
+          technology to facilitate human connection and growth.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The pages state the company's mission of making mental health support available to all and
+      a commitment to an inclusive workplace. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.talkspace.com/about-us
+        title: About Us - Online Therapy & Psychiatry | Talkspace
+        publisher: Talkspace
+        accessed: 2026-12-31
+        kind: company
+        quote: Making high-quality mental health support available to all is the Talkspace mission, and
+          we’re just getting started.
+      - url: https://www.talkspace.com/careers
+        title: Current career opportunities at Talkspace
+        publisher: Talkspace
+        accessed: 2026-12-31
+        kind: company
+        quote: At Talkspace, we are committed to fostering a diverse, equitable, inclusive, and
+          belonging-centered workplace where everyone can thrive.
+  automation_stance:
+    product:
+      tags:
+        - no_worker_impact
+    status: verified
+    summary: The AI product page says the AI guide is not a replacement for a human therapist. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.talkspace.com/about-tee
+        title: Tee by Talkspace | An AI Mental Health Companion
+        publisher: Talkspace
+        accessed: 2026-12-31
+        kind: company
+        quote: Although Tee is not a replacement for a human therapist, it provides convenient, flexible
+          support you can trust.

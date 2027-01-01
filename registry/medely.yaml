@@ -1,0 +1,31 @@
+id: medely
+name: Medely
+country: XX
+website: https://medely.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states why it was built and a vision of a healthcare system without staffing
+      shortages. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://medely.com/about-us
+        title: About Medely | Medely
+        publisher: Medely
+        accessed: 2026-12-31
+        kind: company
+        quote: Medely was built to give clinicians choice, give facilities stability, and help the
+          healthcare workforce finally operate the way it should.
+      - url: https://medely.com/careers
+        title: Careers at Medely | Medely
+        publisher: Medely
+        accessed: 2026-12-31
+        kind: company
+        quote: We envision a future where staffing challenges are eliminated by our transformative
+          technology, fostering a sustainable and thriving healthcare ecosystem for both healthcare
+          professionals and organizations.

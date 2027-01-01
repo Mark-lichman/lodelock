@@ -1,0 +1,56 @@
+id: groupe-caisse-d-epargne
+name: Groupe Caisse d’épargne
+country: XX
+website: https://www.caisse-epargne.fr
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: cooperative owned by its members
+    tags:
+      - cooperative
+    status: verified
+    summary: The page says it is a cooperative bank whose capital is held entirely by its
+      member-shareholders. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.caisse-epargne.fr/votre-banque/nos-engagements/qui-sommes-nous/
+        title: Banque - Qui sommes-nous ? | Caisse d'Épargne
+        publisher: Groupe Caisse d’épargne
+        accessed: 2026-12-31
+        kind: company
+        quote: "Banque coopérative dont le capital est détenu à 100 % par ses sociétaires , Caisse d’Epargne
+          innove au quotidien pour être utile à tous ses clients : particuliers, professionnels,
+          entreprises, acteurs de l’économie sociale et solidaire, institutionnels, collectivités
+          locales et associations."
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The page says the capital is held entirely by member-shareholders. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.caisse-epargne.fr/votre-banque/nos-engagements/qui-sommes-nous/
+        title: Banque - Qui sommes-nous ? | Caisse d'Épargne
+        publisher: Groupe Caisse d’épargne
+        accessed: 2026-12-31
+        kind: company
+        quote: "Banque coopérative dont le capital est détenu à 100 % par ses sociétaires , Caisse d’Epargne
+          innove au quotidien pour être utile à tous ses clients : particuliers, professionnels,
+          entreprises, acteurs de l’économie sociale et solidaire, institutionnels, collectivités
+          locales et associations."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of being useful to each person while keeping the collective
+      interest in view. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.caisse-epargne.fr/votre-banque/nos-engagements/qui-sommes-nous/
+        title: Banque - Qui sommes-nous ? | Caisse d'Épargne
+        publisher: Groupe Caisse d’épargne
+        accessed: 2026-12-31
+        kind: company
+        quote: Caisse d’Epargne poursuit jour après jour sa mission , être utile à chacun, sans jamais
+          perdre de vue l’intérêt collectif.

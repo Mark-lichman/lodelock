@@ -1,0 +1,39 @@
+id: gorgias
+name: Gorgias
+country: US
+website: https://gorgias.com
+last_reviewed: 2026-12-31
+signals:
+  b_corp:
+    value: certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The about page says Gorgias is a certified B Corporation. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gorgias.com/about-us
+        title: About us
+        publisher: Gorgias
+        accessed: 2026-12-31
+        kind: company
+        quote: Beyond becoming a fast-growing customer service platform, Gorgias is a certified B
+          Corporation and has become a leader in sustainable and equitable workplace practices.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - customer_support
+    status: verified
+    summary: The about page says the product helps a team automate tier 1 support and frees its time for
+      other work. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gorgias.com/about-us
+        title: About us
+        publisher: Gorgias
+        accessed: 2026-12-31
+        kind: company
+        quote: We bring all your conversations into one place and leverage your own data, helping your team
+          automate tier 1 support and free up time for your team to drive revenue and loyalty from
+          your customers.

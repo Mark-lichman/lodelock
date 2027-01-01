@@ -1,0 +1,22 @@
+id: wingtra-ag
+name: Wingtra AG
+country: CH
+website: https://wingtra.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make geospatial deliverables and aerial insights more
+      accessible. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://wingtra.com/company/
+        title: About Wingtra | Wingtra
+        publisher: Wingtra AG
+        accessed: 2027-01-01
+        kind: company
+        quote: The company mission is to make professional-grade geospatial deliverables and aerial insights
+          more accessible to teams with mixed levels of drone and surveying expertise , so that
+          organizations can manage resources, infrastructure, and assets more effectively.

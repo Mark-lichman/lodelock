@@ -1,0 +1,20 @@
+id: senra-systems
+name: Senra Systems
+country: US
+website: https://senrasystems.us
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was started to change how America builds complex hardware. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://senrasystems.us/about
+        title: About Senra Systems | Wire Harness Manufacturing
+        publisher: Senra Systems
+        accessed: 2027-01-01
+        kind: company
+        quote: We started Senra to change how America builds complex hardware.

@@ -1,0 +1,20 @@
+id: datavant
+name: Datavant
+country: US
+website: https://datavant.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make the world's health data secure, accessible and
+      actionable. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.datavant.com/about/careers
+        title: Careers | Datavant
+        publisher: Datavant
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to make the world’s health data secure, accessible, and actionable.

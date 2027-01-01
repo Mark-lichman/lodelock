@@ -1,0 +1,55 @@
+id: evvy
+name: Evvy
+country: US
+website: https://www.evvy.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company has raised over $60M from healthcare and consumer
+      investors, including venture funds. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.evvy.com/careers
+        title: Careers | Evvy
+        publisher: Evvy
+        accessed: 2026-12-31
+        kind: company
+        quote: Based in NYC, Evvy has raised $60M+ from the world’s leading healthcare and consumer
+          investors, including General Catalyst, Left Lane, US Fertility, Catalio, Labcorp Venture
+          Fund, and more.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The careers page says the company is funded by outside investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.evvy.com/careers
+        title: Careers | Evvy
+        publisher: Evvy
+        accessed: 2026-12-31
+        kind: company
+        quote: Based in NYC, Evvy has raised $60M+ from the world’s leading healthcare and consumer
+          investors, including General Catalyst, Left Lane, US Fertility, Catalio, Labcorp Venture
+          Fund, and more.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page states the company's mission to close the gender health gap. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.evvy.com/about
+        title: About Us | Evvy
+        publisher: Evvy
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to close the gender health gap by leveraging overlooked female biomarkers,
+          starting with the vaginal microbiome.

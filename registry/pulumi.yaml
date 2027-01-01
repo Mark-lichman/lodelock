@@ -1,0 +1,54 @@
+id: pulumi
+name: Pulumi
+country: US
+website: https://www.pulumi.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page's timeline says Madrona and NEA led funding rounds. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pulumi.com/about/
+        title: "About Pulumi: AI-native infrastructure as code | Pulumi"
+        publisher: Pulumi
+        accessed: 2026-12-31
+        kind: company
+        quote: Pulumi becomes a library you can call from your own code. NEA leads a $37.5M Series B.
+      - url: https://www.pulumi.com/about/
+        title: "About Pulumi: AI-native infrastructure as code | Pulumi"
+        publisher: Pulumi
+        accessed: 2026-12-31
+        kind: company
+        quote: Pulumi ESC manages environments, secrets, and configuration. Madrona leads a $41M Series C.
+  market_pressure:
+    value: investor backed
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture investors that led its rounds. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pulumi.com/about/
+        title: "About Pulumi: AI-native infrastructure as code | Pulumi"
+        publisher: Pulumi
+        accessed: 2026-12-31
+        kind: company
+        quote: Pulumi ESC manages environments, secrets, and configuration. Madrona leads a $41M Series C.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states an aim of democratizing the cloud for every engineer. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pulumi.com/about/
+        title: "About Pulumi: AI-native infrastructure as code | Pulumi"
+        publisher: Pulumi
+        accessed: 2026-12-31
+        kind: company
+        quote: To democratize the cloud for every engineer.

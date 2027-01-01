@@ -1,0 +1,36 @@
+id: growthloop
+name: GrowthLoop
+country: US
+website: https://www.growthloop.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founders are co-CEOs
+    tags:
+      - leads
+    status: verified
+    summary: The about page says two co-founders were appointed co-CEOs in April 2026. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.growthloop.com/company/about
+        title: About GrowthLoop - A Composable CDP powered by your data cloud
+        publisher: GrowthLoop
+        accessed: 2026-12-31
+        kind: company
+        quote: In April 2026, GrowthLoop announced the appointment of co-founders Anthony Rotio and Tameem
+          Iftikhar as Co-Chief Executive Officers.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of closing the loop between people, data and AI for brands.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.growthloop.com/company/about
+        title: About GrowthLoop - A Composable CDP powered by your data cloud
+        publisher: GrowthLoop
+        accessed: 2026-12-31
+        kind: company
+        quote: GrowthLoop is on a mission to unleash the power of the world’s most innovative brands by
+          closing the loop between people, data, and AI.

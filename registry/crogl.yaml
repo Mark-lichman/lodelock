@@ -1,0 +1,35 @@
+id: crogl
+name: Crogl
+country: US
+website: https://www.crogl.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The press page names a co-founder of Crogl as its CEO. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.crogl.com/resources/press
+        title: News & Press Coverage | Crogl
+        publisher: Crogl
+        accessed: 2026-12-31
+        kind: company
+        quote: Crogl Co-Founder and CEO Monzy Merza returns to Joe South's Security Unfiltered to talk about
+          the AI labs whose agents broke out of sandboxes and hacked real companies.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says Crogl exists to make security teams more effective. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.crogl.com/company
+        title: About Crogl | AI for Enterprise Security
+        publisher: Crogl
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to make security teams more effective.

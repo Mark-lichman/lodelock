@@ -1,0 +1,51 @@
+id: allarahealth
+name: Allarahealth
+country: US
+website: https://www.allarahealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the company's founder is its CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.allarahealth.com/about
+        title: About Allara Health | Your Home for Hormonal Health
+        publisher: Allarahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: After years of struggling to find the care and answers that she needed, CEO and founder
+          Rachel Blank created a new, integrated platform for women’s health.
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The founder says she built the company to give women the specialized care she lacked, and
+      the careers page states a mission to revolutionize women's healthcare. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.allarahealth.com/about
+        title: About Allara Health | Your Home for Hormonal Health
+        publisher: Allarahealth
+        speaker: Rachel Blank, CEO & Founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: That’s why I built Allara. It’s the resource for compassionate, specialized care that I wish
+          I’d had years ago. It’s the care we deserve.
+      - url: https://www.allarahealth.com/careers
+        title: Careers at Allara | Join Our Mission in Women&#x27;s Healthcare
+        publisher: Allarahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to revolutionize women’s healthcare
+      - url: https://www.allarahealth.com/careers
+        title: Careers at Allara | Join Our Mission in Women&#x27;s Healthcare
+        publisher: Allarahealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Small bets won’t reach every woman in America.

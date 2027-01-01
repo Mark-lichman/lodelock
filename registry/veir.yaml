@@ -1,0 +1,52 @@
+id: veir
+name: VEIR
+country: US
+website: https://veir.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names venture and climate investors that back the company. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://veir.com/about
+        title: About VEIR | Advancing Electric Transmission Lines | VEIR
+        publisher: VEIR
+        accessed: 2027-01-01
+        kind: company
+        quote: VEIR is backed by leading investors, including Microsoft’s Climate Innovation Fund, National
+          Grid Partners, Breakthrough Energy Ventures, Congruent Ventures, The Engine Ventures,
+          Galvanize Climate Solutions, Piva Capital and Tyche Partners, VXI Capital among others.
+  market_pressure:
+    value: medium, venture investors
+    tags:
+      - medium
+    status: verified
+    summary: The about page names venture investors that back the company. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://veir.com/about
+        title: About VEIR | Advancing Electric Transmission Lines | VEIR
+        publisher: VEIR
+        accessed: 2027-01-01
+        kind: company
+        quote: VEIR is backed by leading investors, including Microsoft’s Climate Innovation Fund, National
+          Grid Partners, Breakthrough Energy Ventures, Congruent Ventures, The Engine Ventures,
+          Galvanize Climate Solutions, Piva Capital and Tyche Partners, VXI Capital among others.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a vision to change how power is delivered. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://veir.com/careers
+        title: Explore Exciting Career Opportunities at VEIR | Browse Jobs | VEIR
+        publisher: VEIR
+        accessed: 2027-01-01
+        kind: company
+        quote: Our vision is to revolutionize power delivery for a world that can't afford to wait.

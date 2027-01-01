@@ -1,0 +1,22 @@
+id: sama
+name: Sama
+country: US
+website: https://www.sama.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The homepage says the company creates full-time, fair-wage work for people historically
+      excluded from the digital economy. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.sama.com/
+        title: Data Annotation &amp; Labeling Company | Sama
+        publisher: Sama
+        accessed: 2026-12-31
+        kind: company
+        quote: Sama creates full-time, fair-wage work for people historically excluded from the digital
+          economy.

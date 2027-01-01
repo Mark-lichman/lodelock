@@ -1,0 +1,23 @@
+id: freda
+name: Freda
+country: SE
+website: https://freda.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: A founders' note says they are building a compliance system for the next generation of
+      European companies so these keep their speed as they grow. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://freda.com/about
+        title: About | Freda
+        publisher: Freda
+        accessed: 2026-12-31
+        kind: company
+        quote: With Freda, we are building the system we wish we’d had. We are building it for the next
+          generation of European companies taking on the hardest problems, so that as they grow,
+          they can preserve the speed, agility and ambition that got them there.

@@ -1,0 +1,21 @@
+id: zattoo
+name: Zattoo
+country: CH
+website: https://zattoo.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: majority owned by TX Group
+    tags:
+      - parent
+    status: verified
+    summary: The press page says the Swiss TX Group has been the majority shareholder since 2019.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://zattoo.com/de/en/company/press
+        title: "Zattoo Press Releases & News: Updates, Channels & TV Future"
+        publisher: Zattoo
+        accessed: 2027-01-01
+        kind: company
+        quote: The Swiss TX Group, a digital hub and network of media and platforms, has held shares in
+          Zattoo since 2008 and has been the majority shareholder since 2019.

@@ -1,0 +1,21 @@
+id: topsort
+name: Topsort
+country: US
+website: https://www.topsort.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says why the company was created. Checked against the company's page, read
+      in full on 2027-01-01.
+    sources:
+      - url: https://www.topsort.com/about
+        title: About Topsort | Commerce infrastructure for modern marketplaces
+        publisher: Topsort
+        accessed: 2027-01-01
+        kind: company
+        quote: The largest marketplaces built powerful internal auction systems that smaller retailers could
+          not access. Topsort was created to bring that infrastructure to every commerce platform.

@@ -1,0 +1,50 @@
+id: lightning-ai
+name: Lightning AI
+country: US
+website: https://lightning.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company has $108M from venture capital firms. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://lightning.ai/about
+        title: "About us: from open source to owned compute | Lightning AI"
+        publisher: Lightning AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by incredible investors $108M from top VCs to empower the next generation of AI
+          builders.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company says venture capital firms have funded it. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://lightning.ai/about
+        title: "About us: from open source to owned compute | Lightning AI"
+        publisher: Lightning AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by incredible investors $108M from top VCs to empower the next generation of AI
+          builders.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to empower everyone to build AI. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://lightning.ai/about
+        title: "About us: from open source to owned compute | Lightning AI"
+        publisher: Lightning AI
+        accessed: 2026-12-31
+        kind: company
+        quote: We're on a mission to empower everyone to build AI.

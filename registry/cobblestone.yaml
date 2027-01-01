@@ -1,0 +1,22 @@
+id: cobblestone
+name: Cobblestone
+country: AE
+website: https://cobblestoneenergy.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder leads as Managing Director
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists the founder as Managing Director who continues to oversee trading
+      activities and strategy. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cobblestoneenergy.com/about/
+        title: About Our Company | Cobblestone Energy
+        publisher: Cobblestone
+        accessed: 2026-12-31
+        kind: company
+        quote: Founder, Managing Director From the beginnings of Cobblestone Energy in London – UK, Alan has
+          led its initial entry and scaling in the short-term power markets and re-location to
+          Dubai. He continues to oversee the companies trading activities and strategy.

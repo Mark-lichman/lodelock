@@ -1,0 +1,23 @@
+id: simspace-corporation
+name: SimSpace Corporation
+country: US
+website: https://simspace.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company story says SimSpace was founded to develop cyber capabilities for elite
+      military and intelligence units. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://simspace.com/company-story/
+        title: About SimSpace - SimSpace
+        publisher: SimSpace Corporation
+        accessed: 2026-12-31
+        kind: company
+        quote: Innovators from US Cyber Command and MIT Lincoln Laboratory founded SimSpace in 2015 to
+          develop next gen offensive and defensive capabilities for the most elite units of the US
+          military and intelligence communities.

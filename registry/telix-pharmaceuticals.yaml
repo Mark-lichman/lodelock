@@ -1,0 +1,21 @@
+id: telix-pharmaceuticals
+name: Telix Pharmaceuticals
+country: AU
+website: https://telixpharma.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a mission to help patients with cancer live longer with better quality
+      lives. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://telixpharma.com/
+        title: Our mission is to help patients with cancer live longer with better quality lives | Telix
+          Pharmaceuticals Limited
+        publisher: Telix Pharmaceuticals
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help patients with cancer live longer with better quality lives

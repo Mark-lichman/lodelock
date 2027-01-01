@@ -1,0 +1,23 @@
+id: noor-photo-agency
+name: NOOR photo agency
+country: NL
+website: https://www.noorimages.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says NOOR launched in 2007 as a platform for its members to take financial
+      control over their work and use the power of a group. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.noorimages.com/about-noor
+        title: About Us — NOOR
+        publisher: NOOR photo agency
+        accessed: 2026-12-31
+        kind: company
+        quote: NOOR, which takes its name from the Arabic word for light, launched in 2007 as a platform for
+          its members to take financial control over their work and leverage the power of a group in
+          a changing media landscape.

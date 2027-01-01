@@ -1,0 +1,21 @@
+id: xpanner
+name: Xpanner
+country: US
+website: https://xpanner.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company began with a mission to transform earthworks in
+      construction. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://xpanner.com/about/career/
+        title: Xpanner Careers | Bringing Automation to Real Jobsites
+        publisher: Xpanner
+        accessed: 2027-01-01
+        kind: company
+        quote: "Our story began with a bold mission: to transform earthworks—the foundation of all
+          construction—and redefine what’s possible in the industry."

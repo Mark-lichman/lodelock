@@ -1,0 +1,36 @@
+id: vynca
+name: Vynca
+country: US
+website: https://www.vyncacare.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder no longer CEO
+    tags:
+      - none
+    status: verified
+    summary: The about page says a new CEO took over in 2023, succeeding a co-founder. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.vyncacare.com/about
+        title: The Vynca Mission | Palliative Care &amp; Serious Illness Care Experts
+        publisher: Vynca
+        accessed: 2026-12-31
+        kind: company
+        quote: Darren Schulte, M.D., becomes CEO in 2023, succeeding co-founder Ryan Van Wert, M.D.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company's mission of supporting people living with life-limiting
+      illness. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.vyncacare.com/about
+        title: The Vynca Mission | Palliative Care &amp; Serious Illness Care Experts
+        publisher: Vynca
+        accessed: 2026-12-31
+        kind: company
+        quote: Here at Vynca, we are on a mission to support people living with life-limiting illness
+          through clinical expertise, intelligent technology, and flexible care delivery — ensuring
+          patients and families receive exactly what they need, when and where they need it.

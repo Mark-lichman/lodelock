@@ -1,0 +1,36 @@
+id: baya-systems
+name: Baya Systems
+country: US
+website: https://bayasystems.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page says the team is venture-backed. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://bayasystems.com/company/
+        title: "Company: Mission, Leadership and Partners | Baya Systems"
+        publisher: Baya Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: A venture-backed team of architects, engineers and business professionals in Silicon Valley,
+          Austin, Cambridge and Bengaluru.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company says it is venture-backed. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://bayasystems.com/company/
+        title: "Company: Mission, Leadership and Partners | Baya Systems"
+        publisher: Baya Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: A venture-backed team of architects, engineers and business professionals in Silicon Valley,
+          Austin, Cambridge and Bengaluru.

@@ -1,0 +1,66 @@
+id: quantware
+name: QuantWare
+country: NL
+website: https://www.quantware.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says investors including Intel Capital and In-Q-Tel fund the company.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://quantware.com/about
+        title: About QuantWare | Building the world's most powerful quantum processors
+        publisher: QuantWare
+        accessed: 2026-12-31
+        kind: company
+        quote: QuantWare is funded by investors including Intel Capital and In-Q-Tel and is headquartered in
+          Delft, the Netherlands.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the company's CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://quantware.com/about
+        title: About QuantWare | Building the world's most powerful quantum processors
+        publisher: QuantWare
+        accessed: 2026-12-31
+        kind: company
+        quote: Matt Rijlaarsdam is the Co-Founder and CEO of QuantWare, the industrial quantum processor
+          company making the worlds most powerful quantum processors.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states investment firms fund it. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://quantware.com/about
+        title: About QuantWare | Building the world's most powerful quantum processors
+        publisher: QuantWare
+        accessed: 2026-12-31
+        kind: company
+        quote: QuantWare is funded by investors including Intel Capital and In-Q-Tel and is headquartered in
+          Delft, the Netherlands.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to deliver very powerful quantum processors. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://quantware.com/about
+        title: About QuantWare | Building the world's most powerful quantum processors
+        publisher: QuantWare
+        accessed: 2026-12-31
+        kind: company
+        quote: This industry ecosystem and talent hub accelerates our mission to deliver the world's most
+          powerful quantum processors.

@@ -1,0 +1,74 @@
+id: artificial-labs
+name: Artificial Labs
+country: GB
+website: https://artificial.io
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page presents a venture firm among the company's investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://artificial.io/about
+        title: Insurtech built from inside the specialty market | Artificial
+        publisher: Artificial Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: Our investors “Artificial is solving one of the insurance industry’s most complex operational
+          challenges with a level of technical depth, AI capability and market understanding that
+          stands out. Their combination of product vision, execution and customer traction gives us
+          strong confidence in the company’s long term opportunity, and we believe they are
+          exceptionally well positioned to define the next generation of insurance infrastructure as
+          they scale globally.” Heiko Schwender Managing Partner | CommerzVentures
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page reports funding raised and names a venture firm among its investors. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://artificial.io/about
+        title: Insurtech built from inside the specialty market | Artificial
+        publisher: Artificial Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: Our investors “Artificial is solving one of the insurance industry’s most complex operational
+          challenges with a level of technical depth, AI capability and market understanding that
+          stands out. Their combination of product vision, execution and customer traction gives us
+          strong confidence in the company’s long term opportunity, and we believe they are
+          exceptionally well positioned to define the next generation of insurance infrastructure as
+          they scale globally.” Heiko Schwender Managing Partner | CommerzVentures
+  founder_control:
+    value: founder is co-CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page identifies a co-founder as co-CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://artificial.io/careers
+        title: Work where insurance meets serious technology | Artificial
+        publisher: Artificial Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: We’ve built a culture around giving talented people the space to think deeply, move quickly
+          and make a genuine impact on an industry that underpins the modern economy.” David King
+          Co-Founder & Co-CEO
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The home page says its algorithmic underwriting is augmented with human oversight. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://artificial.io/
+        title: Specialty (re)insurance technology for brokers and insurers | Artificial
+        publisher: Artificial Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: Deploy complex underwriting appetites in real time, augmented with human oversight.

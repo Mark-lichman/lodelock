@@ -1,0 +1,50 @@
+id: surepay
+name: SurePay
+country: NL
+website: https://www.surepay.io
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: backed by Rabo Investments and Carlyle Europe Technology Partners
+    tags:
+      - venture
+    status: verified
+    summary: The about page names two investors that back the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.surepay.io/about-us
+        title: About SurePay | Big heart, bold mission
+        publisher: SurePay
+        accessed: 2026-12-31
+        kind: company
+        quote: "SurePay is backed by two leading investors: Rabo Investments and Carlyle Europe Technology
+          Partners."
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says two named investors back it. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.surepay.io/about-us
+        title: About SurePay | Big heart, bold mission
+        publisher: SurePay
+        accessed: 2026-12-31
+        kind: company
+        quote: "SurePay is backed by two leading investors: Rabo Investments and Carlyle Europe Technology
+          Partners."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission concerning fraud. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.surepay.io/careers
+        title: Careers at SurePay | Join the fight against fraud
+        publisher: SurePay
+        accessed: 2026-12-31
+        kind: company
+        quote: We are on a mission to make fraud the worst business model in the world.

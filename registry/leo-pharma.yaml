@@ -1,0 +1,60 @@
+id: leo-pharma
+name: LEO Pharma
+country: DK
+website: https://www.leo-pharma.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: majority foundation-owned, with a private equity minority
+    tags:
+      - foundation
+      - venture
+    status: verified
+    summary: The ownership page says the LEO Foundation owns about 80% and Nordic Capital about 20%.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://leo-pharma.com/ownership/
+        title: Ownership - LEO Pharma Global
+        publisher: LEO Pharma
+        accessed: 2026-12-31
+        kind: company
+        quote: LEO Pharma is co-owned by the LEO Foundation (~80%) and Nordic Capital (~20%).
+      - url: https://leo-pharma.com/ownership/
+        title: Ownership - LEO Pharma Global
+        publisher: LEO Pharma
+        accessed: 2026-12-31
+        kind: company
+        quote: The LEO Foundation is one of Denmark’s largest enterprise foundations and the majority owner
+          of LEO Pharma.
+  market_pressure:
+    value: medium, private equity co-owner
+    tags:
+      - medium
+    status: verified
+    summary: The ownership page says a private equity investor has co-owned the company since 2021.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://leo-pharma.com/ownership/
+        title: Ownership - LEO Pharma Global
+        publisher: LEO Pharma
+        accessed: 2026-12-31
+        kind: company
+        quote: Nordic Capital has been a co-owner of LEO Pharma since 2021. It is a leading international
+          private equity investor and sub-sector specialist, dedicated to building stronger, more
+          sustainable businesses through operational improvement and transformative long-term growth
+          in partnership with management teams.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company's purpose. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://leo-pharma.com/who-we-are/
+        title: About LEO Pharma - LEO Pharma Global
+        publisher: LEO Pharma
+        accessed: 2026-12-31
+        kind: company
+        quote: "Established in Denmark in 1908, LEO Pharma now employs over 4,000 people across 30
+          countries, all unified by our purpose: Together, we reach far beyond the skin."

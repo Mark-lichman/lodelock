@@ -1,0 +1,38 @@
+id: cargomatic
+name: Cargomatic
+country: US
+website: https://cargomatic.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it is backed by investors including Warburg Pincus and Volvo. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cargomatic.com/about/corporate-social-responsibility/
+        title: Corporate Responsibility - Cargomatic
+        publisher: Cargomatic
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re backed by visionaries in technology and logistics alike, including Warburg Pincus and
+          Volvo, investors that have committed more than $35 million into our mission of powering
+          local freight.
+  market_pressure:
+    value: investor backed
+    tags:
+      - medium
+    status: verified
+    summary: The company names outside investors. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://cargomatic.com/about/corporate-social-responsibility/
+        title: Corporate Responsibility - Cargomatic
+        publisher: Cargomatic
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re backed by visionaries in technology and logistics alike, including Warburg Pincus and
+          Volvo, investors that have committed more than $35 million into our mission of powering
+          local freight.

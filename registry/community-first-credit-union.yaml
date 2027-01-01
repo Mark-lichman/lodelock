@@ -1,0 +1,60 @@
+id: community-first-credit-union
+name: Community First Credit Union
+country: US
+website: https://communityfirstcu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The membership page says the credit union is owned by the people who use its services.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.communityfirstcu.org/cfcu-you/membership-matters
+        title: Membership Matters - Community First Credit Union
+        publisher: Community First Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Because we are owned by people in this community like you – the people who use our services –
+          we work hard to not only save you money, but help you earn more and do more.
+  market_pressure:
+    value: low, owned by its members
+    tags:
+      - low
+    status: verified
+    summary: The credit union says it is owned by the people who use its services. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.communityfirstcu.org/cfcu-you/membership-matters
+        title: Membership Matters - Community First Credit Union
+        publisher: Community First Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Because we are owned by people in this community like you – the people who use our services –
+          we work hard to not only save you money, but help you earn more and do more.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The pages state a mission for northeastern Wisconsin and commitments on pay, benefits and
+      professional growth for staff. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.communityfirstcu.org/member-discounts
+        title: Community First Credit Union - Community First Credit Union
+        publisher: Community First Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: At Community First, our mission to spread love across northeastern Wisconsin goes beyond
+          advocating for the financial well-being of our member-owners.
+      - url: https://www.communityfirstcu.org/cfcu-you/careers
+        title: Careers - Community First Credit Union
+        publisher: Community First Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We want this to be the best place you've ever worked, so we are committed to offering a
+          generous benefits package, competitive pay, professional growth and opportunities to be
+          involved in your community.

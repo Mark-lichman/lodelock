@@ -1,0 +1,64 @@
+id: assuranceforeningen-skuld
+name: Assuranceforeningen Skuld
+country: XX
+website: https://www.skuld.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: mutual owned by its shipowner members
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the company is a mutual insurer owned by its shipowner members and has
+      no external shareholders. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.skuld.com/about/about-skuld/
+        title: About us - Skuld
+        publisher: Assuranceforeningen Skuld
+        accessed: 2026-12-31
+        kind: company
+        quote: Skuld is a mutual marine insurance company owned by its shipowner members. As a mutual
+          insurer, we have no external shareholders, and our governance structure ensures that
+          decisions are aligned with the long-term interests of the maritime community.
+  market_pressure:
+    value: low, no external shareholders
+    tags:
+      - low
+    status: verified
+    summary: The about page says the company has no external shareholders because it is a mutual
+      insurer. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.skuld.com/about/about-skuld/
+        title: About us - Skuld
+        publisher: Assuranceforeningen Skuld
+        accessed: 2026-12-31
+        kind: company
+        quote: As a mutual insurer, we have no external shareholders, and our governance structure ensures
+          that decisions are aligned with the long-term interests of the maritime community.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - long_term_intent
+      - growth_culture
+    status: verified
+    summary: The about page states the company's purpose and a long-term commitment to members and
+      clients. The careers page says it focuses on competence development for its employees. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.skuld.com/about/about-skuld/
+        title: About us - Skuld
+        publisher: Assuranceforeningen Skuld
+        accessed: 2026-12-31
+        kind: company
+        quote: "Skuld’s purpose is: “Safeguarding our maritime community today and for generations to come”.
+          We do this through care, responsibility, and long-term commitment to our members and
+          clients."
+      - url: https://www.skuld.com/careers
+        title: Careers - Skuld
+        publisher: Assuranceforeningen Skuld
+        accessed: 2026-12-31
+        kind: company
+        quote: We focus on competence development for our employees, ensuring they are prepared for future
+          challenges.

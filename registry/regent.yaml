@@ -1,0 +1,63 @@
+id: regent
+name: REGENT
+country: US
+website: https://www.regentcraft.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says its Series A was co-led by 8090 Industries and Founders Fund. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.regentcraft.com/company
+        title: REGENT | Company
+        publisher: REGENT
+        accessed: 2026-12-31
+        kind: company
+        quote: REGENT raised $60 million in Series A funding co-led by 8090 Industries and Founders Fund.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page says a co-founder is the CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.regentcraft.com/company
+        title: REGENT | Company
+        publisher: REGENT
+        accessed: 2026-12-31
+        kind: company
+        quote: Billy is the CEO and Co-Founder of REGENT.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states venture investors funded it. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.regentcraft.com/company
+        title: REGENT | Company
+        publisher: REGENT
+        accessed: 2026-12-31
+        kind: company
+        quote: REGENT raised $60 million in Series A funding co-led by 8090 Industries and Founders Fund.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to reduce the cost and difficulty of transport between coastal
+      cities. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.regentcraft.com/company
+        title: REGENT | Company
+        publisher: REGENT
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to drastically reduce the cost and headache of regional transportation between
+          coastal cities.

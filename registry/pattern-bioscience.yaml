@@ -1,0 +1,20 @@
+id: pattern-bioscience
+name: Pattern Bioscience
+country: US
+website: https://pattern.bio
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded with the goal of improving antibiotic treatment
+      decisions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://pattern.bio/about-us/
+        title: About Us - Pattern Bioscience
+        publisher: Pattern Bioscience
+        accessed: 2026-12-31
+        kind: company
+        quote: He founded Pattern with the goal of drastically improving antibiotic treatment decisions.

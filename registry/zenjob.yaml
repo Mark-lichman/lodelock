@@ -1,0 +1,35 @@
+id: zenjob
+name: Zenjob
+country: DE
+website: https://www.zenjob.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the company is led today by a co-founder who is CEO. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.zenjob.com/de/ueber-uns/
+        title: Über Zenjob&#039;s Plattform, Vision & Werte | Zenjob
+        publisher: Zenjob
+        accessed: 2026-12-31
+        kind: company
+        quote: Heute wird das Unternehmen von Co-Founder und CEO Fritz Trott geführt.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the founders started the company to remove hurdles in finding and
+      filling side jobs. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.zenjob.com/de/ueber-uns/
+        title: Über Zenjob&#039;s Plattform, Vision & Werte | Zenjob
+        publisher: Zenjob
+        accessed: 2026-12-31
+        kind: company
+        quote: Als Jungunternehmer fanden sie eine Lösung für dieses Problem und gründeten 2015 Zenjob, um
+          diese Hürden mit der passenden Technologie abzubauen.

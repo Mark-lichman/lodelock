@@ -1,0 +1,78 @@
+id: junction
+name: Junction
+country: XX
+website: https://www.junction.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The blog announces that the company raised $18 million. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.junction.com/blog
+        title: Blog | Junction
+        publisher: Junction
+        accessed: 2026-12-31
+        kind: company
+        quote: Big news—We've raised $18 million to modernize healthcare's infrastructure and power the
+          future of personalized healthcare.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company raised $18 million in outside funding. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.junction.com/blog
+        title: Blog | Junction
+        publisher: Junction
+        accessed: 2026-12-31
+        kind: company
+        quote: Big news—We've raised $18 million to modernize healthcare's infrastructure and power the
+          future of personalized healthcare.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page carries a founder note, signed by the founder and CEO, describing starting
+      the company in 2021. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.junction.com/careers
+        title: Careers | Junction
+        publisher: Junction
+        speaker: Maitham Dib, Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: In 2021, I quit my job and started Junction, with the goal of building better healthcare
+          infrastructure for companies, to enable them to deliver better care to their patients.
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The careers page states the mission of diagnosing chronic diseases 10 years earlier and
+      100x cheaper, and the founder note gives the belief the company was started on. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.junction.com/careers
+        title: Careers | Junction
+        publisher: Junction
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to provide the infrastructure to diagnose chronic diseases 10 years earlier &
+          100x cheaper.
+      - url: https://www.junction.com/careers
+        title: Careers | Junction
+        publisher: Junction
+        speaker: Maitham Dib, Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: "Junction was started with a simple belief: patients deserved access to convenient,
+          affordable and accessible care without compromising on the quality or experience."

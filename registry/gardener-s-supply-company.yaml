@@ -1,0 +1,50 @@
+id: gardener-s-supply-company
+name: Gardener's Supply Company
+country: US
+website: https://www.gardeners.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: 100% employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The history timeline says the company became 100% employee-owned in 2009. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gardeners.com/pages/about-us
+        title: About Us | Gardener&#39;s Supply
+        publisher: Gardener's Supply Company
+        accessed: 2026-12-31
+        kind: company
+        quote: Gardener's Supply transitions to 100% employee-ownership.
+  market_pressure:
+    value: low, employee-owned
+    tags:
+      - low
+    status: verified
+    summary: The company states it is 100% employee-owned. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.gardeners.com/pages/about-us
+        title: About Us | Gardener&#39;s Supply
+        publisher: Gardener's Supply Company
+        accessed: 2026-12-31
+        kind: company
+        quote: Gardener's Supply transitions to 100% employee-ownership.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page quotes a mission statement saying the company is in business to spread the
+      joys and rewards of gardening. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gardeners.com/pages/about-us
+        title: About Us | Gardener&#39;s Supply
+        publisher: Gardener's Supply Company
+        accessed: 2026-12-31
+        kind: company
+        quote: Gardener’s Supply is in business to spread the joys and rewards of gardening, because
+          gardening nourishes the body, elevates the spirit, builds community, and makes the world a
+          better place.

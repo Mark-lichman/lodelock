@@ -1,0 +1,36 @@
+id: intrafi
+name: IntraFi
+country: US
+website: https://intrafi.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The home page refers to a co-founder of the company as its CEO. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.intrafi.com/
+        title: IntraFi® | Home
+        publisher: IntraFi
+        accessed: 2027-01-01
+        kind: company
+        quote: IntraFi Cofounder and CEO Mark Jacobsen Named EY Entrepreneur Of The Year in Financial
+          Services
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its purpose grew from the premise that a network of banks could benefit
+      all. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.intrafi.com/about-us
+        title: IntraFi® | About Us
+        publisher: IntraFi
+        accessed: 2027-01-01
+        kind: company
+        quote: "IntraFi's origins began with a simple premise: a network of banks could benefit all. That
+          premise became our purpose and has helped drive us for more than 20 years."

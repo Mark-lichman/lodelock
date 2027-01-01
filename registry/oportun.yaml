@@ -1,0 +1,21 @@
+id: oportun
+name: Oportun
+country: US
+website: https://oportun.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to help people across the United States create a brighter
+      financial future. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://oportun.com/careers/
+        title: Careers at Oportun | Join Our Team
+        publisher: Oportun
+        accessed: 2026-12-31
+        kind: company
+        quote: Every day, Oportun’s remote-first, global team delivers on our mission to help people across
+          the United States create a brighter financial future.

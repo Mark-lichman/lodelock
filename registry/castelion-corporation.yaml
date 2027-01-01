@@ -1,0 +1,23 @@
+id: castelion-corporation
+name: Castelion Corporation
+country: US
+website: https://castelion.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its founders launched it with the mission of helping the U.S. military
+      prevent future wars by manufacturing hypersonic weapons. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.castelion.com/about-us/
+        title: About Us - Castelion
+        publisher: Castelion Corporation
+        accessed: 2027-01-01
+        kind: company
+        quote: "Our founders launched Castelion in 2022 with a clear, urgent mission: helping the U.S.
+          military prevent future wars by manufacturing advanced, long-range hypersonic weapons at
+          the speed and scale necessary for modern deterrence."

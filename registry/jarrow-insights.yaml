@@ -1,0 +1,65 @@
+id: jarrow-insights
+name: Jarrow Insights
+country: GB
+website: https://jarrow-insights.co
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: worker co-operative owned by its members
+    tags:
+      - cooperative
+      - employees
+    status: verified
+    summary: The company says it is a worker co-operative owned by its members. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://jarrow-insights.co/about
+        title: About - Jarrow Insights – Building Campaigns for Collective Power
+        publisher: Jarrow Insights
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a worker co-operative, owned by our members and driven by shared purpose.
+  market_pressure:
+    value: owned by its worker members
+    tags:
+      - low
+    status: verified
+    summary: The company says it is owned by its members as a worker co-operative. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://jarrow-insights.co/about
+        title: About - Jarrow Insights – Building Campaigns for Collective Power
+        publisher: Jarrow Insights
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a worker co-operative, owned by our members and driven by shared purpose.
+  capital_allocation:
+    value: reinvests profits
+    tags:
+      - reinvest
+    status: verified
+    summary: The company says its profits are reinvested into new tools and infrastructure for social
+      change. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://jarrow-insights.co/about
+        title: About - Jarrow Insights – Building Campaigns for Collective Power
+        publisher: Jarrow Insights
+        accessed: 2026-12-31
+        kind: company
+        quote: The profits we generate are reinvested into developing new tools, tactics, and infrastructure
+          for social change.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to bring strategy and infrastructure to the workers'
+      movement. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://jarrow-insights.co/about
+        title: About - Jarrow Insights – Building Campaigns for Collective Power
+        publisher: Jarrow Insights
+        accessed: 2026-12-31
+        kind: company
+        quote: Jarrow Insights was founded in 2019 to bring strategy, discipline, and infrastructure to the
+          workers’ movement.

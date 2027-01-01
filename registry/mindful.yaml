@@ -1,0 +1,22 @@
+id: mindful
+name: Mindful
+country: US
+website: https://www.getmindfulhealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company aims to make psychiatric chronic care more accessible and
+      affordable. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.getmindfulhealth.com/about
+        title: Online Psychiatric Care &amp; Mental Health Support | Mindful
+        publisher: Mindful
+        accessed: 2026-12-31
+        kind: company
+        quote: Mindful is a digital health company committed to making high-quality psychiatric chronic care
+          more accessible and affordable for all. Our mission is to empower individuals to reach
+          their full potential.

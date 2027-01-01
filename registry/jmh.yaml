@@ -1,0 +1,37 @@
+id: jmh
+name: Jmh
+country: XX
+website: https://jacksonhealth.org
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The about page says Jackson Health System is a nonprofit academic medical system. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://jacksonhealth.org/about-us/
+        title: About Jackson Health System | History, Recognitions, and Community
+        publisher: Jmh
+        accessed: 2026-12-31
+        kind: company
+        quote: Jackson Health System is a nonprofit academic medical system offering world-class care to any
+          person who walks through its doors.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a purpose of building community health through a single standard of
+      care for county residents. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://jacksonhealth.org/about-us/
+        title: About Jackson Health System | History, Recognitions, and Community
+        publisher: Jmh
+        accessed: 2026-12-31
+        kind: company
+        quote: To build the health of the community by providing a single, high standard of quality care for
+          the residents of Miami-Dade County.

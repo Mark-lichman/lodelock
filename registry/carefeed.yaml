@@ -1,0 +1,47 @@
+id: carefeed
+name: Carefeed
+country: XX
+website: https://www.carefeed.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the single purpose the company was founded for. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.carefeed.com/about
+        title: About Carefeed · Carefeed
+        publisher: Carefeed
+        accessed: 2026-12-31
+        kind: company
+        quote: "Carefeed was founded with one purpose: give senior living and long-term care organizations
+          the operational infrastructure to deliver consistent care without relying on disconnected
+          systems."
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+        - augments_workers
+    status: verified
+    summary: The company says every AI-assisted feature keeps staff in control of the final decision,
+      and that the product takes over administrative work so staff can focus on work that needs a
+      person. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.carefeed.com/why-carefeed
+        title: Why Carefeed · Carefeed
+        publisher: Carefeed
+        accessed: 2026-12-31
+        kind: company
+        quote: Every AI-assisted feature keeps staff in control of the final decision. Nothing is automated
+          without a person reviewing it.
+      - url: https://www.carefeed.com/about
+        title: About Carefeed · Carefeed
+        publisher: Carefeed
+        accessed: 2026-12-31
+        kind: company
+        quote: Carefeed exists to take that work back, so staff spend their time on the work that actually
+          needs a person.

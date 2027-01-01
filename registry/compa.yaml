@@ -1,0 +1,67 @@
+id: compa
+name: Compa
+country: US
+website: https://compa.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says investors including venture firms back the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.compa.ai/about
+        title: About | Compa Technologies, Inc.
+        publisher: Compa
+        accessed: 2026-12-31
+        kind: company
+        quote: Compa is proudly backed by visionaries in HR technology, including Storm Ventures,  Penny Jar
+          Capital, Permanent Capital, and many others.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states that venture investors back it. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.compa.ai/about
+        title: About | Compa Technologies, Inc.
+        publisher: Compa
+        accessed: 2026-12-31
+        kind: company
+        quote: Compa is proudly backed by visionaries in HR technology, including Storm Ventures,  Penny Jar
+          Capital, Permanent Capital, and many others.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its agents give a compensation team much wider reach without adding
+      headcount. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.compa.ai/
+        title: AI for Enterprise Compensation Teams | Compa Technologies, Inc.
+        publisher: Compa
+        accessed: 2026-12-31
+        kind: company
+        quote: Agents eliminate analysis and recruiter requests, giving a 10-person team the reach of 100,
+          without adding headcount.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make compensation fair and competitive for all. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.compa.ai/about
+        title: About | Compa Technologies, Inc.
+        publisher: Compa
+        accessed: 2026-12-31
+        kind: company
+        quote: On a mission to make compensation fair and competitive for all

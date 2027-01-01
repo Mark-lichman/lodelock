@@ -1,0 +1,36 @@
+id: kantega
+name: Kantega
+country: NO
+website: https://www.kantega.no
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The careers section says every employee is a co-owner and takes part in deciding how the
+      company develops. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kantega.no/
+        title: Når teknologien er kritisk, trenger du hele laget | Kantega
+        publisher: Kantega
+        accessed: 2026-12-31
+        kind: company
+        quote: I Kantega er alle ansatte medeiere, og med på å bestemme hvordan vi utvikler både selskapet
+          og fagmiljøet videre.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The page says all employees are co-owners, which points to owners who are staff rather than
+      outside investors. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kantega.no/
+        title: Når teknologien er kritisk, trenger du hele laget | Kantega
+        publisher: Kantega
+        accessed: 2026-12-31
+        kind: company
+        quote: I Kantega er alle ansatte medeiere, og med på å bestemme hvordan vi utvikler både selskapet
+          og fagmiljøet videre.

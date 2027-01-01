@@ -1,0 +1,76 @@
+id: metrostar
+name: MetroStar
+country: US
+website: https://metrostar.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The home page says the company is venture-backed. The same page also announces an agreement
+      for an investment fund to acquire it. Found by Claude on the company's own pages. Not yet read
+      by a maintainer.
+    sources:
+      - url: https://www.metrostar.com/
+        title: Technology Solutions That Transform Government | MetroStar
+        publisher: MetroStar
+        accessed: 2026-12-31
+        kind: company
+        quote: As a venture-backed company, we combine the agility and innovation of the private sector with
+          our intimate knowledge of federal missions to deliver scalable, cutting-edge solutions.
+      - url: https://www.metrostar.com/
+        title: Technology Solutions That Transform Government | MetroStar
+        publisher: MetroStar
+        accessed: 2026-12-31
+        kind: company
+        quote: Veritas Capital, a leading investor at the intersection of technology and government, today
+          announced that affiliates of The Veritas Capital Vantage Fund, L.P. have entered into a
+          definitive agreement to acquire MetroStar Systems, LLC, an AI-enabled digital
+          transformation services and software provider serving the U.S. Defense and National
+          Security communities.
+  founder_control:
+    value: co-founders lead the company
+    tags:
+      - leads
+    status: verified
+    summary: The home page says the company is led by its co-founders. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.metrostar.com/
+        title: Technology Solutions That Transform Government | MetroStar
+        publisher: MetroStar
+        accessed: 2026-12-31
+        kind: company
+        quote: MetroStar is led by its cofounders, who graduated from George Mason, making the partnership
+          more of a seamless fit.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company describes itself as venture-backed. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://www.metrostar.com/
+        title: Technology Solutions That Transform Government | MetroStar
+        publisher: MetroStar
+        accessed: 2026-12-31
+        kind: company
+        quote: As a venture-backed company, we combine the agility and innovation of the private sector with
+          our intimate knowledge of federal missions to deliver scalable, cutting-edge solutions.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The who-we-are page says the company puts its people first. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.metrostar.com/who-we-are/
+        title: Learn About Our Company and Our People | MetroStar
+        publisher: MetroStar
+        accessed: 2026-12-31
+        kind: company
+        quote: We put our people first – because when you’re supported, you go further.

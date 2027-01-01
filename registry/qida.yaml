@@ -1,0 +1,46 @@
+id: qida
+name: Qida
+country: ES
+website: https://www.qida.es
+last_reviewed: 2026-12-31
+signals:
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The site says the company holds B Corp certification. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.qida.es/
+        title: Qida | Cuidado de personas mayores y ancianos a domicilio
+        publisher: Qida
+        accessed: 2026-12-31
+        kind: company
+        quote: Somos la única empresa del sector con certificación Bcorp.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - bold_goal
+    status: verified
+    summary: The site states the company's mission for people to live longer and better at home, its aim
+      to transform the sector and a vision of offering the best home care service in the world.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.qida.es/empleo
+        title: Ofertas de empleo para cuidadoras a domicilio con Qida
+        publisher: Qida
+        accessed: 2026-12-31
+        kind: company
+        quote: "Qida es la entidad de atención domiciliaria líder en calidad en España, creada con la misión
+          de conseguir la Triple M: “Que Más personas vivan Más tiempo con Más calidad de vida en
+          casa”."
+      - url: https://www.qida.es/empleo
+        title: Ofertas de empleo para cuidadoras a domicilio con Qida
+        publisher: Qida
+        accessed: 2026-12-31
+        kind: company
+        quote: Qida nació en 2018 con la visión de ofrecer el servicio de atención domiciliaria de mejor
+          calidad del mundo.

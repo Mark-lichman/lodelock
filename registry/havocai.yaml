@@ -1,0 +1,39 @@
+id: havocai
+name: HavocAI
+country: US
+website: https://havocai.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company says its software lets one operator task and supervise many autonomous assets.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.havocai.com/
+        title: HavocAI | All-Domain Collaborative Autonomy
+        publisher: HavocAI
+        accessed: 2026-12-31
+        kind: company
+        quote: Havoc software enables one operator to task and supervise tens, hundreds, or thousands of
+          autonomous assets across domains, and across the globe.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that its core mission is protecting lives through innovation. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.havocai.com/careers
+        title: Careers at HavocAI | Join the Mission
+        publisher: HavocAI
+        accessed: 2026-12-31
+        kind: company
+        quote: "We are focused on achieving impactful outcomes that align with our core mission: protecting
+          lives through innovation."

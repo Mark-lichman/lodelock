@@ -1,0 +1,39 @@
+id: wireless-logic
+name: Wireless Logic
+country: GB
+website: https://wirelesslogic.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company's story page names a co-founder as CEO. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://wirelesslogic.com/our-story
+        title: Our story - Wireless Logic
+        publisher: Wireless Logic
+        accessed: 2027-01-01
+        kind: company
+        quote: Co-Founder and CEO Oliver Tucker along with Co-Founder Phil Cole, saw a crucial need for a
+          new business layer that could offer more than just connectivity and airtime.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it believes in a connected world where technology drives positive change,
+      and that it was founded to serve organisations needing IoT managed services. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://wirelesslogic.com/our-story
+        title: Our story - Wireless Logic
+        publisher: Wireless Logic
+        accessed: 2027-01-01
+        kind: company
+        quote: At Wireless Logic, we believe in a connected world where technology drives positive change
+          and innovation. Founded in 2000, our company emerged from a vision to bridge the gap
+          between mobile networks and organisations in need of a dedicated M2M/IoT managed services
+          solution.

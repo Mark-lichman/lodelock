@@ -1,0 +1,73 @@
+id: opal
+name: Opal
+country: US
+website: https://opal.dev
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company has raised $59 million from venture investors. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.opal.dev/about
+        title: About Opal Security | AI-Native Access Governance
+        publisher: Opal
+        accessed: 2026-12-31
+        kind: company
+        quote: Opal has raised $59 million from Greylock Partners , Battery Ventures , Box Group , SVCI ,
+          and Cambium Capital .
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company says it has raised $59 million from investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.opal.dev/about
+        title: About Opal Security | AI-Native Access Governance
+        publisher: Opal
+        accessed: 2026-12-31
+        kind: company
+        quote: Opal has raised $59 million from Greylock Partners , Battery Ventures , Box Group , SVCI ,
+          and Cambium Capital .
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was built because access is getting harder to see and
+      control. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.opal.dev/about
+        title: About Opal Security | AI-Native Access Governance
+        publisher: Opal
+        accessed: 2026-12-31
+        kind: company
+        quote: As environments grow more dynamic and autonomous, access becomes harder to see and harder to
+          control. Opal was built for that reality.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company says its AI makes access decisions and recommendations while customers control
+      how far it goes. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.opal.dev/
+        title: Opal Security | AI-Native Access Governance
+        publisher: Opal
+        accessed: 2026-12-31
+        kind: company
+        quote: AI that makes continuous access decisions, with you on the dial.
+      - url: https://www.opal.dev/
+        title: Opal Security | AI-Native Access Governance
+        publisher: Opal
+        accessed: 2026-12-31
+        kind: company
+        quote: Contextual intelligence that recommends, explains and lets you decide.

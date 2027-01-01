@@ -1,0 +1,36 @@
+id: aescape
+name: Aescape
+country: US
+website: https://www.aescape.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page lists the company's investors, including growth investment firms. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.aescape.com/about
+        title: About Aescape | A Body Intelligence Company
+        publisher: Aescape
+        accessed: 2026-12-31
+        kind: company
+        quote: Our investors The operational growth investment firm, Valor Equity Partners, is one of the
+          earliest and longest-standing investors behind Tesla an SpaceX.
+  market_pressure:
+    value: backed by investment firms
+    tags:
+      - medium
+    status: verified
+    summary: The about page lists investment firms among the company's investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.aescape.com/about
+        title: About Aescape | A Body Intelligence Company
+        publisher: Aescape
+        accessed: 2026-12-31
+        kind: company
+        quote: Our investors The operational growth investment firm, Valor Equity Partners, is one of the
+          earliest and longest-standing investors behind Tesla an SpaceX.

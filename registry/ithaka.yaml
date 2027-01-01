@@ -1,0 +1,51 @@
+id: ithaka
+name: ITHAKA
+country: US
+website: https://ithaka.org
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The home page says the organization is a nonprofit. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.ithaka.org/
+        title: Home - ITHAKA
+        publisher: ITHAKA
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a nonprofit with a mission to improve access to knowledge and education for people
+          around the world.
+  founder_control:
+    value: founding president leads
+    tags:
+      - leads
+    status: verified
+    summary: The page says the founding president still leads the organization. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ithaka.org/who-we-are/
+        title: Who we are - ITHAKA
+        publisher: ITHAKA
+        accessed: 2026-12-31
+        kind: company
+        quote: Kevin was the founding president of JSTOR (1995) and Ithaka (2004). The organizations merged
+          in 2009, becoming known as ITHAKA and continuing under his leadership.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The organization states a mission to improve access to knowledge and education worldwide.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ithaka.org/
+        title: Home - ITHAKA
+        publisher: ITHAKA
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a nonprofit with a mission to improve access to knowledge and education for people
+          around the world.

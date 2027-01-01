@@ -1,0 +1,21 @@
+id: nkarta-inc
+name: Nkarta, Inc.
+country: US
+website: https://nkartatx.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to deliver a cell therapy that is well tolerated and
+      accessible for patients. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nkartatx.com/
+        title: Nkarta Inc. | Natural Killer Cell Therapy Autoimmune Care
+        publisher: Nkarta, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: At Nkarta, it is our mission to deliver a next-generation cell therapy designed to be well
+          tolerated and accessible for patients.

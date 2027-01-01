@@ -1,0 +1,49 @@
+id: sayari
+name: Sayari
+country: US
+website: https://sayari.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder-led
+    tags:
+      - leads
+    status: verified
+    summary: The careers page says the company is still founder-led. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://sayari.com/careers/
+        title: Careers - Sayari
+        publisher: Sayari
+        accessed: 2027-01-01
+        kind: company
+        quote: 100M ARR, still founder-led
+  automation_stance:
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: The careers page says every function inside the company runs on AI-native systems it built.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://sayari.com/careers/
+        title: Careers - Sayari
+        publisher: Sayari
+        accessed: 2027-01-01
+        kind: company
+        quote: Every function inside the company runs on AI-native operating systems we built ourselves.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states why the company exists. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://sayari.com/about/
+        title: About - Sayari
+        publisher: Sayari
+        accessed: 2027-01-01
+        kind: company
+        quote: We exist to empower the defenders of global systems of commerce and trade for a safer,
+          stronger, and better world.

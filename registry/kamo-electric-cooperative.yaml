@@ -1,0 +1,58 @@
+id: kamo-electric-cooperative
+name: KAMO Electric Cooperative
+country: US
+website: https://kamopower.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by its member distribution cooperatives
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says KAMO is owned by seventeen distribution cooperatives it supplies. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://kamopower.com/about-us
+        title: About Us | KAMO Power
+        publisher: KAMO Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: KAMO is owned by and provides power supply services for a community of seventeen distribution
+          cooperatives across northeastern Oklahoma and southwestern Missouri.
+  market_pressure:
+    value: "low: owned by member cooperatives"
+    tags:
+      - low
+    status: verified
+    summary: The site says KAMO is owned by the distribution cooperatives it serves. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://kamopower.com/about-us
+        title: About Us | KAMO Power
+        publisher: KAMO Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: KAMO is owned by and provides power supply services for a community of seventeen distribution
+          cooperatives across northeastern Oklahoma and southwestern Missouri.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The site states a mission to serve member cooperatives and commits to employee development.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://kamopower.com/about-us
+        title: About Us | KAMO Power
+        publisher: KAMO Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: KAMO Power exists to serve the needs of the member cooperatives by providing safe, reliable,
+          and affordable power supply services.
+      - url: https://kamopower.com/careers
+        title: Careers | KAMO Power
+        publisher: KAMO Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: KAMO is proud to invest in the growth and development of our employees.

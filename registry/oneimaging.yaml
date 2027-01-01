@@ -1,0 +1,21 @@
+id: oneimaging
+name: OneImaging
+country: US
+website: https://oneimaging.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was created to bring clarity, connection and care back to medical
+      imaging. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.oneimaging.com/about-us
+        title: OneImaging – About Us
+        publisher: OneImaging
+        accessed: 2026-12-31
+        kind: company
+        quote: "That’s why we created OneImaging: to bring clarity, connection, and care back to medical
+          imaging."

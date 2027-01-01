@@ -1,0 +1,37 @@
+id: kandou-ai
+name: Kandou AI
+country: CH
+website: https://www.kandou.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.kandou.ai/about
+        title: Build AI's Future at Kandou AI | Small Team, Big Impact
+        publisher: Kandou AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Srujan is the CEO and Co-Founder of Kandou AI.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company says its mission is to democratize AI infrastructure so AI is accessible to
+      everyone. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kandou.ai/about
+        title: Build AI's Future at Kandou AI | Small Team, Big Impact
+        publisher: Kandou AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to democratize AI infrastructure. Delivering AI systems that are dramatically
+          more scalable, efficient, and affordable, enabling a future where AI is accessible to
+          everyone.

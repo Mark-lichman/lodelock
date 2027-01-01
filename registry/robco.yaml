@@ -1,0 +1,52 @@
+id: robco
+name: RobCo
+country: DE
+website: https://www.rob.co
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page lists venture investors in its funding rounds. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rob.co/company/robco-gmbh
+        title: RobCo GmbH
+        publisher: RobCo
+        accessed: 2026-12-31
+        kind: company
+        quote: "Series C: €85 million / $100 million (announced Feb 3, 2026), led by Lightspeed Venture
+          Partners and Lingotto Innovation, with Sequoia Capital, Greenfield Partners, Kindred
+          Capital, and Leitmotif."
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company page lists venture investors in its funding rounds. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rob.co/company/robco-gmbh
+        title: RobCo GmbH
+        publisher: RobCo
+        accessed: 2026-12-31
+        kind: company
+        quote: "Series C: €85 million / $100 million (announced Feb 3, 2026), led by Lightspeed Venture
+          Partners and Lingotto Innovation, with Sequoia Capital, Greenfield Partners, Kindred
+          Capital, and Leitmotif."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a purpose of automating ordinary work so people can do extraordinary
+      work. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rob.co/company/about-robco
+        title: RobCo Story | Leading Autonomous Industrial Robotics
+        publisher: RobCo
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our Purpose: Automate the ordinary so humans can do the extraordinary."

@@ -1,0 +1,62 @@
+id: webchart
+name: WebChart
+country: US
+website: https://www.webchartnow.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder is the CEO and leads the company's strategy and operations.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.webchartnow.com/about-us/
+        title: About Us &#8211; Light &#8211; WebChart
+        publisher: WebChart
+        accessed: 2026-12-31
+        kind: company
+        quote: Doug is the Founder and CEO of WebChart, where he helps lead the company’s strategic vision,
+          operations, and innovation.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The pages say its AI assistant helps speed encounter documentation and that its AI tools
+      reduce administrative work so staff can focus on patient care. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.webchartnow.com/about-us/
+        title: About Us &#8211; Light &#8211; WebChart
+        publisher: WebChart
+        accessed: 2026-12-31
+        kind: company
+        quote: WebChart integrates Ozwell, an AI medical assistant that provides extra sets of hands to help
+          speed encounter documentation and improve the patient — and provider — experience.
+      - url: https://www.webchartnow.com/
+        title: WebChart &#8211; The minimally invasive EHR
+        publisher: WebChart
+        accessed: 2026-12-31
+        kind: company
+        quote: Reduce administrative burdens with AI-driven tools that streamline scheduling, documentation,
+          and patient communication, freeing up your team to focus on patient care.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The careers page says its benefits are about investing in employees' professional growth,
+      health and happiness. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.webchartnow.com/careers/
+        title: Careers &#8211; Light &#8211; WebChart
+        publisher: WebChart
+        accessed: 2026-12-31
+        kind: company
+        quote: Our commitment to offering competitive benefits goes beyond mere compensation; it’s about
+          investing in our employees’ professional growth, health and happiness.

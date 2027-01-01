@@ -1,0 +1,58 @@
+id: axion
+name: Axion
+country: US
+website: https://www.axion.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The home page says the company has raised venture funding through a Series B. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.axion.com/
+        title: Axion | Solve Your Customers' Product Issues at the Speed of AI
+        publisher: Axion
+        accessed: 2026-12-31
+        kind: company
+        quote: Axion raises venture funding total to $64M in Series B to help manufacturers solve customer
+          issues faster
+  founder_control:
+    value: founder leads the company
+    tags:
+      - leads
+    status: verified
+    summary: The company page says the founder currently leads the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.axion.com/company
+        title: About Axion | Quality Intelligence for Global Manufacturers
+        publisher: Axion
+        accessed: 2026-12-31
+        kind: company
+        quote: Axion was founded by Daniel First, who saw that most enterprise AI tools stop at analysis
+          instead of action.
+      - url: https://www.axion.com/company
+        title: About Axion | Quality Intelligence for Global Manufacturers
+        publisher: Axion
+        accessed: 2026-12-31
+        kind: company
+        quote: Under his leadership, Axion is helping manufacturers reinvent how they detect, diagnose, and
+          solve problems, bringing empathy, intelligence, and speed to every product launch.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company states it has raised venture funding. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.axion.com/
+        title: Axion | Solve Your Customers' Product Issues at the Speed of AI
+        publisher: Axion
+        accessed: 2026-12-31
+        kind: company
+        quote: Axion raises venture funding total to $64M in Series B to help manufacturers solve customer
+          issues faster

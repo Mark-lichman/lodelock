@@ -1,0 +1,36 @@
+id: schweitzer-engineering-laboratories
+name: Schweitzer Engineering Laboratories
+country: US
+website: https://selinc.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: 100% employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The careers page says the company became employee-owned in 1994 and fully employee-owned in
+      2009. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://selinc.com/company/careers/
+        title: SEL Careers | Schweitzer Engineering Laboratories
+        publisher: Schweitzer Engineering Laboratories
+        accessed: 2026-12-31
+        kind: company
+        quote: SEL became an employee-owned company in 1994 and transitioned to 100 percent employee
+          ownership in 2009.
+  market_pressure:
+    value: no short-term pressure from shareholders
+    tags:
+      - low
+    status: verified
+    summary: The home page says employees are the shareholders, so there is no short-term pressure for
+      quarterly results. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://selinc.com/
+        title: Schweitzer Engineering Laboratories
+        publisher: Schweitzer Engineering Laboratories
+        accessed: 2026-12-31
+        kind: company
+        quote: Our employees are our shareholders, so there’s no short-term pressure to achieve quarterly
+          results at the expense of what’s best for our customers or company in the long run.

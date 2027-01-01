@@ -1,0 +1,73 @@
+id: finni-health
+name: Finni Health
+country: CA
+website: https://www.finnihealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page lists Y Combinator and General Catalyst, which it calls a venture firm, as
+      the company's backers. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.finnihealth.com/careers
+        title: Careers | Finni Health
+        publisher: Finni Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by the investors behind the world's best companies.
+      - url: https://www.finnihealth.com/careers
+        title: Careers | Finni Health
+        publisher: Finni Health
+        accessed: 2026-12-31
+        kind: company
+        quote: One of the most influential venture firms in the world, and among the most active investors
+          in the future of healthcare.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The careers page lists Y Combinator and General Catalyst, a venture firm, as the company's
+      backers. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.finnihealth.com/careers
+        title: Careers | Finni Health
+        publisher: Finni Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by the investors behind the world's best companies.
+      - url: https://www.finnihealth.com/careers
+        title: Careers | Finni Health
+        publisher: Finni Health
+        accessed: 2026-12-31
+        kind: company
+        quote: One of the most influential venture firms in the world, and among the most active investors
+          in the future of healthcare.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The careers page says the system for autism care is built around billable hours and that
+      the company is rebuilding it around the child, as a care network that answers to kids and
+      families. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.finnihealth.com/careers
+        title: Careers | Finni Health
+        publisher: Finni Health
+        accessed: 2026-12-31
+        kind: company
+        quote: The years before age five shape the rest of their lives, and the system meant to care for
+          them is slow, fragmented, and built around billable hours. We're rebuilding it around the
+          child.
+      - url: https://www.finnihealth.com/careers
+        title: Careers | Finni Health
+        publisher: Finni Health
+        accessed: 2026-12-31
+        kind: company
+        quote: The result is a new kind of care network, one that answers to kids and families instead of
+          billable hours.

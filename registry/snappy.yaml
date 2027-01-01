@@ -1,0 +1,20 @@
+id: snappy
+name: Snappy
+country: US
+website: https://www.snappy.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to spread smiles across the world. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.snappy.com/careers
+        title: Careers at Snappy | Snappy
+        publisher: Snappy
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to spread smiles across the world - and that starts with our employees.

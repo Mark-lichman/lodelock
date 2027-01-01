@@ -1,0 +1,82 @@
+id: alabama-farmers-cooperative-inc
+name: Alabama Farmers Cooperative, Inc.
+country: US
+website: https://www.alafarm.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: farmer-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the cooperative serves its member-owners and returns profits to them.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.alafarm.com/about/
+        title: About - Alabama Farmers Cooperative
+        publisher: Alabama Farmers Cooperative, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: We stay true to our cooperative roots by returning profits to our member-owners each year
+          through patronage and equity retirement.
+      - url: https://www.alafarm.com/
+        title: Home - Alabama Farmers Cooperative
+        publisher: Alabama Farmers Cooperative, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: At Alabama Farmers Cooperative (AFC), it’s been our mission to help our farmer-owners succeed
+          for nearly 90 years.
+  market_pressure:
+    value: low, owned by its members
+    tags:
+      - low
+    status: verified
+    summary: The about page says the cooperative is owned by its members. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.alafarm.com/about/
+        title: About - Alabama Farmers Cooperative
+        publisher: Alabama Farmers Cooperative, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: We stay true to our cooperative roots by returning profits to our member-owners each year
+          through patronage and equity retirement.
+  capital_allocation:
+    value: returns profits to member-owners
+    tags:
+      - returns
+    status: verified
+    summary: The about page says profits go back to member-owners each year through patronage and equity
+      retirement. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.alafarm.com/about/
+        title: About - Alabama Farmers Cooperative
+        publisher: Alabama Farmers Cooperative, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: We stay true to our cooperative roots by returning profits to our member-owners each year
+          through patronage and equity retirement.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The site states a mission about life on and off the farm and a commitment to employee
+      growth. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.alafarm.com/about/
+        title: About - Alabama Farmers Cooperative
+        publisher: Alabama Farmers Cooperative, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          MISSION
+          To cultivate meaningful life on and off the farm.
+      - url: https://www.alafarm.com/careers/
+        title: Careers - Alabama Farmers Cooperative
+        publisher: Alabama Farmers Cooperative, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: We are committed to investing in our employee’s growth and development and providing the
+          tools they need to succeed.

@@ -1,0 +1,31 @@
+id: blueberrypediatrics
+name: Blueberrypediatrics
+country: US
+website: https://www.blueberrypediatrics.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The careers page says the company was founded to bring expert pediatric support into homes,
+      and that it aims to be an amazing workplace for parents. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.blueberrypediatrics.com/careers
+        title: Careers
+        publisher: Blueberrypediatrics
+        accessed: 2026-12-31
+        kind: company
+        quote: "Blueberry Pediatrics was born from this vision: to bring expert pediatric support directly
+          into homes, right when families need it."
+      - url: https://www.blueberrypediatrics.com/careers
+        title: Careers
+        publisher: Blueberrypediatrics
+        accessed: 2026-12-31
+        kind: company
+        quote: We acknowledge that some days/weeks will be more demanding, though ultimately we strive for
+          balance so that we can always show up in the best way for Blueberry. We strive to be an
+          amazing workplace for parents.

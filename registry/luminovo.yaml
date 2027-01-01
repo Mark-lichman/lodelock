@@ -1,0 +1,75 @@
+id: luminovo
+name: Luminovo
+country: DE
+website: https://luminovo.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is supported by named venture investors and business
+      angels. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://luminovo.com/about
+        title: "About Luminovo: Our Story and Team | Luminovo"
+        publisher: Luminovo
+        accessed: 2026-12-31
+        kind: company
+        quote: Supported by Cherry Ventures, La Famiglia/General Catalyst, Chalfen Ventures, Verve Ventures
+          and an incomparable group of business angels, Luminovo has raised more than $23 million in
+          funding to date.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The press page says a founder of the company is its CEO. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://luminovo.com/about/press
+        title: Press and media | Luminovo
+        publisher: Luminovo
+        accessed: 2026-12-31
+        kind: company
+        quote: Sebastian Schaal Founder and CEO Sebastian Schaal is a founder of Luminovo, the AI platform
+          for the electronics supply chain.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page names venture investors in the company. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://luminovo.com/about
+        title: "About Luminovo: Our Story and Team | Luminovo"
+        publisher: Luminovo
+        accessed: 2026-12-31
+        kind: company
+        quote: Supported by Cherry Ventures, La Famiglia/General Catalyst, Chalfen Ventures, Verve Ventures
+          and an incomparable group of business angels, Luminovo has raised more than $23 million in
+          funding to date.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The press page states a mission for a more connected electronics supply chain and a goal of
+      10,000 companies by 2030. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://luminovo.com/about/press
+        title: Press and media | Luminovo
+        publisher: Luminovo
+        accessed: 2026-12-31
+        kind: company
+        quote: Mission Bring innovations to life faster and cheaper by creating a more connected and
+          resilient electronics supply chain.
+      - url: https://luminovo.com/about/press
+        title: Press and media | Luminovo
+        publisher: Luminovo
+        accessed: 2026-12-31
+        kind: company
+        quote: Goal for 2030 By 2030, 10,000 companies run on Luminovo.

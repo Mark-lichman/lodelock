@@ -1,0 +1,40 @@
+id: fairstead-esc-llc
+name: Fairstead ESC LLC
+country: US
+website: https://fairstead.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: A statement signed by the CEO says they were among the founders of the company. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://fairstead.com/about/
+        title: About Us | Fairstead
+        publisher: Fairstead ESC LLC
+        speaker: Jeffrey Goldberg, CEO
+        accessed: 2027-01-01
+        kind: leader
+        quote: “We founded Fairstead because we knew there was a better way to build a successful real
+          estate organization – national in scope, people-centered, and structured to add value for
+          our residents, partners, and team.” Jeffrey Goldberg, CEO
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The CEO states that the company was founded to build a better, people-centred real estate
+      organization. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://fairstead.com/about/
+        title: About Us | Fairstead
+        publisher: Fairstead ESC LLC
+        speaker: Jeffrey Goldberg, CEO
+        accessed: 2027-01-01
+        kind: leader
+        quote: “We founded Fairstead because we knew there was a better way to build a successful real
+          estate organization – national in scope, people-centered, and structured to add value for
+          our residents, partners, and team.” Jeffrey Goldberg, CEO

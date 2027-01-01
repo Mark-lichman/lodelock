@@ -1,0 +1,67 @@
+id: indiana-university-credit-union
+name: Indiana University Credit Union
+country: US
+website: https://www.iucu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by its members
+    tags:
+      - cooperative
+    status: verified
+    summary: The credit union says it was set up as a financial co-op owned, run and governed by its
+      members. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.iucu.org/about-us/who-we-are.html
+        title: "IU Credit Union : Who We Are : 812-855-7823 : 888-855-6928"
+        publisher: Indiana University Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: They set up a financial co-op that’s totally owned, run, and governed by its members.
+  market_pressure:
+    value: member-owned
+    tags:
+      - low
+    status: verified
+    summary: The credit union says it is a co-op owned by its members. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.iucu.org/about-us/who-we-are.html
+        title: "IU Credit Union : Who We Are : 812-855-7823 : 888-855-6928"
+        publisher: Indiana University Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: They set up a financial co-op that’s totally owned, run, and governed by its members.
+  legal_purpose:
+    value: not-for-profit cooperative
+    tags:
+      - nonprofit
+    status: extracted
+    summary: The credit union's purpose statement refers to the not-for-profit cooperative spirit on
+      which it was founded. Found by Claude on the company's own pages. Not yet read by a
+      maintainer.
+    sources:
+      - url: https://www.iucu.org/about-us/who-we-are.html
+        title: "IU Credit Union : Who We Are : 812-855-7823 : 888-855-6928"
+        publisher: Indiana University Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: To provide financial solutions for everyone, consistent with the not-for-profit cooperative
+          spirit on which we were founded, by creating value for our members, promoting financial
+          education and well-being, and contributing to the betterment of our community.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The credit union states a purpose of providing financial solutions and creating value for
+      members and community. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.iucu.org/about-us/who-we-are.html
+        title: "IU Credit Union : Who We Are : 812-855-7823 : 888-855-6928"
+        publisher: Indiana University Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: To provide financial solutions for everyone, consistent with the not-for-profit cooperative
+          spirit on which we were founded, by creating value for our members, promoting financial
+          education and well-being, and contributing to the betterment of our community.

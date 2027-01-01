@@ -1,0 +1,55 @@
+id: concurrence
+name: Concurrence
+country: US
+website: https://www.concurrence.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company has raised $24M from investors, and the blog lists a $17M
+      Series A. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.concurrence.com/about
+        title: About Concurrence (formerly Amigo) | Clinical AI
+        publisher: Concurrence
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised $24M from investors who believe in building AI that organizations can depend on.
+      - url: https://www.concurrence.com/blog
+        title: Healthcare AI Insights and Updates | Concurrence
+        publisher: Concurrence
+        accessed: 2026-12-31
+        kind: company
+        quote: Concurrence Raises $17M Series A to Train Clinical AI Agents Like Doctors
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The blog lists a Series A round that brought total funding to $24M. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.concurrence.com/blog
+        title: Healthcare AI Insights and Updates | Concurrence
+        publisher: Concurrence
+        accessed: 2026-12-31
+        kind: company
+        quote: Concurrence Raises $17M Series A to Train Clinical AI Agents Like Doctors
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page states a mission to make the best healthcare possible available to every
+      person on the planet. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.concurrence.com/about
+        title: About Concurrence (formerly Amigo) | Clinical AI
+        publisher: Concurrence
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make the best healthcare possible available to every human on the planet.

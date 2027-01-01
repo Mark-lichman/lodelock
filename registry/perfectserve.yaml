@@ -1,0 +1,39 @@
+id: perfectserve
+name: PerfectServe
+country: US
+website: https://www.perfectserve.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to reach the right person with the right information and
+      build balanced schedules so no one carries more than they can safely give. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.perfectserve.com/company/about
+        title: About PerfectServe
+        publisher: PerfectServe
+        accessed: 2026-12-31
+        kind: company
+        quote: Reaching the right person with the right information, answering when patients need us, and
+          building balanced schedules that support daily operations. Nobody waits longer than they
+          should, and no one carries more than they can safely give.
+  automation_stance:
+    product:
+      tags:
+        - replaces_roles
+      replaces:
+        - call_center
+    status: extracted
+    summary: The site describes an answering product that answers and routes calls with no operator
+      needed. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.perfectserve.com/
+        title: Healthcare Communication Systems | PerfectServe
+        publisher: PerfectServe
+        accessed: 2026-12-31
+        kind: company
+        quote: Calls answered and routed, no operator needed

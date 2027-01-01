@@ -1,0 +1,65 @@
+id: navvis
+name: NavVis
+country: DE
+website: https://www.navvis.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company history names investment firms in its funding rounds. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.navvis.com/company/about
+        title: About us NavVis | Build On. Reality You Trust.
+        publisher: NavVis
+        accessed: 2026-12-31
+        kind: company
+        quote: Target Partners and Don Dodge (Developer Evangelist at Google) join as new investors, and MIG
+          Fonds and BayBG increased their previous holdings.
+      - url: https://www.navvis.com/company/about
+        title: About us NavVis | Build On. Reality You Trust.
+        publisher: NavVis
+        accessed: 2026-12-31
+        kind: company
+        quote: Series D funding round announced, led by The Jordan Company
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company history names investment firms in its funding rounds. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.navvis.com/company/about
+        title: About us NavVis | Build On. Reality You Trust.
+        publisher: NavVis
+        accessed: 2026-12-31
+        kind: company
+        quote: Series D funding round announced, led by The Jordan Company
+      - url: https://www.navvis.com/company/about
+        title: About us NavVis | Build On. Reality You Trust.
+        publisher: NavVis
+        accessed: 2026-12-31
+        kind: company
+        quote: Target Partners and Don Dodge (Developer Evangelist at Google) join as new investors, and MIG
+          Fonds and BayBG increased their previous holdings.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded on the conviction that people who build and operate the
+      physical world should know what it looks like. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.navvis.com/company/about
+        title: About us NavVis | Build On. Reality You Trust.
+        publisher: NavVis
+        accessed: 2026-12-31
+        kind: company
+        quote: "Founded in 2013, the company was built on a single conviction: the people who build and
+          operate the physical world deserve to know exactly what that world looks like, and to keep
+          knowing it as that world changes."

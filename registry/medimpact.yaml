@@ -1,0 +1,31 @@
+id: medimpact
+name: Medimpact
+country: US
+website: https://www.medimpact.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - values_trace
+    status: verified
+    summary: The company says it was started to make prescription benefits understandable and accessible
+      and that it remains committed to those principles. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.medimpact.com/members/meet-medimpact
+        title: Meet MedImpact | MedImpact
+        publisher: Medimpact
+        accessed: 2026-12-31
+        kind: company
+        quote: So he started MedImpact to make prescription benefits understandable and accessible. While we
+          have grown to be one of the leading PBMs in America, we remain as committed to these
+          principles today as we did when it all began.
+      - url: https://www.medimpact.com/clients/who-we-are
+        title: Who we are | MedImpact
+        publisher: Medimpact
+        accessed: 2026-12-31
+        kind: company
+        quote: As an independent company, we are responsible to our clients, not Wall Street. This frees us
+          to think in the long term and invest to meet our clients’ needs.

@@ -1,0 +1,54 @@
+id: qudos-bank
+name: Qudos Bank
+country: XX
+website: https://www.qudosbank.com.au
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: division of customer-owned Bank Australia
+    tags:
+      - parent
+      - cooperative
+    status: extracted
+    summary: The corporate information page says Qudos Bank is a division of Bank Australia Ltd, which
+      is owned and controlled by its members. Found by Claude on the company's own pages. Not yet
+      read by a maintainer.
+    sources:
+      - url: https://www.qudosbank.com.au/about-us/corporate-information
+        title: Corporate Information | Qudos Bank
+        publisher: Qudos Bank
+        accessed: 2026-12-31
+        kind: company
+        quote: Qudos Bank is a division of Bank Australia Ltd, a customer-owned bank, which means we are
+          owned and controlled by our Members.
+  market_pressure:
+    value: "low: unlisted and owned by customer-members"
+    tags:
+      - low
+    status: extracted
+    summary: The page says Bank Australia Limited is unlisted and owned by its customer-members. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.qudosbank.com.au/about-us/corporate-information
+        title: Corporate Information | Qudos Bank
+        publisher: Qudos Bank
+        accessed: 2026-12-31
+        kind: company
+        quote: Bank Australia Limited is an unlisted public company owned by our customer-members and
+          governed by a Board of Directors.
+  b_corp:
+    value: B Corporation (as Bank Australia)
+    tags:
+      - certified
+    status: extracted
+    summary: The careers page describes Bank Australia, of which Qudos Bank is a division, as a B
+      Corporation. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.qudosbank.com.au/about-us/careers
+        title: Careers | Qudos Bank
+        publisher: Qudos Bank
+        accessed: 2026-12-31
+        kind: company
+        quote: As a customer-owned B Corporation TM , Bank Australia does things a little differently to
+          your typical bank.

@@ -1,0 +1,20 @@
+id: prizepicks
+name: PrizePicks
+country: US
+website: https://prizepicks.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: majority owned by Allwyn
+    tags:
+      - parent
+    status: verified
+    summary: The about page says Allwyn International AG acquired a 62.5% stake in PrizePicks. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.prizepicks.com/about
+        title: "About PrizePicks | America's #1 Daily Fantasy Sports App"
+        publisher: PrizePicks
+        accessed: 2026-12-31
+        kind: company
+        quote: Allwyn International AG acquired a 62.5% stake in PrizePicks.

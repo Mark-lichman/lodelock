@@ -1,0 +1,20 @@
+id: schneider-downs
+name: Schneider Downs
+country: US
+website: https://schneiderdowns.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The firm states its mission is to be great for its people, clients and communities. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://schneiderdowns.com/mission-and-corporate-values/
+        title: Mission and Corporate Values - Schneider Downs
+        publisher: Schneider Downs
+        accessed: 2027-01-01
+        kind: company
+        quote: Our Mission Be great for our people, clients and communities

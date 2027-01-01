@@ -1,0 +1,50 @@
+id: forward-financing
+name: Forward Financing
+country: US
+website: https://www.forwardfinancing.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: 100% employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The about page says the company is 100% employee-owned. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.forwardfinancing.com/about-us/
+        title: A World Class Fintech Company | Forward Financing
+        publisher: Forward Financing
+        accessed: 2026-12-31
+        kind: company
+        quote: As a 100% employee-owned company, we’re powered by over 500 dedicated individuals spanning
+          the United States, Canada, and the Dominican Republic.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is 100% employee-owned. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.forwardfinancing.com/about-us/
+        title: A World Class Fintech Company | Forward Financing
+        publisher: Forward Financing
+        accessed: 2026-12-31
+        kind: company
+        quote: As a 100% employee-owned company, we’re powered by over 500 dedicated individuals spanning
+          the United States, Canada, and the Dominican Republic.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to unlock capital for small businesses across America.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.forwardfinancing.com/about-us/
+        title: A World Class Fintech Company | Forward Financing
+        publisher: Forward Financing
+        accessed: 2026-12-31
+        kind: company
+        quote: The company is on a mission to unlock the capital that fuels small businesses across America.

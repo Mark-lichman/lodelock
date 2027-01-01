@@ -1,0 +1,21 @@
+id: openeye
+name: OpenEye
+country: US
+website: https://openeye.net
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: subsidiary of Alarm.com
+    tags:
+      - parent
+    status: verified
+    summary: The company says it is a subsidiary of Alarm.com, which is listed on Nasdaq. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.openeye.net/our-company/
+        title: Our Company | OpenEye
+        publisher: OpenEye
+        accessed: 2026-12-31
+        kind: company
+        quote: "OpenEye is a subsidiary of Alarm.com (Nasdaq: ALRM) with over 2,000 people and more than 900
+          R&D team members in North America."

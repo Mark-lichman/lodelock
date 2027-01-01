@@ -1,0 +1,38 @@
+id: skin-analytics-ltd
+name: Skin Analytics Ltd
+country: GB
+website: https://skin-analytics.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists the founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://skin-analytics.com/about-us/
+        title: About us - Skin Analytics
+        publisher: Skin Analytics Ltd
+        accessed: 2026-12-31
+        kind: company
+        quote: CEO Neil founded Skin Analytics in 2012 with a vision to create a future where no one dies of
+          skin cancer.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states a mission to make early, accurate diagnosis accessible to everyone.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://skin-analytics.com/about-us/
+        title: About us - Skin Analytics
+        publisher: Skin Analytics Ltd
+        accessed: 2026-12-31
+        kind: company
+        quote: At Skin Analytics, our mission is to make early, accurate diagnosis accessible to everyone.
+          We’re creating a world where diseases such as skin cancer are caught earlier, treated
+          faster and outcomes are improved.

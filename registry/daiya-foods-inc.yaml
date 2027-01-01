@@ -1,0 +1,21 @@
+id: daiya-foods-inc
+name: Daiya Foods Inc.
+country: CA
+website: https://daiyafoods.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it set out to ensure no one misses out on cheese, whether by choice or
+      necessity. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://daiyafoods.com/pages/about-daiya
+        title: About Daiya – Daiya Foods
+        publisher: Daiya Foods Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: "Born from a belief that cheese should be inclusive, Daiya set out on a mission: ensure no
+          one misses out on cheese, whether by choice or necessity."

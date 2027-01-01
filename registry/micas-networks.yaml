@@ -1,0 +1,22 @@
+id: micas-networks
+name: Micas Networks
+country: US
+website: https://micasnetworks.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make co-packaged optics the standard for AI networking.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://micasnetworks.com/company
+        title: About Micas Networks | CPO & Open Network Switches
+        publisher: Micas Networks
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission: to make co-packaged optics the standard for AI networking — by delivering the
+          industry's leading CPO switches and open networking systems that cut power, boost GPU
+          utilization, and free our customers from vendor lock-in."

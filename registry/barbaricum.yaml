@@ -1,0 +1,36 @@
+id: barbaricum
+name: Barbaricum
+country: US
+website: https://barbaricum.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: founder-owned (Army veterans)
+    tags:
+      - founders
+    status: verified
+    summary: The careers page says the company was founded and is owned by Army veterans. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://barbaricum.com/careers/
+        title: Barbaricum Careers
+        publisher: Barbaricum
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded and owned by Army Veterans, Barbaricum's sense of duty and service is deeply rooted
+          in support of our military and government.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: extracted
+    summary: The company is owned by its founders. Found by Claude on the company's own pages. Not yet
+      read by a maintainer.
+    sources:
+      - url: https://barbaricum.com/careers/
+        title: Barbaricum Careers
+        publisher: Barbaricum
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded and owned by Army Veterans, Barbaricum's sense of duty and service is deeply rooted
+          in support of our military and government.

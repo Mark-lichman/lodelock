@@ -1,0 +1,55 @@
+id: light
+name: Light
+country: GB
+website: https://light.inc
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The home page signs a statement about why the company was built with a co-founder and CEO
+      title. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://light.inc/
+        title: Agentic ERP for multi-entity companies | Light
+        publisher: Light
+        speaker: Jonathan Sanders, Co-founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: That belief is why we built Light. Read the thinking behind it. Jonathan Sanders · Co-founder
+          & CEO
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - bookkeeping
+    status: verified
+    summary: The company says AI agents do the mechanical work of the financial close and the customer's
+      team reviews and approves it. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://light.inc/about
+        title: About Light | The agentic ERP, headquartered in London
+        publisher: Light
+        accessed: 2026-12-31
+        kind: company
+        quote: AI agents do the mechanical work of the close, and your team reviews and approves what they
+          do.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was built on the belief that teams should spend less time moving
+      numbers and more time deciding what comes next. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://light.inc/
+        title: Agentic ERP for multi-entity companies | Light
+        publisher: Light
+        accessed: 2026-12-31
+        kind: company
+        quote: Your team should spend less time moving numbers between systems and more time deciding what
+          comes next. That belief is why we built Light.

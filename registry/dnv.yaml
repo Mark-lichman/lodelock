@@ -1,0 +1,20 @@
+id: dnv
+name: DNV
+country: NO
+website: https://www.dnv.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company's purpose since 1864 has been to safeguard life, property
+      and the environment. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dnv.com/about/
+        title: About DNV
+        publisher: DNV
+        accessed: 2026-12-31
+        kind: company
+        quote: Since 1864, our purpose has been to safeguard life, property, and the environment.

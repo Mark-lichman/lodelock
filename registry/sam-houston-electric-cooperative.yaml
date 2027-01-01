@@ -1,0 +1,64 @@
+id: sam-houston-electric-cooperative
+name: Sam Houston Electric Cooperative
+country: US
+website: https://www.samhouston.net
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned electric cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says the utility is member-owned and that those who receive service are
+      consumer-members. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.samhouston.net/member-services/start-stop-transfer-service/
+        title: Start/Stop/Transfer Service – Sam Houston Electric Cooperative
+        publisher: Sam Houston Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Sam Houston Electric Cooperative is a not-for-profit, member-owned utility. Those who receive
+          service from Sam Houston EC are consumer-members of the Co-op.
+  market_pressure:
+    value: low, owned by members
+    tags:
+      - low
+    status: verified
+    summary: The utility is owned by its members. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.samhouston.net/member-services/start-stop-transfer-service/
+        title: Start/Stop/Transfer Service – Sam Houston Electric Cooperative
+        publisher: Sam Houston Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Sam Houston Electric Cooperative is a not-for-profit, member-owned utility.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The company describes itself as a not-for-profit utility. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.samhouston.net/member-services/start-stop-transfer-service/
+        title: Start/Stop/Transfer Service – Sam Houston Electric Cooperative
+        publisher: Sam Houston Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Sam Houston Electric Cooperative is a not-for-profit, member-owned utility.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The site states the cooperative has existed to power communities and empower members.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.samhouston.net/member-services/new-member-resources/
+        title: New Member Resources – Sam Houston Electric Cooperative
+        publisher: Sam Houston Electric Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Since our beginning in 1939, Sam Houston Electric Cooperative has existed to power
+          communities and empower members.

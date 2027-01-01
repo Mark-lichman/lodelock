@@ -1,0 +1,43 @@
+id: kaylaan
+name: Kaylaan
+country: US
+website: https://www.kaylaan.com
+last_reviewed: 2026-12-31
+signals:
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The about page says the company is a certified B Corporation. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kaylaan.com/pages/about-us
+        title: About Us - Our Story & Vision for a Sustainable Brand - Kaylaan – Kaylaan LLC
+        publisher: Kaylaan
+        accessed: 2026-12-31
+        kind: company
+        quote: Kaylaan is a certified B Corporation, vegan, cruelty-free, and woman-owned.
+  founder_mission:
+    value: founders' care for the planet; stated mission to protect it
+    tags:
+      - states_purpose
+      - founder_values
+    status: verified
+    summary: The founders say they care deeply about the planet and what people put in their bodies, and
+      the page invites readers to join the company's mission to protect the planet. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kaylaan.com/pages/about-us
+        title: About Us - Our Story & Vision for a Sustainable Brand - Kaylaan – Kaylaan LLC
+        publisher: Kaylaan
+        accessed: 2026-12-31
+        kind: company
+        quote: We are Deepti and Wells — an engineer and a toxicologist who care deeply about the planet and
+          what we put in our bodies.
+      - url: https://www.kaylaan.com/pages/about-us
+        title: About Us - Our Story & Vision for a Sustainable Brand - Kaylaan – Kaylaan LLC
+        publisher: Kaylaan
+        accessed: 2026-12-31
+        kind: company
+        quote: Join Kaylaan's mission to protect the planet — with your support, this number can grow.

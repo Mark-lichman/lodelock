@@ -1,0 +1,50 @@
+id: vise-technologies-inc
+name: Vise Technologies, Inc.
+country: US
+website: https://vise.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says a venture firm co-led the seed round. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://vise.com/about
+        title: About | The Vise Journey | Vise
+        publisher: Vise Technologies, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Nat Turner and Zach Weinberg of Flatiron Health write the first $100K, and Founders Fund
+          co-leads a $2M seed, Runik drops out and moves west, and the company officially begins.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page names a venture firm as a seed investor. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://vise.com/about
+        title: About | The Vise Journey | Vise
+        publisher: Vise Technologies, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Nat Turner and Zach Weinberg of Flatiron Health write the first $100K, and Founders Fund
+          co-leads a $2M seed, Runik drops out and moves west, and the company officially begins.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to compound the wealth of the world. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://vise.com/about
+        title: About | The Vise Journey | Vise
+        publisher: Vise Technologies, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission: To compound the wealth of the world."

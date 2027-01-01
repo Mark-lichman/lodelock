@@ -1,0 +1,54 @@
+id: wealthsimple-technologies
+name: Wealthsimple Technologies
+country: CA
+website: https://www.wealthsimple.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The careers page says venture capital and finance firms have backed the company. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.wealthsimple.com/en-ca/careers
+        title: Work with us | Wealthsimple
+        publisher: Wealthsimple Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Since opening our doors 10 years ago, Wealthsimple has been backed by some of the leading
+          names in venture capital and finance, with investment rounds totalling more than $1.1
+          billion.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company states it has been backed by venture capital investors. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.wealthsimple.com/en-ca/careers
+        title: Work with us | Wealthsimple
+        publisher: Wealthsimple Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Since opening our doors 10 years ago, Wealthsimple has been backed by some of the leading
+          names in venture capital and finance, with investment rounds totalling more than $1.1
+          billion.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states a mission to help everyone achieve financial freedom. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.wealthsimple.com/en-ca/careers
+        title: Work with us | Wealthsimple
+        publisher: Wealthsimple Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help everyone achieve financial freedom by making simple, smart, and
+          affordable financial products for everyone.

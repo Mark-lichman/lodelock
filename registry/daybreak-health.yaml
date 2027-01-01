@@ -1,0 +1,31 @@
+id: daybreak-health
+name: Daybreak Health
+country: US
+website: https://www.daybreakhealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+      - growth_culture
+    status: verified
+    summary: The careers page says the company is creating a world where every young person can access
+      mental health support. It lists paid clinical trainings, supervision and continuing education
+      for its clinicians. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.daybreakhealth.com/careers
+        title: Careers - Be part of a mission that matters.
+        publisher: Daybreak Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Daybreak Health is creating a world where every young person can access—and benefit
+          from—mental health support.
+      - url: https://www.daybreakhealth.com/careers
+        title: Careers - Be part of a mission that matters.
+        publisher: Daybreak Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We offer paid clinical trainings, paid one-on-one clinical supervision, free credentialing
+          with major health plans, CEU Credit, and an opportunity for Daybreak to cover your
+          cross-licensure costs.

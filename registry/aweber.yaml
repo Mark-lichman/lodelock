@@ -1,0 +1,20 @@
+id: aweber
+name: AWeber
+country: US
+website: https://aweber.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make an impact on small businesses. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.aweber.com/careers.htm
+        title: We're on a mission | AWeber Careers
+        publisher: AWeber
+        accessed: 2027-01-01
+        kind: company
+        quote: "Our mission: To make an impact on small businesses. To dream big. To innovate and iterate."

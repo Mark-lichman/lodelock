@@ -1,0 +1,74 @@
+id: metriport
+name: Metriport
+country: US
+website: https://www.metriport.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The home page announces that the company raised $26 million in funding. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.metriport.com/
+        title: Metriport | Healthcare Data Infrastructure
+        publisher: Metriport
+        accessed: 2026-12-31
+        kind: company
+        quote: Metriport raises $26 million to give clinicians insight into any patient question at the
+          point of care
+  market_pressure:
+    value: investor-funded
+    tags:
+      - medium
+    status: extracted
+    summary: The home page announces that the company raised $26 million in funding. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.metriport.com/
+        title: Metriport | Healthcare Data Infrastructure
+        publisher: Metriport
+        accessed: 2026-12-31
+        kind: company
+        quote: Metriport raises $26 million to give clinicians insight into any patient question at the
+          point of care
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - long_term_intent
+      - bold_goal
+    status: verified
+    summary: The about page says the company exists to fix medical data exchange, aims to be the system
+      of record for all of US healthcare, and optimizes for the decade scale. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.metriport.com/about
+        title: About | Metriport
+        publisher: Metriport
+        accessed: 2026-12-31
+        kind: company
+        quote: Medical data exchange is one of the biggest unsolved problems in US healthcare. If you've
+          spent any real time in the healthcare system, you've felt it, and it only gets worse the
+          sicker and older you get. Metriport exists to fix that.
+      - url: https://www.metriport.com/about
+        title: About | Metriport
+        publisher: Metriport
+        accessed: 2026-12-31
+        kind: company
+        quote: "We're building what should have existed instead: the system of record for all of US
+          healthcare."
+      - url: https://www.metriport.com/about
+        title: About | Metriport
+        publisher: Metriport
+        accessed: 2026-12-31
+        kind: company
+        quote: Decade-scale problem. We optimize for what lasts, not what quarters reward.
+      - url: https://www.metriport.com/about
+        title: About | Metriport
+        publisher: Metriport
+        accessed: 2026-12-31
+        kind: company
+        quote: Ambitious scope without burnout theater. Ship hard and stay for the long haul.

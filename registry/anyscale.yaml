@@ -1,0 +1,29 @@
+id: anyscale
+name: Anyscale
+country: US
+website: https://www.anyscale.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The careers page states a mission to make scalable computing effortless and says the
+      company invests in its people's learning. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.anyscale.com/careers
+        title: Anyscale Careers
+        publisher: Anyscale
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to make scalable computing effortless.
+      - url: https://www.anyscale.com/careers
+        title: Anyscale Careers
+        publisher: Anyscale
+        accessed: 2026-12-31
+        kind: company
+        quote: "We believe in investing in our #1 asset: our people. We offer a $100 monthly learning and
+          wellness stipend so employees can better themselves at work or pursue personal interests."

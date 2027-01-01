@@ -1,0 +1,21 @@
+id: magna-tech
+name: Magna Tech
+country: US
+website: https://magnatech.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to enable customers' digital transformation based on their
+      goals and constraints. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://magnatech.io/about-us/
+        title: About Magna Technology Group | Salesforce Experts
+        publisher: Magna Tech
+        accessed: 2026-12-31
+        kind: company
+        quote: Magna was founded to enable our customers’ digital transformation based on their business
+          goals and unique constraints , not out-of-the-box solutions.

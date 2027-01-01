@@ -1,0 +1,21 @@
+id: volo-health
+name: VOLO Health
+country: US
+website: https://www.volohealth.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help people and organizations transform health with
+      data-driven insights. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.volohealth.com/about
+        title: About | VOLO Health
+        publisher: VOLO Health
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to empower individuals and organizations to transform health with data-driven
+          insights, enabling longer, healthier lives.

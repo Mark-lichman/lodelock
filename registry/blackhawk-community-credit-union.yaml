@@ -1,0 +1,84 @@
+id: blackhawk-community-credit-union
+name: Blackhawk Community Credit Union
+country: US
+website: https://www.bhccu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The membership page says the credit union is a member-owned financial cooperative. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bhccu.org/about/membership
+        title: Membership | Blackhawk Community Credit Union
+        publisher: Blackhawk Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a member-owned financial cooperative, we offer the products and services you need for
+          every stage of life and business.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The membership page says the credit union is a not-for-profit financial cooperative.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bhccu.org/about/membership
+        title: Membership | Blackhawk Community Credit Union
+        publisher: Blackhawk Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a local, not-for-profit financial cooperative, we’re built around people—not profits—and
+          we’re here to help you manage your money today, plan for tomorrow, and make a difference
+          in the communities we call home.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The credit union is a cooperative owned by its members. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.bhccu.org/about/membership
+        title: Membership | Blackhawk Community Credit Union
+        publisher: Blackhawk Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a member-owned financial cooperative, we offer the products and services you need for
+          every stage of life and business.
+  capital_allocation:
+    value: reinvests profits for members
+    tags:
+      - reinvest
+    status: verified
+    summary: The home page says profits are reinvested into better rates, service and tools for members.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bhccu.org/
+        title: Home | Blackhawk Community Credit Union
+        publisher: Blackhawk Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: >-
+          Built on generations of strength, stability, and trust, we put our members at the center
+          by reinvesting profits into better rates,
+
+          personalized service, and tools to help you thrive.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The history page states the mission of empowering members to reach their financial goals.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bhccu.org/about/our-history
+        title: Our History | Blackhawk Community Credit Union
+        publisher: Blackhawk Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is simple, empowering members to reach their financial goals.

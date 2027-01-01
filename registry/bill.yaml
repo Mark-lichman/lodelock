@@ -1,0 +1,79 @@
+id: bill
+name: BILL
+country: US
+website: https://bill.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: listed on the NYSE
+    tags:
+      - public
+    status: verified
+    summary: The about page says the company is traded on the NYSE. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.bill.com/about-us
+        title: About BILL | Automated Financial Operations for Businesses
+        publisher: BILL
+        accessed: 2027-01-01
+        kind: company
+        quote: Is BILL a public company? Yes, it is traded on the NYSE under the ticker $BILL.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page says the founder is CEO. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://www.bill.com/careers
+        title: Careers at BILL
+        publisher: BILL
+        accessed: 2027-01-01
+        kind: company
+        quote: Our founder and CEO, René Lacerte, grew up around small and midsize businesses and saw them
+          as the lifeblood of our economy.
+  market_pressure:
+    value: listed company
+    tags:
+      - high
+    status: verified
+    summary: The about page says the company is traded on the NYSE. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.bill.com/about-us
+        title: About BILL | Automated Financial Operations for Businesses
+        publisher: BILL
+        accessed: 2027-01-01
+        kind: company
+        quote: Is BILL a public company? Yes, it is traded on the NYSE under the ticker $BILL.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - bookkeeping
+    status: verified
+    summary: The about page says the company designs AI to move finance teams toward strategy. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.bill.com/about-us
+        title: About BILL | Automated Financial Operations for Businesses
+        publisher: BILL
+        accessed: 2027-01-01
+        kind: company
+        quote: We design AI to elevate finance teams to shape strategy, not just process data.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to make it simple for businesses to connect and do
+      business. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.bill.com/about-us
+        title: About BILL | Automated Financial Operations for Businesses
+        publisher: BILL
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to make it simple for businesses to connect and do business.

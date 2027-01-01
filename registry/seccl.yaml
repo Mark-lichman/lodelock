@@ -1,0 +1,55 @@
+id: seccl
+name: Seccl
+country: GB
+website: https://seccl.tech
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by Octopus
+    tags:
+      - parent
+    status: verified
+    summary: The company says it was acquired by Octopus and is part of that group. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://seccl.tech/about/
+        title: Seccl.tech
+        publisher: Seccl
+        accessed: 2026-12-31
+        kind: company
+        quote: In September 2019, while still pre-market, Seccl was acquired by Octopus
+      - url: https://seccl.tech/
+        title: The embedded investment platform - Seccl.tech
+        publisher: Seccl
+        accessed: 2026-12-31
+        kind: company
+        quote: But we’re not just backed by Octopus – we’re part of it.
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The company says it is now B Corp certified. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://seccl.tech/about/
+        title: Seccl.tech
+        publisher: Seccl
+        accessed: 2026-12-31
+        kind: company
+        quote: That's why we're very proud that we're now B Corp certified - joining a global community of
+          businesses working to make the world a better place.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help more people invest well. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://seccl.tech/
+        title: The embedded investment platform - Seccl.tech
+        publisher: Seccl
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to help more people invest – and invest well.

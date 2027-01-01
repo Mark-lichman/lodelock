@@ -1,0 +1,21 @@
+id: engine
+name: Engine
+country: US
+website: https://engine.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: The careers page states that everyone at the company uses AI and manages their own AI
+      agents. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://engine.com/careers
+        title: Engine Careers
+        publisher: Engine
+        accessed: 2026-12-31
+        kind: company
+        quote: AI is how we build, not a buzzword. Everyone here uses it to work smarter and faster, and
+          everyone manages their own AI agents.

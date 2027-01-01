@@ -1,0 +1,35 @@
+id: federated-co-operatives
+name: Federated Co-operatives
+country: XX
+website: https://www.co-op.crs
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: owned by its members
+    tags:
+      - cooperative
+    status: verified
+    summary: The About page says the business is owned by its members, not shareholders. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.co-op.crs/about
+        title: About | Co-op
+        publisher: Federated Co-operatives
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a different kind of business. We are owned by our members, not far-away shareholders.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The About page says the business is member-owned rather than shareholder-owned. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.co-op.crs/about
+        title: About | Co-op
+        publisher: Federated Co-operatives
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a different kind of business. We are owned by our members, not far-away shareholders.

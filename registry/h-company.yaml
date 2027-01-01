@@ -1,0 +1,51 @@
+id: h-company
+name: H Company
+country: FR
+website: https://www.hcompany.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names the investors in a funding round of more than 200 million euros.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hcompany.ai/about
+        title: About us | H
+        publisher: H Company
+        accessed: 2026-12-31
+        kind: company
+        quote: More than 200 million euros raised A global round alongside Accel, UiPath, Motier, Bpifrance,
+          Bernard Arnault, Eric Schmidt, and FDJ UNITED Ventures funds the work on action models.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says it raised money from named investors including venture firms. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hcompany.ai/about
+        title: About us | H
+        publisher: H Company
+        accessed: 2026-12-31
+        kind: company
+        quote: More than 200 million euros raised A global round alongside Accel, UiPath, Motier, Bpifrance,
+          Bernard Arnault, Eric Schmidt, and FDJ UNITED Ventures funds the work on action models.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded on the view that frontier AI research should act inside
+      real enterprise systems. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hcompany.ai/about
+        title: About us | H
+        publisher: H Company
+        accessed: 2026-12-31
+        kind: company
+        quote: "H Company was founded on a conviction the industry had never acted on: frontier AI research
+          should act inside real enterprise systems instead of only reasoning about them."

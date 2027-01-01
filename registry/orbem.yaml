@@ -1,0 +1,36 @@
+id: orbem
+name: Orbem
+country: DE
+website: https://www.orbem.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names venture firms that invested in the company's Series A. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://orbem.ai/about
+        title: About Orbem | AI-Powered MRI for Biological Intelligence
+        publisher: Orbem
+        accessed: 2026-12-31
+        kind: company
+        quote: 83North, La Famiglia (now General Catalyst), The Venture Collective, Possible Ventures, and
+          others invest in Orbem's €30M Series A.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states it has raised venture rounds. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://orbem.ai/about
+        title: About Orbem | AI-Powered MRI for Biological Intelligence
+        publisher: Orbem
+        accessed: 2026-12-31
+        kind: company
+        quote: 83North, La Famiglia (now General Catalyst), The Venture Collective, Possible Ventures, and
+          others invest in Orbem's €30M Series A.

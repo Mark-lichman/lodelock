@@ -1,0 +1,22 @@
+id: temus
+name: Temus
+country: SG
+website: https://temus.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded to help build the digital future for Singapore
+      and beyond. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://temus.com/about-us-page/
+        title: Temus | About Us
+        publisher: Temus
+        accessed: 2026-12-31
+        kind: company
+        quote: Inspired by Singapore, affectionately known as the “little red dot” – The red building block
+          in our logo reminds us of why Temus was founded – to help build the digital future for
+          Singapore and beyond, through holistic transformation enabled by technology

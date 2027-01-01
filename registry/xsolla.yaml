@@ -1,0 +1,36 @@
+id: xsolla
+name: Xsolla
+country: US
+website: https://xsolla.com
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: A job posting says the company is going all-in on becoming AI-first. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://xsolla.com/careers
+        title: Careers | Xsolla
+        publisher: Xsolla
+        accessed: 2027-01-01
+        kind: company
+        quote: Xsolla is going all-in on becoming an AI-first company, and we're not waiting for a slow
+          rollout to get there.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to bring opportunities together and keep making resources
+      available to creators. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://xsolla.com/careers
+        title: Careers | Xsolla
+        publisher: Xsolla
+        accessed: 2027-01-01
+        kind: company
+        quote: Grounded in the belief in the future of video games, Xsolla is resolute in the mission to
+          bring opportunities together, and continually make new resources available to creators.

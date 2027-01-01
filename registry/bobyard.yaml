@@ -1,0 +1,36 @@
+id: bobyard
+name: Bobyard
+country: US
+website: https://www.bobyard.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The site says the company raised a Series A led by 8VC, with other named investors. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bobyard.com/about
+        title: "About us: AI construction takeoff and estimate software | Bobyard"
+        publisher: Bobyard
+        accessed: 2026-12-31
+        kind: company
+        quote: It has raised a $35M Series A led by 8VC, with investors including Pear, Primary, Tishman
+          Speyer, RXR, Caffeinated Capital, and Nvidia.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company has raised a Series A from venture investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bobyard.com/about
+        title: "About us: AI construction takeoff and estimate software | Bobyard"
+        publisher: Bobyard
+        accessed: 2026-12-31
+        kind: company
+        quote: It has raised a $35M Series A led by 8VC, with investors including Pear, Primary, Tishman
+          Speyer, RXR, Caffeinated Capital, and Nvidia.

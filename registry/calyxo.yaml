@@ -1,0 +1,22 @@
+id: calyxo
+name: Calyxo
+country: US
+website: https://calyxoinc.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to improve care for patients with kidney stones. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://calyxoinc.com/about-calyxo-inc/
+        title: Calyxo | Company mission, vision, and core values
+        publisher: Calyxo
+        accessed: 2026-12-31
+        kind: company
+        quote: At Calyxo, our mission is to improve care for patients with kidney stones by delivering
+          paradigm-shifting solutions that enable urologists to safely, effectively, and efficiently
+          achieve unrivaled clinical outcomes.

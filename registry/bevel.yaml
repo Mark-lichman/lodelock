@@ -1,0 +1,22 @@
+id: bevel
+name: Bevel
+country: US
+website: https://www.bevel.health
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The careers page says the team is driven by the goal of helping people live longer and
+      healthier lives. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bevel.health/careers
+        title: Careers
+        publisher: Bevel
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a small, ambitious team of builders, designers, and creatives based in New York City,
+          all driven by one goal of helping people live longer and healthier lives.

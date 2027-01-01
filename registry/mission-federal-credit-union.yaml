@@ -1,0 +1,75 @@
+id: mission-federal-credit-union
+name: Mission Federal Credit Union
+country: US
+website: https://www.missionfed.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The home page says the credit union is a member-owned financial cooperative. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.missionfed.com/
+        title: Mission Fed Credit Union | San Diego, CA
+        publisher: Mission Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a member-owned, not-for-profit financial cooperative dedicated to serving your
+          financial needs.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The home page says the credit union is not-for-profit. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.missionfed.com/
+        title: Mission Fed Credit Union | San Diego, CA
+        publisher: Mission Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a member-owned, not-for-profit financial cooperative dedicated to serving your
+          financial needs.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The home page says the credit union is owned by its members. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.missionfed.com/
+        title: Mission Fed Credit Union | San Diego, CA
+        publisher: Mission Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a member-owned, not-for-profit financial cooperative dedicated to serving your
+          financial needs.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The credit union says it exists to enrich the lives of San Diegans and that it cultivates a
+      caring environment for its staff. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.missionfed.com/about-us/
+        title: About Us | Mission Fed Credit Union
+        publisher: Mission Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Hi, we’re Mission Federal Credit Union and we are here to enrich the lives of San Diegans by
+          offering financial services that are for everyone and every need.
+      - url: https://www.missionfed.com/about-us/careers/
+        title: Credit Union Jobs in San Diego | Mission Fed
+        publisher: Mission Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We cultivate a caring and nurturing environment for all our Team Members and embrace the
+          individuality and diversity that makes our community unique.

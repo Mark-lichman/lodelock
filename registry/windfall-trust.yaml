@@ -1,0 +1,20 @@
+id: windfall-trust
+name: Windfall Trust
+country: US
+website: https://windfalltrust.org
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The about page says the organization is an independent 501(c)(3) nonprofit. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://windfalltrust.org/about
+        title: About | Windfall Trust
+        publisher: Windfall Trust
+        accessed: 2026-12-31
+        kind: company
+        quote: Windfall Trust is an independent 501(c)(3) nonprofit.

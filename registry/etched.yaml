@@ -1,0 +1,36 @@
+id: etched
+name: Etched
+country: US
+website: https://www.etched.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it has raised $800M, including a strategic investment from VentureTech
+      Alliance. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.etched.com/
+        title: Etched
+        publisher: Etched
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised $800M across four unannounced financings, including a strategic investment from
+          VentureTech Alliance.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states it is funded by outside investors, including VentureTech Alliance.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.etched.com/
+        title: Etched
+        publisher: Etched
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised $800M across four unannounced financings, including a strategic investment from
+          VentureTech Alliance.

@@ -1,0 +1,36 @@
+id: the-bristol-cable
+name: The Bristol Cable
+country: GB
+website: https://thebristolcable.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: co-op owned by readers
+    tags:
+      - cooperative
+    status: verified
+    summary: The page says the Cable is a media co-op owned by thousands of people in Bristol. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://thebristolcable.org/about/
+        title: "About us: the Bristol Cable"
+        publisher: The Bristol Cable
+        accessed: 2026-12-31
+        kind: company
+        quote: The Bristol Cable is a pioneering investigative local news media co-op, owned by thousands of
+          people in Bristol, UK.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The page says the outlet is 100% owned by thousands of local people rather than outside
+      investors. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://thebristolcable.org/about/
+        title: "About us: the Bristol Cable"
+        publisher: The Bristol Cable
+        accessed: 2026-12-31
+        kind: company
+        quote: As a result, Bristol now has its own investigative newspaper, 100% owned by thousands of
+          local people, free to access for all in digital and print .

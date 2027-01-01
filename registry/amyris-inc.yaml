@@ -1,0 +1,20 @@
+id: amyris-inc
+name: Amyris, Inc.
+country: US
+website: https://amyris.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: states a vision
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a vision of a prosperous and resilient world transformed by
+      biotechnology. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.amyris.com/about-us
+        title: About | Amyris Biotechnology Company
+        publisher: Amyris, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our Vision: A prosperous and resilient world transformed by a new era of biotechnology"

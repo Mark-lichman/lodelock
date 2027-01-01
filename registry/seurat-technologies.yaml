@@ -1,0 +1,59 @@
+id: seurat-technologies
+name: Seurat Technologies
+country: US
+website: https://www.seurat.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The investor page names corporate and venture investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.seurat.com/for-investors
+        title: Investor Overview | Seurat Technologies
+        publisher: Seurat Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Seurat’s investors include NVIDIA, Honda, GM, Porsche SE, Denso, and Capricorn, along with
+          leading venture capital firms and other industrial partners with a direct stake in the
+          future of manufacturing.
+  founder_control:
+    value: a co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The site says a co-founder is the company's CEO. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.seurat.com/for-investors
+        title: Investor Overview | Seurat Technologies
+        publisher: Seurat Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Seurat CEO James DeMuth explains why manufacturing flexibility, distributed production, and
+          advanced additive manufacturing are central to long-term national security.
+      - url: https://www.seurat.com/our-story
+        title: About Seurat | From Lawrence Livermore to Area Printing
+        publisher: Seurat Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: James DeMuth and Erik Toomre founded Seurat in 2015 to turn that achievement into a company.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company has venture capital investors. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.seurat.com/for-investors
+        title: Investor Overview | Seurat Technologies
+        publisher: Seurat Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Seurat’s investors include NVIDIA, Honda, GM, Porsche SE, Denso, and Capricorn, along with
+          leading venture capital firms and other industrial partners with a direct stake in the
+          future of manufacturing.

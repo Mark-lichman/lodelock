@@ -1,0 +1,21 @@
+id: rewind
+name: Rewind
+country: CA
+website: https://rewind.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the company's CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://rewind.com/about-us/
+        title: About Us | Rewind
+        publisher: Rewind
+        accessed: 2026-12-31
+        kind: company
+        quote: A self-proclaimed serial entrepreneur, Mike Potter is the co-founder and CEO of Rewind, the
+          leading data backup and recovery provider for cloud and SaaS data.

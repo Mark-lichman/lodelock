@@ -1,0 +1,51 @@
+id: adaptive-security
+name: Adaptive Security
+country: US
+website: https://www.adaptivesecurity.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says venture investors co-led the company's Series A. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.adaptivesecurity.com/about
+        title: About Us | Adaptive Security
+        publisher: Adaptive Security
+        accessed: 2026-12-31
+        kind: company
+        quote: Adaptive raises $43 million in a Series A co-led by Andreessen Horowitz and the OpenAI
+          Startup Fund, marking OpenAI’s first investment in a cybersecurity company.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page names venture investors in the company. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.adaptivesecurity.com/about
+        title: About Us | Adaptive Security
+        publisher: Adaptive Security
+        accessed: 2026-12-31
+        kind: company
+        quote: Adaptive raises $43 million in a Series A co-led by Andreessen Horowitz and the OpenAI
+          Startup Fund, marking OpenAI’s first investment in a cybersecurity company.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company launched with a mission to protect people from AI-driven
+      threats. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.adaptivesecurity.com/about
+        title: About Us | Adaptive Security
+        publisher: Adaptive Security
+        accessed: 2026-12-31
+        kind: company
+        quote: Brian Long and Andrew Jones, co-founders of Attentive and TapCommerce, launch Adaptive with a
+          mission to protect people from AI-driven threats.

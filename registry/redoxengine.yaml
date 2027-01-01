@@ -1,0 +1,44 @@
+id: redoxengine
+name: Redoxengine
+country: US
+website: https://www.redoxengine.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The careers page states the healthcare data exchange problem the company works to solve, an
+      aim to set data free and the support it offers staff. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://redoxengine.com/company/careers/
+        title: Careers - Redox
+        publisher: Redoxengine
+        accessed: 2026-12-31
+        kind: company
+        quote: Exchanging healthcare data is much harder than it should be. Help us solve this problem while
+          accelerating digital innovation in healthcare.
+      - url: https://redoxengine.com/company/careers/
+        title: Careers - Redox
+        publisher: Redoxengine
+        accessed: 2026-12-31
+        kind: company
+        quote: Be part of the healthcare revolution and help us set the data free!
+      - url: https://redoxengine.com/company/careers/
+        title: Careers - Redox
+        publisher: Redoxengine
+        accessed: 2026-12-31
+        kind: company
+        quote: We provide benefits that allow you to live life by your own design. Redox employees enjoy
+          unmatched autonomy in their work and the support to live a balanced life.
+      - url: https://redoxengine.com/company/values/
+        title: Values - Redox
+        publisher: Redoxengine
+        accessed: 2026-12-31
+        kind: company
+        quote: Strong values are the bedrock of any successful organization, and at Redox, they guide
+          everything we do.

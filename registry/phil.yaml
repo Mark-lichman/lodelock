@@ -1,0 +1,52 @@
+id: phil
+name: Phil
+country: US
+website: https://phil.us
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed (Series D)
+    tags:
+      - venture
+    status: extracted
+    summary: The company page says it is a Series D company backed by healthcare and technology
+      investors. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://phil.us/company/
+        title: About PHIL | Simplifying Medication Access for All
+        publisher: Phil
+        accessed: 2026-12-31
+        kind: company
+        quote: PHIL is an established Series D company backed by leading healthcare and technology
+          investors.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company page says it is a Series D company backed by outside investors. Found by Claude
+      on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://phil.us/company/
+        title: About PHIL | Simplifying Medication Access for All
+        publisher: Phil
+        accessed: 2026-12-31
+        kind: company
+        quote: PHIL is an established Series D company backed by leading healthcare and technology
+          investors.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says it began with a patient's frustration and its mission is to make
+      every step from prescription to treatment simpler. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://phil.us/company/
+        title: About PHIL | Simplifying Medication Access for All
+        publisher: Phil
+        accessed: 2026-12-31
+        kind: company
+        quote: "PHIL began with a patient who lived that frustration and our mission has not changed: make
+          every step from prescription to treatment simpler, with the patient first."

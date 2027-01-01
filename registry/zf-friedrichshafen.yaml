@@ -1,0 +1,37 @@
+id: zf-friedrichshafen
+name: ZF Friedrichshafen
+country: DE
+website: https://www.zf.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by two foundations
+    tags:
+      - foundation
+    status: verified
+    summary: The company page says two foundations hold all of the shares. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.zf.com/mobile/en/company/company.html
+        title: The ZF Company - ZF
+        publisher: ZF Friedrichshafen
+        accessed: 2026-12-31
+        kind: company
+        quote: Group shareholders include the Zeppelin Foundation, administered by the City of
+          Friedrichshafen, holding 93.8 percent of shares, and the Dr. Jürgen and Irmgard Ulderup
+          Foundation, Lemförde, with 6.2 percent.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The careers FAQ says the company is not listed on a stock exchange and its shareholders are
+      two foundations. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.zf.com/mobile/en/careers/careers.html
+        title: ZF Careers | Shape the Future of Mobility & Automotive - ZF
+        publisher: ZF Friedrichshafen
+        accessed: 2026-12-31
+        kind: company
+        quote: No, the company is not listed on the stock exchange. Shareholders are the Zeppelin Foundation
+          and the Dr.-Jürgen-and-Irmgard-Ulderup Foundation.

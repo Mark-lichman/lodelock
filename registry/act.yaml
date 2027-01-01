@@ -1,0 +1,22 @@
+id: act
+name: Act
+country: XX
+website: https://www.act.info
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: extracted
+    summary: The home page states a mission to help organise and improve anyone's life. Found by Claude
+      on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.act.info/
+        title: Act
+        publisher: Act
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help organise and improve anyone's life, not confined to the exclusive few
+          or of professionals.

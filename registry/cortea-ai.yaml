@@ -1,0 +1,39 @@
+id: cortea-ai
+name: Cortea AI
+country: DE
+website: https://www.cortea.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company says its product helps audit teams review work while auditors remain in
+      control. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cortea.ai/company
+        title: AI agents for leading audit firms | Cortea
+        publisher: Cortea AI
+        accessed: 2026-12-31
+        kind: company
+        quote: We help audit teams review work, identify issues, and produce traceable outputs while keeping
+          auditors in control.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to provide AI that lets auditors review work more easily and
+      focus on judgement. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cortea.ai/company
+        title: AI agents for leading audit firms | Cortea
+        publisher: Cortea AI
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission is simple: provide high-quality AI so auditors can review work more easily and
+          focus on professional judgement."

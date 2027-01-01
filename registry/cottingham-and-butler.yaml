@@ -1,0 +1,22 @@
+id: cottingham-and-butler
+name: Cottingham & Butler
+country: US
+website: https://cottinghambutler.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to partner with clients, protect their assets and build an
+      exceptional company. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.cottinghambutler.com/about
+        title: About Us | Cottingham & Butler
+        publisher: Cottingham & Butler
+        accessed: 2027-01-01
+        kind: company
+        quote: At Cottingham & Butler, our mission is simple, yet sincere... To partner with our clients, to
+          protect their most valuable assets, and to build an exceptional company of passionate
+          insurance professionals.

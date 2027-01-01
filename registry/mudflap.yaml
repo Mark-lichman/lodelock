@@ -1,0 +1,20 @@
+id: mudflap
+name: Mudflap
+country: US
+website: https://www.mudflapinc.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to transform the trucking industry. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mudflapinc.com/careers
+        title: Mudflap - Careers
+        publisher: Mudflap
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re On a Mission to Transform the Trucking Industry

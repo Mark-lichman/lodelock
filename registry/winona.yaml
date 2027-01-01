@@ -1,0 +1,30 @@
+id: winona
+name: Winona
+country: US
+website: https://bywinona.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The careers page states the team's mission of improving women's access to post-reproductive
+      healthcare and says the company can provide courses and classes for staff who want to learn.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://bywinona.com/careers
+        title: Women&#x27;s Health Careers at Winona
+        publisher: Winona
+        accessed: 2026-12-31
+        kind: company
+        quote: "We are a dedicated team of professionals united by a singular mission: to enhance women's
+          access to post-reproductive healthcare through unwavering determination and expertise."
+      - url: https://bywinona.com/careers
+        title: Women&#x27;s Health Careers at Winona
+        publisher: Winona
+        accessed: 2026-12-31
+        kind: company
+        quote: If you're passionate about learning more, we can provide the courses and classes to support
+          your curiosity and enhance your expertise.

@@ -1,0 +1,21 @@
+id: optimove
+name: Optimove
+country: IL
+website: https://optimove.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission for marketers and marketing teams. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.optimove.com/about-us
+        title: About Us | Optimove
+        publisher: Optimove
+        accessed: 2027-01-01
+        kind: company
+        quote: Optimove's mission is to unlock the full power of every marketer and every marketing team to
+          do anything and be everything.

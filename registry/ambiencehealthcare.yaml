@@ -1,0 +1,60 @@
+id: ambiencehealthcare
+name: Ambiencehealthcare
+country: US
+website: https://www.ambiencehealthcare.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The site says its AI writes clinical documentation inside clinicians' workflows, gives care
+      teams time back, and has every action reviewed by a clinician. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ambiencehealthcare.com/
+        title: Ambience Healthcare
+        publisher: Ambiencehealthcare
+        accessed: 2026-12-31
+        kind: company
+        quote: Ambience is embedded directly into clinical workflows, reasons like clinicians, and documents
+          with the depth and accuracy modern medicine demands—delivering the industry's highest
+          clinician adoption across the nation's leading health systems.
+      - url: https://www.ambiencehealthcare.com/
+        title: Ambience Healthcare
+        publisher: Ambiencehealthcare
+        accessed: 2026-12-31
+        kind: company
+        quote: Every action clinician-reviewed, every action audited.
+      - url: https://www.ambiencehealthcare.com/careers
+        title: Ambience Healthcare
+        publisher: Ambiencehealthcare
+        accessed: 2026-12-31
+        kind: company
+        quote: Ambience gives care teams their time, clarity, and focus back, without adding more noise to
+          their day.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states the company exists to build AI that restores humanity to
+      healthcare. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ambiencehealthcare.com/careers
+        title: Ambience Healthcare
+        publisher: Ambiencehealthcare
+        accessed: 2026-12-31
+        kind: company
+        quote: At Ambience, we’re here to build AI that restores humanity to healthcare.
+      - url: https://www.ambiencehealthcare.com/careers
+        title: Ambience Healthcare
+        publisher: Ambiencehealthcare
+        accessed: 2026-12-31
+        kind: company
+        quote: We value a person’s growth rate much more than who they are today. We hire for potential and
+          expect rapid personal evolution.

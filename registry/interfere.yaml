@@ -1,0 +1,24 @@
+id: interfere
+name: Interfere
+country: US
+website: https://interfere.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a long-term vision of becoming a foundational operating system for
+      user experience and a goal of freedom to build without the burden of maintaining. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://interfere.com/about
+        title: About › Interfere
+        publisher: Interfere
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our long-term vision is for Interfere to become the foundational operating system for user
+          experience, replacing existing legacy observability tools entirely, and enabling software
+          that truly understands itself. Each problem we prevent is a step toward our real goal: the
+          freedom to build without the burden of maintaining."

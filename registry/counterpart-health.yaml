@@ -1,0 +1,45 @@
+id: counterpart-health
+name: Counterpart Health
+country: US
+website: https://www.counterparthealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page states a mission to improve chronic condition care and a vision of a
+      healthcare system where decisions rest on timely insight. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.counterparthealth.com/about
+        title: About Counterpart Health | Healthcare AI Company
+        publisher: Counterpart Health
+        accessed: 2026-12-31
+        kind: company
+        quote: To transform patient care through improved diagnosis and management of chronic conditions.
+      - url: https://www.counterparthealth.com/about
+        title: About Counterpart Health | Healthcare AI Company
+        publisher: Counterpart Health
+        accessed: 2026-12-31
+        kind: company
+        quote: A healthcare system where every decision is powered by the right insight at the right time,
+          enabling better care, better outcomes, and more sustainable performance at scale.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The company says its software surfaces patient insights that help clinicians act earlier.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.counterparthealth.com/
+        title: Counterpart Health | AI-Powered Value-Based Care
+        publisher: Counterpart Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Counterpart Health’s flagship software, Counterpart Assistant, surfaces clinically relevant,
+          patient-specific insights into the workflow, helping clinicians act earlier and care more
+          confidently.

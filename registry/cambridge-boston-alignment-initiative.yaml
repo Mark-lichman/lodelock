@@ -1,0 +1,38 @@
+id: cambridge-boston-alignment-initiative
+name: Cambridge Boston Alignment Initiative
+country: US
+website: https://cbai.ai
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The home page says the organization is a 501(c)(3) non-profit. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cbai.ai/
+        title: Cambridge Boston Alignment Initiative
+        publisher: Cambridge Boston Alignment Initiative
+        accessed: 2026-12-31
+        kind: company
+        quote: Cambridge Boston Alignment Initiative is a Cambridge, MA-based 501(c)(3) non-profit, founded
+          in 2022, with the original goal of reducing risks from advanced AI systems through
+          research on AI alignment.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a mission to advance research and education for a safe transition to
+      advanced AI. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cbai.ai/
+        title: Cambridge Boston Alignment Initiative
+        publisher: Cambridge Boston Alignment Initiative
+        accessed: 2026-12-31
+        kind: company
+        quote: Cambridge Boston Alignment Initiative's mission is to advance research and education directed
+          towards ensuring that society navigates a safe and beneficial transition to advanced AI
+          systems.

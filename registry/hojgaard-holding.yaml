@@ -1,0 +1,35 @@
+id: hojgaard-holding
+name: Højgaard Holding
+country: DK
+website: https://hojgaard.dk
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: listed on Nasdaq Copenhagen
+    tags:
+      - public
+    status: extracted
+    summary: The investor relations policy, dated September 2017, says the company is listed on Nasdaq
+      Copenhagen. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://hojgaard.dk/investor-relations/
+        title: Investor Relations | Hojgaard Holding A/S
+        publisher: Højgaard Holding
+        accessed: 2026-12-31
+        kind: company
+        quote: "Som børsnoteret på Nasdaq Copenhagen er Højgaard Holding A/S forpligtet til:"
+  market_pressure:
+    value: high, listed on Nasdaq Copenhagen
+    tags:
+      - high
+    status: extracted
+    summary: The investor relations policy, dated September 2017, says the company is listed on Nasdaq
+      Copenhagen. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://hojgaard.dk/investor-relations/
+        title: Investor Relations | Hojgaard Holding A/S
+        publisher: Højgaard Holding
+        accessed: 2026-12-31
+        kind: company
+        quote: "Som børsnoteret på Nasdaq Copenhagen er Højgaard Holding A/S forpligtet til:"

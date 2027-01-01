@@ -1,0 +1,76 @@
+id: reducto
+name: Reducto
+country: US
+website: https://reducto.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company is backed by venture investors including a16z, Benchmark,
+      First Round and YC. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://reducto.ai/careers
+        title: Reducto Careers &amp; Jobs | Build the Agentic Document Platform
+        publisher: Reducto
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by a16z, Benchmark, First Round, Box Group, YC, the founders of Dropbox and Airtable,
+          and more.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The blog says the company has raised $108M in total, including a Series B led by a16z.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://reducto.ai/blog
+        title: Agentic Document Platform Tutorials and Case Studies | Reducto
+        publisher: Reducto
+        accessed: 2026-12-31
+        kind: company
+        quote: We're announcing $108M in total funding following a new $75M Series B led by a16z.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The careers page states the mission of unlocking real-world document data for AI teams and
+      says staff will find room to grow. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://reducto.ai/careers
+        title: Reducto Careers &amp; Jobs | Build the Agentic Document Platform
+        publisher: Reducto
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to unlock that data, so leading AI teams can build smarter systems, make
+          faster decisions and ship better products.
+      - url: https://reducto.ai/careers
+        title: Reducto Careers &amp; Jobs | Build the Agentic Document Platform
+        publisher: Reducto
+        accessed: 2026-12-31
+        kind: company
+        quote: Whether you write code, train models or close enterprise deals, you will find room here to
+          grow fast.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - paralegal
+    status: verified
+    summary: The blog describes a customer using the product to help its paralegals handle more cases.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://reducto.ai/blog
+        title: Agentic Document Platform Tutorials and Case Studies | Reducto
+        publisher: Reducto
+        accessed: 2026-12-31
+        kind: company
+        quote: See how Finch Legal uses Reducto to turn every inbound document into structured, cited data,
+          helping its paralegals manage 5x more personal injury cases.

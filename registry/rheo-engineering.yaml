@@ -1,0 +1,22 @@
+id: rheo-engineering
+name: Rheo Engineering
+country: US
+website: https://rheoengineering.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The FAQ states a company mission to be a leading resource for material handling and process
+      safety solutions while rewarding excellence at work. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://rheoengineering.com/about/faq/
+        title: --><!--
+        publisher: Rheo Engineering
+        accessed: 2026-12-31
+        kind: company
+        quote: "Company Mission: To be the leading industry resource for comprehensive material handling and
+          process safety solutions while promoting a work environment that rewards excellence."

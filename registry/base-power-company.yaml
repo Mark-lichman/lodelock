@@ -1,0 +1,20 @@
+id: base-power-company
+name: Base Power Company
+country: US
+website: https://www.basepowercompany.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to deliver affordable and reliable power. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.basepowercompany.com/watt
+        title: JJ Watt x Base Power
+        publisher: Base Power Company
+        accessed: 2026-12-31
+        kind: company
+        quote: At Base, our mission is to deliver affordable, reliable power.

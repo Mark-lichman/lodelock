@@ -1,0 +1,51 @@
+id: runlayer
+name: Runlayer
+country: US
+website: https://www.runlayer.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: A company post announces a Series B and names its venture investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.runlayer.com/blog/series-b
+        title: Runlayer raises $90M Series B led by ICONIQ
+        publisher: Runlayer
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, we’re announcing a $90M Series B led by ICONIQ, with Headline joining and existing
+          investors Khosla Ventures and Felicis tripling down.
+  market_pressure:
+    value: medium, venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it has venture investors. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.runlayer.com/blog/series-b
+        title: Runlayer raises $90M Series B led by ICONIQ
+        publisher: Runlayer
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, we’re announcing a $90M Series B led by ICONIQ, with Headline joining and existing
+          investors Khosla Ventures and Felicis tripling down.
+  automation_stance:
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: The company says it is AI-native and uses AI to automate its own work. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.runlayer.com/about
+        title: About Runlayer | The control layer for AI
+        publisher: Runlayer
+        accessed: 2026-12-31
+        kind: company
+        quote: We are AI-native from day one. Whether it’s debugging or sales proposals, we leverage AI to
+          automate our work at scale.

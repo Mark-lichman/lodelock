@@ -1,0 +1,22 @@
+id: kadmos
+name: Kadmos
+country: DE
+website: https://kadmos.io
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company says its mission is to bring modern financial technology to every worker on
+      Earth. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.kadmos.io/careers
+        title: Kadmos Careers
+        publisher: Kadmos
+        accessed: 2027-01-01
+        kind: company
+        quote: "Behind our product is a team, which serves as the main driving force behind our mission: to
+          bring state-of-the-art financial technology to every worker on Earth (and beyond) ."

@@ -1,0 +1,30 @@
+id: thoughtworks
+name: Thoughtworks
+country: US
+website: https://www.thoughtworks.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The company states a purpose of creating impact through its culture and technology
+      excellence, and says it fosters staff development through coaching and learning. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.thoughtworks.com/about-us
+        title: About us | Thoughtworks
+        publisher: Thoughtworks
+        accessed: 2026-12-31
+        kind: company
+        quote: Our purpose is to create an extraordinary impact on the world through our culture and
+          technology excellence.
+      - url: https://www.thoughtworks.com/about-us/diversity-and-inclusion
+        title: Diversity, Equity and Inclusion | Thoughtworks
+        publisher: Thoughtworks
+        accessed: 2026-12-31
+        kind: company
+        quote: Growth is central to our values. We foster development through coaching, mentoring, feedback
+          and learning opportunities.

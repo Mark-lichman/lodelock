@@ -1,0 +1,65 @@
+id: cooperative-energy
+name: Cooperative Energy
+country: US
+website: https://cooperativeenergy.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned electric cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says electric cooperatives such as this one are owned by their customers.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cooperativeenergy.com/about-us/
+        title: About Us - Not-for-profit, member-owned, locally led electric co-op | Cooperative Energy
+        publisher: Cooperative Energy
+        accessed: 2026-12-31
+        kind: company
+        quote: Electric cooperatives are unique because we’re owned by our customers and driven to make a
+          difference, not a profit.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The about page describes the cooperative as not-for-profit. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://cooperativeenergy.com/about-us/
+        title: About Us - Not-for-profit, member-owned, locally led electric co-op | Cooperative Energy
+        publisher: Cooperative Energy
+        accessed: 2026-12-31
+        kind: company
+        quote: Not-for-profit, Member-owned, locally led. And community-driven.
+  market_pressure:
+    value: low, owned by its members
+    tags:
+      - low
+    status: verified
+    summary: The about page says the cooperative is owned by its customers. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cooperativeenergy.com/about-us/
+        title: About Us - Not-for-profit, member-owned, locally led electric co-op | Cooperative Energy
+        publisher: Cooperative Energy
+        accessed: 2026-12-31
+        kind: company
+        quote: Electric cooperatives are unique because we’re owned by our customers and driven to make a
+          difference, not a profit.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a purpose of serving members and improving quality of life in
+      Mississippi. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cooperativeenergy.com/about-us/
+        title: About Us - Not-for-profit, member-owned, locally led electric co-op | Cooperative Energy
+        publisher: Cooperative Energy
+        accessed: 2026-12-31
+        kind: company
+        quote: "Every milestone Cooperative Energy reaches is driven by one clear purpose: reliably serving
+          our Members and improving the quality of life for Mississippians."

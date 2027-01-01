@@ -1,0 +1,36 @@
+id: understood
+name: Understood
+country: US
+website: https://understood.org
+last_reviewed: 2027-01-01
+signals:
+  legal_purpose:
+    value: 501(c)(3) nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The home page says Understood is a 501(c)(3) nonprofit. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.understood.org/
+        title: Understood. For everyone navigating neurodivergence.
+        publisher: Understood
+        accessed: 2027-01-01
+        kind: company
+        quote: Understood is a 501(c)(3) nonprofit (tax ID 83-2365235), and donations are tax-deductible as
+          allowed by law.
+  founder_control:
+    value: a co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the Chief Executive Officer and leads the organization.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.understood.org/en/about-us
+        title: About Understood
+        publisher: Understood
+        accessed: 2027-01-01
+        kind: company
+        quote: Chief Executive Officer and Co-Founder, Understood is the leader of Understood, and is
+          committed to ensuring that everyone who is navigating neurodivergence can thrive.

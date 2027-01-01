@@ -1,0 +1,31 @@
+id: science-37
+name: Science 37
+country: US
+website: https://www.science37.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The site says the company was founded by investigators to make clinical research accessible
+      regardless of location, and states a vision of faster therapy approvals and equal health
+      outcomes. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.science37.com/
+        title: Science 37 | One Site. Any Patient. Total Access
+        publisher: Science 37
+        accessed: 2026-12-31
+        kind: company
+        quote: Science 37 was founded more than a decade ago by investigators with the vision to make
+          clinical research accessible to anyone, anywhere, anytime, regardless of their proximity
+          to research sites.
+      - url: https://www.science37.com/about-us/
+        title: About Us | Science 37
+        publisher: Science 37
+        accessed: 2026-12-31
+        kind: company
+        quote: We strive to create a world where innovative therapies are approved faster, and health
+          outcomes are equal and improved for everyone.

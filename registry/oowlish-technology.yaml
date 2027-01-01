@@ -1,0 +1,45 @@
+id: oowlish-technology
+name: Oowlish Technology
+country: US
+website: https://oowlish.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: a co-founder is Co-CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page attributes a statement to a co-founder who is Co-CEO. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.oowlish.com/about
+        title: About Us - Oowlish
+        publisher: Oowlish Technology
+        speaker: Fernando Pascua, Co-Founder & Co-CEO
+        accessed: 2027-01-01
+        kind: leader
+        quote: "\"We've lived every founder's nightmare: tech bottlenecks, slow velocity, talent scarcity.
+          So we solved it.\" Fernando Pascua Co-Founder & Co-CEO, Oowlish"
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The company states a mission to give every company the chance to innovate, and says it
+      invests in staff development. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.oowlish.com/about
+        title: About Us - Oowlish
+        publisher: Oowlish Technology
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to give every company the opportunity to innovate and help build a better
+          future.
+      - url: https://www.oowlish.com/careers
+        title: Careers - Oowlish
+        publisher: Oowlish Technology
+        accessed: 2027-01-01
+        kind: company
+        quote: We invest in your development through ongoing training, progressive increases in
+          responsibilities, and learning opportunities that propel your professional growth.

@@ -1,0 +1,83 @@
+id: heartflow
+name: Heartflow
+country: US
+website: https://www.heartflow.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The about page timeline says the company became a public company listed on Nasdaq in 2025.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.heartflow.com/about/
+        title: About Us
+        publisher: Heartflow
+        accessed: 2026-12-31
+        kind: company
+        quote: "Became a Public Company (Nasdaq: HTFL)"
+  market_pressure:
+    value: listed on Nasdaq
+    tags:
+      - high
+    status: verified
+    summary: The about page says the company's shares are listed on Nasdaq. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.heartflow.com/about/
+        title: About Us
+        publisher: Heartflow
+        accessed: 2026-12-31
+        kind: company
+        quote: "Became a Public Company (Nasdaq: HTFL)"
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - bold_goal
+    status: verified
+    summary: The home page states a vision to make coronary artery disease a disease managed for life,
+      and the careers page states the company's mission. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.heartflow.com/
+        title: Heartflow - Decisive Coronary Care
+        publisher: Heartflow
+        accessed: 2026-12-31
+        kind: company
+        quote: Heartflow’s vision is to transform CAD from the leading cause of death into a disease that
+          can be managed for life.
+      - url: https://www.heartflow.com/about/careers/
+        title: Careers
+        publisher: Heartflow
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to establish a new era of personalized care by delivering AI-driven analysis
+          and insights to proactively manage CAD for life.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+    status: verified
+    summary: The site says its AI analysis gives clinicians tools and insights and is meant to be used
+      with the clinician's professional judgement. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.heartflow.com/about/careers/
+        title: Careers
+        publisher: Heartflow
+        accessed: 2026-12-31
+        kind: company
+        quote: We empower clinicians with precise tools and insights to optimize care delivery.
+      - url: https://www.heartflow.com/
+        title: Heartflow - Decisive Coronary Care
+        publisher: Heartflow
+        accessed: 2026-12-31
+        kind: company
+        quote: The information provided by Heartflow Analysis is intended to be used in conjunction with the
+          patient’s clinical history, symptoms, and other diagnostic data, as well as the
+          clinician’s professional judgement.

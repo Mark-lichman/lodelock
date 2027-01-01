@@ -1,0 +1,84 @@
+id: double-blind-bio
+name: Double Blind Bio
+country: US
+website: https://www.doubleblindbio.co
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page names venture capital firms that back it. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.doubleblindbio.co/company
+        title: About Double Blind Bio | Our Company & Mission
+        publisher: Double Blind Bio
+        accessed: 2026-12-31
+        kind: company
+        quote: We're backed by leading venture capital firms including Define Ventures, SignalFire, and
+          Peterson Ventures.
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: A company blog page says a co-founder is CEO. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://www.doubleblindbio.co/blog/what-predicts-clinical-trial-site-performance
+        title: What predicts how a clinical trial site will perform | Double Blind Bio
+        publisher: Double Blind Bio
+        accessed: 2026-12-31
+        kind: company
+        quote: Shruti Tibrewala is the CEO and co-founder of Double Blind Bio to simplify site operations
+          and improve transparency across clinical trial workflows.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says venture capital firms back it. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.doubleblindbio.co/company
+        title: About Double Blind Bio | Our Company & Mission
+        publisher: Double Blind Bio
+        accessed: 2026-12-31
+        kind: company
+        quote: We're backed by leading venture capital firms including Define Ventures, SignalFire, and
+          Peterson Ventures.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its AI agents automate repetitive work so people running trials can focus
+      on other work. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.doubleblindbio.co/company
+        title: About Double Blind Bio | Our Company & Mission
+        publisher: Double Blind Bio
+        accessed: 2026-12-31
+        kind: company
+        quote: Double Blind Bio builds AI agents that work inside real workflows, automating the busywork so
+          the people running trials can focus on what actually moves studies forward.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it started because much time is lost to work that should be automated.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.doubleblindbio.co/company
+        title: About Double Blind Bio | Our Company & Mission
+        publisher: Double Blind Bio
+        accessed: 2026-12-31
+        kind: company
+        quote: We've built clinical data products, healthcare AI systems, and enterprise software—and we
+          started Double Blind Bio because we saw how much time gets lost to work that should be
+          automated.

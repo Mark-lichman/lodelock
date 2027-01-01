@@ -1,0 +1,64 @@
+id: savvy
+name: Savvy
+country: US
+website: https://savvywealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is backed by venture capital investors and names them.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.savvywealth.com/about
+        title: About Savvy Wealth | AI-native RIA
+        publisher: Savvy
+        accessed: 2026-12-31
+        kind: company
+        quote: Savvy Wealth is backed by leading venture capital investors, including Thrive Capital,
+          Industry Ventures, Index Ventures, Brewer Lane Ventures, The House Fund, Alumni Ventures,
+          Canvas Prime, and Mark Casady's Vestigo Ventures.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a founder serves as CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.savvywealth.com/about
+        title: About Savvy Wealth | AI-native RIA
+        publisher: Savvy
+        accessed: 2026-12-31
+        kind: company
+        quote: Savvy Wealth was founded by Ritik Malhotra, who serves as Founder and CEO.
+  market_pressure:
+    value: medium, venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it has venture capital investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.savvywealth.com/about
+        title: About Savvy Wealth | AI-native RIA
+        publisher: Savvy
+        accessed: 2026-12-31
+        kind: company
+        quote: Savvy has raised over $200M in venture capital to build the future of wealth management.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make financial advice easier to deliver. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.savvywealth.com/careers
+        title: Careers at Savvy Wealth
+        publisher: Savvy
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make great financial advice easier to deliver.

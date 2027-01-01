@@ -1,0 +1,55 @@
+id: hyperproof
+name: Hyperproof
+country: US
+website: https://hyperproof.io
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the company's founder is its CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://hyperproof.io/about-hyperproof/
+        title: Meet Hyperproof&#039;s Leadership Team | About Hyperproof
+        publisher: Hyperproof
+        accessed: 2026-12-31
+        kind: company
+        quote: Craig Unger, the Founder and CEO of Hyperproof, is an expert in building technology
+          businesses and teams.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The home page says the product's agents handle complexity while the user stays in control
+      of every decision. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hyperproof.io/
+        title: Hyperproof | The GRC Platform That Makes Compliance Easy
+        publisher: Hyperproof
+        accessed: 2026-12-31
+        kind: company
+        quote: At every step, purpose-built agents handle the complexity behind the scenes while you stay in
+          control of every decision.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a vision of a world where people can trust organizations, and a mission
+      to help companies manage GRC. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hyperproof.io/about-hyperproof/
+        title: Meet Hyperproof&#039;s Leadership Team | About Hyperproof
+        publisher: Hyperproof
+        accessed: 2026-12-31
+        kind: company
+        quote: Hyperproof’s vision is to create a world where people can trust the organizations in their
+          lives. To achieve that reality, it is our mission to help companies confidently manage GRC
+          and build trust with the world’s most intelligent software and legendary customer
+          experiences.

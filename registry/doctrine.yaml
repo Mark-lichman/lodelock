@@ -1,0 +1,40 @@
+id: doctrine
+name: Doctrine
+country: XX
+website: https://www.doctrine.fr
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company was created in 2016 to make the law more accessible.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.doctrine.fr/recrutement
+        title: Nos offres d&#x27;emploi dans l&#x27;IA | Doctrine
+        publisher: Doctrine
+        accessed: 2026-12-31
+        kind: company
+        quote: "C'est pour ça qu'est né Doctrine : rendre le droit plus accessible."
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - paralegal
+    status: verified
+    summary: The careers page says its AI supports legal professionals in analysis, research and
+      drafting, helping them balance legal certainty and productivity. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.doctrine.fr/recrutement
+        title: Nos offres d&#x27;emploi dans l&#x27;IA | Doctrine
+        publisher: Doctrine
+        accessed: 2026-12-31
+        kind: company
+        quote: Nous accompagnons désormais les professionnels du droit sur l'analyse, la recherche et la
+          rédaction, et les aidons à ne plus faire de compromis entre sécurité juridique et
+          productivité.

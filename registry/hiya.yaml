@@ -1,0 +1,34 @@
+id: hiya
+name: Hiya
+country: US
+website: https://www.hiya.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company timeline lists a Series A financing through a named investment firm. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hiya.com/company/about
+        title: "About Hiya: Global Leader in Voice Security"
+        publisher: Hiya
+        accessed: 2026-12-31
+        kind: company
+        quote: $18M Series A Financing through Balderton.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says it raised a Series A from a named investment firm. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hiya.com/company/about
+        title: "About Hiya: Global Leader in Voice Security"
+        publisher: Hiya
+        accessed: 2026-12-31
+        kind: company
+        quote: $18M Series A Financing through Balderton.

@@ -1,0 +1,69 @@
+id: vega-health
+name: Vega Health
+country: US
+website: https://vegahealth.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The people page names a venture capital firm and a health system's innovation arm as
+      backers. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://vegahealth.com/company/people/
+        title: People - Vega Health
+        publisher: Vega Health
+        accessed: 2027-01-01
+        kind: company
+        quote: Vega Health is backed by Bessemer Venture Partners and Gundersen Health System's innovation
+          arm, Gundersen Edge, along with a group of experienced healthcare leaders and operators
+          who share our vision for scaling healthcare AI responsibly.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The people page lists a co-founder as CEO. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://vegahealth.com/company/people/
+        title: People - Vega Health
+        publisher: Vega Health
+        accessed: 2027-01-01
+        kind: company
+        quote: Co-Founder, CEO After a decade developing and implementing AI/ML solutions to solve real
+          clinical problems at the Duke Institute for Health Innovation, Mark founded Vega Health to
+          accelerate AI innovation and lower barriers to adoption in every health system.
+  market_pressure:
+    value: medium, venture backed
+    tags:
+      - medium
+    status: verified
+    summary: The people page names a venture capital firm as a backer. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://vegahealth.com/company/people/
+        title: People - Vega Health
+        publisher: Vega Health
+        accessed: 2027-01-01
+        kind: company
+        quote: Vega Health is backed by Bessemer Venture Partners and Gundersen Health System's innovation
+          arm, Gundersen Edge, along with a group of experienced healthcare leaders and operators
+          who share our vision for scaling healthcare AI responsibly.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The values page states a mission to be an objective partner for health organizations
+      scaling AI. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://vegahealth.com/company/values/
+        title: Values - Vega Health
+        publisher: Vega Health
+        accessed: 2027-01-01
+        kind: company
+        quote: Vega Health's mission is to be the objective, trusted partner equipping healthcare delivery
+          organizations as they scale AI solutions that improve care and operational outcomes.

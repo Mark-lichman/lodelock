@@ -1,0 +1,65 @@
+id: govdash
+name: GovDash
+country: US
+website: https://govdash.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names the investors that led and joined its Series B. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.govdash.com/about
+        title: About | GovDash
+        publisher: GovDash
+        accessed: 2026-12-31
+        kind: company
+        quote: Mucker Capital and British Columbia Investment Management Corporation led its $30 million
+          Series B in January 2026. Northzone and Y Combinator also participated.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.govdash.com/about
+        title: About | GovDash
+        publisher: GovDash
+        accessed: 2026-12-31
+        kind: company
+        quote: Sean Doherty, a co-founder, is CEO.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company has raised a Series B from named investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.govdash.com/about
+        title: About | GovDash
+        publisher: GovDash
+        accessed: 2026-12-31
+        kind: company
+        quote: Mucker Capital and British Columbia Investment Management Corporation led its $30 million
+          Series B in January 2026. Northzone and Y Combinator also participated.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help businesses win and deliver government contracts.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.govdash.com/careers
+        title: Careers | GovDash
+        publisher: GovDash
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help businesses win and deliver government contracts that advance American
+          and allied interests.

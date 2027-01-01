@@ -1,0 +1,21 @@
+id: stand-insurance
+name: Stand Insurance
+country: US
+website: https://www.standinsurance.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The vision page says the company sees a solution in insurance that helps reduce risk to
+      buildings. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.standinsurance.com/vision/
+        title: Our Vision — Stand Insurance
+        publisher: Stand Insurance
+        accessed: 2026-12-31
+        kind: company
+        quote: "We believe there is a solution: insurance that helps intervene to strengthen the built
+          environment and thus reduce risk."

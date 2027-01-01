@@ -1,0 +1,23 @@
+id: voyfai
+name: Voyfai
+country: DE
+website: https://voyfai.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - data_entry
+    status: verified
+    summary: The home page says the product cuts typing of email data while users' staff keep control of
+      every decision. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://voyfai.com/
+        title: Operating infrastructure for SME freight forwarders - Voyfai
+        publisher: Voyfai
+        accessed: 2026-12-31
+        kind: company
+        quote: "About 90% less time typing email data into your systems Built at the operator’s desk: your
+          people stay in control of every decision"

@@ -1,0 +1,34 @@
+id: ownwell
+name: Ownwell
+country: US
+website: https://ownwell.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says one of the company's founders now serves as CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ownwell.com/about
+        title: About Us
+        publisher: Ownwell
+        accessed: 2026-12-31
+        kind: company
+        quote: Colton is one of Ownwell’s founders and now serves as CEO.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to make the costs of real estate more clear and
+      equitable. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ownwell.com/careers
+        title: Ownwell Careers | Join us!
+        publisher: Ownwell
+        accessed: 2026-12-31
+        kind: company
+        quote: Ownwell's mission is to make the costs of real estate more clear and equitable.

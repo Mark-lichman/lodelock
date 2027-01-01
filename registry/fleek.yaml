@@ -1,0 +1,39 @@
+id: fleek
+name: Fleek
+country: US
+website: https://www.joinfleek.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The team page says the company is backed by a startup accelerator and venture capital
+      firms. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.joinfleek.com/pages/team
+        title: Fleek Team and vintage wholesale journey | Vintage Wholesale Marketplace - Bulk Vintage
+          Wholesale | Fleek
+        publisher: Fleek
+        accessed: 2026-12-31
+        kind: company
+        quote: We're backed by early stage startup accelerator, Y-combinator (one of the first investors in
+          companies like Airbnb, Stripe, and Twitch), as well as other leading Silicon Valley VC's.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The team page says venture capital firms back the company. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.joinfleek.com/pages/team
+        title: Fleek Team and vintage wholesale journey | Vintage Wholesale Marketplace - Bulk Vintage
+          Wholesale | Fleek
+        publisher: Fleek
+        accessed: 2026-12-31
+        kind: company
+        quote: We're backed by early stage startup accelerator, Y-combinator (one of the first investors in
+          companies like Airbnb, Stripe, and Twitch), as well as other leading Silicon Valley VC's.

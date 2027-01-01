@@ -1,0 +1,21 @@
+id: orkes
+name: Orkes
+country: US
+website: https://orkes.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to change how developers build stateful applications.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://orkes.io/careers
+        title: "Careers at Orkes: Join the Team Behind Conductor"
+        publisher: Orkes
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a developer first company with a mission to change how developers build stateful
+          applications.

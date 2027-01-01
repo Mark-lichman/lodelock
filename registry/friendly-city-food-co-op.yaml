@@ -1,0 +1,71 @@
+id: friendly-city-food-co-op
+name: Friendly City Food Co-op
+country: US
+website: https://friendlycity.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by its member-owners
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says more than 5,000 local residents own the grocery store as co-op owners.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://friendlycity.coop/food-coop-become-an-owner/
+        title: Become an Owner at Our Food Co-op
+        publisher: Friendly City Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: Apply today and join over 5,000 of your neighbors in owning your local grocery store!
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The co-op is owned by local resident members who buy shares. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://friendlycity.coop/food-coop-become-an-owner/
+        title: Become an Owner at Our Food Co-op
+        publisher: Friendly City Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: Apply today and join over 5,000 of your neighbors in owning your local grocery store!
+  capital_allocation:
+    value: reinvests or returns profit to owners
+    tags:
+      - balanced
+    status: verified
+    summary: The co-op says profits are reinvested in the business or distributed to co-op owners.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://friendlycity.coop/food-coop-about-us/
+        title: Friendly City Food Co-Op | Grocery Store | Harrisonburg
+        publisher: Friendly City Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: Unlike for-profit businesses, our co-op’s profits are reinvested directly back into our
+          business or distributed to co-op owners to better serve our local community.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The co-op says it provides a fair wage for all team members and health benefits for its
+      full-time team. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://friendlycity.coop/food-coop-about-us/
+        title: Friendly City Food Co-Op | Grocery Store | Harrisonburg
+        publisher: Friendly City Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: Our Co-op is a community-driven hub committed to creating positive change in the Shenandoah
+          Valley.
+      - url: https://friendlycity.coop/food-coop-about-us/
+        title: Friendly City Food Co-Op | Grocery Store | Harrisonburg
+        publisher: Friendly City Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: We provide a fair wage for all of our team members and health benefits for our full-time team
+          .

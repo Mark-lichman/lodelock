@@ -1,0 +1,37 @@
+id: clarifyhealth
+name: Clarifyhealth
+country: US
+website: https://clarifyhealth.com
+last_reviewed: 2026-12-31
+signals:
+  mission_drive:
+    value: paid when the client health system wins
+    tags:
+      - present
+    status: extracted
+    summary: The about page says the company is paid when its client health systems succeed and not
+      otherwise. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://clarifyhealth.com/about
+        title: About | Transform Healthcare Outcomes Today — Clarify Health
+        publisher: Clarifyhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our economics prove it: we are paid when the system wins, and when it does not, neither do
+          we."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was built to show that the best care for patients also
+      makes the health system sustainable. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://clarifyhealth.com/about
+        title: About | Transform Healthcare Outcomes Today — Clarify Health
+        publisher: Clarifyhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We did not build Clarify to be another analytics company. We built it to prove that the care
+          that is best for patients is also the care that makes the system sustainable.

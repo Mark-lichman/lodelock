@@ -1,0 +1,21 @@
+id: verlo
+name: Verlo
+country: CA
+website: https://www.verlo.finance
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder is the CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://verlo.finance/about
+        title: About | Verlo
+        publisher: Verlo
+        accessed: 2026-12-31
+        kind: company
+        quote: Our founder and CEO Brent Pretty led AI workflow automation at Verafin, the financial
+          crime-fighting software company acquired by Nasdaq in 2020 for $2.7 billion.

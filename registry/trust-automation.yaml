@@ -1,0 +1,31 @@
+id: trust-automation
+name: Trust Automation
+country: US
+website: https://trustautomation.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The company states a goal of developing advanced control and power management systems, and
+      says it pays all of employees' health plan costs because it sees their well-being as its
+      responsibility. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://trustautomation.com/careers/
+        title: Trust Automation Career Opportunities | Trust Automation
+        publisher: Trust Automation
+        accessed: 2026-12-31
+        kind: company
+        quote: Our goal is to develop the most advanced control and power management systems for the
+          defense, semiconductor, medical and industrial industries while nurturing a work
+          environment that reflects our core values.
+      - url: https://trustautomation.com/careers/
+        title: Trust Automation Career Opportunities | Trust Automation
+        publisher: Trust Automation
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe it’s our responsibility to take care of our employees’ well-being—which is why we
+          cover 100% of our employees health plans and a percentage of dependents plans.

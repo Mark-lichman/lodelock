@@ -1,0 +1,67 @@
+id: finny
+name: FINNY
+country: US
+website: https://finny.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it has raised over $20M from investors including Y Combinator and Venrock.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://finny.com/join-our-team/
+        title: Join our team | FINNY
+        publisher: FINNY
+        accessed: 2026-12-31
+        kind: company
+        quote: "In just two years, we’ve become an industry leader: raising over $20M from Y Combinator,
+          Venrock, and some of the biggest names in wealth management, with backing from Josh Brown
+          (Ritholtz), Jason Wenk (Altruist), and Bill McNabb."
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company says it has raised money from venture investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://finny.com/join-our-team/
+        title: Join our team | FINNY
+        publisher: FINNY
+        accessed: 2026-12-31
+        kind: company
+        quote: "In just two years, we’ve become an industry leader: raising over $20M from Y Combinator,
+          Venrock, and some of the biggest names in wealth management, with backing from Josh Brown
+          (Ritholtz), Jason Wenk (Altruist), and Bill McNabb."
+  automation_stance:
+    product:
+      tags:
+        - sells_headcount_cuts
+    status: verified
+    summary: The company presents its AI agent as a marketing team the customer did not have to hire.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://finny.com/
+        title: The AI growth officer for financial advisors | FINNY
+        publisher: FINNY
+        accessed: 2026-12-31
+        kind: company
+        quote: FINNY is the marketing team you didn’t have to hire.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to solve organic growth in wealth management. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://finny.com/join-our-team/
+        title: Join our team | FINNY
+        publisher: FINNY
+        accessed: 2026-12-31
+        kind: company
+        quote: "Three AI engineers founded FINNY in 2024 to solve the most painful problem in wealth
+          management: organic growth."

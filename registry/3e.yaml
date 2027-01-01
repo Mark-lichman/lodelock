@@ -1,0 +1,21 @@
+id: 3e
+name: 3E
+country: US
+website: https://www.3eco.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The home page says the company's agentic AI tools are auditable and can be adjusted in real
+      time with human oversight. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.3eco.com/
+        title: Regulatory intelligence and product compliance software | 3E
+        publisher: 3E
+        accessed: 2026-12-31
+        kind: company
+        quote: Our tools use agentic reasoning, or decision-making, that is transparent, auditable, and can
+          be manipulated in real time with human oversight.

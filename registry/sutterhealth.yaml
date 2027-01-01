@@ -1,0 +1,29 @@
+id: sutterhealth
+name: Sutterhealth
+country: US
+website: https://www.sutterhealth.org
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The mission page describes the system as not-for-profit and gives a mission that puts
+      patients first and its people always. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.sutterhealth.org/about-us/mission
+        title: Sutter Health Mission, Vision and Values
+        publisher: Sutterhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Sutter Health is a not-for-profit, community-based healthcare system committed to advancing
+          care for everyone.
+      - url: https://www.sutterhealth.org/about-us/mission
+        title: Sutter Health Mission, Vision and Values
+        publisher: Sutterhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Caring for our patients first and our people always.

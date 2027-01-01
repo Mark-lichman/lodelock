@@ -1,0 +1,87 @@
+id: heidihealth-com-au
+name: Heidihealth.Com.Au
+country: XX
+website: https://www.heidihealth.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The awards page identifies a co-founder as the chief executive. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.heidihealth.com/about-us/awards
+        title: Heidi AI
+        publisher: Heidihealth.Com.Au
+        accessed: 2026-12-31
+        kind: company
+        quote: Dr. Thomas Kelly Co-founder and CEO of Heidi at Digital Health Hub Awards
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - long_term_intent
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The careers page states why the company exists, says it builds for the next decade, and
+      lists paid parental leave and a yearly learning budget. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.heidihealth.com/careers
+        title: Careers
+        publisher: Heidihealth.Com.Au
+        accessed: 2026-12-31
+        kind: company
+        quote: Healthcare is buckling under the weight of administration, and the human connection at the
+          heart of medicine is slowly eroding. This is a global problem and we're building the AI
+          Care Partner that fixes it.
+      - url: https://www.heidihealth.com/careers
+        title: Careers
+        publisher: Heidihealth.Com.Au
+        accessed: 2026-12-31
+        kind: company
+        quote: Improving care for all of humanity
+      - url: https://www.heidihealth.com/careers
+        title: Careers
+        publisher: Heidihealth.Com.Au
+        accessed: 2026-12-31
+        kind: company
+        quote: We build for healthcare's next decade, not next quarter
+      - url: https://www.heidihealth.com/careers
+        title: Careers
+        publisher: Heidihealth.Com.Au
+        accessed: 2026-12-31
+        kind: company
+        quote: "Paid parental leave at full salary: 26 weeks for primary carers and 18 weeks for secondary
+          carers, globally."
+      - url: https://www.heidihealth.com/careers
+        title: Careers
+        publisher: Heidihealth.Com.Au
+        accessed: 2026-12-31
+        kind: company
+        quote: $1,000 a year for training, courses, certifications, conferences and materials, so you can
+          keep honing your skills or cultivate new ones.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The awards page says the AI product covers documentation and other tasks to support
+      clinicians. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.heidihealth.com/about-us/awards
+        title: Heidi AI
+        publisher: Heidihealth.Com.Au
+        accessed: 2026-12-31
+        kind: company
+        quote: It covers documentation, evidence-backed clinical answers, patient communications, and
+          dedicated hardware for any care setting. It works across 200+ specialties in 110+
+          languages and connects with major EHR systems to support clinicians at every step of the
+          clinical day.

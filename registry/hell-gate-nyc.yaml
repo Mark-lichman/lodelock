@@ -1,0 +1,50 @@
+id: hell-gate-nyc
+name: Hell Gate NYC
+country: XX
+website: https://hellgatenyc.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: owned and run by its journalists
+    tags:
+      - employees
+    status: verified
+    summary: The site says it is owned and run by the journalists who cover NYC. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hellgatenyc.com/
+        title: Hell Gate
+        publisher: Hell Gate NYC
+        accessed: 2026-12-31
+        kind: company
+        quote: Hell Gate is owned & run by journalists covering NYC.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The home page says the outlet is owned and run by its journalists. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hellgatenyc.com/
+        title: Hell Gate
+        publisher: Hell Gate NYC
+        accessed: 2026-12-31
+        kind: company
+        quote: Hell Gate is owned & run by journalists covering NYC.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - customer_funded
+    status: extracted
+    summary: The about page says the outlet is funded by subscribers and answers only to readers. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://hellgatenyc.com/about/
+        title: About Us
+        publisher: Hell Gate NYC
+        accessed: 2026-12-31
+        kind: company
+        quote: If there's a way to build sustainable journalism, we think it lies in a model like this one,
+          where journalists answer only to our readers.

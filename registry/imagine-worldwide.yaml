@@ -1,0 +1,35 @@
+id: imagine-worldwide
+name: Imagine Worldwide
+country: US
+website: https://imagineworldwide.org
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: 501(c)(3) nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The history page says the organization received 501(c)3 status. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.imagineworldwide.org/our-role/history/
+        title: History - Imagine Worldwide
+        publisher: Imagine Worldwide
+        accessed: 2026-12-31
+        kind: company
+        quote: Imagine receives its 501(c)3 status.
+  founder_control:
+    value: a co-founder is co-CEO
+    tags:
+      - leads
+    status: verified
+    summary: The history page says that in 2023 a co-CEO joined a co-founder to lead the organization.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.imagineworldwide.org/our-role/history/
+        title: History - Imagine Worldwide
+        publisher: Imagine Worldwide
+        accessed: 2026-12-31
+        kind: company
+        quote: Imagine Worldwide welcomes Rapelang Rabana as Co-CEO, joining Co-Founder Joe Wolf to lead the
+          growing organization.

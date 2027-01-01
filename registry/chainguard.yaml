@@ -1,0 +1,21 @@
+id: chainguard
+name: Chainguard
+country: US
+website: https://chainguard.dev
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page describes a world where engineering teams can move fast with confidence that
+      every line of code is secure. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.chainguard.dev/about-us
+        title: "About: The team, customers, and investors building the future"
+        publisher: Chainguard
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe in a world where engineering teams move at the speed of innovation, confident that
+          every line of code is secure.

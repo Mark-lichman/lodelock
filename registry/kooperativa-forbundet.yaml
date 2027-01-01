@@ -1,0 +1,22 @@
+id: kooperativa-forbundet
+name: Kooperativa Förbundet
+country: XX
+website: https://kf.se
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: federation of consumer co-operatives
+    tags:
+      - cooperative
+    status: extracted
+    summary: The home page says KF consists of 23 consumer co-operative societies. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://kf.se/
+        title: Hem &#187; KF
+        publisher: Kooperativa Förbundet
+        accessed: 2026-12-31
+        kind: company
+        quote: KF består av 23 konsumentföreningar, från Coop Norrbotten i norr till Veberöd
+          Konsumentförening i söder.

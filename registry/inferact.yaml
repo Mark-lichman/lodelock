@@ -1,0 +1,22 @@
+id: inferact
+name: Inferact
+country: US
+website: https://inferact.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to accelerate AI progress by advancing an open source
+      inference project and its infrastructure. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://inferact.ai/careers
+        title: Careers at Inferact | Build the World’s Inference Engine
+        publisher: Inferact
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to accelerate AI progress by advancing vLLM and building the infrastructure
+          needed to make frontier inference faster, more efficient, and more accessible.

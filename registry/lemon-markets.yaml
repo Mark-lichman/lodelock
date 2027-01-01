@@ -1,0 +1,37 @@
+id: lemon-markets
+name: lemon.markets
+country: DE
+website: https://www.lemon.markets
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page identifies the founder as CEO of lemon.markets. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lemon.markets/en-de/company
+        title: Company | lemon.markets
+        publisher: lemon.markets
+        accessed: 2026-12-31
+        kind: company
+        quote: Max Linden Founder & CEO of lemon.markets
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The founder says the company was started to change Europe's investment rails and to make
+      capital markets accessible. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lemon.markets/en-de/company
+        title: Company | lemon.markets
+        publisher: lemon.markets
+        speaker: Max Linden, Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: We started lemon.markets to change that. Our mission is to make capital markets truly
+          accessible by providing the infrastructure that today’s builders need to create the
+          investment products of tomorrow.

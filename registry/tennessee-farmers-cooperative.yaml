@@ -1,0 +1,72 @@
+id: tennessee-farmers-cooperative
+name: Tennessee Farmers Cooperative
+country: US
+website: https://www.ourcoop.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: cooperative owned by local co-ops that farmers own
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the company is owned by local co-ops and associate members, and that
+      the local co-ops are owned by their farmer-members. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.ourcoop.com/about
+        title: About | Our Co-op
+        publisher: Tennessee Farmers Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: At the center of it all is Tennessee Farmers Cooperative (TFC), owned by 49 local Co-ops in
+          Tennessee and 27 associate members in nearby states. These local Co-ops are owned by their
+          farmer-members — more than 50,000 strong.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is owned by local co-ops that are in turn owned by farmer-members.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ourcoop.com/about
+        title: About | Our Co-op
+        publisher: Tennessee Farmers Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: At the center of it all is Tennessee Farmers Cooperative (TFC), owned by 49 local Co-ops in
+          Tennessee and 27 associate members in nearby states. These local Co-ops are owned by their
+          farmer-members — more than 50,000 strong.
+  founder_mission:
+    value: states why the co-op system was founded, a commitment to future generations and to people's
+      development
+    tags:
+      - states_purpose
+      - long_term_intent
+      - growth_culture
+    status: verified
+    summary: The company says the co-op system it belongs to was founded to serve farmers, that its
+      directors are committed to keeping the co-op strong for future generations, and that it
+      focuses on personal development through trainee and internship programs. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ourcoop.com/about
+        title: About | Our Co-op
+        publisher: Tennessee Farmers Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: It was founded to serve farmers, and it still does, every day.
+      - url: https://www.ourcoop.com/about
+        title: About | Our Co-op
+        publisher: Tennessee Farmers Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Representing local Co-ops and the communities they serve, these directors provide leadership,
+          oversight, and a commitment to keeping Co-op strong for future generations.
+      - url: https://www.ourcoop.com/careers-en
+        title: Careers At Our Co-op
+        publisher: Tennessee Farmers Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: We focus on personal development through our Cooperative Trainee and Summer Internship
+          programs.

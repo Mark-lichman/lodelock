@@ -1,0 +1,50 @@
+id: clerk
+name: Clerk
+country: US
+website: https://clerk.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page says investors fund it and lists a venture firm first. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://clerk.com/company
+        title: Company
+        publisher: Clerk
+        accessed: 2026-12-31
+        kind: company
+        quote: Funded by industry-leading investors Clerk is backed by investors with decades of experience
+          building the world's best developer tools. Andreessen Horowitz
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says investors, including a venture firm, fund it. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://clerk.com/company
+        title: Company
+        publisher: Clerk
+        accessed: 2026-12-31
+        kind: company
+        quote: Funded by industry-leading investors Clerk is backed by investors with decades of experience
+          building the world's best developer tools. Andreessen Horowitz
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to solve user management. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://clerk.com/company
+        title: Company
+        publisher: Clerk
+        accessed: 2026-12-31
+        kind: company
+        quote: Clerk is on a mission to solve user management once and for all.

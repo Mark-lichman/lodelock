@@ -1,0 +1,95 @@
+id: courier-health
+name: Courier Health
+country: US
+website: https://www.courierhealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company is backed by investors from healthcare, life sciences and
+      enterprise software. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.courierhealth.com/about-us
+        title: About Us | Courier Health
+        publisher: Courier Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We're building the future of patient engagement, backed by top-tier investors from
+          healthcare, life sciences, and enterprise software.
+  market_pressure:
+    value: investor-backed private company
+    tags:
+      - medium
+    status: extracted
+    summary: The about page says the company is backed by outside investors. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.courierhealth.com/about-us
+        title: About Us | Courier Health
+        publisher: Courier Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We're building the future of patient engagement, backed by top-tier investors from
+          healthcare, life sciences, and enterprise software.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The about page says the company was founded because the U.S. healthcare system leaves
+      patients behind and states a mission to transform the patient experience. The careers page
+      states it invests in employees through a benefits package. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.courierhealth.com/about-us
+        title: About Us | Courier Health
+        publisher: Courier Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Since 2021, we’ve been on a mission to transform the patient experience for hundreds of
+          millions of people living with chronic and rare diseases.
+      - url: https://www.courierhealth.com/about-us
+        title: About Us | Courier Health
+        publisher: Courier Health
+        accessed: 2026-12-31
+        kind: company
+        quote: "We were founded on a simple observation: the complexity of the U.S. healthcare system is
+          leaving patients behind."
+      - url: https://www.courierhealth.com/careers
+        title: Careers at Courier Health - Join Our Team
+        publisher: Courier Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We work hard, and we believe in investing in our employees with a comprehensive benefits
+          package.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The site says its software lets customer teams spend less time searching for information
+      and focus on high-impact human moments with patients. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.courierhealth.com/
+        title: Patient Experience Platform for Biopharma | Courier Health
+        publisher: Courier Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Turn action into outcomes, measure what works, and focus your teams on the high-impact human
+          moments.
+      - url: https://www.courierhealth.com/about-us
+        title: About Us | Courier Health
+        publisher: Courier Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Our solution has been architected from the ground up to power the specialty patient journey,
+          so your teams can spend less time searching for information and more time on the moments
+          that matter.

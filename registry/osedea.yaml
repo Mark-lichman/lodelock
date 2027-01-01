@@ -1,0 +1,31 @@
+id: osedea
+name: OSEDEA
+country: CA
+website: https://osedea.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The company states a mission for a more efficient and enjoyable world and commits to
+      investing in its team members' development. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://www.osedea.com/
+        title: AI, software development, design & robotics experts | Osedea
+        publisher: OSEDEA
+        accessed: 2027-01-01
+        kind: company
+        quote: We’re on a mission to make a world that’s not just more efficient,  but a whole lot more
+          enjoyable too.
+      - url: https://www.osedea.com/culture
+        title: Culture | Osedea
+        publisher: OSEDEA
+        accessed: 2027-01-01
+        kind: company
+        quote: We are deeply committed to enriching the lives of our team members, regardless of the
+          duration of their journey with us. We invest in their financial, personal, and
+          professional development.

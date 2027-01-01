@@ -1,0 +1,24 @@
+id: thread-ai
+name: Thread AI
+country: US
+website: https://www.threadai.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The government page says agents prepare options while people direct the work and make the
+      decision. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.threadai.com/government
+        title: Public Sector AI Operations | Thread AI
+        publisher: Thread AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Agents watch the feeds, correlate what they see across systems, and prepare the options.
+          Operators and warfighters direct the work, approve what matters, and keep the decision,
+          with every step logged for review.

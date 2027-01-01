@@ -1,0 +1,31 @@
+id: schibsted-media
+name: Schibsted Media
+country: XX
+website: https://schibsted.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says democracies depend on independent journalism and that this is its
+      business, and that it has an obligation to make sure journalism evolves and survives. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://schibsted.com/
+        title: Schibsted | We tell stories that matter
+        publisher: Schibsted Media
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          Our democracies depend on independent journalism.
+          That’s our business.
+      - url: https://schibsted.com/about/sustainability/
+        title: How we work with sustainability | Schibsted
+        publisher: Schibsted Media
+        accessed: 2026-12-31
+        kind: company
+        quote: Schibsted’s legacy is built on this and we believe we have an obligation to make sure
+          journalism evolves and survives.

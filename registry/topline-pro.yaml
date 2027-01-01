@@ -1,0 +1,20 @@
+id: topline-pro
+name: Topline Pro
+country: US
+website: https://www.toplinepro.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that its mission is to help skilled tradespeople grow and succeed.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.toplinepro.com/our-story
+        title: About Topline Pro | AI for Local Service Businesses
+        publisher: Topline Pro
+        accessed: 2026-12-31
+        kind: company
+        quote: Since day one, our mission has been to help skilled tradespeople grow and succeed.

@@ -1,0 +1,53 @@
+id: rainbow-grocery-cooperative
+name: Rainbow Grocery Cooperative
+country: US
+website: https://rainbow.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: worker-owned cooperative
+    tags:
+      - cooperative
+      - employees
+    status: verified
+    summary: The about page says the people who work there are the owners and decision-makers of the
+      business. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://rainbow.coop/about-rainbow/
+        title: About Rainbow – Rainbow Grocery Cooperative
+        publisher: Rainbow Grocery Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: As a worker-owned cooperative , those of us who work here are more than simply the people who
+          stock your favorite products, recommend an amazing cheese, or ring up your groceries. We
+          are the owners and decision-makers of the business.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The about page says the workers own the business and make its decisions. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://rainbow.coop/about-rainbow/
+        title: About Rainbow – Rainbow Grocery Cooperative
+        publisher: Rainbow Grocery Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: As a worker-owned cooperative , those of us who work here are more than simply the people who
+          stock your favorite products, recommend an amazing cheese, or ring up your groceries. We
+          are the owners and decision-makers of the business.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The about page lists providing workers with a livable wage among the cooperative's goals.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://rainbow.coop/about-rainbow/
+        title: About Rainbow – Rainbow Grocery Cooperative
+        publisher: Rainbow Grocery Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Providing Rainbow Grocery Cooperative’s workers with a livable wage

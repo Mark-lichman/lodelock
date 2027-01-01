@@ -1,0 +1,37 @@
+id: strata-decision-technology
+name: Strata Decision Technology
+country: US
+website: https://stratadecision.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: part of Roper Technologies
+    tags:
+      - parent
+    status: verified
+    summary: The company says it is part of Roper Technologies, a publicly traded holding company.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.stratadecision.com/
+        title: Strata Decision Technology | Financial Software, Data, and Insights to Drive Decisions and
+          Performance
+        publisher: Strata Decision Technology
+        accessed: 2026-12-31
+        kind: company
+        quote: "As part of Roper Technologies — a publicly traded holding company (NYSE: ROP) — Our
+          financial stability allows us to invest and innovate to better serve our customers."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to serve organizations that contribute to collective
+      vitality. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.stratadecision.com/company
+        title: About Strata | Strata Decision Technology
+        publisher: Strata Decision Technology
+        accessed: 2026-12-31
+        kind: company
+        quote: We were founded with a passion for serving the organizations that contribute to our
+          collective vitality.

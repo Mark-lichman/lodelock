@@ -1,0 +1,76 @@
+id: oaknorth
+name: OakNorth
+country: GB
+website: https://oaknorth.co.uk
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: institutional and venture investors
+    tags:
+      - venture
+    status: extracted
+    summary: The investors page says the company's institutional investor base includes venture capital
+      funds, among other investor types. Found by Claude on the company's own pages. Not yet read by
+      a maintainer.
+    sources:
+      - url: https://oaknorth.co.uk/investors/
+        title: Our Investor Hub | OakNorth Bank
+        publisher: OakNorth
+        accessed: 2026-12-31
+        kind: company
+        quote: OakNorth has an international institutional investor base, which includes sovereign wealth
+          funds, venture capital funds, financial institutions, private investment groups, and hedge
+          funds.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The site names the founders, lists one as Chief Executive Officer and says the founders
+      still help drive the bank's vision. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://oaknorth.co.uk/about/
+        title: Empowering Entrepreneurs & Savers | Our Story | OakNorth Bank
+        publisher: OakNorth
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re founded by entrepreneurs, Rishi Khosla and Joel Perlman Azout.
+      - url: https://oaknorth.co.uk/investors/
+        title: Our Investor Hub | OakNorth Bank
+        publisher: OakNorth
+        accessed: 2026-12-31
+        kind: company
+        quote: Rishi Khosla Co-founder and Chief Executive Officer
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company has institutional investors that include venture capital funds. Found by Claude
+      on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://oaknorth.co.uk/investors/
+        title: Our Investor Hub | OakNorth Bank
+        publisher: OakNorth
+        accessed: 2026-12-31
+        kind: company
+        quote: OakNorth has an international institutional investor base, which includes sovereign wealth
+          funds, venture capital funds, financial institutions, private investment groups, and hedge
+          funds.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a belief that banking should be barrier-free. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://oaknorth.co.uk/about/careers/
+        title: Help Us Shape the Future of Banking | Careers | OakNorth Bank
+        publisher: OakNorth
+        accessed: 2026-12-31
+        kind: company
+        quote: Banking should be barrier-free. It’s a belief at our very core, inspired by our
+          entrepreneurial spirit, driven by the unmet financial needs of millions, and delivered by
+          our data-driven tools.

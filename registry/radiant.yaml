@@ -1,0 +1,51 @@
+id: radiant
+name: Radiant
+country: GB
+website: https://radiant.co
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: backed by an investment fund
+    tags:
+      - venture
+    status: extracted
+    summary: The company says it is backed by Brookfield's AI Infrastructure Fund. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://radiant.co/careers
+        title: Careers | Join the Radiant team
+        publisher: Radiant
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Brookfield’s AI Infrastructure Fund, Radiant can bring up to $100B in capital to
+          support our build requirements.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company says an infrastructure investment fund backs it. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://radiant.co/careers
+        title: Careers | Join the Radiant team
+        publisher: Radiant
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Brookfield’s AI Infrastructure Fund, Radiant can bring up to $100B in capital to
+          support our build requirements.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - long_term_intent
+    status: verified
+    summary: The careers page says the company is being built to serve the shift to AI for decades.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://radiant.co/careers
+        title: Careers | Join the Radiant team
+        publisher: Radiant
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re building Radiant to serve that shift for decades, with the capital, assets, expertise,
+          and software to deliver through changing market cycles.

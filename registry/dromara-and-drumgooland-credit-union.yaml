@@ -1,0 +1,65 @@
+id: dromara-and-drumgooland-credit-union
+name: Dromara & Drumgooland Credit Union
+country: GB
+website: https://ddcreditunion.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned credit union
+    tags:
+      - cooperative
+    status: extracted
+    summary: The about page says a credit union is a financial co-operative owned and controlled by its
+      own members. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://ddcreditunion.com/about-us
+        title: Dromara & Drumgooland Credit Union | About Us
+        publisher: Dromara & Drumgooland Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: A Credit Union is a democratic, financial co-operative owned and controlled by its own
+          members.
+  market_pressure:
+    value: "low: member-owned"
+    tags:
+      - low
+    status: extracted
+    summary: The about page says a credit union is owned and controlled by its members. Found by Claude
+      on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://ddcreditunion.com/about-us
+        title: Dromara & Drumgooland Credit Union | About Us
+        publisher: Dromara & Drumgooland Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: A Credit Union is a democratic, financial co-operative owned and controlled by its own
+          members.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The home page says the credit union is operated on a not-for-profit basis. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ddcreditunion.com/
+        title: Dromara & Drumgooland Credit Union | Home
+        publisher: Dromara & Drumgooland Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Our Credit Union lets people in the community come together to save and borrow money at low
+          rates, and is operated on a not-for-profit basis.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to promote the financial well-being of members. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ddcreditunion.com/about-us
+        title: Dromara & Drumgooland Credit Union | About Us
+        publisher: Dromara & Drumgooland Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: The Mission of the Credit Union is to promote the financial well being of its members.

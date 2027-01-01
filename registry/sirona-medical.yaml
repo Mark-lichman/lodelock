@@ -1,0 +1,75 @@
+id: sirona-medical
+name: Sirona Medical
+country: US
+website: https://sironamedical.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The company blog lists a post about the company securing $40 million in Series B funding.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://sironamedical.com/resources/blog
+        title: Blog | Sirona Medical
+        publisher: Sirona Medical
+        accessed: 2026-12-31
+        kind: company
+        quote: The Pitch Deck a Medical-Software Startup Used to Secure $40 Million in Series B Funding
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company blog lists a post about the company securing Series B venture funding. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://sironamedical.com/resources/blog
+        title: Blog | Sirona Medical
+        publisher: Sirona Medical
+        accessed: 2026-12-31
+        kind: company
+        quote: The Pitch Deck a Medical-Software Startup Used to Secure $40 Million in Series B Funding
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The company page says the founder started the company to reimagine how radiology is
+      practiced in the AI age, and says staff treat each other as decade-long colleagues. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://sironamedical.com/company
+        title: About Us | Sirona Medical
+        publisher: Sirona Medical
+        accessed: 2026-12-31
+        kind: company
+        quote: Cameron Andrews, our Founder and President, started Sirona to reimagine from first principles
+          how radiology is practiced in the AI age.
+      - url: https://sironamedical.com/company
+        title: About Us | Sirona Medical
+        publisher: Sirona Medical
+        accessed: 2026-12-31
+        kind: company
+        quote: We only need a small handful of inspired, ambitious people to change healthcare - so we treat
+          each other as decade-long colleagues from day one, because according to the plan, we will
+          be.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The careers page says the platform removes tedium for radiologists so they can focus on
+      making diagnoses faster. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://sironamedical.com/company/careers
+        title: Careers | Sirona Medical
+        publisher: Sirona Medical
+        accessed: 2026-12-31
+        kind: company
+        quote: This eliminates tedium for radiologists and lets them focus on making diagnoses faster.

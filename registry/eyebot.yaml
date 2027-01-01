@@ -1,0 +1,20 @@
+id: eyebot
+name: Eyebot
+country: US
+website: https://www.eyebot.co
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make vision care accessible to everyone. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.eyebot.co/
+        title: Eyebot – See Better. Faster.
+        publisher: Eyebot
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make vision care accessible to everyone, equally.

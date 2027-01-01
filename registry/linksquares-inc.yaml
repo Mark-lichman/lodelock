@@ -1,0 +1,22 @@
+id: linksquares-inc
+name: LinkSquares, Inc.
+country: US
+website: https://linksquares.com
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - paralegal
+    status: verified
+    summary: The company says its contract AI is designed to augment legal teams rather than replace
+      them. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://linksquares.com/linkai/
+        title: LinkAI | AI Contract Management Software | LinkSquares
+        publisher: LinkSquares, Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: No. AI contract management software is designed to augment legal teams, not replace them.

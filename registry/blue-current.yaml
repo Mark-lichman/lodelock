@@ -1,0 +1,43 @@
+id: blue-current
+name: Blue Current
+country: US
+website: https://bluecurrent.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names the investors that back the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://bluecurrent.com/about/
+        title: About Blue Current | Solid-State Battery Development
+        publisher: Blue Current
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by investors including Amazon, Koch Disruptive Technologies, Piedmont Capital, and
+          materials group Umicore.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page says named investors back the company and that it has raised private
+      capital. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://bluecurrent.com/about/
+        title: About Blue Current | Solid-State Battery Development
+        publisher: Blue Current
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by investors including Amazon, Koch Disruptive Technologies, Piedmont Capital, and
+          materials group Umicore.
+      - url: https://bluecurrent.com/about/
+        title: About Blue Current | Solid-State Battery Development
+        publisher: Blue Current
+        accessed: 2026-12-31
+        kind: company
+        quote: We have raised $150 million in private capital, including an $81 million Series D round in
+          2025 anchored by Amazon.

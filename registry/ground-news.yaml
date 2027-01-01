@@ -1,0 +1,42 @@
+id: ground-news
+name: Ground News
+country: CA
+website: https://ground.news
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as CEO and says founders and team control and operate the
+      company. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ground.news/about
+        title: About Us | Ground News
+        publisher: Ground News
+        accessed: 2026-12-31
+        kind: company
+        quote: Harleen Kaur CEO & Co-Founder
+      - url: https://ground.news/about
+        title: About Us | Ground News
+        publisher: Ground News
+        accessed: 2026-12-31
+        kind: company
+        quote: Ground News is supported by our subscribers and independently controlled and operated by our
+          founders and team.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to inform the world by empowering readers to think freely.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ground.news/about
+        title: About Us | Ground News
+        publisher: Ground News
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to well inform the world by empowering readers to think freely about the
+          issues of our times.

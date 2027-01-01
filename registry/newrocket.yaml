@@ -1,0 +1,20 @@
+id: newrocket
+name: NewRocket
+country: US
+website: https://newrocket.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The home page says AI handles routine tasks so that customers' teams can focus on
+      higher-value work. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.newrocket.com/
+        title: NewRocket | Anthropic and ServiceNow Partner | AI workflows that customers trust
+        publisher: NewRocket
+        accessed: 2026-12-31
+        kind: company
+        quote: Let AI handle routine tasks so your teams can focus on higher-value work.

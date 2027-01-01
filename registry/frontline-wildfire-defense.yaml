@@ -1,0 +1,21 @@
+id: frontline-wildfire-defense
+name: Frontline Wildfire Defense
+country: US
+website: https://www.frontlinewildfire.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states that its mission is to protect homes, families and communities from
+      wildfire disaster. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.frontlinewildfire.com/about-frontline-wildfire-defense/
+        title: About Us | Frontline
+        publisher: Frontline Wildfire Defense
+        accessed: 2026-12-31
+        kind: company
+        quote: Frontline’s mission is to protect homes, families, and communities from wildfire disaster.

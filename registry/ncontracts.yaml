@@ -1,0 +1,21 @@
+id: ncontracts
+name: Ncontracts
+country: US
+website: https://www.ncontracts.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page presents the company's founder as its CEO. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ncontracts.com/about-us
+        title: About Us | Ncontracts
+        publisher: Ncontracts
+        accessed: 2026-12-31
+        kind: company
+        quote: Founder & CEO Michael Berman is the driving force behind Ncontracts and its mission to
+          continually improve clients' ability to manage risk and compliance.

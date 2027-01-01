@@ -1,0 +1,23 @@
+id: podium-automation
+name: Podium Automation
+country: US
+website: https://www.podiumautomation.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page says why the company was started and names the future for industrial
+      production it works toward. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.podiumautomation.com/about
+        title: About Podium Automation | The Team Reimagining Control Panels
+        publisher: Podium Automation
+        accessed: 2026-12-31
+        kind: company
+        quote: We started Podium to build the supplier we always wished we had. We’re working toward a
+          future where industrial products are made more efficiently and more transparently, without
+          compromising quality.

@@ -1,0 +1,34 @@
+id: trexon
+name: Trexon
+country: US
+website: https://www.trexon.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: private equity
+    tags:
+      - venture
+    status: verified
+    summary: The company says it was established by Audax Private Equity. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.trexon.com/about-us/brand-story
+        title: Trexon - Brand Story
+        publisher: Trexon
+        accessed: 2027-01-01
+        kind: company
+        quote: Established by Audax Private Equity, Trexon is magnifying the capacity of connectivity.
+  market_pressure:
+    value: private equity backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says a private equity firm established it. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.trexon.com/about-us/brand-story
+        title: Trexon - Brand Story
+        publisher: Trexon
+        accessed: 2027-01-01
+        kind: company
+        quote: Established by Audax Private Equity, Trexon is magnifying the capacity of connectivity.

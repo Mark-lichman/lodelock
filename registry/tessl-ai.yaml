@@ -1,0 +1,62 @@
+id: tessl-ai
+name: Tessl AI
+country: GB
+website: https://tessl.io
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is backed by investors and names Index Ventures. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://tessl.io/about
+        title: Tessl - Software Factory
+        publisher: Tessl AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Supported by investors who share our vision Index Ventures
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder is the CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://tessl.io/about
+        title: Tessl - Software Factory
+        publisher: Tessl AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Guy Podjarny is the founder & CEO of Tessl, the pioneering AI Native Development platform.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page names a venture investor that supports the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://tessl.io/about
+        title: Tessl - Software Factory
+        publisher: Tessl AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Supported by investors who share our vision Index Ventures
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was started to help shape AI native software development.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://tessl.io/about
+        title: Tessl - Software Factory
+        publisher: Tessl AI
+        accessed: 2026-12-31
+        kind: company
+        quote: This is why we started Tessl. To help shape what AI Native software development looks like.

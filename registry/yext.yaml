@@ -1,0 +1,23 @@
+id: yext
+name: Yext
+country: US
+website: https://yext.com
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says the point is not agents replacing people but people using AI to do far
+      more work. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.yext.com/
+        title: Yext | Enterprise Agentic Marketing Platform | Yext
+        publisher: Yext
+        accessed: 2027-01-01
+        kind: company
+        quote: The future of marketing isn’t 10,000 agents replacing 10 great people. It’s 10 great people
+          using AI to do the work of 100.

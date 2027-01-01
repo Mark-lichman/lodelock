@@ -1,0 +1,24 @@
+id: flipdish
+name: Flipdish
+country: IE
+website: https://flipdish.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - call_center
+    status: verified
+    summary: The home page says the company's automation, including AI phone agents, frees restaurant
+      teams to focus on service. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.flipdish.com/
+        title: AI-powered restaurant POS & online ordering platform | Flipdish
+        publisher: Flipdish
+        accessed: 2026-12-31
+        kind: company
+        quote: From smarter inventory planning to our AI Phone Agents that answer and process calls during
+          peak hours, Flipdish’s automation frees your team to focus on delivering exceptional
+          service.

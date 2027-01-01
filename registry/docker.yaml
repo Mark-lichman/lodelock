@@ -1,0 +1,21 @@
+id: docker
+name: Docker
+country: US
+website: https://docker.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The careers page says the company is being built as one where people come first. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.docker.com/careers/
+        title: Docker Careers | Docker
+        publisher: Docker
+        accessed: 2026-12-31
+        kind: company
+        quote: At Docker, we’re not just building tools for developers—we’re building a company where people
+          come first .

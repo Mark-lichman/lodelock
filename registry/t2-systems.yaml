@@ -1,0 +1,35 @@
+id: t2-systems
+name: T2 Systems
+country: US
+website: https://t2systems.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: owned by Verra Mobility
+    tags:
+      - parent
+    status: verified
+    summary: The about page says Verra Mobility acquired the company in 2021. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.t2systems.com/about/
+        title: About - T2 Systems
+        publisher: T2 Systems
+        accessed: 2027-01-01
+        kind: company
+        quote: "In 2021, T2 Systems was acquired by Verra Mobility (NASDAQ: VRRM), a leading provider of
+          smart mobility technology that makes transportation safer, smarter, and more connected."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded with the goal of making parking better. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.t2systems.com/about/
+        title: About - T2 Systems
+        publisher: T2 Systems
+        accessed: 2027-01-01
+        kind: company
+        quote: "T2 Systems was founded in 1994 with one goal: make parking better."

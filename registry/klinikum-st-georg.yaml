@@ -1,0 +1,37 @@
+id: klinikum-st-georg
+name: Klinikum St. Georg
+country: DE
+website: https://www.sanktgeorg.de
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: nonprofit limited company (gGmbH)
+    tags:
+      - nonprofit
+    status: extracted
+    summary: The company structure page names the hospital company as Klinikum St. Georg gGmbH, the
+      German form for a nonprofit limited company. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://www.sanktgeorg.de/mitarbeiter-karriere/unternehmensstruktur.html
+        title: Unternehmensstruktur | St. Georg
+        publisher: Klinikum St. Georg
+        accessed: 2026-12-31
+        kind: company
+        quote: Die St. Georg Unternehmensgruppe besteht aus dem Klinikum St. Georg gGmbH, sieben
+          Tochtergesellschaften (einschließlich Fachkrankenhaus Hubertusburg) und dem Städtischen
+          Eigenbetrieb Klinikum "St. Georg" Leipzig.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The employer page says the wellbeing of its staff matters to the hospital. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.sanktgeorg.de/mitarbeiter-karriere/klinikum-st-georg-als-arbeitgeber.html
+        title: Klinikum St. Georg als Arbeitgeber | St. Georg
+        publisher: Klinikum St. Georg
+        accessed: 2026-12-31
+        kind: company
+        quote: Auch das Wohl der eigenen Mitarbeiter liegt dem Klinikum St. Georg in Leipzig am Herzen.

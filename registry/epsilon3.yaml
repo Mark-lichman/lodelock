@@ -1,0 +1,50 @@
+id: epsilon3
+name: Epsilon3
+country: US
+website: https://epsilon3.io
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says venture investors funded the company's Series A. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.epsilon3.io/careers
+        title: Careers | Epsilon3
+        publisher: Epsilon3
+        accessed: 2027-01-01
+        kind: company
+        quote: Our $15M Series A came from Lux Capital, Y Combinator (S21) and investors who back companies
+          building real things.
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page lists a co-founder as CEO among the people leading the company. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.epsilon3.io/careers
+        title: Careers | Epsilon3
+        publisher: Epsilon3
+        accessed: 2027-01-01
+        kind: company
+        quote: Led by people who’ve run the work. Laura Crabtree CEO and co-founder
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states that venture investors funded its Series A. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.epsilon3.io/careers
+        title: Careers | Epsilon3
+        publisher: Epsilon3
+        accessed: 2027-01-01
+        kind: company
+        quote: Our $15M Series A came from Lux Capital, Y Combinator (S21) and investors who back companies
+          building real things.

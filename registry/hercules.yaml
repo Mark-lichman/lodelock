@@ -1,0 +1,82 @@
+id: hercules
+name: Hercules
+country: US
+website: https://hercules.app
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company raised a Series A led by General Catalyst. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hercules.app/about
+        title: About Hercules | The Best AI App Builder for Business
+        publisher: Hercules
+        accessed: 2026-12-31
+        kind: company
+        quote: In December 2026, Hercules raised a $41M Series A led by General Catalyst, with Quentin Clark
+          joining the board.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is CEO and leads company strategy. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hercules.app/about
+        title: About Hercules | The Best AI App Builder for Business
+        publisher: Hercules
+        accessed: 2026-12-31
+        kind: company
+        quote: Brendan Falk Co-founder & CEO Leads product direction, customer work, and company strategy at
+          Hercules.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page says the company raised a Series A led by General Catalyst. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hercules.app/about
+        title: About Hercules | The Best AI App Builder for Business
+        publisher: Hercules
+        accessed: 2026-12-31
+        kind: company
+        quote: In December 2026, Hercules raised a $41M Series A led by General Catalyst, with Quentin Clark
+          joining the board.
+  automation_stance:
+    product:
+      tags:
+        - replaces_roles
+      replaces:
+        - software_engineering
+    status: verified
+    summary: The home page says businesses can build custom software with the product without hiring a
+      developer. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hercules.app/
+        title: Hercules | The Best AI App Builder for Business
+        publisher: Hercules
+        accessed: 2026-12-31
+        kind: company
+        quote: Build custom software for your business without hiring a developer
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The careers page states a mission to enable 500 million businesses to run on their own
+      custom software. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hercules.app/careers
+        title: Careers | Hercules
+        publisher: Hercules
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to enable 500 million businesses to run on their own custom software.

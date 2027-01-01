@@ -1,0 +1,35 @@
+id: hylaine
+name: Hylaine
+country: US
+website: https://hylaine.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page names the founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://hylaine.com/about-us/
+        title: About Us | Hylaine – Values-First Technology Consulting
+        publisher: Hylaine
+        accessed: 2026-12-31
+        kind: company
+        quote: CEO & Founder Adam Boitnott set out to build a different kind of tech consulting firm.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to show that long-term consulting partnerships remain
+      viable. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://hylaine.com/
+        title: Hylaine | Values-First Technology Consulting for Enterprises
+        publisher: Hylaine
+        accessed: 2026-12-31
+        kind: company
+        quote: A calm, consistent voice of reason, Adam founded Hylaine to demonstrate that long-term
+          consulting partnerships remain viable.

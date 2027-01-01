@@ -1,0 +1,21 @@
+id: netbird
+name: NetBird
+country: DE
+website: https://netbird.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to make network security easy to use and affordable for
+      teams of all sizes. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://netbird.io/about
+        title: Netbird - About
+        publisher: NetBird
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to create an advanced network security platform that is both easy-⁠to-⁠use and
+          affordable for teams of all sizes and budgets.

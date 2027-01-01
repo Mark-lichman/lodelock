@@ -1,0 +1,37 @@
+id: zynga
+name: Zynga
+country: US
+website: https://zynga.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: subsidiary of Take-Two Interactive
+    tags:
+      - parent
+    status: verified
+    summary: The home page says the company is a wholly-owned subsidiary of Take-Two Interactive
+      Software, which trades on Nasdaq. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.zynga.com/
+        title: Free Mobile & Online Games | Free Mobile Games | Zynga
+        publisher: Zynga
+        accessed: 2027-01-01
+        kind: company
+        quote: "Zynga is a global leader in interactive entertainment with a mission to connect the world
+          through games and a wholly-owned subsidiary of Take-Two Interactive Software, Inc.
+          (NASDAQ: TTWO)."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to connect the world through games. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.zynga.com/about/our-story/
+        title: Our Story | Zynga
+        publisher: Zynga
+        accessed: 2027-01-01
+        kind: company
+        quote: "Zynga adopted a bold mission: to connect the world through games."

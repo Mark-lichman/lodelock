@@ -1,0 +1,21 @@
+id: lumai
+name: Lumai
+country: GB
+website: https://lumai.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to unlock sustainable intelligence at global scale. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://lumai.ai/about-us
+        title: Lumai | The Optical Compute Company
+        publisher: Lumai
+        accessed: 2026-12-31
+        kind: company
+        quote: Spun out of world-leading optics research at the University of Oxford in 2021, Lumai's
+          mission is to unlock sustainable intelligence at global scale.

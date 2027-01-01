@@ -1,0 +1,86 @@
+id: doctronic
+name: Doctronic
+country: US
+website: https://www.doctronic.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company has raised $65M from venture investors across seed, A and
+      B rounds. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.doctronic.ai/careers/
+        title: "Careers: Come build the world's #1 medical AI | Doctronic"
+        publisher: Doctronic
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised $65M to date from top investors like Lightspeed Venture Partners, Union Square
+          Ventures, and Abstract.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The careers page says the company has raised $65M from venture investors. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.doctronic.ai/careers/
+        title: "Careers: Come build the world's #1 medical AI | Doctronic"
+        publisher: Doctronic
+        accessed: 2026-12-31
+        kind: company
+        quote: We've raised $65M to date from top investors like Lightspeed Venture Partners, Union Square
+          Ventures, and Abstract.
+  automation_stance:
+    product:
+      tags:
+        - replaces_roles
+      replaces:
+        - other
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: The careers page says Utah authorized its AI to renew prescriptions on its own with no
+      physician in the loop, and that staff use AI to assist in every aspect of their work. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.doctronic.ai/careers/
+        title: "Careers: Come build the world's #1 medical AI | Doctronic"
+        publisher: Doctronic
+        accessed: 2026-12-31
+        kind: company
+        quote: In December 2025, Utah authorized our AI to renew prescriptions on its own — no physician in
+          the loop.
+      - url: https://www.doctronic.ai/careers/
+        title: "Careers: Come build the world's #1 medical AI | Doctronic"
+        publisher: Doctronic
+        accessed: 2026-12-31
+        kind: company
+        quote: We are highly technical and use AI to assist us in every aspect of our work.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The careers page names a mission for abundant healthcare and says it expects eligible
+      employees to take at least 15 days off a year. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.doctronic.ai/careers/
+        title: "Careers: Come build the world's #1 medical AI | Doctronic"
+        publisher: Doctronic
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission for abundant healthcare guides everything we do.
+      - url: https://www.doctronic.ai/careers/
+        title: "Careers: Come build the world's #1 medical AI | Doctronic"
+        publisher: Doctronic
+        accessed: 2026-12-31
+        kind: company
+        quote: We expect eligible employees to take at least 15 days off each year excluding holidays, so
+          there's real time for home life and recharging.

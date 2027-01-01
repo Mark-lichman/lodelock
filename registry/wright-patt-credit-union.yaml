@@ -1,0 +1,57 @@
+id: wright-patt-credit-union
+name: Wright-Patt Credit Union
+country: US
+website: https://www.wpcu.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says a $5 deposit is an ownership share in the credit union and makes the
+      depositor a member-owner. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.wpcu.coop/about-us/membership-eligibility-benefits
+        title: Eligibility Requirements for Membership | Wright-Patt Credit Union
+        publisher: Wright-Patt Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: That $5 represents your ownership share in the credit union — and from that moment, you're a
+          member-owner.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The credit union says it is a not-for-profit cooperative. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.wpcu.coop/become-a-member
+        title: Become a Member | Wright-Patt Credit Union
+        publisher: Wright-Patt Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Unlike traditional banks, WPCU is a not-for-profit cooperative.
+  market_pressure:
+    value: "low: member-owned"
+    tags:
+      - low
+    status: verified
+    summary: The site says the credit union is member-owned and that profits go to members rather than
+      investors. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.wpcu.coop/about-us/membership-eligibility-benefits
+        title: Eligibility Requirements for Membership | Wright-Patt Credit Union
+        publisher: Wright-Patt Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: That $5 represents your ownership share in the credit union — and from that moment, you're a
+          member-owner.
+      - url: https://www.wpcu.coop/become-a-member
+        title: Become a Member | Wright-Patt Credit Union
+        publisher: Wright-Patt Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Because we share profits with our members—rather than paying revenue to investors—we can give
+          back through better rates, higher dividends and lower fees.

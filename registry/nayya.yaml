@@ -1,0 +1,45 @@
+id: nayya
+name: Nayya
+country: XX
+website: https://nayya.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page states why the company exists and describes a world it envisions where
+      people lead healthy and financially secure lives. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.nayya.com/about-us
+        title: Our Mission and Vision | Nayya
+        publisher: Nayya
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to power human thriving.
+      - url: https://www.nayya.com/about-us
+        title: Our Mission and Vision | Nayya
+        publisher: Nayya
+        accessed: 2026-12-31
+        kind: company
+        quote: We envision a world where people lead happy, healthy, and financially secure lives.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page describes an AI benefits product built for employees and the HR teams who
+      help them. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nayya.com/
+        title: "Meet Nayya: The agentic AI adviser optimizing health and wealth for all"
+        publisher: Nayya
+        accessed: 2026-12-31
+        kind: company
+        quote: AI benefits optimization, purpose-built for real people and the HR teams who help them thrive

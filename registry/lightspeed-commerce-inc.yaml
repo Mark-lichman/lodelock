@@ -1,0 +1,50 @@
+id: lightspeed-commerce-inc
+name: Lightspeed Commerce, Inc.
+country: CA
+website: https://www.lightspeedhq.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: publicly traded on the TSX
+    tags:
+      - public
+    status: verified
+    summary: The company says it is publicly traded on the TSX. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.lightspeedhq.com/sustainability/
+        title: Sustainability | Lightspeed Commerce
+        publisher: Lightspeed Commerce, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: "As a publicly traded company (TSX: LSPD), Lightspeed is committed to transparency, respect
+          and accountability."
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page identifies the founder as CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.lightspeedhq.com/careers/
+        title: Careers and Job Opportunities | Work at Lightspeed Commerce
+        publisher: Lightspeed Commerce, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Dax Dasilva, Founder and CEO, Lightspeed
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: verified
+    summary: The company says it is listed on the TSX. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.lightspeedhq.com/sustainability/
+        title: Sustainability | Lightspeed Commerce
+        publisher: Lightspeed Commerce, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: "As a publicly traded company (TSX: LSPD), Lightspeed is committed to transparency, respect
+          and accountability."

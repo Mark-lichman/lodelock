@@ -1,0 +1,65 @@
+id: onboarded
+name: Onboarded
+country: US
+website: https://onboarded.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names the firms that back the company. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.onboarded.com/about-us
+        title: About Onboarded | Built for High-Volume Hiring
+        publisher: Onboarded
+        accessed: 2027-01-01
+        kind: company
+        quote: Onboarded is backed by SemperVirens, Resolute Ventures, Jefferies, CameronVC, Forum Ventures,
+          Cambrian Ventures, Mischief, and Battle Born Ventures.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the CEO. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://www.onboarded.com/about-us
+        title: About Onboarded | Built for High-Volume Hiring
+        publisher: Onboarded
+        accessed: 2027-01-01
+        kind: company
+        quote: Mike Johnson is co-founder and CEO of Onboarded, with a career spanning companies like
+          Dropbox, Qlik, Checkr’s early team, and Check.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company is backed by venture investors. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://www.onboarded.com/about-us
+        title: About Onboarded | Built for High-Volume Hiring
+        publisher: Onboarded
+        accessed: 2027-01-01
+        kind: company
+        quote: Onboarded is backed by SemperVirens, Resolute Ventures, Jefferies, CameronVC, Forum Ventures,
+          Cambrian Ventures, Mischief, and Battle Born Ventures.
+  automation_stance:
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: The company says it builds, works and grows using AI-first principles. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.onboarded.com/about-us
+        title: About Onboarded | Built for High-Volume Hiring
+        publisher: Onboarded
+        accessed: 2027-01-01
+        kind: company
+        quote: We build products, work, and grow using AI-first principles.

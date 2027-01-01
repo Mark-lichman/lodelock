@@ -1,0 +1,22 @@
+id: vori
+name: Vori
+country: US
+website: https://www.vori.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to help local business owners and to reimagine the world of
+      food. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.vori.com/about
+        title: About Us & Our Mission | Vori
+        publisher: Vori
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission is to help local business owners bring their dreams to life: the family-ran
+          natural grocery store owner, the immigrant wholesaler, and the up-and-coming organic food
+          brand alike"

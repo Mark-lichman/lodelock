@@ -1,0 +1,54 @@
+id: slash-financial
+name: Slash Financial
+country: US
+website: https://www.slash.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names the lead investors of its funding rounds. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.slash.com/company/about
+        title: About Slash | A Higher Standard in Business Finance
+        publisher: Slash Financial
+        accessed: 2026-12-31
+        kind: company
+        quote: By 2022, we secured $19M in Seed/Series A funding led by NEA, launched our mobile app,
+          introduced a category-leading reseller card, and grew our Discord community to 20,000+
+          members.
+  market_pressure:
+    value: medium, venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it has venture investors. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.slash.com/company/about
+        title: About Slash | A Higher Standard in Business Finance
+        publisher: Slash Financial
+        accessed: 2026-12-31
+        kind: company
+        quote: By 2022, we secured $19M in Seed/Series A funding led by NEA, launched our mobile app,
+          introduced a category-leading reseller card, and grew our Discord community to 20,000+
+          members.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The company states a mission to bank the entire internet. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.slash.com/company/careers
+        title: Slash | Careers | Slash
+        publisher: Slash Financial
+        accessed: 2026-12-31
+        kind: company
+        quote: Slash's mission is to bank the entire internet, and we're going to earn that right by giving
+          every business owner the financial tools they need to win.

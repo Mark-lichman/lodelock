@@ -1,0 +1,21 @@
+id: vizcom
+name: Vizcom
+country: US
+website: https://www.vizcom.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission of empowering designers to create the future. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://vizcom.com/careers
+        title: Careers at Vizcom | Join Us in Building the Future of Design
+        publisher: Vizcom
+        accessed: 2026-12-31
+        kind: company
+        quote: "Some of us are in the office, some work remotely, and we're all committed to the same
+          mission: empowering designers to create the future."

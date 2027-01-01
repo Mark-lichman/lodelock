@@ -1,0 +1,56 @@
+id: weave
+name: Weave
+country: US
+website: https://www.getweave.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The careers page says it is the company's mission to treat customers and employees well,
+      and that it cares about employees' growth. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.getweave.com/careers/
+        title: Careers | Weave
+        publisher: Weave
+        accessed: 2026-12-31
+        kind: company
+        quote: It’s our mission to treat them the best we can because no matter who they are or where they
+          come from they deserve it.
+      - url: https://www.getweave.com/careers/
+        title: Careers | Weave
+        publisher: Weave
+        accessed: 2026-12-31
+        kind: company
+        quote: We care about our employees' growth! Elevate your career to new heights by using our
+          Professional Development Program.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - customer_support
+    status: verified
+    summary: The home page says its AI tools handle repetitive tasks so staff can focus on patients,
+      including answering calls and texts around the clock. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.getweave.com/
+        title: Weave - All-in-one communication platform for small business
+        publisher: Weave
+        accessed: 2026-12-31
+        kind: company
+        quote: From call intelligence to online booking and final payment and beyond, our powerful suite of
+          always-on AI tools handles repetitive tasks so your team is free to focus on the patients
+          in front of them.
+      - url: https://www.getweave.com/
+        title: Weave - All-in-one communication platform for small business
+        publisher: Weave
+        accessed: 2026-12-31
+        kind: company
+        quote: Answer calls and texts, around-the-clock, to ensure your practice never misses an appointment
+          opportunity and your patients are cared for—even when you’re closed or busy.

@@ -1,0 +1,20 @@
+id: access-vascular
+name: Access Vascular
+country: US
+website: https://accessvascularinc.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says it was founded to address unmet needs in vascular access. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.accessvascularinc.com/company
+        title: Vascular Access Company | Access Vascular
+        publisher: Access Vascular
+        accessed: 2027-01-01
+        kind: company
+        quote: Our company was founded to solve the significant yet unmet needs in vascular access.

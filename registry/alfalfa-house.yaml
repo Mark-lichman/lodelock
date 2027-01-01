@@ -1,0 +1,21 @@
+id: alfalfa-house
+name: Alfalfa House
+country: XX
+website: https://www.alfalfahouse.org
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: community food cooperative
+    tags:
+      - cooperative
+    status: extracted
+    summary: The home page describes Alfalfa House as a community food cooperative. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.alfalfahouse.org/
+        title: Alfalfa House Community Co-op
+        publisher: Alfalfa House
+        accessed: 2026-12-31
+        kind: company
+        quote: ALFALFA HOUSE COMMUNITY FOOD COOPERATIVE

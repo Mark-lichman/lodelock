@@ -1,0 +1,37 @@
+id: aurora
+name: Aurora
+country: US
+website: https://aurora.tech
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page says the CEO co-founded the company in 2017. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://aurora.tech/company
+        title: Company
+        publisher: Aurora
+        accessed: 2026-12-31
+        kind: company
+        quote: Our CEO, Chris Urmson, is widely recognized as one of the earliest pioneers in the
+          self-driving industry. After two decades leading autonomous vehicle programs at Carnegie
+          Mellon and Google, Chris co-founded Aurora in 2017 with Drew Bagnell and Sterling Anderson
+          to deliver the benefits of self-driving technology.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states a mission of delivering the benefits of self-driving safely,
+      quickly and broadly. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://aurora.tech/company
+        title: Company
+        publisher: Aurora
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to deliver the benefits of self-driving – safely, quickly, and broadly.

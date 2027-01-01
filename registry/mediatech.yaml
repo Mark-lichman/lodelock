@@ -1,0 +1,32 @@
+id: mediatech
+name: Mediatech
+country: XX
+website: https://mediatech.one
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+      - growth_culture
+    status: verified
+    summary: The about page names a goal of cutting through digital noise and combating misinformation,
+      and commits to staff growth and learning. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://mediatech.one/about-us
+        title: About Mediatech
+        publisher: Mediatech
+        accessed: 2026-12-31
+        kind: company
+        quote: Our goal is to lead the global media landscape, shaping its future by cutting through digital
+          noise and combating misinformation.
+      - url: https://mediatech.one/about-us
+        title: About Mediatech
+        publisher: Mediatech
+        accessed: 2026-12-31
+        kind: company
+        quote: At Mediatech, we thrive on (personal & professional) growth, knowledge-sharing, learning &
+          development. We focus on equipping our team with the resources they need to succeed in
+          their roles.

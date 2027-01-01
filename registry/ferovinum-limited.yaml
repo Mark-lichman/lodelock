@@ -1,0 +1,71 @@
+id: ferovinum-limited
+name: Ferovinum Limited
+country: GB
+website: https://www.ferodrinks.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is backed by named investment firms. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ferodrinks.com/about-us
+        title: FERO || About Us
+        publisher: Ferovinum Limited
+        accessed: 2026-12-31
+        kind: company
+        quote: Fero is backed by Notion Capital, Semapa Next, BCI Capital and others.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a founder as Chief Executive Officer. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ferodrinks.com/about-us
+        title: FERO || About Us
+        publisher: Ferovinum Limited
+        accessed: 2026-12-31
+        kind: company
+        quote: Mitch Fowler Founder & Chief Executive Officer
+      - url: https://www.ferodrinks.com/about-us
+        title: FERO || About Us
+        publisher: Ferovinum Limited
+        accessed: 2026-12-31
+        kind: company
+        quote: He saw that drinks producers lacked the financial infrastructure available to industries such
+          as energy, metals and agriculture - so he founded Fero to finally close that gap.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it is backed by investment firms. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.ferodrinks.com/about-us
+        title: FERO || About Us
+        publisher: Ferovinum Limited
+        accessed: 2026-12-31
+        kind: company
+        quote: Fero is backed by Notion Capital, Semapa Next, BCI Capital and others.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it exists to fix slow systems, fragmented supply chains and trapped
+      capital in the drinks industry. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.ferodrinks.com/careers
+        title: FERO || Careers
+        publisher: Ferovinum Limited
+        accessed: 2026-12-31
+        kind: company
+        quote: The drinks industry has long been burdened by slow systems, fragmented supply chains, and
+          trapped capital. Fero’s here to fix that.

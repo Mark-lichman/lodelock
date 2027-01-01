@@ -1,0 +1,35 @@
+id: knight-division-tactical
+name: Knight Division Tactical
+country: US
+website: https://knightdivisiontactical.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company's pages name its two founders and say one of them is Chief Executive Officer.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://knightdivisiontactical.com/about
+        title: About | Knight Division Tactical
+        publisher: Knight Division Tactical
+        accessed: 2026-12-31
+        kind: company
+        quote: "Matthew McCalla and Michael Schulz founded Knight Division Tactical on a simple idea: the
+          private security industry had grown comfortable with poor standards."
+      - url: https://knightdivisiontactical.com/team
+        title: Leadership | Knight Division Tactical
+        publisher: Knight Division Tactical
+        accessed: 2026-12-31
+        kind: company
+        quote: Two executives, two charges. Michael Schulz takes KDT outward, into new contracts, innovation
+          and enterprise.
+      - url: https://knightdivisiontactical.com/
+        title: Knight Division Tactical | Private All-Hazard, All-Incident Management Team
+        publisher: Knight Division Tactical
+        accessed: 2026-12-31
+        kind: company
+        quote: email contact@knightdivisiontactical.com, addressed to Michael Schulz, CEO, or call
+          509-530-1128

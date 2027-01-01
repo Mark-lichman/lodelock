@@ -1,0 +1,36 @@
+id: rampant-technologies
+name: Rampant Technologies
+country: US
+website: https://rampanttechnologies.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: independently owned, equity held by employees
+    tags:
+      - employees
+    status: verified
+    summary: The company says it is independently owned, with equity held by key employees. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://rampanttechnologies.com/
+        title: Rampant Technologies
+        publisher: Rampant Technologies
+        accessed: 2027-01-01
+        kind: company
+        quote: Rampant is an independently owned Defense firm, with equity held by key employees whose focus
+          is on mission success and long-term impact, not short-term returns.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: extracted
+    summary: The company says it is independently owned, with equity held by key employees. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://rampanttechnologies.com/
+        title: Rampant Technologies
+        publisher: Rampant Technologies
+        accessed: 2027-01-01
+        kind: company
+        quote: Rampant is an independently owned Defense firm, with equity held by key employees whose focus
+          is on mission success and long-term impact, not short-term returns.

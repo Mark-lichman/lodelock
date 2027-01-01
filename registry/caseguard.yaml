@@ -1,0 +1,37 @@
+id: caseguard
+name: CaseGuard
+country: US
+website: https://caseguard.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says it has focused on reducing the busywork of redaction. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://caseguard.com/why-us/
+        title: Why CaseGuard for AI Redaction | CaseGuard
+        publisher: CaseGuard
+        accessed: 2026-12-31
+        kind: company
+        quote: Since 2014, we’ve focused on reducing the busywork of redaction.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to build technology that transforms data privacy. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://caseguard.com/careers/
+        title: Careers at CaseGuard
+        publisher: CaseGuard
+        accessed: 2026-12-31
+        kind: company
+        quote: "We are a team of diverse talents with one mission: to build technology that creates real
+          impact by transforming data privacy."

@@ -1,0 +1,68 @@
+id: avallon
+name: Avallon
+country: US
+website: https://www.avallon.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is backed by named venture investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.avallon.ai/about
+        title: About | Avallon
+        publisher: Avallon
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Frontline Ventures, Y Combinator, 1984 Ventures, Liquid 2, and Boom VC, Avallon is
+          headquartered in New York City.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is venture backed. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.avallon.ai/about
+        title: About | Avallon
+        publisher: Avallon
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Frontline Ventures, Y Combinator, 1984 Ventures, Liquid 2, and Boom VC, Avallon is
+          headquartered in New York City.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The about page says AI agents take on claims work and give adjusters time for decisions.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.avallon.ai/about
+        title: About | Avallon
+        publisher: Avallon
+        accessed: 2026-12-31
+        kind: company
+        quote: Designed for claims at scale, our agents take on work across the claim lifecycle, from first
+          notice to resolution. Carriers and TPAs around the world use Avallon to keep every claim
+          moving and give adjusters time for the decisions that need them.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the future the company is building towards for claims. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.avallon.ai/about
+        title: About | Avallon
+        publisher: Avallon
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re building towards a future where every claim moves forward with care, and claims teams
+          have time for the work that matters most.

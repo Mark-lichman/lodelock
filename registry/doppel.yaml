@@ -1,0 +1,67 @@
+id: doppel
+name: Doppel
+country: US
+website: https://doppel.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page says an investment firm led the company's Series D round. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.doppel.com/
+        title: Doppel | The world's first platform for Social Engineering Defense.
+        publisher: Doppel
+        accessed: 2026-12-31
+        kind: company
+        quote: Doppel Raises $150M Series D at $1.25B Valuation to Meet Demand for Agentic Social
+          Engineering Defense Led by 9Yards Capital, the oversubscribed round will accelerate
+          Doppel’s international expansion, team growth, and development of its unified platform
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The leadership page says a co-founder is CEO and leads the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.doppel.com/company/leadership
+        title: Company leadership | Doppel
+        publisher: Doppel
+        accessed: 2026-12-31
+        kind: company
+        quote: Kevin Tian is the co-founder and CEO of Doppel, where he leads the company’s strategy,
+          operations, and growth.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company reports a funding round led by an investment firm. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.doppel.com/
+        title: Doppel | The world's first platform for Social Engineering Defense.
+        publisher: Doppel
+        accessed: 2026-12-31
+        kind: company
+        quote: Doppel Raises $150M Series D at $1.25B Valuation to Meet Demand for Agentic Social
+          Engineering Defense Led by 9Yards Capital, the oversubscribed round will accelerate
+          Doppel’s international expansion, team growth, and development of its unified platform
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to protect the world from social engineering attacks. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.doppel.com/company/about-us
+        title: About Us | Doppel
+        publisher: Doppel
+        accessed: 2026-12-31
+        kind: company
+        quote: Doppel’s mission is to protect the world from social engineering attacks every day.

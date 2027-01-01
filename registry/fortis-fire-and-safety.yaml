@@ -1,0 +1,36 @@
+id: fortis-fire-and-safety
+name: Fortis Fire & Safety
+country: US
+website: https://fortisfire.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: private equity backed
+    tags:
+      - venture
+    status: verified
+    summary: The executive team page says the company is backed by Imperial Capital. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fortisfire.com/about/executive-team
+        title: Fortis Fire & Safety Executive Team | Fortis Fire
+        publisher: Fortis Fire & Safety
+        accessed: 2026-12-31
+        kind: company
+        quote: Gyner Ozgul is Chief Executive Officer of Fortis Fire & Safety, a commercial fire and life
+          safety services company backed by Imperial Capital.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is backed by a named investment firm. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.fortisfire.com/about/executive-team
+        title: Fortis Fire & Safety Executive Team | Fortis Fire
+        publisher: Fortis Fire & Safety
+        accessed: 2026-12-31
+        kind: company
+        quote: Gyner Ozgul is Chief Executive Officer of Fortis Fire & Safety, a commercial fire and life
+          safety services company backed by Imperial Capital.

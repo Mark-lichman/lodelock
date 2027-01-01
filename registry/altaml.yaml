@@ -1,0 +1,23 @@
+id: altaml
+name: AltaML
+country: CA
+website: https://altaml.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded to close the gap between working AI models and
+      working solutions. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://altaml.com/about
+        title: About AltaML
+        publisher: AltaML
+        accessed: 2027-01-01
+        kind: company
+        quote: "AltaML was co-founded in Edmonton in 2018 by Nicole and Cory Janssen, with one clear view:
+          most artificial intelligence (AI) initiatives fail at the gap between a working model and
+          a working solution, and closing that gap requires a different kind of company focused on
+          applied AI, not just research."

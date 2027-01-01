@@ -1,0 +1,55 @@
+id: dandy
+name: Dandy
+country: XX
+website: https://www.meetdandy.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The careers page states a mission to deliver smiles globally by partnering with dentists.
+      It says employees share in the company's success through bonuses and equity, and that leaders
+      invest in their teams' growth. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.meetdandy.com/careers/
+        title: Careers | Dandy
+        publisher: Dandy
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to deliver smiles globally by being trusted partners to our dentists.
+      - url: https://www.meetdandy.com/careers/
+        title: Careers | Dandy
+        publisher: Dandy
+        accessed: 2026-12-31
+        kind: company
+        quote: At Dandy, we believe in shared success – when the the business wins, our employees do too.
+          From performance-based bonuses to equity opportunities, our team shares in our growth.
+      - url: https://www.meetdandy.com/careers/
+        title: Careers | Dandy
+        publisher: Dandy
+        accessed: 2026-12-31
+        kind: company
+        quote: Set high standards, invest in growth to build engaged teams, and hire top talent against
+          these criteria.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The careers page says the company uses AI to detect scan issues in real time to help
+      dentists deliver high-quality care. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.meetdandy.com/careers/
+        title: Careers | Dandy
+        publisher: Dandy
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re using AI to detect scan issues in real-time, helping dentists deliver high-quality
+          care.

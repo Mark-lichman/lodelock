@@ -1,0 +1,36 @@
+id: next-insurance
+name: Next Insurance
+country: US
+website: https://nextinsurance.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by ERGO Group, part of Munich Re
+    tags:
+      - parent
+    status: verified
+    summary: The company says ERGO Group, a subsidiary of Munich Re, acquired it in 2025. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nextinsurance.com/about-us/
+        title: About Us | ERGO NEXT Insurance
+        publisher: Next Insurance
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2025 we started a new chapter when ERGO Group , one of Europe’s leading insurers and a
+          subsidiary of Munich Re, acquired NEXT.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help entrepreneurs thrive through accessible, affordable
+      coverage. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nextinsurance.com/about-us/
+        title: About Us | ERGO NEXT Insurance
+        publisher: Next Insurance
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission at ERGO NEXT Insurance is to help entrepreneurs thrive by making it easier for
+          you to get easy access to the customized coverage you need at an affordable price.

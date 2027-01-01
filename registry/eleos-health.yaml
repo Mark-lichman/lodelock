@@ -1,0 +1,23 @@
+id: eleos-health
+name: Eleos Health
+country: US
+website: https://eleos.health
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The page says its real-time suggestions reduce documentation burden so providers can focus
+      on care. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://eleos.health/
+        title: Eleos | The System of Action for Community-Based Care - Eleos Health
+        publisher: Eleos Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Real-time suggestions cut documentation burden — for individual, group, psychiatry,
+          assessments, and more — so providers can focus on care.

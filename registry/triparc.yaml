@@ -1,0 +1,21 @@
+id: triparc
+name: TripArc
+country: CA
+website: https://trip-arc.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: Range Group company
+    tags:
+      - parent
+    status: verified
+    summary: The company says it is a Range Group company. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://www.trip-arc.com/company
+        title: About us — TripArc
+        publisher: TripArc
+        accessed: 2027-01-01
+        kind: company
+        quote: TripArc, a Range Group company headquartered in Toronto, provides advanced technology
+          solutions to a range of leading travel advisors, host agencies, and consortia.

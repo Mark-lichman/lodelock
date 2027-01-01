@@ -1,0 +1,35 @@
+id: tarro
+name: Tarro
+country: US
+website: https://www.tarro.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page says a co-founder is CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.tarro.com/about-us/company
+        title: Meet Our Team – Tarro
+        publisher: Tarro
+        accessed: 2026-12-31
+        kind: company
+        quote: Steve is the CEO and co-founder of Tarro.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its founders' experience inspired a mission to help restaurants thrive.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.tarro.com/who-we-are
+        title: About Us – Tarro
+        publisher: Tarro
+        accessed: 2026-12-31
+        kind: company
+        quote: Steve and Dennis (our founders) firsthand experience of the family restaurant grind inspired
+          a mission to help restaurants thrive.

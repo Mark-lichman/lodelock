@@ -1,0 +1,23 @@
+id: varick-agents
+name: Varick Agents
+country: US
+website: https://varickagents.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its AI agents run business processes and free teams from repeat work.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.varickagents.com/
+        title: "Varick: Custom AI Agents for Enterprise Departments"
+        publisher: Varick Agents
+        accessed: 2026-12-31
+        kind: company
+        quote: Varick redesigns your business processes and builds the AI agents that run them. The result
+          is shorter cycle times, fewer handoffs, and teams freed from repeat work.

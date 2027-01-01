@@ -1,0 +1,43 @@
+id: vumedi-inc
+name: Vumedi Inc.
+country: US
+website: https://vumedi.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: A company page says the founder serves as CEO. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://www.vumedi.com/public/pages/about/
+        title: About | Vumedi
+        publisher: Vumedi Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: Roman founded Vumedi with the vision of bringing all doctors together to one online community
+          for education.
+      - url: https://www.vumedi.com/public/pages/about/
+        title: About | Vumedi
+        publisher: Vumedi Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: As Vumedi’s CEO, Roman has helped shape Vumedi’s product offerings, sales strategies, and
+          collaborative culture.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company was founded with a vision of bringing all doctors together in one online
+      community for education. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.vumedi.com/public/pages/about/
+        title: About | Vumedi
+        publisher: Vumedi Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: Roman founded Vumedi with the vision of bringing all doctors together to one online community
+          for education.

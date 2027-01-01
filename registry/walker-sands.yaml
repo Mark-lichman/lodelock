@@ -1,0 +1,21 @@
+id: walker-sands
+name: Walker Sands
+country: US
+website: https://walkersands.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The about page says the company has a people-first culture in which employees are supported
+      and valued. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.walkersands.com/about/
+        title: B2B Marketing and PR Agency | Walker Sands
+        publisher: Walker Sands
+        accessed: 2027-01-01
+        kind: company
+        quote: Our people-first culture empowers our employees to do the best work of their careers in an
+          environment where they’re supported and valued.

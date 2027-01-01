@@ -1,0 +1,20 @@
+id: northwood-space
+name: Northwood Space
+country: US
+website: https://www.northwoodspace.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to help space builders go further faster. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.northwoodspace.io/about-us
+        title: About Us - Northwood
+        publisher: Northwood Space
+        accessed: 2026-12-31
+        kind: company
+        quote: Our Mission Help space builders go further faster

@@ -1,0 +1,35 @@
+id: granot-central-cooperative
+name: Granot Central Cooperative
+country: XX
+website: https://granot.co.il
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: owned by 43 cooperative kibbutzim and moshavim
+    tags:
+      - cooperative
+    status: verified
+    summary: The home page says the group is owned by 43 kibbutzim and cooperative moshavim. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://granot.co.il/
+        title: אתר קבוצת גרנות - הארגון החקלאי האזורי הגדול בישראל
+        publisher: Granot Central Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: אנו גאים להיות הארגון החקלאי האזורי הגדול בישראל בבעלות של 43 קיבוצים ומושבים שיתופיים.
+  market_pressure:
+    value: low, owned by cooperative communities
+    tags:
+      - low
+    status: verified
+    summary: The home page says the group is owned by 43 kibbutzim and cooperative moshavim. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://granot.co.il/
+        title: אתר קבוצת גרנות - הארגון החקלאי האזורי הגדול בישראל
+        publisher: Granot Central Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: אנו גאים להיות הארגון החקלאי האזורי הגדול בישראל בבעלות של 43 קיבוצים ומושבים שיתופיים.

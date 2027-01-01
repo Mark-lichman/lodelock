@@ -1,0 +1,43 @@
+id: midstream
+name: Midstream
+country: US
+website: https://midstream.health
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was built so health systems do not have to fight for money they already
+      earned. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.midstream.health/about
+        title: Midstream Health
+        publisher: Midstream
+        accessed: 2026-12-31
+        kind: company
+        quote: We built Midstream so health systems don't have to fight for money they already earned.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its agents automate reading contracts and chasing claims, leaving
+      customers' staff to spend time on decisions. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.midstream.health/
+        title: Midstream Health
+        publisher: Midstream
+        accessed: 2026-12-31
+        kind: company
+        quote: Agents automate the relentless work of reading contracts and chasing claims.
+      - url: https://www.midstream.health/
+        title: Midstream Health
+        publisher: Midstream
+        accessed: 2026-12-31
+        kind: company
+        quote: Your people spend their hours on the decisions only they can make.

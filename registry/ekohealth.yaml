@@ -1,0 +1,66 @@
+id: ekohealth
+name: Ekohealth
+country: US
+website: https://www.ekohealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder of the company is its CEO. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ekohealth.com/pages/about-us
+        title: Eko Health | About Us | Maker of the Best Digital Stethoscopes
+        publisher: Ekohealth
+        accessed: 2026-12-31
+        kind: company
+        quote: During co-founder and CEO Connor Landgraf’s senior thesis work at the University of
+          California, Berkeley, he observed the limitations of the traditional stethoscope while
+          interviewing cardiologists on their clinical pain points.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states a mission to help clinicians catch heart and lung disease sooner.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ekohealth.com/blogs/newsroom/eko-2026-time-top-healthtech-company
+        title: Eko Health | Eko Named to TIME 2026 Top HealthTech Company List
+        publisher: Ekohealth
+        accessed: 2026-12-31
+        kind: company
+        quote: "The back-to-back recognition marks another milestone in our mission: equipping clinicians
+          with the tools to catch heart and lung disease sooner, with greater precision than ever
+          before."
+      - url: https://www.ekohealth.com/pages/careers
+        title: Join the Eko Team | Careers at Eko – Eko Health
+        publisher: Ekohealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re changing how healthcare professionals detect and monitor heart and lung disease with
+          digital tools allowing them to detect earlier and with higher accuracy, diagnose with more
+          confidence, manage treatment effectively, and ultimately give their patients the best care
+          possible.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+    status: verified
+    summary: The company says its veterinary AI supports the clinician's judgment rather than replacing
+      it, and that a veterinarian should interpret findings. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.ekohealth.com/pages/veterinary-stethoscopes
+        title: Eko | Best Stethoscopes for Veterinarians & Veterinary Medicine – Eko Health
+        publisher: Ekohealth
+        accessed: 2026-12-31
+        kind: company
+        quote: It's important to note that CANINEBEAT™ AI is a clinical decision support tool, not a
+          diagnostic one. Results are intended to assist your judgment, not replace it, and a
+          comprehensive cardiac auscultation exam is always recommended.

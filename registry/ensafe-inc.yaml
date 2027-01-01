@@ -1,0 +1,36 @@
+id: ensafe-inc
+name: EnSafe Inc.
+country: US
+website: https://ensafe.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The history page says the company is an employee-owned firm. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.ensafe.com/our-company/history/
+        title: History - EnSafe
+        publisher: EnSafe Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: What started as a small group of passionate experts has grown into a trusted, employee-owned
+          firm known for its knowledge, teamwork, and dedication to clients.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is employee-owned. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.ensafe.com/our-company/history/
+        title: History - EnSafe
+        publisher: EnSafe Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: What started as a small group of passionate experts has grown into a trusted, employee-owned
+          firm known for its knowledge, teamwork, and dedication to clients.

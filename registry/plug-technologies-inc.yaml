@@ -1,0 +1,38 @@
+id: plug-technologies-inc
+name: Plug Technologies Inc
+country: US
+website: https://plugmotors.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page says Plug is backed by a Series A from Lightspeed Venture Partners.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://plugmotors.com/company
+        title: Plug | Electrifying the Used Car Industry
+        publisher: Plug Technologies Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 2023 and led by former Tesla executives, Plug has facilitated nearly $200M in
+          sales since launch, is backed by a $20M Series A from Lightspeed Venture Partners, and is
+          building the AI-native transaction rails behind the used EV market's exponential growth.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company page names a venture firm that backs the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://plugmotors.com/company
+        title: Plug | Electrifying the Used Car Industry
+        publisher: Plug Technologies Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 2023 and led by former Tesla executives, Plug has facilitated nearly $200M in
+          sales since launch, is backed by a $20M Series A from Lightspeed Venture Partners, and is
+          building the AI-native transaction rails behind the used EV market's exponential growth.

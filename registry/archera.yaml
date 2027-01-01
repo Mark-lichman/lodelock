@@ -1,0 +1,20 @@
+id: archera
+name: Archera
+country: US
+website: https://www.archera.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: a co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.archera.ai/about
+        title: Archera is de-risking cloud purchasing and cost management • Archera
+        publisher: Archera
+        accessed: 2026-12-31
+        kind: company
+        quote: Aran Khanna Co-Founder and CEO. Helped launch AWS’s managed AI services.

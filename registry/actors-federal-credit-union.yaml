@@ -1,0 +1,66 @@
+id: actors-federal-credit-union
+name: Actors Federal Credit Union
+country: US
+website: https://actorsfcu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says the members are equal owners of the credit union and have the right to vote.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.actorsfcu.com/about/about-us/member-organizations
+        title: Member Organizations | Actors Federal Credit Union
+        publisher: Actors Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: All of our members are equal owners of the credit union, with the right to vote on important
+          credit union matters.
+  market_pressure:
+    value: low, owned by its members
+    tags:
+      - low
+    status: verified
+    summary: The site says the credit union's members are its equal owners. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.actorsfcu.com/about/about-us/member-organizations
+        title: Member Organizations | Actors Federal Credit Union
+        publisher: Actors Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: All of our members are equal owners of the credit union, with the right to vote on important
+          credit union matters.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The site says Actors Federal Credit Union is a not-for-profit financial cooperative.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.actorsfcu.com/about/about-us/who-we-are
+        title: Who We Are | Actors Federal Credit Union
+        publisher: Actors Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Actors Federal Credit Union is a not-for-profit, financial cooperative chartered in 1962,
+          initially for the benefit of Actors’ Equity Association members.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the credit union was founded on the principle that financial security
+      should extend to actors. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.actorsfcu.com/
+        title: Actors Federal Credit Union
+        publisher: Actors Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded on the principle that financial security should extend to actors, too, ActorsFCU has
+          given artists and performers the credit they need to help them realize their dreams.

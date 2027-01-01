@@ -1,0 +1,51 @@
+id: restream
+name: Restream
+country: US
+website: https://restream.io
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company raised a Series A from two named investment firms. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://restream.io/about
+        title: About Us | Restream
+        publisher: Restream
+        accessed: 2026-12-31
+        kind: company
+        quote: We secured our Series A from Sapphire Ventures and Insight Partners, fueling our continued
+          growth.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture investors. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://restream.io/about
+        title: About Us | Restream
+        publisher: Restream
+        accessed: 2026-12-31
+        kind: company
+        quote: We secured our Series A from Sapphire Ventures and Insight Partners, fueling our continued
+          growth.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company started with a mission to help creators reach a wider
+      audience. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://restream.io/about
+        title: About Us | Restream
+        publisher: Restream
+        accessed: 2026-12-31
+        kind: company
+        quote: Restream was born in Vinnytsia, Ukraine with a mission to help creators reach a wider
+          audience.

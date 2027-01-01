@@ -1,0 +1,22 @@
+id: nextdata
+name: Nextdata
+country: US
+website: https://www.nextdata.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to reimagine the world of data so it is secure, discoverable
+      and ready for use. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nextdata.com/company
+        title: Company
+        publisher: Nextdata
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to reimagine the world of data with you, so data is always secure, always
+          discoverable, and always ready for whatever user, application or agent needs it, wherever
+          and however it is stored.

@@ -1,0 +1,21 @@
+id: south-pole
+name: South Pole
+country: XX
+website: https://www.southpole.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company is in business to make a positive impact on climate,
+      environment and people. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.southpole.com/about-us
+        title: "South Pole: leading climate impact since 2006"
+        publisher: South Pole
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re in business to make a positive impact on climate, environment and for people.

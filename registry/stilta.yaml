@@ -1,0 +1,50 @@
+id: stilta
+name: Stilta
+country: SE
+website: https://stilta.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says a funding round was led by Andreessen Horowitz and names other backers.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://stilta.com/about
+        title: About | Stilta
+        publisher: Stilta
+        accessed: 2026-12-31
+        kind: company
+        quote: Round led by Andreessen Horowitz. Stilta is also backed by Microsoft, Y Combinator, and the
+          founders and operators of tens of unicorns.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page names a venture firm as lead investor. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://stilta.com/about
+        title: About | Stilta
+        publisher: Stilta
+        accessed: 2026-12-31
+        kind: company
+        quote: Round led by Andreessen Horowitz. Stilta is also backed by Microsoft, Y Combinator, and the
+          founders and operators of tens of unicorns.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to protect the ideas that move the world forward. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://stilta.com/careers
+        title: Careers | Stilta
+        publisher: Stilta
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to protect the ideas that move the world forward.

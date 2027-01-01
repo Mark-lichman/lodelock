@@ -1,0 +1,56 @@
+id: factorial-energy
+name: Factorial Energy
+country: US
+website: https://factorialenergy.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: A company press release gives its Nasdaq listing. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://factorialenergy.com/press-releases/factorial-launches-faerotm-debuting-with-anode-free-design-for-high-energy-and-high-power-aerospace-missions/
+        title: Factorial Launches FAERO™, Debuting with Anode-Free Design for High Energy and High Power
+          Aerospace Missions - Factorial Energy
+        publisher: Factorial Energy
+        accessed: 2026-12-31
+        kind: company
+        quote: "Factorial Energy (Nasdaq: FAC) develops advanced battery technologies for aerospace, energy
+          storage, and mobility."
+  market_pressure:
+    value: listed on Nasdaq
+    tags:
+      - high
+    status: verified
+    summary: The company's shares are listed on Nasdaq. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://factorialenergy.com/press-releases/factorial-launches-faerotm-debuting-with-anode-free-design-for-high-energy-and-high-power-aerospace-missions/
+        title: Factorial Launches FAERO™, Debuting with Anode-Free Design for High Energy and High Power
+          Aerospace Missions - Factorial Energy
+        publisher: Factorial Energy
+        accessed: 2026-12-31
+        kind: company
+        quote: "Factorial Energy (Nasdaq: FAC) develops advanced battery technologies for aerospace, energy
+          storage, and mobility."
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The CEO states that the company's mission is to create a new energy layer. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://factorialenergy.com/press-releases/factorial-launches-faerotm-debuting-with-anode-free-design-for-high-energy-and-high-power-aerospace-missions/
+        title: Factorial Launches FAERO™, Debuting with Anode-Free Design for High Energy and High Power
+          Aerospace Missions - Factorial Energy
+        publisher: Factorial Energy
+        speaker: Siyu Huang, CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: “At Factorial, our mission is to create a new energy layer to power the future of humanity,
+          and we are deeply focused on customer-centric innovation,” said Siyu Huang, CEO of
+          Factorial.

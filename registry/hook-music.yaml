@@ -1,0 +1,20 @@
+id: hook-music
+name: Hook Music
+country: US
+website: https://hookmusic.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company is building its product to inspire and innovate music
+      expression. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hookmusic.com/about
+        title: Hook - About Us
+        publisher: Hook Music
+        accessed: 2026-12-31
+        kind: company
+        quote: We're building Hook to inspire and innovate music expression

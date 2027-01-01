@@ -1,0 +1,80 @@
+id: smithrx
+name: SmithRx
+country: US
+website: https://smithrx.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The our-story page lists a $60M Series C funding round led by a venture firm. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://smithrx.com/our-story
+        title: Our Mission to Reduce Pharmacy Complexity &amp; Costs | SmithRx
+        publisher: SmithRx
+        accessed: 2026-12-31
+        kind: company
+        quote: SmithRx Continues to Fix Broken Pharmacy Benefits Management System, Closes $60M in Series C
+          Funding Led by Venrock
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The our-story page lists a venture-led Series C funding round. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://smithrx.com/our-story
+        title: Our Mission to Reduce Pharmacy Complexity &amp; Costs | SmithRx
+        publisher: SmithRx
+        accessed: 2026-12-31
+        kind: company
+        quote: SmithRx Continues to Fix Broken Pharmacy Benefits Management System, Closes $60M in Series C
+          Funding Led by Venrock
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The our-story page names the company's founder and refers to the same person as its CEO.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://smithrx.com/our-story
+        title: Our Mission to Reduce Pharmacy Complexity &amp; Costs | SmithRx
+        publisher: SmithRx
+        accessed: 2026-12-31
+        kind: company
+        quote: To understand SmithRx is to understand the healthcare journey of its founder, Jake Frenz.
+      - url: https://smithrx.com/our-story
+        title: Our Mission to Reduce Pharmacy Complexity &amp; Costs | SmithRx
+        publisher: SmithRx
+        accessed: 2026-12-31
+        kind: company
+        quote: SmithRx CEO Jake Frenz opines in Fierce Healthcare on how a partisan government can join
+          forces to combat rising drug prices.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The our-story page states the company's mission of affordable medications with
+      transparency, and the careers page offers career development support. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://smithrx.com/our-story
+        title: Our Mission to Reduce Pharmacy Complexity &amp; Costs | SmithRx
+        publisher: SmithRx
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission at SmithRx is to deliver affordable medications while upholding transparency and
+          integrity, always prioritizing the best interests of both employers and patients.
+      - url: https://smithrx.com/careers
+        title: "Join Our Mission: Transformative Healthcare Tech Careers"
+        publisher: SmithRx
+        accessed: 2026-12-31
+        kind: company
+        quote: Training, development and advancement support for every stage of your career.

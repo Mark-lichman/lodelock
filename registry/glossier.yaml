@@ -1,0 +1,21 @@
+id: glossier
+name: Glossier
+country: US
+website: https://glossier.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was built to make beauty accessible and uncomplicated. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.glossier.com/pages/about
+        title: About – Glossier
+        publisher: Glossier
+        accessed: 2027-01-01
+        kind: company
+        quote: From our formulas to packaging, playful shades to seriously-great skincare—Glossier was built
+          to make beauty accessible and uncomplicated.

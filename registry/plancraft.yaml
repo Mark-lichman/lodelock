@@ -1,0 +1,26 @@
+id: plancraft
+name: plancraft
+country: DE
+website: https://plancraft.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The partner page states the company's mission as less office and more craft work. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://plancraft.com/de-de/partner
+        title: "Partnerunternehmen: Gemeinsam fürs Handwerk | plancraft"
+        publisher: plancraft
+        accessed: 2026-12-31
+        kind: company
+        quote: "Alles im Zuge von plancraft's Mission: Weniger Büro. Mehr Handwerk."
+      - url: https://plancraft.com/de-de/jobs
+        title: Jobs bei der einfachen Handwerkersoftware | plancraft
+        publisher: plancraft
+        accessed: 2026-12-31
+        kind: company
+        quote: Wir schaffen Handwerker:innen Freiräume für das, was sie lieben.

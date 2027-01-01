@@ -1,0 +1,21 @@
+id: quantum-metric
+name: Quantum Metric
+country: US
+website: https://quantummetric.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it began with a mission to improve how organizations use data to
+      understand customers. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.quantummetric.com/our-story
+        title: Discover Our Journey | Innovating Digital Experiences
+        publisher: Quantum Metric
+        accessed: 2027-01-01
+        kind: company
+        quote: "Quantum Metric began with one simple mission: to improve how organizations use their data to
+          understand their customers and build customer-defined digital products faster."

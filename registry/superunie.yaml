@@ -1,0 +1,39 @@
+id: superunie
+name: Superunie
+country: XX
+website: https://www.superunie.nl
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: purchasing co-operative
+    tags:
+      - cooperative
+    status: extracted
+    summary: The home page describes Superunie as a purchasing co-operative that represents 10
+      independent retail organisations. Found by Claude on the company's own pages. Not yet read by
+      a maintainer.
+    sources:
+      - url: https://www.superunie.nl/
+        title: Home - Superunie
+        publisher: Superunie
+        accessed: 2026-12-31
+        kind: company
+        quote: Superunie is een inkoopcoöperatie die 10 onafhankelijke retailorganisaties vertegenwoordigt
+          in Nederland.
+  market_pressure:
+    value: co-operative, low pressure
+    tags:
+      - low
+    status: extracted
+    summary: The home page describes Superunie as a purchasing co-operative that represents 10
+      independent retail organisations. Found by Claude on the company's own pages. Not yet read by
+      a maintainer.
+    sources:
+      - url: https://www.superunie.nl/
+        title: Home - Superunie
+        publisher: Superunie
+        accessed: 2026-12-31
+        kind: company
+        quote: Superunie is een inkoopcoöperatie die 10 onafhankelijke retailorganisaties vertegenwoordigt
+          in Nederland.

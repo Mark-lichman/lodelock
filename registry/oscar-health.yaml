@@ -1,0 +1,57 @@
+id: oscar-health
+name: Oscar Health
+country: US
+website: https://oscarhealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on the NYSE
+    tags:
+      - public
+    status: verified
+    summary: The home page lists the company's ticker OSCR on the New York Stock Exchange. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://oscarhealth.com/
+        title: Oscar Health
+        publisher: Oscar Health
+        accessed: 2026-12-31
+        kind: company
+        quote: OSCR New York Stock Exchange (NYSE)
+  market_pressure:
+    value: listed on a stock exchange
+    tags:
+      - high
+    status: verified
+    summary: The home page states the company trades on the New York Stock Exchange. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://oscarhealth.com/
+        title: Oscar Health
+        publisher: Oscar Health
+        accessed: 2026-12-31
+        kind: company
+        quote: OSCR New York Stock Exchange (NYSE)
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The home page states a mission to give people power over their healthcare and a future
+      where everyday people shape the healthcare market. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://oscarhealth.com/
+        title: Oscar Health
+        publisher: Oscar Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We are on a mission to give people power over their healthcare.
+      - url: https://oscarhealth.com/
+        title: Oscar Health
+        publisher: Oscar Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Oscar Health is leading the way to a future where everyday people shape the entire healthcare
+          market.

@@ -1,0 +1,21 @@
+id: finvari
+name: Finvari
+country: US
+website: https://finvari.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to eliminate manual, repetitive payment tasks for
+      construction companies. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://finvari.com/careers
+        title: Finvari Careers
+        publisher: Finvari
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to eliminate manual, repetitive payment tasks, empowering construction leaders
+          to focus on building the infrastructure of tomorrow.

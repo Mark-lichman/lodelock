@@ -1,0 +1,63 @@
+id: surescripts
+name: Surescripts
+country: US
+website: https://surescripts.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: majority investor in ownership group
+    tags:
+      - venture
+    status: extracted
+    summary: The company history page says TPG joined the Surescripts ownership group as a majority
+      investor. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://surescripts.com/who-we-are/our-history
+        title: Our History | Surescripts
+        publisher: Surescripts
+        accessed: 2026-12-31
+        kind: company
+        quote: TPG joins Surescripts ownership group as a majority investor
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company history page says an outside firm joined the ownership group as a majority
+      investor. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://surescripts.com/who-we-are/our-history
+        title: Our History | Surescripts
+        publisher: Surescripts
+        accessed: 2026-12-31
+        kind: company
+        quote: TPG joins Surescripts ownership group as a majority investor
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The site states why the company was started and commits to caring for its people and
+      supporting their development. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://surescripts.com/who-we-are/our-history
+        title: Our History | Surescripts
+        publisher: Surescripts
+        accessed: 2026-12-31
+        kind: company
+        quote: Surescripts was born to solve the kind of healthcare challenges no one can tackle alone.
+      - url: https://surescripts.com/who-we-are/careers
+        title: Surescripts Careers | Surescripts
+        publisher: Surescripts
+        accessed: 2026-12-31
+        kind: company
+        quote: As we work to transform healthcare, we also work to take care of our people.
+      - url: https://surescripts.com/who-we-are/careers
+        title: Surescripts Careers | Surescripts
+        publisher: Surescripts
+        accessed: 2026-12-31
+        kind: company
+        quote: Encouraging employee development is a top priority, which is why we support your career
+          journey by helping you continue your education and build new skills.

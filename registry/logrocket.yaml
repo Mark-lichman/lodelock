@@ -1,0 +1,36 @@
+id: logrocket
+name: LogRocket
+country: US
+website: https://logrocket.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says venture capital firms back the company. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://logrocket.com/careers
+        title: Careers | LogRocket
+        publisher: LogRocket
+        accessed: 2027-01-01
+        kind: company
+        quote: LogRocket is backed by leading VCs such as Matrix Partners and Battery Ventures, and has
+          experienced tremendous growth since launching in 2016
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says venture capital firms back it. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://logrocket.com/careers
+        title: Careers | LogRocket
+        publisher: LogRocket
+        accessed: 2027-01-01
+        kind: company
+        quote: LogRocket is backed by leading VCs such as Matrix Partners and Battery Ventures, and has
+          experienced tremendous growth since launching in 2016

@@ -1,0 +1,35 @@
+id: maximum-fun
+name: Maximum Fun
+country: US
+website: https://maximumfun.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: worker-owned cooperative
+    tags:
+      - cooperative
+      - employees
+    status: verified
+    summary: The site footer says the company is a worker-owned cooperative. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://maximumfun.org/about/
+        title: About | Maximum Fun
+        publisher: Maximum Fun
+        accessed: 2026-12-31
+        kind: company
+        quote: Maximum Fun Media Cooperative Corp. is a worker-owned cooperative.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - customer_funded
+    status: verified
+    summary: The home page says most revenue for its shows comes from members. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://maximumfun.org/
+        title: Maximum Fun | A worker-owned network of artist-owned shows supported – directly – by you!
+        publisher: Maximum Fun
+        accessed: 2026-12-31
+        kind: company
+        quote: The vast majority of revenue for MaxFun shows comes from Maximum Fun Members.

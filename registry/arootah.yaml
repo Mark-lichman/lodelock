@@ -1,0 +1,22 @@
+id: arootah
+name: Arootah
+country: US
+website: https://arootah.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The team page says the company's founder is its CEO. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://arootah.com/about/meet-the-team/
+        title: Meet the Arootah Team | Advisors & Staff
+        publisher: Arootah
+        accessed: 2027-01-01
+        kind: company
+        quote: Rich Bello is the Founder and CEO of Arootah, which he built to help alternative investment
+          organizations to elevate performance through talent, leadership, and disciplined
+          execution.

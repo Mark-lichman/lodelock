@@ -1,0 +1,21 @@
+id: veronica-beard
+name: Veronica Beard
+country: US
+website: https://veronicabeard.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission has been to create signature styles and outfits that fit
+      into its customers' lives. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://veronicabeard.com/
+        title: Veronica Beard® Official Site – Luxury Women’s Fashion
+        publisher: Veronica Beard
+        accessed: 2027-01-01
+        kind: company
+        quote: "From day one our mission has been simple: to create signature styles and creative outfits
+          that just click—into your wardrobe and into your life."

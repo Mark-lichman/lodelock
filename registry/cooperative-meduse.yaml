@@ -1,0 +1,21 @@
+id: cooperative-meduse
+name: Coopérative Méduse
+country: CA
+website: https://meduse.org
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The contact page says Méduse is a nonprofit organization. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://meduse.org/contact/
+        title: Nous joindre | Contactez Méduse à Québec
+        publisher: Coopérative Méduse
+        accessed: 2026-12-31
+        kind: company
+        quote: Veuillez noter que Méduse est un organisme à but non-lucratif qui n’est pas en mesure
+          financièrement de commanditer des événements.

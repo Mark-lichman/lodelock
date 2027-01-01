@@ -1,0 +1,20 @@
+id: grafana-labs
+name: Grafana Labs
+country: US
+website: https://grafana.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to help builders turn signals into action across their
+      business. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://grafana.com/about/grafana-labs/?pg=hp&plcmt=feature-marquee-3
+        title: About Grafana Labs | AI-powered observability | Grafana Labs
+        publisher: Grafana Labs
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission is simple: to help builders turn signals into action across their business."

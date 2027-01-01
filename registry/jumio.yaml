@@ -1,0 +1,37 @@
+id: jumio
+name: Jumio
+country: US
+website: https://jumio.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it is backed by Centana Growth Partners, Great Hill Partners and
+      Millennium Technology Value Partners. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.jumio.com/about/media-kit/
+        title: Media Resource Kit for ID Verification & AML Solutions | Jumio
+        publisher: Jumio
+        accessed: 2027-01-01
+        kind: company
+        quote: Jumio is backed by Centana Growth Partners, Great Hill Partners and Millennium Technology
+          Value Partners.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says growth equity investors back it. Checked against the company's page, read
+      in full on 2027-01-01.
+    sources:
+      - url: https://www.jumio.com/about/media-kit/
+        title: Media Resource Kit for ID Verification & AML Solutions | Jumio
+        publisher: Jumio
+        accessed: 2027-01-01
+        kind: company
+        quote: Jumio is backed by Centana Growth Partners, Great Hill Partners and Millennium Technology
+          Value Partners.

@@ -1,0 +1,51 @@
+id: university-of-michigan-credit-union
+name: University of Michigan Credit Union
+country: US
+website: https://www.umcu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned
+    tags:
+      - cooperative
+    status: verified
+    summary: The history page says the credit union has a member-owned structure. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.umcu.org/about/about-us/our-history
+        title: Our History | Michigan Credit Union History | UMCU
+        publisher: University of Michigan Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: This commitment is the foundation of our member-owned structure and drives the development of
+          our comprehensive suite of financial products and services.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The history page says the credit union has a member-owned structure. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.umcu.org/about/about-us/our-history
+        title: Our History | Michigan Credit Union History | UMCU
+        publisher: University of Michigan Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: This commitment is the foundation of our member-owned structure and drives the development of
+          our comprehensive suite of financial products and services.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - growth_culture
+    status: verified
+    summary: The culture page says the credit union supports its team members' professional growth.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.umcu.org/about/careers/culture
+        title: Culture | University of Michigan Credit Union Careers
+        publisher: University of Michigan Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: At UMCU, we empower our team members to own their careers, uncover their potential, and grow
+          professionally .

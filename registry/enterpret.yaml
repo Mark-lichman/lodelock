@@ -1,0 +1,67 @@
+id: enterpret
+name: Enterpret
+country: US
+website: https://enterpret.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it raised a Series A led by Canaan Partners, with other venture investors
+      participating. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.enterpret.com/company/facts
+        title: "Enterpret at a glance: what it is, pricing, and customers"
+        publisher: Enterpret
+        accessed: 2026-12-31
+        kind: company
+        quote: It raised a $20.8 million Series A led by Canaan Partners, with Kleiner Perkins, Peak XV
+          Partners, Wing Ventures, and Recall Capital participating.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company has raised venture funding from named investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.enterpret.com/company/facts
+        title: "Enterpret at a glance: what it is, pricing, and customers"
+        publisher: Enterpret
+        accessed: 2026-12-31
+        kind: company
+        quote: It raised a $20.8 million Series A led by Canaan Partners, with Kleiner Perkins, Peak XV
+          Partners, Wing Ventures, and Recall Capital participating.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The press page names a co-founder as CEO of the company. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.enterpret.com/company/press
+        title: Press · Enterpret
+        publisher: Enterpret
+        accessed: 2026-12-31
+        kind: company
+        quote: Varun Sharma, CEO and Cofounder of Enterpret is named as one of Pavilian's 50 CEOs to watch
+          in 2025.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states the belief behind the platform the company is building. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.enterpret.com/careers
+        title: Careers at Enterpret
+        publisher: Enterpret
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe everyone who shares feedback deserves to feel heard, and that companies that
+          understand their customers will win. So we’re building the platform that makes that
+          possible.

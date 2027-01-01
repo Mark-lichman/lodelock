@@ -1,0 +1,74 @@
+id: the-drivers-cooperative
+name: The Drivers Cooperative
+country: XX
+website: https://drivers.coop
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: driver-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The mission page says the platform is owned by its drivers, who have democratic control.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://drivers.coop/about-us
+        title: Our Mission — The Drivers Cooperative
+        publisher: The Drivers Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: That’s why The Drivers Cooperative has launched a new platform, owned by the drivers.
+      - url: https://drivers.coop/about-us
+        title: Our Mission — The Drivers Cooperative
+        publisher: The Drivers Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a driver-owned ridehailing cooperative in New York City. Drivers make more on each
+          trip, all profits go back to drivers, and drivers have democratic control over the
+          decisions that affect their lives.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The mission page says the platform is owned by its drivers. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://drivers.coop/about-us
+        title: Our Mission — The Drivers Cooperative
+        publisher: The Drivers Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: That’s why The Drivers Cooperative has launched a new platform, owned by the drivers.
+  capital_allocation:
+    value: profits go to drivers as dividends
+    tags:
+      - returns
+    status: verified
+    summary: The home page says profits go back to drivers as dividends. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://drivers.coop/
+        title: The Drivers Cooperative
+        publisher: The Drivers Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Members of The Drivers Cooperative make 8-10% more on each trip than on Uber and Lyft, and
+          profits go back to drivers as dividends.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The mission page states a goal of ending exploitative conditions in the for-hire vehicle
+      industry. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://drivers.coop/about-us
+        title: Our Mission — The Drivers Cooperative
+        publisher: The Drivers Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to end exploitative conditions in the for-hire vehicle industry through system
+          change– putting drivers in the driver’s seat of the platform economy.

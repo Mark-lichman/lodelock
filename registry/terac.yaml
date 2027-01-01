@@ -1,0 +1,21 @@
+id: terac
+name: Terac
+country: US
+website: https://terac.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company is there to connect human expertise to companies that need
+      it. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://terac.com/about
+        title: About - Efficiently Allocating the World's Labor | Terac
+        publisher: Terac
+        accessed: 2026-12-31
+        kind: company
+        quote: We're here to connect the most valuable resource in the world, human expertise, to the
+          companies desperate for that resource.

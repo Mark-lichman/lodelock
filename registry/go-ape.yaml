@@ -1,0 +1,65 @@
+id: go-ape
+name: Go Ape
+country: GB
+website: https://goape.co.uk
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The about page says the company is employee-owned and that everyone has a stake in its
+      success. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://goape.co.uk/about-us/
+        title: About Go Ape | Employee-Owned Adventure Company
+        publisher: Go Ape
+        accessed: 2026-12-31
+        kind: company
+        quote: As an employee-owned business, everyone has a stake in our success and a say in our future.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is employee-owned, which keeps it free of outside investor pressure.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://goape.co.uk/about-us/
+        title: About Go Ape | Employee-Owned Adventure Company
+        publisher: Go Ape
+        accessed: 2026-12-31
+        kind: company
+        quote: As an employee-owned business, everyone has a stake in our success and a say in our future.
+  mission_guardian:
+    value: Trust Board safeguards ethos and values
+    tags:
+      - present
+    status: verified
+    summary: The page describes a Trust Board that safeguards the company's ethos, values and culture,
+      alongside a Co-owner Council. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://goape.co.uk/about-us/
+        title: About Go Ape | Employee-Owned Adventure Company
+        publisher: Go Ape
+        accessed: 2026-12-31
+        kind: company
+        quote: Our Co-owner Council represents co-owners' views and influences leadership decisions, while
+          our Trust Board safeguards our ethos, values and culture and ensures obligations to
+          co-owners are met.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The page commits to creating worthwhile careers and treating everyone with fairness and
+      respect. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://goape.co.uk/about-us/
+        title: About Go Ape | Employee-Owned Adventure Company
+        publisher: Go Ape
+        accessed: 2026-12-31
+        kind: company
+        quote: We create worthwhile careers, treat everyone with fairness and respect, and work to leave our
+          corner of the forest better than we found it.

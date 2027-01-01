@@ -1,0 +1,74 @@
+id: interra-credit-union
+name: Interra Credit Union
+country: US
+website: https://www.interracu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The home page says the credit union is a member-owned financial cooperative. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.interracu.com/
+        title: Interra Credit Union | your financial family
+        publisher: Interra Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Interra Credit Union is a member-owned, not-for-profit financial cooperative (also called a
+          co-op).
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The home page says the credit union is not-for-profit. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.interracu.com/
+        title: Interra Credit Union | your financial family
+        publisher: Interra Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Interra Credit Union is a member-owned, not-for-profit financial cooperative (also called a
+          co-op).
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The home page says the credit union is owned by its members. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.interracu.com/
+        title: Interra Credit Union | your financial family
+        publisher: Interra Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Interra Credit Union is a member-owned, not-for-profit financial cooperative (also called a
+          co-op).
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The credit union states a mission to be its members' most trusted financial resource and
+      says it supports staff growth. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.interracu.com/about-us/history-mission
+        title: History & Mission | Interra Credit Union
+        publisher: Interra Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: The members’ needs are always top priority at Interra – it is our mission to be our members’
+          most trusted and valued financial resource.
+      - url: https://www.interracu.com/careers
+        title: Careers | Interra Credit Union
+        publisher: Interra Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We support your growth with training and mentorship and opportunities to grow - so you can
+          build a career to be proud of.

@@ -1,0 +1,55 @@
+id: sonatus
+name: Sonatus
+country: US
+website: https://www.sonatus.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The company says investors in the automotive, semiconductor and venture capital sectors
+      back it. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.sonatus.com/company/
+        title: About Sonatus | AI-Powered Software-Defined Vehicle Company
+        publisher: Sonatus
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 2018, Sonatus is backed by investors in the automotive, semiconductor, and venture
+          capital sectors, and its technology is deployed in more than 10 million vehicles globally,
+          spanning the full vehicle lifecycle.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: A company press release names a co-founder as CEO. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.sonatus.com/company/press-release/sonatus-collaborates-with-qualcomm-on-new-categories-of-in-vehicle-ai-use-cases-on-the-snapdragon-cockpit-elite-platform/
+        title: Sonatus Collaborates with Qualcomm on New Categories of In-Vehicle AI Use Cases on the
+          Snapdragon Cockpit Elite Platform | Sonatus
+        publisher: Sonatus
+        accessed: 2026-12-31
+        kind: company
+        quote: “Today’s automakers lack a practical way to build, deploy, and improve in-vehicle AI at
+          scale,” said Jeff Chou, co-founder and CEO of Sonatus.
+  market_pressure:
+    value: investor backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company says venture capital and industry investors back it. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.sonatus.com/company/
+        title: About Sonatus | AI-Powered Software-Defined Vehicle Company
+        publisher: Sonatus
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 2018, Sonatus is backed by investors in the automotive, semiconductor, and venture
+          capital sectors, and its technology is deployed in more than 10 million vehicles globally,
+          spanning the full vehicle lifecycle.

@@ -1,0 +1,22 @@
+id: picogrid
+name: Picogrid
+country: US
+website: https://picogrid.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The mission page states a mission to protect service members and civilians by making
+      critical systems work together. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://picogrid.com/mission
+        title: About | Picogrid
+        publisher: Picogrid
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to protect service members and civilians by making mission-critical systems
+          work as one—because speed and cohesion aren’t optional; they’re essential.

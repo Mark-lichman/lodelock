@@ -1,0 +1,66 @@
+id: come-as-you-are
+name: Come as You Are
+country: CA
+website: https://www.comeasyouare.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: worker-owned cooperative
+    tags:
+      - cooperative
+      - employees
+    status: verified
+    summary: The site says the business is a worker-owned co-operative. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.comeasyouare.com/pages/about-co-operatives
+        title: About Co-operatives – Come As You Are
+        publisher: Come as You Are
+        accessed: 2026-12-31
+        kind: company
+        quote: As a sex-positive, worker-owned co-operative, our sex-ethics are guided by our Core Values
+          and Culture, while our business ethics are inspired and governed by the co-operative
+          principles.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The site says the business is a worker-owned co-operative. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.comeasyouare.com/pages/about-co-operatives
+        title: About Co-operatives – Come As You Are
+        publisher: Come as You Are
+        accessed: 2026-12-31
+        kind: company
+        quote: As a sex-positive, worker-owned co-operative, our sex-ethics are guided by our Core Values
+          and Culture, while our business ethics are inspired and governed by the co-operative
+          principles.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The site states what the shop aims to provide and says it offers profit sharing, health
+      benefits and continuing education. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.comeasyouare.com/pages/about-us
+        title: About Come As You Are
+        publisher: Come as You Are
+        accessed: 2026-12-31
+        kind: company
+        quote: While most sex shops exist just to make money, we’re focused on providing an open,
+          judgment-free environment where anyone can discover and access paths to sexual health and
+          pleasure.
+      - url: https://www.comeasyouare.com/pages/core-values-culture
+        title: Core Values & Culture – Come As You Are
+        publisher: Come as You Are
+        accessed: 2026-12-31
+        kind: company
+        quote: In addition to profit sharing and health benefits, we support an extensive continuing
+          education program that encourages personal and professional growth, as well as in-store
+          workshops and a fully subsidized educational outreach program.

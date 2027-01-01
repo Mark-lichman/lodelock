@@ -1,0 +1,55 @@
+id: legionhealth
+name: Legionhealth
+country: US
+website: https://legionhealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The site says the company is backed by Y Combinator and lists a post on raising a Series A
+      round. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://legionhealth.com/careers
+        title: Careers at Legion Health | Join Our Team
+        publisher: Legionhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: A whole care team, organized around you. Backed by Y Combinator
+      - url: https://legionhealth.com/blog
+        title: Psychiatry &amp; Mental Health Blog | Legion Health
+        publisher: Legionhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Legion Health raises $17M Series A to make high-quality psychiatric care more accessible
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The blog lists a post on the company raising a Series A round. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://legionhealth.com/blog
+        title: Psychiatry &amp; Mental Health Blog | Legion Health
+        publisher: Legionhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Legion Health raises $17M Series A to make high-quality psychiatric care more accessible
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The careers page commits to transparent, competitive pay for its team. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://legionhealth.com/careers
+        title: Careers at Legion Health | Join Our Team
+        publisher: Legionhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe in transparent, competitive pay that reflects the expertise and impact of our
+          team.

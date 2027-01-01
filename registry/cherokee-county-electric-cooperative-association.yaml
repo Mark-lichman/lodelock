@@ -1,0 +1,64 @@
+id: cherokee-county-electric-cooperative-association
+name: Cherokee County Electric Cooperative Association
+country: US
+website: https://www.cceca.net
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned electric cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The company says it is a member-owned electric service provider. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cceca.net/member-services/member-benefits-resources/
+        title: Member Benefits &#038; Resources – Cherokee County Electric Cooperative
+        publisher: Cherokee County Electric Cooperative Association
+        accessed: 2026-12-31
+        kind: company
+        quote: CCECA is a member-owned electric service provider.
+  legal_purpose:
+    value: non-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The company describes itself as a non-profit enterprise. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cceca.net/member-services/member-benefits-resources/
+        title: Member Benefits &#038; Resources – Cherokee County Electric Cooperative
+        publisher: Cherokee County Electric Cooperative Association
+        accessed: 2026-12-31
+        kind: company
+        quote: Because CCECA is a non-profit enterprise, if any revenue remains after yearly costs have been
+          subtracted, it is ultimately returned to our members through the capital credits system.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company is owned by its members. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.cceca.net/member-services/member-benefits-resources/
+        title: Member Benefits &#038; Resources – Cherokee County Electric Cooperative
+        publisher: Cherokee County Electric Cooperative Association
+        accessed: 2026-12-31
+        kind: company
+        quote: CCECA is a member-owned electric service provider.
+  capital_allocation:
+    value: surplus returned to members
+    tags:
+      - returns
+    status: verified
+    summary: Revenue left after yearly costs is returned to members through capital credits. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cceca.net/member-services/member-benefits-resources/
+        title: Member Benefits &#038; Resources – Cherokee County Electric Cooperative
+        publisher: Cherokee County Electric Cooperative Association
+        accessed: 2026-12-31
+        kind: company
+        quote: Because CCECA is a non-profit enterprise, if any revenue remains after yearly costs have been
+          subtracted, it is ultimately returned to our members through the capital credits system.

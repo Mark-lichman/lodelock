@@ -1,0 +1,67 @@
+id: andesite
+name: Andesite
+country: US
+website: https://andesite.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company is backed by named investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://andesite.ai/careers/
+        title: Careers | Andesite
+        publisher: Andesite
+        accessed: 2026-12-31
+        kind: company
+        quote: We are backed by top investors like General Catalyst and Red Cell Partners, and are rapidly
+          scaling.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says venture investors back it. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://andesite.ai/careers/
+        title: Careers | Andesite
+        publisher: Andesite
+        accessed: 2026-12-31
+        kind: company
+        quote: We are backed by top investors like General Catalyst and Red Cell Partners, and are rapidly
+          scaling.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The company says it does not replace human talent and that its product helps cybersecurity
+      teams make decisions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://andesite.ai/
+        title: Andesite | The Human-AI SOC
+        publisher: Andesite
+        accessed: 2026-12-31
+        kind: company
+        quote: We don’t replace human talent and intelligence. We empower cybersecurity teams to make
+          critical decisions, assess threats, respond immediately, reduce risk, and focus on
+          prevention.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to build security products that support people who protect
+      others. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://andesite.ai/company/
+        title: Mission-driven security experts | Andesite
+        publisher: Andesite
+        accessed: 2026-12-31
+        kind: company
+        quote: We founded Andesite to build security products that support and empower those who work
+          protecting others.

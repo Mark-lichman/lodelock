@@ -1,0 +1,21 @@
+id: rivia
+name: Rivia
+country: CH
+website: https://www.rivia.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to fuel therapeutic innovations through AI and
+      technology. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rivia.com/careers
+        title: Careers at Rivia | Growth, Ownership, and Real Impact
+        publisher: Rivia
+        accessed: 2026-12-31
+        kind: company
+        quote: "At Rivia, we’re driven by a powerful mission: to fuel therapeutic innovations through the
+          power of AI and technology."

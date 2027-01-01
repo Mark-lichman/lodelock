@@ -1,0 +1,81 @@
+id: central-iowa-power-cooperative
+name: Central Iowa Power Cooperative
+country: US
+website: https://www.cipco.net
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: owned by member cooperatives
+    tags:
+      - cooperative
+    status: verified
+    summary: The company says it is owned by 13 member-owned rural electric cooperatives and
+      associations. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cipco.net/member-cooperatives
+        title: Member Cooperatives | Central Iowa Power Cooperative
+        publisher: Central Iowa Power Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: CIPCO is a cooperative owned by 13 member-owned rural electric cooperatives and associations
+          that together provide power to over 300,000 Iowans in 58 counties across Iowa.
+  market_pressure:
+    value: low, owned by member cooperatives
+    tags:
+      - low
+    status: verified
+    summary: The company says its member cooperatives own it. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://cipco.net/member-cooperatives
+        title: Member Cooperatives | Central Iowa Power Cooperative
+        publisher: Central Iowa Power Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: CIPCO is a cooperative owned by 13 member-owned rural electric cooperatives and associations
+          that together provide power to over 300,000 Iowans in 58 counties across Iowa.
+  legal_purpose:
+    value: not-for-profit cooperative
+    tags:
+      - nonprofit
+    status: verified
+    summary: The home page says the company is a not-for-profit electric cooperative. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cipco.net/
+        title: Home | Central Iowa Power Cooperative
+        publisher: Central Iowa Power Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a member-owned not-for-profit electric cooperative generating and transmitting power
+          to our 13 member-owned rural electric cooperatives and associations.
+  capital_allocation:
+    value: surplus returned to members
+    tags:
+      - returns
+    status: verified
+    summary: The company says earnings above the cost of service are returned to member systems and
+      patronage dividends. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cipco.net/cipco-glance
+        title: CIPCO At A Glance | Central Iowa Power Cooperative
+        publisher: Central Iowa Power Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: Earnings above the cost of providing electric service are returned to member systems and
+          patronage dividends.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that its mission is to provide member-owners with wholesale power and
+      services. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cipco.net/
+        title: Home | Central Iowa Power Cooperative
+        publisher: Central Iowa Power Cooperative
+        accessed: 2026-12-31
+        kind: company
+        quote: The mission of CIPCO is to provide Member-owners with wholesale power and services in a safe,
+          reliable and cost-effective manner.

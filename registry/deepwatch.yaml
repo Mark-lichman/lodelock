@@ -1,0 +1,22 @@
+id: deepwatch
+name: Deepwatch
+country: US
+website: https://deepwatch.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The company says its service combines AI-driven operations with human judgment and
+      accountability. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.deepwatch.com/about/
+        title: "Your Cybersecurity Partner: About Us | Deepwatch"
+        publisher: Deepwatch
+        accessed: 2026-12-31
+        kind: company
+        quote: By combining AI-driven operations with human judgment and accountability, organizations can
+          move faster, reduce operational burden, and improve security outcomes without sacrificing
+          transparency or control.

@@ -1,0 +1,21 @@
+id: infinity-foods-workers-co-operative
+name: Infinity Foods Workers Co-operative
+country: XX
+website: https://www.infinityfoodsretail.coop
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: worker co-operative, run by its workers
+    tags:
+      - cooperative
+    status: extracted
+    summary: The home page says the shop is democratically run by its workers. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.infinityfoodsretail.coop/
+        title: Foods - Infinity Foods
+        publisher: Infinity Foods Workers Co-operative
+        accessed: 2026-12-31
+        kind: company
+        quote: Democratically run by its workers.

@@ -1,0 +1,50 @@
+id: grailbio
+name: Grailbio
+country: US
+website: https://grail.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: publicly traded
+    tags:
+      - public
+    status: verified
+    summary: The story page calls the company an independent, publicly traded company. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://grail.com/about-us/
+        title: Our Story - GRAIL
+        publisher: Grailbio
+        accessed: 2026-12-31
+        kind: company
+        quote: We have worked to expand access and deepen clinical research as we embark on our next chapter
+          as an independent, publicly traded company.
+  market_pressure:
+    value: listed on a stock exchange
+    tags:
+      - high
+    status: verified
+    summary: The story page says the company is publicly traded. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://grail.com/about-us/
+        title: Our Story - GRAIL
+        publisher: Grailbio
+        accessed: 2026-12-31
+        kind: company
+        quote: We have worked to expand access and deepen clinical research as we embark on our next chapter
+          as an independent, publicly traded company.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The story page states the mission of detecting cancer early. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://grail.com/about-us/
+        title: Our Story - GRAIL
+        publisher: Grailbio
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to detect cancer early, when it can be cured.

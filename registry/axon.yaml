@@ -1,0 +1,48 @@
+id: axon
+name: Axon
+country: US
+website: https://axon.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: publicly listed (S&P 500)
+    tags:
+      - public
+    status: verified
+    summary: The careers page describes the company as an S&P 500 company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.axon.com/careers
+        title: "Join Axon: Career Opportunities - Axon.com"
+        publisher: Axon
+        accessed: 2026-12-31
+        kind: company
+        quote: Work at an S+P 500 Company that's on a mission to Protect Life.
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: verified
+    summary: The careers page describes the company as an S&P 500 company, which is a listed company.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.axon.com/careers
+        title: "Join Axon: Career Opportunities - Axon.com"
+        publisher: Axon
+        accessed: 2026-12-31
+        kind: company
+        quote: Work at an S+P 500 Company that's on a mission to Protect Life.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that its mission is to protect life. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.axon.com/
+        title: Axon | Protect Life - Axon.com
+        publisher: Axon
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission to Protect Life drives every decision we make.

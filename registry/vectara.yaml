@@ -1,0 +1,67 @@
+id: vectara
+name: Vectara
+country: US
+website: https://www.vectara.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page lists investors, including a venture firm that says it expanded its
+      investment. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.vectara.com/company/about-us
+        title: About — Vectara
+        publisher: Vectara
+        accessed: 2027-01-01
+        kind: company
+        quote: Vectara is on track to become the industry standard for turning complex, multimodal data into
+          the context agents need, and we are proud to expand our support and investment in this
+          journey. Alfred Chuang General Partner at Race Capital
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as CEO. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://www.vectara.com/company/about-us
+        title: About — Vectara
+        publisher: Vectara
+        accessed: 2027-01-01
+        kind: company
+        quote: Dr. Tallat Shafaat Co-Founder & CEO at Vectara
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page lists investors, including a venture firm that says it expanded its
+      investment. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.vectara.com/company/about-us
+        title: About — Vectara
+        publisher: Vectara
+        accessed: 2027-01-01
+        kind: company
+        quote: Vectara is on track to become the industry standard for turning complex, multimodal data into
+          the context agents need, and we are proud to expand our support and investment in this
+          journey. Alfred Chuang General Partner at Race Capital
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to help the world find meaning with generative AI.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.vectara.com/company/careers-and-culture
+        title: Careers and Culture — Vectara
+        publisher: Vectara
+        accessed: 2027-01-01
+        kind: company
+        quote: We are engineers, scientists, and problem-solvers on a mission to help the world find meaning
+          with GenAI.

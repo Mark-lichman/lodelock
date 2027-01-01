@@ -1,0 +1,73 @@
+id: alecto
+name: Alecto
+country: GB
+website: https://alectolegal.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it raised a seed round led by Insight Partners, with firstminute capital
+      among other investors. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://alectolegal.com/
+        title: "Alecto: law that keeps you moving"
+        publisher: Alecto
+        accessed: 2026-12-31
+        kind: company
+        quote: Alecto raises $20m Seed round led by Insight Partners
+      - url: https://alectolegal.com/careers
+        title: "Careers at Alecto: law, built the way it should be"
+        publisher: Alecto
+        accessed: 2026-12-31
+        kind: company
+        quote: $20M raised from investors including Insight Partners and firstminute capital, alongside
+          Mishcon de Reya and Simon Rogerson, founder of Octopus Group.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page attributes a statement to its Founder and CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://alectolegal.com/company
+        title: About Alecto
+        publisher: Alecto
+        speaker: William, Founder & CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: William Founder & CEO The smartest people I know make complex things simple. We built Alecto
+          to do that for law.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says it raised funding from venture investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://alectolegal.com/careers
+        title: "Careers at Alecto: law, built the way it should be"
+        publisher: Alecto
+        accessed: 2026-12-31
+        kind: company
+        quote: $20M raised from investors including Insight Partners and firstminute capital, alongside
+          Mishcon de Reya and Simon Rogerson, founder of Octopus Group.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The careers page states a mission to make the law accessible to everyone. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://alectolegal.com/careers
+        title: "Careers at Alecto: law, built the way it should be"
+        publisher: Alecto
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re an AI-native company on a mission to make the law accessible to everyone.

@@ -1,0 +1,65 @@
+id: stir-to-action
+name: Stir to Action
+country: GB
+website: https://www.stirtoaction.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: worker co-operative
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says the company is a worker co-operative, and team profiles describe directors as
+      co-owners. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.stirtoaction.com/
+        title: Stir to Action
+        publisher: Stir to Action
+        accessed: 2026-12-31
+        kind: company
+        quote: Stir to Action Ltd is a worker co-operative registered in England as a Company Limited by
+          Guarantee.
+      - url: https://www.stirtoaction.com/about
+        title: About
+        publisher: Stir to Action
+        accessed: 2026-12-31
+        kind: company
+        quote: She is a director and co-owner of Stir to Action.
+  market_pressure:
+    value: "low: a worker co-operative"
+    tags:
+      - low
+    status: verified
+    summary: The site says the company is a worker co-operative with directors who are co-owners.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.stirtoaction.com/
+        title: Stir to Action
+        publisher: Stir to Action
+        accessed: 2026-12-31
+        kind: company
+        quote: Stir to Action Ltd is a worker co-operative registered in England as a Company Limited by
+          Guarantee.
+      - url: https://www.stirtoaction.com/about
+        title: About
+        publisher: Stir to Action
+        accessed: 2026-12-31
+        kind: company
+        quote: She is a director and co-owner of Stir to Action.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The home page says the co-operative uses democratic ownership to transform economic
+      inequality, the climate emergency and wider society. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.stirtoaction.com/
+        title: Stir to Action
+        publisher: Stir to Action
+        accessed: 2026-12-31
+        kind: company
+        quote: An economic development co-operative using the power of democratic ownership to transform
+          economic inequality, the climate emergency, and wider society.

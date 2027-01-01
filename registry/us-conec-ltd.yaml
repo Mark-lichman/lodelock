@@ -1,0 +1,21 @@
+id: us-conec-ltd
+name: US Conec, Ltd.
+country: US
+website: https://www.usconec.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The overview page says the company was founded to expand the use of a multifiber connector
+      technology. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.usconec.com/about-us/company-overview
+        title: Company Overview
+        publisher: US Conec, Ltd.
+        accessed: 2027-01-01
+        kind: company
+        quote: The company was founded to expand the use of MT style multifiber technology through the
+          design, manufacturing and sales of high precision fiber optic components.

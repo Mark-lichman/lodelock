@@ -1,0 +1,36 @@
+id: synack
+name: Synack
+country: XX
+website: https://synack.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: extracted
+    summary: The company says its security researchers work alongside its agentic AI. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.synack.com/red-team/
+        title: The Synack Red Team | Synack
+        publisher: Synack
+        accessed: 2026-12-31
+        kind: company
+        quote: Synack Red Team researchers work alongside Sara, Synack’s agentic AI.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: extracted
+    summary: The about page says the company was created to bring adversarial thinking to enterprise
+      security. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.synack.com/about/
+        title: About Synack | Human + AI Penetration Testing
+        publisher: Synack
+        accessed: 2026-12-31
+        kind: company
+        quote: Founded in 2013 by former NSA cybersecurity operators, Synack was created to bring rigorous
+          adversarial thinking to modern enterprise security.

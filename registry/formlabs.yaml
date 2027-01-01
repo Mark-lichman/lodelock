@@ -1,0 +1,20 @@
+id: formlabs
+name: Formlabs
+country: US
+website: https://formlabs.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company says a co-founder is its CEO. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://formlabs.com/company/
+        title: About Formlabs | Formlabs
+        publisher: Formlabs
+        accessed: 2027-01-01
+        kind: company
+        quote: Max Lobovsky is co-founder and CEO of Formlabs.

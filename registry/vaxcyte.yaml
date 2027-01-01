@@ -1,0 +1,50 @@
+id: vaxcyte
+name: Vaxcyte
+country: US
+website: https://vaxcyte.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The home page gives the company's Nasdaq ticker. Checked against the company's page, read
+      in full on 2027-01-01.
+    sources:
+      - url: https://vaxcyte.com/
+        title: Homepage - Vaxcyte
+        publisher: Vaxcyte
+        accessed: 2027-01-01
+        kind: company
+        quote: "Vaxcyte, Inc. (Nasdaq: PCVX), a clinical-stage vaccine innovation company"
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: verified
+    summary: The company is listed on Nasdaq. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://vaxcyte.com/
+        title: Homepage - Vaxcyte
+        publisher: Vaxcyte
+        accessed: 2027-01-01
+        kind: company
+        quote: "Vaxcyte, Inc. (Nasdaq: PCVX), a clinical-stage vaccine innovation company"
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The mission page says the company works to engineer vaccines that protect people from
+      bacterial diseases. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://vaxcyte.com/mission/
+        title: Mission - Vaxcyte
+        publisher: Vaxcyte
+        accessed: 2027-01-01
+        kind: company
+        quote: We are on a global mission to engineer high-fidelity vaccines that protect humankind from the
+          consequences of bacterial diseases.

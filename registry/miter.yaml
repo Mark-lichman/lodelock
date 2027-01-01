@@ -1,0 +1,21 @@
+id: miter
+name: Miter
+country: US
+website: https://www.miter.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company exists to change low productivity in construction.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.miter.com/careers/
+        title: Miter Careers & Jobs | Join the Miter Team
+        publisher: Miter
+        accessed: 2026-12-31
+        kind: company
+        quote: In an age of gene editing and reusable rockets, construction is less productive today than it
+          was 30 years ago. We’re here to change that.

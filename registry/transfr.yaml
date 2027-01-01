@@ -1,0 +1,20 @@
+id: transfr
+name: Transfr
+country: US
+website: https://transfrinc.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company exists to help people discover career paths that fit them.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://transfrinc.com/about
+        title: About Us | Transfr
+        publisher: Transfr
+        accessed: 2026-12-31
+        kind: company
+        quote: Transfr exists to help people from all backgrounds discover career paths that truly fit them.

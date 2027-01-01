@@ -1,0 +1,41 @@
+id: dexory
+name: Dexory
+country: GB
+website: https://www.dexory.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is CEO. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://www.dexory.com/about-us
+        title: "About Dexory: our story, mission and leadership"
+        publisher: Dexory
+        accessed: 2027-01-01
+        kind: company
+        quote: Andrei Danescu is the co-founder and CEO of Dexory, a full-stack robotics and AI company
+          changing the logistics industry, transforming how warehouses are understood and operated.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company's mission and why it was started. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.dexory.com/about-us
+        title: "About Dexory: our story, mission and leadership"
+        publisher: Dexory
+        accessed: 2027-01-01
+        kind: company
+        quote: Making the physical world of logistics, intelligent and autonomous.
+      - url: https://www.dexory.com/about-us
+        title: "About Dexory: our story, mission and leadership"
+        publisher: Dexory
+        accessed: 2027-01-01
+        kind: company
+        quote: We started Dexory to close that gap and keep it closed.

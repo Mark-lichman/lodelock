@@ -1,0 +1,21 @@
+id: aevex
+name: AEVEX
+country: US
+website: https://aevex.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to design and scale autonomous systems for military advantage.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://aevex.com/who-we-are/
+        title: Who We Are | Our Mission, Vision, and Values
+        publisher: AEVEX
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to design, deliver, and scale autonomous systems that create a decisive
+          advantage in the modern battlespace.

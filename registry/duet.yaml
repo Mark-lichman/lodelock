@@ -1,0 +1,54 @@
+id: duet
+name: Duet
+country: XX
+website: https://joinduet.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page says the company was started because patients need better care and nurse
+      practitioners can deliver it; the site names a mission to reshape primary care. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://joinduet.com/about
+        title: About Duet | The Network Built for NP-Owned Primary Care
+        publisher: Duet
+        accessed: 2026-12-31
+        kind: company
+        quote: We started Duet because patients need better care, and NPs are the ones to deliver it.
+      - url: https://joinduet.com/
+        title: Duet | Practice Support for NP-Owned Primary Care Clinics
+        publisher: Duet
+        accessed: 2026-12-31
+        kind: company
+        quote: Join our mission to empower Nurse Practitioners as practice owners and reshape primary care
+          for all.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says it automates appointment recall to take work off front desks and that
+      its service is powered by people, not just AI. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://joinduet.com/
+        title: Duet | Practice Support for NP-Owned Primary Care Clinics
+        publisher: Duet
+        accessed: 2026-12-31
+        kind: company
+        quote: Front desks spend too much time chasing appointments. We automate recall to keep calendars
+          full and collect 5-star reviews from every visit hands-free.
+      - url: https://joinduet.com/
+        title: Duet | Practice Support for NP-Owned Primary Care Clinics
+        publisher: Duet
+        accessed: 2026-12-31
+        kind: company
+        quote: Powered by real humans, not just AI.

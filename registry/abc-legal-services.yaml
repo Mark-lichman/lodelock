@@ -1,0 +1,20 @@
+id: abc-legal-services
+name: ABC Legal Services
+country: US
+website: https://abclegal.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company began with the purpose of making service of process
+      simpler. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.abclegal.com/about
+        title: About ABC Legal | Our Story & Company
+        publisher: ABC Legal Services
+        accessed: 2027-01-01
+        kind: company
+        quote: "ABC Legal began in 1974 with a clear purpose: make service of process simpler."

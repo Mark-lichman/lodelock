@@ -1,0 +1,37 @@
+id: reactor
+name: Reactor
+country: US
+website: https://www.reactor.inc
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company has raised funding led by Lightspeed Venture Partners,
+      with participation from NVentures. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.reactor.inc/careers
+        title: Careers - Reactor
+        publisher: Reactor
+        accessed: 2026-12-31
+        kind: company
+        quote: We emerged from stealth in May 2026 and have raised $74M in funding led by Lightspeed Venture
+          Partners, with participation from NVentures (NVIDIA's venture arm) and more.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says it has raised venture funding. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.reactor.inc/careers
+        title: Careers - Reactor
+        publisher: Reactor
+        accessed: 2026-12-31
+        kind: company
+        quote: We emerged from stealth in May 2026 and have raised $74M in funding led by Lightspeed Venture
+          Partners, with participation from NVentures (NVIDIA's venture arm) and more.

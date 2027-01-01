@@ -1,0 +1,38 @@
+id: scaletech
+name: ScaleTech
+country: LT
+website: https://scaletech.lt
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founders lead
+    tags:
+      - leads
+    status: verified
+    summary: The home page presents the founders as the company's leadership. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://scaletech.lt/en/
+        title: ScaleTech — Product engineering partner | Software development company in Lithuania
+        publisher: ScaleTech
+        accessed: 2027-01-01
+        kind: company
+        quote: Leadership The founders behind ScaleTech Two operators who left large corporations in 2017 to
+          build a product partner they would have wanted to hire.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says why the founders started the company. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://scaletech.lt/en/about-us
+        title: About ScaleTech — the team behind the software | ScaleTech
+        publisher: ScaleTech
+        accessed: 2027-01-01
+        kind: company
+        quote: "ScaleTech was founded in 2017 by Laurynas and Darius — two friends who left large
+          corporations to build a company they would have wanted to hire: known for the quality of
+          its work, the dedication of its team and being a straight, reliable partner rather than a
+          faceless vendor."

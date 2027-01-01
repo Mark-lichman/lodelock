@@ -1,0 +1,51 @@
+id: vesta-innovations-inc
+name: Vesta Innovations Inc.
+country: US
+website: https://www.vesta.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company is backed by named venture investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.vesta.com/careers
+        title: Careers at Vesta
+        publisher: Vesta Innovations Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Andreessen Horowitz, Conversion Capital and Citi Ventures.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The careers page names venture investors that back the company. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.vesta.com/careers
+        title: Careers at Vesta
+        publisher: Vesta Innovations Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Andreessen Horowitz, Conversion Capital and Citi Ventures.
+  automation_stance:
+    product:
+      tags:
+        - sells_headcount_cuts
+    status: verified
+    summary: The about page says lenders use the AI agents to automate loan work, lower operating costs
+      and make fixed headcount flexible. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.vesta.com/about
+        title: About Vesta | Building the AI-Native Mortgage LOS
+        publisher: Vesta Innovations Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Lenders use them to automate almost everything from application through funding, lowering
+          operating costs, cutting processing times, and turning fixed headcount into elastic
+          capacity that flexes with demand.

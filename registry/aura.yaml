@@ -1,0 +1,37 @@
+id: aura
+name: Aura
+country: US
+website: https://auraframes.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page identifies a co-founder as CEO. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://auraframes.com/about-aura
+        title: Aura Digital Frames | This is Aura
+        publisher: Aura
+        speaker: Abdur Chowdhury, co-founder and CEO
+        accessed: 2027-01-01
+        kind: leader
+        quote: Aura brings those moments into everyday life, and we see a much bigger opportunity to help
+          families get more from the photos they already have, from smarter curation to new ways of
+          experiencing and sharing memories together." Abdur Chowdhury , co-founder and CEO
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to build technology that makes it easier to feel close to
+      loved ones. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://auraframes.com/about-aura
+        title: Aura Digital Frames | This is Aura
+        publisher: Aura
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to build technology that makes it easier to feel close to the people we love.

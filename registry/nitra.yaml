@@ -1,0 +1,61 @@
+id: nitra
+name: Nitra
+country: XX
+website: https://nitra.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The about page states a mission to create a more efficient healthcare system, and the
+      careers page says every employee is an owner who shares in the company's wins. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://nitra.com/about-us
+        title: About Us | Nitra
+        publisher: Nitra
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to create a more efficient healthcare system and the technology that makes it
+          possible.
+      - url: https://nitra.com/careers
+        title: Careers | Nitra | Nitra
+        publisher: Nitra
+        accessed: 2026-12-31
+        kind: company
+        quote: Everyone at Nitra is an owner. When the company wins, you win.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - call_center
+        - bookkeeping
+    status: verified
+    summary: The home page describes an AI front desk teammate that answers phones and schedules so the
+      practice team does not have to, and a back office that runs bills and books on its own.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://nitra.com/
+        title: Nitra | The Financial Home for Independent Medicine
+        publisher: Nitra
+        accessed: 2026-12-31
+        kind: company
+        quote: The teammate who answers, schedules, and verifies, so your team doesn't have to.
+      - url: https://nitra.com/
+        title: Nitra | The Financial Home for Independent Medicine
+        publisher: Nitra
+        accessed: 2026-12-31
+        kind: company
+        quote: Answers your phones in any language, 24/7, and verifies insurance before every visit.
+      - url: https://nitra.com/
+        title: Nitra | The Financial Home for Independent Medicine
+        publisher: Nitra
+        accessed: 2026-12-31
+        kind: company
+        quote: The back office that runs itself (bills, books, and expenses), so no one's reconciling at
+          midnight.

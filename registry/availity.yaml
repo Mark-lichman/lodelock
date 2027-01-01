@@ -1,0 +1,23 @@
+id: availity
+name: Availity
+country: XX
+website: https://www.availity.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: extracted
+    summary: The homepage says the company believes healthcare delivery should be more connected,
+      intelligent and seamless. Found by Claude on the company's own pages. Not yet read by a
+      maintainer.
+    sources:
+      - url: https://www.availity.com/
+        title: "Availity: The Nation’s Leading Healthcare Intelligence Network"
+        publisher: Availity
+        accessed: 2026-12-31
+        kind: company
+        quote: "At Availity, we believe healthcare delivery should be better: more connected, more
+          intelligent, and more seamless for everyone."

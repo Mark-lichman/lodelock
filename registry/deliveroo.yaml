@@ -1,0 +1,21 @@
+id: deliveroo
+name: Deliveroo
+country: XX
+website: https://deliveroo.co.uk
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: extracted
+    summary: The about page says the founder set out to bring the best local restaurants to people's
+      doors. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://deliveroo.co.uk/about-us
+        title: About us - Deliveroo
+        publisher: Deliveroo
+        accessed: 2026-12-31
+        kind: company
+        quote: He made it his personal mission to bring the best local restaurants direct to people’s doors.

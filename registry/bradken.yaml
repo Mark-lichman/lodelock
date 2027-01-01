@@ -1,0 +1,20 @@
+id: bradken
+name: Bradken
+country: AU
+website: https://www.bradken.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: subsidiary of Hitachi Construction Machinery
+    tags:
+      - parent
+    status: verified
+    summary: The governance page says the company is a wholly owned subsidiary of Hitachi Construction
+      Machinery. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bradken.com/about/management-and-governance
+        title: Management & Governance - Bradken
+        publisher: Bradken
+        accessed: 2026-12-31
+        kind: company
+        quote: Bradken is a wholly owned subsidiary of Hitachi Construction Machinery Co Ltd.

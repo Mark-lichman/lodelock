@@ -1,0 +1,66 @@
+id: pogo-technologies-inc
+name: Pogo Technologies, Inc.
+country: US
+website: https://www.joinpogo.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names venture firms and individual investors in the company. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.joinpogo.com/about
+        title: "About Pogo: Purchase-Verified Consumer Research"
+        publisher: Pogo Technologies, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Investors include Josh Buckley (Buckley Ventures), Mantis (The Chainsmokers), 20VC (Harry
+          Stebbings), Village Global, Lenny Rachitsky and the founders of Honey.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture investors. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.joinpogo.com/about
+        title: "About Pogo: Purchase-Verified Consumer Research"
+        publisher: Pogo Technologies, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Investors include Josh Buckley (Buckley Ventures), Mantis (The Chainsmokers), 20VC (Harry
+          Stebbings), Village Global, Lenny Rachitsky and the founders of Honey.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says one of the three founders serves as chief executive officer. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.joinpogo.com/about
+        title: "About Pogo: Purchase-Verified Consumer Research"
+        publisher: Pogo Technologies, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Pogo is a Brooklyn-based company founded in 2020 by Dom Wong, Oskar Melking and Shikhar
+          Mohan. Wong serves as chief executive officer, Melking leads product as chief product
+          officer and Mohan leads engineering as chief technology officer.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company was founded on the belief that people should earn from
+      their own data. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.joinpogo.com/careers
+        title: Careers at Pogo | Build the Future of Consumer Research
+        publisher: Pogo Technologies, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: "Pogo was founded on a simple belief: people should earn from their own data."

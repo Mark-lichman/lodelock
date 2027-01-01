@@ -1,0 +1,43 @@
+id: avanath
+name: Avanath
+country: US
+website: https://www.avanath.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder leads the company
+    tags:
+      - leads
+    status: verified
+    summary: The company's pages name its founder and say that person co-leads the management team.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.avanath.com/about/firm-history/
+        title: Firm History – Avanath Capital Management, LLC.
+        publisher: Avanath
+        accessed: 2027-01-01
+        kind: company
+        quote: Avanath ® was founded in 2007 by Daryl J. Carter and a core management team that included;
+          Jun Sakumoto, Ellen Guccione, Ben Finley, Tonya Barnes, and Kim Canada.
+      - url: https://www.avanath.com/about/overview/
+        title: Overview – Avanath Capital Management, LLC.
+        publisher: Avanath
+        accessed: 2027-01-01
+        kind: company
+        quote: Daryl J. Carter and John R. Williams lead an Avanath Capital management team that averages 25
+          years of industry experience.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded with a mission of transforming the affordable and workforce
+      housing sectors. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.avanath.com/about/firm-history/
+        title: Firm History – Avanath Capital Management, LLC.
+        publisher: Avanath
+        accessed: 2027-01-01
+        kind: company
+        quote: Avanath was founded with a mission of transforming the affordable and workforce housing
+          sectors by cost-effectively improving specific areas of resident experience.

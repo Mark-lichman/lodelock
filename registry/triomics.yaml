@@ -1,0 +1,83 @@
+id: triomics
+name: Triomics
+country: US
+website: https://triomics.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names venture investors, including Battery Ventures, Lightspeed, Nexus and Y
+      Combinator. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://triomics.com/about-us
+        title: Triomics | About us
+        publisher: Triomics
+        accessed: 2026-12-31
+        kind: company
+        quote: Our major investors include Battery Ventures, Lightspeed, Nexus and Y Combinator.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page names its venture investors. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://triomics.com/about-us
+        title: Triomics | About us
+        publisher: Triomics
+        accessed: 2026-12-31
+        kind: company
+        quote: Our major investors include Battery Ventures, Lightspeed, Nexus and Y Combinator.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page says how the company measures success and names changes it is working toward
+      for clinicians and patients. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://triomics.com/about-us
+        title: Triomics | About us
+        publisher: Triomics
+        accessed: 2026-12-31
+        kind: company
+        quote: We measure success by the work we take off care teams, the patients we help find the right
+          intervention, and the decisions we support with evidence.
+      - url: https://triomics.com/about-us
+        title: Triomics | About us
+        publisher: Triomics
+        accessed: 2026-12-31
+        kind: company
+        quote: Our ambition is bigger than any one workflow. Every clinician should walk into the visit
+          already informed. Every patient should have a fair shot at finding the right trial.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The site says its agents prepare pre-charting notes and trial worklists for care teams, and
+      that every output is cited and every workflow reviewable. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://triomics.com/
+        title: Triomics
+        publisher: Triomics
+        accessed: 2026-12-31
+        kind: company
+        quote: Every patient on the schedule has their expert-level snapshot assembled with current disease
+          status, treatment timeline, biomarkers andalong with the pre-charting note completed right
+          inside your workflow, leading to fewer 'pajama-time' hours.
+      - url: https://triomics.com/about-us
+        title: Triomics | About us
+        publisher: Triomics
+        accessed: 2026-12-31
+        kind: company
+        quote: Every model is bounded, every output is cited, every workflow is reviewable.

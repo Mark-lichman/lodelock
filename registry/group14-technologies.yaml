@@ -1,0 +1,54 @@
+id: group14-technologies
+name: Group14 Technologies
+country: US
+website: https://group14.technology
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture and corporate investor backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names venture capital and corporate investors in the company's funding
+      rounds. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://group14.technology/about-us/
+        title: Leaders in Advanced Battery Materials | About Us | Group14
+        publisher: Group14 Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Group14 raised an $18 million Series A led by Amperex Technologies Limited (ATL), with
+          participation from BASF Venture Capital, Cabot Corporation, Showa Denko (now Resonac), and
+          OVP Venture Partners.
+  founder_control:
+    value: a co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a person who founded the company as its CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://group14.technology/about-us/
+        title: Leaders in Advanced Battery Materials | About Us | Group14
+        publisher: Group14 Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: CEO, Co-Founder Rick has more than two decades of experience both in technology and in
+          management consulting. Before founding Group14, he co-founded and led EnerG2 as CEO
+          through its growth stages from 2003 until its acquisition by BASF in 2016.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says venture investors took part in its funding. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://group14.technology/about-us/
+        title: Leaders in Advanced Battery Materials | About Us | Group14
+        publisher: Group14 Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Group14 raised an $18 million Series A led by Amperex Technologies Limited (ATL), with
+          participation from BASF Venture Capital, Cabot Corporation, Showa Denko (now Resonac), and
+          OVP Venture Partners.

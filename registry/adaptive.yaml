@@ -1,0 +1,52 @@
+id: adaptive
+name: Adaptive
+country: US
+website: https://www.adaptive.build
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it is backed by Andreessen Horowitz, Emergence Capital and Tidemark.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.adaptive.build/careers
+        title: Careers at Adaptive · Build AI that powers the built world
+        publisher: Adaptive
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by · Andreessen Horowitz, Emergence Capital & Tidemark · $57M total funding
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is backed by venture investors. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.adaptive.build/careers
+        title: Careers at Adaptive · Build AI that powers the built world
+        publisher: Adaptive
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by · Andreessen Horowitz, Emergence Capital & Tidemark · $57M total funding
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - bookkeeping
+    status: verified
+    summary: The company says its AI agents keep project accounting current so teams can move faster
+      without adding accounting overhead. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.adaptive.build/
+        title: Adaptive | Agentic Financial Operations for Construction
+        publisher: Adaptive
+        accessed: 2026-12-31
+        kind: company
+        quote: They connect field updates with your financial systems in real time, so your team can move
+          faster without adding accounting overhead.

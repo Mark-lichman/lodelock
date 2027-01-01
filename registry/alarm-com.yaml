@@ -1,0 +1,34 @@
+id: alarm-com
+name: Alarm.com
+country: US
+website: https://alarm.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The about page says the company is publicly traded on Nasdaq. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://alarm.com/about-us/
+        title: Alarm.com | Meet the Platform Behind Your Security System
+        publisher: Alarm.com
+        accessed: 2026-12-31
+        kind: company
+        quote: "Alarm.com is an independent, publicly traded technology company (NASDAQ: ALRM)."
+  market_pressure:
+    value: listed on Nasdaq
+    tags:
+      - high
+    status: verified
+    summary: The about page says the company is publicly traded on Nasdaq. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://alarm.com/about-us/
+        title: Alarm.com | Meet the Platform Behind Your Security System
+        publisher: Alarm.com
+        accessed: 2026-12-31
+        kind: company
+        quote: "Alarm.com is an independent, publicly traded technology company (NASDAQ: ALRM)."

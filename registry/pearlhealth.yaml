@@ -1,0 +1,51 @@
+id: pearlhealth
+name: Pearlhealth
+country: US
+website: https://www.pearlhealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as CEO and says he leads the company as CEO and board
+      member. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pearlhealth.com/about
+        title: About Pearl Health | Leadership, mission, and board
+        publisher: Pearlhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Michael Kopko Co-Founder and CEO Michael leads Pearl Health as CEO and board member.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: verified
+    summary: The about page says the company started in Medicare and works toward care designed to keep
+      people well for every patient, provider and payer. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.pearlhealth.com/about
+        title: About Pearl Health | Leadership, mission, and board
+        publisher: Pearlhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: "We started in Medicare, where the need is most acute. Our vision is bigger: a future where
+          every patient, provider, and payer benefits from care designed to keep people well."
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+    status: verified
+    summary: The site footer says its platform supports clinician decision-making and does not replace
+      it. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pearlhealth.com/
+        title: Pearl Health | Value-Based Care for Medicare
+        publisher: Pearlhealth
+        accessed: 2026-12-31
+        kind: company
+        quote: The Pearl Platform empowers and enables independent clinician decision-making, never
+          replacing it.

@@ -12,8 +12,7 @@ mission_statement:
       accessed: 2026-12-26
       kind: company
       quote: Our mission is to unlock every team to ship trusted software at the speed of imagination.
-last_reviewed: 2026-12-26
-review: unreviewed
+last_reviewed: 2026-12-31
 signals:
   founder_mission:
     value: In the company's own words
@@ -24,7 +23,8 @@ signals:
       - values_trace
       - people_commitment
     status: extracted
-    summary: Found on the company's own pages by an AI read, and every quote matched its page word for word. No maintainer has read it yet.
+    summary: Found on the company's own pages by an AI read, and every quote matched its page word for
+      word. No maintainer has read it yet.
     sources:
       - url: https://about.gitlab.com/company/
         title: About GitLab - The Intelligent Orchestration Platform
@@ -37,13 +37,16 @@ signals:
         publisher: GitLab
         accessed: 2026-12-26
         kind: company
-        quote: Since the beginning, we've been firm believers in remote work, open source, DevSecOps, and iteration.
+        quote: Since the beginning, we've been firm believers in remote work, open source, DevSecOps, and
+          iteration.
       - url: https://about.gitlab.com/company/
         title: About GitLab - The Intelligent Orchestration Platform
         publisher: GitLab
         accessed: 2026-12-26
         kind: company
-        quote: We strive to create an all-remote environment where all team members around the world can show up as their full selves, contribute their best, feel their voices are heard and welcomed, and truly prioritize work-life balance.
+        quote: We strive to create an all-remote environment where all team members around the world can
+          show up as their full selves, contribute their best, feel their voices are heard and
+          welcomed, and truly prioritize work-life balance.
   automation_stance:
     product:
       tags:
@@ -53,14 +56,16 @@ signals:
         - software_engineering
         - qa_testing
     status: extracted
-    summary: Found on the company's own pages by an AI read, and every quote matched its page word for word. No maintainer has read it yet.
+    summary: Found on the company's own pages by an AI read, and every quote matched its page word for
+      word. No maintainer has read it yet.
     sources:
       - url: https://about.gitlab.com/
         title: GitLab - Speed with control for agentic software engineering
         publisher: GitLab
         accessed: 2026-12-26
         kind: company
-        quote: Teams orchestrate, agents execute, turning issues into merge requests, remediating vulnerabilities, and reviewing code, all inside the guardrails you set.
+        quote: Teams orchestrate, agents execute, turning issues into merge requests, remediating
+          vulnerabilities, and reviewing code, all inside the guardrails you set.
       - url: https://about.gitlab.com/
         title: GitLab - Speed with control for agentic software engineering
         publisher: GitLab
@@ -72,4 +77,33 @@ signals:
         publisher: GitLab
         accessed: 2026-12-26
         kind: company
-        quote: Our developers are experiencing meaningful productivity gains, freeing them up to focus on higher-value problem solving.
+        quote: Our developers are experiencing meaningful productivity gains, freeing them up to focus on
+          higher-value problem solving.
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The company page says GitLab Inc. became a publicly traded company on the Nasdaq Global
+      Market in 2021. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://about.gitlab.com/company/
+        title: About GitLab - The Intelligent Orchestration Platform
+        publisher: GitLab
+        accessed: 2026-12-31
+        kind: company
+        quote: "GitLab Inc. became a publicly traded company on the Nasdaq Global Market (NASDAQ: GTLB)"
+  market_pressure:
+    value: listed on a stock exchange
+    tags:
+      - high
+    status: verified
+    summary: The company page says GitLab is publicly traded on the Nasdaq Global Market. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://about.gitlab.com/company/
+        title: About GitLab - The Intelligent Orchestration Platform
+        publisher: GitLab
+        accessed: 2026-12-31
+        kind: company
+        quote: "GitLab Inc. became a publicly traded company on the Nasdaq Global Market (NASDAQ: GTLB)"

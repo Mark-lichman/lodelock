@@ -1,0 +1,75 @@
+id: procurement-sciences
+name: Procurement Sciences
+country: US
+website: https://procurementsciences.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company's financial support comes from venture capital firms. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.procurementsciences.com/about
+        title: About Us | Procurement Sciences
+        publisher: Procurement Sciences
+        accessed: 2026-12-31
+        kind: company
+        quote: Our financial support is sourced from distinguished venture capital firms renowned for their
+          achievements and expertise.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company states venture capital firms fund it. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.procurementsciences.com/about
+        title: About Us | Procurement Sciences
+        publisher: Procurement Sciences
+        accessed: 2026-12-31
+        kind: company
+        quote: Our financial support is sourced from distinguished venture capital firms renowned for their
+          achievements and expertise.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+        - augments_workers
+      helps:
+        - writing
+    status: verified
+    summary: The company says people guide and review the AI's work and that the product is not about
+      replacing people. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.procurementsciences.com/why-procurement-sciences
+        title: Why Procurement Sciences
+        publisher: Procurement Sciences
+        accessed: 2026-12-31
+        kind: company
+        quote: Our human-in-the-loop AI ensures that your people guide, manage, and review the AI’s work,
+          staying firmly in control of every decision.
+      - url: https://www.procurementsciences.com/why-procurement-sciences
+        title: Why Procurement Sciences
+        publisher: Procurement Sciences
+        accessed: 2026-12-31
+        kind: company
+        quote: This isn’t about replacing people—it’s about giving them the tools to level up, stay in
+          power, and achieve more than ever before.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to change the government contracting industry with AI. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.procurementsciences.com/about
+        title: About Us | Procurement Sciences
+        publisher: Procurement Sciences
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to revolutionize the Government Contracting industry with AI-driven solutions.

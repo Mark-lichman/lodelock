@@ -1,0 +1,50 @@
+id: clickhouse
+name: ClickHouse
+country: US
+website: https://clickhouse.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company story names venture firms that invested in it. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://clickhouse.com/company/our-story
+        title: Our Story | ClickHouse
+        publisher: ClickHouse
+        accessed: 2026-12-31
+        kind: company
+        quote: The company receives an initial $50M investment from Index Ventures and Benchmark Capital in
+          September.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The company news page identifies a co-founder as CEO. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://clickhouse.com/company/news
+        title: Latest news and press releases from ClickHouse | ClickHouse
+        publisher: ClickHouse
+        accessed: 2026-12-31
+        kind: company
+        quote: "Circle Sessions: Aaron Katz, Co-Founder + CEO at ClickHouse"
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company reports a funding round led by an investment firm. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://clickhouse.com/company/news
+        title: Latest news and press releases from ClickHouse | ClickHouse
+        publisher: ClickHouse
+        accessed: 2026-12-31
+        kind: company
+        quote: ClickHouse Raises $500 Million Series E Led by Goldman Sachs to Unify the Enterprise Data
+          Stack for the Agentic AI Era

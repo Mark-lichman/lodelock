@@ -1,0 +1,30 @@
+id: assembly-health
+name: Assembly Health
+country: US
+website: https://assembly.health
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The about page states the company's revenue cycle mission, and the careers page says it
+      wants staff to feel supported at work and outside of work. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://assembly.health/about-us/
+        title: About Us | Assembly Health
+        publisher: Assembly Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Mission-driven to optimize the revenue cycle process by delivering data-driven, integrated
+          solutions that allow providers to focus on care, not collections.
+      - url: https://assembly.health/careers/
+        title: Careers | Assembly Health
+        publisher: Assembly Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We want you to feel supported at work, enjoy your time outside of work, and be healthy
+          wherever you are.

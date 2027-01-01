@@ -1,0 +1,27 @@
+id: intellichoice-home-care
+name: IntelliChoice Home Care
+country: US
+website: https://choosebettercare.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states the company's mission in care and coverage. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://choosebettercare.com/
+        title: IDD & Private Duty Nursing Home Care in NC | IntelliChoice
+        publisher: IntelliChoice Home Care
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is simple, to be the best in the world at care and coverage.
+      - url: https://choosebettercare.com/
+        title: IDD & Private Duty Nursing Home Care in NC | IntelliChoice
+        publisher: IntelliChoice Home Care
+        accessed: 2026-12-31
+        kind: company
+        quote: Serving North Carolina families since 2009, with the mission to Serve with Compassion and
+          Excellence.

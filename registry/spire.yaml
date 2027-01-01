@@ -1,0 +1,22 @@
+id: spire
+name: Spire
+country: US
+website: https://spire.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: states its purpose
+    tags:
+      - states_purpose
+    status: verified
+    summary: The purpose page says the company wants its information to help make the world safer,
+      cleaner, more prosperous and more equitable. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://spire.com/our-purpose/
+        title: Our purpose - Spire Global
+        publisher: Spire
+        accessed: 2027-01-01
+        kind: company
+        quote: As a global, mission-driven company, Spire wants the information we collect and analyze to
+          help make our world a safer, cleaner, more prosperous and more equitable place.

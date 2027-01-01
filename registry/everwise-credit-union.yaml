@@ -1,0 +1,50 @@
+id: everwise-credit-union
+name: Everwise Credit Union
+country: US
+website: https://www.everwisecu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned credit union
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says Everwise is a member-owned credit union and does not answer to Wall Street
+      shareholders. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.everwisecu.com/about-us/why-everwise
+        title: Why Choose Everwise Credit Union | Indiana & Michigan
+        publisher: Everwise Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a member-owned credit union, we don’t answer to Wall Street shareholders.
+  market_pressure:
+    value: "low: member-owned"
+    tags:
+      - low
+    status: verified
+    summary: The site says the credit union is member-owned and profits go back to members. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.everwisecu.com/about-us/why-everwise
+        title: Why Choose Everwise Credit Union | Indiana & Michigan
+        publisher: Everwise Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a member-owned credit union, we don’t answer to Wall Street shareholders.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The values page says the credit union invests in its people so they feel supported and able
+      to grow. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.everwisecu.com/about-us/our-values
+        title: Our Values
+        publisher: Everwise Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our employee value proposition reflects that same belief: we invest in our people, so they
+          feel supported, empowered, and inspired to grow."

@@ -1,0 +1,23 @@
+id: armorcode-inc
+name: ArmorCode Inc.
+country: US
+website: https://www.armorcode.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company describes its mission as helping others build the safest software possible.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.armorcode.com/careers
+        title: Careers - ArmorCode
+        publisher: ArmorCode Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: In our mission to help others build the safest software possible, we’ve established powerful
+          communities within our workspaces and in the field, garnered recognition with top industry
+          awards, and of course—poured our hearts into a platform that solves the biggest problems
+          in application security and vulnerability management for customers of all kinds.

@@ -1,0 +1,34 @@
+id: recall
+name: Recall
+country: US
+website: https://www.recall.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company's Series B was led by Bessemer. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.recall.ai/about
+        title: About Recall.ai | AI Infrastructure for Conversations
+        publisher: Recall
+        accessed: 2026-12-31
+        kind: company
+        quote: total raised, Series B led by Bessemer
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The about page says the company raised a Series B led by Bessemer. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.recall.ai/about
+        title: About Recall.ai | AI Infrastructure for Conversations
+        publisher: Recall
+        accessed: 2026-12-31
+        kind: company
+        quote: total raised, Series B led by Bessemer

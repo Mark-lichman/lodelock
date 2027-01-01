@@ -1,0 +1,20 @@
+id: dn-llc
+name: DN LLC
+country: US
+website: https://www.dnllc.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that its purpose is to keep water safe, which it calls the world's most
+      precious resource. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.dnllc.com/who-we-are/purpose-mission-values/
+        title: Purpose, Mission, Values - DN
+        publisher: DN LLC
+        accessed: 2027-01-01
+        kind: company
+        quote: "We express this with our Purpose: We keep the world’s most precious resource safe."

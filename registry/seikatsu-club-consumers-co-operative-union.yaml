@@ -1,0 +1,51 @@
+id: seikatsu-club-consumers-co-operative-union
+name: Seikatsu Club Consumers' Co-operative Union
+country: XX
+website: https://seikatsuclub.coop
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: consumer co-operative run by its members
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the organization is a consumer co-operative that is not primarily
+      profit-seeking and is sustained by members who invest, use and run it. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://seikatsuclub.coop/about
+        title: 生活クラブについて｜生協の食材宅配 生活クラブ生協
+        publisher: Seikatsu Club Consumers' Co-operative Union
+        accessed: 2026-12-31
+        kind: company
+        quote: そのための「生活協同組合（生協）」は、営利を第一の目的とする事業体ではありません。組合員みんなが「出資・利用・運営」することによって成り立っています。
+  market_pressure:
+    value: low, member-owned co-op
+    tags:
+      - low
+    status: verified
+    summary: The about page describes a co-operative sustained by member investment, use and management
+      rather than a profit-first business. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://seikatsuclub.coop/about
+        title: 生活クラブについて｜生協の食材宅配 生活クラブ生協
+        publisher: Seikatsu Club Consumers' Co-operative Union
+        accessed: 2026-12-31
+        kind: company
+        quote: そのための「生活協同組合（生協）」は、営利を第一の目的とする事業体ではありません。組合員みんなが「出資・利用・運営」することによって成り立っています。
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states that the organization exists to improve its members' lives together.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://seikatsuclub.coop/about
+        title: 生活クラブについて｜生協の食材宅配 生活クラブ生協
+        publisher: Seikatsu Club Consumers' Co-operative Union
+        accessed: 2026-12-31
+        kind: company
+        quote: 生活クラブの目的は、自分たちの生活をみんなでよりよくしていくことです。

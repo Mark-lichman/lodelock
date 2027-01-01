@@ -1,0 +1,20 @@
+id: chromatic
+name: Chromatic
+country: US
+website: https://chromatic.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company's mission is to improve the UX of the internet. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.chromatic.com/company/about
+        title: About us • Chromatic
+        publisher: Chromatic
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to improve the UX of the internet

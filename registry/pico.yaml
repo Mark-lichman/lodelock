@@ -1,0 +1,21 @@
+id: pico
+name: Pico
+country: US
+website: https://pico.net
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a vision to be a global leader in integrated technology for financial
+      markets. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pico.net/about/
+        title: About | Pico
+        publisher: Pico
+        accessed: 2026-12-31
+        kind: company
+        quote: Our vision is to become the global leader in providing comprehensive, integrated technology
+          solutions across all global markets and asset classes.

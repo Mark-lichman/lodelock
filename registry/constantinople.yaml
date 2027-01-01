@@ -1,0 +1,21 @@
+id: constantinople
+name: Constantinople
+country: AU
+website: https://www.cxnpl.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: states its mission
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to power banks and help them offer better banking to
+      customers. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.cxnpl.com/about-us/why-constantinople
+        title: Why Constantinople | Constantinople
+        publisher: Constantinople
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to power the world’s banks, expand global GDP and enable our clients to offer
+          better banking for every customer.

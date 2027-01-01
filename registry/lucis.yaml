@@ -1,0 +1,21 @@
+id: lucis
+name: Lucis
+country: FR
+website: https://lucis.life
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company built its membership because understanding your body should
+      not be a privilege. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lucis.life/about
+        title: Our mission | Lucis
+        publisher: Lucis
+        accessed: 2026-12-31
+        kind: company
+        quote: Understanding your body should not be a privilege. That is why we built Lucis, a membership
+          that gives you a starting point to understand your biomarkers and build healthier habits.

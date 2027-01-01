@@ -1,0 +1,34 @@
+id: arx-robotics-gmbh
+name: ARX Robotics GmbH
+country: DE
+website: https://arx-robotics.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page carries a statement from a partner at an investment firm saying the firm
+      backs the company. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.arx-robotics.com/about-arx-robotics
+        title: About ARX Robotics
+        publisher: ARX Robotics GmbH
+        accessed: 2026-12-31
+        kind: company
+        quote: HV Capital is thrilled to back this exceptional team and their mission.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page carries a statement from a partner at an investment firm saying the firm
+      backs the company. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.arx-robotics.com/about-arx-robotics
+        title: About ARX Robotics
+        publisher: ARX Robotics GmbH
+        accessed: 2026-12-31
+        kind: company
+        quote: HV Capital is thrilled to back this exceptional team and their mission.

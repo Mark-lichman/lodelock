@@ -1,0 +1,50 @@
+id: m-kopa
+name: M-KOPA
+country: GB
+website: https://www.m-kopa.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The site says the company is backed by venture capital and financial investors. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.m-kopa.com/
+        title: M-KOPA | Smart Phone, Smart Money, Smart Choice
+        publisher: M-KOPA
+        accessed: 2026-12-31
+        kind: company
+        quote: We're backed by some of the leading venture capital and financial investors from around the
+          globe.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company is backed by venture capital investors. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.m-kopa.com/
+        title: M-KOPA | Smart Phone, Smart Money, Smart Choice
+        publisher: M-KOPA
+        accessed: 2026-12-31
+        kind: company
+        quote: We're backed by some of the leading venture capital and financial investors from around the
+          globe.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its mission is to make financing for everyday essentials accessible to
+      everyone. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.m-kopa.com/about
+        title: About Us | M-KOPA
+        publisher: M-KOPA
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make financing for everyday essentials accessible to everyone.

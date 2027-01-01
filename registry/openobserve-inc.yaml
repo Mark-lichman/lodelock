@@ -1,0 +1,22 @@
+id: openobserve-inc
+name: OpenObserve Inc.
+country: US
+website: https://www.openobserve.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded to make observability more accessible, complete
+      and cost-effective. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://openobserve.ai/about/
+        title: About OpenObserve | Modern Observability Platform
+        publisher: OpenObserve Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: "OpenObserve was founded in 2022 to make observability more accessible, complete, and
+          cost-effective: an open source platform that unifies logs, metrics, and traces while
+          dramatically reducing storage costs."

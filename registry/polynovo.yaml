@@ -1,0 +1,21 @@
+id: polynovo
+name: PolyNovo
+country: AU
+website: https://polynovo.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states a mission to bring disruptive technologies to market to improve
+      patient outcomes. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://polynovo.com/company/
+        title: PolyNovo | Delivering innovative products that Impact Patients&#039; Lives
+        publisher: PolyNovo
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to innovate and bring disruptive technologies to market by partnering with the
+          best minds to improve patient outcomes and reimagine the standard of care.

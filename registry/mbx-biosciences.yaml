@@ -1,0 +1,21 @@
+id: mbx-biosciences
+name: MBX Biosciences
+country: US
+website: https://mbxbio.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to transform the lives of people with endocrine and
+      metabolic disorders. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://mbxbio.com/
+        title: Home - MBX Biosciences
+        publisher: MBX Biosciences
+        accessed: 2026-12-31
+        kind: company
+        quote: OUR MISSION IS TO TRANSFORM THE LIVES OF PEOPLE IMPACTED BY ENDOCRINE AND METABOLIC DISORDERS
+          THROUGH PRECISION PEPTIDES.

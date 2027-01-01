@@ -1,0 +1,75 @@
+id: radai
+name: Radai
+country: US
+website: https://www.radai.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page timeline lists Series B and Series C rounds led by venture investors.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.radai.com/about
+        title: About Rad AI
+        publisher: Radai
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised $50M in Series B funding, led by Khosla Ventures
+      - url: https://www.radai.com/about
+        title: About Rad AI
+        publisher: Radai
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised $60M in Series C funding, led by Transformation Capital
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page lists venture funding rounds. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.radai.com/about
+        title: About Rad AI
+        publisher: Radai
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised $50M in Series B funding, led by Khosla Ventures
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says a radiologist co-founded the company after seeing rising volumes,
+      interruptions and repetitive work firsthand. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.radai.com/
+        title: Radiology AI Platform for Reporting &amp; Follow-Up | Rad AI
+        publisher: Radai
+        accessed: 2026-12-31
+        kind: company
+        quote: Rad AI was co-founded in 2018 by Jeff Chang, MD, a practicing radiologist who experienced the
+          impact of rising volumes, constant interruptions and repetitive workflows firsthand. So,
+          he built a better way.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The home page says its product helps radiologists write reports faster inside their
+      existing workflow. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.radai.com/
+        title: Radiology AI Platform for Reporting &amp; Follow-Up | Rad AI
+        publisher: Radai
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, Rad AI helps thousands of radiologists generate accurate, personalized reports up to
+          50% faster within the workflow they already use, continuously refined in partnership with
+          radiologists.

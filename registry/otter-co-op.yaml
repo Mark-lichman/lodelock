@@ -1,0 +1,53 @@
+id: otter-co-op
+name: Otter Co-op
+country: XX
+website: https://www.otterco-op.crs
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: member-owned co-operative
+    tags:
+      - cooperative
+    status: verified
+    summary: The membership page says members are owners with a part in the democratic process. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.otterco-op.crs/sites/otter/membership/detail/become-a-member
+        title: Become a Member | Otter Co-op
+        publisher: Otter Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: Members are owners. They have the ability to participate in the democratic process at their
+          local association’s annual meeting, which includes asking questions, proposing/voting on
+          resolutions, becoming a board member and electing board members.
+  market_pressure:
+    value: "low: owned by its members"
+    tags:
+      - low
+    status: verified
+    summary: The membership page says members are owners and receive a portion of profits. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.otterco-op.crs/sites/otter/membership/detail/become-a-member
+        title: Become a Member | Otter Co-op
+        publisher: Otter Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: As owners, members also receive a portion of any profits earned by their local co-operative
+          association.
+  capital_allocation:
+    value: shares a portion of profits with members
+    tags:
+      - balanced
+    status: verified
+    summary: The membership page says members receive a portion of the profits of their local
+      co-operative. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.otterco-op.crs/sites/otter/membership/detail/become-a-member
+        title: Become a Member | Otter Co-op
+        publisher: Otter Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: As owners, members also receive a portion of any profits earned by their local co-operative
+          association.

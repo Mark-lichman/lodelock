@@ -1,0 +1,21 @@
+id: union-technologies
+name: Union Technologies
+country: US
+website: https://union.tech
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states it exists to reindustrialize America's defense manufacturing base.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://union.tech/about/
+        title: About – UNION Technologies
+        publisher: Union Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: At UNION, we exist to reindustrialize America’s defense backbone and restore manufacturing as
+          a pillar of national power.

@@ -1,0 +1,21 @@
+id: uberall
+name: Uberall
+country: DE
+website: https://uberall.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: The careers page says the company is an AI-first organisation with a person reviewing and
+      making hiring decisions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://uberall.com/en-us/company/careers
+        title: Careers | Uberall
+        publisher: Uberall
+        accessed: 2026-12-31
+        kind: company
+        quote: We are an AI-first organisation and we think there are lots of benefits associated with AI,
+          but we have a human approach to hiring.

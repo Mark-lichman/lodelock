@@ -1,0 +1,37 @@
+id: mg-properties
+name: MG Properties
+country: US
+website: https://mgproperties.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company identifies its founder as CEO. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://mgproperties.com/about-us/leadership/
+        title: Our Team | Multifamily Leadership | Multifamily Investment Team
+        publisher: MG Properties
+        accessed: 2027-01-01
+        kind: company
+        quote: Mark Gleiberman is the founder and CEO of MG Properties, a leading real estate investment
+          firm that currently owns and operates over 32,000 apartment units totaling over $10
+          Billion in value across six western states.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded with the mission to enrich communities. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://mgproperties.com/about-us/news/mg-properties-strengthens-pacific-northwest-portfolio-with-58-million-acquisition-of-the-knoll-in-redmond-wa/
+        title: MG Properties | Multifamily News | Apartment Property Management
+        publisher: MG Properties
+        accessed: 2027-01-01
+        kind: company
+        quote: Headquartered in San Diego, California, MG Properties was founded in 1992 by Mark Gleiberman
+          with the mission to enrich communities.

@@ -1,0 +1,48 @@
+id: sereact
+name: Sereact
+country: DE
+website: https://sereact.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page announces a Series B round led by a named investor. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://sereact.ai/
+        title: One Brain. Any Robot. | Sereact
+        publisher: Sereact
+        accessed: 2026-12-31
+        kind: company
+        quote: $116M Series B - led by Headline
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company announces an investor-led Series B round. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://sereact.ai/
+        title: One Brain. Any Robot. | Sereact
+        publisher: Sereact
+        accessed: 2026-12-31
+        kind: company
+        quote: $116M Series B - led by Headline
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states a mission to connect artificial intelligence with physical
+      execution. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://sereact.ai/company
+        title: About Sereact
+        publisher: Sereact
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to bridge the gap between artificial intelligence and physical execution.

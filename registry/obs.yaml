@@ -1,0 +1,48 @@
+id: obs
+name: Obs
+country: NO
+website: https://www.obs.no
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: part of the member-owned Coop group
+    tags:
+      - cooperative
+      - parent
+    status: extracted
+    summary: The site says Obs is part of the Coop family and refers to Coop members as co-owners. Found
+      by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.obs.no/om-oss/coop-kjeder
+        title: Coop kjeder | Obs.no
+        publisher: Obs
+        accessed: 2026-12-31
+        kind: company
+        quote: I Obs er vi stolte av å være en del av Coop-familien!
+      - url: https://www.obs.no/om-oss/coop-medlem
+        title: Coop medlem | Obs.no
+        publisher: Obs
+        accessed: 2026-12-31
+        kind: company
+        quote: Som medeier i Coop får du unike medlemsfordeler som kan spare deg for tusenvis av kroner.
+  market_pressure:
+    value: "low: member-owned cooperative group"
+    tags:
+      - low
+    status: extracted
+    summary: The site says Obs is part of the Coop family, whose members are co-owners. Found by Claude
+      on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.obs.no/om-oss/coop-medlem
+        title: Coop medlem | Obs.no
+        publisher: Obs
+        accessed: 2026-12-31
+        kind: company
+        quote: Som medeier i Coop får du unike medlemsfordeler som kan spare deg for tusenvis av kroner.
+      - url: https://www.obs.no/om-oss/coop-kjeder
+        title: Coop kjeder | Obs.no
+        publisher: Obs
+        accessed: 2026-12-31
+        kind: company
+        quote: I Obs er vi stolte av å være en del av Coop-familien!

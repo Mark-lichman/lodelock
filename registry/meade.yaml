@@ -1,0 +1,22 @@
+id: meade
+name: Meade
+country: US
+website: https://meadeengineering.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to inspire engineering excellence and offer engineering
+      solutions. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://meadeengineering.com/careers
+        title: Meade
+        publisher: Meade
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to inspire engineering excellence, fueled by individuals committed to positive
+          change, as we work to offer exceptional engineering solutions that propel the
+          interconnectedness of our world.

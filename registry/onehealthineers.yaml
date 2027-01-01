@@ -1,0 +1,90 @@
+id: onehealthineers
+name: Onehealthineers
+country: DE
+website: https://www.siemens-healthineers.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed stock corporation
+    tags:
+      - public
+    status: extracted
+    summary: The governance page says German listed stock corporations publish a yearly governance
+      statement, and presents the one for Siemens Healthineers AG. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.siemens-healthineers.com/investor-relations/corporate-governance
+        title: Corporate Governance
+        publisher: Onehealthineers
+        accessed: 2026-12-31
+        kind: company
+        quote: German listed stock corporations shall annually execute and publish a Corporate Governance
+          Statement, parent companies also for the group. This statement combines the Corporate
+          Governance Statement of Siemens Healthineers AG pursuant to Section 289f of the German
+          Commercial Code and the Group Statement on Corporate Governance pursuant to Section 315d
+          of the German Commercial Code.
+  market_pressure:
+    value: high (listed company)
+    tags:
+      - high
+    status: extracted
+    summary: The governance page presents the company's statement as that of a German listed stock
+      corporation. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.siemens-healthineers.com/investor-relations/corporate-governance
+        title: Corporate Governance
+        publisher: Onehealthineers
+        accessed: 2026-12-31
+        kind: company
+        quote: German listed stock corporations shall annually execute and publish a Corporate Governance
+          Statement, parent companies also for the group. This statement combines the Corporate
+          Governance Statement of Siemens Healthineers AG pursuant to Section 289f of the German
+          Commercial Code and the Group Statement on Corporate Governance pursuant to Section 315d
+          of the German Commercial Code.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - bold_goal
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The company pages state an aim of better care for patients everywhere, a 2030 patient
+      touchpoint target, and commitments to employee belonging and lifelong learning. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.siemens-healthineers.com/company
+        title: Our company
+        publisher: Onehealthineers
+        accessed: 2026-12-31
+        kind: company
+        quote: We aspire to create better outcomes and experiences for patients no matter where they live or
+          what they are facing.
+      - url: https://www.siemens-healthineers.com/company
+        title: Our company
+        publisher: Onehealthineers
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe everyone should have access to high-quality and individualized care.
+      - url: https://www.siemens-healthineers.com/company/sustainability
+        title: Our commitment to sustainability
+        publisher: Onehealthineers
+        accessed: 2026-12-31
+        kind: company
+        quote: 3.3 billion patient touchpoints worldwide by 2030, with 1.25 billion in low- and middle-
+          income countries.
+      - url: https://www.siemens-healthineers.com/company/sustainability
+        title: Our commitment to sustainability
+        publisher: Onehealthineers
+        accessed: 2026-12-31
+        kind: company
+        quote: We foster a culture where every Healthineer can belong, keep growing, and contribute their
+          strengths to the work we do and the impact we seek to create.
+      - url: https://www.siemens-healthineers.com/company
+        title: Our company
+        publisher: Onehealthineers
+        accessed: 2026-12-31
+        kind: company
+        quote: We emphasize lifelong learning as the best basis for decision making fostering creativity,
+          out of box thinking as well as continuous development.

@@ -1,0 +1,20 @@
+id: snyk
+name: Snyk
+country: US
+website: https://snyk.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to make the digital world a safer place. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://snyk.io/about/
+        title: About Snyk | Snyk
+        publisher: Snyk
+        accessed: 2026-12-31
+        kind: company
+        quote: Join us on our mission to make the digital world a safer place and secure the future of AI.

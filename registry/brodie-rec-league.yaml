@@ -1,0 +1,34 @@
+id: brodie-rec-league
+name: Brodie Rec League
+country: CA
+website: https://www.brodierec.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The home page message is signed by the founder as CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.brodierec.com/
+        title: Brodie® | The Best Rec Basketball League in the World
+        publisher: Brodie Rec League
+        accessed: 2026-12-31
+        kind: company
+        quote: Welcome home. Connor Renton, Founder & CEO
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - long_term_intent
+    status: verified
+    summary: The careers page says the company thinks in decades rather than quarters. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.brodierec.com/company/people-culture-careers
+        title: Careers at Brodie | Rec Basketball Jobs in Canada & the US
+        publisher: Brodie Rec League
+        accessed: 2026-12-31
+        kind: company
+        quote: We think in decades, not quarters.

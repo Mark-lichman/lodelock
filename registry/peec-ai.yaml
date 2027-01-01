@@ -1,0 +1,34 @@
+id: peec-ai
+name: Peec AI
+country: DE
+website: https://peec.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company raised capital from investors including 20VC and
+      Singular. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://peec.ai/careers
+        title: "Careers at Peec AI: Jobs in Berlin & New York"
+        publisher: Peec AI
+        accessed: 2026-12-31
+        kind: company
+        quote: We’ve raised $40M in capital from top-tier investors, including 20VC and Singular.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states it has raised capital from investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://peec.ai/careers
+        title: "Careers at Peec AI: Jobs in Berlin & New York"
+        publisher: Peec AI
+        accessed: 2026-12-31
+        kind: company
+        quote: We’ve raised $40M in capital from top-tier investors, including 20VC and Singular.

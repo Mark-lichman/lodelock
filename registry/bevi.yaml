@@ -1,0 +1,23 @@
+id: bevi
+name: Bevi
+country: US
+website: https://bevi.co
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The mission page states a goal of making the beverage industry more sustainable by
+      eliminating single-use bottles. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://bevi.co/our-mission/
+        title: Our Mission - Bevi
+        publisher: Bevi
+        accessed: 2027-01-01
+        kind: company
+        quote: Bevi is on a mission to make the beverage industry more sustainable by eliminating single-use
+          bottles.

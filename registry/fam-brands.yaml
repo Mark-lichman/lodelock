@@ -1,0 +1,38 @@
+id: fam-brands
+name: FAM Brands
+country: US
+website: https://fambrands.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: family-owned
+    tags:
+      - family
+    status: verified
+    summary: The careers page says the company is family owned and operated. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fambrands.com/pages/careers
+        title: Careers
+        publisher: FAM Brands
+        accessed: 2026-12-31
+        kind: company
+        quote: Family owned and operated, FAM is committed to enhancing the lives of our consumers,
+          developing lasting client relationships, and promoting the highest quality products for
+          our customers and partners.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of making quality apparel accessible to everyone. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fambrands.com/
+        title: FAM Brands
+        publisher: FAM Brands
+        accessed: 2026-12-31
+        kind: company
+        quote: With the capacity to produce over 75 million units per year, our mission continues to be
+          making top-quality apparel accessible to everyone at an impressive value and an
+          irresistible price.

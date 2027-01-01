@@ -1,0 +1,52 @@
+id: benchling
+name: Benchling
+country: US
+website: https://www.benchling.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - growth_culture
+    status: verified
+    summary: The about page states the mission to unlock the power of biotechnology, and the careers
+      page names a future with less disease and greater sustainability and commits to helping staff
+      grow. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.benchling.com/about-us
+        title: About Benchling
+        publisher: Benchling
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to unlock the power of biotechnology
+      - url: https://www.benchling.com/careers
+        title: Careers at Benchling
+        publisher: Benchling
+        accessed: 2026-12-31
+        kind: company
+        quote: Whether you come from science, tech, business, or other fields, we’re all here to build a
+          future with less disease and greater sustainability.
+      - url: https://www.benchling.com/careers
+        title: Careers at Benchling
+        publisher: Benchling
+        accessed: 2026-12-31
+        kind: company
+        quote: Benchlings are insatiable learners who approach life with a growth mindset. We help each
+          other grow as we build this company together.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The home page says its agent teams run R&D workflows guided by the customer's scientists.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.benchling.com/
+        title: Infinite program team for R&amp;D | Benchling
+        publisher: Benchling
+        accessed: 2026-12-31
+        kind: company
+        quote: Science Foundries are teams of agents that run a complete R&D workflow, guided by your
+          scientists.

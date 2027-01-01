@@ -1,0 +1,60 @@
+id: dearestcare
+name: Dearestcare
+country: XX
+website: https://www.dearestcare.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed (seed)
+    tags:
+      - venture
+    status: extracted
+    summary: The careers page lists $15m+ in seed funding and says the company is backed by top
+      investors. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.dearestcare.com/en/careers
+        title: Careers | Dearest
+        publisher: Dearestcare
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by top investors
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The careers page says the company is backed by investors through seed funding. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.dearestcare.com/en/careers
+        title: Careers | Dearest
+        publisher: Dearestcare
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by top investors
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The CEO says the company grew from advocating for a family member's cancer care and exists
+      so no patient or family navigates healthcare alone. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.dearestcare.com/en/about
+        title: About Us | Dearest
+        publisher: Dearestcare
+        speaker: Arian Razzaghi, CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: Dearest Care was born from personal experience. After advocating for my mother's cancer with
+          all the insurance challenges, misdiagnoses, and countless care decisions, I saw how
+          overwhelming healthcare can be.
+      - url: https://www.dearestcare.com/en/about
+        title: About Us | Dearest
+        publisher: Dearestcare
+        speaker: Arian Razzaghi, CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: We built Dearest Care so no patient or family has to navigate it alone.

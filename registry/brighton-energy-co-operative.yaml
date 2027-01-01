@@ -1,0 +1,25 @@
+id: brighton-energy-co-operative
+name: Brighton Energy Co-operative
+country: XX
+website: https://www.brightonenergy.org.uk
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  legal_purpose:
+    value: community benefit society
+    tags:
+      - benefit_corp
+    status: extracted
+    summary: The footer says Brighton Energy Coop trades as Brighton Energy Ltd, a Community Benefit
+      Society registered under the 2014 Act. Found by Claude on the company's own pages. Not yet
+      read by a maintainer.
+    sources:
+      - url: https://www.brightonenergy.org.uk/
+        title: Brighton Energy Cooperative | Community Energy Investment - Clean Energy for the People
+        publisher: Brighton Energy Co-operative
+        accessed: 2026-12-31
+        kind: company
+        quote: Brighton Energy Coop is the trading name of Brighton Energy Ltd, a Community Benefit Society
+          registered under the Co-operative and Community Benefit Societies Act 2014, registered
+          with the Financial Conduct Authority No 31107R and at Flat 7, 47 Montpelier Rd, Brighton,
+          East Susex, BN1 3BA.

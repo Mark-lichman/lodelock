@@ -1,0 +1,37 @@
+id: code-for-america
+name: Code for America
+country: US
+website: https://codeforamerica.org
+last_reviewed: 2027-01-01
+signals:
+  legal_purpose:
+    value: 501(c)(3) nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The organization says it is a 501(c)(3) charitable organization. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://codeforamerica.org/
+        title: Code for America
+        publisher: Code for America
+        accessed: 2027-01-01
+        kind: company
+        quote: Code for America Labs, Inc. is a non-partisan, non-political 501(c)(3) charitable
+          organization.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The organization states that it believes government at all levels should work well for
+      everyone. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://codeforamerica.org/about-us/
+        title: About us — Code for America
+        publisher: Code for America
+        accessed: 2027-01-01
+        kind: company
+        quote: We’re a passionate, mission-driven team that believes government at all levels can and should
+          work well for everyone.

@@ -1,0 +1,21 @@
+id: gfiber
+name: GFiber
+country: US
+website: https://gfiber.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to deliver fast, reliable, fairly priced and open internet
+      service. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://gfiber.com/about-us/
+        title: gFiber Facts | Google Fiber
+        publisher: GFiber
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to deliver fast, reliable, fairly-priced and open internet service — using the
+          best technologies, methods and people to accomplish that.

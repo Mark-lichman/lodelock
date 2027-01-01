@@ -1,0 +1,62 @@
+id: prenuvo
+name: Prenuvo
+country: XX
+website: https://prenuvo.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company is backed by venture capital firms and other investors.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://prenuvo.com/about
+        title: Prenuvo | About Prenuvo
+        publisher: Prenuvo
+        accessed: 2026-12-31
+        kind: company
+        quote: Prenuvo is backed by leading venture capital firms and investors in health, fitness and
+          category-defining consumer brands
+  market_pressure:
+    value: "medium: venture-backed"
+    tags:
+      - medium
+    status: verified
+    summary: The about page says the company is backed by venture capital firms. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://prenuvo.com/about
+        title: Prenuvo | About Prenuvo
+        publisher: Prenuvo
+        accessed: 2026-12-31
+        kind: company
+        quote: Prenuvo is backed by leading venture capital firms and investors in health, fitness and
+          category-defining consumer brands
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - founder_values
+    status: verified
+    summary: The site states a mission of earlier identification of conditions, and a founder states a
+      conviction that people deserve to understand their health. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://prenuvo.com/about
+        title: Prenuvo | About Prenuvo
+        publisher: Prenuvo
+        accessed: 2026-12-31
+        kind: company
+        quote: Prenuvo’s mission is to enable earlier identification of potential conditions and a deeper
+          understanding of human health and aging.
+      - url: https://prenuvo.com/clinical-mission
+        title: Research-backed Whole Body MRI | Prenuvo
+        publisher: Prenuvo
+        accessed: 2026-12-31
+        kind: company
+        quote: "I founded Prenuvo with a simple conviction: whatever your motive, you deserve to have a
+          comprehensive and clinically grounded understanding of what’s happening inside your body —
+          so you can make informed decisions about how you live."

@@ -1,0 +1,65 @@
+id: valeriehealth
+name: Valeriehealth
+country: US
+website: https://valeriehealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed (Series A)
+    tags:
+      - venture
+    status: extracted
+    summary: The home page says the company raised a $30 million Series A. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://valeriehealth.com/
+        title: Valerie Health | AI Front Office for Independent Provider Groups
+        publisher: Valeriehealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Valerie Health raises $30 million Series A to scale “AI front offices” for physicians.
+  market_pressure:
+    value: venture-backed (Series A)
+    tags:
+      - medium
+    status: extracted
+    summary: The home page says the company raised a $30 million Series A. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://valeriehealth.com/
+        title: Valerie Health | AI Front Office for Independent Provider Groups
+        publisher: Valeriehealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Valerie Health raises $30 million Series A to scale “AI front offices” for physicians.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company exists to help independent providers win. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://valeriehealth.com/company/careers
+        title: Careers | Valerie Health
+        publisher: Valeriehealth
+        accessed: 2026-12-31
+        kind: company
+        quote: Valerie exists to help independent providers win.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says the product automates front-office execution so customer teams are freed
+      for higher-order problems. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://valeriehealth.com/
+        title: Valerie Health | AI Front Office for Independent Provider Groups
+        publisher: Valeriehealth
+        accessed: 2026-12-31
+        kind: company
+        quote: We automate the underlying execution so work that once took hours happens in seconds—freeing
+          teams to solve higher-order problems and patients to get timely care

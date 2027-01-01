@@ -1,0 +1,63 @@
+id: infinity-foods-wholesale
+name: Infinity Foods Wholesale
+country: GB
+website: https://www.infinityfoodswholesale.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: workers' cooperative
+    tags:
+      - cooperative
+      - employees
+    status: verified
+    summary: The about page says the business is a worker co-operative owned and democratically run by
+      its members. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.infinityfoodswholesale.coop/about-us/about-us
+        title: "About Us : Infinity Foods Wholesale - Organic, Natural, Gluten-free, GM free and Fairtrade
+          food"
+        publisher: Infinity Foods Wholesale
+        accessed: 2026-12-31
+        kind: company
+        quote: |-
+          We've been a wholefoods worker co-operative since 1971
+          And because we're owned and democratically run by our members, we can follow our own path.
+  market_pressure:
+    value: "low: owned by its worker members"
+    tags:
+      - low
+    status: verified
+    summary: The about page says the worker co-operative is owned by its members. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.infinityfoodswholesale.coop/about-us/about-us
+        title: "About Us : Infinity Foods Wholesale - Organic, Natural, Gluten-free, GM free and Fairtrade
+          food"
+        publisher: Infinity Foods Wholesale
+        accessed: 2026-12-31
+        kind: company
+        quote: And because we're owned and democratically run by our members, we can follow our own path.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The about page says the founders wanted to sell healthy food in a caring business, and that
+      each member is paid fairly. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.infinityfoodswholesale.coop/about-us/about-us
+        title: "About Us : Infinity Foods Wholesale - Organic, Natural, Gluten-free, GM free and Fairtrade
+          food"
+        publisher: Infinity Foods Wholesale
+        accessed: 2026-12-31
+        kind: company
+        quote: Our founders wanted to sell healthy, well-grown food in a caring business.
+      - url: https://www.infinityfoodswholesale.coop/about-us/about-us
+        title: "About Us : Infinity Foods Wholesale - Organic, Natural, Gluten-free, GM free and Fairtrade
+          food"
+        publisher: Infinity Foods Wholesale
+        accessed: 2026-12-31
+        kind: company
+        quote: We're a team of like-minded people, each one of us paid fairly, fully invested and part of
+          the family.

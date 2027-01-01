@@ -1,0 +1,21 @@
+id: wettermark-keith
+name: Wettermark Keith
+country: US
+website: https://wkfirm.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The firm says it was founded with a mission to help people injured or wronged by the
+      misconduct of others. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://wkfirm.com/about/
+        title: About | Wettermark Keith
+        publisher: Wettermark Keith
+        accessed: 2027-01-01
+        kind: company
+        quote: "Nearly 20 years ago, James Wettermark and Chris Keith founded Wettermark Keith with a simple
+          mission: help people injured or wronged by the misconduct of others."

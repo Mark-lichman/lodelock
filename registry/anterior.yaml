@@ -1,0 +1,64 @@
+id: anterior
+name: Anterior
+country: US
+website: https://anterior.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The home page says its AI raised clinician productivity at a customer and escalates unclear
+      cases to a qualified human. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://anterior.com/
+        title: AI for health plans, TPAs and delegated entities | Anterior
+        publisher: Anterior
+        accessed: 2026-12-31
+        kind: company
+        quote: MedWatch tripled clinician productivity across UM, CM and PI workflows, with a 92%
+          satisfaction rate and 97% clinical accuracy.
+      - url: https://anterior.com/
+        title: AI for health plans, TPAs and delegated entities | Anterior
+        publisher: Anterior
+        accessed: 2026-12-31
+        kind: company
+        quote: Work completes automatically only where criteria are clearly met; otherwise Florence
+          escalates to a qualified human with a sourced evidence packet.
+      - url: https://anterior.com/
+        title: AI for health plans, TPAs and delegated entities | Anterior
+        publisher: Anterior
+        accessed: 2026-12-31
+        kind: company
+        quote: Close more care gaps to lift Star Ratings and revenue, improve member outcomes, and scale
+          quality without scaling the team.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The careers page says the company exists to reduce the administrative burden that drives up
+      US healthcare costs, starting with health plans. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://anterior.com/careers/
+        title: Careers at Anterior | New York, New Work
+        publisher: Anterior
+        accessed: 2026-12-31
+        kind: company
+        quote: The US spends more on healthcare than any comparable country, and lives shorter lives for it.
+          The burden of healthcare administration is a big factor towards this.
+      - url: https://anterior.com/careers/
+        title: Careers at Anterior | New York, New Work
+        publisher: Anterior
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to fix that, starting on the payer side of the system by turning frontier model
+          intelligence into trustworthy work performed in a regulated, high-stakes environment, and
+          by building transformational programs that remove the structural and human constraints
+          holding health plans back.

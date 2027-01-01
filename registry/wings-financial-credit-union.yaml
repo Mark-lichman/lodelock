@@ -1,0 +1,87 @@
+id: wings-financial-credit-union
+name: Wings Financial Credit Union
+country: US
+website: https://www.wingscu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned credit union
+    tags:
+      - cooperative
+    status: verified
+    summary: The company says it is a not-for-profit institution whose members are also owners. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.wingscu.com/about-us
+        title: About Us | Wings Credit Union
+        publisher: Wings Financial Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: In this cooperative spirit, Wings is a not-for-profit financial institution where members are
+          also owners.
+  legal_purpose:
+    value: not-for-profit institution
+    tags:
+      - nonprofit
+    status: verified
+    summary: The company says it is a not-for-profit financial institution. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.wingscu.com/about-us
+        title: About Us | Wings Credit Union
+        publisher: Wings Financial Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: In this cooperative spirit, Wings is a not-for-profit financial institution where members are
+          also owners.
+  market_pressure:
+    value: "low: owned by its members"
+    tags:
+      - low
+    status: verified
+    summary: The company says members are its owners and that it is built to serve members, not
+      shareholders. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.wingscu.com/about-us
+        title: About Us | Wings Credit Union
+        publisher: Wings Financial Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Wings is built to serve members — not shareholders.
+      - url: https://www.wingscu.com/about-us
+        title: About Us | Wings Credit Union
+        publisher: Wings Financial Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: In this cooperative spirit, Wings is a not-for-profit financial institution where members are
+          also owners.
+  capital_allocation:
+    value: reinvests all earnings
+    tags:
+      - reinvest
+    status: verified
+    summary: The company says all earnings are reinvested in the credit union as better rates, lower
+      fees and services. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.wingscu.com/about-us
+        title: About Us | Wings Credit Union
+        publisher: Wings Financial Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: All earnings are reinvested in the credit union in the form of higher savings yields, lower
+          loan rates, fewer and lower fees – as well as in-person, mobile and online service
+          options.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of embracing the cooperative spirit to support members'
+      financial dreams. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.wingscu.com/careers
+        title: Careers | Wings Credit Union
+        publisher: Wings Financial Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Embrace the cooperative spirit to give flight to our members’ financial dreams.

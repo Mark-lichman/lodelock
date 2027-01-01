@@ -1,0 +1,38 @@
+id: abacum
+name: Abacum
+country: US
+website: https://www.abacum.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The site says its agent lets a team get more done without doing every step by hand. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.abacum.ai/
+        title: Abacum | The AI-native business planning platform
+        publisher: Abacum
+        accessed: 2026-12-31
+        kind: company
+        quote: Abra orchestrates specialized agents across your connected data, models and business context,
+          so your team gets more done without doing every step by hand.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to empower finance teams. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.abacum.ai/company/about
+        title: Meet the Team Behind Abacum
+        publisher: Abacum
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to empower finance teams to work smarter, make better decisions, and
+          accelerate their companies’ success.

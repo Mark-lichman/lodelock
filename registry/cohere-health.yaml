@@ -1,0 +1,59 @@
+id: cohere-health
+name: Cohere Health
+country: US
+website: https://www.coherehealth.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The home page says its AI handles administrative work for health plan teams while humans
+      stay in control of critical decisions, and that prior authorizations not approved in real time
+      are reviewed by a clinician. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.coherehealth.com/
+        title: Clinical intelligence that powers health plan operations | Cohere Health®
+        publisher: Cohere Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Cohere combines domain-specific AI with human expertise, helping teams spend less time
+          gathering information and more time applying clinical judgment. AI handles the
+          administrative work while humans remain in control of critical decisions.
+      - url: https://www.coherehealth.com/
+        title: Clinical intelligence that powers health plan operations | Cohere Health®
+        publisher: Cohere Health
+        accessed: 2026-12-31
+        kind: company
+        quote: "*The remaining prior authorization submissions are reviewed by a clinician before final
+          determination."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The our story page states a mission to simplify healthcare and a vision of patients,
+      providers and health plans aligned on an optimal care path. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.coherehealth.com/our-story
+        title: "Our Story: Transforming UM and PI | Cohere Health"
+        publisher: Cohere Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Cohere Health's mission is to simplify healthcare by enabling patients, physicians, and
+          health plans to efficiently collaborate on getting the right care at the right time,
+          place, and value.
+      - url: https://www.coherehealth.com/our-story
+        title: "Our Story: Transforming UM and PI | Cohere Health"
+        publisher: Cohere Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We envision a world in which patients, their healthcare providers, and the patient’s health
+          plan are aligned on an optimal care path—one that drives the best possible outcomes at the
+          lowest possible cost, with the least possible administrative effort.

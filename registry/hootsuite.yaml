@@ -1,0 +1,48 @@
+id: hootsuite
+name: Hootsuite
+country: CA
+website: https://www.hootsuite.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The about page says the company is building an inclusive culture where all employees have
+      the opportunity to excel. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hootsuite.com/about
+        title: About Hootsuite | Our Mission, History, & Guiding Principles
+        publisher: Hootsuite
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re building a diverse, inclusive, results-oriented culture, one that encourages people to
+          be who they are and creates an environment where all employees have the opportunity to
+          excel.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - writing
+    status: verified
+    summary: The site describes its AI as a teammate that helps users create content, and says policy
+      checks are combined with human oversight. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.hootsuite.com/
+        title: Social Media Marketing and Management Tool | Hootsuite
+        publisher: Hootsuite
+        accessed: 2026-12-31
+        kind: company
+        quote: Put social media automation to work with Hootsuite Wisdom, your AI teammate that helps you
+          create content, uncover insights, and turn social media analytics into smarter decisions.
+      - url: https://www.hootsuite.com/vigil
+        title: Social Media Governance Software | Hootsuite
+        publisher: Hootsuite
+        accessed: 2026-12-31
+        kind: company
+        quote: Together, they help teams combine human oversight with automated policy checks without moving
+          work into a separate platform.

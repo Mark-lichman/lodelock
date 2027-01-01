@@ -1,0 +1,35 @@
+id: jackson-construction
+name: Jackson Construction
+country: US
+website: https://jacksonconstruction.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: family-owned
+    tags:
+      - family
+    status: verified
+    summary: The home page says the company is family owned. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://jacksonconstruction.com/
+        title: Home
+        publisher: Jackson Construction
+        accessed: 2026-12-31
+        kind: company
+        quote: Family owned & serving Texas since 1984.
+  founder_control:
+    value: founder leads
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a founder, titled President, has led the management of the business
+      since 1984. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://jacksonconstruction.com/about
+        title: About
+        publisher: Jackson Construction
+        accessed: 2026-12-31
+        kind: company
+        quote: Tim founded Jackson Construction in 1984 and has led a “hands-on” approach to managing the
+          business ever since.

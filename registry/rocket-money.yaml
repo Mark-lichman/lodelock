@@ -1,0 +1,29 @@
+id: rocket-money
+name: Rocket Money
+country: US
+website: https://www.rocketmoney.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: subsidiary within Rocket Companies
+    tags:
+      - parent
+    status: verified
+    summary: The about page says the company is an operating subsidiary of Rocket Limited Partnership,
+      which is wholly owned by the NYSE-listed Rocket Companies. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.rocketmoney.com/about
+        title: Get to know our team | Rocket Money
+        publisher: Rocket Money
+        accessed: 2027-01-01
+        kind: company
+        quote: Rocket Mortgage, LLC, Rocket Loans, LLC, Rocket Close, LLC, and Rocket Money, Inc. are
+          separate operating subsidiaries of Rocket Limited Partnership.
+      - url: https://www.rocketmoney.com/about
+        title: Get to know our team | Rocket Money
+        publisher: Rocket Money
+        accessed: 2027-01-01
+        kind: company
+        quote: "Rocket Limited Partnership and Redfin Corporation are wholly owned subsidiaries of Rocket
+          Companies, Inc. (NYSE: RKT)."

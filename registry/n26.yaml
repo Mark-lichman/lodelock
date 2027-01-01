@@ -1,0 +1,21 @@
+id: n26
+name: N26
+country: DE
+website: https://n26.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the team is united by a mission to change the world's relationship with
+      money. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://n26.com/en-eu/about-n26
+        title: About N26 | The first bank you’ll love
+        publisher: N26
+        accessed: 2027-01-01
+        kind: company
+        quote: N26 is powered by a global team united by a mission to change the world’s relationship with
+          money for the better.

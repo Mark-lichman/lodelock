@@ -1,0 +1,21 @@
+id: hexmodal-technologies-inc
+name: Hexmodal Technologies Inc
+country: US
+website: https://www.hexmodal.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to lift the burden of repetitive manual compliance tasks from
+      facilities teams. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hexmodal.com/about
+        title: About Hexmodal | Smart Compliance Technology
+        publisher: Hexmodal Technologies Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: Facilities teams are the backbone of patient safety, yet they are often burdened by
+          repetitive, manual compliance tasks. Our mission is to lift that burden.

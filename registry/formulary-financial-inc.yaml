@@ -1,0 +1,39 @@
+id: formulary-financial-inc
+name: Formulary Financial, Inc.
+country: US
+website: https://formulary.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page carries a message signed by the founder as Chief Executive Officer.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://formulary.ai/company
+        title: Formulary Financial – Company
+        publisher: Formulary Financial, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: I believe we now have the opportunity to change that by pairing an unwavering commitment to
+          personal service with outstanding accounting professionals, empowered by sophisticated
+          technology built by exceptional engineers.” Alfia Ilicheva Founder & Chief Executive
+          Officer
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The founder says the company was founded to address shortcomings in fund administration.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://formulary.ai/company
+        title: Formulary Financial – Company
+        publisher: Formulary Financial, Inc.
+        speaker: Alfia Ilicheva, Founder & Chief Executive Officer
+        accessed: 2026-12-31
+        kind: leader
+        quote: I founded Formulary to address the deeply painful shortcomings in fund administration I
+          observed firsthand at some of the world’s leading asset managers.

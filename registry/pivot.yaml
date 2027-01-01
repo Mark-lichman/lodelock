@@ -1,0 +1,53 @@
+id: pivot
+name: Pivot
+country: FR
+website: https://www.pivotapp.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says its Series B round was co-led by Forestay Capital and Notion Capital.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pivotapp.ai/company/about-us
+        title: About Pivot | AI-Native Intake-to-Pay for Procurement
+        publisher: Pivot
+        accessed: 2026-12-31
+        kind: company
+        quote: In May 2026 we raised $40 million in Series B funding, co-led by Forestay Capital and Notion
+          Capital, bringing total funding to $70 million.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states it raised a Series B round from venture investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pivotapp.ai/company/about-us
+        title: About Pivot | AI-Native Intake-to-Pay for Procurement
+        publisher: Pivot
+        accessed: 2026-12-31
+        kind: company
+        quote: In May 2026 we raised $40 million in Series B funding, co-led by Forestay Capital and Notion
+          Capital, bringing total funding to $70 million.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its AI agents take on manual procurement work so teams can do the work
+      they were hired for. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.pivotapp.ai/company/about-us
+        title: About Pivot | AI-Native Intake-to-Pay for Procurement
+        publisher: Pivot
+        accessed: 2026-12-31
+        kind: company
+        quote: It's AI-native intake-to-pay for procurement, built to hand the manual grind to agents so
+          teams can do the work they were hired for, shaping where the company spends and why.

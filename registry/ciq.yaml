@@ -1,0 +1,51 @@
+id: ciq
+name: CIQ
+country: US
+website: https://ciq.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company closed a Series A round led by a named venture firm.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ciq.com/company/about
+        title: About CIQ, founding commercial sponsor of Rocky Linux
+        publisher: CIQ
+        accessed: 2026-12-31
+        kind: company
+        quote: CIQ closed a $26 million Series A round led by Two Bear Capital in May 2022 to scale its
+          enterprise infrastructure platform.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists the founder as CEO in its answer on who leads the company. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ciq.com/company/about
+        title: About CIQ, founding commercial sponsor of Rocky Linux
+        publisher: CIQ
+        accessed: 2026-12-31
+        kind: company
+        quote: CIQ's leadership team includes Gregory Kurtzer (Founder & CEO), Bjorn Hovland (President),
+          Marlin Prager (CFO), and Peter Nelson (CTO).
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says it raised a venture round. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://ciq.com/company/about
+        title: About CIQ, founding commercial sponsor of Rocky Linux
+        publisher: CIQ
+        accessed: 2026-12-31
+        kind: company
+        quote: CIQ closed a $26 million Series A round led by Two Bear Capital in May 2022 to scale its
+          enterprise infrastructure platform.

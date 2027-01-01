@@ -1,0 +1,20 @@
+id: 8am
+name: 8am
+country: US
+website: https://8am.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The story page states a mission to help professionals do their best work. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.8am.com/our-story/
+        title: Our Story | 8am
+        publisher: 8am
+        accessed: 2026-12-31
+        kind: company
+        quote: At 8am™, we’re on a mission to help professionals do their best work.

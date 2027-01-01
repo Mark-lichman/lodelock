@@ -1,0 +1,48 @@
+id: greenboard
+name: Greenboard
+country: US
+website: https://www.greenboard.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company says its AI takes busywork off compliance teams, leaves decisions with them and
+      never approves anything on its own. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.greenboard.com/about
+        title: About Greenboard | Our Mission to Modernize Compliance
+        publisher: Greenboard
+        accessed: 2026-12-31
+        kind: company
+        quote: So we build AI that takes the busywork off compliance teams and leaves the decisions with
+          them.
+      - url: https://www.greenboard.com/about
+        title: About Greenboard | Our Mission to Modernize Compliance
+        publisher: Greenboard
+        accessed: 2026-12-31
+        kind: company
+        quote: It never approves anything on its own.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded after seeing compliance teams struggle to keep up with rule
+      changes using disconnected tools. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.greenboard.com/about
+        title: About Greenboard | Our Mission to Modernize Compliance
+        publisher: Greenboard
+        accessed: 2026-12-31
+        kind: company
+        quote: We founded Greenboard in 2023 after watching compliance teams at financial firms try to keep
+          up with constant SEC rule changes using spreadsheets, email threads, and legacy tools that
+          didn’t talk to each other.

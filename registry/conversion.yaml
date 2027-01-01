@@ -1,0 +1,23 @@
+id: conversion
+name: Conversion
+country: US
+website: https://conversion.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says marketing operations teams can hand repetitive work to its AI agents.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://conversion.ai/
+        title: Conversion | AI-Native B2B Marketing Automation Platform
+        publisher: Conversion
+        accessed: 2026-12-31
+        kind: company
+        quote: Built for MOps teams replacing Marketo, Pardot, and HubSpot. Unify CRM and warehouse data,
+          hand the repetitive work to AI agents, and ship campaigns in hours instead of weeks.

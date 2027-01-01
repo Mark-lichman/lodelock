@@ -1,0 +1,21 @@
+id: acutech-group-inc
+name: AcuTech Group, Inc.
+country: US
+website: https://acutech-consulting.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states that the company's mission is to provide high-quality consulting
+      and training services. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://acutech-consulting.com/careers/
+        title: "Career Opportunities at AcuTech: Join Our Team"
+        publisher: AcuTech Group, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: our mission is to provide the highest quality consulting and training services available in
+          the market.

@@ -1,0 +1,22 @@
+id: apperture-solutions
+name: Apperture Solutions
+country: US
+website: https://www.apperturesolutions.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: employee stock ownership plan
+    tags:
+      - employees
+    status: extracted
+    summary: The careers page says staff take part in the company's ESOP from day one. Found by Claude
+      on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.apperturesolutions.com/about/culture-careers/
+        title: Culture & Careers - Apperture Solutions
+        publisher: Apperture Solutions
+        accessed: 2026-12-31
+        kind: company
+        quote: We provide all the healthcare, vacation, holiday, and retirement plan benefits you’d expect
+          from a big company—and a few extras, like participation in our ESOP, from day one.

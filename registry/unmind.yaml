@@ -1,0 +1,21 @@
+id: unmind
+name: Unmind
+country: GB
+website: https://unmind.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was built to help organizations support people before they
+      reach a mental health crisis. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://unmind.com/about-us
+        title: Unmind | About us
+        publisher: Unmind
+        accessed: 2026-12-31
+        kind: company
+        quote: Together, they set out to change that story – building Unmind to help organizations give
+          people the tools and care to live well and work well before they reach crisis.

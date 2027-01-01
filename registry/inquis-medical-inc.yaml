@@ -1,0 +1,21 @@
+id: inquis-medical-inc
+name: Inquis Medical, Inc.
+country: US
+website: https://inquismedical.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that its purpose is to uplift clinicians and patients with innovations
+      that make their lives better. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://inquismedical.com/about-us/
+        title: About Us | Inquis Medical
+        publisher: Inquis Medical, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Our purpose is to uplift clinicians and patients with innovations that make their lives
+          better.

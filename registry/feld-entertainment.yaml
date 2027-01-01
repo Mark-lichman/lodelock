@@ -1,0 +1,22 @@
+id: feld-entertainment
+name: Feld Entertainment
+country: US
+website: https://feldentertainment.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: family-owned
+    tags:
+      - family
+    status: verified
+    summary: The company page says it is family owned and operated. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.feldentertainment.com/company/
+        title: Company | Feld Entertainment
+        publisher: Feld Entertainment
+        accessed: 2027-01-01
+        kind: company
+        quote: Feld Entertainment ® , family owned and operated, is the worldwide leader in producing and
+          presenting live touring family entertainment experiences that bring people together and
+          uplift the human spirit.

@@ -1,0 +1,21 @@
+id: wealth-com
+name: Wealth.com
+country: US
+website: https://www.wealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the CEO of the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.wealth.com/about
+        title: About Us | Wealth.com
+        publisher: Wealth.com
+        accessed: 2026-12-31
+        kind: company
+        quote: He is Co-Founder and CEO of Wealth.com, the leading estate and tax planning platform powered
+          by proprietary AI and purpose-built for financial institutions.

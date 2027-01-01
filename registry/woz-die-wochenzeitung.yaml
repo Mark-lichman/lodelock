@@ -1,0 +1,35 @@
+id: woz-die-wochenzeitung
+name: WOZ Die Wochenzeitung
+country: CH
+website: https://www.woz.ch
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: cooperative owned by the newspaper's staff
+    tags:
+      - cooperative
+      - employees
+    status: verified
+    summary: The imprint says the publishing cooperative belongs exclusively to the people who make the
+      newspaper. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.woz.ch/impressum
+        title: Impressum WOZ Die Wochenzeitung | WOZ Die Wochenzeitung
+        publisher: WOZ Die Wochenzeitung
+        accessed: 2026-12-31
+        kind: company
+        quote: Die Genossen­schaft infolink gehört aus­schliesslich den Zeitungsmacher:innen.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The imprint says the publishing cooperative belongs exclusively to the people who make the
+      newspaper. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.woz.ch/impressum
+        title: Impressum WOZ Die Wochenzeitung | WOZ Die Wochenzeitung
+        publisher: WOZ Die Wochenzeitung
+        accessed: 2026-12-31
+        kind: company
+        quote: Die Genossen­schaft infolink gehört aus­schliesslich den Zeitungsmacher:innen.

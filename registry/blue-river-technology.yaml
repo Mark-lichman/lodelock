@@ -1,0 +1,22 @@
+id: blue-river-technology
+name: Blue River Technology
+country: US
+website: https://bluerivertechnology.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: subsidiary of John Deere
+    tags:
+      - parent
+    status: verified
+    summary: The home page says the company is a subsidiary of John Deere. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bluerivertechnology.com/
+        title: Home - Blue River Technology
+        publisher: Blue River Technology
+        accessed: 2026-12-31
+        kind: company
+        quote: As a proud subsidiary of John Deere, we’re shaping the next era of agriculture, construction,
+          mining, and more with breakthrough innovation at the intersection of computer vision,
+          robotics, and sustainability.

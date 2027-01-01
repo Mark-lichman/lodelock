@@ -1,0 +1,48 @@
+id: cambrian-credit-union
+name: Cambrian Credit Union
+country: CA
+website: https://cambrian.mb.ca
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says members own the credit union. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.cambrian.mb.ca/about-us/member-focused
+        title: Member Focused | Cambrian
+        publisher: Cambrian Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: You, as a member, own Cambrian Credit Union, and we work for your best interests.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The site says members own the credit union and there are no separate shareholders. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cambrian.mb.ca/about-us/member-focused
+        title: Member Focused | Cambrian
+        publisher: Cambrian Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: You, as a member, own Cambrian Credit Union, and we work for your best interests.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The mission page states the credit union exists to help members reach their financial
+      goals. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cambrian.mb.ca/about-us/mission
+        title: Our Mission | Cambrian
+        publisher: Cambrian Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist to help our members realize their financial goals.

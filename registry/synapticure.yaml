@@ -1,0 +1,30 @@
+id: synapticure
+name: Synapticure
+country: US
+website: https://www.synapticure.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The careers page states a mission to make expert neurology care accessible in all 50
+      states, and says it encourages employees to put their health first. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.synapticure.com/careers
+        title: Careers at Synapticure
+        publisher: Synapticure
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to ensure that the highest quality, cutting-edge neurology care is accessible
+          to patients in all 50 states.
+      - url: https://www.synapticure.com/careers
+        title: Careers at Synapticure
+        publisher: Synapticure
+        accessed: 2026-12-31
+        kind: company
+        quote: We have a generous sick leave policy and encourage our employees to take care of their mental
+          and physical health before all else.

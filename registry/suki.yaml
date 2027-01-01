@@ -1,0 +1,59 @@
+id: suki
+name: Suki
+country: US
+website: https://suki.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The company says its AI assistant helps clinicians with their workflow, including
+      documentation. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.suki.ai/
+        title: "Suki: Ambient Clinical Intelligence | AI for Medical Documentation"
+        publisher: Suki
+        accessed: 2026-12-31
+        kind: company
+        quote: Our comprehensive AI assistant helps clinicians be more present by spanning the entire
+          workflow — from pre-charting to documentation to clinical reasoning — all in a first party
+          app.
+      - url: https://www.suki.ai/about/
+        title: About Suki | Mission, Team & Vision for Healthcare AI
+        publisher: Suki
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission is simple: to create ambient intelligence that assists clinicians, so they can
+          focus on what matters most."
+  founder_mission:
+    value: states a purpose
+    tags:
+      - states_purpose
+    status: verified
+    summary: "The company states its mission: to create ambient intelligence that assists clinicians so
+      they can focus on what matters most. Checked against the company's page, read in full on
+      2026-12-31."
+    sources:
+      - url: https://www.suki.ai/about/
+        title: About Suki | Mission, Team & Vision for Healthcare AI
+        publisher: Suki
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission is simple: to create ambient intelligence that assists clinicians, so they can
+          focus on what matters most."
+      - url: https://www.suki.ai/about/
+        title: About Suki | Mission, Team & Vision for Healthcare AI
+        publisher: Suki
+        accessed: 2026-12-31
+        kind: company
+        quote: Our core values guide all facets of what we do and how we do it.
+      - url: https://www.suki.ai/about/
+        title: About Suki | Mission, Team & Vision for Healthcare AI
+        publisher: Suki
+        accessed: 2026-12-31
+        kind: company
+        quote: We appreciate that a healthy work/life balance is crucial to being our best.

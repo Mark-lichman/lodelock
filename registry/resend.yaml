@@ -1,0 +1,20 @@
+id: resend
+name: Resend
+country: US
+website: https://resend.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a goal of building the email platform the team wished it had. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://resend.com/
+        title: Resend · Email for developers
+        publisher: Resend
+        accessed: 2026-12-31
+        kind: company
+        quote: Our goal is to create the email platform we've always wished we had — one that just works .

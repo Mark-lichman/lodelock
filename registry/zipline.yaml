@@ -1,0 +1,22 @@
+id: zipline
+name: Zipline
+country: US
+website: https://zipline.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The fact sheet says the company started in order to build a logistics system that serves
+      all people equally. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.zipline.com/about/zipline-fact-sheet
+        title: Zipline Fact Sheet | Zipline
+        publisher: Zipline
+        accessed: 2027-01-01
+        kind: company
+        quote: Zipline started in 2014 to build the first logistics system that serves all people equally,
+          and made its first delivery to a hospital in Rwanda in 2016.

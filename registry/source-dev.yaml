@@ -1,0 +1,21 @@
+id: source-dev
+name: source.dev
+country: GB
+website: https://www.source.dev
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a mission to transform how software for intelligent devices is
+      developed and maintained. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.source.dev/
+        title: Source.dev
+        publisher: source.dev
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to transform how software for intelligent devices is developed and maintained,
+          by making it fast, simple, and cost-effective.

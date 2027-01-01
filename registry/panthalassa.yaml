@@ -1,0 +1,37 @@
+id: panthalassa
+name: Panthalassa
+country: XX
+website: https://panthalassa.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The home page says the company is a public benefit corporation. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://panthalassa.com/
+        title: Panthalassa | Go where the energy is
+        publisher: Panthalassa
+        accessed: 2026-12-31
+        kind: company
+        quote: Panthalassa is a public-benefit corporation building a planetary-scale energy platform that’s
+          clean, sustainable, and low-cost.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the company is being built to meet rising energy demand with a
+      zero-emissions approach. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://panthalassa.com/
+        title: Panthalassa | Go where the energy is
+        publisher: Panthalassa
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re building Panthalassa to meet rising energy demand in a new way—faster to deploy,
+          designed to scale, ultra low-cost, and zero emissions.

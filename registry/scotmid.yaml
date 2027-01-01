@@ -1,0 +1,58 @@
+id: scotmid
+name: Scotmid
+country: GB
+website: https://www.scotmid.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The membership page says the society is owned by its membership of over 250,000. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://scotmid.coop/membership/
+        title: Membership &#045; Scotmid Co-operative
+        publisher: Scotmid
+        accessed: 2026-12-31
+        kind: company
+        quote: Scotmid Co-operative is owned by a membership of over 250,000, so becoming a Scotmid member
+          gives you the opportunity to truly be part of something bigger!
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The society is owned by its members and says it does not make profits for shareholders.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://scotmid.coop/membership/
+        title: Membership &#045; Scotmid Co-operative
+        publisher: Scotmid
+        accessed: 2026-12-31
+        kind: company
+        quote: Scotmid Co-operative is owned by a membership of over 250,000, so becoming a Scotmid member
+          gives you the opportunity to truly be part of something bigger!
+      - url: https://scotmid.coop/about-us/what-is-a-co-op/
+        title: What is a Co-operative? &#045; Scotmid Co-operative
+        publisher: Scotmid
+        accessed: 2026-12-31
+        kind: company
+        quote: Instead of making profits for shareholders, we aim to provide the best possible services for
+          our members and to invest in the communities where they live.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The society states its mission is to serve local communities. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://scotmid.coop/
+        title: Scotmid Co-operative
+        publisher: Scotmid
+        accessed: 2026-12-31
+        kind: company
+        quote: Scotmid Co-operative’s mission is to serve local communities. We aim to provide the best
+          possible services for our members and invest in the communities where they live.

@@ -1,0 +1,21 @@
+id: dsv
+name: DSV
+country: DK
+website: https://www.dsv.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its purpose is to keep customers' supply chains flowing. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dsv.com/en/about-dsv/purpose-and-strategy
+        title: Purpose and strategy | DSV
+        publisher: DSV
+        accessed: 2026-12-31
+        kind: company
+        quote: Our purpose is to keep our customers’ supply chains flowing, thereby enabling and empowering
+          their business.

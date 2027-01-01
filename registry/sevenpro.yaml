@@ -1,0 +1,21 @@
+id: sevenpro
+name: SevenPro
+country: UA
+website: https://seven-pro.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to keep developing professional skills in order to deliver
+      projects that have impact. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://seven-pro.com/about/
+        title: About Us - SevenPro
+        publisher: SevenPro
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to continuously develop our own professional competencies to deliver
+          innovative projects that can truly have the impact.

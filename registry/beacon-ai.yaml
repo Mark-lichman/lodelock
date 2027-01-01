@@ -1,0 +1,74 @@
+id: beacon-ai
+name: Beacon AI
+country: US
+website: https://beaconai.co
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company has raised more than $20 million in venture capital.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://beaconai.co/about
+        title: About Beacon AI | Pilot Assistance Autonomy
+        publisher: Beacon AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Beacon has raised more than $20 million in venture capital to bring AI into flight decks, and
+          is in a healthy financial position to grow the team and expand what the platform does.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says it is funded by venture capital. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://beaconai.co/about
+        title: About Beacon AI | Pilot Assistance Autonomy
+        publisher: Beacon AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Beacon has raised more than $20 million in venture capital to bring AI into flight decks, and
+          is in a healthy financial position to grow the team and expand what the platform does.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company describes pilot assistance autonomy that handles busywork and catches what a
+      tired crew could miss. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://beaconai.co/about
+        title: About Beacon AI | Pilot Assistance Autonomy
+        publisher: Beacon AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Beacon is developing pilot assistance autonomy for commercial and defense aircraft.
+      - url: https://beaconai.co/
+        title: Beacon AI | Pilot Assistance Autonomy for Professional Aviation
+        publisher: Beacon AI
+        accessed: 2026-12-31
+        kind: company
+        quote: It will increase capacity, handle the busywork, watch your back, and catch what a tired crew
+          could miss.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states a mission to reduce human error and make the skies safer. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://beaconai.co/about
+        title: About Beacon AI | Pilot Assistance Autonomy
+        publisher: Beacon AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to reduce human error and make the skies safer for everyone.

@@ -1,0 +1,72 @@
+id: dexis
+name: Dexis
+country: US
+website: https://dexisonline.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: private equity partner
+    tags:
+      - venture
+    status: verified
+    summary: The about page says the company partnered with an investor in federal services companies,
+      which funds its growth plan. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://dexisonline.com/about-us/
+        title: About Us – Dexis
+        publisher: Dexis
+        accessed: 2026-12-31
+        kind: company
+        quote: Dexis partners with CM Equity Partners , a New York-based investor in federal services
+          companies with nearly 30 years of experience making 60 deals. The partnership allows us to
+          scale our federal civilian business by funding Dexis Vision 2030 to become a middle
+          market, diversified professional services firm.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder is the chief executive. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://dexisonline.com/about-us/
+        title: About Us – Dexis
+        publisher: Dexis
+        accessed: 2026-12-31
+        kind: company
+        quote: Mihir Desai is the founder and CEO of Dexis, where he has led the firm’s transformation from
+          a boutique analytics consultancy to a global professional services company managing over
+          $500 million in prime federal contracts across 80 locations worldwide.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company says an equity partner that invests in federal services companies funds its
+      growth. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://dexisonline.com/about-us/
+        title: About Us – Dexis
+        publisher: Dexis
+        accessed: 2026-12-31
+        kind: company
+        quote: Dexis partners with CM Equity Partners , a New York-based investor in federal services
+          companies with nearly 30 years of experience making 60 deals. The partnership allows us to
+          scale our federal civilian business by funding Dexis Vision 2030 to become a middle
+          market, diversified professional services firm.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help solve global threats to U.S. national security and
+      create a world where people are safe and prosperous. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://dexisonline.com/
+        title: Dexis
+        publisher: Dexis
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help solve today’s most critical global threats to U.S. national security
+          and create a world where all people are safe and prosperous.

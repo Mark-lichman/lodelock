@@ -1,0 +1,32 @@
+id: seventh-generation-inc
+name: Seventh Generation Inc.
+country: US
+website: https://www.seventhgeneration.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - long_term_intent
+    status: verified
+    summary: The company page states a mission to transform the world into a healthy, sustainable and
+      equitable place for the next seven generations and beyond. It also says every deliberation
+      must consider impact on the next seven generations. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.seventhgeneration.com/company
+        title: Our Company | Seventh Generation
+        publisher: Seventh Generation Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: For over thirty years, we’ve been on a mission to transform the world into a healthy,
+          sustainable, and equitable place for the next seven generations—and beyond.
+      - url: https://www.seventhgeneration.com/company
+        title: Our Company | Seventh Generation
+        publisher: Seventh Generation Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: "Seventh Generation is born with a promise: in our every deliberation, we must consider our
+          impact on the next seven generations."

@@ -1,0 +1,115 @@
+id: freed
+name: Freed
+country: US
+website: https://www.getfreed.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The company and careers page says the company is backed by investors. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.getfreed.ai/careers/company
+        title: Company &amp; Careers — We&#x27;re Hiring! | Freed
+        publisher: Freed
+        accessed: 2026-12-31
+        kind: company
+        quote: We are backed by the best investors in the world and cherry-pick the most talented people
+          from the best tech and healthcare companies.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company and careers page says the company is backed by investors. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.getfreed.ai/careers/company
+        title: Company &amp; Careers — We&#x27;re Hiring! | Freed
+        publisher: Freed
+        accessed: 2026-12-31
+        kind: company
+        quote: We are backed by the best investors in the world and cherry-pick the most talented people
+          from the best tech and healthcare companies.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The home page carries a note signed by the company's CEO, who says he built Freed. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.getfreed.ai/
+        title: Most Loved AI Medical Scribe for Clinical Notes | Freed
+        publisher: Freed
+        speaker: Erez Druk, Freed CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: For years, I watched my wife chart late into the night. With her help, I built Freed to ease
+          the burden that comes with delivering care.
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - states_purpose
+      - founder_values
+      - values_trace
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: In a note on the home page, the CEO says he built the company to ease the burden of
+      delivering care, that it was not designed to squeeze value out of doctors, and that it is
+      centered on clinician happiness. The careers page says every employee gets equity. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.getfreed.ai/
+        title: Most Loved AI Medical Scribe for Clinical Notes | Freed
+        publisher: Freed
+        speaker: Erez Druk, Freed CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: For years, I watched my wife chart late into the night. With her help, I built Freed to ease
+          the burden that comes with delivering care.
+      - url: https://www.getfreed.ai/
+        title: Most Loved AI Medical Scribe for Clinical Notes | Freed
+        publisher: Freed
+        speaker: Erez Druk, Freed CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: Freed wasn’t designed to squeeze more value out of doctors or to make large corporations
+          richer. By building a company that’s centered on clinician happiness, we aim to bring
+          thriving, local care back to communities.
+      - url: https://www.getfreed.ai/careers/company
+        title: Company &amp; Careers — We&#x27;re Hiring! | Freed
+        publisher: Freed
+        accessed: 2026-12-31
+        kind: company
+        quote: Everyone’s an owner — we share the value we create.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - clinical_documentation
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: The home page says the AI scribe gives time back to clinicians by drafting notes. The
+      careers page lists using AI for everything as a core value. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.getfreed.ai/
+        title: Most Loved AI Medical Scribe for Clinical Notes | Freed
+        publisher: Freed
+        accessed: 2026-12-31
+        kind: company
+        quote: Freed’s AI scribe gives time back to clinicians.
+      - url: https://www.getfreed.ai/careers/company
+        title: Company &amp; Careers — We&#x27;re Hiring! | Freed
+        publisher: Freed
+        accessed: 2026-12-31
+        kind: company
+        quote: AI is the biggest revolution of our lifetime. We make sure to ride that wave.

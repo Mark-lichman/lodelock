@@ -1,0 +1,43 @@
+id: rune-technologies
+name: Rune Technologies
+country: US
+website: https://runetech.co
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names Andreessen Horowitz's American Dynamism fund as lead of the seed round
+      and Human Capital as lead of the Series A. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://runetech.co/about
+        title: About Rune Technologies | Military Logistics Modernization
+        publisher: Rune Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Rune launches from stealth with $6.2M in seed funding led by Andreessen Horowitz’s American
+          Dynamism fund
+      - url: https://runetech.co/about
+        title: About Rune Technologies | Military Logistics Modernization
+        publisher: Rune Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Rune announces $24M Series A  led by Human Capital
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company states it raised seed and Series A funding from venture investors. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://runetech.co/about
+        title: About Rune Technologies | Military Logistics Modernization
+        publisher: Rune Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Rune launches from stealth with $6.2M in seed funding led by Andreessen Horowitz’s American
+          Dynamism fund

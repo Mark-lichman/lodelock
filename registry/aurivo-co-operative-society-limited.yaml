@@ -1,0 +1,53 @@
+id: aurivo-co-operative-society-limited
+name: Aurivo Co-operative Society Limited
+country: IE
+website: https://www.aurivo.ie
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: farmer-owned co-operative
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says Aurivo is a farmer-owned co-operative with over 10,000 members. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.aurivo.ie/about-aurivo/
+        title: About Aurivo | Aurivo
+        publisher: Aurivo Co-operative Society Limited
+        accessed: 2026-12-31
+        kind: company
+        quote: As a farmer-owned co-operative, Aurivo supports over 10,000 members and works with more than
+          950 family farms, and employs over 750 people, playing a vital role in our communities and
+          the Irish agri-food sector.
+  market_pressure:
+    value: farmer-owned co-operative, low pressure
+    tags:
+      - low
+    status: verified
+    summary: The about page says Aurivo is a farmer-owned co-operative with over 10,000 members. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.aurivo.ie/about-aurivo/
+        title: About Aurivo | Aurivo
+        publisher: Aurivo Co-operative Society Limited
+        accessed: 2026-12-31
+        kind: company
+        quote: As a farmer-owned co-operative, Aurivo supports over 10,000 members and works with more than
+          950 family farms, and employs over 750 people, playing a vital role in our communities and
+          the Irish agri-food sector.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states the company's mission. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.aurivo.ie/
+        title: Aurivo | Global Leaders in Food and Dairy Nutrition
+        publisher: Aurivo Co-operative Society Limited
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to enhance the lives of our members, customers, colleagues and the communities
+          in which we operate in a sustainable way.

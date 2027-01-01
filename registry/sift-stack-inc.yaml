@@ -1,0 +1,49 @@
+id: sift-stack-inc
+name: Sift Stack, Inc.
+country: US
+website: https://www.siftstack.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The FAQ names StepStone as Series B lead and GV as the largest investor. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.siftstack.com/about/faq
+        title: Sift FAQ | Unified Observability for Mission-Critical Machines
+        publisher: Sift Stack, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Sift has raised a Series B led by StepStone, with GV as its largest investor.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The FAQ says a co-founder is CEO. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.siftstack.com/about/faq
+        title: Sift FAQ | Unified Observability for Mission-Critical Machines
+        publisher: Sift Stack, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Sift was founded by Austin Spiegel (CEO and Co-Founder) and Karthik Gollapudi (Co-Founder),
+          both former SpaceX engineers.
+  market_pressure:
+    value: medium, venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it has venture investors. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.siftstack.com/about/faq
+        title: Sift FAQ | Unified Observability for Mission-Critical Machines
+        publisher: Sift Stack, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Sift has raised a Series B led by StepStone, with GV as its largest investor.

@@ -1,0 +1,48 @@
+id: mendaera-inc
+name: Mendaera, Inc.
+country: US
+website: https://www.mendaera.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: backed by investment firms
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says investment firms back the company and that over $130M has been raised.
+      Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.mendaera.com/about
+        title: About Mendaera | Human-Centered Innovation in Healthcare
+        publisher: Mendaera, Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: We’re proudly backed by industry-leading investment firms. Over $130M raised to date.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company says investment firms back it. Found by Claude on the company's own pages. Not
+      yet read by a maintainer.
+    sources:
+      - url: https://www.mendaera.com/about
+        title: About Mendaera | Human-Centered Innovation in Healthcare
+        publisher: Mendaera, Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: We’re proudly backed by industry-leading investment firms. Over $130M raised to date.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to build a healthcare system that works better for everyone.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.mendaera.com/about
+        title: About Mendaera | Human-Centered Innovation in Healthcare
+        publisher: Mendaera, Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: It’s a mission to build a healthcare system that works better—for everyone.

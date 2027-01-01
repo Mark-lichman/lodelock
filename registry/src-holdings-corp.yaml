@@ -1,0 +1,99 @@
+id: src-holdings-corp
+name: SRC Holdings Corp.
+country: US
+website: https://www.srcreman.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The site says the company is employee owned and that its associates are owners. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.srcreman.com/
+        title: SRC Reman | Remanufactured Diesel Engines & Components
+        publisher: SRC Holdings Corp.
+        accessed: 2026-12-31
+        kind: company
+        quote: SRC is an employee owned company.
+      - url: https://www.srcreman.com/careers
+        title: Careers | Join Our Team Today — Springfield Remanufacturing Corporation
+        publisher: SRC Holdings Corp.
+        accessed: 2026-12-31
+        kind: company
+        quote: Employee ownership is how we distribute wealth to associates. Our associates are owners, and
+          they think and act as such, paving the way for long-term success for themselves and the
+          company.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The site says the company's associates are its owners. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.srcreman.com/careers
+        title: Careers | Join Our Team Today — Springfield Remanufacturing Corporation
+        publisher: SRC Holdings Corp.
+        accessed: 2026-12-31
+        kind: company
+        quote: Employee ownership is how we distribute wealth to associates. Our associates are owners, and
+          they think and act as such, paving the way for long-term success for themselves and the
+          company.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The home page refers to the company's founder and CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.srcreman.com/
+        title: SRC Reman | Remanufactured Diesel Engines & Components
+        publisher: SRC Holdings Corp.
+        accessed: 2026-12-31
+        kind: company
+        quote: We embrace "Open Book Management" as pioneered by our founder and CEO Jack Stack.
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - founder_values
+      - values_trace
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The pages quote the CEO on giving everyone a voice and a financial stake, and describe how
+      the company shares financials and trains its associates. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.srcreman.com/about
+        title: SRC Reman | Explore Reman Excellence — Springfield Remanufacturing Corporation
+        publisher: SRC Holdings Corp.
+        speaker: Jack Stack, founder and CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: The best, most efficient, most profitable way to operate a business is to give everybody in
+          the company a voice in saying how the company is run and a stake in the financial outcome,
+          good or bad.
+      - url: https://www.srcreman.com/about
+        title: SRC Reman | Explore Reman Excellence — Springfield Remanufacturing Corporation
+        publisher: SRC Holdings Corp.
+        accessed: 2026-12-31
+        kind: company
+        quote: Each week the financials are shared with the employees for the current month’s performance.
+      - url: https://www.srcreman.com/careers
+        title: Careers | Join Our Team Today — Springfield Remanufacturing Corporation
+        publisher: SRC Holdings Corp.
+        accessed: 2026-12-31
+        kind: company
+        quote: We reward associates for driving business results by providing a stake in the financial
+          outcome of the company.
+      - url: https://www.srcreman.com/careers
+        title: Careers | Join Our Team Today — Springfield Remanufacturing Corporation
+        publisher: SRC Holdings Corp.
+        accessed: 2026-12-31
+        kind: company
+        quote: Through succession planning, individuals are given additional training, mentorship,
+          experiences and other tools to ready them for the next step in their career.

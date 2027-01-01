@@ -1,0 +1,82 @@
+id: ember-ai
+name: Ember AI
+country: US
+website: https://www.embercopilot.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names investors that back the company. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.embercopilot.ai/about
+        title: About Us | Ember AI
+        publisher: Ember AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by leading investors, including Y Combinator and Nexus Venture Partners, Ember AI is
+          headquartered in Burlingame in the San Francisco Bay Area.
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: A company post names a co-founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.embercopilot.ai/post/ember-midwest-vision-partners-strategic-partnership
+        title: Ember AI and Midwest Vision Partners Announce Strategic Partnership to Strengthen Revenue
+          Integrity Across a Multi-State Eye Care Network
+        publisher: Ember AI
+        accessed: 2026-12-31
+        kind: company
+        quote: “Midwest Vision Partners is one of the most forward-thinking organizations we have the
+          privilege of working with,” said Charlene Wang, CEO and co-founder of Ember AI.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says venture investors back it. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.embercopilot.ai/about
+        title: About Us | Ember AI
+        publisher: Ember AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by leading investors, including Y Combinator and Nexus Venture Partners, Ember AI is
+          headquartered in Burlingame in the San Francisco Bay Area.
+  automation_stance:
+    product:
+      tags:
+        - sells_headcount_cuts
+    status: verified
+    summary: The company says its automation helps health groups handle more work without adding
+      headcount. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.embercopilot.ai/
+        title: Ember AI | AI Revenue Integrity for Healthcare
+        publisher: Ember AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Ember AI brings automation to medical coding, denial prevention, appeals, and prior
+          authorization, helping specialty groups and health systems handle more work without adding
+          headcount.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to get providers paid fairly. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.embercopilot.ai/careers
+        title: Careers | Ember AI
+        publisher: Ember AI
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to get providers paid fairly.

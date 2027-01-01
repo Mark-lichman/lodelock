@@ -1,0 +1,36 @@
+id: viam
+name: Viam
+country: US
+website: https://www.viam.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page says the company's founder is its CEO. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.viam.com/careers
+        title: Careers at Viam | Join the Team Making Robotics Programmable
+        publisher: Viam
+        accessed: 2027-01-01
+        kind: company
+        quote: Viam Founder and CEO Eliot Horowitz co-founded MongoDB and spent 13 years making databases
+          programmable for software engineers everywhere.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company believes robots will make the world better and builds the
+      platform for that. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.viam.com/careers
+        title: Careers at Viam | Join the Team Making Robotics Programmable
+        publisher: Viam
+        accessed: 2027-01-01
+        kind: company
+        quote: We believe robots will make the world better and we build the platform that makes that
+          possible.

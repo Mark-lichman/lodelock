@@ -1,0 +1,54 @@
+id: dotfile
+name: Dotfile
+country: FR
+website: https://www.dotfile.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names the investors that back the company, including venture firms. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dotfile.com/about
+        title: About Us | Dotfile
+        publisher: Dotfile
+        accessed: 2026-12-31
+        kind: company
+        quote: "Backed by leading investors: Proofpoint Capital, Companyon Ventures, Seaya Ventures, Serena
+          Capital and Hexa"
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page names venture investors backing the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dotfile.com/about
+        title: About Us | Dotfile
+        publisher: Dotfile
+        accessed: 2026-12-31
+        kind: company
+        quote: "Backed by leading investors: Proofpoint Capital, Companyon Ventures, Seaya Ventures, Serena
+          Capital and Hexa"
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The home page says AI agents pre-investigate compliance cases so the team only handles work
+      that needs human judgment. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dotfile.com/
+        title: Dotfile — The Global Business Verification Platform
+        publisher: Dotfile
+        accessed: 2026-12-31
+        kind: company
+        quote: Dotfile Autonomy pre-investigates every case and surfaces what matters, so your team only
+          touches the work that genuinely needs human judgment.

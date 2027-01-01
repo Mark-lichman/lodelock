@@ -1,0 +1,22 @@
+id: strive-pharmacy
+name: Strive Pharmacy
+country: US
+website: https://www.strivepharmacy.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded on the belief that healthcare should be accessible and
+      exists to make personal care reachable. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.strivepharmacy.com/about
+        title: Our Story | Personalized Compounding Pharmacy Built for Change
+        publisher: Strive Pharmacy
+        accessed: 2027-01-01
+        kind: company
+        quote: Strive was founded on the belief that healthcare should be accessible and adaptable. We exist
+          to make truly personal care something every provider and patient can reach.

@@ -1,0 +1,55 @@
+id: overstory
+name: Overstory
+country: US
+website: https://www.overstory.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says its Series B round was led by Blume Equity and its Series A by B Capital.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.overstory.com/about
+        title: Overstory | Grid risk management for utilities
+        publisher: Overstory
+        accessed: 2026-12-31
+        kind: company
+        quote: A $43 million round led by Blume Equity funds international growth and advanced risk models.
+      - url: https://www.overstory.com/about
+        title: Overstory | Grid risk management for utilities
+        publisher: Overstory
+        accessed: 2026-12-31
+        kind: company
+        quote: $14M Series A, led by B Capital
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is backed by equity investors through venture rounds. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.overstory.com/about
+        title: Overstory | Grid risk management for utilities
+        publisher: Overstory
+        accessed: 2026-12-31
+        kind: company
+        quote: A $43 million round led by Blume Equity funds international growth and advanced risk models.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company says tackling the climate crisis is its greatest mission. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.overstory.com/about
+        title: Overstory | Grid risk management for utilities
+        publisher: Overstory
+        accessed: 2026-12-31
+        kind: company
+        quote: Tackling the climate crisis is our greatest mission

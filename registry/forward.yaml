@@ -1,0 +1,36 @@
+id: forward
+name: Forward
+country: US
+website: https://getfwd.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - founder_values
+      - values_trace
+    status: verified
+    summary: The about page says why the builders started the platform and that they want their lessons
+      to benefit others; the careers page says staff are evaluated against the company's values.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.getfwd.com/about/
+        title: About - Forward
+        publisher: Forward
+        accessed: 2026-12-31
+        kind: company
+        quote: We decided it was time to “Pay It Forward.” Our platform is the capstone of our life’s work.
+      - url: https://www.getfwd.com/about/
+        title: About - Forward
+        publisher: Forward
+        accessed: 2026-12-31
+        kind: company
+        quote: We want to use the lessons we learned for the benefit of others, not just ourselves.
+      - url: https://www.getfwd.com/about/careers/
+        title: Join our team | Forward
+        publisher: Forward
+        accessed: 2026-12-31
+        kind: company
+        quote: The ancient Greeks believed three elements were essential to creating trust—these are the
+          foundation of our values. If you work for us, you’ll be evaluated through this lens.

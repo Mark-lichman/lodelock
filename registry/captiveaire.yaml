@@ -1,0 +1,36 @@
+id: captiveaire
+name: CaptiveAire
+country: US
+website: https://captiveaire.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page names the founder as the current CEO. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://captiveaire.com/careers/
+        title: Employment Opportunities with CaptiveAire - Careers with Meaning
+        publisher: CaptiveAire
+        accessed: 2027-01-01
+        kind: company
+        quote: Our founder & CEO Bob Luddy grew up in Harrisburg, Pennsylvania and has been
+          entrepreneurially minded since he got his first job on a bread delivery truck at age 11.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to give users the highest quality products and service at
+      the lowest possible price. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://captiveaire.com/careers/
+        title: Employment Opportunities with CaptiveAire - Careers with Meaning
+        publisher: CaptiveAire
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission from Day 1 has been to provide the highest quality products and service to our
+          users at the lowest possible price.

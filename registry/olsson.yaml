@@ -1,0 +1,20 @@
+id: olsson
+name: Olsson
+country: US
+website: https://olsson.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The company says it exists for its employees. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://www.olsson.com/why-olsson
+        title: Why Olsson | Olsson
+        publisher: Olsson
+        accessed: 2027-01-01
+        kind: company
+        quote: We exist for our employees. Not the other way around.

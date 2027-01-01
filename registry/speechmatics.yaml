@@ -1,0 +1,61 @@
+id: speechmatics
+name: Speechmatics
+country: GB
+website: https://www.speechmatics.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: backed by a growth equity investor
+    tags:
+      - venture
+    status: verified
+    summary: The company's about page says Susquehanna Growth Equity invested in it. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.speechmatics.com/company/about-speechmatics
+        title: About Us | Speechmatics
+        publisher: Speechmatics
+        accessed: 2026-12-31
+        kind: company
+        quote: Impressed by the company's superior product offering and exceptional team of technologists,
+          Susquehanna invested in Speechmatics to support its vision to be a world-leading speech
+          platform.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is backed by a growth equity investor. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.speechmatics.com/company/about-speechmatics
+        title: About Us | Speechmatics
+        publisher: Speechmatics
+        accessed: 2026-12-31
+        kind: company
+        quote: Impressed by the company's superior product offering and exceptional team of technologists,
+          Susquehanna invested in Speechmatics to support its vision to be a world-leading speech
+          platform.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The company states its mission is to understand every voice and says it puts people first
+      and helps them develop their skills. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.speechmatics.com/company/careers
+        title: Careers at Speechmatics | Jobs in Speech AI
+        publisher: Speechmatics
+        accessed: 2026-12-31
+        kind: company
+        quote: "At Speechmatics, our mission is simple: Understand Every Voice ."
+      - url: https://www.speechmatics.com/company/about-speechmatics
+        title: About Us | Speechmatics
+        publisher: Speechmatics
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe in putting people first. We don’t just want the best teams; we want the best fit.
+          When you’re part of our team , we’ll do all we can to help you develop your skills.

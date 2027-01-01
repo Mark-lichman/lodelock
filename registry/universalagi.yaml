@@ -1,0 +1,20 @@
+id: universalagi
+name: UniversalAGI
+country: US
+website: https://www.universalagi.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says it exists so engineers can build a long-term future within this
+      decade. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.universalagi.com/company
+        title: UniversalAGI
+        publisher: UniversalAGI
+        accessed: 2026-12-31
+        kind: company
+        quote: We exist so that engineers can build a hundred-year future in this decade

@@ -1,0 +1,36 @@
+id: proconex
+name: Proconex
+country: US
+website: https://proconexdirect.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The company says it became employee-owned through an ESOP in 2023. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://proconexdirect.com/about-us/careers/
+        title: Proconex Careers | Automation Engineer Jobs | Proconex
+        publisher: Proconex
+        accessed: 2027-01-01
+        kind: company
+        quote: In 2023, Proconex became employee-owned. Through our ESOP, every team member shares in the
+          growth and success of the company, creating a culture of collaboration, accountability,
+          and long-term rewards.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is employee-owned. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://proconexdirect.com/about-us/
+        title: About Proconex | Proconex Mission and Values | Proconex
+        publisher: Proconex
+        accessed: 2027-01-01
+        kind: company
+        quote: In 2023, Proconex became an employee-owned company, and we couldn't be prouder.

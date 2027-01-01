@@ -1,0 +1,42 @@
+id: lucanet-group
+name: Lucanet Group
+country: DE
+website: https://lucanet.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - bookkeeping
+    inside:
+      tags:
+        - ai_first_policy
+    status: verified
+    summary: The company says its workflow agents free finance and tax teams to focus on strategy with
+      human-in-the-loop oversight, and that it made AI competency a requirement for its own staff at
+      every level. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lucanet.com/en/
+        title: The intelligent CFO Solution Platform | Lucanet
+        publisher: Lucanet Group
+        accessed: 2026-12-31
+        kind: company
+        quote: Our workflow agents work from a single definitive source, freeing finance and tax teams from
+          cognitive overload to focus on strategy.
+      - url: https://www.lucanet.com/en/
+        title: The intelligent CFO Solution Platform | Lucanet
+        publisher: Lucanet Group
+        accessed: 2026-12-31
+        kind: company
+        quote: Built on evaluation-first engineering with human-in-the-loop oversight and full audit trails,
+          finance and tax teams get trustworthy intelligence that fits how they work.
+      - url: https://www.lucanet.com/en/insights/company-news/lucanet-esg-report-2025/
+        title: "Lucanet ESG report 2025: Accountability, independently verified"
+        publisher: Lucanet Group
+        accessed: 2026-12-31
+        kind: company
+        quote: We revised our career development framework to make AI competency an explicit requirement at
+          every level and built leadership accountability in from the top.

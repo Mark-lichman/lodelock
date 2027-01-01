@@ -1,0 +1,21 @@
+id: worldstrides
+name: WorldStrides
+country: US
+website: https://worldstrides.com
+last_reviewed: 2027-01-01
+signals:
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The values page says the company is B Corp certified. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://worldstrides.com/en-us/about/our-values
+        title: Our Values | WorldStrides
+        publisher: WorldStrides
+        accessed: 2027-01-01
+        kind: company
+        quote: We're B Corp certified! As a B Corporation, we believe in using our business as a force for
+          good.

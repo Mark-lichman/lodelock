@@ -1,0 +1,29 @@
+id: human-interest
+name: Human Interest
+country: US
+website: https://humaninterest.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - long_term_intent
+    status: verified
+    summary: The company states a belief that every American deserves a secure retirement and describes
+      its work as a multi-decade journey. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://humaninterest.com/about/
+        title: "About Human Interest: Our Mission, Principles & Leadership Team"
+        publisher: Human Interest
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe every American deserves a secure retirement
+      - url: https://humaninterest.com/about/
+        title: "About Human Interest: Our Mission, Principles & Leadership Team"
+        publisher: Human Interest
+        accessed: 2026-12-31
+        kind: company
+        quote: This will be a multi-decade journey. We make decisions that maximize customer outcomes across
+          that horizon, and we refuse short-term wins that come at the expense of lasting ones.

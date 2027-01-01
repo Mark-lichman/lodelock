@@ -1,0 +1,37 @@
+id: harness
+name: Harness
+country: US
+website: https://harness.io
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder serves as CEO. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://www.harness.io/company/about-us
+        title: Harness — The Autonomous SDLC Platform
+        publisher: Harness
+        accessed: 2027-01-01
+        kind: company
+        quote: He co-founded Harness in 2017 to automate and simplify all software delivery processes, and
+          serves as CEO.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The company states a mission to help millions of developers and coding agents deliver code.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.harness.io/company/about-us
+        title: Harness — The Autonomous SDLC Platform
+        publisher: Harness
+        accessed: 2027-01-01
+        kind: company
+        quote: We're on a mission to enable 37 million software developers and billions of coding agents to
+          deliver code quickly, reliably, efficiently, and securely.

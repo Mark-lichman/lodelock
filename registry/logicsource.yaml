@@ -1,0 +1,21 @@
+id: logicsource
+name: LogicSource
+country: US
+website: https://logicsource.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The people page says a founding partner of the firm is its President and CEO. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://logicsource.com/people/
+        title: People | Executive Leadership and Advisory Board
+        publisher: LogicSource
+        accessed: 2027-01-01
+        kind: company
+        quote: David Pennino is the President and Chief Executive Officer of LogicSource as well as a
+          founding partner of the firm..

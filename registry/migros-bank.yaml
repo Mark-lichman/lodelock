@@ -1,0 +1,36 @@
+id: migros-bank
+name: Migros Bank
+country: CH
+website: https://www.migrosbank.ch
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: part of the Migros Group
+    tags:
+      - parent
+    status: extracted
+    summary: The careers page says the bank is part of the Migros Group. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.migrosbank.ch/de/ueber-uns/jobs-karriere.html
+        title: Jobs & Karriere - Migros Bank
+        publisher: Migros Bank
+        accessed: 2026-12-31
+        kind: company
+        quote: "Wir sind nicht einfach eine Bank – wir sind Teil eines grösseren Ganzen: der Migros Gruppe,
+          die seit Jahrzehnten für die Menschen in diesem Land einsteht."
+  founder_mission:
+    value: states its purpose and vision
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states a vision of helping people handle money well and contributing to a
+      Switzerland worth living in. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.migrosbank.ch/de/ueber-uns/unser-unternehmen.html
+        title: Unser Unternehmen - Migros Bank
+        publisher: Migros Bank
+        accessed: 2026-12-31
+        kind: company
+        quote: Wir verhelfen den Menschen zu einem optimalen Umgang mit Geld und leisten einen Beitrag zu
+          einer lebenswerten Schweiz.

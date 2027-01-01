@@ -1,0 +1,26 @@
+id: texell-credit-union
+name: Texell Credit Union
+country: US
+website: https://www.texell.org
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The careers page says the credit union helps team members thrive and values work/life
+      balance. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.texell.org/careers/careers
+        title: Texell Careers | Texell CU
+        publisher: Texell Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We help our team members thrive at work and in life.
+      - url: https://www.texell.org/careers/careers
+        title: Texell Careers | Texell CU
+        publisher: Texell Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We value work/life balance by ensuring work doesn't spill over into private time.

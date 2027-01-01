@@ -1,0 +1,21 @@
+id: payit
+name: PayIt
+country: US
+website: https://payitgov.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company's story page names its founder as CEO. Checked against the company's page, read
+      in full on 2027-01-01.
+    sources:
+      - url: https://payitgov.com/our-story/
+        title: "Our Story: Making Smarter Government Easier | PayIt"
+        publisher: PayIt
+        accessed: 2027-01-01
+        kind: company
+        quote: It was 2013 when Founder and CEO John Thomson got a postcard reminding him to renew his
+          vehicle registration.

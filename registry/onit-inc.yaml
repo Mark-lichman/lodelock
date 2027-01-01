@@ -1,0 +1,22 @@
+id: onit-inc
+name: Onit, Inc.
+country: US
+website: https://www.onit.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded to give legal teams better software. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.onit.com/about-onit/
+        title: About Onit - Onit
+        publisher: Onit, Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: Onit was founded in 2009 with a simple idea. Legal teams deserved better software because the
+          tools at the time were slow, rigid, and built around the system instead of the people
+          using them.

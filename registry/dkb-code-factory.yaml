@@ -1,0 +1,21 @@
+id: dkb-code-factory
+name: DKB Code Factory
+country: DE
+website: https://dkbcodefactory.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: part of the DKB group
+    tags:
+      - parent
+    status: verified
+    summary: The home page describes the company as part of the DKB (Deutsche Kreditbank) group. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dkbcodefactory.com/
+        title: About - DKB Code Factory
+        publisher: DKB Code Factory
+        accessed: 2026-12-31
+        kind: company
+        quote: As fearless pioneers of the DKB group, our mission is to encourage experimentation and
+          continuously challenge the status quo.

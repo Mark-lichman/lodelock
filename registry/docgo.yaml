@@ -1,0 +1,22 @@
+id: docgo
+name: Docgo
+country: US
+website: https://docgo.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The vision page says the company is committed to delivering high quality, highly accessible
+      healthcare for all. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://docgo.com/our-vision/
+        title: Our Vision, Impact &amp; Leadership | DocGo
+        publisher: Docgo
+        accessed: 2026-12-31
+        kind: company
+        quote: DocGo is committed to delivering high quality, highly accessible healthcare for all -
+          leveraging our agile approach to bring care to patients where it’s needed, when it’s
+          needed.

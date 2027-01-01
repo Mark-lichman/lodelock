@@ -1,0 +1,34 @@
+id: carbonx
+name: CarbonX
+country: NL
+website: https://carbonxmaterials.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder of the company serves as CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://carbonxmaterials.com/about-us/
+        title: About Us - carbonxmaterials
+        publisher: CarbonX
+        accessed: 2026-12-31
+        kind: company
+        quote: Rutger van Raalten is the co-inventor and co-founder of CarbonX and serves as CEO.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - bold_goal
+    status: verified
+    summary: The home page states a goal of 400 GWh by 2030, described as a tenth of the global battery
+      market. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://carbonxmaterials.com/
+        title: CarbonXmaterials | Power the Future - Starting Today
+        publisher: CarbonX
+        accessed: 2026-12-31
+        kind: company
+        quote: Our goal is 400 GWh by 2030. That’s 10% of the global battery market, powered by CarbonX.

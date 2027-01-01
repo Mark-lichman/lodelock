@@ -1,0 +1,21 @@
+id: brick
+name: Brick
+country: US
+website: https://getbrick.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help people reclaim control over their technology use.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://getbrick.com/pages/privacy-policy
+        title: legal page
+        publisher: Brick
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to help people reclaim control over their technology use without completely
+          abandoning the beneficial features of modern smartphones.

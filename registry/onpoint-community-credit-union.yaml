@@ -1,0 +1,73 @@
+id: onpoint-community-credit-union
+name: OnPoint Community Credit Union
+country: US
+website: https://www.onpointcu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says OnPoint is a member-owned community credit union. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.onpointcu.com/credit-union-membership/
+        title: Credit Union Membership | OnPoint Community Credit Union
+        publisher: OnPoint Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a member-owned, local community credit union empowering you to get the most out of your
+          life through personalized banking service, comprehensive financial solutions, free
+          financial education resources, and community impact.
+  market_pressure:
+    value: "low: member-owned"
+    tags:
+      - low
+    status: verified
+    summary: The site says the credit union is member-owned and returns profits to members, not
+      shareholders. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.onpointcu.com/credit-union-membership/
+        title: Credit Union Membership | OnPoint Community Credit Union
+        publisher: OnPoint Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a member-owned, local community credit union empowering you to get the most out of your
+          life through personalized banking service, comprehensive financial solutions, free
+          financial education resources, and community impact.
+      - url: https://www.onpointcu.com/credit-union-membership/
+        title: Credit Union Membership | OnPoint Community Credit Union
+        publisher: OnPoint Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Profits are returned to members, not shareholders.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The site says OnPoint is not-for-profit. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.onpointcu.com/credit-union-membership/
+        title: Credit Union Membership | OnPoint Community Credit Union
+        publisher: OnPoint Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re not-for-profit, which means we thrive when our members do.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The site states a purpose of building strong communities by supporting financial growth and
+      well-being. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.onpointcu.com/our-story/
+        title: Our Story - OnPoint Community Credit Union
+        publisher: OnPoint Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: At OnPoint, our purpose is to  build strong communities  by supporting  financial growth and
+          well-being, one person at a time.

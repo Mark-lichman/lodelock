@@ -1,0 +1,23 @@
+id: fideres
+name: Fideres
+country: GB
+website: https://fideres.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states that the firm was established to analyze and identify potential
+      irregularities in corporate and financial activities. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.fideres.com/about-us/
+        title: About Us - Fideres
+        publisher: Fideres
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our founders Steffen Hennig and Alberto Thomas leveraged their expertise as fixed-income
+          professionals to establish Fideres with a clear purpose: to analyze and identify potential
+          irregularities in corporate and financial activities."

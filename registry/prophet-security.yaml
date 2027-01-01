@@ -1,0 +1,38 @@
+id: prophet-security
+name: Prophet Security
+country: US
+website: https://www.prophetsecurity.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company calls its product a force multiplier for security teams that automates alert
+      triage, investigation and remediation. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.prophetsecurity.ai/about-us
+        title: About Us - Meet the team and the mission behind Prophet Security
+        publisher: Prophet Security
+        accessed: 2026-12-31
+        kind: company
+        quote: Prophet Security is a force multiplier for security teams. Prophet Agentic AI SOC Platform
+          automates the process of triaging, investigating and remediating security alerts.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to shift cybersecurity power dynamics to favor defenders.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.prophetsecurity.ai/about-us
+        title: About Us - Meet the team and the mission behind Prophet Security
+        publisher: Prophet Security
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to fundamentally shift cybersecurity power dynamics to favor defenders.

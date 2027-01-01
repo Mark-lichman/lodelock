@@ -1,0 +1,51 @@
+id: alterna-savings
+name: Alterna Savings
+country: CA
+website: https://www.alterna.ca
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The membership page says members have ownership, voting for the board and by-law changes of
+      their cooperative. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.alterna.ca/en/about-us/become-a-member
+        title: Alterna Savings - Join Alterna Savings | Become a Member Today
+        publisher: Alterna Savings
+        accessed: 2026-12-31
+        kind: company
+        quote: Ownership – As a member, you vote for your Board of Directors and changes to by-laws giving
+          you a voice in the future of your cooperative
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The credit union is a cooperative owned by its members. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.alterna.ca/en/about-us/become-a-member
+        title: Alterna Savings - Join Alterna Savings | Become a Member Today
+        publisher: Alterna Savings
+        accessed: 2026-12-31
+        kind: company
+        quote: Ownership – As a member, you vote for your Board of Directors and changes to by-laws giving
+          you a voice in the future of your cooperative
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The careers page says the company invests in its people. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.alterna.ca/en/about-us/careers
+        title: Alterna Savings - Credit Union Careers | Ontario
+        publisher: Alterna Savings
+        accessed: 2026-12-31
+        kind: company
+        quote: We invest in our people so they can show up for our members with care and guidance that makes
+          a difference.

@@ -1,0 +1,21 @@
+id: opsmill
+name: OpsMill
+country: FR
+website: https://opsmill.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to give engineers a data management platform for
+      infrastructure automation. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://opsmill.com/about/
+        title: "Reinventing Infrastructure Data Management: The OpsMill Story"
+        publisher: OpsMill
+        accessed: 2026-12-31
+        kind: company
+        quote: "But our mission has been clear since our founding in 2023: Give engineers a strong data
+          management platform to unleash the full power of infrastructure automation."

@@ -1,0 +1,21 @@
+id: percepta
+name: Percepta
+country: US
+website: https://percepta.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help enterprises in critical industries carry out AI
+      transformation. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.percepta.ai/
+        title: Percepta | A General Catalyst Transformation Company
+        publisher: Percepta
+        accessed: 2026-12-31
+        kind: company
+        quote: Percepta is on a mission to help enterprises in critical industries actualize AI
+          transformation.

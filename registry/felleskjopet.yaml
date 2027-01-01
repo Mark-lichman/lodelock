@@ -1,0 +1,73 @@
+id: felleskjopet
+name: Felleskjøpet
+country: NO
+website: https://felleskjopet.no
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: cooperative owned by Norwegian farmers
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says Felleskjøpet is a cooperative owned by about 36,000 Norwegian farmers.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.felleskjopet.no/om-felleskjopet/om-oss
+        title: Om oss | Felleskjøpet
+        publisher: Felleskjøpet
+        accessed: 2026-12-31
+        kind: company
+        quote: Felleskj&oslash;pet er et samvirke eid av rundt 36 000 norske b&oslash;nder og en av de
+          viktigste leverand&oslash;rene til norsk landbruk.
+  market_pressure:
+    value: low, owned by its farmer members
+    tags:
+      - low
+    status: verified
+    summary: The company says it is a cooperative owned by about 36,000 Norwegian farmers. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.felleskjopet.no/om-felleskjopet/om-oss
+        title: Om oss | Felleskjøpet
+        publisher: Felleskjøpet
+        accessed: 2026-12-31
+        kind: company
+        quote: Felleskj&oslash;pet er et samvirke eid av rundt 36 000 norske b&oslash;nder og en av de
+          viktigste leverand&oslash;rene til norsk landbruk.
+  capital_allocation:
+    value: surplus goes back to owners and to developing the business
+    tags:
+      - balanced
+    status: verified
+    summary: The about page says the surplus goes back to the owners and to further development of the
+      cooperative. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.felleskjopet.no/om-felleskjopet/om-oss
+        title: Om oss | Felleskjøpet
+        publisher: Felleskjøpet
+        accessed: 2026-12-31
+        kind: company
+        quote: Dette er essensen i samvirket, der overskuddet g&aring;r tilbake til eiere og videreutvikling
+          av Felleskj&oslash;pet.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - long_term_intent
+    status: verified
+    summary: The company says its main goal is to strengthen members' finances in the short and long
+      term, and that it has worked with a long view since 1896 and will continue. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.felleskjopet.no/om-felleskjopet/om-oss
+        title: Om oss | Felleskjøpet
+        publisher: Felleskjøpet
+        accessed: 2026-12-31
+        kind: company
+        quote: Hovedm&aring;let er &aring; styrke medlemmenes &oslash;konomi p&aring; kort og lang sikt.
+      - url: https://www.felleskjopet.no/om-felleskjopet/om-oss
+        title: Om oss | Felleskjøpet
+        publisher: Felleskjøpet
+        accessed: 2026-12-31
+        kind: company
+        quote: Sammen med bonden har vi jobbet langsiktig siden 1896. Slik skal vi holde fram.

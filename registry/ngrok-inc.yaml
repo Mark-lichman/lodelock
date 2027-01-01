@@ -1,0 +1,51 @@
+id: ngrok-inc
+name: ngrok Inc.
+country: US
+website: https://ngrok.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company raised a Series A from Lightspeed and Coatue. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ngrok.com/careers
+        title: Careers at ngrok | Come build with us
+        publisher: ngrok Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: We raised a $50m Series A from Lightspeed and Coatue to build our ingress platform for APIs,
+          device fleets, and connecting to customer networks.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company has raised venture funding from named investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://ngrok.com/careers
+        title: Careers at ngrok | Come build with us
+        publisher: ngrok Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: We raised a $50m Series A from Lightspeed and Coatue to build our ingress platform for APIs,
+          device fleets, and connecting to customer networks.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists the founder as Chief Executive Officer. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://ngrok.com/about
+        title: About ngrok | ngrok
+        publisher: ngrok Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Alan Shreve Founder and Chief Executive Officer Alan Shreve is no stranger to building
+          distributed systems at scale.

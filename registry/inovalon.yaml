@@ -1,0 +1,41 @@
+id: inovalon
+name: Inovalon
+country: XX
+website: https://www.inovalon.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  layoffs:
+    status: claimed
+    summary: 2 WARN notices name Inovalon. Matched by the exact company name, so check that each notice
+      is this company.
+    events:
+      - date: 2017-07-10
+        count: 113
+        summary: WARN notice for Inovalon, 7120 Samuel Morse Drive, Columbia, MD 21046, MD, filed
+          2017-06-07.
+        status: claimed
+        sources:
+          - url: https://github.com/biglocalnews/warn-github-flow/blob/transformer/data/warn-transformer/processed/consolidated.csv
+            title: WARN notices from state records (MD)
+            publisher: Big Local News, Stanford University
+            accessed: 2026-12-31
+            kind: primary
+      - date: 2018-08-17
+        count: 70
+        summary: WARN notice for Inovalon, Inc., 7120 Samuel Morse Drive, Columbia, MD 21046, MD, filed
+          2018-06-15.
+        status: claimed
+        sources:
+          - url: https://github.com/biglocalnews/warn-github-flow/blob/transformer/data/warn-transformer/processed/consolidated.csv
+            title: WARN notices from state records (MD)
+            publisher: Big Local News, Stanford University
+            accessed: 2026-12-31
+            kind: primary
+    searched:
+      - California EDD WARN report, July 2026 to date
+      - Texas Workforce Commission WARN listings, 2024 to 2026
+      - Big Local News WARN notices from about 40 other states and DC
+    open_questions:
+      - The company name is one word, so the notice is likely another company with that name. Check
+        the place and the date.

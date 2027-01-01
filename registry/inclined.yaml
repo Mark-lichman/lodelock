@@ -1,0 +1,21 @@
+id: inclined
+name: Inclined
+country: US
+website: https://www.inclined.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help people get more value from their life insurance.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.inclined.com/about-us
+        title: Inclined - About Us
+        publisher: Inclined
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission at Inclined is to help people get more value out of their life insurance, while
+          bringing change to an industry ready to benefit from modern technology.

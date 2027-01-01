@@ -1,0 +1,21 @@
+id: reflexai
+name: ReflexAI
+country: US
+website: https://www.reflexai.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to redefine training and quality assurance. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.reflexai.com/about
+        title: About ReflexAI | Built for High-Stakes Conversations | ReflexAI
+        publisher: ReflexAI
+        accessed: 2026-12-31
+        kind: company
+        quote: We're on a mission to redefine training and quality assurance, empowering organizations to
+          make the most of every conversation.

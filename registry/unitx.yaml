@@ -1,0 +1,21 @@
+id: unitx
+name: UnitX
+country: US
+website: https://www.unitxlabs.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The about page states a goal to elevate 20% of the world's GDP through intelligent
+      automation. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.unitxlabs.com/about-us/
+        title: About UnitX | AI-Powered Visual Inspection for Smart Manufacturing
+        publisher: UnitX
+        accessed: 2026-12-31
+        kind: company
+        quote: We strive to elevate 20% of the world’s GDP through intelligent automation.

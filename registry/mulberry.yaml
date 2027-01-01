@@ -1,0 +1,59 @@
+id: mulberry
+name: Mulberry
+country: GB
+website: https://mulberry.com
+last_reviewed: 2027-01-01
+signals:
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The company says it is a certified B Corp. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://www.mulberry.com/us/madetolast
+        title: Sustainability | Mulberry
+        publisher: Mulberry
+        accessed: 2027-01-01
+        kind: company
+        quote: As a certified B Corp, we are part of a global movement working to benefit people and the
+          planet.
+  ownership:
+    value: listed on AIM
+    tags:
+      - public
+    status: extracted
+    summary: The investor relations page describes a public limited company that discloses information
+      under the AIM market's rules. Found by Claude on the company's own pages. Not yet read by a
+      maintainer.
+    sources:
+      - url: https://www.mulberry.com/us/investor-relations
+        title: Investor Relations | Mulberry
+        publisher: Mulberry
+        accessed: 2027-01-01
+        kind: company
+        quote: Information is being disclosed in the Investor Relations section of the website for the
+          purposes of AIM Rule 26.
+      - url: https://www.mulberry.com/us/investor-relations
+        title: Investor Relations | Mulberry
+        publisher: Mulberry
+        accessed: 2027-01-01
+        kind: company
+        quote: Mulberry Group plc (registration number 1180514) is a company registered in England and Wales
+          whose registered address is The Rookery, Chilcompton, Bath, Somerset BA3 4EH.
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: extracted
+    summary: The company discloses information under AIM Rule 26, which applies to companies on that
+      stock market. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.mulberry.com/us/investor-relations
+        title: Investor Relations | Mulberry
+        publisher: Mulberry
+        accessed: 2027-01-01
+        kind: company
+        quote: Information is being disclosed in the Investor Relations section of the website for the
+          purposes of AIM Rule 26.

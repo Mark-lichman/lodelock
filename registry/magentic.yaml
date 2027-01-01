@@ -1,0 +1,38 @@
+id: magentic
+name: Magentic
+country: GB
+website: https://www.magentic.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company says its agents check every purchase request so the customer's team reviews
+      only the exceptions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.magentic.com/
+        title: Magentic
+        publisher: Magentic
+        accessed: 2026-12-31
+        kind: company
+        quote: Magentic agents validate every purchase request against the governing agreement and your
+          buying policy, so your team reviews only the exceptions.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says a medication shortage drove it to build technology that stays ahead of
+      supply chain problems. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.magentic.com/about
+        title: Magentic
+        publisher: Magentic
+        accessed: 2026-12-31
+        kind: company
+        quote: We started Magentic when the world ran out of the medications that kept families alive. That
+          crisis drove us to build technology that stays ahead, not just keeps up.

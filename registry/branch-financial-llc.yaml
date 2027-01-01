@@ -1,0 +1,20 @@
+id: branch-financial-llc
+name: Branch Financial, LLC
+country: US
+website: https://www.ourbranch.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was started to restore insurance as a force for communal
+      good. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ourbranch.com/s/about
+        title: About Us - Branch Insurance
+        publisher: Branch Financial, LLC
+        accessed: 2026-12-31
+        kind: company
+        quote: "We started Branch to restore insurance to its original intent: a force for communal good."

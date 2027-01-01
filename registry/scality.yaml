@@ -1,0 +1,44 @@
+id: scality
+name: Scality
+country: US
+website: https://scality.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder is CEO. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.scality.com/about
+        title: Data Infrastructure Software Company | Scality
+        publisher: Scality
+        accessed: 2027-01-01
+        kind: company
+        quote: Jerome is the CEO and founder of a Information technology, data storage company Scality based
+          in San Francisco, California that employs 200 people worldwide.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - long_term_intent
+    status: verified
+    summary: The about page says the company exists to build data infrastructure that lasts for decades,
+      and that it is independent with no IPO clock. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://www.scality.com/about
+        title: Data Infrastructure Software Company | Scality
+        publisher: Scality
+        accessed: 2027-01-01
+        kind: company
+        quote: This is why Scality exists. To build the data infrastructure that organizations can trust
+          under pressure, for decades, not for a hype cycle.
+      - url: https://www.scality.com/about
+        title: Data Infrastructure Software Company | Scality
+        publisher: Scality
+        accessed: 2027-01-01
+        kind: company
+        quote: Scality is private, profitable, and independent. No hyperscaler agenda. No IPO clock.

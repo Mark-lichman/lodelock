@@ -1,0 +1,54 @@
+id: wirescreen
+name: WireScreen
+country: US
+website: https://www.wirescreen.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: division of a parent company
+    tags:
+      - parent
+    status: verified
+    summary: The about page says the company is a division of The Wire Digital Inc. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://wirescreen.ai/about-us
+        title: WireScreen | About Us
+        publisher: WireScreen
+        accessed: 2026-12-31
+        kind: company
+        quote: It is a division of The Wire Digital Inc., a news and data startup based in New York City.
+      - url: https://wirescreen.ai/about-us
+        title: WireScreen | About Us
+        publisher: WireScreen
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by leading venture capital firms.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The about page says venture capital firms back the company. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://wirescreen.ai/about-us
+        title: WireScreen | About Us
+        publisher: WireScreen
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by leading venture capital firms.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to map global corporate power. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://wirescreen.ai/about-us
+        title: WireScreen | About Us
+        publisher: WireScreen
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to build the first living map of global corporate power.

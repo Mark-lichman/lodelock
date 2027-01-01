@@ -1,0 +1,21 @@
+id: ahrefs
+name: Ahrefs
+country: SG
+website: https://ahrefs.com
+last_reviewed: 2026-12-31
+signals:
+  market_pressure:
+    value: no outside funding
+    tags:
+      - low
+    status: verified
+    summary: The careers page says the company has stayed profitable without outside funding. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://ahrefs.com/careers
+        title: Careers at Ahrefs
+        publisher: Ahrefs
+        accessed: 2026-12-31
+        kind: company
+        quote: That’s not a poster on the wall, it’s how we’ve shipped four products, indexed over 100
+          billion pages, and stayed profitable without a dollar of outside funding.

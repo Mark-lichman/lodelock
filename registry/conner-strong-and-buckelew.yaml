@@ -1,0 +1,38 @@
+id: conner-strong-and-buckelew
+name: Conner Strong & Buckelew
+country: US
+website: https://www.connerstrong.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: member of BroadStreet Partners
+    tags:
+      - parent
+    status: extracted
+    summary: The about page says the firm is an autonomously operated member of the holding company
+      BroadStreet Partners. Found by Claude on the company's own pages. Not yet read by a
+      maintainer.
+    sources:
+      - url: https://www.connerstrong.com/about-conner-strong
+        title: About Us - Conner Strong
+        publisher: Conner Strong & Buckelew
+        accessed: 2027-01-01
+        kind: company
+        quote: An autonomously operated member of insurance brokerage holding company, BroadStreet Partners,
+          Conner Strong & Buckelew is a private firm with roots dating back to 1959.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to help businesses that face complex risks. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.connerstrong.com/about-conner-strong
+        title: About Us - Conner Strong
+        publisher: Conner Strong & Buckelew
+        accessed: 2027-01-01
+        kind: company
+        quote: our mission is to provide innovative solutions to businesses facing complex risks and
+          challenges—helping them prevent losses, manage claims, support employees, and drive
+          growth.

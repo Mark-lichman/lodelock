@@ -1,0 +1,20 @@
+id: swift-solar
+name: Swift Solar
+country: US
+website: https://swiftsolar.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a mission to unlock the full potential of solar energy. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.swiftsolar.com/
+        title: Swift Solar - Unlocking the full potential of solar energy
+        publisher: Swift Solar
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to unlock the full potential of solar energy.

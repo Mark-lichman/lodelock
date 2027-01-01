@@ -1,0 +1,34 @@
+id: nomos
+name: Nomos
+country: DE
+website: https://www.nomos.energy
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page says the company raised a round led by a named venture firm. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nomos.energy/
+        title: Nomos. Power to you.
+        publisher: Nomos
+        accessed: 2026-12-31
+        kind: company
+        quote: We’ve raised €20M led by Index Ventures to connect Europe’s homes to the energy market
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company says a venture firm led its funding round. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.nomos.energy/
+        title: Nomos. Power to you.
+        publisher: Nomos
+        accessed: 2026-12-31
+        kind: company
+        quote: We’ve raised €20M led by Index Ventures to connect Europe’s homes to the energy market

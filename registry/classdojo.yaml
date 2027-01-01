@@ -1,0 +1,20 @@
+id: classdojo
+name: ClassDojo
+country: US
+website: https://www.classdojo.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to give every child an education they love. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.classdojo.com/
+        title: ClassDojo | ClassDojo
+        publisher: ClassDojo
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to give every child an education they love.

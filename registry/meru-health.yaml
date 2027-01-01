@@ -1,0 +1,52 @@
+id: meru-health
+name: Meru Health
+country: US
+website: https://www.meruhealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The careers page refers to the company's founder and CEO. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.meruhealth.com/careers
+        title: Careers | Meru Health
+        publisher: Meru Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Hear from our Founder and CEO, Kristian, on our values
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+      - people_commitment
+    status: verified
+    summary: The company states why it was founded, names a goal of empowering 10 million people by
+      2030, and says it prioritizes its team members' mental health. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.meruhealth.com/our-story
+        title: "Our Story: Mission, Team, &amp; More | Meru Health"
+        publisher: Meru Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We are on a mission to empower 10 million people suffering from mental health challenges by
+          2030.
+      - url: https://www.meruhealth.com/our-story
+        title: "Our Story: Mission, Team, &amp; More | Meru Health"
+        publisher: Meru Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We founded Meru Health in 2016 after losing family members to mental health struggles and
+          seeing so many others struggle.
+      - url: https://www.meruhealth.com/careers
+        title: Careers | Meru Health
+        publisher: Meru Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Work alongside talented, compassionate colleagues in a company that prioritizes mental
+          health, empowering each team member to thrive.

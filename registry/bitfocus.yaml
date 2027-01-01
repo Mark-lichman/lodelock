@@ -1,0 +1,37 @@
+id: bitfocus
+name: Bitfocus
+country: US
+website: https://bitfocus.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder-led
+    tags:
+      - leads
+    status: verified
+    summary: The home page says the company is founder-led. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.bitfocus.com/
+        title: Home | Bitfocus
+        publisher: Bitfocus
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re founder-led and mission-motivated, committed to dialoguing with key organizations like
+          HUD, USICH, NAEH, and Community Solutions as we work to accelerate the end of
+          homelessness.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help communities improve their systems of care through
+      technology, data and policy. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bitfocus.com/about-bitfocus
+        title: About Bitfocus | Bitfocus
+        publisher: Bitfocus
+        accessed: 2026-12-31
+        kind: company
+        quote: Bitfocus, Inc. is on a mission to empower communities nationwide who are looking for better
+          ways to use technology, data, and policy to improve their systems of care.

@@ -1,0 +1,44 @@
+id: bethpage-federal-credit-union
+name: Bethpage Federal Credit Union
+country: US
+website: https://www.fourleaffcu.com
+last_reviewed: 2026-12-31
+signals:
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The about page states that the credit union has no shareholders. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fourleaffcu.com/about/
+        title: About Us - FourLeaf FCU
+        publisher: Bethpage Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a credit union. Unlike the big banks, our members’ needs come first, not shareholders,
+          because there are none!
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The site states a vision of putting people at the center and strengthening communities, and
+      a goal of giving employees a great place to work. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.fourleaffcu.com/about/
+        title: About Us - FourLeaf FCU
+        publisher: Bethpage Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Our vision is to simplify banking, put people at the center, and strengthen communities.
+      - url: https://www.fourleaffcu.com/about-us/careers/
+        title: Careers & Job Opportunities | FourLeaf FCU
+        publisher: Bethpage Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Our ultimate goal is to provide the best member and employee experience possible, and that
+          begins with hiring the best people and giving them a great place to work.

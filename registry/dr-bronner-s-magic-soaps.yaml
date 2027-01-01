@@ -1,0 +1,55 @@
+id: dr-bronner-s-magic-soaps
+name: Dr. Bronner's Magic Soaps
+country: XX
+website: https://www.drbronner.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: family business
+    tags:
+      - family
+    status: verified
+    summary: The about page says the company is a family business. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.drbronner.com/pages/about
+        title: Dr. Bronner's | Who We Are | Our Cosmic Principles
+        publisher: Dr. Bronner's Magic Soaps
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re a family business and consider all who work with us to be part of our extended family.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+      - values_trace
+    status: verified
+    summary: The company states a mission to support causes it believes in, says its principles guide
+      its work and commits to benefits and compensation for staff. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.drbronner.com/pages/about
+        title: Dr. Bronner's | Who We Are | Our Cosmic Principles
+        publisher: Dr. Bronner's Magic Soaps
+        accessed: 2026-12-31
+        kind: company
+        quote: Carrying forward that same activist spirit, it is our mission to continue to use the company
+          to fight for and financially support causes we believe in, including Regenerative Organic
+          Agriculture & the Environment, Drug Policy & Criminal Justice Reform, Civil & Human
+          Rights, Community Betterment, and Animal Advocacy.
+      - url: https://www.drbronner.com/pages/about
+        title: Dr. Bronner's | Who We Are | Our Cosmic Principles
+        publisher: Dr. Bronner's Magic Soaps
+        accessed: 2026-12-31
+        kind: company
+        quote: Every “family member” in every position within the company has an important role to play and
+          deserves to enjoy the best benefits and compensation programs we can offer.
+      - url: https://www.drbronner.com/pages/about
+        title: Dr. Bronner's | Who We Are | Our Cosmic Principles
+        publisher: Dr. Bronner's Magic Soaps
+        accessed: 2026-12-31
+        kind: company
+        quote: Our Cosmic Principles define our most important relationships, and guide us in everything we
+          do, from soapmaking to peacemaking – All-One!

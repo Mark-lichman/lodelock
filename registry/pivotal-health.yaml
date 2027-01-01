@@ -1,0 +1,22 @@
+id: pivotal-health
+name: Pivotal Health
+country: US
+website: https://pivotalhealth.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its co-founders set out to change healthcare for the better, motivated by
+      personal experiences. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://pivotalhealth.ai/about-us
+        title: About Pivotal Health | Healthcare Reimbursement & IDR Technology
+        publisher: Pivotal Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Our story started in 2022, when co-founders Max and Josh, motivated by personal experiences
+          in the healthcare system, set out to use their different backgrounds to change healthcare
+          for the better.

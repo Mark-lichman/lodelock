@@ -1,0 +1,23 @@
+id: new-belgium-brewing-company
+name: New Belgium Brewing Company
+country: US
+website: https://www.newbelgium.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - founder_values
+      - values_trace
+    status: verified
+    summary: The home page says the founders outlined the brewery's values on a hike before they sold
+      any beer, and that those values shaped the brewery. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.newbelgium.com/
+        title: Human-Powered Brewery | New Belgium Brewing
+        publisher: New Belgium Brewing Company
+        accessed: 2026-12-31
+        kind: company
+        quote: Before our founders ever sold a bottle of beer, they hiked into Rocky Mountain National Park
+          with a jug of home brew to outline the values that would shape our brewery.

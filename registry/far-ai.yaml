@@ -1,0 +1,20 @@
+id: far-ai
+name: FAR.AI
+country: US
+website: https://far.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states it works to ensure advanced AI is trustworthy, secure and beneficial for
+      everyone. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.far.ai/about
+        title: About FAR.AI | Frontier Alignment Research
+        publisher: FAR.AI
+        accessed: 2026-12-31
+        kind: company
+        quote: We work to ensure advanced AI is trustworthy, secure and beneficial for everyone.

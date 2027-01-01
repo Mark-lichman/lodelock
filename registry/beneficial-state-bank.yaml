@@ -1,0 +1,56 @@
+id: beneficial-state-bank
+name: Beneficial State Bank
+country: US
+website: https://www.beneficialstatebank.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: majority-owned by a nonprofit foundation
+    tags:
+      - foundation
+    status: verified
+    summary: The site says the bank is majority-owned by a nonprofit foundation and is governed in the
+      public interest. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.beneficialstatebank.com/
+        title: Beneficial State Bank | Ethical Banking for People &amp; Planet
+        publisher: Beneficial State Bank
+        accessed: 2026-12-31
+        kind: company
+        quote: PROUDLY MAJORITY-OWNED BY A NONPROFIT FOUNDATION
+      - url: https://www.beneficialstatebank.com/about-us
+        title: Beneficial State Bank | About Us
+        publisher: Beneficial State Bank
+        accessed: 2026-12-31
+        kind: company
+        quote: This unique ownership structure ensures that Beneficial State Bank is owned and permanently
+          governed in the public interest.
+  market_pressure:
+    value: low, foundation-owned
+    tags:
+      - low
+    status: verified
+    summary: The bank states that a nonprofit foundation is its majority owner. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.beneficialstatebank.com/
+        title: Beneficial State Bank | Ethical Banking for People &amp; Planet
+        publisher: Beneficial State Bank
+        accessed: 2026-12-31
+        kind: company
+        quote: PROUDLY MAJORITY-OWNED BY A NONPROFIT FOUNDATION
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says why the bank was founded. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.beneficialstatebank.com/about-us
+        title: Beneficial State Bank | About Us
+        publisher: Beneficial State Bank
+        accessed: 2026-12-31
+        kind: company
+        quote: Beneficial State Bank was founded to demonstrate that there is a more viable, equitable, and
+          sustainable model for banking.

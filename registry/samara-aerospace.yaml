@@ -1,0 +1,22 @@
+id: samara-aerospace
+name: Samara Aerospace
+country: US
+website: https://samara.space
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was created to turn its attitude control invention into operational
+      spacecraft. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://samara.space/about
+        title: Samara Aerospace
+        publisher: Samara Aerospace
+        accessed: 2027-01-01
+        kind: company
+        quote: With the invention in hand and a clear vision for a new class of satellites, Samara was
+          created to translate that breakthrough into operational spacecraft, starting with the
+          Hummingbird platform

@@ -1,0 +1,21 @@
+id: spothero
+name: SpotHero
+country: XX
+website: https://spothero.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_control:
+    value: founders lead the company
+    tags:
+      - leads
+    status: extracted
+    summary: The about page says the company is led by its founders. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://spothero.com/about
+        title: About Us | SpotHero
+        publisher: SpotHero
+        accessed: 2026-12-31
+        kind: company
+        quote: Based in Chicago, SpotHero is led by founders Mark Lawrence and Larry Kiss.

@@ -1,0 +1,20 @@
+id: tin-can
+name: Tin Can
+country: US
+website: https://tincan.kids
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was started because its founders could not find a phone they wanted to
+      give their children. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://tincan.kids/pages/about-tin-can
+        title: About Tin Can
+        publisher: Tin Can
+        accessed: 2026-12-31
+        kind: company
+        quote: We started Tin Can because we couldn’t find a phone we actually wanted to give our kids.

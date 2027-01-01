@@ -1,0 +1,20 @@
+id: helix-international-group
+name: Helix International Group
+country: GB
+website: https://helix-ig.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states the company's purpose of creating a better world through compliance
+      solutions. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://helix-ig.com/
+        title: Home - Helix International Group
+        publisher: Helix International Group
+        accessed: 2026-12-31
+        kind: company
+        quote: Our purpose is creating a better world by delivering trusted compliance solutions.

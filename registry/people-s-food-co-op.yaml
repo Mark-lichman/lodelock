@@ -1,0 +1,74 @@
+id: people-s-food-co-op
+name: People's Food Co-op
+country: US
+website: https://www.peoples.coop
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: consumer-owned co-op
+    tags:
+      - cooperative
+    status: verified
+    summary: The company says it is owned by the people who shop at the store. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.peoples.coop/who-we-are
+        title: Who We Are — People's Food Co-op
+        publisher: People's Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: Being a cooperative means People’s is owned by the people who shop at the store, and that we
+          focus first on serving the needs of our community.
+  market_pressure:
+    value: low, owned by its shoppers
+    tags:
+      - low
+    status: verified
+    summary: The company says it is owned by the people who shop at the store. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.peoples.coop/who-we-are
+        title: Who We Are — People's Food Co-op
+        publisher: People's Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: Being a cooperative means People’s is owned by the people who shop at the store, and that we
+          focus first on serving the needs of our community.
+  capital_allocation:
+    value: retains some profit and pays patronage dividends
+    tags:
+      - balanced
+    status: verified
+    summary: The membership page says the board decides each year how much profit to retain and how much
+      to distribute to shareholders. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.peoples.coop/membership
+        title: Membership — People's Food Co-op
+        publisher: People's Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: Yearly, People’s Board of Directors determines how much of the co-op’s profits should be
+          retained for the good of the co-op, and how much to distribute to shareholders.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The company says co-ops exist to meet their member-owners' needs, and that it works towards
+      fair wages and equitable labor practices. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.peoples.coop/who-we-are
+        title: Who We Are — People's Food Co-op
+        publisher: People's Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: Co-ops exist to meet the needs of their Member-Owners, and are truly community-owned.
+      - url: https://www.peoples.coop/who-we-are
+        title: Who We Are — People's Food Co-op
+        publisher: People's Food Co-op
+        accessed: 2026-12-31
+        kind: company
+        quote: We work towards fair wages and equitable labor practices in all parts of the food system and
+          strive to support others in their quest for a fair workplace.

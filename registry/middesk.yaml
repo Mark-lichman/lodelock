@@ -1,0 +1,25 @@
+id: middesk
+name: Middesk
+country: US
+website: https://www.middesk.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The site says its agents gather and document findings while the customer's analyst reviews
+      and approves. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.middesk.com/
+        title: Business Verification & KYB Platform
+        publisher: Middesk
+        accessed: 2026-12-31
+        kind: company
+        quote: Middesk Agents pull data, cross-reference across 400+ sources, and document findings.
+          Purpose-built for CIP, CDD, EDD, and merchant risk. Your analyst reviews, approves, and
+          moves on.

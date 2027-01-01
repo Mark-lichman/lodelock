@@ -1,0 +1,22 @@
+id: fortera-corporation
+name: Fortera Corporation
+country: US
+website: https://forteraglobal.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The home page attributes a statement to a co-founder who is CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://forteraglobal.com/
+        title: Fortera Low CO2 Cement Economical and Scalable
+        publisher: Fortera Corporation
+        speaker: Ryan Gilliam, CEO and Co-Founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: “We’ve invented a way to manufacture low-carbon cement that is commercialization-ready and
+          able to economically scale globally.” Ryan Gilliam, PhD CEO &#038; Co-Founder

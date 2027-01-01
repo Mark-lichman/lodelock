@@ -1,0 +1,20 @@
+id: exiger
+name: Exiger
+country: US
+website: https://exiger.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: states its mission
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to make the world a safer and more transparent place to
+      succeed. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.exiger.com/perspectives/exiger-in-2024-brands-that-matter
+        title: Exiger Named in Fast Company’s 2024 List of Brands That Matter - Exiger
+        publisher: Exiger
+        accessed: 2027-01-01
+        kind: company
+        quote: Exiger’s mission is to make the world a safer and more transparent place to succeed.

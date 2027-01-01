@@ -1,0 +1,38 @@
+id: r-e-mason
+name: R.E. Mason
+country: US
+website: https://remason.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The company says it became an Employee Stock Ownership Plan company in 2017, transferring
+      ownership to its associates. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://remason.com/about-us/
+        title: About Us
+        publisher: R.E. Mason
+        accessed: 2026-12-31
+        kind: company
+        quote: A new chapter began in 2017 when R.E. Mason became an Employee Stock Ownership Plan (ESOP),
+          transitioning ownership to its Associates and creating a culture where every employee has
+          a vested interest in the company's success.
+  market_pressure:
+    value: "low: employee-owned"
+    tags:
+      - low
+    status: verified
+    summary: The company says it moved from family ownership to employee ownership. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://remason.com/about-us/
+        title: About Us
+        publisher: R.E. Mason
+        accessed: 2026-12-31
+        kind: company
+        quote: From a family-owned company to an employee-owned organization, from a local equipment
+          representative to one of North America's premier Emerson partners, our story has always
+          been one of growth, innovation, and service.

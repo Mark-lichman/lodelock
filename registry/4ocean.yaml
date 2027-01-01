@@ -1,0 +1,22 @@
+id: 4ocean
+name: 4Ocean
+country: XX
+website: https://www.4ocean.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The mission page heading states a mission to remove plastic and trash from the oceans.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.4ocean.com/pages/mission
+        title: 4ocean | Our Mission to Remove Plastic + Trash from Our Oceans
+        publisher: 4Ocean
+        accessed: 2026-12-31
+        kind: company
+        quote: Our Mission to Remove Plastic + Trash from Our Oceans

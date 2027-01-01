@@ -1,0 +1,30 @@
+id: stanfordmedicine
+name: Stanfordmedicine
+country: US
+website: https://med.stanford.edu
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The site describes initiatives to transform medicine for a healthier world, and an office
+      focused on a workplace culture of connection, well-being and shared values. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://med.stanford.edu/about/vision.html
+        title: Vision | About Stanford Medicine | Stanford Medicine
+        publisher: Stanfordmedicine
+        accessed: 2026-12-31
+        kind: company
+        quote: Leveraging the power of Stanford Medicine, the Office of the Dean is advancing a number of
+          initiatives to transform the science and practice of medicine for a healthier world.
+      - url: https://med.stanford.edu/community.html
+        title: Diversity | Community | Stanford Medicine
+        publisher: Stanfordmedicine
+        accessed: 2026-12-31
+        kind: company
+        quote: The Office of the Chief Community Engagement Officer is focused on prioritizing a workplace
+          culture that fosters connection, well-being, and shared values.

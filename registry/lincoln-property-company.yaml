@@ -1,0 +1,21 @@
+id: lincoln-property-company
+name: Lincoln Property Company
+country: US
+website: https://lpc.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it began with the desire to help local communities thrive. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://lpc.com/about-us/history/
+        title: Company History | Lincoln
+        publisher: Lincoln Property Company
+        accessed: 2027-01-01
+        kind: company
+        quote: Lincoln began with the desire to help local communities thrive—and a clear vision to create
+          beautiful places and spaces that engage.

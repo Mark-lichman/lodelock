@@ -1,0 +1,60 @@
+id: pop-bank-group
+name: POP Bank Group
+country: FI
+website: https://www.poppankki.fi
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: cooperative banks owned by their members
+    tags:
+      - cooperative
+    status: verified
+    summary: The group page says the POP Banks are cooperative banks owned by the banks' members.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.poppankki.fi/tutustu-pop-pankkiin/tietoa-pop-pankista/pop-pankki-ryhma
+        title: POP Pankki - Tutustu meihin
+        publisher: POP Bank Group
+        accessed: 2026-12-31
+        kind: company
+        quote: POP Pankit ovat osuuskuntamuotoisia pankkeja, joiden omistajia ovat pankkien jäsenet.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The group page says the banks are owned by their members. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.poppankki.fi/tutustu-pop-pankkiin/tietoa-pop-pankista/pop-pankki-ryhma
+        title: POP Pankki - Tutustu meihin
+        publisher: POP Bank Group
+        accessed: 2026-12-31
+        kind: company
+        quote: POP Pankit ovat osuuskuntamuotoisia pankkeja, joiden omistajia ovat pankkien jäsenet.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The group page states its task is to further customers' financial wellbeing, prosperity and
+      local success, and says it encourages staff to keep developing professionally. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.poppankki.fi/tutustu-pop-pankkiin/tietoa-pop-pankista/pop-pankki-ryhma
+        title: POP Pankki - Tutustu meihin
+        publisher: POP Bank Group
+        accessed: 2026-12-31
+        kind: company
+        quote: Meidän tehtävänämme on edesauttaa asiakkaidemme taloudellista hyvinvointia, vaurastumista ja
+          paikallista menestystä ja visionamme on olla vakavarainen, henkilökohtaisen digitaalisen
+          palvelun ja parhaan asiakastyytyväisyyden pankki, joka kasvattaa markkinaosuuttaan
+          kannattavasti.
+      - url: https://www.poppankki.fi/tutustu-pop-pankkiin/tietoa-pop-pankista/pop-pankki-ryhma
+        title: POP Pankki - Tutustu meihin
+        publisher: POP Bank Group
+        accessed: 2026-12-31
+        kind: company
+        quote: Kannustamme henkilöstöämme jatkuvaan ammatilliseen kehittymiseen, sillä osaavat tekijät ovat
+          yksi kilpailueduistamme.

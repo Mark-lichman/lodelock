@@ -1,0 +1,22 @@
+id: koro
+name: KoRo
+country: DE
+website: https://www.korodrogerie.de
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states that its mission is to make high-quality products for conscious
+      nutrition easily accessible to consumers. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.korodrogerie.de/nachhaltigkeit-bei-koro
+        title: Nachhaltigkeit bei KoRo | KoRo
+        publisher: KoRo
+        accessed: 2026-12-31
+        kind: company
+        quote: "Unsere Mission: Konsument:innen hochwertige Produkte für eine bewusste Ernährung einfach
+          zugänglich zu machen."

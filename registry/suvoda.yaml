@@ -1,0 +1,68 @@
+id: suvoda
+name: Suvoda
+country: US
+website: https://suvoda.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page refers to the company's founder and CEO as one person. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.suvoda.com/company
+        title: About Suvoda
+        publisher: Suvoda
+        accessed: 2026-12-31
+        kind: company
+        quote: Sanskrit nods to our founder and CEO’s heritage—it is the ancient root of Sinhalese, his
+          native language.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The company states what it was built to do, and says it invests in employee wellbeing and
+      that managers are invested in staff growth. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.suvoda.com/company
+        title: About Suvoda
+        publisher: Suvoda
+        accessed: 2026-12-31
+        kind: company
+        quote: "Suvoda was built on a shared promise: to ease the experience of those running and
+          participating in clinical trials, while providing greater insights to help sponsors, CROs,
+          sites, and patients make more informed decisions."
+      - url: https://www.suvoda.com/careers/life-at-suvoda
+        title: Life at Suvoda | Suvoda
+        publisher: Suvoda
+        accessed: 2026-12-31
+        kind: company
+        quote: We invest in our people to support their physical, financial, and emotional wellbeing.
+      - url: https://www.suvoda.com/careers/working-at-suvoda
+        title: Working at Suvoda | Suvoda
+        publisher: Suvoda
+        accessed: 2026-12-31
+        kind: company
+        quote: And our managers are invested in your growth and development.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+    status: verified
+    summary: The company says its AI is meant to support human decision-making, not replace human
+      judgment. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.suvoda.com/
+        title: Patient-centric clinical trial technology | Suvoda
+        publisher: Suvoda
+        accessed: 2026-12-31
+        kind: company
+        quote: "Suvoda's AI approach is grounded in a core principle: AI should accelerate and support human
+          decision-making, not replace the human judgment that clinical trials require."

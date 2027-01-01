@@ -1,0 +1,46 @@
+id: aligned
+name: Aligned
+country: XX
+website: https://www.aligned.team
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The company's about page says who founded it and lists the founder as CEO. Found by Claude
+      on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.aligned.team/about
+        title: About Us | Aligned - Meet Our Product & Engineering Team
+        publisher: Aligned
+        accessed: 2026-12-31
+        kind: company
+        quote: "Aligned is a life-centered product studio, founded in 2020 by Jonatan Littke, a Swedish
+          serial entrepreneur who moved to Silicon Valley with a clear mission: to help move the
+          tech industry from profit-centered to life-centered."
+      - url: https://www.aligned.team/about
+        title: About Us | Aligned - Meet Our Product & Engineering Team
+        publisher: Aligned
+        accessed: 2026-12-31
+        kind: company
+        quote: California Jonatan Littke Founder & CEO
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: extracted
+    summary: The company says it was founded to help move the tech industry from profit-centered to
+      life-centered. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.aligned.team/about
+        title: About Us | Aligned - Meet Our Product & Engineering Team
+        publisher: Aligned
+        accessed: 2026-12-31
+        kind: company
+        quote: "Aligned is a life-centered product studio, founded in 2020 by Jonatan Littke, a Swedish
+          serial entrepreneur who moved to Silicon Valley with a clear mission: to help move the
+          tech industry from profit-centered to life-centered."

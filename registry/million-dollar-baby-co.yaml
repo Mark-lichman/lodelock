@@ -1,0 +1,20 @@
+id: million-dollar-baby-co
+name: Million Dollar Baby Co.
+country: US
+website: https://www.milliondollarbabyco.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: family business
+    tags:
+      - family
+    status: verified
+    summary: The story page describes the company as a family business. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.milliondollarbabyco.com/our-story
+        title: ABOUT US | Million Dollar Baby Co.
+        publisher: Million Dollar Baby Co.
+        accessed: 2026-12-31
+        kind: company
+        quote: As a family business, we treat our community like our family.

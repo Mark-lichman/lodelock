@@ -1,0 +1,75 @@
+id: cresta
+name: Cresta
+country: US
+website: https://cresta.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company names the venture firms that back it. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://cresta.com/about-us
+        title: About Cresta | Human-Centric AI for Customer Experience
+        publisher: Cresta
+        accessed: 2026-12-31
+        kind: company
+        quote: Cresta emerges from stealth with Series A backing from Greylock and a16z
+      - url: https://cresta.com/careers
+        title: Careers at Cresta | Build the Future of AI for CX
+        publisher: Cresta
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re backed by the best (Sequoia, Greylock, WiL) and supporting the best across the Fortune
+          500 — come build with us.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company says venture firms back it. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://cresta.com/careers
+        title: Careers at Cresta | Build the Future of AI for CX
+        publisher: Cresta
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re backed by the best (Sequoia, Greylock, WiL) and supporting the best across the Fortune
+          500 — come build with us.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - call_center
+        - customer_support
+    status: verified
+    summary: The home page says the product augments human work with real-time guidance, quality
+      management, coaching and training. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://cresta.com/
+        title: AI Operating System for Customer Experience | Cresta
+        publisher: Cresta
+        accessed: 2026-12-31
+        kind: company
+        quote: Augment Every aspect of human work, from real-time guidance to quality management, coaching,
+          and training.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to turn every conversation into a competitive advantage.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cresta.com/careers
+        title: Careers at Cresta | Build the Future of AI for CX
+        publisher: Cresta
+        accessed: 2026-12-31
+        kind: company
+        quote: Cresta is on a mission to turn every conversation into a competitive advantage

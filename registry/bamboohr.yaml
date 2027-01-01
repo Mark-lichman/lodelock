@@ -1,0 +1,42 @@
+id: bamboohr
+name: BambooHR
+country: US
+website: https://bamboohr.com
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The company says its AI frees HR teams from repetitive work, does not replace their
+      judgment, and brings people in for decisions that need a human. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bamboohr.com/platform/ai
+        title: AI and People Intelligence Built for HR
+        publisher: BambooHR
+        accessed: 2026-12-31
+        kind: company
+        quote: Bamboo AI is built to free your team from repetitive work, not to replace the judgment,
+          leadership, and relationships only people bring. It keeps people in control, handling
+          routine tasks and bringing you in whenever a decision needs a human, so your team has more
+          time for the work that moves your business forward.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded with a mission to set people free to do great work. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bamboohr.com/about-bamboohr
+        title: About BambooHR | And Why We Love Building Great HR Software Solutions
+        publisher: BambooHR
+        accessed: 2026-12-31
+        kind: company
+        quote: We founded BambooHR in 2008 with a mission to set people free to do great work—a mission that
+          continues to guide us today.

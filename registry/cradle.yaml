@@ -1,0 +1,22 @@
+id: cradle
+name: Cradle
+country: NL
+website: https://cradle.bio
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states a mission to help every scientist make now-impossible cures, foods and
+      materials ordinary. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cradle.bio/
+        title: Cradle | Engineer better proteins, faster.
+        publisher: Cradle
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to enable every scientist to turn today’s impossible cures, foods, and
+          materials into tomorrow’s ordinary.

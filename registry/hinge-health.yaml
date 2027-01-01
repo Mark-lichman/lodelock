@@ -1,0 +1,22 @@
+id: hinge-health
+name: Hinge Health
+country: US
+website: https://www.hingehealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company saw an opportunity to make care delivery better, starting
+      with musculoskeletal conditions. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.hingehealth.com/about/
+        title: Our Story, Company Mission, and Growth | Hinge Health
+        publisher: Hinge Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We saw an opportunity to make the delivery of care better, faster, and more convenient —
+          starting with musculoskeletal conditions.

@@ -1,0 +1,23 @@
+id: loch-fyne-oysters
+name: Loch Fyne Oysters
+country: GB
+website: https://www.lochfyne.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The philosophy page says the company aims to offer authentic seafood while limiting
+      environmental impact and contributing to its community. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.lochfyne.com/about-us/our-philosophy
+        title: About Loch Fyne Oysters Philosophy
+        publisher: Loch Fyne Oysters
+        accessed: 2026-12-31
+        kind: company
+        quote: The guiding principal behind Loch Fyne Oysters is to present the best in authentic seafood,
+          whilst minimising our environmental impact and making a positive contribution to the
+          community we are proud to call home.

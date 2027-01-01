@@ -1,0 +1,63 @@
+id: ech
+name: Ech
+country: XX
+website: https://www.elcaminohealth.org
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  legal_purpose:
+    value: nonprofit hospitals
+    tags:
+      - nonprofit
+    status: extracted
+    summary: The about page says the health system has two not-for-profit acute care hospitals. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.elcaminohealth.org/about-us
+        title: About El Camino Health | El Camino Health
+        publisher: Ech
+        accessed: 2026-12-31
+        kind: company
+        quote: With two not-for-profit acute care hospitals in Los Gatos and Mountain View — and multiple
+          urgent, specialty and primary care locations across Santa Clara County — we consistently
+          exceed national benchmarks while delivering the highest-quality results for the people in
+          our community.
+  capital_allocation:
+    value: reinvests hospital earnings
+    tags:
+      - reinvest
+    status: verified
+    summary: The leadership page states a policy of reinvesting hospital earnings in equipment,
+      facilities, staff and programs. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.elcaminohealth.org/about-us/hospital-leadership
+        title: Hospital Leadership | About Us | El Camino Health
+        publisher: Ech
+        accessed: 2026-12-31
+        kind: company
+        quote: It's been our policy to reinvest hospital earnings in equipment, facilities, staff and
+          programs — all of which make healthcare better and more convenient for everyone.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The pages state a mission to heal and advance wellness, and a vision of everyone getting
+      the healthcare they need. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.elcaminohealth.org/about-us/careers
+        title: Careers at El Camino Health | El Camino Health
+        publisher: Ech
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to heal, relieve suffering and advance wellness as your publicly accountable
+          health partner.
+      - url: https://www.elcaminohealth.org/about-us/health-equity
+        title: Health Equity | About Us | El Camino Health
+        publisher: Ech
+        accessed: 2026-12-31
+        kind: company
+        quote: We envision a future where everyone gets the healthcare they need to live their healthiest
+          life.

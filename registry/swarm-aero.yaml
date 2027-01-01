@@ -1,0 +1,21 @@
+id: swarm-aero
+name: Swarm Aero
+country: US
+website: https://www.swarm.aero
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the company was founded to renew America's edge in air capability.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.swarm.aero/
+        title: "Swarm: Redefining Air Power"
+        publisher: Swarm Aero
+        accessed: 2026-12-31
+        kind: company
+        quote: SWARM AERO was founded to deliver generational capability improvements to renew America’s
+          asymmetric edge.

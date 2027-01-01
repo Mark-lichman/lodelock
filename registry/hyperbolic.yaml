@@ -1,0 +1,53 @@
+id: hyperbolic
+name: Hyperbolic
+country: US
+website: https://www.hyperbolic.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page lists named investment firms as the company's investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hyperbolic.ai/about
+        title: About Hyperbolic | Making Global AI Compute Liquid
+        publisher: Hyperbolic
+        accessed: 2026-12-31
+        kind: company
+        quote: Our investors Backed by leaders in technology and infrastructure . Walden Catalyst, Dell
+          Technologies Capital, General Catalyst, Vista Equity Partners, Cambium Capital, Salience
+          Capital
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company lists venture and private equity firms among its investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hyperbolic.ai/about
+        title: About Hyperbolic | Making Global AI Compute Liquid
+        publisher: Hyperbolic
+        accessed: 2026-12-31
+        kind: company
+        quote: Our investors Backed by leaders in technology and infrastructure . Walden Catalyst, Dell
+          Technologies Capital, General Catalyst, Vista Equity Partners, Cambium Capital, Salience
+          Capital
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says its goal is to unify global GPU compute and give more people the chance to
+      build with it. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.hyperbolic.ai/about
+        title: About Hyperbolic | Making Global AI Compute Liquid
+        publisher: Hyperbolic
+        accessed: 2026-12-31
+        kind: company
+        quote: Our goal is to make global GPU compute unified, productive, and liquid, and give more people
+          the opportunity to build something extraordinary with it.

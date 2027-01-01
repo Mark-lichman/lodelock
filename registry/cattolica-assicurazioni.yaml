@@ -1,0 +1,21 @@
+id: cattolica-assicurazioni
+name: Cattolica Assicurazioni
+country: XX
+website: https://www.cattolica.it
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: brand of parent company Generali Italia S.p.A.
+    tags:
+      - parent
+    status: verified
+    summary: The site footer says Cattolica Assicurazioni is a trademark of Generali Italia S.p.A.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cattolica.it/riorganizzazione-societaria-della-country-italia-del-gruppo-generali/
+        title: Riorganizzazione societaria della Country Italia del Gruppo Generali | Cattolica
+        publisher: Cattolica Assicurazioni
+        accessed: 2026-12-31
+        kind: company
+        quote: Cattolica Assicurazioni è un marchio commerciale di Generali Italia S.p.A.

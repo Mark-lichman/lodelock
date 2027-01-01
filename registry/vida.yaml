@@ -1,0 +1,20 @@
+id: vida
+name: Vida
+country: US
+website: https://www.vida.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company is transforming virtual care to improve lives. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.vida.com/careers/
+        title: Careers at Vida Health | Work That Changes Lives
+        publisher: Vida
+        accessed: 2026-12-31
+        kind: company
+        quote: At Vida, we’re transforming virtual care to improve lives—every day.

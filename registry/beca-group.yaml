@@ -1,0 +1,37 @@
+id: beca-group
+name: Beca Group
+country: XX
+website: https://www.beca.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The homepage describes Beca as a New Zealand-founded, employee-owned company. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.beca.com/
+        title: Engineering &amp; Consulting Services | Beca
+        publisher: Beca Group
+        accessed: 2026-12-31
+        kind: company
+        quote: "As a New Zealand-founded, employee-owned company guided by curiosity and care, we share one
+          belief: that progress should help make everyday life better for everyone."
+  market_pressure:
+    value: low, employee-owned
+    tags:
+      - low
+    status: verified
+    summary: The page says the company is employee-owned, so no outside investors are named as owners.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.beca.com/
+        title: Engineering &amp; Consulting Services | Beca
+        publisher: Beca Group
+        accessed: 2026-12-31
+        kind: company
+        quote: "As a New Zealand-founded, employee-owned company guided by curiosity and care, we share one
+          belief: that progress should help make everyday life better for everyone."

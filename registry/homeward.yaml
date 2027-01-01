@@ -1,0 +1,96 @@
+id: homeward
+name: Homeward
+country: US
+website: https://www.homeward.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: investor-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says outside firms invested hundreds of millions of dollars in the company.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.homeward.com/about-us
+        title: About Us
+        publisher: Homeward
+        accessed: 2026-12-31
+        kind: company
+        quote: Following incredible adoption and resounding feedback from buyers, sellers, and agents,
+          prominent firms including Blackstone, Credit Suisse, and Norwest invested hundreds of
+          millions of dollars to make Homeward available across the US.
+  market_pressure:
+    value: investor-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page says investment firms have put hundreds of millions of dollars into the
+      company. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.homeward.com/about-us
+        title: About Us
+        publisher: Homeward
+        accessed: 2026-12-31
+        kind: company
+        quote: Following incredible adoption and resounding feedback from buyers, sellers, and agents,
+          prominent firms including Blackstone, Credit Suisse, and Norwest invested hundreds of
+          millions of dollars to make Homeward available across the US.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the founder started the company in 2018, and the blog names him as its
+      CEO and founder. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.homeward.com/about-us
+        title: About Us
+        publisher: Homeward
+        accessed: 2026-12-31
+        kind: company
+        quote: Heyl founded Homeward in 2018 and was named Inman News Innovator of the Year in 2019.
+      - url: https://www.homeward.com/blog
+        title: Blog
+        publisher: Homeward
+        accessed: 2026-12-31
+        kind: company
+        quote: Get to know Tim Heyl, CEO and Founder of Homeward
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The about page states the mission of taking the stress out of buying and selling homes; the
+      careers page says the company does not prioritize money or growth over people and gives every
+      full-time employee an equity grant. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.homeward.com/about-us
+        title: About Us
+        publisher: Homeward
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re here to take the stress out of buying and selling homes.
+      - url: https://www.homeward.com/about-us
+        title: About Us
+        publisher: Homeward
+        accessed: 2026-12-31
+        kind: company
+        quote: Unlike investors and technology companies actively trying to displace agents, Heyl believed
+          good agents are an integral part of the solution. This inspired him to build Homeward with
+          the goal of empowering agents with a better way.
+      - url: https://www.homeward.com/careers
+        title: Careers
+        publisher: Homeward
+        accessed: 2026-12-31
+        kind: company
+        quote: "It’s a simple rule, but it’s also significant: we don’t prioritize money or growth over
+          people, and we practice empathy at every opportunity."
+      - url: https://www.homeward.com/careers
+        title: Careers
+        publisher: Homeward
+        accessed: 2026-12-31
+        kind: company
+        quote: Every full-time member of our team gets an equity grant. We all own a piece of our success.

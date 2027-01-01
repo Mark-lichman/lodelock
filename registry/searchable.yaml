@@ -1,0 +1,48 @@
+id: searchable
+name: Searchable
+country: GB
+website: https://searchable.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says Freestyle and Headline back the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.searchable.com/about
+        title: "About Searchable: Our Story, Team & Locations"
+        publisher: Searchable
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Freestyle and Headline, we’re investing in the product and the people behind it.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page says Freestyle and Headline back the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.searchable.com/about
+        title: "About Searchable: Our Story, Team & Locations"
+        publisher: Searchable
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Freestyle and Headline, we’re investing in the product and the people behind it.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was started to help businesses understand their place in AI
+      search answers. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.searchable.com/about
+        title: "About Searchable: Our Story, Team & Locations"
+        publisher: Searchable
+        accessed: 2026-12-31
+        kind: company
+        quote: We started Searchable to help businesses understand their place in that answer.

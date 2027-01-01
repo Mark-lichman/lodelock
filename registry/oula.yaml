@@ -1,0 +1,36 @@
+id: oula
+name: Oula
+country: US
+website: https://oulahealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+      - people_commitment
+    status: verified
+    summary: The about page states a mission to deliver better maternity care. The careers page says
+      employees get support for development, training and tuition, and that each person has a life
+      outside work. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://oulahealth.com/about/
+        title: About Oula – Redefining Maternity Care with Compassion
+        publisher: Oula
+        accessed: 2026-12-31
+        kind: company
+        quote: We're on a mission to deliver better maternity care, centered around you.
+      - url: https://oulahealth.com/careers/
+        title: Careers at Oula – Join Our Modern Maternity Care Team
+        publisher: Oula
+        accessed: 2026-12-31
+        kind: company
+        quote: We give our employees support for development, training, tuition assistance, and continuing
+          medical education.
+      - url: https://oulahealth.com/careers/
+        title: Careers at Oula – Join Our Modern Maternity Care Team
+        publisher: Oula
+        accessed: 2026-12-31
+        kind: company
+        quote: We recognize that each of us is a whole person with a life outside of work.

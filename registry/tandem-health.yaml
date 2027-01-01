@@ -1,0 +1,86 @@
+id: tandem-health
+name: Tandem Health
+country: SE
+website: https://tandemhealth.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company is backed by a growth fund managed by EQT, European
+      venture firms and angel investors. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://tandemhealth.ai/about/careers
+        title: Take care of healthcare with us | Life at Tandem
+        publisher: Tandem Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by the Scaleup Europe Fund, managed by EQT, alongside Europe’s top VCs including
+          Northzone and Kinnevik, and angel investors from leading AI companies such as OpenAI.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The careers page says the company is backed by venture and growth investors. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://tandemhealth.ai/about/careers
+        title: Take care of healthcare with us | Life at Tandem
+        publisher: Tandem Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by the Scaleup Europe Fund, managed by EQT, alongside Europe’s top VCs including
+          Northzone and Kinnevik, and angel investors from leading AI companies such as OpenAI.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The careers page states why the company was founded and lists learning and growth among its
+      values. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://tandemhealth.ai/about/careers
+        title: Take care of healthcare with us | Life at Tandem
+        publisher: Tandem Health
+        accessed: 2026-12-31
+        kind: company
+        quote: "Tandem was founded on the principle that someone needs to take care of healthcare in Europe
+          — and on a problem we had lived ourselves: too much time documenting, too little time with
+          patients."
+      - url: https://tandemhealth.ai/about/careers
+        title: Take care of healthcare with us | Life at Tandem
+        publisher: Tandem Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We love learning and growth - self, colleague & company.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+        - human_in_loop
+      helps:
+        - clinical_documentation
+    status: verified
+    summary: The pages describe an AI assistant that supports clinicians by cutting documentation time,
+      with generated documents left for clinicians to review and complete. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://tandemhealth.ai/about/our-story
+        title: Our role in modern healthcare | Tandem Health
+        publisher: Tandem Health
+        accessed: 2026-12-31
+        kind: company
+        quote: It supports clinicians before, during, and after the patient visit, helping reduce the time
+          and effort spent on documentation so attention stays with the patient.
+      - url: https://tandemhealth.ai/
+        title: Your AI assistant for every step of care | Tandem Health
+        publisher: Tandem Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Clinical documents are instantly generated from the consultation, including referrals, sick
+          notes, and visit summaries, ready to review and complete.

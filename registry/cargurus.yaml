@@ -1,0 +1,48 @@
+id: cargurus
+name: CarGurus
+country: US
+website: https://cargurus.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: extracted
+    summary: The company history says it went public on the Nasdaq under the symbol CARG. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.cargurus.com/about/cargurus
+        title: About Us
+        publisher: CarGurus
+        accessed: 2026-12-31
+        kind: company
+        quote: CarGurus goes public with an IPO on the NASDAQ stock exchange under the ticket symbol "CARG."
+  market_pressure:
+    value: listed on a stock exchange
+    tags:
+      - high
+    status: extracted
+    summary: The company history says its shares are listed on the Nasdaq. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.cargurus.com/about/cargurus
+        title: About Us
+        publisher: CarGurus
+        accessed: 2026-12-31
+        kind: company
+        quote: CarGurus goes public with an IPO on the NASDAQ stock exchange under the ticket symbol "CARG."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The leadership page states the company's mission. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.cargurus.com/about/our-team
+        title: CarGurus Leadership Team | Meet Our Executives & Founders
+        publisher: CarGurus
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to give people the power to reach their destination.

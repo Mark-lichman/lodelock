@@ -1,0 +1,20 @@
+id: felix
+name: Felix
+country: CA
+website: https://www.felixforyou.ca
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to help Canadians live healthier lives. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.felixforyou.ca/about/
+        title: About Us | Canada&#039;s Digital-First Healthcare Platform | Felix Health
+        publisher: Felix
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to help Canadians live healthier lives.

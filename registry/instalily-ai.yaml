@@ -1,0 +1,41 @@
+id: instalily-ai
+name: INSTALILY.AI
+country: US
+website: https://instalily.ai
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - sales_development
+    status: verified
+    summary: The company says its AI system handles sales tasks while the customer's team sells, and
+      that people step in when a decision needs them. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.instalily.ai/
+        title: Autonomous AI That Grows Your Revenue | InstaLILY
+        publisher: INSTALILY.AI
+        accessed: 2026-12-31
+        kind: company
+        quote: While your team sells, Lily finds new customers, answers price requests, builds quotes and
+          follows up. When a job needs more than one agent, they work together. Your people step in
+          when a decision needs them.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission in terms of people who make, move and fix things spending
+      their days on work only people can do. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.instalily.ai/about
+        title: About InstaLILY | The AI company built for revenue
+        publisher: INSTALILY.AI
+        accessed: 2026-12-31
+        kind: company
+        quote: We will consider our mission fulfilled when the people who make, move, and fix things spend
+          their days on work only people can do, with Lily handling the rest.

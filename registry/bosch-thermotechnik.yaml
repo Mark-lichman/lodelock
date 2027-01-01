@@ -1,0 +1,36 @@
+id: bosch-thermotechnik
+name: Bosch Thermotechnik
+country: DE
+website: https://www.bosch-homecomfortgroup.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: division of Bosch
+    tags:
+      - parent
+    status: verified
+    summary: The history page describes Bosch Home Comfort, formerly Bosch Thermotechnik, as a division
+      of Bosch. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bosch-homecomfortgroup.com/en/company/history.html
+        title: History | Bosch Home Comfort Group
+        publisher: Bosch Thermotechnik
+        accessed: 2026-12-31
+        kind: company
+        quote: The Bosch Home Comfort division is responsible for all activities involving heating
+          technology and hot-water solutions.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a mission to deliver climate comfort solutions and shape their future.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bosch-homecomfortgroup.com/en/startpage.html
+        title: Home | Bosch Home Comfort Group
+        publisher: Bosch Thermotechnik
+        accessed: 2026-12-31
+        kind: company
+        quote: Our collective mission is to deliver unparalleled solutions and shape the future of climate
+          comfort worldwide.

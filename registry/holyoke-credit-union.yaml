@@ -1,0 +1,61 @@
+id: holyoke-credit-union
+name: Holyoke Credit Union
+country: US
+website: https://www.holyokecu.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page says the credit union is an association owned by its members. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.holyokecu.com/about-us
+        title: "About Us :: Holyoke Credit Union"
+        publisher: Holyoke Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Unlike a bank, Holyoke Credit Union is an association owned by its members and managed by a
+          Board of Directors and a professional staff.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The credit union is owned by its members. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.holyokecu.com/about-us
+        title: "About Us :: Holyoke Credit Union"
+        publisher: Holyoke Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Unlike a bank, Holyoke Credit Union is an association owned by its members and managed by a
+          Board of Directors and a professional staff.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The about page states a mission of serving members responsibly and providing employees with
+      secure employment. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.holyokecu.com/about-us
+        title: "About Us :: Holyoke Credit Union"
+        publisher: Holyoke Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: The Holyoke Credit Union mission is to provide members with an excellent selection of
+          high-quality and affordable financial products and services in a socially responsible
+          manner.
+      - url: https://www.holyokecu.com/about-us
+        title: "About Us :: Holyoke Credit Union"
+        publisher: Holyoke Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Our credit union adheres to the highest ethical standards of the banking industry, while
+          maintaining financial security and providing our employees with gainful and secure
+          employment.

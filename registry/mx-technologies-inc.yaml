@@ -1,0 +1,36 @@
+id: mx-technologies-inc
+name: MX Technologies, Inc.
+country: US
+website: https://mx.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page says its founder is the CEO and chairs the board. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.mx.com/company/
+        title: About MX | Our Mission
+        publisher: MX Technologies, Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: Ryan Caldwell is the founder and CEO of MX. He also currently serves as the Chairman of the
+          MX Board of Directors.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says it works to create financial solutions that transform the financial
+      industry and people's lives. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.mx.com/company/
+        title: About MX | Our Mission
+        publisher: MX Technologies, Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: We work tirelessly to create financial solutions that will transform the face of the
+          financial industry and people ’ s lives as a whole.

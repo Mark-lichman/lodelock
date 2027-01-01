@@ -1,0 +1,21 @@
+id: focal-systems
+name: Focal Systems
+country: US
+website: https://focal.systems
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission of helping retailers with real-time insights. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://focal.systems/about-focal/
+        title: About Focal Systems | AI Shelf Intelligence for Retail
+        publisher: Focal Systems
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to help retailers thrive by providing real-time insights that enhance
+          decision-making, optimize processes, and boost customer satisfaction.

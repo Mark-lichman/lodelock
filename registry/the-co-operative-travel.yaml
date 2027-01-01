@@ -1,0 +1,22 @@
+id: the-co-operative-travel
+name: The Co-operative Travel
+country: XX
+website: https://www.cooptravel.co.uk
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: owned by its customers
+    tags:
+      - cooperative
+    status: extracted
+    summary: The home page says the company is owned by its customers and has served communities since
+      the 1800s. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.cooptravel.co.uk/
+        title: Stress Free Holidays | Low Deposits | TravelCoop
+        publisher: The Co-operative Travel
+        accessed: 2026-12-31
+        kind: company
+        quote: We’ve been serving our communities since the 1800s, and we’re owned by our customers, so you
+          know you can trust us.

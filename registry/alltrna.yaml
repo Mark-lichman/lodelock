@@ -1,0 +1,21 @@
+id: alltrna
+name: Alltrna
+country: US
+website: https://alltrna.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to bring the therapeutic potential of tRNAs to millions of
+      patients. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.alltrna.com/stop-codon-disease
+        title: Alltrna | Stop Codon Disease
+        publisher: Alltrna
+        accessed: 2026-12-31
+        kind: company
+        quote: At Alltrna, we view tRNAs like no one else has, and we're on a mission to bring their
+          unlimited therapeutic potential to millions of patients.

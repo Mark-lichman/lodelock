@@ -1,0 +1,50 @@
+id: lindhardt-and-ringhof
+name: Lindhardt & Ringhof
+country: DK
+website: https://www.lindhardtogringhof.dk
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: part of Egmont, a Danish commercial foundation
+    tags:
+      - parent
+      - foundation
+    status: extracted
+    summary: The page says the publisher is part of the Egmont group and that Egmont is a Danish
+      foundation. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.lindhardtogringhof.dk/
+        title: Forside | Lindhardt og Ringhof
+        publisher: Lindhardt & Ringhof
+        accessed: 2026-12-31
+        kind: company
+        quote: Lindhardt og Ringhof er en del af Egmont, som er Danmarks største mediekoncern.
+      - url: https://www.lindhardtogringhof.dk/
+        title: Forside | Lindhardt og Ringhof
+        publisher: Lindhardt & Ringhof
+        accessed: 2026-12-31
+        kind: company
+        quote: Egmont er en dansk fond, som hvert år giver 100 millioner kroner til børn og unge, der har
+          det svært.
+  market_pressure:
+    value: "low: owned through a foundation-held group"
+    tags:
+      - low
+    status: extracted
+    summary: The page says the publisher is part of Egmont, which is a commercial foundation. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.lindhardtogringhof.dk/
+        title: Forside | Lindhardt og Ringhof
+        publisher: Lindhardt & Ringhof
+        accessed: 2026-12-31
+        kind: company
+        quote: Lindhardt og Ringhof er en del af Egmont, som er Danmarks største mediekoncern.
+      - url: https://www.lindhardtogringhof.dk/
+        title: Forside | Lindhardt og Ringhof
+        publisher: Lindhardt & Ringhof
+        accessed: 2026-12-31
+        kind: company
+        quote: Som erhvervsdrivende fond har Egmont i mere end 100 år brugt en del af overskuddet på at
+          hjælpe andre.

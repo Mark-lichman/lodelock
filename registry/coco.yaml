@@ -1,0 +1,22 @@
+id: coco
+name: Coco
+country: US
+website: https://www.cocodelivery.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is the CEO. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.cocodelivery.com/about
+        title: Coco Robotics - About
+        publisher: Coco
+        accessed: 2026-12-31
+        kind: company
+        quote: Zach Rash is the CEO and co-founder of Coco, a robot delivery company that uses human-piloted
+          sidewalk robots to deliver meals, groceries, and other goods, and he and his co-founder,
+          Brad Squicciarini, started developing Coco while they were students at UCLA.

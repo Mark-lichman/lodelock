@@ -1,0 +1,56 @@
+id: lundbeck
+name: Lundbeck
+country: DK
+website: https://www.lundbeck.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: foundation-owned (about 70%), rest publicly traded
+    tags:
+      - foundation
+      - public
+    status: verified
+    summary: The company says the Lundbeck Foundation owns roughly 70% of its shares and the remaining
+      30% are traded on the stock exchange. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.lundbeck.com/global/about-us/this-is-lundbeck/organization-and-ownership
+        title: Organization and ownership
+        publisher: Lundbeck
+        accessed: 2026-12-31
+        kind: company
+        quote: Lundbeck's largest shareholder is the Lundbeck Foundation, which owns roughly 70% of the
+          shares in Lundbeck, while the remaining 30% are traded on the stock exchange.
+  market_pressure:
+    value: listed on a stock exchange
+    tags:
+      - high
+    status: verified
+    summary: The company says 30% of its shares are traded on the stock exchange. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lundbeck.com/global/about-us/this-is-lundbeck/organization-and-ownership
+        title: Organization and ownership
+        publisher: Lundbeck
+        accessed: 2026-12-31
+        kind: company
+        quote: Lundbeck's largest shareholder is the Lundbeck Foundation, which owns roughly 70% of the
+          shares in Lundbeck, while the remaining 30% are traded on the stock exchange.
+  capital_allocation:
+    value: distributes surplus equity through dividends and buybacks
+    tags:
+      - returns
+    status: verified
+    summary: The board's stated policy is to distribute equity beyond what the business needs to
+      shareholders through annual dividends and, if appropriate, share buybacks. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lundbeck.com/global/about-us/corporate-governance/board-tasks
+        title: Board tasks
+        publisher: Lundbeck
+        accessed: 2026-12-31
+        kind: company
+        quote: The Board of Directors pursues the policy that equity beyond the level which, based on a
+          conservative estimate, would be considered sufficient to support the underlying business
+          should be distributed to the shareholders. The distribution to our shareholders takes
+          place through annual dividends and if appropriate share buyback programs.

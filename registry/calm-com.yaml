@@ -1,0 +1,42 @@
+id: calm-com
+name: Calm.com
+country: US
+website: https://www.calm.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The company states its mission and a goal to make the world happier and healthier, and its
+      careers page commits to employee well-being and professional growth. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.calm.com/blog/about
+        title: Calm Blog | About
+        publisher: Calm.com
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to support everyone on every step of their mental health journey.
+      - url: https://www.calm.com/careers
+        title: Calm Careers
+        publisher: Calm.com
+        accessed: 2026-12-31
+        kind: company
+        quote: We're on a mission to make the world happier and healthier.
+      - url: https://www.calm.com/careers
+        title: Calm Careers
+        publisher: Calm.com
+        accessed: 2026-12-31
+        kind: company
+        quote: At Calm, the health and well-being of our employees and their families is our priority.
+      - url: https://www.calm.com/careers
+        title: Calm Careers
+        publisher: Calm.com
+        accessed: 2026-12-31
+        kind: company
+        quote: We also offer a learning reimbursement to support our employee’s professional growth goals.

@@ -1,0 +1,80 @@
+id: cotopaxi
+name: Cotopaxi
+country: XX
+website: https://www.cotopaxi.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  legal_purpose:
+    value: public benefit corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The home page gives the company's legal name with the PBC (public benefit corporation)
+      designation. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cotopaxi.com/
+        title: Cotopaxi - Gear For Good | Free shipping on orders $99+
+        publisher: Cotopaxi
+        accessed: 2026-12-31
+        kind: company
+        quote: Global Uprising, PBC dba Cotopaxi ("Cotopaxi") distributes 100% of the monetary donations
+          that it receives from its customers to the Cotopaxi Foundation on a monthly basis.
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The about page says the company is certified as a B Corporation. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cotopaxi.com/pages/about-us
+        title: About Us – Cotopaxi
+        publisher: Cotopaxi
+        accessed: 2026-12-31
+        kind: company
+        quote: To hold ourselves accountable as a force for good, we’re certified as a B Corporation, which
+          means we use our business as a vehicle for social, environmental, and economic good.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+      - growth_culture
+    status: verified
+    summary: The pages state why the company makes its gear, a commitment to ending extreme poverty, and
+      aims for a supportive workplace where people can reach their potential. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cotopaxi.com/pages/about-us
+        title: About Us – Cotopaxi
+        publisher: Cotopaxi
+        accessed: 2026-12-31
+        kind: company
+        quote: Adventure inspires us to see the world and make it better. That’s why we create responsibly
+          made outdoor gear that brings performance, color, and joy to all, and helps us build a
+          movement to support communities around the world.
+      - url: https://www.cotopaxi.com/pages/jobs
+        title: Jobs – Cotopaxi
+        publisher: Cotopaxi
+        accessed: 2026-12-31
+        kind: company
+        quote: Being a part of the Cotopaxi herd, whether as a customer, a current Llama or a future team
+          member (which we hope is why you are on this page!) means that you play a meaningful role
+          in supporting our commitment to finding sustainable solutions to end extreme poverty in
+          our lifetime.
+      - url: https://www.cotopaxi.com/pages/jobs
+        title: Jobs – Cotopaxi
+        publisher: Cotopaxi
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re passionate about building a workplace where every team member feels supported,
+          inspired, and empowered to do their best work.
+      - url: https://www.cotopaxi.com/pages/jobs
+        title: Jobs – Cotopaxi
+        publisher: Cotopaxi
+        accessed: 2026-12-31
+        kind: company
+        quote: We strive to create a space where creativity thrives, and we encourage each individual to
+          reach their full potential while contributing to our shared mission.

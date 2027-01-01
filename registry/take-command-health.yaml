@@ -1,0 +1,48 @@
+id: take-command-health
+name: Take Command Health
+country: US
+website: https://takecommandhealth.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says named venture investors led the company's Series A. Checked against the
+      company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.takecommandhealth.com/about
+        title: About Take Command | HRA Administration Software
+        publisher: Take Command Health
+        accessed: 2027-01-01
+        kind: company
+        quote: In April, funding led by LiveOak Venture, Edison Partners, and SJF Ventures.
+  market_pressure:
+    value: "medium: venture-backed"
+    tags:
+      - medium
+    status: verified
+    summary: The company has raised venture rounds from named investors. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.takecommandhealth.com/about
+        title: About Take Command | HRA Administration Software
+        publisher: Take Command Health
+        accessed: 2027-01-01
+        kind: company
+        quote: In April, funding led by LiveOak Venture, Edison Partners, and SJF Ventures.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a mission to create a consumer-centric healthcare system. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.takecommandhealth.com/
+        title: Take Command | QSEHRA + ICHRA Administration Software
+        publisher: Take Command Health
+        accessed: 2027-01-01
+        kind: company
+        quote: We’re on a mission to create a consumer-centric healthcare system.

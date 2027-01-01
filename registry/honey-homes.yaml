@@ -1,0 +1,30 @@
+id: honey-homes
+name: Honey Homes
+country: US
+website: https://honeyhomes.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The company says its founders started it because of how much effort home upkeep takes, and
+      that its team is employed directly rather than as contractors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.honeyhomes.com/
+        title: Honey Homes | One dedicated handyman. A home you love.
+        publisher: Honey Homes
+        accessed: 2026-12-31
+        kind: company
+        quote: As busy parents ourselves, we started Honey Homes in 2021 because we knew firsthand how much
+          time, energy, and mental space it takes to keep our house a home.
+      - url: https://www.honeyhomes.com/
+        title: Honey Homes | One dedicated handyman. A home you love.
+        publisher: Honey Homes
+        accessed: 2026-12-31
+        kind: company
+        quote: Our team is fully employed by us, not independent contractors. We believe in taking care of
+          the people who care for your home.

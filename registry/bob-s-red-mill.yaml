@@ -1,0 +1,36 @@
+id: bob-s-red-mill
+name: Bob's Red Mill
+country: US
+website: https://www.bobsredmill.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The careers page says the company is 100% employee owned. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.bobsredmill.com/careers
+        title: Join our Team | Bob&#039;s Red Mill Natural Foods
+        publisher: Bob's Red Mill
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, we’re 100% employee owned. We’re in this together, and we know that our daily work is
+          a big part of our shared success!
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says its employees own it entirely. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.bobsredmill.com/careers
+        title: Join our Team | Bob&#039;s Red Mill Natural Foods
+        publisher: Bob's Red Mill
+        accessed: 2026-12-31
+        kind: company
+        quote: Today, we’re 100% employee owned. We’re in this together, and we know that our daily work is
+          a big part of our shared success!

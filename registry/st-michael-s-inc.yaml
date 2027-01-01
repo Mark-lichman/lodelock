@@ -1,0 +1,36 @@
+id: st-michael-s-inc
+name: St. Michael's Inc
+country: US
+website: https://stmichaelsinc.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The company says it is an employee-owned business with an employee stock ownership plan.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.stmichaelsinc.com/employee-ownership
+        title: Employee-Ownership | St. Michael&#039;s
+        publisher: St. Michael's Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: St. Michael’s is proud to be an employee-owned business which provides employees with an
+          opportunity to get ownership interest in the company.
+  market_pressure:
+    value: "low: employee-owned"
+    tags:
+      - low
+    status: verified
+    summary: The company says it is employee-owned. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.stmichaelsinc.com/employee-ownership
+        title: Employee-Ownership | St. Michael&#039;s
+        publisher: St. Michael's Inc
+        accessed: 2026-12-31
+        kind: company
+        quote: St. Michael’s is proud to be an employee-owned business which provides employees with an
+          opportunity to get ownership interest in the company.

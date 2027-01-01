@@ -1,0 +1,55 @@
+id: cribl
+name: Cribl
+country: US
+website: https://cribl.io
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page reports funding rounds led by venture investors, including a Series D led by
+      Tiger Global Management. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cribl.io/about-us/
+        title: About | Cribl
+        publisher: Cribl
+        accessed: 2026-12-31
+        kind: company
+        quote: Cribl secures $150M in Series D funding led by Tiger Global Management
+      - url: https://cribl.io/about-us/
+        title: About | Cribl
+        publisher: Cribl
+        accessed: 2026-12-31
+        kind: company
+        quote: Cribl announces Series C funding with $200M led by Greylock and Redpoint Ventures
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company has raised several rounds from venture investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://cribl.io/about-us/
+        title: About | Cribl
+        publisher: Cribl
+        accessed: 2026-12-31
+        kind: company
+        quote: Cribl announces Series C funding with $200M led by Greylock and Redpoint Ventures
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company was founded to solve the problem of growing telemetry data
+      with rigid, costly tools. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cribl.io/about-us/
+        title: About | Cribl
+        publisher: Cribl
+        accessed: 2026-12-31
+        kind: company
+        quote: "Cribl was founded to solve a simple but painful problem: telemetry was exploding, but the
+          tools to manage and search it were rigid, expensive, and siloed."

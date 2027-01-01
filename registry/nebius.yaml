@@ -1,0 +1,34 @@
+id: nebius
+name: Nebius
+country: NL
+website: https://nebius.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The about page says the company is listed on Nasdaq. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://nebius.com/about
+        title: About Nebius
+        publisher: Nebius
+        accessed: 2026-12-31
+        kind: company
+        quote: Nebius is listed on Nasdaq (NBIS) and headquartered in Amsterdam.
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: verified
+    summary: The company says it is listed on Nasdaq. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://nebius.com/about
+        title: About Nebius
+        publisher: Nebius
+        accessed: 2026-12-31
+        kind: company
+        quote: Nebius is listed on Nasdaq (NBIS) and headquartered in Amsterdam.

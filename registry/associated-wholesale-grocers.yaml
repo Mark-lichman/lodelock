@@ -1,0 +1,58 @@
+id: associated-wholesale-grocers
+name: Associated Wholesale Grocers
+country: US
+website: https://www.awginc.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: retailer-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says the company is wholly owned by its independent member retailers. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://awginc.com/
+        title: Associated Wholesale Grocers - Distributing Success
+        publisher: Associated Wholesale Grocers
+        accessed: 2026-12-31
+        kind: company
+        quote: AWG is 100% owned by the more than 1,100 independent member retailers across small towns and
+          big cities in AWG’s footprint.
+  market_pressure:
+    value: low, owned by member retailers
+    tags:
+      - low
+    status: verified
+    summary: The site says the company is wholly owned by its member retailers. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://awginc.com/
+        title: Associated Wholesale Grocers - Distributing Success
+        publisher: Associated Wholesale Grocers
+        accessed: 2026-12-31
+        kind: company
+        quote: AWG is 100% owned by the more than 1,100 independent member retailers across small towns and
+          big cities in AWG’s footprint.
+  capital_allocation:
+    value: patronage dividends to members, with a small portion retained
+    tags:
+      - balanced
+    status: verified
+    summary: The membership page says profits are returned to members through patronage dividends and a
+      small portion of earnings is retained for investment. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://awginc.com/membership/
+        title: Membership - Associated Wholesale Grocers
+        publisher: Associated Wholesale Grocers
+        accessed: 2026-12-31
+        kind: company
+        quote: Profits are returned to AWG members through patronage dividends.
+      - url: https://awginc.com/membership/
+        title: Membership - Associated Wholesale Grocers
+        publisher: Associated Wholesale Grocers
+        accessed: 2026-12-31
+        kind: company
+        quote: A small portion of earnings is retained by AWG as set by the Board of Directors to provide
+          some capital to invest in the wholesale distribution centers.

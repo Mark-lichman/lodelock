@@ -1,0 +1,37 @@
+id: nano-nuclear-energy-inc
+name: Nano Nuclear Energy Inc.
+country: US
+website: https://nanonuclearenergy.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The company gives its Nasdaq ticker. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://nanonuclearenergy.com/about-us/
+        title: About Us | NANO Nuclear Energy
+        publisher: Nano Nuclear Energy Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: "NANO Nuclear Energy Inc. (NASDAQ: NNE) is an advanced technology-driven nuclear energy
+          company seeking to become a commercially focused, diversified, and vertically integrated
+          company across the following business lines:"
+  market_pressure:
+    value: high
+    tags:
+      - high
+    status: verified
+    summary: The company is listed on Nasdaq. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://nanonuclearenergy.com/board-members/
+        title: Board Members | NANO Nuclear Energy
+        publisher: Nano Nuclear Energy Inc.
+        accessed: 2027-01-01
+        kind: company
+        quote: He is the founder and chairman of NANO Nuclear Energy Inc., a vertically integrated advanced
+          portable microreactor technology company publicly listed on the NASDAQ Exchange.

@@ -1,0 +1,73 @@
+id: nusenda-credit-union
+name: Nusenda Credit Union
+country: XX
+website: https://www.nusenda.org
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The site says the credit union is a member-owned financial cooperative. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nusenda.org/about/membership
+        title: Become a Member | Nusenda Credit Union
+        publisher: Nusenda Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a member-owned financial cooperative, we pass our earnings on to you through higher
+          savings rates, lower loan rates, and reward programs that put cash back in your pocket.
+  market_pressure:
+    value: low, member-owned
+    tags:
+      - low
+    status: verified
+    summary: The site says the credit union is owned by its members. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.nusenda.org/about/membership
+        title: Become a Member | Nusenda Credit Union
+        publisher: Nusenda Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a member-owned financial cooperative, we pass our earnings on to you through higher
+          savings rates, lower loan rates, and reward programs that put cash back in your pocket.
+  legal_purpose:
+    value: not-for-profit cooperative
+    tags:
+      - nonprofit
+    status: verified
+    summary: The site says the credit union is a not-for-profit financial cooperative. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nusenda.org/about/membership
+        title: Become a Member | Nusenda Credit Union
+        publisher: Nusenda Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Because we're a not-for-profit financial cooperative, not a bank, we can offer convenient
+          financial products and services-- often with lower fees or no fees at all!
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The careers page states the credit union's mission and says it invests in people and their
+      careers. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.nusenda.org/about/careers
+        title: Careers - New Mexico Banking | Nusenda Credit Union
+        publisher: Nusenda Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make a positive difference in the lives of the people we serve.
+      - url: https://www.nusenda.org/about/careers
+        title: Careers - New Mexico Banking | Nusenda Credit Union
+        publisher: Nusenda Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: At Nusenda, we invest in people and their careers.

@@ -1,0 +1,52 @@
+id: charlie-health
+name: Charlie Health
+country: US
+website: https://charliehealth.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says the CEO is one of the company's co-founders. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.charliehealth.com/about-us
+        title: "About Charlie Health: Behavioral Health Care for All Ages"
+        publisher: Charlie Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Charlie Health was founded in 2020. Carter Barnhart, CEO, and Dr. Caroline Fenkel, DSW, LCSW,
+          Chief Clinical Officer, are co-founders.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The pages state why the company exists, name the access to care it works toward, and
+      describe a benefits package for staff. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.charliehealth.com/careers
+        title: Careers At Charlie Health | We Are Hiring
+        publisher: Charlie Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Charlie Health exists to make high-quality behavioral healthcare accessible to the people who
+          need it most.
+      - url: https://www.charliehealth.com/about-us
+        title: "About Charlie Health: Behavioral Health Care for All Ages"
+        publisher: Charlie Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe high-quality behavioral healthcare should be accessible to anyone facing serious
+          challenges—regardless of location, schedule, or financial barriers.
+      - url: https://www.charliehealth.com/careers
+        title: Careers At Charlie Health | We Are Hiring
+        publisher: Charlie Health
+        accessed: 2026-12-31
+        kind: company
+        quote: We’ve built a benefits package that takes care of you the same way you take care of others.

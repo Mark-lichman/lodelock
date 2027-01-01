@@ -1,0 +1,21 @@
+id: luster-national
+name: Luster National
+country: US
+website: https://luster.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: family-owned
+    tags:
+      - family
+    status: verified
+    summary: The home page describes the company as a minority- and family-owned firm. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.luster.com/
+        title: Luster National
+        publisher: Luster National
+        accessed: 2026-12-31
+        kind: company
+        quote: As a minority- and family-owned firm, our One Team culture unites people across disciplines,
+          geographies, and backgrounds, and supports them as whole people, not just professionals.

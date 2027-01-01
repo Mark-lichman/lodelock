@@ -1,0 +1,29 @@
+id: beau-s-all-natural-brewing-company
+name: Beau's All Natural Brewing Company
+country: CA
+website: https://beaus.ca
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The about page says why the company brews beer and reports a pledge to donate $5 million
+      over 10 years. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://beaus.ca/pages/about
+        title: About Beau's Brewing Co. | Our Story, Community & Awards
+        publisher: Beau's All Natural Brewing Company
+        accessed: 2026-12-31
+        kind: company
+        quote: We do this because beer has always been a social connector, and the power of conversation can
+          evoke change.
+      - url: https://beaus.ca/pages/about
+        title: About Beau's Brewing Co. | Our Story, Community & Awards
+        publisher: Beau's All Natural Brewing Company
+        accessed: 2026-12-31
+        kind: company
+        quote: We have pledged to donate another $5 million in the next 10 years throughout every community
+          where our beer is sold.

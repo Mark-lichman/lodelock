@@ -1,0 +1,84 @@
+id: kcf-technologies
+name: KCF Technologies
+country: US
+website: https://kcftech.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: private and employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The about page says the company is private and employee-owned. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://kcftech.com/about/
+        title: About | KCF Technologies
+        publisher: KCF Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: The company has grown organically and remains private and employee-owned today.
+  founder_control:
+    value: a founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says one of the three founders continues to lead the company as CEO. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://kcftech.com/about/
+        title: About | KCF Technologies
+        publisher: KCF Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: "The name KCF represents the last names of its three founders: Professor Gary Koopmann, Dr.
+          Weicheng Chen, and Dr. Jeremy Frank. Jeremy Frank continues to lead the company today as
+          CEO."
+  market_pressure:
+    value: employee-owned
+    tags:
+      - low
+    status: verified
+    summary: The company says it remains private and employee-owned. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://kcftech.com/about/
+        title: About | KCF Technologies
+        publisher: KCF Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: The company has grown organically and remains private and employee-owned today.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its AI is meant to empower people rather than replace them. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://kcftech.com/about/
+        title: About | KCF Technologies
+        publisher: KCF Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Our AI innovation is not about replacing people, but empowering them by combining
+          high-fidelity sensors, advanced analytics, and human expertise to truly transform
+          manufacturing.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of driving sustainability, safety and competitiveness by
+      solving machine health problems. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://kcftech.com/about/
+        title: About | KCF Technologies
+        publisher: KCF Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to drive sustainability, safety, and competitiveness for our partners and
+          their communities by solving the world’s machine health problems.

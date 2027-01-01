@@ -1,0 +1,21 @@
+id: cowboy-space-corp
+name: Cowboy Space Corp.
+country: US
+website: https://cowboyspace.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+    status: verified
+    summary: The home page states a goal to expand AI computing beyond the limits of Earth's energy
+      grid. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.cowboyspace.com/
+        title: Cowboy Space Corporation | Orbital Data Centers for AI
+        publisher: Cowboy Space Corp.
+        accessed: 2026-12-31
+        kind: company
+        quote: Our goal is to expand AI computing beyond the limits of Earth's energy grid.

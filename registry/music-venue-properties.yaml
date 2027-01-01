@@ -1,0 +1,39 @@
+id: music-venue-properties
+name: Music Venue Properties
+country: XX
+website: https://www.musicvenueproperties.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  legal_purpose:
+    value: Charitable Community Benefit Society
+    tags:
+      - nonprofit
+    status: extracted
+    summary: The site says the organisation is a Charitable Community Benefit Society registered with
+      the FCA. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.musicvenueproperties.com/who-we-are
+        title: WHO WE ARE | MusicVenueProperties
+        publisher: Music Venue Properties
+        accessed: 2026-12-31
+        kind: company
+        quote: Music Venue Properties (MVP) is a Charitable Community Benefit Society registered with the
+          FCA (registered number 8635) in 2021.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: extracted
+    summary: The about page says the organisation was created to address venue tenancy problems by
+      buying venue buildings and renting them back to operators. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.musicvenueproperties.com/about-6
+        title: ABOUT | MusicVenueProperties
+        publisher: Music Venue Properties
+        accessed: 2026-12-31
+        kind: company
+        quote: As a Charitable Community Benefit Society, we buy the buildings that grassroots music venues
+          operate from and rent them back to their current operators using our bespoke Cultural
+          Lease.

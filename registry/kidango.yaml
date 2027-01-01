@@ -1,0 +1,20 @@
+id: kidango
+name: Kidango
+country: US
+website: https://kidango.org
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The site says the organization is a 501(c)(3) nonprofit. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kidango.org/
+        title: Kidango | Educating Children, Inspiring Our Future
+        publisher: Kidango
+        accessed: 2026-12-31
+        kind: company
+        quote: Kidango is a 501(c)(3) organization

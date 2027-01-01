@@ -1,0 +1,48 @@
+id: riceland-foods
+name: Riceland Foods
+country: US
+website: https://www.riceland.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: farmer-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page states Riceland is a farmer-owned cooperative. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.riceland.com/about-riceland
+        title: About | Riceland
+        publisher: Riceland Foods
+        accessed: 2026-12-31
+        kind: company
+        quote: Riceland, a farmer-owned cooperative, helps farmers feed the world sustainably.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The page says the company is a farmer-owned cooperative. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.riceland.com/about-riceland
+        title: About | Riceland
+        publisher: Riceland Foods
+        accessed: 2026-12-31
+        kind: company
+        quote: Riceland, a farmer-owned cooperative, helps farmers feed the world sustainably.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the cooperative's mission as helping farmers feed the world
+      sustainably. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.riceland.com/about-riceland
+        title: About | Riceland
+        publisher: Riceland Foods
+        accessed: 2026-12-31
+        kind: company
+        quote: Riceland, a farmer-owned cooperative, helps farmers feed the world sustainably.

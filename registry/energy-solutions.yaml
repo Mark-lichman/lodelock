@@ -1,0 +1,24 @@
+id: energy-solutions
+name: Energy Solutions
+country: US
+website: https://energy-solution.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The careers page says the company has been dedicated to addressing climate change by
+      transforming the clean-energy space. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://energy-solution.com/careers/
+        title: Careers - Energy Solutions
+        publisher: Energy Solutions
+        accessed: 2026-12-31
+        kind: company
+        quote: Since our inception 30 years ago, Energy Solutions has been dedicated to addressing  climate
+          change by transforming the clean-energy space through our innovative market based
+          solutions.

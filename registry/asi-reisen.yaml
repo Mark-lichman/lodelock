@@ -1,0 +1,56 @@
+id: asi-reisen
+name: ASI Reisen
+country: AT
+website: https://www.asi-reisen.de
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: family business
+    tags:
+      - family
+    status: verified
+    summary: The careers page says the company is a second-generation family business. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.asi-reisen.de/karriere
+        title: Karriere bei ASI Reisen
+        publisher: ASI Reisen
+        accessed: 2026-12-31
+        kind: company
+        quote: Als Familienunternehmen in zweiter Generation denken wir langfristig.
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The sustainability page says the company is B Corp certified. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.asi-reisen.de/nachhaltigkeit
+        title: Nachhaltigkeit bei ASI Reisen
+        publisher: ASI Reisen
+        accessed: 2026-12-31
+        kind: company
+        quote: Wir sind sowohl B Corp- als auch Travelife-zertifiziert.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - long_term_intent
+    status: verified
+    summary: The company states a mission of sustainable experiences for travellers and local
+      communities and says it thinks long term. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.asi-reisen.de/mission
+        title: Mission und Philosophie von ASI Reisen
+        publisher: ASI Reisen
+        accessed: 2026-12-31
+        kind: company
+        quote: Wir entwickeln nachhaltige Erlebnisse für Reisende und lokale Communities
+      - url: https://www.asi-reisen.de/karriere
+        title: Karriere bei ASI Reisen
+        publisher: ASI Reisen
+        accessed: 2026-12-31
+        kind: company
+        quote: Als Familienunternehmen in zweiter Generation denken wir langfristig.

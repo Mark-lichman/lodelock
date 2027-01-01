@@ -1,0 +1,25 @@
+id: iceye-us
+name: ICEYE US
+country: XX
+website: https://iceye.us
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: extracted
+    summary: The history page states a mission of delivering remote sensing capabilities for space
+      missions designed, launched and operated on American soil. Found by Claude on the company's
+      own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://iceye.us/who-we-are/history
+        title: History | Who we are | ICEYE US
+        publisher: ICEYE US
+        accessed: 2026-12-31
+        kind: company
+        quote: "Having invented the first commercial synthetic aperture radar microsatellite in 2012, we
+          envisioned operations in the United States with a clear mission: deliver world-leading
+          remote sensing capabilities for the future of proliferated space missions designed,
+          launched, and operated on American soil for American interests."

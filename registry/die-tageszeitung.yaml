@@ -1,0 +1,38 @@
+id: die-tageszeitung
+name: Die Tageszeitung
+country: XX
+website: https://taz.de
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: cooperative
+    tags:
+      - cooperative
+    status: extracted
+    summary: The home page describes the paper as a cooperative (Genossenschaft) since 1992. Found by
+      Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://taz.de/
+        title: taz.de | taz.de
+        publisher: Die Tageszeitung
+        accessed: 2026-12-31
+        kind: company
+        quote: "Kritischer, unabhängiger Journalismus der linken Nachrichtenseite taz: Analysen,
+          Hintergründe, Kommentare, Interviews, Reportagen. Genossenschaft seit 1992."
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: extracted
+    summary: The home page describes the paper as a cooperative since 1992, not as a listed or
+      investor-backed company. Found by Claude on the company's own pages. Not yet read by a
+      maintainer.
+    sources:
+      - url: https://taz.de/
+        title: taz.de | taz.de
+        publisher: Die Tageszeitung
+        accessed: 2026-12-31
+        kind: company
+        quote: "Kritischer, unabhängiger Journalismus der linken Nachrichtenseite taz: Analysen,
+          Hintergründe, Kommentare, Interviews, Reportagen. Genossenschaft seit 1992."

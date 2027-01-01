@@ -1,0 +1,52 @@
+id: applied-research-associates
+name: Applied Research Associates
+country: US
+website: https://www.ara.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The home page says the company is 100% employee-owned. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.ara.com/
+        title: Applied Research Associates - ARA
+        publisher: Applied Research Associates
+        accessed: 2026-12-31
+        kind: company
+        quote: "ARA is a 100% employee-owned company dedicated to our core values: passion, freedom,
+          service, and growth."
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says its employees own it entirely. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.ara.com/
+        title: Applied Research Associates - ARA
+        publisher: Applied Research Associates
+        accessed: 2026-12-31
+        kind: company
+        quote: "ARA is a 100% employee-owned company dedicated to our core values: passion, freedom,
+          service, and growth."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - growth_culture
+    status: verified
+    summary: The careers page says the company supports and encourages professional development for its
+      employee owners, including tuition assistance. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.ara.com/careers/
+        title: Careers - ARA
+        publisher: Applied Research Associates
+        accessed: 2026-12-31
+        kind: company
+        quote: Because of this, ARA supports and encourages career-related and job-related professional
+          development activities, from on-the-job training to tuition assistance.

@@ -1,0 +1,26 @@
+id: riplo
+name: Riplo
+country: GB
+website: https://www.riplo.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company's pages identify one of its founders as its chief executive. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.riplo.ai/insights/what-powerpoint-tells-us-about-which-software-survives-ai
+        title: Riplo founders on 'What PowerPoint tells us about which software survives AI' | Riplo
+        publisher: Riplo
+        accessed: 2026-12-31
+        kind: company
+        quote: "Riplo's founders: Zack Zornitta (left) and Tobias Haefele."
+      - url: https://www.riplo.ai/
+        title: "Riplo: the trusted AI advisor for private equity"
+        publisher: Riplo
+        accessed: 2026-12-31
+        kind: company
+        quote: Riplo CEO Tobias Haefele named one of Europe's 50 most influential AI leaders

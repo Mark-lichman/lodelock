@@ -1,0 +1,21 @@
+id: cleargov
+name: ClearGov
+country: US
+website: https://cleargov.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to help public officials build more transparent, responsive
+      and resilient governments. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://cleargov.com/about
+        title: Learn More About Our Mission and Leadership at ClearGov
+        publisher: ClearGov
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission has remained steadfast. We empower public officials to build more transparent,
+          responsive, and resilient governments.

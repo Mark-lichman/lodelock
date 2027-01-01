@@ -1,0 +1,38 @@
+id: zingtree
+name: Zingtree
+country: US
+website: https://zingtree.com
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - customer_support
+    status: verified
+    summary: The company says AI agents do the work while rules, approvals and people decide what they
+      can do. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://zingtree.com/en/our-story
+        title: "About Zingtree: AI Agent Governance for Complex CX"
+        publisher: Zingtree
+        accessed: 2027-01-01
+        kind: company
+        quote: AI agents make decisions and do the work. Your rules, approvals and people decide what they
+          can do.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a belief that every customer deserves a clear, correct answer. Checked
+      against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://zingtree.com/en/our-story
+        title: "About Zingtree: AI Agent Governance for Complex CX"
+        publisher: Zingtree
+        accessed: 2027-01-01
+        kind: company
+        quote: We believe every customer deserves a clear, correct answer, even in the most complex
+          situations.

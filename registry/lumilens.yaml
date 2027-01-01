@@ -1,0 +1,64 @@
+id: lumilens
+name: Lumilens
+country: US
+website: https://www.lumilens.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The company says it is backed by venture capital investors. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://lumilens.com/company
+        title: Company
+        publisher: Lumilens
+        accessed: 2026-12-31
+        kind: company
+        quote: Lumilens is backed by leading venture capital investors.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The home page attributes a statement about the company's goal to its CEO and founder.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://lumilens.com/
+        title: Home Main
+        publisher: Lumilens
+        speaker: Ankur Singla, CEO & founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: Our goal at Lumilens is to be the leader in both. Ankur Singla CEO & founder
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: extracted
+    summary: The company says venture capital investors back it. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://lumilens.com/company
+        title: Company
+        publisher: Lumilens
+        accessed: 2026-12-31
+        kind: company
+        quote: Lumilens is backed by leading venture capital investors.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it set out to build a photonics-based foundation for AI infrastructure.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://lumilens.com/company
+        title: Company
+        publisher: Lumilens
+        accessed: 2026-12-31
+        kind: company
+        quote: So, we set out to build a new, photonics-based foundation for AI infrastructure and data
+          centers.

@@ -1,0 +1,53 @@
+id: robinhood
+name: Robinhood
+country: US
+website: https://robinhood.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: listed on Nasdaq
+    tags:
+      - public
+    status: verified
+    summary: The company states it trades on Nasdaq under the ticker HOOD. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://robinhood.com/us/en/about-us/
+        title: About Us | Robinhood
+        publisher: Robinhood
+        accessed: 2026-12-31
+        kind: company
+        quote: "Robinhood Markets, Inc. (NASDAQ: HOOD) is a global leader in financial services offering
+          retail brokerage, crypto, advisory, digital banking services, and private markets access
+          to a new generation of investors."
+  market_pressure:
+    value: listed on Nasdaq
+    tags:
+      - high
+    status: verified
+    summary: The company is listed on Nasdaq. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://robinhood.com/us/en/about-us/
+        title: About Us | Robinhood
+        publisher: Robinhood
+        accessed: 2026-12-31
+        kind: company
+        quote: "Robinhood Markets, Inc. (NASDAQ: HOOD) is a global leader in financial services offering
+          retail brokerage, crypto, advisory, digital banking services, and private markets access
+          to a new generation of investors."
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The company states a mission to democratize finance for all. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://robinhood.com/us/en/about-us/
+        title: About Us | Robinhood
+        publisher: Robinhood
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re on a mission to democratize finance for all.

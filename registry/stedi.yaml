@@ -1,0 +1,64 @@
+id: stedi
+name: Stedi
+country: US
+website: https://www.stedi.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page says a venture investor led a $50M Series C and names other investors.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.stedi.com/about
+        title: About Stedi - Stedi
+        publisher: Stedi
+        accessed: 2026-12-31
+        kind: company
+        quote: Addition led our $50M Series C in March 2026. Other investors include Stripe, USV, First
+          Round Capital, Bloomberg Beta, BoxGroup, and Ribbit Capital.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page says the company raised a Series C from outside investors. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.stedi.com/about
+        title: About Stedi - Stedi
+        publisher: Stedi
+        accessed: 2026-12-31
+        kind: company
+        quote: Addition led our $50M Series C in March 2026. Other investors include Stripe, USV, First
+          Round Capital, Bloomberg Beta, BoxGroup, and Ribbit Capital.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page FAQ says the founder of the company is its CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.stedi.com/about
+        title: About Stedi - Stedi
+        publisher: Stedi
+        accessed: 2026-12-31
+        kind: company
+        quote: Zack Kanter founded Stedi in 2017 . He’s Stedi’s CEO.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: verified
+    summary: The careers page says the company targets 90th percentile cash pay plus equity. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.stedi.com/careers
+        title: Careers and open roles - Stedi
+        publisher: Stedi
+        accessed: 2026-12-31
+        kind: company
+        quote: We target 90th percentile cash plus equity.

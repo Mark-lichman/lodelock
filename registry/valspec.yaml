@@ -1,0 +1,22 @@
+id: valspec
+name: Valspec
+country: US
+website: https://valspec.net
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded to help life sciences manufacturers ensure their digital
+      systems are validated and compliant. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://valspec.net/about-us/
+        title: About Valspec | Who We Are
+        publisher: Valspec
+        accessed: 2027-01-01
+        kind: company
+        quote: "Valspec was founded in 1999 to meet a clear need: help life sciences manufacturers ensure
+          their digital systems are validated, compliant, and built to perform."

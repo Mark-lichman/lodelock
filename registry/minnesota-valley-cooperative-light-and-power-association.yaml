@@ -1,0 +1,50 @@
+id: minnesota-valley-cooperative-light-and-power-association
+name: Minnesota Valley Cooperative Light & Power Association
+country: US
+website: https://www.mnvalleyrec.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The home page states that the association is a member-owned rural electric cooperative.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mnvalleyrec.com/
+        title: "Home :: Minnesota Valley Coop Light & Power Association"
+        publisher: Minnesota Valley Cooperative Light & Power Association
+        accessed: 2026-12-31
+        kind: company
+        quote: Minnesota Valley Cooperative Light and Power Association is a member owned rural electric
+          cooperative.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The association is described as owned by its members. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.mnvalleyrec.com/
+        title: "Home :: Minnesota Valley Coop Light & Power Association"
+        publisher: Minnesota Valley Cooperative Light & Power Association
+        accessed: 2026-12-31
+        kind: company
+        quote: Minnesota Valley Cooperative Light and Power Association is a member owned rural electric
+          cooperative.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states that the main purpose is affordable, safe and reliable electricity for
+      members. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mnvalleyrec.com/
+        title: "Home :: Minnesota Valley Coop Light & Power Association"
+        publisher: Minnesota Valley Cooperative Light & Power Association
+        accessed: 2026-12-31
+        kind: company
+        quote: Our main purpose is to provide affordable, safe and reliable electricity to our members.

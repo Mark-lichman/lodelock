@@ -1,0 +1,35 @@
+id: dynamis-inc
+name: Dynamis, Inc.
+country: US
+website: https://www.dynamis.com
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: Benefit Corporation
+    tags:
+      - benefit_corp
+    status: verified
+    summary: The company says it is a Benefit Corporation. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.dynamis.com/about/accreditations-memberships/
+        title: Accreditations & Memberships - Dynamis
+        publisher: Dynamis, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: Dynamis is proud to be a Benefit Corporation, reflecting our commitment to our global
+          community.
+  founder_mission:
+    value: states its mission
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission of making the world a safer place. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dynamis.com/about/
+        title: About - Dynamis
+        publisher: Dynamis, Inc.
+        accessed: 2026-12-31
+        kind: company
+        quote: "We are professionals who are passionate about our mission: making the world a safer place."

@@ -1,0 +1,32 @@
+id: dedale-intelligence
+name: Dedale Intelligence
+country: FR
+website: https://www.dedale.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The company states an aim to have industry-level impact on the technology ecosystem and to
+      give team members long-term growth opportunities. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.dedale.com/about-us/the-company
+        title: About Dedale | Our Mission and Vision
+        publisher: Dedale Intelligence
+        accessed: 2026-12-31
+        kind: company
+        quote: Dedale is a scale-up company with one global team across North America, Europe and APAC, that
+          aims to create industry-level impact on the technology ecosystem by developing a unique
+          model maximizing the impact of people, data, and technology
+      - url: https://www.dedale.com/about-us/the-company
+        title: About Dedale | Our Mission and Vision
+        publisher: Dedale Intelligence
+        accessed: 2026-12-31
+        kind: company
+        quote: At individual level, for each and every team member, we aim to unlock long-term professional
+          and personal growth opportunities for smart, hungry, and humble individuals, wherever they
+          are, to help them reach their full potential.

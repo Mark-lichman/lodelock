@@ -1,0 +1,21 @@
+id: kalles-group
+name: Kalles Group
+country: US
+website: https://kallesgroup.com
+last_reviewed: 2027-01-01
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page presents the founder as CEO. Checked against the company's page, read in
+      full on 2027-01-01.
+    sources:
+      - url: https://kallesgroup.com/about/
+        title: About - Kalles Group
+        publisher: Kalles Group
+        accessed: 2027-01-01
+        kind: company
+        quote: Founder & CEO Derek, Kalles Group's founder, honed his expertise as a technology consultant
+          at Accenture, aiding major enterprises.

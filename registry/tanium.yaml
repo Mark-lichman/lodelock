@@ -1,0 +1,23 @@
+id: tanium
+name: Tanium
+country: US
+website: https://tanium.com
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+      helps:
+        - other
+    status: verified
+    summary: The home page says the customer's team and AI agents work on the same data, with sign-off
+      on every action. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.tanium.com/
+        title: Real-time visibility. Agentic defense. | Tanium
+        publisher: Tanium
+        accessed: 2027-01-01
+        kind: company
+        quote: Your team and your AI agents act on the same real-time data, with guardrails and sign-off on
+          every action.

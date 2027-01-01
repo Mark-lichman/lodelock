@@ -1,0 +1,34 @@
+id: method-financial
+name: Method Financial
+country: US
+website: https://methodfi.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company announces a Series B round led by Emergence Capital. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://methodfi.com/
+        title: "Method: The future of financial connectivity"
+        publisher: Method Financial
+        accessed: 2026-12-31
+        kind: company
+        quote: Announcing Method’s $42M Series B led by Emergence Capital
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company announces investor funding led by Emergence Capital. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://methodfi.com/
+        title: "Method: The future of financial connectivity"
+        publisher: Method Financial
+        accessed: 2026-12-31
+        kind: company
+        quote: Announcing Method’s $42M Series B led by Emergence Capital

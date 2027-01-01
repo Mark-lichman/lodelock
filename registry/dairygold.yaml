@@ -1,0 +1,36 @@
+id: dairygold
+name: Dairygold
+country: IE
+website: https://www.dairygold.ie
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: farmer-owned co-operative
+    tags:
+      - cooperative
+    status: verified
+    summary: The Our Story page says Dairygold became Ireland's largest farmer-owned co-operative.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dairygold.ie/our-co-operative/our-story/
+        title: Our Story - Dairygold
+        publisher: Dairygold
+        accessed: 2026-12-31
+        kind: company
+        quote: We became Ireland’s largest farmer-owned co-operative, and together, established a strategic
+          plan to develop opportunities abroad.
+  market_pressure:
+    value: farmer-owned co-operative, low pressure
+    tags:
+      - low
+    status: verified
+    summary: The Our Story page says Dairygold became Ireland's largest farmer-owned co-operative.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.dairygold.ie/our-co-operative/our-story/
+        title: Our Story - Dairygold
+        publisher: Dairygold
+        accessed: 2026-12-31
+        kind: company
+        quote: We became Ireland’s largest farmer-owned co-operative, and together, established a strategic
+          plan to develop opportunities abroad.

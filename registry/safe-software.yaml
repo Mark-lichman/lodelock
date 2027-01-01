@@ -1,0 +1,54 @@
+id: safe-software
+name: Safe Software
+country: CA
+website: https://www.safe.com
+last_reviewed: 2026-12-31
+signals:
+  b_corp:
+    value: certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The home page says the company is a certified B Corp. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.safe.com/
+        title: Home - Safe Software
+        publisher: Safe Software
+        accessed: 2026-12-31
+        kind: company
+        quote: As a certified B Corp, we’re committed to creating a positive impact for people, data, and
+          the planet.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: A company announcement identifies a co-founder as CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.safe.com/company-updates/announcements/safe-software-named-one-of-canadas-top-small-medium-employers-for-2026/
+        title: Safe Software named one of Canada&#039;s Top Small & Medium Employers for 2026 - Safe
+          Software
+        publisher: Safe Software
+        speaker: Don Murray, CEO and co-founder
+        accessed: 2026-12-31
+        kind: leader
+        quote: “This recognition highlights the culture we’ve built together as a team, one that values each
+          person’s contribution and supports their growth both professionally and personally,” said
+          Don Murray, CEO and co-founder of Safe Software.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a mission to bring life to data through technology. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.safe.com/
+        title: Home - Safe Software
+        publisher: Safe Software
+        accessed: 2026-12-31
+        kind: company
+        quote: Safe Software is on a mission to bring life to data through technology used by over 25,000
+          organizations, over 200,000 users worldwide.

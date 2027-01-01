@@ -1,0 +1,21 @@
+id: encoura
+name: Encoura
+country: US
+website: https://encoura.org
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission to connect students and institutions so that people can make
+      informed decisions. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.encoura.org/about-encoura/join-us/
+        title: Careers at Encoura
+        publisher: Encoura
+        accessed: 2027-01-01
+        kind: company
+        quote: Encoura’s mission is to empower students and institutions to create meaningful connections so
+          everyone can make the most informed decisions to achieve their goals.

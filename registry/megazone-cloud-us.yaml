@@ -1,0 +1,22 @@
+id: megazone-cloud-us
+name: Megazone Cloud US
+country: US
+website: https://www.megazone.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: subsidiary of MegazoneCloud Corporation
+    tags:
+      - parent
+    status: verified
+    summary: The privacy policy says the company is the United States subsidiary of MegazoneCloud
+      Corporation. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.megazone.com/us/privacy-policy
+        title: legal page
+        publisher: Megazone Cloud US
+        accessed: 2026-12-31
+        kind: company
+        quote: We are MegazoneCloud US ("MZUS," "we," "us") — MegazoneCloud Co., Ltd., the United States
+          subsidiary of MegazoneCloud Corporation, a business-to-business cloud and AI services
+          company.

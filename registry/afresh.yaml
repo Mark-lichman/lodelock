@@ -1,0 +1,21 @@
+id: afresh
+name: Afresh
+country: US
+website: https://www.afresh.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The careers page states a mission to eliminate food waste and make fresh food accessible to
+      all. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.afresh.com/company/careers
+        title: Careers at Afresh | Grocery AI Jobs
+        publisher: Afresh
+        accessed: 2026-12-31
+        kind: company
+        quote: On a mission to eliminate food waste and make fresh food accessible to all

@@ -1,0 +1,21 @@
+id: illumia-llc
+name: Illumia, LLC
+country: US
+website: https://illumiatech.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: subsidiary of Roper Technologies
+    tags:
+      - parent
+    status: verified
+    summary: The site footer says Illumia is a subsidiary of Roper Technologies. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://illumiatech.com/about/careers
+        title: Illumia | Careers
+        publisher: Illumia, LLC
+        accessed: 2026-12-31
+        kind: company
+        quote: A subsidiary of Roper Technologies, Inc. “Illumia, LLC” is a Registered Partner/ISO of
+          Elavon, Inc. Georgia, a wholly owned subsidiary of U.S. Bancorp, Minneapolis, MN.

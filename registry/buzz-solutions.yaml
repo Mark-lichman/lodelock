@@ -1,0 +1,21 @@
+id: buzz-solutions
+name: Buzz Solutions
+country: US
+website: https://www.buzzsolutions.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The mission page says the company focuses on helping utility companies monitor and manage
+      infrastructure. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.buzzsolutions.com/our-mission/
+        title: Our Mission - Buzz Solutions
+        publisher: Buzz Solutions
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission focuses on empowering utility companies to monitor and manage infrastructure
+          better, ultimately leading to improved reliability and reduced outages.

@@ -1,0 +1,67 @@
+id: certik
+name: CertiK
+country: US
+website: https://www.certik.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page names investment funds that have invested in the company. Checked against
+      the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.certik.com/company/about
+        title: About CertiK | CertiK
+        publisher: CertiK
+        accessed: 2027-01-01
+        kind: company
+        quote: Since its inception, CertiK has secured investments from 12 top-tier funds, including
+          Binance, Sequoia, Hillhouse, Goldman Sachs, and SoftBank Vision Fund, with a valuation of
+          more than $2 billion.
+  founder_control:
+    value: a co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder is CEO. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://www.certik.com/company/about
+        title: About CertiK | CertiK
+        publisher: CertiK
+        accessed: 2027-01-01
+        kind: company
+        quote: Prof. Ronghui Gu is Co-Founder and CEO of CertiK and an Associate Professor of Computer
+          Science at Columbia University.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company reports investment from funds. Checked against the company's page, read in full
+      on 2027-01-01.
+    sources:
+      - url: https://www.certik.com/company/about
+        title: About CertiK | CertiK
+        publisher: CertiK
+        accessed: 2027-01-01
+        kind: company
+        quote: Since its inception, CertiK has secured investments from 12 top-tier funds, including
+          Binance, Sequoia, Hillhouse, Goldman Sachs, and SoftBank Vision Fund, with a valuation of
+          more than $2 billion.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page states a mission to secure the Web3 world. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.certik.com/company/careers
+        title: We're Hiring | CertiK
+        publisher: CertiK
+        accessed: 2027-01-01
+        kind: company
+        quote: CertiK's mission is to secure the Web3 world.

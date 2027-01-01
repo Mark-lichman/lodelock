@@ -1,0 +1,25 @@
+id: knit
+name: Knit
+country: US
+website: https://goknit.com
+last_reviewed: 2027-01-01
+signals:
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The company says its researchers and AI agents run the research process so the customer's
+      team can focus on thinking that moves the business. Checked against the company's page, read
+      in full on 2027-01-01.
+    sources:
+      - url: https://goknit.com/
+        title: Knit | AI-Native Market Research Agency for Consumer Insights
+        publisher: Knit
+        accessed: 2027-01-01
+        kind: company
+        quote: Forward-deployed researchers and AI agents handle the research process end-to-end — including
+          qual + quant in a single study — so your team can focus on the thinking that actually
+          moves the business.

@@ -1,0 +1,28 @@
+id: minerva
+name: Minerva
+country: US
+website: https://minerva.io
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - long_term_intent
+    status: verified
+    summary: The company states a mission about how companies understand and acquire customers, and says
+      it optimizes for decades rather than quarters. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://www.minerva.io/company
+        title: Company | Minerva
+        publisher: Minerva
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to transform how companies understand, engage and acquire customers.
+      - url: https://www.minerva.io/company
+        title: Company | Minerva
+        publisher: Minerva
+        accessed: 2026-12-31
+        kind: company
+        quote: We act with integrity, invest in relationships and optimize for decades, not quarters.

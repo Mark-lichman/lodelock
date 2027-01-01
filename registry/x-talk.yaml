@@ -1,0 +1,38 @@
+id: x-talk
+name: X:talk
+country: XX
+website: https://www.xtalkproject.net
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: worker co-operative
+    tags:
+      - cooperative
+    status: verified
+    summary: The about page describes the project as a sex worker-led workers co-operative. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.xtalkproject.net/about/
+        title: About x:talk - x:talk
+        publisher: X:talk
+        accessed: 2026-12-31
+        kind: company
+        quote: The x:talk project is a sex worker-led workers co-operative which approaches language
+          teaching as knowledge sharing between equals and regards the ability to communicate as a
+          fundamental tool for sex workers to work in safer conditions, to organise and to socialise
+          with each other.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the project is a political effort to organise and empower sex
+      workers. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.xtalkproject.net/about/
+        title: About x:talk - x:talk
+        publisher: X:talk
+        accessed: 2026-12-31
+        kind: company
+        quote: The x:talk project is a political effort to organise and empower sex workers.

@@ -1,0 +1,28 @@
+id: care-access
+name: Care Access
+country: US
+website: https://careaccess.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The who-we-are page states the company's mission and says it works to make the future of
+      health better for all. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://careaccess.com/about-us/who-we-are
+        title: Care Access | About Us | Who We Are
+        publisher: Care Access
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to make a difference in people's lives and improve the health of future
+          generations.
+      - url: https://careaccess.com/about-us/who-we-are
+        title: Care Access | About Us | Who We Are
+        publisher: Care Access
+        accessed: 2026-12-31
+        kind: company
+        quote: Care Access works around the world to make the future of health better for all.

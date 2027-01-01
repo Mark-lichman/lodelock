@@ -1,0 +1,21 @@
+id: neuphonic
+name: Neuphonic
+country: GB
+website: https://www.neuphonic.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: verified
+    summary: The about page describes a vision of AI fading into the background so people spend less
+      time looking at screens. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.neuphonic.com/about
+        title: "About Us: On-Device & On-Prem Voice AI Lab | Neuphonic"
+        publisher: Neuphonic
+        accessed: 2026-12-31
+        kind: company
+        quote: Our vision is a future where AI feels effortless, technology fades into the background, and
+          people spend less time looking at screens and more time simply communicating.

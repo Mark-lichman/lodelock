@@ -1,0 +1,21 @@
+id: the-ai-education-project
+name: The AI Education Project
+country: US
+website: https://aiedu.org
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: nonprofit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The site says the organization is a 501(c)(3) non-profit. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.aiedu.org/
+        title: aiEDU | AI Literacy & AI Readiness for K–12 Schools
+        publisher: The AI Education Project
+        accessed: 2026-12-31
+        kind: company
+        quote: aiEDU is a 501(c)(3) non-profit that is devoted to ensuring all students are ready to live,
+          work, and thrive in a world where AI is everywhere.

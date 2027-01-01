@@ -1,0 +1,58 @@
+id: fivetran
+name: Fivetran
+country: US
+website: https://fivetran.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company raised a Series A round in 2018 and has grown to a $5.6B
+      valuation. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.fivetran.com/about
+        title: Fivetran | Automated data movement platform
+        publisher: Fivetran
+        accessed: 2026-12-31
+        kind: company
+        quote: We raised our Series A in 2018 and have grown to a valuation of $5.6B.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: extracted
+    summary: The company says it has raised venture funding rounds. Found by Claude on the company's own
+      pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.fivetran.com/about
+        title: Fivetran | Automated data movement platform
+        publisher: Fivetran
+        accessed: 2026-12-31
+        kind: company
+        quote: We raised our Series A in 2018 and have grown to a valuation of $5.6B.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+      - bold_goal
+    status: verified
+    summary: The about page states an aim of making access to data as simple and reliable as
+      electricity, and a mission to become the standard for automated data movement. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.fivetran.com/about
+        title: Fivetran | Automated data movement platform
+        publisher: Fivetran
+        accessed: 2026-12-31
+        kind: company
+        quote: Making access to data as simple and reliable as electricity.
+      - url: https://www.fivetran.com/about
+        title: Fivetran | Automated data movement platform
+        publisher: Fivetran
+        accessed: 2026-12-31
+        kind: company
+        quote: We also grew revenue by more than 50% — a testament to our mission to become the standard for
+          automated data movement.

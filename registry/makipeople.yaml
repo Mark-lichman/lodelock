@@ -1,0 +1,53 @@
+id: makipeople
+name: MakiPeople
+country: FR
+website: https://makipeople.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The team page says a co-founder and CEO leads the company. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.makipeople.com/company/team
+        title: "Meet the Maki team: builders, scientists and HR experts"
+        publisher: MakiPeople
+        accessed: 2026-12-31
+        kind: company
+        quote: Co-Founder & CEO A lifelong builder of internet companies, Maxime leads Maki.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - recruiting
+    status: verified
+    summary: The company says it aims to amplify people rather than replace them, so recruiters and
+      managers can focus on judgment. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.makipeople.com/company/manifesto
+        title: "The Maki manifesto: what we believe about hiring"
+        publisher: MakiPeople
+        accessed: 2026-12-31
+        kind: company
+        quote: Not to replace humans, but to amplify them. To remove noise and repetition, so recruiters,
+          managers, and leaders can focus on judgment, alignment, and high-stakes decisions.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it exists to disrupt how hiring works. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.makipeople.com/company/mission
+        title: "Our mission: rethinking how hiring works | Maki"
+        publisher: MakiPeople
+        accessed: 2026-12-31
+        kind: company
+        quote: Hiring is broken. For decades, HR has been weighed down by systems designed for
+          record-keeping, not decision-making. We exist to disrupt that.

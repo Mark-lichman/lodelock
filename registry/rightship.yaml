@@ -1,0 +1,22 @@
+id: rightship
+name: RightShip
+country: AU
+website: https://rightship.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - world_mission
+    status: verified
+    summary: The about page says the company exists to advance a maritime industry with zero harm.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://rightship.com/company/about-us
+        title: About RightShip | Leaders in Maritime Safety & Risk Intelligence
+        publisher: RightShip
+        accessed: 2027-01-01
+        kind: company
+        quote: RightShip exists to advance the vision of a Zero Harm maritime industry by enabling better
+          safety decisions across the maritime ecosystem.

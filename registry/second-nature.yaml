@@ -1,0 +1,29 @@
+id: second-nature
+name: Second Nature
+country: US
+website: https://www.secondnature.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The company states a vision that every home is professionally managed and says it pays for
+      employees' professional development. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.secondnature.com/about
+        title: About Second Nature
+        publisher: Second Nature
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re building a future where every home is professionally managed.
+      - url: https://www.secondnature.com/careers/how-we-work
+        title: Life at Second Nature | Second Nature Careers
+        publisher: Second Nature
+        accessed: 2026-12-31
+        kind: company
+        quote: We reimburse employees for continuing education, certifications, and professional development
+          that help you grow in your role and beyond.

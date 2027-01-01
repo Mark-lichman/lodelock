@@ -1,0 +1,71 @@
+id: synapse-health
+name: Synapse Health
+country: US
+website: https://synapsehealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page timeline says a venture firm led the company's Series A round in December
+      2022. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://synapsehealth.com/about-us
+        title: About us | Synapse Health
+        publisher: Synapse Health
+        accessed: 2026-12-31
+        kind: company
+        quote: GV (Google Ventures) partners with Synapse Health as lead investor in Series A round.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The about page says a venture firm led the company's Series A round. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://synapsehealth.com/about-us
+        title: About us | Synapse Health
+        publisher: Synapse Health
+        accessed: 2026-12-31
+        kind: company
+        quote: GV (Google Ventures) partners with Synapse Health as lead investor in Series A round.
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page names a co-founder as the company's CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://synapsehealth.com/about-us
+        title: About us | Synapse Health
+        publisher: Synapse Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Cofounder and CEO of Synapse Health
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The about page states why the company exists, and the careers page says it values the
+      well-being and growth of its team members. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://synapsehealth.com/about-us
+        title: About us | Synapse Health
+        publisher: Synapse Health
+        accessed: 2026-12-31
+        kind: company
+        quote: Synapse Health exists to simplify the durable medical equipment experience for patients,
+          prescribers, DME providers, and health plans.
+      - url: https://synapsehealth.com/careers
+        title: Careers new - Synapse Health Careers | Synapse Health
+        publisher: Synapse Health
+        accessed: 2026-12-31
+        kind: company
+        quote: "We value the well-being and growth of our team members, which is why we prioritize:"

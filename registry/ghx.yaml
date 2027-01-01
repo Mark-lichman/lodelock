@@ -1,0 +1,22 @@
+id: ghx
+name: GHX
+country: XX
+website: https://www.ghx.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company's vision of affordable, quality healthcare. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ghx.com/about/
+        title: About | GHX
+        publisher: GHX
+        accessed: 2026-12-31
+        kind: company
+        quote: "GHX has a powerful vision: to create a future where affordable, quality healthcare is
+          possible."

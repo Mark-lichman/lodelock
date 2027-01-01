@@ -1,0 +1,48 @@
+id: bem
+name: bem
+country: US
+website: https://www.bem.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page names a venture firm as lead investor in its seed round. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://bem.ai/company
+        title: About | bem
+        publisher: bem
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Uncork Capital Lead investor in bem’s seed round.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page says one of the co-founders is CEO. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://bem.ai/company
+        title: About | bem
+        publisher: bem
+        accessed: 2026-12-31
+        kind: company
+        quote: "Co-founders: Antonio is CEO, Upal is CTO. They started bem in San Francisco in 2022."
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: A venture firm led the company's seed round. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://bem.ai/company
+        title: About | bem
+        publisher: bem
+        accessed: 2026-12-31
+        kind: company
+        quote: Backed by Uncork Capital Lead investor in bem’s seed round.

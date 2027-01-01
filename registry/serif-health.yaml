@@ -1,0 +1,23 @@
+id: serif-health
+name: Serif Health
+country: US
+website: https://www.serifhealth.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_control:
+    value: co-founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: The company's press page describes a co-founder as its CEO. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.serifhealth.com/company/press
+        title: Serif Health in the News - Healthcare Price Transparency Made Easy | Serif Health
+        publisher: Serif Health
+        accessed: 2026-12-31
+        kind: company
+        quote: CEO and co-founder of Serif Health, Rafiq Ahmed, argues that regulations sometimes create new
+          markets by forcing new data into existence, as price transparency rules, GDPR, and the ELD
+          mandate did, and offers three questions leaders can use to spot the next opportunity.

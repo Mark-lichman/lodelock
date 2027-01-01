@@ -1,0 +1,22 @@
+id: lead
+name: Lead
+country: US
+website: https://www.lead.bank
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states its mission is to be the financial foundation for innovative businesses.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.lead.bank/company/about
+        title: About Us | Lead
+        publisher: Lead
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to be the financial foundation for the most innovative businesses,
+          architecting systems that power global money movement, lending, card programs, and account
+          products.

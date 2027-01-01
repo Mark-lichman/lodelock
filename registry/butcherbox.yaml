@@ -1,0 +1,49 @@
+id: butcherbox
+name: ButcherBox
+country: US
+website: https://www.butcherbox.com
+last_reviewed: 2026-12-31
+signals:
+  b_corp:
+    value: Certified B Corporation
+    tags:
+      - certified
+    status: verified
+    summary: The home page says the company is B Corp Certified. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.butcherbox.com/
+        title: ButcherBox
+        publisher: ButcherBox
+        accessed: 2026-12-31
+        kind: company
+        quote: We're B Corp Certified
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The about page says the company has no investors. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.butcherbox.com/pages/about-us
+        title: About Us – ButcherBox
+        publisher: ButcherBox
+        accessed: 2026-12-31
+        kind: company
+        quote: Most companies have investors breathing down their necks. We don't have any.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states it exists to make humanely raised, responsibly sourced meat an easy
+      choice. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.butcherbox.com/pages/about-us
+        title: About Us – ButcherBox
+        publisher: ButcherBox
+        accessed: 2026-12-31
+        kind: company
+        quote: ButcherBox exists to make the best meat — humanely raised, responsibly sourced, no shortcuts
+          — the easiest choice you make all week.

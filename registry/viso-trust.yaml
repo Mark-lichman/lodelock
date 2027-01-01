@@ -1,0 +1,20 @@
+id: viso-trust
+name: VISO TRUST
+country: US
+website: https://visotrust.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: a Protecht brand
+    tags:
+      - parent
+    status: verified
+    summary: The careers page labels the company as a Protecht brand. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://visotrust.com/company/careers/
+        title: Careers
+        publisher: VISO TRUST
+        accessed: 2027-01-01
+        kind: company
+        quote: San Francisco, CA 94119-3152 A Protecht Brand

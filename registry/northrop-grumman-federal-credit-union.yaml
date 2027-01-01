@@ -1,0 +1,74 @@
+id: northrop-grumman-federal-credit-union
+name: Northrop Grumman Federal Credit Union
+country: US
+website: https://www.ngfcu.us
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned credit union
+    tags:
+      - cooperative
+    status: verified
+    summary: The careers page says the credit union is owned by its members. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ngfcu.us/about-us/careers
+        title: Careers - Northrop Grumman Federal Credit Union
+        publisher: Northrop Grumman Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We are owned by our members, and therefore our primary focus is helping our members fulfill
+          their financial dreams—and it all starts with our employees.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The careers page says the credit union is owned by its members. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ngfcu.us/about-us/careers
+        title: Careers - Northrop Grumman Federal Credit Union
+        publisher: Northrop Grumman Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We are owned by our members, and therefore our primary focus is helping our members fulfill
+          their financial dreams—and it all starts with our employees.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The careers page says it is a not-for-profit financial institution. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ngfcu.us/about-us/careers
+        title: Careers - Northrop Grumman Federal Credit Union
+        publisher: Northrop Grumman Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a not-for-profit financial institution, we do what we do for all the right reasons.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - people_commitment
+    status: verified
+    summary: The company states a mission of members' financial success and says it focuses on keeping
+      employees for the long term. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.ngfcu.us/about-us/our-mission
+        title: Our Mission - Northrop Grumman Federal Credit Union
+        publisher: Northrop Grumman Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Our mission is to empower our members for financial success and security, through
+          attractively priced products and personalized, consultative, and world-class service.
+      - url: https://www.ngfcu.us/about-us/careers
+        title: Careers - Northrop Grumman Federal Credit Union
+        publisher: Northrop Grumman Federal Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Our team must embody these core values to provide our members the best-in-class service they
+          have come to expect, and in turn, we focus on keeping our employees happy and here for the
+          long-term.

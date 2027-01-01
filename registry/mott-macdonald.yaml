@@ -1,0 +1,37 @@
+id: mott-macdonald
+name: Mott MacDonald
+country: XX
+website: https://www.mottmac.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  ownership:
+    value: wholly employee-owned
+    tags:
+      - employees
+    status: verified
+    summary: The about page describes the company as one of the largest wholly employee-owned firms of
+      its kind. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mottmac.com/en/about-us/
+        title: About us | Mott MacDonald
+        publisher: Mott MacDonald
+        accessed: 2026-12-31
+        kind: company
+        quote: We are an engineering, management and development consultancy and one of the largest wholly
+          employee-owned firms of our kind.
+  market_pressure:
+    value: low
+    tags:
+      - low
+    status: verified
+    summary: The company says it is wholly employee-owned, which keeps it free of outside investor
+      pressure. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.mottmac.com/en/about-us/
+        title: About us | Mott MacDonald
+        publisher: Mott MacDonald
+        accessed: 2026-12-31
+        kind: company
+        quote: We are an engineering, management and development consultancy and one of the largest wholly
+          employee-owned firms of our kind.

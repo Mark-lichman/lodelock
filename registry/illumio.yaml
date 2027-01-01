@@ -1,0 +1,53 @@
+id: illumio
+name: Illumio
+country: US
+website: https://www.illumio.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The leadership page says the company raised funding from investors including Andreessen
+      Horowitz, Accel and General Catalyst. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.illumio.com/company/leadership
+        title: Leadership | Illumio
+        publisher: Illumio
+        accessed: 2026-12-31
+        kind: company
+        quote: Illumio has raised $582.5 million in funding to date from Andreessen Horowitz, Accel, General
+          Catalyst, 8VC, Thoma Bravo, Franklin Templeton, DCVC, Blue Owl Capital, Hamilton Lane, and
+          J.P. Morgan Asset Management
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The leadership page says a founder is CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.illumio.com/company/leadership
+        title: Leadership | Illumio
+        publisher: Illumio
+        accessed: 2026-12-31
+        kind: company
+        quote: As Founder, CEO, and Board Member of Illumio, Andrew is responsible for the overall strategy
+          and vision of the company.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company lists venture and private equity investors. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.illumio.com/company/leadership
+        title: Leadership | Illumio
+        publisher: Illumio
+        accessed: 2026-12-31
+        kind: company
+        quote: Illumio has raised $582.5 million in funding to date from Andreessen Horowitz, Accel, General
+          Catalyst, 8VC, Thoma Bravo

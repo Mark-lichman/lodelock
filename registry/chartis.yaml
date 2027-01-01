@@ -1,0 +1,20 @@
+id: chartis
+name: Chartis
+country: US
+website: https://www.chartis.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was established with a mission to improve the delivery of healthcare.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.chartis.com/about-chartis
+        title: About Chartis | Chartis
+        publisher: Chartis
+        accessed: 2026-12-31
+        kind: company
+        quote: Chartis was established 25 years ago with a mission to improve the delivery of healthcare.

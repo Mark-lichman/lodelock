@@ -1,0 +1,67 @@
+id: ethos
+name: Ethos
+country: US
+website: https://www.ethossystems.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it is backed by investors including Norwest, the Westly Group and Pear VC.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.ethossystems.com/blog/ethos-launches-readiness-engine
+        title: Ethos
+        publisher: Ethos
+        accessed: 2027-01-01
+        kind: company
+        quote: Founded in 2019, Ethos is headquartered in Redwood City, California and backed by top
+          investors including Norwest, the Westly Group, and Pear VC.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: extracted
+    summary: A company post identifies a co-founder as CEO. Found by Claude on the company's own pages.
+      Not yet read by a maintainer.
+    sources:
+      - url: https://www.ethossystems.com/blog/ethos-launches-readiness-engine
+        title: Ethos
+        publisher: Ethos
+        accessed: 2027-01-01
+        kind: company
+        quote: “The Readiness Engine helps leaders visualize the capability of their team and identify where
+          targeted intervention can have the greatest impact,” said Andrew Powell, CEO and
+          Co-Founder of Ethos.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says it is backed by venture investors. Checked against the company's page,
+      read in full on 2027-01-01.
+    sources:
+      - url: https://www.ethossystems.com/blog/ethos-launches-readiness-engine
+        title: Ethos
+        publisher: Ethos
+        accessed: 2027-01-01
+        kind: company
+        quote: Founded in 2019, Ethos is headquartered in Redwood City, California and backed by top
+          investors including Norwest, the Westly Group, and Pear VC.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a vision of personalized training that maximizes each person's readiness
+      for their mission. Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.ethossystems.com/company
+        title: Company | Ethos
+        publisher: Ethos
+        accessed: 2027-01-01
+        kind: company
+        quote: Our vision is where every individual – military or civilian – receives personalized,
+          effective training that maximizes their readiness for their mission.

@@ -1,0 +1,56 @@
+id: incorta
+name: Incorta
+country: US
+website: https://www.incorta.com
+last_reviewed: 2027-01-01
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page lists funding from named venture investors. Checked against the company's
+      page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.incorta.com/about-us
+        title: About Us | Incorta
+        publisher: Incorta
+        accessed: 2027-01-01
+        kind: company
+        quote: Incorta raises $25M from GV, Kleiner Perkins, M12, Telstra Ventures and Ron Wohl.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company reports venture investors. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://www.incorta.com/about-us
+        title: About Us | Incorta
+        publisher: Incorta
+        accessed: 2027-01-01
+        kind: company
+        quote: Incorta raises $25M from GV, Kleiner Perkins, M12, Telstra Ventures and Ron Wohl.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the founders built the company to give businesses access to live data.
+      Checked against the company's page, read in full on 2027-01-01.
+    sources:
+      - url: https://www.incorta.com/about-us
+        title: About Us | Incorta
+        publisher: Incorta
+        accessed: 2027-01-01
+        kind: company
+        quote: When our founders left Oracle in 2013, they noticed businesses were drowning in data, but
+          unable to use it.
+      - url: https://www.incorta.com/about-us
+        title: About Us | Incorta
+        publisher: Incorta
+        accessed: 2027-01-01
+        kind: company
+        quote: "So they built Incorta: giving businesses instant access to live data from any source,
+          self-service analytics, and the power to act on what’s happening right now."

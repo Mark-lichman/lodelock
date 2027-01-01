@@ -1,0 +1,21 @@
+id: acquisition-com
+name: Acquisition.com
+country: XX
+website: https://www.acquisition.com
+last_reviewed: 2026-12-31
+review: unreviewed
+signals:
+  founder_control:
+    value: co-founders are managing partners
+    tags:
+      - leads
+    status: extracted
+    summary: The company says its co-founders are its managing partners. Found by Claude on the
+      company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.acquisition.com/
+        title: Acquisition.com Home
+        publisher: Acquisition.com
+        accessed: 2026-12-31
+        kind: company
+        quote: Alex and Leila Hormozi are co-founders and managing partners of Acquisition.com .

@@ -1,0 +1,40 @@
+id: rapidai
+name: Rapidai
+country: US
+website: https://www.rapidai.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company builds AI imaging and care coordination solutions to
+      transform decision-making and improve patient outcomes. Checked against the company's page,
+      read in full on 2026-12-31.
+    sources:
+      - url: https://www.rapidai.com/about-us
+        title: Meet Rapid - We do AI beyond the algorithm | RapidAI
+        publisher: Rapidai
+        accessed: 2026-12-31
+        kind: company
+        quote: Rooted in clinical validation and fueled by curiosity, we innovate with purpose—delivering
+          AI-powered medical imaging and care coordination solutions that transform decision-making
+          and improve patient outcomes.
+  automation_stance:
+    product:
+      tags:
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The home page says its AI-assisted reporting helps radiologists read more efficiently with
+      less cognitive burden. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.rapidai.com/
+        title: Enterprise Clinical AI Platform | Deep Clinical AI Across the Body | RapidAI
+        publisher: Rapidai
+        accessed: 2026-12-31
+        kind: company
+        quote: Go beyond the flag with quantification, 3D visualization, and AI-assisted reporting that help
+          radiologists read more efficiently with less cognitive burden.

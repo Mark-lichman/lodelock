@@ -1,0 +1,21 @@
+id: harriscomputer
+name: Harriscomputer
+country: XX
+website: https://www.harriscomputer.com
+last_reviewed: 2026-12-30
+review: unreviewed
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - people_commitment
+    status: extracted
+    summary: The values page says employees' personal and professional dreams matter most to the
+      company. Found by Claude on the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://www.harriscomputer.com/values
+        title: Values | Our Core Values Unite and Guide Us | Harris
+        publisher: Harriscomputer
+        accessed: 2026-12-31
+        kind: company
+        quote: Dreams, both personal and professional, are the things that matter most to our employees.

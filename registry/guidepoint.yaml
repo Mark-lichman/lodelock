@@ -1,0 +1,22 @@
+id: guidepoint
+name: Guidepoint
+country: US
+website: https://guidepoint.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The company page attributes a statement to its founder, who is CEO. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.guidepoint.com/company/
+        title: About Guidepoint | Expert Network & Research Solutions
+        publisher: Guidepoint
+        speaker: Albert Sebag, Founder and CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: While the world has changed a lot in the past 20 years, our core belief has only been proven
+          stronger.” Albert Sebag, Founder, CEO

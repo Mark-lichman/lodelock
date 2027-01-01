@@ -1,0 +1,21 @@
+id: movable-ink
+name: Movable Ink
+country: US
+website: https://movableink.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states the company's mission to help marketers amplify their voice and
+      delight their customers. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://movableink.com/about
+        title: About | Movable Ink
+        publisher: Movable Ink
+        accessed: 2026-12-31
+        kind: company
+        quote: We are a company of builders, thinkers, and creators from varied backgrounds, united in the
+          mission to help marketers amplify their voice and delight their customers.

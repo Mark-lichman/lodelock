@@ -1,0 +1,33 @@
+id: black-semiconductor-gmbh
+name: Black Semiconductor GmbH
+country: DE
+website: https://blacksemi.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The home page says the company raised venture capital, co-led by Vsquared and Cambium.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.blacksemi.com/
+        title: Integrated Graphene Photonics™ Technology - Black Semiconductor
+        publisher: Black Semiconductor GmbH
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised €11.2M in VC, including public funding. Investment co-led by Vsquared and Cambium.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company is venture backed. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.blacksemi.com/
+        title: Integrated Graphene Photonics™ Technology - Black Semiconductor
+        publisher: Black Semiconductor GmbH
+        accessed: 2026-12-31
+        kind: company
+        quote: Raised €11.2M in VC, including public funding. Investment co-led by Vsquared and Cambium.

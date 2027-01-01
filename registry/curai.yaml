@@ -1,0 +1,81 @@
+id: curai
+name: Curai
+country: US
+website: https://curaihealth.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: extracted
+    summary: The about page says the company is supported by venture capital firms. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://curaihealth.com/about
+        title: About Us | Curai Health
+        publisher: Curai
+        accessed: 2026-12-31
+        kind: company
+        quote: We're supported in our mission by top tier venture capital companies
+  market_pressure:
+    value: venture-backed private company
+    tags:
+      - medium
+    status: extracted
+    summary: The about page says the company is supported by venture capital firms. Found by Claude on
+      the company's own pages. Not yet read by a maintainer.
+    sources:
+      - url: https://curaihealth.com/about
+        title: About Us | Curai Health
+        publisher: Curai
+        accessed: 2026-12-31
+        kind: company
+        quote: We're supported in our mission by top tier venture capital companies
+  founder_mission:
+    value: In the founders' own words
+    tags:
+      - world_mission
+      - people_commitment
+    status: verified
+    summary: The about page states a mission of providing everyone access to the world's best healthcare
+      and calls access to quality healthcare a human right. The CEO says on the careers page that
+      the company must recruit, retain and develop people so everyone can succeed. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://curaihealth.com/about
+        title: About Us | Curai Health
+        publisher: Curai
+        accessed: 2026-12-31
+        kind: company
+        quote: We believe access to quality healthcare is a fundamental human right.
+      - url: https://curaihealth.com/careers
+        title: Careers | Curai Health
+        publisher: Curai
+        speaker: Neal Khosla, Curai CEO
+        accessed: 2026-12-31
+        kind: leader
+        quote: We have to build an organization for everyone and that starts with a conscious effort to
+          recruit, retain, develop, and create space for everyone to be successful in our org.
+  automation_stance:
+    product:
+      tags:
+        - human_in_loop
+    status: verified
+    summary: The home page says its AI gathers medical history and a licensed, board-certified clinician
+      then reviews each case and tailors care. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://curaihealth.com/
+        title: Curai Health - Patients
+        publisher: Curai
+        accessed: 2026-12-31
+        kind: company
+        quote: Our AI will gather your medical history before connecting to a licensed clinician in your
+          state, making your care quick and convenient.
+      - url: https://curaihealth.com/
+        title: Curai Health - Patients
+        publisher: Curai
+        accessed: 2026-12-31
+        kind: company
+        quote: A board-certified clinician reviews your case and tailors your care.

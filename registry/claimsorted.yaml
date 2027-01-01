@@ -1,0 +1,20 @@
+id: claimsorted
+name: ClaimSorted
+country: US
+website: https://www.claimsorted.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it is building a world where what goes wrong is dealt with well. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://claimsorted.com/about-us
+        title: About us | ClaimSorted
+        publisher: ClaimSorted
+        accessed: 2026-12-31
+        kind: company
+        quote: We’re building a world where what goes wrong is dealt with well.

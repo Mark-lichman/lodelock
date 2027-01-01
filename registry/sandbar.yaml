@@ -1,0 +1,50 @@
+id: sandbar
+name: Sandbar
+country: US
+website: https://sandbar.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page names several investment firms that support the company. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.sandbar.com/careers
+        title: Careers | Sandbar
+        publisher: Sandbar
+        accessed: 2026-12-31
+        kind: company
+        quote: We are supported by Adjacent, Kindred, True, Upfront, Betaworks, and others who believe in
+          our mission.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The careers page names several investment firms that support the company. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.sandbar.com/careers
+        title: Careers | Sandbar
+        publisher: Sandbar
+        accessed: 2026-12-31
+        kind: company
+        quote: We are supported by Adjacent, Kindred, True, Upfront, Betaworks, and others who believe in
+          our mission.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The careers page says the company aims to help people think more freely. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.sandbar.com/careers
+        title: Careers | Sandbar
+        publisher: Sandbar
+        accessed: 2026-12-31
+        kind: company
+        quote: We aim to help people think more freely.

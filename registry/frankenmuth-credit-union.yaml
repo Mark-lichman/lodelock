@@ -1,0 +1,63 @@
+id: frankenmuth-credit-union
+name: Frankenmuth Credit Union
+country: US
+website: https://frankenmuthcu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The credit union says it is a member-owned cooperative and its members are its owners.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://frankenmuthcu.org/about/
+        title: About FCU - Frankenmuth Credit Union
+        publisher: Frankenmuth Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: FCU is a member-owned, not-for-profit cooperative. So FCU members are FCU owners.
+  market_pressure:
+    value: low, member-owned
+    tags:
+      - low
+    status: verified
+    summary: The credit union says it is owned by its members, with no stockholders demanding profits.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://frankenmuthcu.org/about/
+        title: About FCU - Frankenmuth Credit Union
+        publisher: Frankenmuth Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: FCU is a member-owned, not-for-profit cooperative. So FCU members are FCU owners.
+  legal_purpose:
+    value: not-for-profit cooperative
+    tags:
+      - nonprofit
+    status: verified
+    summary: The credit union says it is not-for-profit. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://frankenmuthcu.org/about/
+        title: About FCU - Frankenmuth Credit Union
+        publisher: Frankenmuth Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: Frankenmuth Credit Union is a member-owned, not-for-profit cooperative.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The credit union states that it provides financial solutions for members and services that
+      empower its communities. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://frankenmuthcu.org/about/
+        title: About FCU - Frankenmuth Credit Union
+        publisher: Frankenmuth Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: We are growing trusted relationships by providing personalized financial solutions for our
+          members and financial services that empower our communities.

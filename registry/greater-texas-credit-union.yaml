@@ -1,0 +1,69 @@
+id: greater-texas-credit-union
+name: Greater Texas Credit Union
+country: US
+website: https://www.gtfcu.org
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: member-owned cooperative
+    tags:
+      - cooperative
+    status: verified
+    summary: The page describes the credit union as a member-owned cooperative. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gtfcu.org/greater-texas-cu/become-a-member
+        title: Become a Member | Greater Texas Credit Union
+        publisher: Greater Texas Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: By design and definition, credit unions are a not-for-profit member-owned cooperative whose
+          membership consists of people with at least one common trait.
+  market_pressure:
+    value: "low: member-owned"
+    tags:
+      - low
+    status: verified
+    summary: The page says credit unions are member-owned cooperatives. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gtfcu.org/greater-texas-cu/become-a-member
+        title: Become a Member | Greater Texas Credit Union
+        publisher: Greater Texas Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: By design and definition, credit unions are a not-for-profit member-owned cooperative whose
+          membership consists of people with at least one common trait.
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The page says the credit union is a not-for-profit financial cooperative. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gtfcu.org/greater-texas-cu/become-a-member
+        title: Become a Member | Greater Texas Credit Union
+        publisher: Greater Texas Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: >-
+          Your not-for-profit financial cooperative.
+
+          By design and definition, credit unions are a not-for-profit member-owned cooperative
+          whose membership consists of people with at least one common trait.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The page states a mission of members' financial well-being and cooperative ownership.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.gtfcu.org/greater-texas-cu/contact/greater-texas-cares
+        title: We Care - Submit Your Feedback | Greater Texas Credit Union
+        publisher: Greater Texas Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: To enhance the financial well-being of members while preserving the unique benefits of
+          cooperative ownership.

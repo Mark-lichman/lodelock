@@ -1,0 +1,21 @@
+id: inroads
+name: Inroads
+country: US
+website: https://inroadsadvisory.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page states a goal of helping people interact with public services. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.inroadsadvisory.com/
+        title: Inroads
+        publisher: Inroads
+        accessed: 2026-12-31
+        kind: company
+        quote: Our goal is to help people seamlessly interact with public services, delivering value where
+          it is needed most.

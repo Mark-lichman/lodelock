@@ -1,0 +1,31 @@
+id: nebulock
+name: Nebulock
+country: US
+website: https://nebulock.io
+last_reviewed: 2026-12-31
+signals:
+  automation_stance:
+    product:
+      tags:
+        - sells_headcount_cuts
+        - augments_workers
+      helps:
+        - other
+    status: verified
+    summary: The site says customers can increase scale without increasing headcount, with agents
+      working alongside the team. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://nebulock.io/
+        title: Nebulock | The Agentic Cybersecurity Engineering Platform
+        publisher: Nebulock
+        accessed: 2026-12-31
+        kind: company
+        quote: Increase your scale , not your headcount Agentically scale your threat hunting,
+          investigations, and detection engineering.
+      - url: https://nebulock.io/
+        title: Nebulock | The Agentic Cybersecurity Engineering Platform
+        publisher: Nebulock
+        accessed: 2026-12-31
+        kind: company
+        quote: Teams can use natural language to reduce the manual toil of querying and run multiple
+          operations at once.

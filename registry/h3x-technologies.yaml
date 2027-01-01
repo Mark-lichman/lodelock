@@ -1,0 +1,36 @@
+id: h3x-technologies
+name: H3X Technologies
+country: US
+website: https://h3x.tech
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company page says it has raised funding from named investors. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.h3x.tech/company
+        title: H3X Technologies | Company
+        publisher: H3X Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: He has successfully raised over $30M in funding from top-tier investors including Lockheed
+          Martin, Y Combinator, and Infinite Capital.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company says it has raised funding from named investors. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.h3x.tech/company
+        title: H3X Technologies | Company
+        publisher: H3X Technologies
+        accessed: 2026-12-31
+        kind: company
+        quote: He has successfully raised over $30M in funding from top-tier investors including Lockheed
+          Martin, Y Combinator, and Infinite Capital.

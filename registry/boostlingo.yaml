@@ -1,0 +1,22 @@
+id: boostlingo
+name: Boostlingo
+country: US
+website: https://boostlingo.com
+last_reviewed: 2027-01-01
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page states a mission to build technology that lets people communicate without
+      barriers and increases language access. Checked against the company's page, read in full on
+      2027-01-01.
+    sources:
+      - url: https://boostlingo.com/company/
+        title: About Us | Interpreter & AI Translation Services | Boostlingo
+        publisher: Boostlingo
+        accessed: 2027-01-01
+        kind: company
+        quote: Our mission is to build innovative technology that empowers our customer and the people they
+          serve to communicate without barriers and increase language access for all.

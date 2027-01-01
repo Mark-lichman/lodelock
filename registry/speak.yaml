@@ -1,0 +1,38 @@
+id: speak
+name: Speak
+country: US
+website: https://www.speak.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The careers page says the company raised money from named venture firms and individual
+      investors. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.speak.com/careers
+        title: Careers - Speak
+        publisher: Speak
+        accessed: 2026-12-31
+        kind: company
+        quote: We've thoughtfully raised over $150m from leading institutions like Accel, OpenAI Startup
+          Fund, and Founders Fund, and individual investors including Sam Altman, Peter Thiel, and
+          Lachy Groom.
+  market_pressure:
+    value: medium
+    tags:
+      - medium
+    status: verified
+    summary: The company names venture investors. Checked against the company's page, read in full on
+      2026-12-31.
+    sources:
+      - url: https://www.speak.com/careers
+        title: Careers - Speak
+        publisher: Speak
+        accessed: 2026-12-31
+        kind: company
+        quote: We've thoughtfully raised over $150m from leading institutions like Accel, OpenAI Startup
+          Fund, and Founders Fund, and individual investors including Sam Altman, Peter Thiel, and
+          Lachy Groom.

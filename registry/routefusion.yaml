@@ -1,0 +1,63 @@
+id: routefusion
+name: Routefusion
+country: US
+website: https://routefusion.com
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The about page lists venture and growth investors. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://routefusion.com/company/about
+        title: "About Us: Payments Infrastructure Since 2018 | Routefusion"
+        publisher: Routefusion
+        accessed: 2026-12-31
+        kind: company
+        quote: Investors PeakSpan Capital, Silverton Partners, Initialized Capital and Forum Ventures
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page lists a co-founder as CEO. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://routefusion.com/company/about
+        title: "About Us: Payments Infrastructure Since 2018 | Routefusion"
+        publisher: Routefusion
+        accessed: 2026-12-31
+        kind: company
+        quote: Co-founders Colton Seal (CEO), Richard Scappaticci (CTO) and Nabeel Siddiqui (CRO)
+  market_pressure:
+    value: medium, venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it has venture investors. Checked against the company's page, read in
+      full on 2026-12-31.
+    sources:
+      - url: https://routefusion.com/company/about
+        title: "About Us: Payments Infrastructure Since 2018 | Routefusion"
+        publisher: Routefusion
+        accessed: 2026-12-31
+        kind: company
+        quote: Investors PeakSpan Capital, Silverton Partners, Initialized Capital and Forum Ventures
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company states a mission about helping its customers expand payments. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://routefusion.com/company/about
+        title: "About Us: Payments Infrastructure Since 2018 | Routefusion"
+        publisher: Routefusion
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission: give companies the confidence to say yes to the next market, the next customer
+          and the next payout, with payment infrastructure that scales with their growth."

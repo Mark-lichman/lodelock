@@ -1,0 +1,29 @@
+id: phase-biolabs
+name: Phase Biolabs
+country: GB
+website: https://phasebiolabs.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+      - bold_goal
+      - world_mission
+    status: verified
+    summary: The company states a mission to create value from waste and to upcycle 1 gigaton of CO2 by
+      2050. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://phasebiolabs.com/
+        title: Phase Biolabs
+        publisher: Phase Biolabs
+        accessed: 2026-12-31
+        kind: company
+        quote: Phase is on a mission to create value from waste.
+      - url: https://phasebiolabs.com/about-us
+        title: Phase Biolabs
+        publisher: Phase Biolabs
+        accessed: 2026-12-31
+        kind: company
+        quote: Born from a mission to upcycle 1 gigaton of CO2 by 2050, Phase Biolabs is turning the world’s
+          most abundant waste gas into its most sustainable resource.

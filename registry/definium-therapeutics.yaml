@@ -1,0 +1,21 @@
+id: definium-therapeutics
+name: Definium Therapeutics
+country: US
+website: https://definiumtx.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The home page says the company's vision is to drive healing at scale. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://definiumtx.com/
+        title: Definium Therapeutics | Psychedelic Medicine
+        publisher: Definium Therapeutics
+        accessed: 2026-12-31
+        kind: company
+        quote: Fueled by our combined decades of expertise at the forefront of biotech, our vision is to
+          drive healing at scale.

@@ -1,0 +1,56 @@
+id: luma
+name: Luma
+country: US
+website: https://lumalabs.ai
+last_reviewed: 2026-12-31
+signals:
+  ownership:
+    value: venture-backed
+    tags:
+      - venture
+    status: verified
+    summary: The company says it is backed by named investors, including venture firms. Checked against
+      the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://lumalabs.ai/news/luma-innovative-dreams
+        title: "Wonder Project and Luma Launch Innovative Dreams: Production Services Company Combining
+          Generative AI and Traditional Filmmaking, Backed and Supported by Amazon Web Services |
+          Luma"
+        publisher: Luma
+        accessed: 2026-12-31
+        kind: company
+        quote: The company is backed by HUMAIN, Andreessen Horowitz, AWS, AMD Ventures, NVIDIA, Amplify
+          Partners, Matrix Partners, and leading investors across technology and entertainment.
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page says a co-founder of the company is its CEO. Checked against the company's
+      page, read in full on 2026-12-31.
+    sources:
+      - url: https://lumalabs.ai/about
+        title: About Luma | Luma
+        publisher: Luma
+        accessed: 2026-12-31
+        kind: company
+        quote: Luma was founded in 2021 by Amit Jain (Co-founder and CEO), who previously worked on product
+          design for Apple Vision Pro and Apple's computer vision team, and Alex Yu (Co-founder and
+          CTO), a researcher known for early work on neural radiance fields (NeRF) and real-time
+          neural rendering.
+  market_pressure:
+    value: venture-backed
+    tags:
+      - medium
+    status: verified
+    summary: The company states it has raised more than $1.1 billion across five funding rounds. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://lumalabs.ai/about
+        title: About Luma | Luma
+        publisher: Luma
+        accessed: 2026-12-31
+        kind: company
+        quote: Luma has raised more than $1.1 billion across five funding rounds since 2021, most recently a
+          $900 million Series C in November 2025 led by HUMAIN, with participation from AMD
+          Ventures, Andreessen Horowitz, Amplify Partners, and Matrix Partners.

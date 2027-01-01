@@ -1,0 +1,20 @@
+id: kraken
+name: Kraken
+country: GB
+website: https://kraken.tech
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - world_mission
+    status: verified
+    summary: The company states its mission is to accelerate the energy transition to improve one
+      billion lives. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.kraken.tech/about
+        title: About us | Kraken
+        publisher: Kraken
+        accessed: 2026-12-31
+        kind: company
+        quote: Accelerating the energy transition to improve one billion lives. That’s our mission.

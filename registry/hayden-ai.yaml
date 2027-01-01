@@ -1,0 +1,22 @@
+id: hayden-ai
+name: Hayden AI
+country: US
+website: https://www.hayden.ai
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company page says its mission is to develop AI and geospatial analytics that change how
+      governments and businesses solve real world problems. Checked against the company's page, read
+      in full on 2026-12-31.
+    sources:
+      - url: https://www.hayden.ai/company
+        title: Powering Safer and Smarter Communities Hayden AI
+        publisher: Hayden AI
+        accessed: 2026-12-31
+        kind: company
+        quote: Hayden AI's mission is to develop artificial intelligence and geospatial analytics that will
+          revolutionize how governments and businesses solve real world problems.

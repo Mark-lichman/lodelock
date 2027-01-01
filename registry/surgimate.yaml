@@ -1,0 +1,21 @@
+id: surgimate
+name: Surgimate
+country: US
+website: https://www.surgimate.com
+last_reviewed: 2026-12-31
+signals:
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page states a mission to make the surgical experience smoother, faster and more
+      connected. Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.surgimate.com/about/
+        title: Surgimate - About
+        publisher: Surgimate
+        accessed: 2026-12-31
+        kind: company
+        quote: "Our mission is simple: make the surgical experience smoother, faster, and more connected for
+          every stakeholder – from surgeon to scheduler to patient."

@@ -1,0 +1,36 @@
+id: green-thumb
+name: Green Thumb
+country: US
+website: https://gtigrows.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO and chairman
+    tags:
+      - leads
+    status: verified
+    summary: The people page says the company's founder is its CEO and chairman. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://gtigrows.com/people/who-we-are/
+        title: Who We Are - Green Thumb Industries
+        publisher: Green Thumb
+        accessed: 2026-12-31
+        kind: company
+        quote: Ben Kovler brings his extensive experience managing complex operating companies and his deep
+          commitment to philanthropy as Founder, CEO and Chairman of Green Thumb.
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The company says it was founded with a mission to promote well-being through cannabis.
+      Checked against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://gtigrows.com/our-story/
+        title: Our Story - Green Thumb Industries
+        publisher: Green Thumb
+        accessed: 2026-12-31
+        kind: company
+        quote: In 2014, we founded Green Thumb with a mission to promote well-being through the power of
+          cannabis.

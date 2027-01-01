@@ -1,0 +1,36 @@
+id: simpleclosure
+name: SimpleClosure
+country: US
+website: https://simpleclosure.com
+last_reviewed: 2026-12-31
+signals:
+  founder_control:
+    value: founder is CEO
+    tags:
+      - leads
+    status: verified
+    summary: The about page attributes a statement to a founder who is CEO of the company. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://simpleclosure.com/about/
+        title: About SimpleClosure | Helping Founders Close the Right Way
+        publisher: SimpleClosure
+        accessed: 2026-12-31
+        kind: company
+        quote: We built SimpleClosure to give founders like you the support we wished we had Dori Yona CEO &
+          Founder of SimpleClosure
+  founder_mission:
+    value: In the company's own words
+    tags:
+      - states_purpose
+    status: verified
+    summary: The about page says the company exists to change how startup shutdowns are handled. Checked
+      against the company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://simpleclosure.com/about/
+        title: About SimpleClosure | Helping Founders Close the Right Way
+        publisher: SimpleClosure
+        accessed: 2026-12-31
+        kind: company
+        quote: Yet shutdown has never been handled with the same rigor, clarity, or professionalism as
+          formation, fundraising, or exit. SimpleClosure exists to change that.

@@ -1,0 +1,47 @@
+id: unitus-community-credit-union
+name: Unitus Community Credit Union
+country: US
+website: https://www.unitusccu.com
+last_reviewed: 2026-12-31
+signals:
+  legal_purpose:
+    value: not-for-profit
+    tags:
+      - nonprofit
+    status: verified
+    summary: The about page refers to the credit union's not-for-profit status. Checked against the
+      company's page, read in full on 2026-12-31.
+    sources:
+      - url: https://www.unitusccu.com/about/
+        title: About Us - Unitus Community Credit Union
+        publisher: Unitus Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: In addition to our not-for-profit status, our Board of Directors comprises a dedicated group
+          of experienced professionals who are elected by their fellow members.
+  founder_mission:
+    value: states a community purpose and commits to staff growth
+    tags:
+      - states_purpose
+      - growth_culture
+    status: verified
+    summary: The about page says the credit union is committed to community development by breaking down
+      barriers to accessibility. The careers page says it is building a culture centered on
+      flexibility, learning, belonging and growth. Checked against the company's page, read in full
+      on 2026-12-31.
+    sources:
+      - url: https://www.unitusccu.com/about/
+        title: About Us - Unitus Community Credit Union
+        publisher: Unitus Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: As a credit union dedicated to community development, Unitus is committed to promoting
+          community development by breaking down barriers to accessibility for every community and
+          household, irrespective of their socioeconomic status.
+      - url: https://www.unitusccu.com/careers/
+        title: Unitus Careers - Credit Union Jobs - Make Unitus YOUR Company
+        publisher: Unitus Community Credit Union
+        accessed: 2026-12-31
+        kind: company
+        quote: At Unitus we’re building a culture centered around flexibility, learning, belonging, and
+          growth.
