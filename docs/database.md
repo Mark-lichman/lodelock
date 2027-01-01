@@ -66,6 +66,33 @@ Make a key and its hash:
 node -e "const k=require('crypto').randomBytes(24).toString('hex');console.log(k, require('crypto').createHash('sha256').update(k).digest('hex'))"
 ```
 
+## Review states
+
+Each company has one review state.
+
+| State | Meaning | On the company list, the match page and the nightly copy |
+|---|---|---|
+| `unreviewed` | Intake added the company, and no maintainer has marked it reviewed | Yes |
+| `reviewed` | A maintainer marked it reviewed | Yes |
+| `hidden` | A maintainer took it off the public pages | No |
+
+**Why `hidden` exists.** Use it in two cases only:
+
+- **A removal request:** a company asks Lodelock to take its record down.
+- **A bad record:** intake saved something that is not a real employer, or a copy of a company the registry already has.
+
+Lodelock hides the record and does not delete it, for two reasons. A maintainer can undo a mistake. A later scout intake also matches the hidden record, so it does not add the company again.
+
+`hidden` is not a score. Do not use it for a company with weak evidence, missing evidence or bad news. Those companies stay public, and their signals say what Lodelock found.
+
+**To hide a company.** No API route sets this state, and the record schema does not accept it. A maintainer sets it in the database:
+
+```sh
+npx wrangler d1 execute lodelock --remote --command "UPDATE companies SET review = 'hidden' WHERE id = '<id>'"
+```
+
+This command adds no row to the change log, so write down the date and the reason.
+
 ## Intake
 
 `POST /api/lodelock/v1/intake` takes companies, job boards and open roles from a sender such as [verified-job-scout](https://github.com/Mark-lichman/verified-job-scout). The body follows [schema/intake.schema.json](../schema/intake.schema.json). The schema has no field for a person: no profile, score, application or email.
