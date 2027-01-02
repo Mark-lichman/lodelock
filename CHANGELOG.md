@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.2 (the shared reads release)
+
+- **Shared reads:** when several people open the match page at once, one request reads the database and the others wait for its copy. The copy serves every Cloudflare location. Before, each uncached load read about 236,000 rows.
+- **Migration:** `0015_shared_reads.sql` adds the tables `shared_reads` and `shared_locks`. Apply it with `wrangler d1 migrations apply`. Without it, the Worker reads the database for each uncached load, as before.
+- **Docs:** docs/design/evidence-checks.md holds the design for evidence checks, human review and role alerts. The database docs explain the hidden review state.
+
 ## 0.6.1 (the cheaper reads release)
 
 - **Pace of new roles:** `GET /v1/growth` finds reposts in one pass over the roles. On the live database, rows read fell from 671,948 to 87,264, with the same counts.
