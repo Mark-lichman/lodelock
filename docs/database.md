@@ -37,6 +37,8 @@ Every route is `GET`, needs no key, sends `Access-Control-Allow-Origin: *`, and 
 | `/api/lodelock/v1/registry` | Every record for the match page, with no quotes, titles or summaries. The Worker keeps the answer for an hour. |
 | `/api/lodelock/v1/dump` | Every record, as `lodelock-dump/1`, under CC BY 4.0 |
 
+**One read for everyone.** The edge cache is separate in each Cloudflare location. So the Worker also keeps one copy of the match page's answers in `shared_reads`: the registry, the open roles, the role counts and the growth signals. When several requests need an answer that is not there, one makes it and the others wait for the copy. The code is in `worker/db/shared.js`. Every row can be deleted at any time.
+
 ## Write API
 
 Writes need `Authorization: Bearer <key>`.

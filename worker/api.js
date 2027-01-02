@@ -5,6 +5,7 @@ import validateCompany from "./db/validate-company.js";
 import { getCompany, getMeta, listCompanies, dumpAll, putCompany, setStale, listChanges, getChange, listRoles, ROLES_PAGE_MAX,
   roleCursor, addCandidates, listCandidates, countSubmissions, roleHistory, listBoards, listGrowth, putGrowth, hiringMomentum,
   savePages, getPages, countKeyCandidates, logUsage, listUsage } from "./db/store.js";
+import { sharedRead, isNextPage } from "./db/shared.js";
 import { growthEventError } from "../web/growth.js";
 import { enrich, signalsFrom, fetchPages, checkCandidates } from "./enrich.js";
 import { ENRICH_MAX_CANDIDATES } from "../web/ai.js";
@@ -24,10 +25,11 @@ const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const dateParam = (v) => (v && DATE.test(v) ? v : null);
 const yearBefore = (d) => { const x = new Date(d); x.setUTCFullYear(x.getUTCFullYear() - 1); return x.toISOString().slice(0, 10); };
 
-const send = (data, status = 200, extra = {}) => new Response(JSON.stringify(data), {
+const sendText = (text, status = 200, extra = {}) => new Response(text, {
   status,
   headers: { "Content-Type": "application/json; charset=utf-8", ...extra },
 });
+const send = (data, status = 200, extra = {}) => sendText(JSON.stringify(data), status, extra);
 // Reads carry an open CORS header, so other sites and tools can use the public data.
 const read = (data, status = 200) => send(data, status, { "Access-Control-Allow-Origin": "*", "Cache-Control": "public, max-age=60" });
 
@@ -39,12 +41,19 @@ const REGISTRY_SECONDS = 3600;
 const ROLES_SECONDS = 3 * 3600;
 const COUNTS_SECONDS = 24 * 3600;
 // path: the route and the query it answers, with only the parameters the route knows. An unknown one cannot skip the cache.
-async function cached(url, path, seconds, make) {
+// shared(): the database to keep one copy in for every location, or null. Requests that arrive together then share one read.
+// It runs only when the edge has no answer. Give a database only for the match page's own reads: anyone can send another
+// date or cursor, and each would store a large copy.
+// next(data): the path of the page after this one.
+async function cached(url, path, seconds, make, { shared = () => null, next = () => null } = {}) {
   const cache = globalThis.caches?.default;
   const key = new Request(new URL(`${API_PREFIX}${path}`, url.origin));
   const hit = cache ? await cache.match(key).catch(() => null) : null;
   if (hit) return hit;
-  const res = send(await make(), 200, { "Access-Control-Allow-Origin": "*", "Cache-Control": `public, max-age=${seconds}` });
+  const answer = async () => { const data = await make(); return { text: JSON.stringify(data), next: next(data) }; };
+  const db = await shared();
+  const out = db ? await sharedRead(db, path, seconds, answer) : { ...(await answer()), seconds };
+  const res = sendText(out.text, 200, { "Access-Control-Allow-Origin": "*", "Cache-Control": `public, max-age=${out.seconds}` });
   if (cache) await cache.put(key, res.clone()).catch(() => {});
   return res;
 }
@@ -190,7 +199,11 @@ export async function handleApi(req, env, deps = {}) {
         return { roles, next: more ? offset + limit : null, after: more ? roleCursor(roles[roles.length - 1]) : null };
       };
       // The match page's own read: open roles, no filter.
-      if (f.open && !f.fn && !f.level && !f.since && !offset && limit === ROLES_PAGE_MAX) return cached(url, `roles?open=1&limit=${limit}&after=${encodeURIComponent(f.after ?? "")}`, ROLES_SECONDS, page);
+      if (f.open && !f.fn && !f.level && !f.since && !offset && limit === ROLES_PAGE_MAX) {
+        const path = (after) => `roles?open=1&limit=${limit}&after=${encodeURIComponent(after ?? "")}`;
+        const shared = async () => (!f.after || await isNextPage(db, path(f.after)) ? db : null);
+        return cached(url, path(f.after), ROLES_SECONDS, page, { shared, next: (d) => (d.after ? path(d.after) : null) });
+      }
       return read(await page());
     }
     // GET /usage?days=N: what each AI step costs, from the token counts of the last N days (default 90), and the pass caps
@@ -208,12 +221,12 @@ export async function handleApi(req, env, deps = {}) {
     // new roles by company. See docs/fit.md#likely-to-hire-soon.
     if (parts[0] === "growth" && parts.length === 1) {
       const since = dateParam(q.get("since")) ?? yearBefore(new Date());
-      return cached(url, `growth?since=${since}`, COUNTS_SECONDS, async () => ({ growth: await listGrowth(db, { since }), momentum: await hiringMomentum(db) }));
+      return cached(url, `growth?since=${since}`, COUNTS_SECONDS, async () => ({ growth: await listGrowth(db, { since }), momentum: await hiringMomentum(db) }), { shared: () => (since === yearBefore(new Date()) ? db : null) });
     }
     // GET /roles/history?since=YYYY-MM-DD: counts by company, function and level. Defaults to the last 12 months.
     if (parts[0] === "roles" && parts[1] === "history" && parts.length === 2) {
       const since = dateParam(q.get("since")) ?? yearBefore(new Date());
-      return cached(url, `roles/history?since=${since}`, COUNTS_SECONDS, async () => ({ history: await roleHistory(db, { since }) }));
+      return cached(url, `roles/history?since=${since}`, COUNTS_SECONDS, async () => ({ history: await roleHistory(db, { since }) }), { shared: () => (since === yearBefore(new Date()) ? db : null) });
     }
     // GET /roles/<id>/posting: the posting text from the company's job board, for the keyword check in the browser.
     if (parts[0] === "roles" && parts[2] === "posting" && parts.length === 3) {
@@ -230,7 +243,7 @@ export async function handleApi(req, env, deps = {}) {
       return change ? read({ change }) : read({ error: "No such change." }, 404);
     }
     // GET /registry: every company for the match page, with no quotes or summaries. See web/registry.js.
-    if (parts[0] === "registry" && parts.length === 1) return cached(url, "registry", REGISTRY_SECONDS, async () => slimRegistry(await dumpAll(db)));
+    if (parts[0] === "registry" && parts.length === 1) return cached(url, "registry", REGISTRY_SECONDS, async () => slimRegistry(await dumpAll(db)), { shared: () => db });
     if (parts[0] === "dump" && parts.length === 1) {
       return read({ format: "lodelock-dump/1", license: "CC-BY-4.0", generated: new Date().toISOString(), companies: await dumpAll(db) });
     }
