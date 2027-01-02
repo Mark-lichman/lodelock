@@ -119,6 +119,8 @@ test("a maintainer saves growth signals, and GET /growth lists them with the pac
   await db.prepare("UPDATE roles SET closed_at = NULL WHERE id IN ('gh:acme:1', 'gh:acme:2', 'gh:acme:3', 'gh:acme:6')").run();
   const watch = async () => db.prepare("UPDATE roles SET closed_at = ? WHERE id = 'gh:acme:5'").bind(day(100)).run();
   const env = envFor(db);
+  // The kept copy lasts a day, so each read here starts without one.
+  const growth = async () => { db.raw.exec("DELETE FROM shared_reads"); return (await call(env, "growth")).json(); };
   const event = { id: "sec:0001234567-26-000001", kind: "raise", date: day(30), amount: 40_000_000, title: "Form D filed by Acme Health, Inc.", url: "https://www.sec.gov/x", source: "SEC Form D", match: "exact" };
   const put = (key, body, id = "acme") => call(env, `companies/${id}/growth`, { method: "PUT", headers: { Authorization: `Bearer ${key}` }, body: JSON.stringify(body) });
 
@@ -129,18 +131,18 @@ test("a maintainer saves growth signals, and GET /growth lists them with the pac
   const ok = await put(MAINT, { events: [event, event], reason: "test" });
   assert.equal(ok.status, 200);
 
-  const data = await (await call(env, "growth")).json();
+  const data = await growth();
   assert.equal(data.growth.length, 1, "the same id is saved once");
   assert.equal(data.growth[0].company_id, "acme");
   assert.deepEqual(data.momentum, [{ company_id: "acme", last30: 3, prior90: 1, watched: 0 }]);
   assert.equal(soonSigns(growthIndex(data).get("acme"))[0].kind, "raise", "no pace sign before the board was watched 90 days");
   await watch();
-  const later = await (await call(env, "growth")).json();
+  const later = await growth();
   assert.equal(later.momentum[0].watched, 1);
   assert.equal(soonSigns(growthIndex(later).get("acme"))[0].kind, "pace");
 
   // A maintainer's doubt stays when a script saves the same event again without one, and null clears it.
-  const doubtOf = async () => (await (await call(env, "growth")).json()).growth[0].doubt;
+  const doubtOf = async () => (await growth()).growth[0].doubt;
   assert.equal((await put(MAINT, { events: [{ ...event, doubt: "" }], reason: "test" })).status, 400);
   await put(MAINT, { events: [{ ...event, doubt: "A different Acme filed it." }], reason: "test" });
   assert.equal(await doubtOf(), "A different Acme filed it.");
